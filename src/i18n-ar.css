@@ -1,0 +1,18 @@
+/* 阿拉伯语版（LB_LOCALE=ar）：活页里的文字从右往左排。面板的位置不动，只改文字方向。 */
+@import url('https://fonts.googleapis.com/css2?family=Noto+Naskh+Arabic:wght@400;600;700&family=Noto+Sans+Arabic:wght@400;600&display=swap');
+html[data-locale='ar'] {
+  --ar-serif: 'Noto Naskh Arabic', 'Amiri', 'Geeza Pro', 'Times New Roman', serif;
+  --ar-sans: 'Noto Sans Arabic', 'Segoe UI', 'Geeza Pro', Tahoma, sans-serif;
+}
+html[data-locale='ar'] #panel,
+html[data-locale='ar'] .lbar,
+html[data-locale='ar'] .think,
+html[data-locale='ar'] .tag3d,
+html[data-locale='ar'] .chart-zoom { direction: rtl; text-align: right; }
+html[data-locale='ar'] #panel, html[data-locale='ar'] .lbar, html[data-locale='ar'] .think { font-family: var(--ar-serif); line-height: 1.75; }
+html[data-locale='ar'] #panel :is(button, .btn-row, .seg, .ctl-label, .readout, .status, small),
+html[data-locale='ar'] .lbar :is(button, .lb-txt, .lb-n) { font-family: var(--ar-sans); }
+/* 化学式、数值保持从左往右 */
+html[data-locale='ar'] #panel :is(.formula, sub, sup, .data td:not(:first-child)) { direction: ltr; unicode-bidi: isolate; }
+/* 中文标题用的字间距会把阿拉伯字母拆开 */
+html[data-locale='ar'] :is(#panel, .lbar, .think) :is(*, *::before, *::after) { letter-spacing: normal !important; }

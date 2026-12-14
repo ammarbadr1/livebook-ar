@@ -1,0 +1,25 @@
+// 阿拉伯语版要翻译的文件：化学各册的活页 + 它们（在 src/lessons、src/ui/Panel.js 里）直接或间接导入的模块
+import fs from 'fs';
+import path from 'path';
+export const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '../..');
+export function scopeLessons() {
+  const books = JSON.parse(fs.readFileSync(path.join(ROOT, 'src/content/books.json'), 'utf8'));
+  return Object.values(books).filter((b) => /^(化学|数学) /.test(b.title)).flatMap((b) => Object.keys(b.lessons));
+}
+const EXTRA = ['src/ui/Panel.js', 'src/live/LiveLayer.js', 'src/live/ink.js', 'src/live/paper.js'];
+const inScope = (rel) => rel.startsWith('src/lessons/') || EXTRA.includes(rel);
+export function scopeFiles() {
+  const seen = new Set(), todo = [...scopeLessons().map((l) => `src/lessons/${l}.js`), 'src/live/LiveLayer.js'];
+  while (todo.length) {
+    const rel = todo.pop(); if (seen.has(rel)) continue;
+    const abs = path.join(ROOT, rel); if (!fs.existsSync(abs)) continue;
+    seen.add(rel);
+    const src = fs.readFileSync(abs, 'utf8');
+    for (const m of src.matchAll(/(?:import|export)\s[^'"]*?from\s*['"](\.[^'"]+)['"]|import\(\s*['"](\.[^'"]+)['"]\s*\)/g)) {
+      const dep = path.relative(ROOT, path.resolve(path.dirname(abs), m[1] || m[2]));
+      if (inScope(dep)) todo.push(dep);
+    }
+  }
+  return [...seen].sort();
+}
+if (process.argv[1] === new URL(import.meta.url).pathname) console.log(scopeFiles().join('\n'));

@@ -40,13 +40,13 @@ export class PageTextures {
   async preload(first = [], onProgress) {
     const order = [...new Set([...first, ...Array.from({ length: this.count }, (_, i) => i)])];
     let done = 0;
-    const firstSet = new Set(first);
+    const firstSet = new Set(first), failed = new Set();          // 缺的页（例如仓库里没有封面图）不挡住开书
     const worker = async () => {
       while (order.length) {
         const i = order.shift();
-        try { this.lo[i] = await this._load('lo', i); this._emit(i); } catch (e) { /* 缺页就用白纸 */ }
+        try { this.lo[i] = await this._load('lo', i); this._emit(i); } catch (e) { failed.add(i); /* 缺页就用白纸 */ }
         done++;
-        onProgress?.(done / this.count, firstSet.size && [...firstSet].every((k) => this.lo[k]));
+        onProgress?.(done / this.count, firstSet.size && [...firstSet].every((k) => this.lo[k] || failed.has(k)));
       }
     };
     await Promise.all(Array.from({ length: 6 }, worker));
