@@ -8,10 +8,11 @@ export function scopeLessons() {
 }
 // 地理：Ammar 要求跳过专讲中国地理环境的活页（三级阶梯、束水攻沙、二十四节气、黄河调沙）
 const SKIP_LESSONS = ['jieti', 'shushui', 'jieqi', 'basin', 'shuitu'];          // shuitu：黄土高原（中国区域地理）
-const EXTRA = ['src/ui/Panel.js', 'src/live/LiveLayer.js', 'src/live/ink.js', 'src/live/paper.js'];
+const SHELL = ['src/live/LiveLayer.js', 'src/ui/tips.js', 'src/live/World.js'];          // 活页外面那一圈（main.js 直接导入的）
+const EXTRA = ['src/ui/Panel.js', 'src/live/LiveLayer.js', 'src/live/ink.js', 'src/live/paper.js', 'src/ui/tips.js', 'src/ui/landscapeHint.js', 'src/live/World.js', 'src/live/WorldNotebook.js'];
 const inScope = (rel) => /\.m?js$/.test(rel) && rel.startsWith('src/lessons/') || EXTRA.includes(rel);
 export function scopeFiles() {
-  const seen = new Set(), todo = [...scopeLessons().map((l) => `src/lessons/${l}.js`), 'src/live/LiveLayer.js'];
+  const seen = new Set(), todo = [...scopeLessons().map((l) => `src/lessons/${l}.js`), ...SHELL];
   while (todo.length) {
     const rel = todo.pop(); if (seen.has(rel)) continue;
     const abs = path.join(ROOT, rel); if (!fs.existsSync(abs)) continue;

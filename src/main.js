@@ -13,6 +13,7 @@ import { Panel, stamps, h } from './ui/Panel.js';
 import { updateTags } from './ui/tags.js';
 import { getBook, bookList, bookHref, shelfHref, currentBookId, manifests, fileUrl, OFFLINE } from './content/index.js';
 import { bootHome } from './home/Home.js';
+import { bootHomeAr } from './home/HomeAr.js';
 import { bookmark, rememberLast } from './home/progress.js';
 import { bootGeoWorld } from './world/GeoWorld.js';
 import { helpButton, firstLesson, firstStamp } from './ui/tips.js';
@@ -50,12 +51,12 @@ async function bootBook(id, { stage = null, handoff = null } = {}) {
   const content = getBook(id);
   const manifest = manifests[content.id];
   $('#book-title').textContent = content.full;
-  document.title = `活页课本 · ${content.full}`;
+  document.title = __LB_AR__ ? `التجارب التفاعلية · ${content.full}` : `活页课本 · ${content.full}`;
 
   stage ||= new Stage($('#c'));
   const source = await createPageSource(content, manifest);
   const textures = new PageTextures(source, manifest.pageCount, stage.renderer);
-  mountImport({ content, manifest, source });
+  if (!__LB_AR__) mountImport({ content, manifest, source });          // 阿拉伯语版：不导入中文课本 PDF
   const book = new Book(stage, manifest, textures);
   if (handoff) book.group.visible = false;
   const hotspots = new Hotspots(stage, book, content.spots);
@@ -221,9 +222,11 @@ async function bootBook(id, { stage = null, handoff = null } = {}) {
   // 回到书架：先合上书（开着活页就先收起），镜头回到合上的样子；把这一帧留给书架那边，换页面时先盖着，那边画好了再揭开——这本书接着从书桌上放回架上
   // 地理书回到地理世界（书圈里这本书转到正前方）：一样先合上书，那边接着这一帧把书升回书圈
   const toWorld = content.id.startsWith('dili-');
-  if (toWorld) { $('#btn-shelf').textContent = '‹ 地理世界'; $('#btn-shelf').title = '回到地理世界：所有地理课本和那颗地球'; }
+  if (__LB_AR__) { $('#btn-shelf').textContent = '‹ الرئيسية'; $('#btn-shelf').title = 'العودة إلى قائمة التجارب'; }
+  else if (toWorld) { $('#btn-shelf').textContent = '‹ 地理世界'; $('#btn-shelf').title = '回到地理世界：所有地理课本和那颗地球'; }
   let toShelf = false;
   $('#btn-shelf').onclick = () => {
+    if (__LB_AR__) { location.href = shelfHref(); return; }          // 阿拉伯语版：直接回到阿拉伯语首页（书页本身没有译）
     if (toShelf) return;
     toShelf = true;
     drawer.hidden = true; hideHint();
@@ -491,7 +494,7 @@ addEventListener('popstate', () => location.reload());
 
 
 // ?subject=dili：地理世界（一颗地球，所有地理课本围成一圈在它下面；src/world/GeoWorld.js）
-const start = params.get('subject') === 'dili' ? bootGeoWorld(new Stage($('#c')), { focus: params.get('focus') }) : BOOK_ID ? bootBook(BOOK_ID) : (() => {
+const start = __LB_AR__ && !BOOK_ID ? bootHomeAr() : params.get('subject') === 'dili' ? bootGeoWorld(new Stage($('#c')), { focus: params.get('focus') }) : BOOK_ID ? bootBook(BOOK_ID) : (() => {
   const stage = new Stage($('#c'));
   return bootHome(stage, { enterBook: (id, handoff) => bootBook(id, { stage, handoff }), enterWorld: (focus, opts) => bootGeoWorld(stage, { focus, ...opts }) });
 })();

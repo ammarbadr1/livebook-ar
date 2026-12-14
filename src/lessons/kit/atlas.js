@@ -89,4 +89,4 @@ export const NEXT = {
 /** 章的颜色：同一章的活页一个颜色，地球上一眼看出哪些旗属于哪一章 */
 export const CHAPTER_COLORS = ['#3d6fb4', '#a0603a', '#3c8fb0', '#2f8a7a', '#5e8a3a', '#8a5aa0', '#b0723a'];
 /** 从“第二章第二节 构造地貌的形成”里取出第几章（1 起） */
-export const chapterOf = (sec = '') => { const m = /第([一二三四五六七八九十]+)章/.exec(sec); if (!m) return 0; const n = '一二三四五六七八九十'.indexOf(m[1]) + 1; return n || 0; };
+export const chapterOf = (sec = '') => { const a = /^الفصل (\d+)/.exec(sec); if (a) return +a[1]; const m = /第([一二三四五六七八九十]+)章/.exec(sec); if (!m) return 0; const n = '一二三四五六七八九十'.indexOf(m[1]) + 1; return n || 0; };

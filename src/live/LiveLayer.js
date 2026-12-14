@@ -393,6 +393,7 @@ export class LiveLayer {
   close({ quick = false, world = null } = {}) {
     const A = this.active;
     if (!A || A.closing) return;
+    if (__LB_AR__ && !quick) { location.href = (import.meta.env.BASE_URL || '/'); return; }          // 阿拉伯语版：关上活页就回到阿拉伯语首页（书页、地球目录都没有译）
     A.closing = true; tagFocus(null);
     A.barObserver?.disconnect();
     if (world) A.world = { ...(A.world || {}), ...world };          // 地球主探索：收回地球上那一点（pin）、换回地球（globe，一下子收掉）、沉回课本的图里（figure）

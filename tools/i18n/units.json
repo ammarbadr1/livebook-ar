@@ -38038,6 +38038,351 @@
   ],
   "risky": []
  },
+ "昼夜": {
+  "kind": "str",
+  "files": [
+   "src/lessons/kit/atlas.js"
+  ],
+  "risky": []
+ },
+ "整个地球：昼夜长短和正午太阳高度": {
+  "kind": "str",
+  "files": [
+   "src/lessons/kit/atlas.js"
+  ],
+  "risky": []
+ },
+ "板块": {
+  "kind": "str",
+  "files": [
+   "src/lessons/kit/atlas.js"
+  ],
+  "risky": []
+ },
+ "整个地球：板块和板块边界": {
+  "kind": "str",
+  "files": [
+   "src/lessons/kit/atlas.js"
+  ],
+  "risky": []
+ },
+ "华山—渭河平原": {
+  "kind": "str",
+  "files": [
+   "src/lessons/kit/atlas.js"
+  ],
+  "risky": []
+ },
+ "课本的例子：华山（断块山）和渭河平原。下面的岩块是教学示意，不是这里的真实地形。": {
+  "kind": "str",
+  "files": [
+   "src/lessons/kit/atlas.js"
+  ],
+  "risky": []
+ },
+ "昆明准静止锋": {
+  "kind": "str",
+  "files": [
+   "src/lessons/kit/atlas.js"
+  ],
+  "risky": []
+ },
+ "课本第 44 页 · 昆明准静止锋": {
+  "kind": "str",
+  "files": [
+   "src/lessons/kit/atlas.js"
+  ],
+  "risky": []
+ },
+ "课本的例子：南下的冷空气遇云贵高原上的山脉阻挡，锋面在昆明和贵阳之间停滞，形成昆明准静止锋，给贵阳等地带来持续的阴雨。下面是教学示意的地块：你家在冷空气一侧，像贵阳；邻城在山那边，像昆明。": {
+  "kind": "str",
+  "files": [
+   "src/lessons/kit/atlas.js"
+  ],
+  "risky": []
+ },
+ "气压带": {
+  "kind": "str",
+  "files": [
+   "src/lessons/kit/atlas.js"
+  ],
+  "risky": []
+ },
+ "整个地球：气压带和风带（先假设地表均匀）": {
+  "kind": "str",
+  "files": [
+   "src/lessons/kit/atlas.js"
+  ],
+  "risky": []
+ },
+ "东亚季风": {
+  "kind": "str",
+  "files": [
+   "src/lessons/kit/atlas.js"
+  ],
+  "risky": []
+ },
+ "课本的例子：东亚季风。下面是理想化的北半球：西边一块大陆、东边一片大洋，不是真实地图。": {
+  "kind": "str",
+  "files": [
+   "src/lessons/kit/atlas.js"
+  ],
+  "risky": []
+ },
+ "赤道太平洋": {
+  "kind": "str",
+  "files": [
+   "src/lessons/kit/atlas.js"
+  ],
+  "risky": []
+ },
+ "课本的例子：秘鲁沿岸、印度尼西亚一带。下面是沿赤道切开的太平洋剖面，海温和环流的位置是示意。": {
+  "kind": "str",
+  "files": [
+   "src/lessons/kit/atlas.js"
+  ],
+  "risky": []
+ },
+ "喜马拉雅山脉": {
+  "kind": "str",
+  "files": [
+   "src/lessons/kit/atlas.js",
+   "src/lessons/kit/zonation.js"
+  ],
+  "risky": []
+ },
+ "长白山": {
+  "kind": "str",
+  "files": [
+   "src/lessons/kit/atlas.js",
+   "src/lessons/kit/zonation.js",
+   "src/lessons/zonation.js"
+  ],
+  "risky": [
+   "call:startsWith"
+  ]
+ },
+ "活页补充的对比，课本这一节没有：带谱参考《植物生态学报》2017 年的研究资料": {
+  "kind": "str",
+  "files": [
+   "src/lessons/kit/atlas.js"
+  ],
+  "risky": []
+ },
+ "课本的例子：喜马拉雅山脉南北坡（图 5.12）。长白山是活页补充的对比，带谱参考研究资料。下面的山是教学示意。": {
+  "kind": "str",
+  "files": [
+   "src/lessons/kit/atlas.js"
+  ],
+  "risky": []
+ },
+ "厦门：台风“莫兰蒂”登陆": {
+  "kind": "str",
+  "files": [
+   "src/lessons/kit/atlas.js"
+  ],
+  "risky": []
+ },
+ "课本的例子：2016 年台风“莫兰蒂”在厦门登陆（台风是一种热带气旋）。下面是虚构地区的教学模型，不是“莫兰蒂”的实况。": {
+  "kind": "str",
+  "files": [
+   "src/lessons/kit/atlas.js"
+  ],
+  "risky": []
+ },
+ "广西桂林一带": {
+  "kind": "str",
+  "files": [
+   "src/lessons/kit/atlas.js"
+  ],
+  "risky": []
+ },
+ "课本说：我国的广西、贵州、云南等地喀斯特地貌最为典型。下面三块岩石并排比，是原理对照，不是桂林的真实地形。": {
+  "kind": "str",
+  "files": [
+   "src/lessons/kit/atlas.js"
+  ],
+  "risky": []
+ },
+ "福建霞浦：紫菜养殖": {
+  "kind": "str",
+  "files": [
+   "src/lessons/kit/atlas.js"
+  ],
+  "risky": []
+ },
+ "课本图 3.22：福建霞浦的紫菜养殖。下面是一段示意的海岸，潮位数值是示意。": {
+  "kind": "str",
+  "files": [
+   "src/lessons/kit/atlas.js"
+  ],
+  "risky": []
+ },
+ "台湾海峡": {
+  "kind": "str",
+  "files": [
+   "src/lessons/kit/atlas.js",
+   "src/lessons/thermal.js"
+  ],
+  "risky": []
+ },
+ "图2.8 · 课本第 34 页 · 《台海使槎录》": {
+  "kind": "str",
+  "files": [
+   "src/lessons/kit/atlas.js"
+  ],
+  "risky": []
+ },
+ "课本开头的问题：台湾海峡两岸的风。下面是示意的海峡剖面，竖直方向夸大了。": {
+  "kind": "str",
+  "files": [
+   "src/lessons/kit/atlas.js"
+  ],
+  "risky": []
+ },
+ "上海金山卫：石油化工厂选址": {
+  "kind": "str",
+  "files": [
+   "src/lessons/kit/atlas.js"
+  ],
+  "risky": []
+ },
+ "课本的案例：上海某石油化工厂选址，最后定在金山卫（图 3.21）。下面是虚构的区域，各项成本是示意，用来比较各种工厂该建在哪。": {
+  "kind": "str",
+  "files": [
+   "src/lessons/kit/atlas.js"
+  ],
+  "risky": []
+ },
+ "黄河下游（开封）": {
+  "kind": "str",
+  "files": [
+   "src/lessons/kit/atlas.js"
+  ],
+  "risky": []
+ },
+ "黄河入海口": {
+  "kind": "str",
+  "files": [
+   "src/lessons/kit/atlas.js"
+  ],
+  "risky": []
+ },
+ "图4.9 · 课本第 64 页 · 思考：入海口": {
+  "kind": "str",
+  "files": [
+   "src/lessons/kit/atlas.js"
+  ],
+  "risky": []
+ },
+ "课本的例子：黄河下游的“地上河”（开封）、小浪底调水调沙；“思考”问到黄河入海口。下面的流域是示意，泥沙按课本图 4.7 的实测年均值。": {
+  "kind": "str",
+  "files": [
+   "src/lessons/kit/atlas.js"
+  ],
+  "risky": []
+ },
+ "喜马拉雅山": {
+  "kind": "str",
+  "files": [
+   "src/lessons/kit/atlas.js",
+   "src/lessons/plates.js"
+  ],
+  "risky": [
+   "compare"
+  ]
+ },
+ "同一座喜马拉雅，为什么南北坡景观不同？": {
+  "kind": "str",
+  "files": [
+   "src/lessons/kit/atlas.js"
+  ],
+  "risky": []
+ },
+ "这座山是怎么隆起来的？": {
+  "kind": "str",
+  "files": [
+   "src/lessons/kit/atlas.js"
+  ],
+  "risky": []
+ },
+ "常见天气系统的另一种：气旋与反气旋": {
+  "kind": "str",
+  "files": [
+   "src/lessons/kit/atlas.js"
+  ],
+  "risky": []
+ },
+ "常见天气系统的另一种：锋与天气": {
+  "kind": "str",
+  "files": [
+   "src/lessons/kit/atlas.js"
+  ],
+  "risky": []
+ },
+ "加上海陆分布：季风": {
+  "kind": "str",
+  "files": [
+   "src/lessons/kit/atlas.js"
+  ],
+  "risky": []
+ },
+ "回到理想的气压带和风带": {
+  "kind": "str",
+  "files": [
+   "src/lessons/kit/atlas.js"
+  ],
+  "risky": []
+ },
+ "海—气相互作用：厄尔尼诺和拉尼娜": {
+  "kind": "str",
+  "files": [
+   "src/lessons/kit/atlas.js"
+  ],
+  "risky": []
+ },
+ "回到洋流": {
+  "kind": "str",
+  "files": [
+   "src/lessons/kit/atlas.js"
+  ],
+  "risky": []
+ },
+ "构造地貌的另一种：断层": {
+  "kind": "str",
+  "files": [
+   "src/lessons/kit/atlas.js"
+  ],
+  "risky": []
+ },
+ "构造地貌的另一种：褶皱": {
+  "kind": "str",
+  "files": [
+   "src/lessons/kit/atlas.js"
+  ],
+  "risky": []
+ },
+ "受热不均以后：热力环流": {
+  "kind": "str",
+  "files": [
+   "src/lessons/kit/atlas.js"
+  ],
+  "risky": []
+ },
+ "回到大气的受热过程": {
+  "kind": "str",
+  "files": [
+   "src/lessons/kit/atlas.js"
+  ],
+  "risky": []
+ },
+ "一二三四五六七八九十": {
+  "kind": "str",
+  "files": [
+   "src/lessons/kit/atlas.js"
+  ],
+  "risky": []
+ },
  "甲烷": {
   "kind": "str",
   "files": [
@@ -44915,13 +45260,6 @@
   ],
   "risky": []
  },
- "喜马拉雅山脉": {
-  "kind": "str",
-  "files": [
-   "src/lessons/kit/zonation.js"
-  ],
-  "risky": []
- },
  "约 28°N": {
   "kind": "str",
   "files": [
@@ -44935,16 +45273,6 @@
    "src/lessons/kit/zonation.js"
   ],
   "risky": []
- },
- "长白山": {
-  "kind": "str",
-  "files": [
-   "src/lessons/kit/zonation.js",
-   "src/lessons/zonation.js"
-  ],
-  "risky": [
-   "call:startsWith"
-  ]
  },
  "约 42°N": {
   "kind": "str",
@@ -63908,15 +64236,6 @@
   ],
   "risky": []
  },
- "喜马拉雅山": {
-  "kind": "str",
-  "files": [
-   "src/lessons/plates.js"
-  ],
-  "risky": [
-   "compare"
-  ]
- },
  "印度板块与亚欧板块大陆碰撞；印度板块在课本六大板块的划分里属于印度洋板块": {
   "kind": "str",
   "files": [
@@ -74985,13 +75304,6 @@
   ],
   "risky": []
  },
- "台湾海峡": {
-  "kind": "str",
-  "files": [
-   "src/lessons/thermal.js"
-  ],
-  "risky": []
- },
  "台湾": {
   "kind": "str",
   "files": [
@@ -80855,6 +81167,344 @@
   ],
   "risky": []
  },
+ "地点": {
+  "kind": "str",
+  "files": [
+   "src/live/World.js"
+  ],
+  "risky": []
+ },
+ "整个地球": {
+  "kind": "str",
+  "files": [
+   "src/live/World.js"
+  ],
+  "risky": []
+ },
+ "原理": {
+  "kind": "str",
+  "files": [
+   "src/live/World.js"
+  ],
+  "risky": []
+ },
+ "<span>拖着地球转一转</span><small>点一面旗，进到那张活页</small>": {
+  "kind": "str",
+  "files": [
+   "src/live/World.js"
+  ],
+  "risky": []
+ },
+ "${this.content.full} · 地球目录": {
+  "kind": "tpl",
+  "files": [
+   "src/live/World.js"
+  ],
+  "risky": []
+ },
+ "这本书的活页，都从这颗地球出发": {
+  "kind": "str",
+  "files": [
+   "src/live/World.js"
+  ],
+  "risky": []
+ },
+ "课本里讲的这些事，发生在地球的哪里？": {
+  "kind": "str",
+  "files": [
+   "src/live/World.js"
+  ],
+  "risky": []
+ },
+ "收起地球 ↓": {
+  "kind": "str",
+  "files": [
+   "src/live/World.js"
+  ],
+  "risky": []
+ },
+ "第 ${it.ch} 章": {
+  "kind": "tpl",
+  "files": [
+   "src/live/World.js"
+  ],
+  "risky": []
+ },
+ "${it.fig} · 第 ${it.page} 页${sub ? ` · ${sub}` : ''}": {
+  "kind": "tpl",
+  "files": [
+   "src/live/World.js"
+  ],
+  "risky": []
+ },
+ "插旗的": {
+  "kind": "str",
+  "files": [
+   "src/live/World.js"
+  ],
+  "risky": []
+ },
+ "整个地球的": {
+  "kind": "str",
+  "files": [
+   "src/live/World.js"
+  ],
+  "risky": []
+ },
+ "${t} ${n(k)} 张": {
+  "kind": "tpl",
+  "files": [
+   "src/live/World.js"
+  ],
+  "risky": []
+ },
+ "插旗的是课本举的例子，点一面旗进去${this.chips?.el.children.length ? '；地球左边的“看法”是整个地球的事' : ''}。也可以直接翻书，点课本上发光的图。": {
+  "kind": "tpl",
+  "files": [
+   "src/live/World.js"
+  ],
+  "risky": []
+ },
+ "；地球左边的“看法”是整个地球的事": {
+  "kind": "str",
+  "files": [
+   "src/live/World.js"
+  ],
+  "risky": []
+ },
+ "${it.fig} · 第 ${it.page} 页 · ${x.pn.name}": {
+  "kind": "tpl",
+  "files": [
+   "src/live/World.js"
+  ],
+  "risky": []
+ },
+ "<b>${shortName(pn)}</b><small>回到地球</small>": {
+  "kind": "tpl",
+  "files": [
+   "src/live/World.js"
+  ],
+  "risky": []
+ },
+ "<small>回到地球</small>": {
+  "kind": "str",
+  "files": [
+   "src/live/World.js"
+  ],
+  "risky": []
+ },
+ "<i style=\"background:${it.color}\"></i>从地球上的<b>${shortName(pn)}</b>进来。${a.enter || ''}": {
+  "kind": "tpl",
+  "files": [
+   "src/live/World.js"
+  ],
+  "risky": []
+ },
+ "<i style=\"background:${it.color}\"></i>整个地球：就是刚才那颗地球。": {
+  "kind": "tpl",
+  "files": [
+   "src/live/World.js"
+  ],
+  "risky": []
+ },
+ "<i style=\"background:${it.color}\"></i>原理：不在某一个地方，从课本的图里升起来。": {
+  "kind": "tpl",
+  "files": [
+   "src/live/World.js"
+  ],
+  "risky": []
+ },
+ "接着看：${n.text}": {
+  "kind": "tpl",
+  "files": [
+   "src/live/World.js"
+  ],
+  "risky": []
+ },
+ "回到地球 ↩": {
+  "kind": "str",
+  "files": [
+   "src/live/World.js"
+  ],
+  "risky": []
+ },
+ "${T.it.fig} · 课本第 ${page - this.manifest.pageOffset} 页": {
+  "kind": "tpl",
+  "files": [
+   "src/live/World.js"
+  ],
+  "risky": []
+ },
+ "<button class=\"cap-back\" title=\"放回书里\">‹ 放回书里</button><span class=\"cap-fig\"></span><span class=\"cap-msg\"></span>": {
+  "kind": "tpl",
+  "files": [
+   "src/live/WorldNotebook.js"
+  ],
+  "risky": []
+ },
+ "实验记录": {
+  "kind": "str",
+  "files": [
+   "src/live/WorldNotebook.js"
+  ],
+  "risky": []
+ },
+ "我的猜想": {
+  "kind": "str",
+  "files": [
+   "src/live/WorldNotebook.js"
+  ],
+  "risky": []
+ },
+ "← 先打个勾，再动手": {
+  "kind": "str",
+  "files": [
+   "src/live/WorldNotebook.js"
+  ],
+  "risky": []
+ },
+ "动手做": {
+  "kind": "str",
+  "files": [
+   "src/live/WorldNotebook.js"
+  ],
+  "risky": []
+ },
+ "数据": {
+  "kind": "str",
+  "files": [
+   "src/live/WorldNotebook.js",
+   "src/ui/Panel.js"
+  ],
+  "risky": []
+ },
+ "课本上的结论": {
+  "kind": "str",
+  "files": [
+   "src/live/WorldNotebook.js",
+   "src/ui/Panel.js"
+  ],
+  "risky": []
+ },
+ "做完上面的事，就能掀开": {
+  "kind": "str",
+  "files": [
+   "src/live/WorldNotebook.js"
+  ],
+  "risky": []
+ },
+ "掀开看课本上的结论 ↗": {
+  "kind": "str",
+  "files": [
+   "src/live/WorldNotebook.js"
+  ],
+  "risky": []
+ },
+ "实证": {
+  "kind": "str",
+  "files": [
+   "src/live/WorldNotebook.js"
+  ],
+  "risky": []
+ },
+ "先猜一猜": {
+  "kind": "str",
+  "files": [
+   "src/live/WorldNotebook.js"
+  ],
+  "risky": []
+ },
+ "打个勾，然后动手试": {
+  "kind": "str",
+  "files": [
+   "src/live/WorldNotebook.js"
+  ],
+  "risky": []
+ },
+ "还有 ${left} 件事要做": {
+  "kind": "tpl",
+  "files": [
+   "src/live/WorldNotebook.js"
+  ],
+  "risky": []
+ },
+ "还说不准，做了再看": {
+  "kind": "str",
+  "files": [
+   "src/live/WorldNotebook.js"
+  ],
+  "risky": []
+ },
+ "做完了，和课本上的结论对照一下。": {
+  "kind": "str",
+  "files": [
+   "src/live/WorldNotebook.js"
+  ],
+  "risky": []
+ },
+ "做完了！去掀开纸片，看看课本上是怎么说的。": {
+  "kind": "str",
+  "files": [
+   "src/live/WorldNotebook.js"
+  ],
+  "risky": []
+ },
+ "没关系，做完再看。直接拖动实验里的东西试试。": {
+  "kind": "str",
+  "files": [
+   "src/live/WorldNotebook.js"
+  ],
+  "risky": []
+ },
+ "猜好了。现在动手试一试——直接拖动实验里的东西。": {
+  "kind": "str",
+  "files": [
+   "src/live/WorldNotebook.js"
+  ],
+  "risky": []
+ },
+ "还没做完。再点一下纸片，就先掀开看看（这样不盖章）。": {
+  "kind": "str",
+  "files": [
+   "src/live/WorldNotebook.js"
+  ],
+  "risky": []
+ },
+ "先看了结论。还可以接着做实验，对照着看。": {
+  "kind": "str",
+  "files": [
+   "src/live/WorldNotebook.js"
+  ],
+  "risky": []
+ },
+ "你没有先猜。下次先猜一猜，印象会更深。": {
+  "kind": "str",
+  "files": [
+   "src/live/WorldNotebook.js"
+  ],
+  "risky": []
+ },
+ "你一开始说不准——现在你知道了。": {
+  "kind": "str",
+  "files": [
+   "src/live/WorldNotebook.js"
+  ],
+  "risky": []
+ },
+ "✓ 你猜对了：「${p.options[this.pick]}」": {
+  "kind": "tpl",
+  "files": [
+   "src/live/WorldNotebook.js"
+  ],
+  "risky": []
+ },
+ "你猜的是「${p.options[this.pick]}」，课本上的结论和你想的不一样，对照实验再想一想。": {
+  "kind": "tpl",
+  "files": [
+   "src/live/WorldNotebook.js"
+  ],
+  "risky": []
+ },
  "#include <dithering_fragment>\n        float lum = clamp(dot(gl_FragColor.rgb, vec3(0.299, 0.587, 0.114)), 0.0, 1.0);\n        vec3 an = abs(normalize(vWN));\n        vec2 p = (an.x > an.y && an.x > an.z ? vWP.zy : an.y > an.z ? vWP.xz : vWP.xy) / uSpace;\n        float shade = smoothstep(0.35, 0.95, lum);                       // 0 暗面 … 1 受光面\n        vec3 paperC = mix(vec3(0.992, 0.985, 0.965), uTint, 0.3);        // 纸色 + 三成本色\n        vec3 base = mix(paperC * vec3(0.86, 0.87, 0.9), paperC, shade);  // 暗面只是略灰一点，像纸上的淡彩\n        float h1 = hline((p.x + p.y) * 0.7071, 0.07) * (1.0 - smoothstep(0.35, 0.6, shade));\n        float h2 = hline((p.x - p.y) * 0.7071, 0.06) * (1.0 - smoothstep(0.1, 0.25, shade));\n        gl_FragColor.rgb = mix(base, vec3(0.17, 0.19, 0.25), max(h1, h2) * 0.5);": {
   "kind": "tpl",
   "files": [
@@ -80955,13 +81605,6 @@
   ],
   "risky": []
  },
- "数据": {
-  "kind": "str",
-  "files": [
-   "src/ui/Panel.js"
-  ],
-  "risky": []
- },
  "🔒 先动手看看": {
   "kind": "str",
   "files": [
@@ -80977,13 +81620,6 @@
   "risky": []
  },
  "对照课本原文": {
-  "kind": "str",
-  "files": [
-   "src/ui/Panel.js"
-  ],
-  "risky": []
- },
- "课本上的结论": {
   "kind": "str",
   "files": [
    "src/ui/Panel.js"
@@ -81106,6 +81742,238 @@
   "kind": "tpl",
   "files": [
    "src/ui/Panel.js"
+  ],
+  "risky": []
+ },
+ "全屏使用，画面更大": {
+  "kind": "str",
+  "files": [
+   "src/ui/landscapeHint.js"
+  ],
+  "risky": []
+ },
+ "全屏": {
+  "kind": "str",
+  "files": [
+   "src/ui/landscapeHint.js",
+   "src/ui/tips.js"
+  ],
+  "risky": []
+ },
+ "请横屏使用": {
+  "kind": "str",
+  "files": [
+   "src/ui/landscapeHint.js"
+  ],
+  "risky": []
+ },
+ "横屏后，操作和电脑端一致": {
+  "kind": "str",
+  "files": [
+   "src/ui/landscapeHint.js"
+  ],
+  "risky": []
+ },
+ "如未旋转，请开启手机的自动旋转": {
+  "kind": "str",
+  "files": [
+   "src/ui/landscapeHint.js"
+  ],
+  "risky": []
+ },
+ "横屏提示": {
+  "kind": "str",
+  "files": [
+   "src/ui/landscapeHint.js"
+  ],
+  "risky": []
+ },
+ "请手动把手机横过来": {
+  "kind": "str",
+  "files": [
+   "src/ui/landscapeHint.js"
+  ],
+  "risky": []
+ },
+ "切换横屏": {
+  "kind": "str",
+  "files": [
+   "src/ui/landscapeHint.js"
+  ],
+  "risky": []
+ },
+ "继续竖屏": {
+  "kind": "str",
+  "files": [
+   "src/ui/landscapeHint.js"
+  ],
+  "risky": []
+ },
+ "单指拖空白处转视角，按住器材就能拿。双指平移，捏合缩放。": {
+  "kind": "str",
+  "files": [
+   "src/ui/tips.js"
+  ],
+  "risky": []
+ },
+ "拖空白处<b>转一转</b> · 滚轮<b>放大缩小</b> · 双击空白处<b>复位</b>": {
+  "kind": "str",
+  "files": [
+   "src/ui/tips.js"
+  ],
+  "risky": []
+ },
+ "哪里不对、不好用，<b>点这里告诉我</b>，可以带截图": {
+  "kind": "str",
+  "files": [
+   "src/ui/tips.js"
+  ],
+  "risky": []
+ },
+ "怎么用": {
+  "kind": "str",
+  "files": [
+   "src/ui/tips.js"
+  ],
+  "risky": []
+ },
+ "退出全屏": {
+  "kind": "str",
+  "files": [
+   "src/ui/tips.js"
+  ],
+  "risky": []
+ },
+ "电脑上使用更佳": {
+  "kind": "str",
+  "files": [
+   "src/ui/tips.js"
+  ],
+  "risky": []
+ },
+ "关上": {
+  "kind": "str",
+  "files": [
+   "src/ui/tips.js"
+  ],
+  "risky": []
+ },
+ "看": {
+  "kind": "str",
+  "files": [
+   "src/ui/tips.js"
+  ],
+  "risky": []
+ },
+ "点 ⟲ 复位。": {
+  "kind": "str",
+  "files": [
+   "src/ui/tips.js"
+  ],
+  "risky": []
+ },
+ "一根手指拖空白处转一转；两根手指捏合放大、拖动平移；点 ⟲ 复位": {
+  "kind": "str",
+  "files": [
+   "src/ui/tips.js"
+  ],
+  "risky": []
+ },
+ "拖空白处转一转；右键拖（或按住 Shift 拖）平移；滚轮放大缩小；双击空白处复位": {
+  "kind": "str",
+  "files": [
+   "src/ui/tips.js"
+  ],
+  "risky": []
+ },
+ "翻书": {
+  "kind": "str",
+  "files": [
+   "src/ui/tips.js"
+  ],
+  "risky": []
+ },
+ "点书页，或拖着书页翻；“目录”里按章节找": {
+  "kind": "str",
+  "files": [
+   "src/ui/tips.js"
+  ],
+  "risky": []
+ },
+ "点书页或拖书页；键盘 ← → 或翻页笔也能翻；T 打开目录": {
+  "kind": "str",
+  "files": [
+   "src/ui/tips.js"
+  ],
+  "risky": []
+ },
+ "活页": {
+  "kind": "str",
+  "files": [
+   "src/ui/tips.js"
+  ],
+  "risky": []
+ },
+ "点书上发光的图翻开；点面板上的“放回书里”合上（地理是“回到地球”）": {
+  "kind": "str",
+  "files": [
+   "src/ui/tips.js"
+  ],
+  "risky": []
+ },
+ "点书上发光的图翻开；Esc（或面板上的“放回书里”）合上；老师演示时，空格暂停": {
+  "kind": "str",
+  "files": [
+   "src/ui/tips.js"
+  ],
+  "risky": []
+ },
+ "放映": {
+  "kind": "str",
+  "files": [
+   "src/ui/tips.js"
+  ],
+  "risky": []
+ },
+ "投影上课时可以全屏（也可以按 F11）": {
+  "kind": "str",
+  "files": [
+   "src/ui/tips.js"
+  ],
+  "risky": []
+ },
+ "投影上课时可以全屏：按 F11": {
+  "kind": "str",
+  "files": [
+   "src/ui/tips.js"
+  ],
+  "risky": []
+ },
+ "原书页": {
+  "kind": "str",
+  "files": [
+   "src/ui/tips.js"
+  ],
+  "risky": []
+ },
+ "右上角“导入课本”，选这一版教材的 PDF；文件只在这台电脑上用": {
+  "kind": "str",
+  "files": [
+   "src/ui/tips.js"
+  ],
+  "risky": []
+ },
+ "有问题": {
+  "kind": "str",
+  "files": [
+   "src/ui/tips.js"
+  ],
+  "risky": []
+ },
+ "活页右下角“反馈”，可以带截图；首页左下角“反馈与建议”": {
+  "kind": "str",
+  "files": [
+   "src/ui/tips.js"
   ],
   "risky": []
  }

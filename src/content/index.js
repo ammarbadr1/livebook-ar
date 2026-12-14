@@ -20,7 +20,7 @@ const BASE = (import.meta.env.BASE_URL || '/').replace(/\/$/, '');          // a
 export const fileUrl = (p) => OFF?.files[p] ?? (BASE && p.startsWith('/') && !p.startsWith(BASE + '/') ? BASE + p : p);
 
 // 显示用的书名，前面带版本：“人教版 物理 八年级下册”（以后有别的版本也分得清）
-const fullTitle = (b) => `${b.publisher || '人教版'} ${b.title}`;
+const fullTitle = (b) => __LB_AR__ ? b.title : `${b.publisher || '人教版'} ${b.title}`;          // 阿拉伯语版：书名已译好，不带出版社
 
 export function getBook(id) {
   const b = books[id] || books['wuli-8x'] || books[Object.keys(books)[0]];
