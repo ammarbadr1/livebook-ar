@@ -16,7 +16,8 @@ export const BOOK_IDS = OFF?.bookIds ?? Object.keys(books).filter((id) =>
 export const OFFLINE = !!OFF;
 export const OFFLINE_DATA = OFF;
 /** 网站上的文件地址（封面、作者小签的图）；离线版换成打包好的那份 */
-export const fileUrl = (p) => OFF?.files[p] ?? p;
+const BASE = (import.meta.env.BASE_URL || '/').replace(/\/$/, '');          // ar: site may live under a sub-path (GitHub Pages)
+export const fileUrl = (p) => OFF?.files[p] ?? (BASE && p.startsWith('/') && !p.startsWith(BASE + '/') ? BASE + p : p);
 
 // 显示用的书名，前面带版本：“人教版 物理 八年级下册”（以后有别的版本也分得清）
 const fullTitle = (b) => `${b.publisher || '人教版'} ${b.title}`;
@@ -85,11 +86,11 @@ const bookPaths = new Map([
   ['yingyu-9s', '/english/pep/grade-9-vol-1'],
 ]);
 
-export const bookHref = (id) => OFFLINE ? `?book=${id}` : bookPaths.get(id) ?? `/?book=${id}`;          // 还没定路径的书：照旧用 ?book=
-export const shelfHref = () => OFFLINE ? location.pathname : '/';
+export const bookHref = (id) => OFFLINE ? `?book=${id}` : BASE + (bookPaths.get(id) ?? `/?book=${id}`);          // 还没定路径的书：照旧用 ?book=
+export const shelfHref = () => OFFLINE ? location.pathname : BASE + '/';
 
 export function currentBookId() {
-  const path = location.pathname.replace(/\/$/, '');
+  const path = location.pathname.replace(/\/$/, '').slice(BASE && location.pathname.startsWith(BASE) ? BASE.length : 0);
   const legacy = new URLSearchParams(location.search);
   for (const [id, bookPath] of bookPaths) {
     if (!OFFLINE && path === bookPath) return BOOK_IDS.includes(id) ? id : null;          // 线上没放的书：回书桌

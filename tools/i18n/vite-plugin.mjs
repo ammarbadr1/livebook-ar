@@ -27,8 +27,8 @@ export function i18nPlugin(locale) {
       if (!scope.has(file)) return null;
       return { code: applyDict(code, dict).code, map: null };
     },
-    transformIndexHtml(html) {
+    transformIndexHtml: { order: 'pre', handler(html) {
       return html.replace('</head>', `  <link rel="stylesheet" href="/src/i18n-${locale}.css" />\n  <script>document.documentElement.dataset.locale = '${locale}';</script>\n</head>`);
-    },
+    } },
   };
 }

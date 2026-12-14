@@ -12,6 +12,7 @@ const target = ['chrome87', 'edge88', 'firefox78', 'safari15', 'ios15'];
 const builtAt = new Date().toISOString();
 
 export default defineConfig(({ mode, command }) => ({
+  base: process.env.LB_BASE || '/',
   define: { __APP_BUILD__: JSON.stringify(builtAt) },
   server: { port: 5188, host: '127.0.0.1' },
   plugins: [i18nPlugin(process.env.LB_LOCALE), mode !== 'offline' && websitePublic(builtAt), offlineData(mode === 'offline', command === 'build' && mode === 'offline' ? process.env.LB_OFFLINE_BOOKS : undefined)],

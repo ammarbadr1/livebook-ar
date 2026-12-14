@@ -12,7 +12,8 @@
     "build": "vite build --configLoader native && node tools/build_feedback.mjs",
     "preview": "vite preview",
     "dev:ar": "LB_LOCALE=ar vite",
-    "build:ar": "LB_LOCALE=ar vite build"
+    "build:ar": "LB_LOCALE=ar vite build",
+    "build:pages": "LB_LOCALE=ar LB_BASE=/livebook-ar/ vite build && cp dist/index.html dist/404.html && touch dist/.nojekyll"
   },
   "dependencies": {
     "n8ao": "^2.0.1",
