@@ -39182,7 +39182,51 @@
   ],
   "risky": []
  },
- "先向${dir.length === 2 ? dir[1] + dir[0] : dir}漂移": {
+ "东北": {
+  "kind": "str",
+  "files": [
+   "src/lessons/kit/current.js",
+   "src/lessons/kit/monsoon.js",
+   "src/lessons/kit/pressure.js",
+   "src/lessons/kit/sun.js",
+   "src/lessons/mapread.js"
+  ],
+  "risky": []
+ },
+ "西北": {
+  "kind": "str",
+  "files": [
+   "src/lessons/kit/current.js",
+   "src/lessons/kit/monsoon.js",
+   "src/lessons/kit/pressure.js",
+   "src/lessons/kit/sun.js",
+   "src/lessons/mapread.js"
+  ],
+  "risky": []
+ },
+ "东南": {
+  "kind": "str",
+  "files": [
+   "src/lessons/kit/current.js",
+   "src/lessons/kit/monsoon.js",
+   "src/lessons/kit/pressure.js",
+   "src/lessons/kit/sun.js",
+   "src/lessons/mapread.js"
+  ],
+  "risky": []
+ },
+ "西南": {
+  "kind": "str",
+  "files": [
+   "src/lessons/kit/current.js",
+   "src/lessons/kit/monsoon.js",
+   "src/lessons/kit/pressure.js",
+   "src/lessons/kit/sun.js",
+   "src/lessons/mapread.js"
+  ],
+  "risky": []
+ },
+ "先向${dir}漂移": {
   "kind": "tpl",
   "files": [
    "src/lessons/kit/current.js"
@@ -41724,46 +41768,6 @@
   "kind": "str",
   "files": [
    "src/lessons/kit/monsoon.js"
-  ],
-  "risky": []
- },
- "东北": {
-  "kind": "str",
-  "files": [
-   "src/lessons/kit/monsoon.js",
-   "src/lessons/kit/pressure.js",
-   "src/lessons/kit/sun.js",
-   "src/lessons/mapread.js"
-  ],
-  "risky": []
- },
- "东南": {
-  "kind": "str",
-  "files": [
-   "src/lessons/kit/monsoon.js",
-   "src/lessons/kit/pressure.js",
-   "src/lessons/kit/sun.js",
-   "src/lessons/mapread.js"
-  ],
-  "risky": []
- },
- "西南": {
-  "kind": "str",
-  "files": [
-   "src/lessons/kit/monsoon.js",
-   "src/lessons/kit/pressure.js",
-   "src/lessons/kit/sun.js",
-   "src/lessons/mapread.js"
-  ],
-  "risky": []
- },
- "西北": {
-  "kind": "str",
-  "files": [
-   "src/lessons/kit/monsoon.js",
-   "src/lessons/kit/pressure.js",
-   "src/lessons/kit/sun.js",
-   "src/lessons/mapread.js"
   ],
   "risky": []
  },
