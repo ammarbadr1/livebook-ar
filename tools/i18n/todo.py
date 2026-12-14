@@ -21,6 +21,36 @@ def done():
     for f in os.listdir(AR):
         if f.endswith('.json'): d.update(json.load(open(f'{AR}/{f}')))
     return d
+def holes(t):
+    # 模板里的 ${…}（可以嵌套）：返回 (占位符列表, 去掉占位符后的文字)
+    out, rest, i = [], '', 0
+    while i < len(t):
+        if t.startswith('${', i):
+            d, j = 0, i
+            while j < len(t):
+                if t[j] == '{': d += 1
+                elif t[j] == '}':
+                    d -= 1
+                    if d == 0: break
+                j += 1
+            out.append(t[i:j + 1]); i = j + 1
+        else: rest += t[i]; i += 1
+    return sorted(out), rest
+def holes(t):
+    # 模板里的 ${…}（可以嵌套）：返回 (占位符列表, 去掉占位符后的文字)
+    out, rest, i = [], '', 0
+    while i < len(t):
+        if t.startswith('${', i):
+            d, j = 0, i
+            while j < len(t):
+                if t[j] == '{': d += 1
+                elif t[j] == '}':
+                    d -= 1
+                    if d == 0: break
+                j += 1
+            out.append(t[i:j + 1]); i = j + 1
+        else: rest += t[i]; i += 1
+    return sorted(out), rest
 esc = lambda s: s.replace('\\', '\\\\').replace('\n', '\\n').replace('\t', '\\t')
 unesc = lambda s: re.sub(r'\\(.)', lambda m: {'n': '\n', 't': '\t', '\\': '\\'}.get(m.group(1), '\\' + m.group(1)), s)
 cmd = sys.argv[1]
@@ -45,10 +75,10 @@ elif cmd == 'put':
         if not line.strip(): continue
         i, t = line.split('\t', 1); k = groups[g][int(i)]; t = unesc(t)
         if U[k]['kind'] == 'tpl':
-            a = sorted(re.findall(r'\$\{[^}]*\}', k)); b = sorted(re.findall(r'\$\{[^}]*\}', t))
+            (a, _), (b, rest) = holes(k), holes(t)
             if a != b: print('PLACEHOLDER MISMATCH', i, a, b); bad += 1; continue
-            if '`' in t.replace('\\`', ''): print('BACKTICK', i); bad += 1; continue
-        ta = sorted(re.findall(r'</?[a-zA-Z][a-zA-Z0-9]*', k)); tb = sorted(re.findall(r'</?[a-zA-Z][a-zA-Z0-9]*', t))
+            if '`' in rest.replace('\\`', ''): print('BACKTICK', i); bad += 1; continue
+        ta = sorted(re.findall(r'</?[a-zA-Z][a-zA-Z0-9]*', holes(k)[1])); tb = sorted(re.findall(r'</?[a-zA-Z][a-zA-Z0-9]*', holes(t)[1]))
         if ta != tb: print('TAG MISMATCH', i, ta, tb); bad += 1; continue
         cur[k] = t
     json.dump(cur, open(path, 'w'), ensure_ascii=False, indent=0)
