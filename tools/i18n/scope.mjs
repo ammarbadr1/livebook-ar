@@ -7,7 +7,7 @@ export function scopeLessons() {
   return Object.values(books).filter((b) => /^(化学|数学|地理) /.test(b.title)).flatMap((b) => Object.keys(b.lessons)).filter((l) => !SKIP_LESSONS.includes(l));
 }
 // 地理：Ammar 要求跳过专讲中国地理环境的活页（三级阶梯、束水攻沙、二十四节气、黄河调沙）
-const SKIP_LESSONS = ['jieti', 'shushui', 'jieqi', 'basin'];
+const SKIP_LESSONS = ['jieti', 'shushui', 'jieqi', 'basin', 'shuitu'];          // shuitu：黄土高原（中国区域地理）
 const EXTRA = ['src/ui/Panel.js', 'src/live/LiveLayer.js', 'src/live/ink.js', 'src/live/paper.js'];
 const inScope = (rel) => /\.m?js$/.test(rel) && rel.startsWith('src/lessons/') || EXTRA.includes(rel);
 export function scopeFiles() {
