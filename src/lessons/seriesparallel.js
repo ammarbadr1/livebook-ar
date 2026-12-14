@@ -7,20 +7,20 @@ import { Bench, voltageOf } from './kit/bench.js';
 
 export default {
   id: 'seriesparallel',
-  fig: '图15.3-1',
-  title: '串联电路和并联电路',
-  stampText: '探究',
+  fig: '',
+  title: 'الوصل على التسلسل والوصل على التفرع',
+  stampText: 'استقصاء',
   predict: {
-    q: '两个小灯泡<b>串联</b>，都在发光。<br>拧下其中一个小灯泡，另一个会怎样？',
-    hint: '课本第 50–51 页',
-    options: ['还亮着', '也熄灭了', '变得更亮'],
+    q: 'مصباحان صغيران <b>على التسلسل</b>، وكلاهما مضيء.<br>إذا فككنا أحدهما، ماذا يحدث للآخر؟',
+    hint: 'الكهرباء · ربط المصابيح على التسلسل وعلى التفرع',
+    options: ['يبقى مضيئاً', 'ينطفئ أيضاً', 'يضيء أكثر'],
     answer: 1,
   },
   conclusion: {
     page: 57, rect: [62, 555, 362, 640],     // 课本第 51 页：实验结果表明……
-    quote: '在串联电路中，开关可以控制所有用电器，开关位置的改变并不影响它对用电器的控制作用；在并联电路中，干路开关可以控制所有用电器，支路开关只能控制其所在支路的用电器。',
-    why: '串联电路只有一条电流的路径：拧下一个灯，电路就断了，另一个灯也熄灭。并联电路里两个灯各在一条支路上：拧下一个，另一条支路照样有电流，另一个灯继续亮。家里的电灯、电视机、电脑大多是并联的。',
-    src: '课本第 50–52 页 · 第十五章 第3节 串联电路和并联电路',
+    quote: 'في الدارة على التسلسل تتحكم القاطعة في جميع الأجهزة، وتغيير موضعها لا يؤثر في تحكمها بالأجهزة؛ وفي الدارة على التفرع تتحكم القاطعة في الفرع الرئيسي بجميع الأجهزة، أما قاطعة الفرع فتتحكم فقط بأجهزة الفرع الذي توجد فيه.',
+    why: 'في الدارة على التسلسل يوجد مسار واحد فقط للتيار: إذا فككنا مصباحاً انقطعت الدارة، وانطفأ المصباح الآخر. أما في الدارة على التفرع فكل مصباح في فرع مستقل: إذا فككنا أحدهما بقي التيار يمر في الفرع الآخر، وبقي المصباح الآخر مضيئاً. ومعظم المصابيح والتلفاز والحاسوب في البيت موصولة على التفرع.',
+    src: 'نموذج مُعرَّب عن مشروع Livebook',
   },
 
   create({ tag }) {
@@ -35,7 +35,7 @@ export default {
     const S2 = C.add(switchPart('S2'), [-0.075, 0.09]);
     const L2 = C.add(lampPart('L2'), [0.07, 0.09]);
     group.add(C.group);
-    for (const [txt, x, z] of [['电源', 0.07, -0.118], ['开关 S', -0.075, -0.116], ['开关 S₁', -0.075, 0.03], ['L₁', 0.07, 0.036], ['开关 S₂', -0.075, 0.118], ['L₂', 0.07, 0.124]]) tag(txt, 'pill').loc(group, x, 0.005, z);
+    for (const [txt, x, z] of [['المولّد', 0.07, -0.118], ['القاطعة S', -0.075, -0.116], ['القاطعة \u2066S₁\u2069', -0.075, 0.03], ['L₁', 0.07, 0.036], ['القاطعة \u2066S₂\u2069', -0.075, 0.118], ['L₂', 0.07, 0.124]]) tag(txt, 'pill').loc(group, x, 0.005, z);
     void bat;
 
     let W = null;
@@ -54,31 +54,31 @@ export default {
     const judge = (circuit, ev = {}) => {
       if (!W) return;
       if (ev.msg) return W.status(ev.msg);
-      W.out.set('l', [lit(L1) ? 'L₁ 亮' : L1.screwed ? 'L₁ 不亮' : 'L₁ 拧下了', lit(L2) ? 'L₂ 亮' : L2.screwed ? 'L₂ 不亮' : 'L₂ 拧下了'].join('，'));
-      W.out.set('s', [S, S1, S2].map((x) => `${x.name.replace('1', '₁').replace('2', '₂')}${x.closed ? '合' : '断'}`).join(' '));
+      W.out.set('l', [lit(L1) ? '\u2066L₁\u2069 مضيء' : L1.screwed ? '\u2066L₁\u2069 غير مضيء' : '\u2066L₁\u2069 مفكوك', lit(L2) ? '\u2066L₂\u2069 مضيء' : L2.screwed ? '\u2066L₂\u2069 غير مضيء' : '\u2066L₂\u2069 مفكوك'].join('، '));
+      W.out.set('s', [S, S1, S2].map((x) => `${x.name.replace('1', '₁').replace('2', '₂')}${x.closed ? 'مغلقة' : 'مفتوحة'}`).join(' '));
       // 连接方式要两个灯都亮着才确认；改了接线（连、拆导线），之前确认的就作废，等重新亮起来再说——
       // 以前只在确认时写、从不清掉：拆光导线、连成没接电源的一圈，还一直显示“并联”（反馈 2026-11-15 的截图）
       const k = kind();
       if (k) mode = k;
       else if (ev.added || ev.removed) mode = null;
-      W.out.set('k', mode === 'series' ? '串联' : mode === 'parallel' ? '并联' : '—');
-      if (bat.short) return W.status('<b>电源被短路了！</b>快把那根导线拆掉。');
-      if (k === 'series') { W.goal.done('series'); return W.status('两个灯<b>串联</b>：电流只有一条路，依次通过 L₁ 和 L₂。试试拧下一个灯（点一下灯泡），再试试断开不同位置的开关。'); }
-      if (k === 'parallel') { W.goal.done('parallel'); return W.status('两个灯<b>并联</b>：两个灯的两端分别连在一起，电流分成两条支路。试试拧下一个灯，再试试只断开支路上的开关。'); }
+      W.out.set('k', mode === 'series' ? 'على التسلسل' : mode === 'parallel' ? 'على التفرع' : '—');
+      if (bat.short) return W.status('<b>حدث قِصَر في المولّد!</b> انزع ذلك السلك فوراً.');
+      if (k === 'series') { W.goal.done('series'); return W.status('المصباحان <b>على التسلسل</b>: للتيار مسار واحد فقط، يمر في \u2066L₁\u2069 ثم في \u2066L₂\u2069. جرّب فك أحد المصباحين (انقر على المصباح)، ثم جرّب فتح القاطعة في مواضع مختلفة.'); }
+      if (k === 'parallel') { W.goal.done('parallel'); return W.status('المصباحان <b>على التفرع</b>: طرفا المصباحين موصولان معاً، فيتفرع التيار إلى فرعين. جرّب فك أحد المصباحين، ثم جرّب فتح قاطعة أحد الفرعين فقط.'); }
       // 拧下 / 断开开关之后看到的现象
       if (ev.unscrewed && mode) {
         const other = ev.unscrewed === 'L1' ? L2 : L1, gone = ev.unscrewed === 'L1' ? L1 : L2;
         if (!gone.screwed) {
-          if (mode === 'series' && !lit(other)) { W.goal.done('s-unscrew'); return W.status('串联时拧下一个灯，电路断了——另一个灯<b>也熄灭了</b>。'); }
-          if (mode === 'parallel' && lit(other)) { W.goal.done('p-unscrew'); return W.status('并联时拧下一个灯，另一条支路还是通的——另一个灯<b>照样亮</b>。'); }
+          if (mode === 'series' && !lit(other)) { W.goal.done('s-unscrew'); return W.status('عند الوصل على التسلسل، إذا فككنا مصباحاً انقطعت الدارة؛ و<b>انطفأ</b> المصباح الآخر <b>أيضاً</b>.'); }
+          if (mode === 'parallel' && lit(other)) { W.goal.done('p-unscrew'); return W.status('عند الوصل على التفرع، إذا فككنا مصباحاً بقي الفرع الآخر مغلقاً؛ و<b>بقي</b> المصباح الآخر <b>مضيئاً</b>.'); }
         }
       }
       if (ev.toggled && mode === 'parallel' && !circuit.get(ev.toggled).closed) {
-        if ((ev.toggled === 'S1' && !lit(L1) && lit(L2)) || (ev.toggled === 'S2' && !lit(L2) && lit(L1))) { W.goal.done('branch'); return W.status('断开<b>支路开关</b>：只有它所在支路的灯熄灭了，另一个灯照样亮——支路开关只能控制它所在的支路。'); }
-        if (ev.toggled === 'S' && !lit(L1) && !lit(L2)) { W.goal.done('main'); return W.status('断开<b>干路开关</b> S：两个灯都熄灭了——干路开关控制所有用电器。'); }
+        if ((ev.toggled === 'S1' && !lit(L1) && lit(L2)) || (ev.toggled === 'S2' && !lit(L2) && lit(L1))) { W.goal.done('branch'); return W.status('فُتحت <b>قاطعة الفرع</b>: انطفأ مصباح فرعها فقط، وبقي المصباح الآخر مضيئاً؛ فقاطعة الفرع تتحكم فقط بالفرع الذي توجد فيه.'); }
+        if (ev.toggled === 'S' && !lit(L1) && !lit(L2)) { W.goal.done('main'); return W.status('فُتحت <b>قاطعة الفرع الرئيسي</b> S: انطفأ المصباحان كلاهما؛ فقاطعة الفرع الرئيسي تتحكم بجميع الأجهزة.'); }
       }
-      if (ev.toggled && mode === 'series' && !circuit.get(ev.toggled).closed && !lit(L1) && !lit(L2)) { seen.add(ev.toggled); return W.status(`串联电路里，开关 ${ev.toggled} 断开，两个灯都灭了。${seen.size < 2 ? '把开关换个位置串在电路里，再试一次。' : '开关放在哪里，都能控制所有用电器。'}`); }
-      return W.status('连线：按住接线柱拖到另一个接线柱。先让两个灯一起亮起来（串联或并联都行）。');
+      if (ev.toggled && mode === 'series' && !circuit.get(ev.toggled).closed && !lit(L1) && !lit(L2)) { seen.add(ev.toggled); return W.status(`في الدارة على التسلسل، فُتحت القاطعة ${ev.toggled}، فانطفأ المصباحان كلاهما. ${seen.size < 2 ? 'ضع القاطعة في موضع آخر على التسلسل في الدارة، وجرّب مرة أخرى.' : 'أينما وُضعت القاطعة، فإنها تتحكم بجميع الأجهزة.'}`); }
+      return W.status('التوصيل: اضغط على مربط واسحبه إلى مربط آخر. اجعل المصباحين يضيئان معاً أولاً (على التسلسل أو على التفرع).');
     };
 
     const bench = new Bench(C, group, { onChange: judge, maxWires: 12 });
@@ -98,10 +98,10 @@ export default {
       view: { elev: 44, azim: 0, lookY: 0.3, margin: 1.0 },
       pointer: bench.pointer(),
       mount(ui) {
-        const out = readout([{ key: 'k', label: '连接方式' }, { key: 's', label: '开关' }, { key: 'l', label: '小灯泡', span: true }]);
-        const btn = buttons([{ text: '示范：串联', ghost: true, onClick: () => demo('series') }, { text: '示范：并联', ghost: true, onClick: () => demo('parallel') }, { text: '拆掉全部导线', ghost: true, onClick: () => { C.clearWires(); C.solve(); mode = null; judge(C); } }]);
-        ui.controls.append(note('<b>连导线</b>：按住接线柱拖到另一个接线柱。<b>拆导线</b>：点导线。点开关合上/断开；<b>点灯泡拧下/拧上</b>。'), out.el, btn.el);
-        W = { out, status: (m) => ui.status(m), goal: goals(ui, [['series', '把两个灯串联起来'], ['s-unscrew', '串联时拧下一个灯'], ['parallel', '把两个灯并联起来（干路一个开关，每条支路一个开关）'], ['p-unscrew', '并联时拧下一个灯'], ['branch', '并联时只断开一个支路开关'], ['main', '并联时断开干路开关']]) };
+        const out = readout([{ key: 'k', label: 'طريقة الوصل' }, { key: 's', label: 'القاطعة' }, { key: 'l', label: 'المصباح', span: true }]);
+        const btn = buttons([{ text: 'نموذج: على التسلسل', ghost: true, onClick: () => demo('series') }, { text: 'نموذج: على التفرع', ghost: true, onClick: () => demo('parallel') }, { text: 'انزع كل الأسلاك', ghost: true, onClick: () => { C.clearWires(); C.solve(); mode = null; judge(C); } }]);
+        ui.controls.append(note('<b>وصل سلك</b>: اضغط على مربط واسحبه إلى مربط آخر. <b>نزع سلك</b>: انقر على السلك. انقر على القاطعة لتغلقها أو تفتحها؛ و<b>انقر على المصباح لتفكه أو تركّبه</b>.'), out.el, btn.el);
+        W = { out, status: (m) => ui.status(m), goal: goals(ui, [['series', 'صِل المصباحين على التسلسل'], ['s-unscrew', 'فُكّ مصباحاً في الوصل على التسلسل'], ['parallel', 'صِل المصباحين على التفرع (قاطعة في الفرع الرئيسي، وقاطعة في كل فرع)'], ['p-unscrew', 'فُكّ مصباحاً في الوصل على التفرع'], ['branch', 'في الوصل على التفرع افتح قاطعة فرع واحد فقط'], ['main', 'في الوصل على التفرع افتح قاطعة الفرع الرئيسي']]) };
         judge(C);
       },
       update(dt) { C.update(dt); bench.update(dt); },

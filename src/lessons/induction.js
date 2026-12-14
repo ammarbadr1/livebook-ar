@@ -14,20 +14,20 @@ const MZ0 = -0.02, MD = 0.07;             // 磁体（两臂）在 z 方向的�
 
 export default {
   id: 'induction',
-  fig: '图20.6-2',
-  title: '电磁感应',
-  stampText: '探究',
+  fig: '',
+  title: 'التحريض الكهرطيسي',
+  stampText: 'استقصاء',
   predict: {
-    q: '导线 ab 放在蹄形磁体两极之间（磁感线竖直方向）。让导线<b>上下</b>运动（顺着磁感线），电流计的指针——',
-    hint: '课本第 168 页「实验」',
-    options: ['偏转', '不偏转', '上下运动时偏、静止时也偏'],
+    q: 'السلك ab بين قطبي مغناطيس على شكل نعل فرس (خطوط الحقل شاقولية). إذا حرّكنا السلك <b>للأعلى وللأسفل</b> (على امتداد خطوط الحقل)، فإن مؤشر المقياس الحساس…',
+    hint: 'المغناطيسية والتحريض · التحريض الكهرطيسي',
+    options: ['ينحرف', 'لا ينحرف', 'ينحرف عند الحركة للأعلى والأسفل وعند السكون أيضاً'],
     answer: 1,
   },
   conclusion: {
     page: 174, rect: [180, 300, 460, 410],
-    quote: '闭合电路的一部分导体在磁场中做切割磁感线运动时，导体中就产生电流。这种由于导体在磁场中运动而产生电流的现象叫作电磁感应，产生的电流叫作感应电流。',
-    why: '导线静止、或顺着磁感线上下运动、或沿着自己的方向移动时，都没有“切割”磁感线，没有感应电流。导线前后运动（垂直于磁感线）就切割磁感线，电流计指针偏转；运动方向反过来，指针偏转方向也反过来；动得越快、磁体越强，电流越大。导线不动、磁体动，也一样会切割磁感线。电路断开时，即使切割磁感线也没有电流。发电机就是根据这个原理做成的。',
-    src: '课本第 167–168 页 · 第二十章 第6节 磁生电',
+    quote: 'عندما يتحرك جزء من دارة مغلقة في حقل مغناطيسي حركةً يقطع فيها خطوط الحقل المغناطيسي، يتولد فيه تيار. وتُسمّى هذه الظاهرة، أي توليد التيار بحركة ناقل في حقل مغناطيسي، التحريض الكهرطيسي، ويُسمّى التيار المتولد التيار المتحرض.',
+    why: 'عندما يكون السلك ساكناً، أو يتحرك للأعلى والأسفل على امتداد خطوط الحقل، أو ينتقل على امتداد طوله، فإنه لا «يقطع» خطوط الحقل، فلا يتولد تيار متحرض. أما إذا تحرك السلك للأمام والخلف (عمودياً على خطوط الحقل) فإنه يقطعها، فينحرف مؤشر المقياس؛ وإذا انعكست جهة الحركة انعكست جهة الانحراف أيضاً؛ وكلما كانت الحركة أسرع والمغناطيس أقوى كان التيار أشد. وإذا بقي السلك ساكناً وتحرك المغناطيس، فإن السلك يقطع خطوط الحقل أيضاً. وإذا كانت الدارة مفتوحة فلا يمر تيار حتى لو قُطعت خطوط الحقل. وعلى هذا المبدأ صُنع المولّد الكهربائي.',
+    src: 'المغناطيسية والتحريض · التحريض الكهرطيسي',
   },
 
   create({ tag }) {
@@ -73,7 +73,7 @@ export default {
     const { group: G, pivot, posts } = galvanometer();
     G.position.set(0.06, 0, -0.13); G.rotation.y = 1.0;
     group.add(G);
-    tag('灵敏电流计', 'pill').loc(group, 0.08, 0.005, -0.1);
+    tag('مقياس غلفاني حساس', 'pill').loc(group, 0.08, 0.005, -0.1);
     // 两根连接导线（随导线 ab 一起动）
     const leads = [new THREE.Mesh(new THREE.BufferGeometry(), paint(0x8a2b2b)), new THREE.Mesh(new THREE.BufferGeometry(), paint(0x8a2b2b))];
     leads.forEach((m) => group.add(m));
@@ -95,7 +95,7 @@ export default {
 
     let last = null;
     const pointer = draggable(group, [
-      { obj: pick, plane: 'yz', offset: 0, keepOffset: true, hint: () => '拖导线：竖着拖是上下动，横着拖是前后动',
+      { obj: pick, plane: 'yz', offset: 0, keepOffset: true, hint: () => 'اسحب السلك: السحب الشاقولي حركة للأعلى والأسفل، والسحب الأفقي حركة للأمام والخلف',
         // 一次拖动只沿一个方向（先动得多的那个方向），这样“上下”和“前后”分得清
         onStart: (p) => { S.lock = null; S.p0 = p ? p.clone() : null; S.w0 = [S.wy, S.wz]; },
         onDrag: (p) => {
@@ -105,8 +105,8 @@ export default {
           if (S.lock === 'y') S.wy = clamp(S.w0[0] + dy, GAP_Y0 + 0.004, GAP_Y1 + 0.04);
           if (S.lock === 'z') S.wz = clamp(S.w0[1] + dz, -0.1, 0.08);
         } },
-      { obj: back, anchor: shoe, plane: 'xz', offset: 0, keepOffset: true, hint: '前后拖磁体：让磁体动、导线不动', onDrag: (p) => { S.mz = clamp(p.z - MZ0, -0.06, 0.06); } },     // 抓磁体的弯头（两臂中间是导线，不和导线抢）
-    ], { tip: tag('', 'pill'), taps: [{ obj: posts[0], hint: () => (S.closed ? '点一下：拆掉这根导线（电路断开）' : '点一下：接上（电路闭合）'), onTap: () => { S.closed = !S.closed; W?.sync(); status(S.closed ? '接上了：导线 ab 和电流计组成闭合电路。' : '拆掉了一根导线：电路断开了。'); } }] });
+      { obj: back, anchor: shoe, plane: 'xz', offset: 0, keepOffset: true, hint: 'اسحب المغناطيس للأمام والخلف: يتحرك المغناطيس ويبقى السلك ساكناً', onDrag: (p) => { S.mz = clamp(p.z - MZ0, -0.06, 0.06); } },     // 抓磁体的弯头（两臂中间是导线，不和导线抢）
+    ], { tip: tag('', 'pill'), taps: [{ obj: posts[0], hint: () => (S.closed ? 'انقر: انزع هذا السلك (تُفتح الدارة)' : 'انقر: صِله (تُغلق الدارة)'), onTap: () => { S.closed = !S.closed; W?.sync(); status(S.closed ? 'وُصل: السلك ab والمقياس يشكّلان دارة مغلقة.' : 'نُزع سلك: فُتحت الدارة.'); } }] });
 
     return {
       group,
@@ -114,12 +114,12 @@ export default {
       view: { elev: 16, azim: 62, lookY: 0.4, margin: 1.05 },
       pointer,
       mount(ui) {
-        const mag = seg('磁体', ['普通磁体', '强磁体'], (_, k) => { S.strong = !!k; });
-        const circ = seg('电路', ['闭合', '断开（拆掉一根线）'], (_, k) => { S.closed = !k; });
-        const btns = buttons([{ text: '让导线沿自身方向（左右）移动', ghost: true, onClick: () => { S.slideT = 1.2; } }, { text: '导线放回两极中间', ghost: true, onClick: () => { S.wy = 0.042; S.wz = 0; S.mz = 0; } }]);
-        ui.controls.append(note('<b>拖导线 ab</b>：可以上下动（顺着磁感线），也可以前后动（垂直于磁感线）；<b>拖磁体</b>前后移动；<b>点电流计左边的接线柱</b>拆 / 接导线。'), mag.el, circ.el, btns.el);
-        W = { status: (m) => ui.status(m), sync: () => circ.set(S.closed ? 0 : 1), goal: goals(ui, [['still', '导线静止，看指针'], ['along', '导线上下运动（顺着磁感线）'], ['slide', '导线沿自身方向（左右）移动'], ['cut', '导线前后运动（切割磁感线）'], ['back', '反方向切割，看指针偏向'], ['magnet', '导线不动，让磁体前后动'], ['open', '电路断开时切割磁感线']]) };
-        ui.status('导线 ab 静止在两极之间——看电流计的指针。然后<b>拖动导线</b>。');
+        const mag = seg('المغناطيس', ['مغناطيس عادي', 'مغناطيس قوي'], (_, k) => { S.strong = !!k; });
+        const circ = seg('الدارة', ['مغلقة', 'مفتوحة (نُزع سلك)'], (_, k) => { S.closed = !k; });
+        const btns = buttons([{ text: 'حرّك السلك على امتداد طوله (يميناً ويساراً)', ghost: true, onClick: () => { S.slideT = 1.2; } }, { text: 'أعِد السلك إلى منتصف ما بين القطبين', ghost: true, onClick: () => { S.wy = 0.042; S.wz = 0; S.mz = 0; } }]);
+        ui.controls.append(note('<b>اسحب السلك ab</b>: يمكن أن يتحرك للأعلى والأسفل (على امتداد خطوط الحقل)، أو للأمام والخلف (عمودياً على خطوط الحقل)؛ و<b>اسحب المغناطيس</b> للأمام والخلف؛ و<b>انقر على المربط الأيسر للمقياس</b> لتنزع السلك أو تصله.'), mag.el, circ.el, btns.el);
+        W = { status: (m) => ui.status(m), sync: () => circ.set(S.closed ? 0 : 1), goal: goals(ui, [['still', 'السلك ساكن، راقب المؤشر'], ['along', 'السلك يتحرك للأعلى والأسفل (على امتداد خطوط الحقل)'], ['slide', 'السلك ينتقل على امتداد طوله (يميناً ويساراً)'], ['cut', 'السلك يتحرك للأمام والخلف (يقطع خطوط الحقل)'], ['back', 'اقطع خطوط الحقل بالاتجاه المعاكس، وانظر إلى جهة الانحراف'], ['magnet', 'السلك ساكن، والمغناطيس يتحرك للأمام والخلف'], ['open', 'اقطع خطوط الحقل والدارة مفتوحة']]) };
+        ui.status('السلك ab ساكن بين القطبين؛ راقب مؤشر المقياس. ثم <b>اسحب السلك</b>.');
         setTimeout(() => { if (Math.abs(S.ang) < 0.01) W.goal.done('still'); }, 1500);
       },
       update(dt) {
@@ -141,18 +141,18 @@ export default {
         if (pointer) layout();
         if (!W) return;
         const moving = S.vw.length() > 0.01, defl = Math.abs(S.ang) > 0.06;
-        if (Math.abs(S.vw.y) > 0.03 && Math.abs(S.vw.z) < 0.008 && inField && S.closed) { S.seen.add('along'); W.goal.done('along'); if (S.last !== 'along') { S.last = 'along'; status('导线顺着磁感线上下运动：指针<b>不偏转</b>——没有切割磁感线。'); } }
-        if (S.slideT > 0 && inField && S.closed) { W.goal.done('slide'); if (S.last !== 'slide') { S.last = 'slide'; status('导线沿着自身的方向移动：也没有切割磁感线，指针不偏转。'); } }
+        if (Math.abs(S.vw.y) > 0.03 && Math.abs(S.vw.z) < 0.008 && inField && S.closed) { S.seen.add('along'); W.goal.done('along'); if (S.last !== 'along') { S.last = 'along'; status('يتحرك السلك على امتداد خطوط الحقل للأعلى والأسفل: المؤشر <b>لا ينحرف</b>؛ فهو لا يقطع خطوط الحقل.'); } }
+        if (S.slideT > 0 && inField && S.closed) { W.goal.done('slide'); if (S.last !== 'slide') { S.last = 'slide'; status('ينتقل السلك على امتداد طوله: لا يقطع خطوط الحقل أيضاً، فلا ينحرف المؤشر.'); } }
         if (defl && S.closed) {
           const dir = Math.sign(S.ang);
-          if (Math.abs(S.mz - (S.mzLast ?? S.mz)) > 1e-4 && Math.abs(S.wz - (S.wzLast ?? S.wz)) < 1e-5) { W.goal.done('magnet'); if (S.last !== 'magnet') { S.last = 'magnet'; status('导线不动、磁体动，导线同样<b>切割磁感线</b>，指针偏转。'); } }
+          if (Math.abs(S.mz - (S.mzLast ?? S.mz)) > 1e-4 && Math.abs(S.wz - (S.wzLast ?? S.wz)) < 1e-5) { W.goal.done('magnet'); if (S.last !== 'magnet') { S.last = 'magnet'; status('السلك ساكن والمغناطيس يتحرك، فالسلك <b>يقطع خطوط الحقل</b> أيضاً، فينحرف المؤشر.'); } }
           else if (S.last !== `cut${dir}`) {
             if (S.seen.has(`cut${-dir}`)) W.goal.done('back');
             S.seen.add(`cut${dir}`); W.goal.done('cut'); S.last = `cut${dir}`;
-            status(`导线前后运动，<b>切割磁感线</b>：指针向${dir > 0 ? '右' : '左'}偏转——电路中产生了感应电流。${S.seen.has(`cut${-dir}`) ? '运动方向反过来，电流方向也反过来。' : '再反方向动一动。'}`);
+            status(`يتحرك السلك للأمام والخلف، فـ<b>يقطع خطوط الحقل</b>: ينحرف المؤشر نحو ${dir > 0 ? 'اليمين' : 'اليسار'}؛ أي تولّد في الدارة تيار متحرض. ${S.seen.has(`cut${-dir}`) ? 'انعكست جهة الحركة، فانعكست جهة التيار أيضاً.' : 'حرّكه الآن بالاتجاه المعاكس.'}`);
           }
         }
-        if (!S.closed && Math.abs(emf) > 0.03 && inField) { W.goal.done('open'); if (S.last !== 'open') { S.last = 'open'; status('电路断开时，导线切割磁感线，指针也<b>不偏转</b>——要有感应电流，电路必须是闭合的。'); } }
+        if (!S.closed && Math.abs(emf) > 0.03 && inField) { W.goal.done('open'); if (S.last !== 'open') { S.last = 'open'; status('عندما تكون الدارة مفتوحة، يقطع السلك خطوط الحقل لكن المؤشر <b>لا ينحرف</b> أيضاً؛ فلكي يتولد تيار متحرض يجب أن تكون الدارة مغلقة.'); } }
         if (!moving) { S.quietT += dt; if (S.quietT > 0.6 && S.last && S.last.startsWith('cut')) S.last = null; } else S.quietT = 0;
         S.mzLast = S.mz; S.wzLast = S.wz;
       },

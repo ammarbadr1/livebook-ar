@@ -14,7 +14,7 @@ const ORIGIN = -0.061,
   OUT = 23.7,
   IN = 16.4,
   HOME = [0.018, 0.05];
-const targetName = { outer: '外径', inner: '内径' };
+const targetName = { outer: 'القطر الخارجي', inner: 'القطر الداخلي' };
 const mm = (n) => n / 1000;
 const xAt = (n) => ZERO + mm(n);
 function scaleTexture(main) {
@@ -42,20 +42,20 @@ function scaleTexture(main) {
 }
 export default {
   id: 'caliper',
-  fig: '图11.3-1',
-  title: '游标卡尺测圆管的外径与内径',
-  stampText: '测量',
+  fig: '',
+  title: 'قياس القطرين الخارجي والداخلي لأنبوب بالقدمة ذات الورنية',
+  stampText: 'قياس',
   predict: {
-    q: '怎样用游标卡尺测出圆管的外径和内径？合拢时两尺零线重合。把游标向右移 0.1 mm，游标哪一条刻线会与主尺刻线对齐？',
-    options: ['第 1 条', '第 5 条', '第 9 条'],
+    q: 'كيف نقيس القطرين الخارجي والداخلي لأنبوب بالقدمة ذات الورنية؟ عند إطباق الفكّين ينطبق خطا الصفر في المسطرتين. إذا حرّكنا الورنية \u20660.1 mm\u2069 نحو اليمين، فأي خط من خطوط الورنية ينطبق على خط من خطوط المسطرة الرئيسية؟',
+    options: ['الخط الأول', 'الخط الخامس', 'الخط التاسع'],
     answer: 0,
-    hint: '游标的十个间隔一共长 9 mm。',
+    hint: 'الأقسام العشرة في الورنية طولها معاً \u20669 mm\u2069.',
   },
   conclusion: {
     page: 67, rect: [63.76, 484.4, 384.71, 612.56],
-    quote: '读数时，先读主尺上的刻度，如图11.3-3，根据游标尺上零刻度线与主尺刻度线的相对位置，可知主尺读数是23 mm ；再读游标尺上的刻度，图11.3-3为10分度游标卡尺，游标尺上的第七条刻度线与主尺上的刻度线对齐，其读数为0.7 mm ；结合主尺及游标尺的读数得到被测长度为23.7 mm。',
-    why: '这把卡尺的游标一格长 0.9 mm，比主尺一格短 0.1 mm。游标第 n 条线对齐，表示小数部分为 n × 0.1 mm。量外径时把外爪向内收，量内径时把内爪向外撑，同一根圆管的两个读数对应不同的接触面。',
-    src: '课本第 63 页 · 第十一章 第3节 实验：导体电阻率的测量',
+    quote: 'عند القراءة نقرأ أولاً تدريجة المسطرة الرئيسية: من موضع خط الصفر في الورنية بالنسبة إلى خطوط المسطرة الرئيسية نجد أن قراءة المسطرة الرئيسية \u206623 mm\u2069؛ ثم نقرأ تدريجة الورنية: الورنية هنا ذات عشرة أقسام، والخط السابع فيها ينطبق على خط من خطوط المسطرة الرئيسية، فقراءتها \u20660.7 mm\u2069؛ وبجمع القراءتين يكون الطول المقيس \u206623.7 mm\u2069.',
+    why: 'طول القسم الواحد في ورنية هذه القدمة \u20660.9 mm\u2069، أي أقصر من قسم المسطرة الرئيسية بمقدار \u20660.1 mm\u2069. إذا انطبق الخط رقم n من الورنية، فالجزء العشري يساوي \u2066n × 0.1 mm\u2069. لقياس القطر الخارجي نُطبق الفكّين الخارجيين على الأنبوب، ولقياس القطر الداخلي نباعد الفكّين الداخليين حتى يلامسا الجدار من الداخل؛ والقراءتان للأنبوب نفسه تقابلان سطحي تماس مختلفين.',
+    src: 'القياس والحركة · استخدام القدمة ذات الورنية',
   },
   create(ctx) {
     const group = new THREE.Group(),
@@ -231,9 +231,9 @@ export default {
       group,
       back: leave,
       steps: [
-        { id: 'zero', title: '合拢查零', todo: '向左拖游标，让外测量爪的两个刃接触，看看两条零线能否对齐。', target },
-        { id: 'outer', title: '测外径', todo: '让外测量爪夹住圆管，读主尺和游标。', target },
-        { id: 'inner', title: '测内径', todo: '把小爪伸入管口，撑到内壁再读数。', target },
+        { id: 'zero', title: 'أطبِق الفكّين وتحقّق من الصفر', todo: 'اسحب الورنية نحو اليسار حتى يتلامس حدّا الفكّين الخارجيين، وانظر هل ينطبق خطا الصفر.', target },
+        { id: 'outer', title: 'قِس القطر الخارجي', todo: 'اجعل الفكّين الخارجيين يطبقان على الأنبوب، واقرأ المسطرة الرئيسية والورنية.', target },
+        { id: 'inner', title: 'قِس القطر الداخلي', todo: 'أدخل الفكّين الصغيرين في فوهة الأنبوب، وباعدهما حتى يلامسا الجدار الداخلي ثم اقرأ.', target },
       ],
     });
     function target() {
@@ -256,51 +256,51 @@ export default {
       return new THREE.Vector3(HOME[0], Y, HOME[1]);
     }
     const contact = () => !trail && !returning && (place === 'outer' && gap === OUT || place === 'inner' && gap === IN);
-    const routeHint = '把圆管绕过尺身左端，在小爪尖后方对准管口，再沿管轴套入。';
-    const fineHint = '向右轻拖游标 0.1 mm，看哪条刻线对齐。';
-    const fineResult = '游标右移了 0.1 mm，第 1 条刻线与主尺 1 mm 刻线对齐。';
+    const routeHint = 'مرّر الأنبوب حول الطرف الأيسر لجسم القدمة، وضع فوهته خلف رأسي الفكّين الصغيرين، ثم أدخله على امتداد محوره.';
+    const fineHint = 'اسحب الورنية بلطف \u20660.1 mm\u2069 نحو اليمين، وانظر أي خط ينطبق.';
+    const fineResult = 'تحركت الورنية \u20660.1 mm\u2069 نحو اليمين، فانطبق خطها الأول على خط \u20661 mm\u2069 في المسطرة الرئيسية.';
     function guide() {
       if (!zeroed) {
         if (locked && gap > 0.001) {
-          bar.say('先松开紧固螺钉，再合拢量爪检查零线。');
+          bar.say('أرخِ برغي التثبيت أولاً، ثم أطبِق الفكّين وتحقّق من خطي الصفر.');
           return;
         }
         bar.say(null);
         return;
       }
       if (place === 'home' && gap === 0 && !measured.size && !locked) {
-        bar.say(zeroMessage + ' 点刻度近看，或向右张开大爪。');
+        bar.say(zeroMessage + ' انقر على التدريجات لتقترب منها، أو باعد الفكّين الكبيرين نحو اليمين.');
         return;
       }
       if (bar.finished) {
-        bar.say('两种直径已记录，展开笔记本比较内外径。');
+        bar.say('سُجّل القطران كلاهما؛ افتح الدفتر وقارن القطرين الداخلي والخارجي.');
         return;
       }
       if (locked && !contact()) {
-        bar.say('点游标后侧的紧固螺钉松开，再移动游标。');
+        bar.say('انقر على برغي التثبيت خلف الورنية لترخيه، ثم حرّك الورنية.');
         return;
       }
       if (place === 'outer' && measured.has('outer') && !measured.has('inner')) {
-        bar.say(locked ? '松开紧固螺钉，再把大爪拉开一点。' : contact() ? '向右拉开大爪，松开圆管。' : '把圆管拖回木座，再收拢小爪。');
+        bar.say(locked ? 'أرخِ برغي التثبيت، ثم باعد الفكّين الكبيرين قليلاً.' : contact() ? 'باعد الفكّين الكبيرين نحو اليمين، لتحرّر الأنبوب.' : 'اسحب الأنبوب عائداً إلى القاعدة الخشبية، ثم أطبِق الفكّين الصغيرين.');
         return;
       }
       if (contact()) {
-        bar.say('量爪刚好贴住' + (place === 'outer' ? '外壁' : '内壁') + '。点两尺的刻度近看读数。');
+        bar.say('الفكّان يلامسان تماماً ' + (place === 'outer' ? 'الجدار الخارجي' : 'الجدار الداخلي') + '. انقر على تدريجات المسطرتين لتقترب وتقرأ.');
         return;
       }
       if (place === 'outer') {
-        bar.say('向左拖游标，让移动大爪贴住圆管外壁。');
+        bar.say('اسحب الورنية نحو اليسار، ليلامس الفكّ الكبير المتحرك الجدار الخارجي للأنبوب.');
         return;
       }
       if (place === 'inner') {
-        bar.say('向右撑开小爪，贴住内壁。');
+        bar.say('باعد الفكّين الصغيرين نحو اليمين، ليلامسا الجدار الداخلي.');
         return;
       }
       if (!measured.has('outer'))
         bar.say(
-          gap < OUT + 0.3 ? '向右拖游标，把前方大爪张开到能放进圆管。' : '从大爪尖前方把圆管放进两爪之间，靠住固定爪。',
+          gap < OUT + 0.3 ? 'اسحب الورنية نحو اليمين، لتباعد الفكّين الكبيرين الأماميين حتى يتسع الأنبوب بينهما.' : 'ضع الأنبوب بين الفكّين من أمام رأسيهما، وأسنده إلى الفكّ الثابت.',
         );
-      else bar.say(gap > IN - 0.3 ? '把小爪收窄，再从管口套入。' : routeHint);
+      else bar.say(gap > IN - 0.3 ? 'قارب بين الفكّين الصغيرين، ثم أدخلهما في فوهة الأنبوب.' : routeHint);
     }
     function leave() {
       near = false;
@@ -310,8 +310,8 @@ export default {
       bar.near(false);
       guide();
     }
-    const zeroMessage = '两个零刻度线对齐，没有零误差，可以开始测量。';
-    const readMain = '先点主尺上游标零线左边最近的一条毫米刻线。';
+    const zeroMessage = 'خطا الصفر منطبقان، ولا يوجد خطأ صفري، فيمكنك بدء القياس.';
+    const readMain = 'انقر أولاً على أقرب خط مليمتري في المسطرة الرئيسية يقع يسار خط الصفر في الورنية.';
     const mark = block(slider, mm(0.10), mm(0.035), mm(3.4), 0, FACE + mm(0.14), 0, 0x993d25);
     mark.visible = false;
     function inspect() {
@@ -331,7 +331,7 @@ export default {
         if (n < 0 || n > 100) return;
         integer = n;
         mark.visible = false;
-        bar.say('主尺选了 ' + n + ' mm。点游标上对齐的刻线，交上读数。');
+        bar.say('اخترت في المسطرة الرئيسية \u2066' + n + ' mm\u2069. انقر على خط الورنية المنطبق، لتسلّم القراءة.');
         return;
       }
       if (p.z < 0 || p.z > 0.007) return;
@@ -341,10 +341,10 @@ export default {
       mark.position.x = mm(12 + 0.9 * digit);
       mark.visible = true;
       if (integer !== whole || idx !== digit) {
-        const mainFeedback = integer === whole ? '主尺读对了。' :
-          '零线在 ' + whole + ' 和 ' + (whole + 1) + ' mm 之间，整毫米要读 ' + whole + '。';
-        bar.say(mainFeedback + (idx === digit ? '游标读对了。' : '游标是第 ' + digit + ' 条对齐，你选了第 ' + idx + ' 条。') +
-          (integer === whole ? '再点一次游标刻线。' : '重新点主尺刻线。'));
+        const mainFeedback = integer === whole ? 'قراءة المسطرة الرئيسية صحيحة.' :
+          'خط الصفر بين \u2066' + whole + '\u2069 و\u2066' + (whole + 1) + ' mm\u2069، فالمليمترات الصحيحة هي ' + whole + '.';
+        bar.say(mainFeedback + (idx === digit ? 'قراءة الورنية صحيحة.' : 'الخط المنطبق في الورنية رقمه ' + digit + '، واخترت الخط رقم ' + idx + '.') +
+          (integer === whole ? 'انقر على خط الورنية مرة أخرى.' : 'انقر على خط المسطرة الرئيسية من جديد.'));
         if (integer !== whole) integer = null;
         return;
       }
@@ -352,8 +352,8 @@ export default {
       measured.set(place, value);
       fill();
       bar.done(place);
-      bar.say('读对了。' + targetName[place] + ' = ' + whole + ' mm + ' + (idx / 10).toFixed(1) +
-        ' mm = ' + value.toFixed(1) + ' mm。' + (bar.finished ? '可以掀开结论了。' : '回到全景，准备测内径。'));
+      bar.say('قراءتك صحيحة.' + targetName[place] + ' = ' + whole + ' mm + ' + (idx / 10).toFixed(1) +
+        ' mm = ' + value.toFixed(1) + ' mm.' + (bar.finished ? 'يمكنك كشف الاستنتاج.' : 'عُد إلى المنظر الكامل، واستعد لقياس القطر الداخلي.'));
     }
     function fill() {
       records.clear();
@@ -408,16 +408,16 @@ export default {
     }
     function releasePipe(moved) {
       if (!trail) {
-        if (moved) bar.say(locked ? '先松开紧固螺钉，再松开量爪取管。' : '先让量爪离开管壁，再取出圆管。');
+        if (moved) bar.say(locked ? 'أرخِ برغي التثبيت أولاً، ثم أبعد الفكّين لتأخذ الأنبوب.' : 'أبعد الفكّين عن جدار الأنبوب أولاً، ثم أخرجه.');
         return;
       }
       const at = site => pipe.position.distanceTo(center(site));
       let site, message;
       if (at('home') < 0.012) site = 'home';
-      else if (!zeroed) message = '先合爪检查零线。';
+      else if (!zeroed) message = 'أطبِق الفكّين أولاً وتحقّق من خط الصفر.';
       else if (at('outer') < 0.009 && gap >= OUT + 0.3) site = 'outer';
       else if (threaded && at('inner') < 0.005 && measured.has('outer') && gap <= IN - 0.3) site = 'inner';
-      else message = measured.has('outer') ? routeHint : '从大爪尖前方把圆管放进两爪之间，靠住固定爪。';
+      else message = measured.has('outer') ? routeHint : 'ضع الأنبوب بين الفكّين من أمام رأسيهما، وأسنده إلى الفكّ الثابت.';
       if (site) {
         const released = pipe.position.clone();
         movePipe(center(site));
@@ -443,7 +443,7 @@ export default {
     const drags = [
       ...[thumb, vernier, movingJaw].map(obj => ({
         obj, anchor: slider, plane: 'xz', offset: FACE, keepOffset: true,
-        hint: () => hint('左右拖：移动游标'),
+        hint: () => hint('اسحب يميناً ويساراً: تحريك الورنية'),
         onStart: enter,
         onDrag(p) {
           if (locked || returning || trail) return;
@@ -466,7 +466,7 @@ export default {
         offset: Y,
         keepOffset: true,
         enabled: () => !near && !returning,
-        hint: () => hint('拖动：放入或取出圆管'),
+        hint: () => hint('اسحب: ضع الأنبوب أو أخرجه'),
         onStart() {
           enter();
           threaded = place === 'inner';
@@ -489,9 +489,9 @@ export default {
         onEnd: releasePipe,
         // 落点：照初中——热区大，靠近就自动吸过去对准，松手放稳（公共组件 kit/dropzone.js，不画圈、不加高亮）
         dropzones: [
-          { name: '外测量爪之间', position: () => center('outer'), radius: SNAP.outer, enabled: () => zeroed && gap >= OUT + 0.3 && place !== 'outer' },
-          { name: '小爪上', position: () => center('inner'), radius: SNAP.inner, enabled: () => measured.has('outer') && gap <= IN - 0.3 && place !== 'inner' },
-          { name: '木座', position: () => center('home'), radius: SNAP.home, enabled: () => place !== 'home' },
+          { name: 'بين الفكّين الخارجيين', position: () => center('outer'), radius: SNAP.outer, enabled: () => zeroed && gap >= OUT + 0.3 && place !== 'outer' },
+          { name: 'على الفكّين الصغيرين', position: () => center('inner'), radius: SNAP.inner, enabled: () => measured.has('outer') && gap <= IN - 0.3 && place !== 'inner' },
+          { name: 'القاعدة الخشبية', position: () => center('home'), radius: SNAP.home, enabled: () => place !== 'home' },
         ],
       },
     ];
@@ -500,17 +500,17 @@ export default {
       taps: [
         {
           obj: screw,
-          hint: () => hint(locked ? '点一下：松开螺钉' : '点一下：拧紧螺钉'),
+          hint: () => hint(locked ? 'انقر: أرخِ البرغي' : 'انقر: شدّ البرغي'),
           onTap() {
             enter();
             locked = !locked;
             screw.rotation.y = locked ? 0.8 : 0;
-            bar.say(locked ? '螺钉已拧紧，游标固定了。' : '游标已松开，可以沿尺滑动。');
+            bar.say(locked ? 'شُدّ البرغي، فثبتت الورنية.' : 'أُرخي البرغي، فصارت الورنية تنزلق على المسطرة.');
           },
         },
         {
           obj: main,
-          hint: () => hint('点一下：近看刻度'),
+          hint: () => hint('انقر: اقترب من التدريجات'),
           onTap() {
             enter();
             inspect();
@@ -579,22 +579,22 @@ export default {
       };
       const start = pipe.position.clone(), rim = start.clone().add(new THREE.Vector3(0, -0.0098, 0.011));
       const ray = cast(rim), offset = rayToLocal(ray, group, 'xz', Y).sub(start);
-      if (!pointer.down(ray) || !trail) throw Error('没有拿起管口');
+      if (!pointer.down(ray) || !trail) throw Error('لم يُلتقط الأنبوب من فوهته');
       for (const [x, z] of points) pointer.move(cast(new THREE.Vector3(x, Y, z).add(offset)));
       pointer.up(ray);
-      if (place !== site) throw Error('圆管未就位：' + site);
+      if (place !== site) throw Error('الأنبوب ليس في موضعه: ' + site);
     }
     const outerAxis = center('outer').x + mm(2), side = ORIGIN - mm(24);
     const steps = qaFlow(desk, [
-      { name: '合拢查零', drag: thumb, to: slideTo(-1) },
-      { name: '近看两条零线', tap: main },
-      { name: '右移一分度差', run: () => fineSlide(0.1) },
-      { name: '回到全景', run() { if (!observed) throw Error('没有看到刻线对齐'); leave(); } },
-      { name: '张开外爪', drag: thumb, to: slideTo(32) },
-      { name: '放入圆管', run: () => carry('outer', [[outerAxis, HOME[1]], [outerAxis, 0.025]]) },
-      { name: '夹住外壁', drag: thumb, to: slideTo(22) },
-      { name: '固定游标', tap: screw },
-      { name: '近看外径', tap: main },
+      { name: 'أطبِق الفكّين وتحقّق من الصفر', drag: thumb, to: slideTo(-1) },
+      { name: 'اقترب من خطي الصفر', tap: main },
+      { name: 'حرّك الورنية فرق قسم واحد نحو اليمين', run: () => fineSlide(0.1) },
+      { name: 'عُد إلى المنظر الكامل', run() { if (!observed) throw Error('لم يُرَ انطباق الخطين'); leave(); } },
+      { name: 'باعد الفكّين الخارجيين', drag: thumb, to: slideTo(32) },
+      { name: 'ضع الأنبوب', run: () => carry('outer', [[outerAxis, HOME[1]], [outerAxis, 0.025]]) },
+      { name: 'أطبِق على الجدار الخارجي', drag: thumb, to: slideTo(22) },
+      { name: 'ثبّت الورنية', tap: screw },
+      { name: 'اقترب من القطر الخارجي', tap: main },
     ]);
     steps[2].mouse = { kind: 'drag', obj: vernier, to: () => new THREE.Vector3(xAt(6.5), FACE + 0.0001, 0.0035) };
     // 把鼠标落在实际刻线上；非鼠标流程使用同一套读数处理。
@@ -605,27 +605,27 @@ export default {
       (mainScale ? group : slider).add(point);
       point.position.copy(pos);
       if (!mainScale) point.position.x -= ORIGIN;
-      return { name: (mainScale ? '主尺 ' : '游标 ') + n, mouse: { kind: 'tap', obj: point },
+      return { name: (mainScale ? 'المسطرة الرئيسية ' : 'الورنية ') + n, mouse: { kind: 'tap', obj: point },
         run: () => choose(group.worldToLocal(point.getWorldPosition(new THREE.Vector3()))) };
     }
     steps.push(tickStep(true, 23), tickStep(false, 6), tickStep(false, 7),
       ...qaFlow(desk, [
-        { name: '返回全景', run: leave }, { name: '松开螺钉', tap: screw },
-        { name: '松开圆管', drag: thumb, to: slideTo(31) },
-        { name: '取出圆管', run: () => carry('home', [[center('outer').x, HOME[1]], HOME]) },
-        { name: '收窄内爪', drag: thumb, to: slideTo(-1) },
-        { name: '直拖被尺身挡住', run: () => carry('home', [[center('inner').x, -0.027]]) },
-        { name: '套入管口', run() {
+        { name: 'عُد إلى المنظر الكامل', run: leave }, { name: 'أرخِ البرغي', tap: screw },
+        { name: 'حرّر الأنبوب', drag: thumb, to: slideTo(31) },
+        { name: 'أخرج الأنبوب', run: () => carry('home', [[center('outer').x, HOME[1]], HOME]) },
+        { name: 'قارب بين الفكّين الداخليين', drag: thumb, to: slideTo(-1) },
+        { name: 'السحب المستقيم يصطدم بجسم القدمة', run: () => carry('home', [[center('inner').x, -0.027]]) },
+        { name: 'أدخِل في فوهة الأنبوب', run() {
           const axis = center('inner').x;
           carry('inner', [[side, HOME[1]], [side, -0.047], [axis, -0.047], [axis, -0.027]]);
         } },
-        { name: '合拢小爪不能读数', tap: main },
-        { name: '核对未贴壁状态', run() { if (near || measured.has('inner')) throw Error('未贴壁却能读数'); } },
-        { name: '撑住内壁', drag: thumb, to: slideTo(18) },
-        { name: '近看内径', tap: main },
+        { name: 'لا يمكن القراءة والفكّان الصغيران مطبقان', tap: main },
+        { name: 'تحقق من حالة عدم ملامسة الجدار', run() { if (near || measured.has('inner')) throw Error('أمكنت القراءة دون ملامسة الجدار'); } },
+        { name: 'ثبّت على الجدار الداخلي', drag: thumb, to: slideTo(18) },
+        { name: 'اقترب من القطر الداخلي', tap: main },
       ]), tickStep(true, 17), tickStep(false, 4), tickStep(true, 16), tickStep(false, 4),
-      { name: '核对记录并掀开原文', run() {
-        if (measured.get('outer') !== OUT || measured.get('inner') !== IN) throw Error('两次读数未完成');
+      { name: 'تحقق من السجل واكشف النص', run() {
+        if (measured.get('outer') !== OUT || measured.get('inner') !== IN) throw Error('لم تكتمل القراءتان');
         leave();
         ui.go(2);
         ui.el.querySelector('.flap-front').click();
@@ -644,12 +644,12 @@ export default {
         panel.el.querySelector('.flap-front').addEventListener('click', () => {
           const verdict = panel.el.querySelector('.verdict');
           const prediction = verdict.textContent.split('　　')[0];
-          verdict.textContent = (prediction.includes('预测：“') ? prediction + '　　' : '') +
-            (observed ? '实验里看到的：' : '课本说明（第 63 页）：') + fineResult;
+          verdict.textContent = (prediction.includes('خمّنت: «') ? prediction + '　　' : '') +
+            (observed ? 'ما رأيته في التجربة: ' : 'شرح الكتاب: ') + fineResult;
         });
-        panel.status('主尺 A 每格 1 mm。游标尺 B 的 10 格合计 9 mm，每格比主尺短 0.1 mm。<br>大爪 C 量外径，小爪 D 量内径，紧固螺钉 F 固定游标。');
-        records = table(['圆管', '主尺 / mm', '对齐线序号', '读数 / mm']);
-        ui.data.append(records.el, buttons([{ text: '全部重来', onClick: reset }]).el);
+        panel.status('كل قسم في المسطرة الرئيسية A يساوي \u20661 mm\u2069. والأقسام العشرة في الورنية B طولها معاً \u20669 mm\u2069، فكل قسم منها أقصر من قسم المسطرة الرئيسية بمقدار \u20660.1 mm\u2069.<br>الفكّان الكبيران C لقياس القطر الخارجي، والفكّان الصغيران D لقياس القطر الداخلي، وبرغي التثبيت F يثبّت الورنية.');
+        records = table(['الأنبوب', 'المسطرة الرئيسية \u2066/ mm\u2069', 'رقم الخط المنطبق', 'القراءة \u2066/ mm\u2069']);
+        ui.data.append(records.el, buttons([{ text: 'ابدأ من جديد', onClick: reset }]).el);
         fill();
         guide();
       },

@@ -33,11 +33,11 @@ export class CapacitorSharing {
       !(p.meterOhms > 0 && (finite(p.meterOhms) || p.meterOhms === Infinity)) ||
       !finite(p.sourceVolts)
     )
-      throw new RangeError('电容、电阻和电源参数必须有效');
+      throw new RangeError('يجب أن تكون قيم السعة والمقاومة والمولّد صالحة');
     this.reset();
   }
   reset({ voltageA = 0, voltageB = 0 } = {}) {
-    if (![voltageA, voltageB].every(finite)) throw new RangeError('初始电压必须有限');
+    if (![voltageA, voltageB].every(finite)) throw new RangeError('يجب أن يكون التوتر الابتدائي منتهياً');
     this.voltages = [voltageA, voltageB];
     this.contact = 0;
     this.discharging = false;
@@ -49,11 +49,11 @@ export class CapacitorSharing {
     this.initialCharges = this.charges;
   }
   setContact(contact) {
-    if (![0, 1, 2].includes(contact)) throw new RangeError('S1只能断开、接1或接2');
+    if (![0, 1, 2].includes(contact)) throw new RangeError('S1 إما مفصولة أو موصولة بـ 1 أو بـ 2');
     this.contact = contact;
   }
   setDischarge(closed) {
-    if (typeof closed !== 'boolean') throw new RangeError('S2状态必须为布尔值');
+    if (typeof closed !== 'boolean') throw new RangeError('يجب أن تكون حالة S2 قيمة منطقية');
     this.discharging = closed;
   }
   get charges() {
@@ -142,7 +142,7 @@ export class CapacitorSharing {
     return { at, rates, conductance: g };
   }
   advance(dt) {
-    if (!finite(dt) || dt < 0) throw new RangeError('时间增量必须有限且非负');
+    if (!finite(dt) || dt < 0) throw new RangeError('يجب أن تكون زيادة الزمن منتهية وغير سالبة');
     if (dt === 0) return;
     const { at, rates, conductance: g } = this.trajectory(),
       p = this.parameters;

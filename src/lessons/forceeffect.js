@@ -15,20 +15,20 @@ const DIR = new THREE.Vector3(1, 0, 0.48).normalize();                    // 斜
 
 export default {
   id: 'forceeffect',
-  fig: '图7.1-4',
-  title: '力的作用效果',
-  stampText: '观察',
+  fig: '',
+  title: 'آثار القوة',
+  stampText: 'رصد',
   predict: {
-    q: '让小铁球从斜面上滚下，在它运动路径的<b>侧旁</b>放一个磁体（图7.1-4 乙）。<br>小铁球会——',
-    hint: '课本第 3 页「演示」',
-    options: ['仍然沿直线运动', '运动方向向磁体一侧偏', '立刻停下来'],
+    q: 'ندع كرة حديدية صغيرة تتدحرج على سطح مائل، ونضع مغناطيساً <b>بجانب</b> مسار حركتها.<br>الكرة الحديدية…',
+    hint: 'القوى والتوازن · تأثير القوة في حركة جسم',
+    options: ['تتابع حركتها على خط مستقيم', 'ينحرف اتجاه حركتها نحو المغناطيس', 'تتوقف فوراً'],
     answer: 1,
   },
   conclusion: {
     page: 7, rect: [62, 553, 360, 640],      // 课本第 3 页
-    quote: '在物理学中，物体由静止开始运动或由运动变为静止、物体运动的快慢或方向发生改变，这几种情况都是物体的运动状态发生了变化。上面的实验现象表明，力可以改变物体的运动状态。',
-    why: '磁体对小铁球有吸引力。磁体在小铁球的前方，吸引力沿着运动方向，小铁球越滚越快；磁体在侧旁，吸引力和运动方向不在一条直线上，小铁球的运动方向就偏向磁体；小铁球静止时，磁体靠近，它就由静止开始运动。磁体并没有接触小铁球——不接触的物体之间也可以有力的作用。',
-    src: '课本第 2–3 页 · 第七章 第1节 力',
+    quote: 'في الفيزياء، عندما يبدأ الجسم الحركة من السكون أو يتوقف بعد الحركة، أو تتغير سرعته أو اتجاه حركته، نقول إن حالته الحركية تغيرت. وتبيّن هذه التجربة أن القوة يمكن أن تغيّر الحالة الحركية للجسم.',
+    why: 'يجذب المغناطيس الكرة الحديدية. إذا كان المغناطيس أمام الكرة، فقوة الجذب باتجاه الحركة، فتزداد سرعة الكرة؛ وإذا كان بجانبها، فقوة الجذب ليست على حامل الحركة نفسه، فينحرف اتجاه حركة الكرة نحو المغناطيس؛ وإذا كانت الكرة ساكنة وقرّبنا المغناطيس، تبدأ الحركة من السكون. المغناطيس لم يلامس الكرة؛ أي أن القوة يمكن أن تؤثر بين أجسام غير متلامسة.',
+    src: 'نموذج مُعرَّب عن مشروع Livebook',
   },
 
   create({ tag }) {
@@ -72,7 +72,7 @@ export default {
     magnet.add(mN, mS);
     magnet.position.set(TW / 2 - 0.05, TOP + 0.0055, TD / 2 - 0.04);
     group.add(magnet);
-    const mTag = tag('磁体', 'pill');
+    const mTag = tag('المغناطيس', 'pill');
     // ---- 运动轨迹（课本图里的虚线） ----
     const MAXP = 600;
     const trailGeo = new THREE.BufferGeometry();
@@ -115,10 +115,10 @@ export default {
     };
     resetBall(true);
 
-    const release = () => { if (S.mode !== 'ramp' || S.s > 0) resetBall(true); S.mode = 'rolling-ramp'; S.launched = true; W?.status('小铁球从斜面上滚下来……'); };
+    const release = () => { if (S.mode !== 'ramp' || S.s > 0) resetBall(true); S.mode = 'rolling-ramp'; S.launched = true; W?.status('تتدحرج الكرة الحديدية على السطح المائل…'); };
     const pointer = draggable(group, [
-      { obj: magnet, plane: 'xz', offset: TOP, keepOffset: true, hint: '拖动磁体，放到台面上的任意位置', onDrag: (p) => { magnet.position.set(clamp(p.x, -TW / 2 + 0.02, TW / 2 - 0.02), TOP + 0.0055, clamp(p.z, -TD / 2 + 0.012, TD / 2 - 0.012)); place(); } },
-      { obj: ball, plane: 'xz', offset: TOP, hint: '点一下：让小铁球从斜面滚下', onTap: () => { if (S.mode === 'ramp') release(); } },
+      { obj: magnet, plane: 'xz', offset: TOP, keepOffset: true, hint: 'اسحب المغناطيس، وضعه في أي مكان على الطاولة', onDrag: (p) => { magnet.position.set(clamp(p.x, -TW / 2 + 0.02, TW / 2 - 0.02), TOP + 0.0055, clamp(p.z, -TD / 2 + 0.012, TD / 2 - 0.012)); place(); } },
+      { obj: ball, plane: 'xz', offset: TOP, hint: 'انقر: دع الكرة تتدحرج على السطح المائل', onTap: () => { if (S.mode === 'ramp') release(); } },
     ], { tip: tag('', 'pill') });
 
     const magnetAccel = (p, out) => {
@@ -134,11 +134,11 @@ export default {
       view: { elev: 46, azim: 0, lookY: 0.2, margin: 1.0 },
       pointer,
       mount(ui) {
-        const out = readout([{ key: 'v', label: '小铁球的速度', unit: 'cm/s' }, { key: 'st', label: '运动状态' }]);
-        const btn = buttons([{ text: '让小铁球从斜面滚下', onClick: release }, { text: '把小铁球放在台面中间（静止）', ghost: true, onClick: () => { resetBall(false); W.status('小铁球静止在台面上。把磁体慢慢移近它。'); } }]);
-        ui.controls.append(note('<b>拖动磁体</b>放到台面上任意位置：放在小铁球运动的<b>前方</b>，或者放在它运动路径的<b>侧旁</b>。'), btn.el, out.el);
-        W = { out, status: (m) => ui.status(m), goal: goals(ui, [['start', '小铁球静止时，把磁体移近它'], ['speed', '磁体放在小铁球运动的前方'], ['turn', '磁体放在小铁球运动路径的侧旁']]) };
-        W.status('先把磁体放好，再点“让小铁球从斜面滚下”（也可以直接<b>点小铁球</b>）。');
+        const out = readout([{ key: 'v', label: 'سرعة الكرة الحديدية', unit: 'cm/s' }, { key: 'st', label: 'الحالة الحركية' }]);
+        const btn = buttons([{ text: 'دع الكرة تتدحرج على السطح المائل', onClick: release }, { text: 'ضع الكرة في منتصف الطاولة (ساكنة)', ghost: true, onClick: () => { resetBall(false); W.status('الكرة ساكنة على الطاولة. قرّب المغناطيس منها ببطء.'); } }]);
+        ui.controls.append(note('<b>اسحب المغناطيس</b> وضعه في أي مكان على الطاولة: <b>أمام</b> الكرة في اتجاه حركتها، أو <b>بجانب</b> مسارها.'), btn.el, out.el);
+        W = { out, status: (m) => ui.status(m), goal: goals(ui, [['start', 'قرّب المغناطيس من الكرة وهي ساكنة'], ['speed', 'ضع المغناطيس أمام الكرة في اتجاه حركتها'], ['turn', 'ضع المغناطيس بجانب مسار الكرة']]) };
+        W.status('ضع المغناطيس أولاً، ثم انقر «دع الكرة تتدحرج على السطح المائل» (أو <b>انقر على الكرة</b> مباشرة).');
       },
       update(dt) {
         const h = Math.min(dt, 1 / 30) * SLOW;
@@ -175,10 +175,10 @@ export default {
           }
           place();
           // 现象判断（只判断一次）
-          if (S.fromRest && S.v.length() > 0.03 && !S.seen.has('start')) { S.seen.add('start'); W?.goal.done('start'); W?.status('磁体靠近，静止的小铁球<b>由静止开始运动</b>了——磁体没有碰到它，却对它施加了力。'); }
+          if (S.fromRest && S.v.length() > 0.03 && !S.seen.has('start')) { S.seen.add('start'); W?.goal.done('start'); W?.status('اقترب المغناطيس، فـ<b>بدأت الكرة الساكنة تتحرك</b>؛ لم يلمسها المغناطيس، لكنه أثّر فيها بقوة.'); }
           if (S.launched && S.v0launch && !S.fromRest) {
-            if (S.maxTurn > 0.45 && !S.saidTurn && !S.saidSpeed) { S.saidTurn = true; S.seen.add('turn'); W?.goal.done('turn'); W?.status('小铁球的<b>运动方向</b>偏向了磁体——力改变了它的运动方向。'); }
-            else if (S.maxTurn < 0.25 && S.maxV > S.v0launch * 1.25 && !S.saidSpeed && !S.saidTurn) { S.saidSpeed = true; S.seen.add('speed'); W?.goal.done('speed'); W?.status('磁体在前方，小铁球<b>越滚越快</b>——力改变了它运动的快慢。'); }
+            if (S.maxTurn > 0.45 && !S.saidTurn && !S.saidSpeed) { S.saidTurn = true; S.seen.add('turn'); W?.goal.done('turn'); W?.status('انحرف <b>اتجاه حركة</b> الكرة نحو المغناطيس؛ القوة غيّرت اتجاه حركتها.'); }
+            else if (S.maxTurn < 0.25 && S.maxV > S.v0launch * 1.25 && !S.saidSpeed && !S.saidTurn) { S.saidSpeed = true; S.seen.add('speed'); W?.goal.done('speed'); W?.status('المغناطيس أمامها، فـ<b>ازدادت سرعة</b> الكرة؛ القوة غيّرت سرعة حركتها.'); }
           }
         }
         {
@@ -188,7 +188,7 @@ export default {
           if (show) { const L = Math.min(0.05, 0.008 + a.length() * 0.012); fArrow.set(new THREE.Vector3(ball.position.x, TOP + R, ball.position.z), a.clone().setLength(L)); tF.loc(group, ball.position.x + a.x / a.length() * (L + 0.01), TOP + R + 0.012, ball.position.z + a.z / a.length() * (L + 0.01)).text('<i>F</i>'); }
         }
         W?.out.set('v', (S.mode === 'rolling-ramp' ? S.v0 : S.v.length()) * 100, 1);
-        W?.out.set('st', S.stuck ? '被磁体吸住，静止' : S.mode === 'rest' ? '静止' : S.mode === 'ramp' ? '在斜面顶上' : S.v.length() < 0.003 ? '停下来了' : '运动中');
+        W?.out.set('st', S.stuck ? 'جذبها المغناطيس، فهي ساكنة' : S.mode === 'rest' ? 'ساكنة' : S.mode === 'ramp' ? 'في أعلى السطح المائل' : S.v.length() < 0.003 ? 'توقفت' : 'في حركة');
       },
       debug: { S, magnet, release, resetBall },
     };

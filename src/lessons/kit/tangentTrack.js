@@ -23,11 +23,11 @@ function advance(p, length, curvature) {
 // 轨道模型和渲染器必须共用此几何，不能另给一套“正确出口方向”。
 export function tangentPath(count = 3) {
   if (!Number.isInteger(count) || count < 0 || count > TANGENT_SEGMENTS.length)
-    throw new RangeError('轨段数量应为 0 到 3 的整数');
+    throw new RangeError('عدد أجزاء السكة يجب أن يكون عدداً صحيحاً من 0 إلى 3');
   const segments = TANGENT_SEGMENTS.slice(0, count);
   const length = segments.reduce((sum, s) => sum + s.length, 0);
   function at(distance) {
-    if (!Number.isFinite(distance) || distance < 0) throw new RangeError('路程须为非负有限数');
+    if (!Number.isFinite(distance) || distance < 0) throw new RangeError('المسافة يجب أن تكون عدداً منتهياً غير سالب');
     let p = { ...TANGENT_START },
       remaining = distance;
     for (const segment of segments) {
@@ -43,10 +43,10 @@ export function tangentPath(count = 3) {
 
 export function tangentTrial({ count = 3, speed = 0.36, resistance = 0.08, startDistance = 0 } = {}) {
   if (!(Number.isFinite(speed) && speed >= 0 && Number.isFinite(resistance) && resistance >= 0))
-    throw new RangeError('速度和等效减速度须为非负有限数');
+    throw new RangeError('السرعة والتباطؤ المكافئ يجب أن يكونا عددين منتهيين غير سالبين');
   const path = tangentPath(count);
   if (!Number.isFinite(startDistance) || startDistance < 0 || startDistance > path.length)
-    throw new RangeError('释放位置须在已安装轨道内');
+    throw new RangeError('موضع الإفلات يجب أن يكون ضمن السكة المركّبة');
   const stopTime = speed === 0 ? 0 : resistance > 0 ? speed / resistance : Infinity;
   const stopDistance =
     startDistance + (resistance > 0 ? (speed * speed) / (2 * resistance) : speed === 0 ? 0 : Infinity);
@@ -56,7 +56,7 @@ export function tangentTrial({ count = 3, speed = 0.36, resistance = 0.08, start
     : 0;
   const exitTime = reachesExit ? (2 * (path.length - startDistance)) / (speed + exitSpeed) : null;
   function at(time) {
-    if (!(Number.isFinite(time) && time >= 0)) throw new RangeError('时间须为非负有限数');
+    if (!(Number.isFinite(time) && time >= 0)) throw new RangeError('الزمن يجب أن يكون عدداً منتهياً غير سالب');
     const t = Math.min(time, stopTime);
     const distance = startDistance + speed * t - 0.5 * resistance * t * t;
     const velocity = Math.max(0, speed - resistance * t);
@@ -73,7 +73,7 @@ export function tangentTrial({ count = 3, speed = 0.36, resistance = 0.08, start
   // 留痕按等路程采样，不随显示帧率改变；只包含已经走过的纸面轨迹。
   // 最后一点始终是当前球心投影。出口恰好纳入，避免跨出口画直弦。
   function trace(time, spacing = 0.0015) {
-    if (!(Number.isFinite(spacing) && spacing > 0)) throw new RangeError('采样间距须为正有限数');
+    if (!(Number.isFinite(spacing) && spacing > 0)) throw new RangeError('تباعد العيّنات يجب أن يكون عدداً منتهياً موجباً');
     const end = at(time).distance;
     const distances = [startDistance];
     for (let s = startDistance + spacing; s < end; s += spacing) distances.push(s);

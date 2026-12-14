@@ -32,7 +32,7 @@ export function gliderTrial({ m1, m2, launch, restitution, x1 = -0.46, x2 = 0 })
       restitution <= 1
     )
   )
-    throw new RangeError('滑块应在导轨上分开，左块向右接近右块。');
+    throw new RangeError('يجب أن تكون الزالقتان منفصلتين على السكة، والزالقة اليسرى تقترب من اليمنى نحو اليمين.');
   const collision = (x2 - x1 - GLIDER_LENGTH) / launch;
   const after = impactSpeeds(m1, m2, launch, 0, restitution);
   const starts = [x1, x2],
@@ -81,7 +81,7 @@ export function collisionMeasurements(masses, times, directions) {
     !times.every((t) => Number.isFinite(t) && t > 0.05) ||
     !directions.every((d) => d === 1 || d === -1)
   )
-    throw new RangeError('质量、三次计时和方向须有效');
+    throw new RangeError('يجب أن تكون الكتلة والأزمنة الثلاثة والاتجاه صالحة');
   const speeds = times.map((t) => (FLAG_WIDTH * 1000) / t);
   const velocities = speeds.map((v, i) => v * directions[i]);
   const energy = (v) => [0.5 * masses[0] * v[0] ** 2, 0.5 * masses[0] * v[2] ** 2 + 0.5 * masses[1] * v[1] ** 2];

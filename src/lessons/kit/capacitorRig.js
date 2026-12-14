@@ -186,8 +186,8 @@ export function capacitorRig() {
   sw.children.filter(o => o.geometry?.type === 'PlaneGeometry').forEach(o => { o.visible = false; });
   nameplate(group, '1', 0.014, at(throws[0])[0], -0.087, 0.009);
   nameplate(group, '2', 0.014, at(throws[1])[0], -0.087, 0.009);
-  nameplate(group, '电阻 R', 0.043, -0.011, 0.12);
-  nameplate(group, '电容器 C', 0.060, 0.125, 0.081);
+  nameplate(group, 'المقاومة R', 0.043, -0.011, 0.12);
+  nameplate(group, 'المكثفة C', 0.060, 0.125, 0.081);
   const grip = new THREE.Mesh(new THREE.SphereGeometry(0.0095, 16, 12), new THREE.MeshBasicMaterial({ visible: false }));
   grip.userData.pick = true;
   grip.position.copy(handle.position);

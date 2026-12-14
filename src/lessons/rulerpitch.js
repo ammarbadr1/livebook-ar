@@ -12,18 +12,18 @@ const SEG = 40;
 
 export default {
   id: 'rulerpitch',
-  fig: '图2.2-2',
-  title: '钢尺振动：音调和响度',
+  fig: 'الصف التاسع · التجربة 21',
+  title: 'اهتزاز المسطرة الفولاذية: حدّة الصوت وشدّته',
   predict: {
-    q: '把钢尺紧按在桌面上，拨动伸出桌边的一端。<br>伸出桌边的部分变短后，再用同样的力拨动，声音会怎样？',
-    hint: '课本第 37 页「想想做做」',
-    options: ['音调变高', '音调变低', '声音变大，音调不变'],
+    q: 'اضغط المسطرة الفولاذية بقوة على سطح الطاولة، واهزز طرفها البارز عن حافة الطاولة.<br>إذا قصّرت الجزء البارز ثم هززته بالقوة نفسها، فماذا يحدث للصوت؟',
+    hint: 'الاهتزازات والأمواج · دراسة خصائص الصوت',
+    options: ['يصبح أحدّ', 'يصبح أغلظ', 'يعلو الصوت وتبقى حدّته كما هي'],
     answer: 0,
   },
   conclusion: {
-    quote: '频率决定声音的音调，频率高则音调高，频率低则音调低。',
-    why: '物体在 1 s 内振动的次数叫作<b>频率</b>，单位是赫兹（Hz）。钢尺伸出桌边越短，振动越快，频率越高，音调越高。用力越大，钢尺振动的幅度（<b>振幅</b>）越大，声音的<b>响度</b>越大。伸出得太长时，钢尺振动得太慢（低于 20 Hz），人耳就听不到了——这是<b>次声波</b>。',
-    src: '课本第 37–40 页 · 第二章 第2节 声音的特性',
+    quote: 'التواتر يحدد حدّة الصوت (ارتفاعه): كلما زاد التواتر كان الصوت أحدّ، وكلما قلّ كان أغلظ.',
+    why: 'عدد الاهتزازات التي يُنجزها الجسم في ثانية واحدة يُسمّى <b>التواتر</b>، وواحدته الهرتز \u2066(Hz)\u2069. كلما قصُر الجزء البارز من المسطرة اهتزت أسرع، فيزداد التواتر ويصبح الصوت أحدّ. وكلما هززتها بقوة أكبر كبُرت <b>سعة</b> اهتزازها، فتزداد <b>شدة</b> الصوت. وإذا كان الجزء البارز طويلاً جداً اهتزت المسطرة ببطء شديد (أقل من \u206620 Hz\u2069) فلا تسمعها الأذن البشرية، وهذه <b>أمواج تحت صوتية</b>.',
+    src: 'المنهاج: الصف التاسع · الاهتزازات والأمواج · التجربة 21 — نموذج مُعرَّب عن مشروع Livebook',
   },
 
   create({ tag }) {
@@ -84,8 +84,8 @@ export default {
     group.add(grip, tipPick);
     let x0 = null;
     const pointer = draggable(group, [
-      { obj: grip, plane: 'xz', offset: 0.04, hint: '左右推拉：改变伸出桌边的长度', onStart: (p) => { x0 = p ? { x: p.x, L: S.L } : null; }, onDrag: (p) => { if (!x0) return; S.L = clamp(Math.round((x0.L + (p.x - x0.x)) * 200) / 200, 0.04, 0.22); S.amp = 0; G?.syncL?.(); bend(); } },
-      { obj: tipPick, plane: 'xy', offset: 0, hint: '往下按住，再松手：拨一下（按得越深越用力）', onStart: () => { S.amp = 0; S.press = 0; }, onDrag: (p) => { S.press = clamp((0.04 - p.y) / 0.03, 0, 1); S.phase = -Math.PI / 2; S.amp = S.press; bend(); }, onEnd: () => { if (S.press > 0.05) { S.ampSet = Math.max(0.1, S.press); G?.syncA?.(); pluck(); S.phase = -Math.PI / 2; } S.press = 0; } },
+      { obj: grip, plane: 'xz', offset: 0.04, hint: 'اسحب يميناً ويساراً: لتغيير طول الجزء البارز', onStart: (p) => { x0 = p ? { x: p.x, L: S.L } : null; }, onDrag: (p) => { if (!x0) return; S.L = clamp(Math.round((x0.L + (p.x - x0.x)) * 200) / 200, 0.04, 0.22); S.amp = 0; G?.syncL?.(); bend(); } },
+      { obj: tipPick, plane: 'xy', offset: 0, hint: 'اضغط للأسفل ثم أفلِت: لهزّ المسطرة (كلما ضغطت أعمق كانت الهزّة أقوى)', onStart: () => { S.amp = 0; S.press = 0; }, onDrag: (p) => { S.press = clamp((0.04 - p.y) / 0.03, 0, 1); S.phase = -Math.PI / 2; S.amp = S.press; bend(); }, onEnd: () => { if (S.press > 0.05) { S.ampSet = Math.max(0.1, S.press); G?.syncA?.(); pluck(); S.phase = -Math.PI / 2; } S.press = 0; } },
     ], { tip: tag('', 'pill') });
 
     return {
@@ -97,39 +97,39 @@ export default {
         let last = null;
         const cmp = buttons([0, 1, 2].map(() => ({ text: '', ghost: true, onClick: () => {} })));
         cmp.el.hidden = true;
-        const out = readout([{ key: 'f', label: '振动频率', unit: 'Hz', secret: '先自己听' }, { key: 'a', label: '振幅' }]);
-        const ls = slider('伸出桌边的长度', { min: 4, max: 22, step: 0.5, value: 12, fmt: (v) => `${v} cm`, onInput: (v) => { S.L = v / 100; S.amp = 0; bend(); } });
-        const as = slider('拨动的力度', { min: 10, max: 100, value: 60, fmt: (v) => (v < 35 ? '轻轻拨' : v > 75 ? '用力拨' : '中等'), onInput: (v) => { S.ampSet = v / 100; } });
-        const btn = buttons([{ text: '🎵 拨一下', onClick: () => pluck() }]);
+        const out = readout([{ key: 'f', label: 'تواتر الاهتزاز', unit: 'Hz', secret: 'استمع أولاً' }, { key: 'a', label: 'السعة' }]);
+        const ls = slider('طول الجزء البارز', { min: 4, max: 22, step: 0.5, value: 12, fmt: (v) => `${v} سم`, onInput: (v) => { S.L = v / 100; S.amp = 0; bend(); } });
+        const as = slider('قوة الهزّ', { min: 10, max: 100, value: 60, fmt: (v) => (v < 35 ? 'هزّ خفيف' : v > 75 ? 'هزّ قوي' : 'متوسط'), onInput: (v) => { S.ampSet = v / 100; } });
+        const btn = buttons([{ text: '🎵 اهزز المسطرة', onClick: () => pluck() }]);
         const scope = h('canvas', { width: 680, height: 200, style: 'width:100%;height:100px;border-radius:9px;display:block;margin-bottom:10px' });
-        const tb = table(['伸出长度/cm', '振动快慢', '音调（你听到的）', '振幅', '响度（你听到的）']);
-        ui.controls.append(cmp.el, note('也可以直接动手：<b>左右推拉桌上那段钢尺</b>改变伸出长度；<b>把伸出去的尖端往下按住再松手</b>就是拨一下。'), ls.el, as.el, btn.el, out.el, h('div', { class: 'ctl-label' }, '声音的波形（示波器）'), scope, note('电脑要打开声音。'));
+        const tb = table(['الطول البارز/سم', 'سرعة الاهتزاز', 'حدّة الصوت (كما تسمعها)', 'السعة', 'شدة الصوت (كما تسمعها)']);
+        ui.controls.append(cmp.el, note('يمكنك العمل باليد مباشرة: <b>اسحب الجزء الموجود على الطاولة يميناً ويساراً</b> لتغيير الطول البارز؛ و<b>اضغط الطرف البارز للأسفل ثم أفلِته</b> لتهزّ المسطرة.'), ls.el, as.el, btn.el, out.el, h('div', { class: 'ctl-label' }, 'شكل موجة الصوت (راسم الاهتزاز)'), scope, note('شغّل الصوت في جهازك.'));
         ui.data.append(tb.el);
         G = {
           out, scope, syncL: () => ls.set(S.L * 100), syncA: () => as.set(Math.round(S.ampSet * 100)),
-          goal: goals(ui, [['pitch', '伸出长度不同，各拨一次，比较音调'], ['loud', '伸出长度不变，用不同的力拨，比较响度'], ['infra', '让钢尺伸出很长，看看还能不能听到']]),
+          goal: goals(ui, [['pitch', 'هزّ المسطرة بأطوال بارزة مختلفة وقارن حدّة الصوت'], ['loud', 'أبقِ الطول البارز ثابتاً، وهزّها بقوى مختلفة وقارن شدة الصوت'], ['infra', 'اجعل الجزء البارز طويلاً جداً، وانظر هل ما زلت تسمع الصوت']]),
           after: (audible) => {
             const f = S.f, lvl = S.ampSet, L = Math.round(S.L * 100);
             const prev = last; last = { f, lvl, L, audible };
-            if (!audible) { tb.add([L.toFixed(0), '很慢（看得见在振动）', '听不到', lvl > 0.6 ? '大' : '小', '—']); G.goal.done('infra'); ui.status('钢尺在振动，可是<b>听不到</b>声音：它振动得太慢了（1 s 不到 20 次），这是次声波。'); return; }
-            if (!prev || !prev.audible) { tb.add([L.toFixed(0), '', '（第一次，作为比较的标准）', lvl > 0.6 ? '大' : lvl < 0.35 ? '小' : '中', '']); ui.status('记住这个声音。现在<b>改变伸出的长度</b>（或者只改变拨的力度）再拨一下，和它比一比。'); return; }
+            if (!audible) { tb.add([L.toFixed(0), 'بطيء جداً (ترى الاهتزاز بعينك)', 'لا يُسمع', lvl > 0.6 ? 'كبيرة' : 'صغيرة', '—']); G.goal.done('infra'); ui.status('المسطرة تهتز، لكنك <b>لا تسمع</b> صوتاً: اهتزازها بطيء جداً (أقل من 20 اهتزازة في الثانية)، وهذه أمواج تحت صوتية.'); return; }
+            if (!prev || !prev.audible) { tb.add([L.toFixed(0), '', '(المرة الأولى، مرجع للمقارنة)', lvl > 0.6 ? 'كبيرة' : lvl < 0.35 ? 'صغيرة' : 'متوسطة', '']); ui.status('تذكّر هذا الصوت. الآن <b>غيّر الطول البارز</b> (أو غيّر قوة الهزّ فقط) واهزز المسطرة مرة أخرى وقارن.'); return; }
             const sameL = prev.L === L, sameA = Math.abs(prev.lvl - lvl) < 0.12;
-            if (!sameL && !sameA) return ui.status('长度和力度同时变了，没法比较是哪个引起的变化。<b>每次只改变一个</b>（控制变量）。');
-            if (sameL && sameA) return ui.status('和上一次一样：再改变伸出长度或拨的力度试试。');
-            const ask = sameA ? { q: '和上一次比，这次的<b>音调</b>——', opts: ['更高', '更低', '差不多'], right: f > prev.f * 1.08 ? 0 : f < prev.f / 1.08 ? 1 : 2 } : { q: '和上一次比，这次的<b>响度</b>（声音的大小）——', opts: ['更大', '更小', '差不多'], right: lvl > prev.lvl ? 0 : 1 };
+            if (!sameL && !sameA) return ui.status('تغيّر الطول وقوة الهزّ معاً، فلا يمكن معرفة أيّهما سبّب التغيير. <b>غيّر متغيراً واحداً فقط في كل مرة</b> (ضبط المتغيرات).');
+            if (sameL && sameA) return ui.status('مثل المرة السابقة تماماً: جرّب تغيير الطول البارز أو قوة الهزّ.');
+            const ask = sameA ? { q: 'مقارنةً بالمرة السابقة، <b>حدّة الصوت</b> هذه المرة…', opts: ['أحدّ', 'أغلظ', 'تقريباً كما هي'], right: f > prev.f * 1.08 ? 0 : f < prev.f / 1.08 ? 1 : 2 } : { q: 'مقارنةً بالمرة السابقة، <b>شدة الصوت</b> هذه المرة…', opts: ['أكبر', 'أصغر', 'تقريباً كما هي'], right: lvl > prev.lvl ? 0 : 1 };
             cmp.btns.forEach((bt, j) => { bt.textContent = ask.opts[j]; bt.onclick = () => {
-              if (j !== ask.right) return ui.status('再听一次（点“拨一下”）。看看钢尺振动得快还是慢、幅度大还是小。');
+              if (j !== ask.right) return ui.status('استمع مرة أخرى (انقر «اهزز المسطرة»). لاحظ: هل تهتز المسطرة بسرعة أم ببطء؟ وهل سعتها كبيرة أم صغيرة؟');
               cmp.el.hidden = true;
               const word = ask.opts[j];
-              if (sameA) { tb.add([L.toFixed(0), f > prev.f ? '更快' : '更慢', word, '同上', '同上']); G.goal.done('pitch'); ui.status(`伸出${L < prev.L ? '短' : '长'}了，振动${f > prev.f ? '更快' : '更慢'}，音调${word}。`); }
-              else { tb.add([L.toFixed(0), '同上', '同上', lvl > prev.lvl ? '更大' : '更小', word]); G.goal.done('loud'); ui.status(`拨得${lvl > prev.lvl ? '更用力' : '更轻'}，振幅${lvl > prev.lvl ? '更大' : '更小'}，响度${word}；音调没变。`); }
+              if (sameA) { tb.add([L.toFixed(0), f > prev.f ? 'أسرع' : 'أبطأ', word, 'كما سبق', 'كما سبق']); G.goal.done('pitch'); ui.status(`صار الجزء البارز ${L < prev.L ? 'أقصر' : 'أطول'}، فأصبح الاهتزاز ${f > prev.f ? 'أسرع' : 'أبطأ'}، وحدّة الصوت: ${word}.`); }
+              else { tb.add([L.toFixed(0), 'كما سبق', 'كما سبق', lvl > prev.lvl ? 'أكبر' : 'أصغر', word]); G.goal.done('loud'); ui.status(`هززتها ${lvl > prev.lvl ? 'بقوة أكبر' : 'بقوة أقل'}، فصارت السعة ${lvl > prev.lvl ? 'أكبر' : 'أصغر'}، وشدة الصوت: ${word}؛ أما حدّته فلم تتغير.`); }
             }; });
             cmp.el.hidden = false;
             ui.status(ask.q);
           },
         };
         this._G = G;
-        ui.status('把钢尺紧按在桌边，<b>按住伸出去的尖端往下压，再松手</b>（或点“拨一下”）。听一听。');
+        ui.status('اضغط المسطرة على حافة الطاولة، و<b>اضغط طرفها البارز للأسفل ثم أفلِته</b> (أو انقر «اهزز المسطرة»). واستمع.');
       },
       update(dt) {
         const f = freq();
@@ -139,15 +139,15 @@ export default {
         if (!S.press) S.amp *= Math.exp(-dt * 2.2);
         bend();
         grip.position.set(-0.06, 0.042, 0); tipPick.position.set(S.L - 0.01, 0.04, 0);
-        tL.loc(group, S.L / 2, 0.06, 0.02).text(`伸出 ${(S.L * 100).toFixed(1)} cm`);
+        tL.loc(group, S.L / 2, 0.06, 0.02).text(`بارز ${(S.L * 100).toFixed(1)} سم`);
         tF.loc(group, 0, -9, 0);
         const G = this._G;
         if (!G) return;
         G.out.set('f', f, 0);
-        G.out.set('a', S.amp > 0.05 ? (S.amp > 0.5 ? '大' : S.amp > 0.2 ? '中' : '小') : '—');
+        G.out.set('a', S.amp > 0.05 ? (S.amp > 0.5 ? 'كبيرة' : S.amp > 0.2 ? 'متوسطة' : 'صغيرة') : '—');
         // 示波器：用合成波形显示（周期数 ∝ 频率，高度 ∝ 振幅）
         const cycles = Math.max(0.6, f / 30);
-        drawScope(G.scope, synthWave(1024, (x) => S.amp * Math.sin(x * cycles * Math.PI * 2)), { gain: 1.2, label: f < 20 ? '低于 20 Hz：听不到' : '' });
+        drawScope(G.scope, synthWave(1024, (x) => S.amp * Math.sin(x * cycles * Math.PI * 2)), { gain: 1.2, label: f < 20 ? 'أقل من \u206620 Hz\u2069: لا يُسمع' : '' });
       },
       dispose() { tone?.stop(); },
     };

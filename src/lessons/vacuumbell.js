@@ -8,18 +8,18 @@ import { draggable } from './kit/interact.js';
 
 export default {
   id: 'vacuumbell',
-  fig: '图2.1-4',
-  title: '真空罩中的闹钟',
+  fig: '',
+  title: 'منبّه داخل ناقوس مفرّغ',
   predict: {
-    q: '把正在响铃的闹钟放在玻璃罩内，用抽气机逐渐抽出罩内的空气，<br>听到的铃声会怎样？',
-    hint: '课本第 33 页「演示」',
-    options: ['越来越大', '越来越小', '不变'],
+    q: 'نضع منبّهاً يرنّ داخل ناقوس زجاجي، ونسحب الهواء من داخله تدريجياً بمضخة تفريغ.<br>كيف يصبح صوت الجرس الذي نسمعه؟',
+    hint: 'الحرارة والضوء والصوت · انتقال الصوت في الأوساط المختلفة',
+    options: ['يعلو أكثر فأكثر', 'يضعف أكثر فأكثر', 'لا يتغير'],
     answer: 1,
   },
   conclusion: {
-    quote: '声音的传播需要物质，物理学中把这样的物质叫作介质；真空不能传声。',
-    why: '罩内的空气越来越少，传到外面的铃声越来越小；重新放进空气，声音又变大了。由此可以推理：如果罩内一点空气也没有，就听不到铃声了。气体、液体、固体都可以传播声音。',
-    src: '课本第 33–34 页 · 第二章 第1节 声音的产生与传播',
+    quote: 'يحتاج انتشار الصوت إلى مادة، ونسمّي هذه المادة في الفيزياء وسطاً؛ والفراغ لا ينقل الصوت.',
+    why: 'كلما قلّ الهواء داخل الناقوس ضعف صوت الجرس الواصل إلى الخارج؛ وإذا أعدنا إدخال الهواء علا الصوت من جديد. ومن ذلك نستنتج أنه لو لم يبقَ داخل الناقوس أي هواء، لما سمعنا صوت الجرس. والغازات والسوائل والأجسام الصلبة كلها تنقل الصوت.',
+    src: 'نموذج مُعرَّب عن مشروع Livebook',
   },
 
   create({ tag }) {
@@ -106,9 +106,9 @@ export default {
     const A = {};
     jar.raycast = () => {};          // 玻璃罩是透明的：点它就是点里面的闹钟
     const pointer = draggable(group, [], { tip: tag('', 'pill'), taps: [
-      { obj: clock, hint: () => (S.ringing ? '点一下：关掉闹钟' : '点一下：让闹钟响（罩上玻璃罩之前先打开）'), onTap: () => A.ring?.() },
-      { obj: pump, hint: () => (S.pump < 0 ? '点一下：停止抽气' : '点一下：开动抽气机，抽出罩里的空气'), onTap: () => { S.pump = S.pump < 0 ? 0 : -1; } },
-      { obj: knob, hint: () => (S.pump > 0 ? '点一下：关上阀门' : '点一下：打开阀门，放进空气'), onTap: () => { S.pump = S.pump > 0 ? 0 : 1; } },
+      { obj: clock, hint: () => (S.ringing ? 'انقر: أطفئ المنبّه' : 'انقر: شغّل رنين المنبّه (شغّله قبل تغطيته بالناقوس الزجاجي)'), onTap: () => A.ring?.() },
+      { obj: pump, hint: () => (S.pump < 0 ? 'انقر: أوقف السحب' : 'انقر: شغّل مضخة التفريغ، واسحب الهواء من الناقوس'), onTap: () => { S.pump = S.pump < 0 ? 0 : -1; } },
+      { obj: knob, hint: () => (S.pump > 0 ? 'انقر: أغلق الصمام' : 'انقر: افتح الصمام، وأدخل الهواء'), onTap: () => { S.pump = S.pump > 0 ? 0 : 1; } },
     ] });
 
     return {
@@ -117,11 +117,11 @@ export default {
       size: { w: 0.42, d: 0.18, h: 0.18 },
       view: { elev: 14, azim: -14, lookY: 0.45, margin: 1.06 },
       mount(ui) {
-        const out = readout([{ key: 'p', label: '罩内气压（与大气压相比）' }, { key: 'v', label: '传到罩外的声音' }]);
+        const out = readout([{ key: 'p', label: 'الضغط داخل الناقوس (بالنسبة إلى الضغط الجوي)' }, { key: 'v', label: 'الصوت الواصل إلى خارج الناقوس' }]);
         const scope = h('canvas', { width: 680, height: 200, style: 'width:100%;height:100px;border-radius:9px;display:block;margin-bottom:10px' });
-        A.ring = () => { bell ||= new Bell(); S.ringing = !S.ringing; bell.ring(S.ringing); b1.btns[0].textContent = S.ringing ? '🔕 关掉闹钟' : '🔔 让闹钟响'; if (S.ringing && S.p > 0.9) ui.status('闹钟响了。现在<b>点抽气机</b>（或“抽气”按钮），把玻璃罩里的空气慢慢抽出来，边抽边听。'); };
-        const b1 = buttons([{ text: '🔔 让闹钟响', onClick: () => A.ring() }]);
-        const b2 = buttons([{ text: '抽气', onClick: () => { S.pump = -1; } }, { text: '停', ghost: true, onClick: () => { S.pump = 0; } }, { text: '放进空气', ghost: true, onClick: () => { S.pump = 1; } }]);
+        A.ring = () => { bell ||= new Bell(); S.ringing = !S.ringing; bell.ring(S.ringing); b1.btns[0].textContent = S.ringing ? '🔕 أطفئ المنبّه' : '🔔 شغّل رنين المنبّه'; if (S.ringing && S.p > 0.9) ui.status('رنّ المنبّه. الآن <b>انقر على مضخة التفريغ</b> (أو على زر «اسحب الهواء»)، لتسحب الهواء من الناقوس الزجاجي ببطء، واستمع أثناء السحب.'); };
+        const b1 = buttons([{ text: '🔔 شغّل رنين المنبّه', onClick: () => A.ring() }]);
+        const b2 = buttons([{ text: 'اسحب الهواء', onClick: () => { S.pump = -1; } }, { text: 'توقف', ghost: true, onClick: () => { S.pump = 0; } }, { text: 'أدخل الهواء', ghost: true, onClick: () => { S.pump = 1; } }]);
         const q = buttons([0, 1, 2].map(() => ({ text: '', ghost: true, onClick: () => {} })));
         q.el.hidden = true;
         A.q = q;
@@ -130,9 +130,9 @@ export default {
           q.btns.forEach((b, j) => { b.textContent = opts[sh[j]]; b.onclick = () => { if (sh[j]) return ui.status(hint); q.el.hidden = true; ok(); }; });
           q.el.hidden = false; ui.status(text);
         };
-        ui.controls.append(b1.el, b2.el, q.el, out.el, h('div', { class: 'ctl-label' }, '罩外接收到的声音（示波器）'), scope, note('电脑要打开声音。也可以直接<b>点闹钟</b>、<b>点抽气机</b>、<b>点罩顶的阀门</b>。'));
-        G = { out, scope, status: (m) => ui.status(m), goal: goals(ui, [['ring', '让闹钟响起来'], ['pump', '把罩内的空气抽到很少'], ['refill', '再放进空气']]) };
-        ui.status('玻璃罩里放着一个闹钟。先让闹钟响起来（<b>点闹钟</b>），再开始抽气。');
+        ui.controls.append(b1.el, b2.el, q.el, out.el, h('div', { class: 'ctl-label' }, 'الصوت المستقبَل خارج الناقوس (راسم الاهتزاز)'), scope, note('شغّل الصوت في جهازك. ويمكنك أيضاً <b>النقر على المنبّه</b> و<b>على مضخة التفريغ</b> و<b>على الصمام في أعلى الناقوس</b> مباشرة.'));
+        G = { out, scope, status: (m) => ui.status(m), goal: goals(ui, [['ring', 'اجعل المنبّه يرنّ'], ['pump', 'اسحب الهواء من الناقوس حتى يصبح قليلاً جداً'], ['refill', 'أدخل الهواء من جديد']]) };
+        ui.status('في الناقوس الزجاجي منبّه. اجعله يرنّ أولاً (<b>انقر على المنبّه</b>)، ثم ابدأ سحب الهواء.');
       },
       update(dt, t) {
         S.t += dt;
@@ -168,20 +168,20 @@ export default {
         }
         mol.instanceMatrix.needsUpdate = true;
         needle.rotation.z = 1.2 - S.p * 2.4;
-        tP.text(S.pump < 0 ? '抽气中…' : S.pump > 0 ? '进气中…' : '');
+        tP.text(S.pump < 0 ? 'السحب جارٍ…' : S.pump > 0 ? 'الإدخال جارٍ…' : '');
         tP.show(S.pump !== 0);
         if (!G) return;
         G.out.set('p', `${Math.round(S.p * 100)}%`);
-        G.out.set('v', !S.ringing ? '（闹钟没响）' : vol > 0.6 ? '很响' : vol > 0.25 ? '变小了' : vol > 0.06 ? '很微弱' : '几乎听不到');
+        G.out.set('v', !S.ringing ? '(المنبّه لا يرنّ)' : vol > 0.6 ? 'عالٍ جداً' : vol > 0.25 ? 'ضعف' : vol > 0.06 ? 'ضعيف جداً' : 'يكاد لا يُسمع');
         const wave = bell && S.ringing ? bell.wave() : new Float32Array(1024);
         drawScope(G.scope, wave, { gain: 3 });
         if (S.ringing) G.goal.done('ring');
         // 学生自己说听到 / 看到了什么
         // 抽气题还没答，空气又放进去了（或闹钟关了）：题目问的是“抽得很少的时候”，现在条件已经不是了——撤题，重新抽
-        if (S.askedPump && !G.goal.has('pump') && !A.q.el.hidden && (S.p > 0.2 || !S.ringing)) { S.askedPump = false; A.q.el.hidden = true; G.status('罩里的空气已经不是“很少”了，刚才那道题作废。把空气抽到很少，再听一听。'); }
-        if (S.ringing && S.p < 0.1 && !S.askedPump) { S.askedPump = true; A.ask('罩里的空气已经抽得很少了。和刚开始比，听到（示波器上看到）的铃声——', ['变小了，几乎听不到', '没有变化', '变大了'], '听一听，再看看示波器上的波形和闹钟：锤子还在敲吗？传出来的声音怎样？', () => { G.goal.done('pump'); G.status('对：锤子还在敲铃，可是空气越少，传出来的声音越小。现在<b>点罩顶的阀门</b>（或“放进空气”），把空气放回去。'); }); }
-        if (S.askedRefill && !G.goal.has('refill') && !A.q.el.hidden && (S.p < 0.6 || !S.ringing)) { S.askedRefill = false; A.q.el.hidden = true; G.status('罩里的空气又变少了，刚才那道题作废。'); }
-        if (S.ringing && S.minP < 0.1 && S.p > 0.8 && G.goal.has('pump') && !S.askedRefill) { S.askedRefill = true; A.ask('把空气放回去以后，铃声——', ['又变大了', '还是听不到', '比一开始还大'], '再听一听、看一看示波器。', () => { G.goal.done('refill'); G.status('对：空气多了，声音又大了。推想：如果罩里一点空气也没有，就听不到铃声——<b>声音的传播需要介质，真空不能传声</b>。'); }); }
+        if (S.askedPump && !G.goal.has('pump') && !A.q.el.hidden && (S.p > 0.2 || !S.ringing)) { S.askedPump = false; A.q.el.hidden = true; G.status('لم يعد الهواء في الناقوس «قليلاً جداً»، فأُلغي السؤال السابق. اسحب الهواء حتى يصبح قليلاً جداً، ثم استمع مرة أخرى.'); }
+        if (S.ringing && S.p < 0.1 && !S.askedPump) { S.askedPump = true; A.ask('سُحب معظم الهواء من الناقوس. بالمقارنة مع البداية، فإن صوت الجرس الذي تسمعه (وتراه على راسم الاهتزاز)…', ['ضعف، ويكاد لا يُسمع', 'لم يتغير', 'علا'], 'استمع، ثم انظر إلى الموجة على راسم الاهتزاز وإلى المنبّه: هل ما زالت المطرقة تقرع؟ وكيف أصبح الصوت الخارج؟', () => { G.goal.done('pump'); G.status('صحيح: المطرقة ما زالت تقرع الجرس، لكن كلما قلّ الهواء ضعف الصوت الخارج. الآن <b>انقر على الصمام في أعلى الناقوس</b> (أو «أدخل الهواء»)، لتعيد الهواء.'); }); }
+        if (S.askedRefill && !G.goal.has('refill') && !A.q.el.hidden && (S.p < 0.6 || !S.ringing)) { S.askedRefill = false; A.q.el.hidden = true; G.status('قلّ الهواء في الناقوس مرة أخرى، فأُلغي السؤال السابق.'); }
+        if (S.ringing && S.minP < 0.1 && S.p > 0.8 && G.goal.has('pump') && !S.askedRefill) { S.askedRefill = true; A.ask('بعد إعادة الهواء، فإن صوت الجرس…', ['علا من جديد', 'ما زال لا يُسمع', 'صار أعلى مما كان في البداية'], 'استمع مرة أخرى، وانظر إلى راسم الاهتزاز.', () => { G.goal.done('refill'); G.status('صحيح: زاد الهواء فعلا الصوت من جديد. نستنتج: لو لم يبقَ في الناقوس أي هواء لما سمعنا صوت الجرس؛ <b>فانتشار الصوت يحتاج إلى وسط، والفراغ لا ينقل الصوت</b>.'); }); }
       },
       dispose() { bell?.stop(); },
     };

@@ -8,20 +8,20 @@ import { note, table, buttons, chart, h } from './kit/ui.js';
 const MIN_CYCLES = 10;
 export default {
   id: 'freespring',
-  fig: '图2.2-3',
-  title: '测量弹簧振子的周期',
-  stampText: '测量',
+  fig: 'الصف التاسع · التجربة 18',
+  title: 'قياس زمن دور النواس المرن',
+  stampText: 'قياس',
   predict: {
-    q: '原钢球的释放距离减半，弹簧仍在弹性范围内，周期会怎样？',
-    options: ['基本不变', '也减半', '变为两倍'],
+    q: 'إذا أنقصنا مسافة إفلات الكرة الفولاذية إلى النصف، وبقي النابض ضمن حد المرونة، فماذا يحدث لزمن الدور؟',
+    options: ['لا يتغير تقريباً', 'ينقص إلى النصف أيضاً', 'يصبح ضعفين'],
     answer: 0,
-    hint: '用同一装置、同一计时方法比较两组，保留测量的差别。',
+    hint: 'قارن المجموعتين بالجهاز نفسه وطريقة التوقيت نفسها، واحتفظ بفروق القياس.',
   },
   conclusion: {
     page: 42, rect: [216.58, 55.77, 531.65, 118.88],
-    quote: '通过这个实验你会发现，弹簧振子的振动周期与其振幅无关。不仅弹簧振子的简谐运动，所有简谐运动的周期均与其振幅无关。',
-    why: '钢球原来静止的位置是平衡位置。由多次全振动的总时间t与次数n得到T=t/n；改变释放距离后复测，不用理论周期替换停表读数。位移每隔0.04s取一点可看出近似正弦变化；本装置保留微弱阻尼，因此振幅会缓慢减小。理想简谐运动忽略这一耗散。',
-    src: '课本第 38 页 · 第二章 第2节 简谐运动的描述',
+    quote: 'من هذه التجربة تجد أن زمن دور اهتزاز النواس المرن لا يتعلق بسعة الاهتزاز. وليس هذا خاصاً بالنواس المرن، فزمن دور كل حركة توافقية بسيطة لا يتعلق بسعتها.',
+    why: 'الموضع الذي كانت الكرة ساكنة فيه هو موضع التوازن. نحصل على زمن الدور من الزمن الكلي t لعدة اهتزازات كاملة وعددها n: \u2066T = t/n\u2069؛ وبعد تغيير مسافة الإفلات نعيد القياس، ولا نستبدل بقراءة الساعة زمن الدور النظري. أخذ موضع الكرة كل \u20660.04 s\u2069 يُظهر تغيّراً جيبياً تقريباً؛ ويحتفظ هذا الجهاز بتخامد ضعيف، لذا تتناقص السعة ببطء، أما الحركة التوافقية المثالية فتهمل هذا الضياع.',
+    src: 'المنهاج: الصف التاسع · الاهتزازات والأمواج · التجربة 18 — نموذج مُعرَّب عن مشروع Livebook',
   },
   create(ctx) {
     const model = new FreeSpring(),
@@ -55,20 +55,20 @@ export default {
       steps: [
         {
           id: 'release',
-          title: '拉开释放',
-          todo: '看尺上0刻线与球心齐平。向下拉原钢球3–5cm，松手。',
+          title: 'السحب والإفلات',
+          todo: 'تأكد أن خط الصفر على المسطرة يحاذي مركز الكرة. اسحب الكرة الفولاذية للأسفل 3–5 سم ثم أفلتها.',
           target: () => aim,
         },
-        { id: 'time', title: '多周期计时', todo: '按停表，数至少10次全振动，再同向过零停表。', target: () => aim },
-        { id: 'half', title: '振幅减半', todo: '抓住原球，对照原尺拉到第一次距离的一半，再松手。', target: () => aim },
-        { id: 'retime', title: '再次计时', todo: '用同一停表与计数方法复测，保留两组原记录。', target: () => aim },
+        { id: 'time', title: 'التوقيت لعدة أدوار', todo: 'شغّل الساعة، وعُدّ 10 اهتزازات كاملة على الأقل، ثم أوقفها عندما تعبر الكرة الصفر بالاتجاه نفسه.', target: () => aim },
+        { id: 'half', title: 'إنقاص السعة إلى النصف', todo: 'أمسك الكرة نفسها، واسحبها حسب المسطرة نفسها إلى نصف المسافة الأولى، ثم أفلتها.', target: () => aim },
+        { id: 'retime', title: 'التوقيت مرة أخرى', todo: 'أعِد القياس بالساعة نفسها وطريقة العدّ نفسها، واحتفظ بتسجيلي المجموعتين.', target: () => aim },
         {
           id: 'trace',
-          title: '等时位置记录',
-          todo: '展开笔记本，开始辅助等时记录，观察同一钢球的位移变化。',
+          title: 'تسجيل المواضع في أزمنة متساوية',
+          todo: 'افتح الدفتر، وابدأ التسجيل المساعد في أزمنة متساوية، ولاحظ تغيّر موضع الكرة نفسها.',
           target: () => aim,
         },
-        { id: 'compare', title: '比较结果', todo: '用原时间和次数算周期，比较两组与等时位置图。', target: () => aim },
+        { id: 'compare', title: 'مقارنة النتائج', todo: 'احسب زمن الدور من الزمن والعدد الأصليين، وقارن المجموعتين بخط المواضع البياني.', target: () => aim },
       ],
     });
     const say = (text, obj = null) => {
@@ -82,36 +82,36 @@ export default {
     const cm = (q) => (100 * q).toFixed(1);
     function guide() {
       if (pending)
-        return say('停表为 ' + pending.t.toFixed(2) + ' s。展开笔记本，填自己数的全振动次数，点“记录本轮”。');
+        return say('قراءة الساعة ' + pending.t.toFixed(2) + ' ثانية. افتح الدفتر، واكتب عدد الاهتزازات الكاملة الذي عددته، ثم انقر «سجّل هذه الجولة».');
       if (started)
         return say(
-          '起表时球向' +
-            (started.direction > 0 ? '下' : '上') +
-            '过0。来回一次才算1次，数满至少10次，同向过0再按橙色按钮。',
+          'عند تشغيل الساعة كانت الكرة تعبر الصفر نحو ' +
+            (started.direction > 0 ? 'الأسفل' : 'الأعلى') +
+            '. الذهاب والإياب معاً يُحسبان مرة واحدة؛ عُدّ 10 مرات على الأقل، ثم اضغط الزر البرتقالي عندما تعبر الصفر بالاتجاه نفسه.',
           rig.key,
         );
       if (model.held) return;
       if (samples.length === 2) {
-        if (model.recording?.active) return say('正在每0.04s记录原球位置，共2.4s。不要抓球；图上的点会依次增加。');
-        if (!bar.has('trace')) return say('两次计时已记下。展开笔记本，点“开始等时记录”；原球继续运动，不换球。');
-        if (!bar.has('compare')) return say('用原表的t÷n分别算周期，再比较两组与等时位置图。');
-        return say('已用同一钢球比较两种振幅。原记录保留，可再拉球或另录一段位置变化。');
+        if (model.recording?.active) return say('يُسجَّل موضع الكرة كل \u20660.04 s\u2069 مدة \u20662.4 s\u2069. لا تمسك الكرة؛ ستزداد النقاط على الخط البياني تباعاً.');
+        if (!bar.has('trace')) return say('سُجّل التوقيتان. افتح الدفتر وانقر «ابدأ التسجيل في أزمنة متساوية»؛ تستمر الكرة نفسها في حركتها دون تبديل.');
+        if (!bar.has('compare')) return say('احسب زمن الدور لكل مجموعة من t÷n في الجدول، ثم قارن المجموعتين بخط المواضع البياني.');
+        return say('قارنت سعتين مختلفتين بالكرة نفسها. التسجيلات الأصلية محفوظة، ويمكنك سحب الكرة من جديد أو تسجيل مقطع آخر من تغيّر المواضع.');
       }
       if (!release) {
         if (samples.length)
           return say(
-            '第一轮释放距离为' + cm(samples[0].q) + 'cm。抓住原球，拉到0下方约' + cm(halfTarget()) + 'cm，松手复测。',
+            'كانت مسافة الإفلات في الجولة الأولى ' + cm(samples[0].q) + ' سم. أمسك الكرة نفسها واسحبها إلى نحو ' + cm(halfTarget()) + ' سم تحت الصفر، ثم أفلتها وأعِد القياس.',
             rig.ball,
           );
         return say(
           near
-            ? '球心原来对着0。向下拖原钢球3–5cm，看球心对应的刻度，再松手。'
-            : '点竖尺近看球心与0刻线，再向下拉原钢球3–5cm、松手。',
+            ? 'كان مركز الكرة مقابل الصفر. اسحب الكرة للأسفل 3–5 سم، وانظر إلى التدريجة المقابلة لمركزها، ثم أفلتها.'
+            : 'انقر على المسطرة الشاقولية لترى مركز الكرة وخط الصفر عن قرب، ثم اسحب الكرة للأسفل 3–5 سم وأفلتها.',
           near ? rig.ball : rig.ruler,
         );
       }
-      if (!near) return say('钢球已释放。点停表近看，让球心、0刻线和按钮同时留在画面中。', rig.watch);
-      say('球心向上或向下经过0刻线时，按停表橙色按钮开始，记作第0次；记住方向。', rig.key);
+      if (!near) return say('أُفلتت الكرة. انقر على الساعة لتقترب منها، بحيث يبقى مركز الكرة وخط الصفر والزر في الصورة معاً.', rig.watch);
+      say('عندما يعبر مركز الكرة خط الصفر صعوداً أو نزولاً، اضغط الزر البرتقالي لتشغيل الساعة، واعتبرها المرة 0؛ وتذكّر الاتجاه.', rig.key);
     }
     function leave() {
       near = false;
@@ -134,7 +134,7 @@ export default {
       if (pending || !release || model.held || samples.length >= 2) return guide();
       const mark = springTimingMark(model);
       if (!started) {
-        if (!mark.atCenter) return say('现在还没经过0刻线。看球心，等它过0再按橙色按钮起表。', rig.key);
+        if (!mark.atCenter) return say('لم تعبر الكرة خط الصفر بعد. راقب مركزها، وانتظر حتى تعبر الصفر ثم اضغط الزر البرتقالي.', rig.key);
         started = mark;
         rig.display(0);
         guide();
@@ -146,8 +146,8 @@ export default {
       started = null;
       rig.display(elapsed);
       if (!valid)
-        return say('停表为' + elapsed.toFixed(2) + 's，但起停位置或方向不同。等球再次同向过0，重新起表。', rig.key);
-      if (n < MIN_CYCLES) return say('这次只有' + n + '次全振动。下次过0重新起表，数满至少10次再停。', rig.key);
+        return say('قراءة الساعة ' + elapsed.toFixed(2) + ' ثانية، لكن موضع التشغيل والإيقاف أو اتجاههما مختلفان. انتظر حتى تعبر الكرة الصفر بالاتجاه نفسه، وأعِد التشغيل.', rig.key);
+      if (n < MIN_CYCLES) return say('هذه المرة ' + n + ' اهتزازات كاملة فقط. أعِد تشغيل الساعة عند العبور التالي للصفر، وعُدّ 10 مرات على الأقل قبل الإيقاف.', rig.key);
       pending = { q: release.q, t: +elapsed.toFixed(2), n };
       countForm.hidden = false;
       guide();
@@ -155,7 +155,7 @@ export default {
     function saveCount() {
       if (!pending) return;
       if (countInput.valueAsNumber !== pending.n)
-        return say('所填次数与本轮同向过0次数不符。上下各过一次才算一个全振动；也可点“重新计时”再数。');
+        return say('العدد الذي كتبته لا يطابق عدد مرات العبور بالاتجاه نفسه في هذه الجولة. العبور مرة للأعلى ومرة للأسفل يساوي اهتزازة كاملة واحدة؛ ويمكنك أيضاً النقر على «أعِد التوقيت» والعدّ من جديد.');
       const row = { ...pending };
       samples.push(row);
       pending = null;
@@ -171,9 +171,9 @@ export default {
     function buildReport() {
       report.replaceChildren();
       periodInputs = [];
-      report.append(note('按原记录计算T=t/n，保留三位小数。释放位移是松手位置的辅助记录；时间是实际停表读数。'));
+      report.append(note('احسب \u2066T = t/n\u2069 من التسجيل الأصلي، بثلاث مراتب عشرية. إزاحة الإفلات تسجيل مساعد لموضع الإفلات؛ والزمن هو قراءة الساعة الفعلية.'));
       samples.forEach((s, i) => {
-        const label = '第' + (i + 1) + '组周期 / s';
+        const label = 'زمن دور المجموعة ' + (i + 1) + ' / ث';
         const input = h('input', { type: 'number', step: '0.001', 'aria-label': label, style: 'width:6em' });
         input.addEventListener('input', () => bar.undo('compare'));
         periodInputs.push(input);
@@ -181,19 +181,19 @@ export default {
       });
       compare = h(
         'select',
-        { 'aria-label': '振幅与周期' },
-        h('option', { value: '' }, '选择两组比较结果'),
-        h('option', { value: 'same' }, '周期近似相同'),
-        h('option', { value: 'half' }, '周期也减半'),
-        h('option', { value: 'double' }, '周期变为两倍'),
+        { 'aria-label': 'السعة وزمن الدور' },
+        h('option', { value: '' }, 'اختر نتيجة مقارنة المجموعتين'),
+        h('option', { value: 'same' }, 'زمنا الدور متساويان تقريباً'),
+        h('option', { value: 'half' }, 'زمن الدور نقص إلى النصف أيضاً'),
+        h('option', { value: 'double' }, 'زمن الدور صار ضعفين'),
       );
       shape = h(
         'select',
-        { 'aria-label': '等时位置图' },
-        h('option', { value: '' }, '选择位置图的特点'),
-        h('option', { value: 'sine' }, '围绕0近似正弦变化'),
-        h('option', { value: 'line' }, '位移随时间匀速增加'),
-        h('option', { value: 'equal' }, '每隔相同时间移动相同距离'),
+        { 'aria-label': 'خط المواضع البياني في أزمنة متساوية' },
+        h('option', { value: '' }, 'اختر خاصية خط المواضع البياني'),
+        h('option', { value: 'sine' }, 'تغيّر جيبي تقريباً حول الصفر'),
+        h('option', { value: 'line' }, 'تزداد الإزاحة بانتظام مع الزمن'),
+        h('option', { value: 'equal' }, 'تتحرك مسافات متساوية في أزمنة متساوية'),
       );
       for (const el of [compare, shape]) el.addEventListener('change', () => bar.undo('compare'));
       report.append(
@@ -201,9 +201,9 @@ export default {
         h('div', { class: 'read-row' }, shape),
         buttons([
           {
-            text: '核对比较',
+            text: 'تحقق من المقارنة',
             onClick() {
-              if (!bar.has('trace')) return say('先点“开始等时记录”，完成一段没有手干预的位置记录再比较。');
+              if (!bar.has('trace')) return say('انقر أولاً «ابدأ التسجيل في أزمنة متساوية»، وأكمل تسجيل مقطع دون تدخل اليد، ثم قارن.');
               if (
                 periodInputs.some(
                   (input, i) =>
@@ -211,9 +211,9 @@ export default {
                     Math.abs(input.valueAsNumber - samples[i].t / samples[i].n) > 0.0006,
                 )
               )
-                return say('每组用自己的停表总时间除以全振动次数，保留三位小数；不要填理论周期。');
+                return say('قسّم الزمن الكلي لكل مجموعة على عدد اهتزازاتها الكاملة، بثلاث مراتب عشرية؛ ولا تكتب زمن الدور النظري.');
               if (compare.value !== 'same' || shape.value !== 'sine')
-                return say('对照两组算出的周期和位置点：位移变化并非匀速，释放距离减半也没有使周期减半。');
+                return say('قارن زمني الدور المحسوبين ونقاط المواضع: الإزاحة لا تتغير بانتظام، وإنقاص مسافة الإفلات إلى النصف لم ينقص زمن الدور إلى النصف.');
               bar.done('compare');
               guide();
             },
@@ -224,22 +224,22 @@ export default {
     }
     function startTrace() {
       if (samples.length < 2) return guide();
-      if (model.recording?.active) return say('这一段还在记录；先等待结束或点“停止本段”。');
+      if (model.recording?.active) return say('هذا المقطع ما زال قيد التسجيل؛ انتظر انتهاءه أو انقر «أوقف هذا المقطع».');
       if (
         model.held ||
         Math.hypot(model.q, model.v / Math.sqrt(model.parameters.stiffness / model.parameters.mass)) < 0.008
       )
-        return say('钢球已接近停住。先向下拉开原球一点再松手，然后开始记录。', rig.ball);
+        return say('الكرة تكاد تتوقف. اسحبها للأسفل قليلاً ثم أفلتها، وبعدها ابدأ التسجيل.', rig.ball);
       model.startRecording({ interval: 0.04, duration: 2.4 });
       const plot = chart({
         x: { label: 't / s', min: 0, max: 2.4 },
-        y: { label: 'x / cm（向下为正）', min: -6, max: 6 },
+        y: { label: '\u2066x / cm\u2069 (الاتجاه للأسفل موجب)', min: -6, max: 6 },
         series: [{ color: '#397d90', points: [], line: false, dots: true }],
         height: 210,
         preserveAspect: true,
-        legend: '每0.04s一点；由同一球的实际位置辅助记录，不是相机照片。',
+        legend: 'نقطة كل \u20660.04 s\u2069؛ تسجيل مساعد للموضع الفعلي للكرة نفسها، وليس صورة من كاميرا.',
       });
-      const status = note('第' + (traces.length + 1) + '段 · 记录中');
+      const status = note('المقطع ' + (traces.length + 1) + ' · التسجيل جارٍ');
       activeTrace = { plot, status, count: -1, finished: false, valid: false };
       traces.push(activeTrace);
       traceNote.append(status, plot.el);
@@ -259,10 +259,10 @@ export default {
         const crossings = points.slice(1).filter((s, i) => s.q * points[i].q < 0).length;
         a.valid = !a.interrupted && points.at(-1).t >= 2.39 && !points.some((s) => s.held) && crossings >= 4;
         a.status.textContent =
-          '第' +
+          'المقطع ' +
           traces.length +
-          '段 · ' +
-          (a.valid ? '完整自由振动记录' : '提前停止或有手干预；原记录保留，可另录一段');
+          ' · ' +
+          (a.valid ? 'تسجيل كامل لاهتزاز حر' : 'توقّف مبكراً أو تدخّلت اليد؛ التسجيل الأصلي محفوظ، ويمكنك تسجيل مقطع آخر');
         if (a.valid) bar.done('trace');
         guide();
       }
@@ -289,8 +289,8 @@ export default {
             if (!from) return;
             model.move(initialQ - (p.y - from.y));
             rig.pose();
-            if (samples.length === 1) say('球心对准0下方约' + cm(halfTarget()) + 'cm，再松手；用原来同一把尺。');
-            else say('看球心对应的刻度，向下拉开3–5cm，松手释放。');
+            if (samples.length === 1) say('اجعل مركز الكرة مقابل نحو ' + cm(halfTarget()) + ' سم تحت الصفر، ثم أفلت؛ واستعمل المسطرة نفسها.');
+            else say('انظر إلى التدريجة المقابلة لمركز الكرة، واسحبها للأسفل 3–5 سم، ثم أفلتها.');
           },
           onEnd(moved) {
             model.release();
@@ -348,17 +348,17 @@ export default {
       mount(panel) {
         ui = panel;
         bar.attach(ui);
-        log = table(['组', '松手位移 / cm（辅助）', '全振动次数', '停表 / s']);
+        log = table(['المجموعة', 'إزاحة الإفلات / سم (مساعد)', 'عدد الاهتزازات الكاملة', 'الساعة / ث']);
         log.el.hidden = true;
-        countInput = h('input', { type: 'number', step: '1', 'aria-label': '全振动次数', style: 'width:6em' });
+        countInput = h('input', { type: 'number', step: '1', 'aria-label': 'عدد الاهتزازات الكاملة', style: 'width:6em' });
         countForm = h(
           'div',
           {},
-          h('div', { class: 'read-row' }, h('label', {}, '全振动次数 ', countInput)),
+          h('div', { class: 'read-row' }, h('label', {}, 'عدد الاهتزازات الكاملة ', countInput)),
           buttons([
-            { text: '记录本轮', onClick: saveCount },
+            { text: 'سجّل هذه الجولة', onClick: saveCount },
             {
-              text: '重新计时',
+              text: 'أعِد التوقيت',
               onClick() {
                 pending = started = null;
                 countForm.hidden = true;
@@ -373,11 +373,11 @@ export default {
         recordArea = h(
           'div',
           {},
-          note('辅助等时记录：同一球继续运动，每0.04s取实际位移。每一段原记录单独保留。'),
+          note('تسجيل مساعد في أزمنة متساوية: تستمر الكرة نفسها في حركتها، ويؤخذ موضعها الفعلي كل \u20660.04 s\u2069. كل مقطع يُحفظ تسجيله الأصلي على حدة.'),
           buttons([
-            { text: '开始等时记录', onClick: startTrace },
+            { text: 'ابدأ التسجيل في أزمنة متساوية', onClick: startTrace },
             {
-              text: '停止本段',
+              text: 'أوقف هذا المقطع',
               onClick() {
                 model.stopRecording();
                 drawTrace();
@@ -390,12 +390,12 @@ export default {
         ui.data.append(countForm, log.el, recordArea, report);
         ui.notes.append(
           note(
-            '点竖尺或停表近看；拖钢球再松手。球心同向经过0刻线时按橙色按钮起停表，上下各经过一次才是一次全振动。10次是本活页的计时要求，教材要求取较多次数。',
+            'انقر على المسطرة الشاقولية أو الساعة لتقترب منهما؛ واسحب الكرة ثم أفلتها. اضغط الزر البرتقالي لتشغيل الساعة وإيقافها عندما يعبر مركز الكرة خط الصفر بالاتجاه نفسه؛ العبور مرة للأعلى ومرة للأسفل اهتزازة كاملة واحدة. العدد 10 هو الحد الأدنى في هذا النموذج، والأفضل عدد أكبر.',
           ),
           note(
-            '轻弹簧在线性弹性范围内，忽略其质量，保留微弱空气阻尼。球被抓住时会停下，松手后从该位置重新振动；不会自动换球或重置原记录。',
+            'نابض خفيف ضمن حد المرونة الخطية، وكتلته مهملة، مع تخامد ضعيف بمقاومة الهواء. تتوقف الكرة عندما تُمسَك، وبعد الإفلات تبدأ الاهتزاز من ذلك الموضع؛ ولا تُستبدل الكرة ولا تُمحى التسجيلات الأصلية تلقائياً.',
           ),
-          buttons([{ text: '全部重做', onClick: reset }]).el,
+          buttons([{ text: 'إعادة كل شيء', onClick: reset }]).el,
         );
         guide();
       },

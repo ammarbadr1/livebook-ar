@@ -71,19 +71,19 @@ function pickBox(w, h, d) {
 
 export default {
   id: 'forceaddition',
-  fig: '图3.4-3',
-  title: '探究两个互成角度的力的合成规律',
-  stampText: '探究',
+  fig: 'الصف التاسع · التجربة 3',
+  title: 'دراسة تركيب قوتين متلاقيتين',
+  stampText: 'استقصاء',
   predict: {
-    q: '两个力一起把圆环拉到 O 点。换成一个力，仍把圆环拉到 O 点。这个力的大小和方向跟那两个力有什么关系？',
-    options: ['大小等于两个拉力之和', '大小和方向由两个拉力共同决定', '方向总跟较大的拉力相同'],
+    q: 'قوتان معاً تشدّان الحلقة إلى النقطة O. نستبدل بهما قوة واحدة تشدّ الحلقة إلى النقطة O نفسها. ما علاقة شدة هذه القوة وحاملها بالقوتين؟',
+    options: ['شدتها تساوي مجموع شدتي القوتين', 'شدتها واتجاهها تحددهما القوتان معاً', 'اتجاهها دائماً هو اتجاه القوة الأكبر'],
     answer: 1,
   },
   conclusion: {
     page: 77, rect: [63.78, 613.94, 378.79, 698.32],
-    quote: '通过多次的实验探究我们会发现，两个力合成时，如果以表示这两个力的有向线段为邻边作平行四边形，这两个邻边之间的对角线就代表合力的大小和方向（图3.4-4）。这个规律叫作平行四边形定则 （parallelogram rule）。',
-    why: '同一根橡皮条的固定端不动，圆环两次停在同一个 O 点，橡皮条的伸长和方向都相同。环平衡时，两表拉力的矢量和与单表拉力相等。读数和环心复位都有误差，按本轮单表读数画出的箭头与作图所得的对角线可能略有偏差。',
-    src: '课本第 73 页 · 第三章 第4节 力的合成和分解',
+    quote: 'بتكرار التجربة نجد أنه عند تركيب قوتين، إذا رسمنا متوازي أضلاع ضلعاه المتجاوران هما القطعتان الموجّهتان اللتان تمثلان القوتين، فإن القطر المحصور بين هذين الضلعين يمثّل شدة المحصلة واتجاهها. تُسمّى هذه القاعدة قاعدة متوازي الأضلاع.',
+    why: 'الطرف الثابت للشريط المطاطي نفسه لا يتحرك، والحلقة تتوقف في المرتين عند النقطة O نفسها، فيكون استطالة الشريط واتجاهه متماثلين. عند توازن الحلقة يساوي المجموعُ المتجهي لقوتي المقياسين قوةَ المقياس الواحد. في القراءة وفي إعادة الحلقة إلى موضعها أخطاء، لذا قد يختلف قليلاً السهم المرسوم من قراءة المقياس الواحد عن القطر الناتج من الرسم.',
+    src: 'المنهاج: الصف التاسع · الميكانيك والطاقة · التجربة 3 — نموذج مُعرَّب عن مشروع Livebook',
   },
   create(ctx) {
     const group = new THREE.Group(),
@@ -149,9 +149,9 @@ export default {
     });
     const meterRest = -meters[0].mesh.hookEnd + CORD_LENGTH + 0.009;
 
-    const steps = [['pair', '测两个分力'], ['single', '测等效的单个力'], ['draw', '作图比较'], ['repeat', '换夹角检验']];
+    const steps = [['pair', 'قياس القوتين المركِّبتين'], ['single', 'قياس القوة الواحدة المكافئة'], ['draw', 'المقارنة بالرسم'], ['repeat', 'التحقق بزاوية أخرى']];
     const rounds = [];
-    const rows = table(['组', '夹角', 'F₁ / N', 'F₂ / N', '单表 / N', '作图 / N'], { note: 'F₁、F₂ 和单表 F 均为模拟测力计读数。' });
+    const rows = table(['المجموعة', 'الزاوية', 'F₁ / N', 'F₂ / N', 'المقياس الواحد \u2066/ N\u2069', 'بالرسم \u2066/ N\u2069'], { note: '\u2066F₁\u2069 و\u2066F₂\u2069 والقوة الواحدة F كلها قراءات مقياس قوة محاكى.' });
     const calculation = h('p', { class: 'note' });
     for (const note of [rows.el.querySelector('.note'), calculation]) {
       note.style.color = '#594f40';
@@ -177,7 +177,7 @@ export default {
     const headerPaper = h('style', {}, 'body.theme-day #hud-top .brand{background:#fff7e5;padding:5px 8px;border-radius:3px}');
     const fieldName = h('span');
     const form = h('form', { onsubmit(e) { e.preventDefault(); if (phase === 'measure') recordLength(); else recordGauge(); } },
-      h('label', {}, fieldName, field), h('button', { type: 'submit', class: 'go', style: 'width:auto;margin:0' }, '记下'));
+      h('label', {}, fieldName, field), h('button', { type: 'submit', class: 'go', style: 'width:auto;margin:0' }, 'سجّل'));
     const enter = () => { if (ui?.step !== 1) ui?.go(1); };
     function say(text, obj) {
       const meter = meters.find(m => m.grip === obj);
@@ -315,7 +315,7 @@ export default {
       for (let zz = top + 0.034; zz <= bottom - 0.024; zz += gridSize())
         line({ x: left, z: zz }, { x: right, z: zz }, '#e8e6d9', 1.4);
       const groupNo = rounds.length + (phase === 'result' ? 0 : 1);
-      label('第 ' + groupNo + ' 组 · 力的图示', { x: left + 0.009, z: top + 0.022 }, '#534c42', 0.012);
+      label('المجموعة ' + groupNo + ' · تمثيل القوى', { x: left + 0.009, z: top + 0.022 }, '#534c42', 0.012);
       const key = { x: right - scale - 0.034, z: top + 0.016 };
       line(key, { x: key.x + scale, z: key.z }, '#534c42', 4);
       for (const dx of [0, gridSize(), scale])
@@ -341,7 +341,7 @@ export default {
         }
       }
       label('O', { x: origin.x - 0.012, z: origin.z + 0.004 }, '#554c41', 0.011);
-      [[colors[0], 'F₁'], [colors[1], 'F₂'], ['#278063', '单表 F'], ['#383933', '对角线']].forEach(([color, name], i) => {
+      [[colors[0], 'F₁'], [colors[1], 'F₂'], ['#278063', 'المقياس الواحد F'], ['#383933', 'القطر']].forEach(([color, name], i) => {
         if ((i === 2 && !single) || (i === 3 && phase !== 'result' && phase !== 'measure')) return;
         const a = { x: left + [0.009, 0.062, 0.113, 0.199][i], z: bottom - 0.011 };
         line(a, { x: a.x + 0.014, z: a.z }, color, 4, i === 3 ? [8, 5] : []);
@@ -375,49 +375,49 @@ export default {
       const tell = (s, obj) => say(prefix + s, obj);
       if (phase === 'pair') {
         const i = meters.findIndex(m => m.force < 0.32);
-        return i < 0 ? tell('两根绳已绷紧。点圆环，标下 O 和两条拉力的方向。', pick)
-          : tell('向外拖' + numbers[i] + '表，让两根绳斜着拉紧，圆环离开原位 E。', meters[i].grip);
+        return i < 0 ? tell('الخيطان مشدودان. انقر على الحلقة لتعلّم النقطة O واتجاهي القوتين.', pick)
+          : tell('اسحب المقياس ' + numbers[i] + ' نحو الخارج، ليُشدّ الخيطان مائلين وتبتعد الحلقة عن موضعها الأصلي E.', meters[i].grip);
       }
-      if (typeof near === 'number') return tell('每小格 0.2 N。读红针最接近的刻线，填入读数栏。');
+      if (typeof near === 'number') return tell('كل قسم صغير \u20660.2 N\u2069. اقرأ أقرب خط تدريج إلى المؤشر الأحمر، واكتبه في خانة القراءة.');
       if (phase === 'readPair') {
         const i = mark.values.findIndex(v => v === null);
-        return tell('点' + numbers[i] + '表读数，确定这支分力箭头的长度。', meters[i].grip);
+        return tell('انقر على المقياس ' + numbers[i] + ' واقرأه، لتحديد طول سهم هذه القوة المركِّبة.', meters[i].grip);
       }
-      if (phase === 'park') return tell('两个分力已记下。把②表拖到右下虚线框，撤去它的拉力。', meters[1].grip);
-      if (phase === 'release') return tell('把①表向 E 移近，直到细绳松弛、红针回零，再松手。', meters[0].grip);
-      if (phase === 'single') return tell('只拖①表，使环心对准 O 再松手，重现两表共同拉的效果。', meters[0].grip);
-      if (phase === 'readSingle') return tell('环心回到 O，橡皮条和两表拉时一样长，方向也相同。点①表读出等效的力。', meters[0].grip);
-      if (drawingPhase() && near !== 'paper') return tell('三个力已按同一标尺画出。点左下的力图，比较三支箭头。', sheet);
+      if (phase === 'park') return tell('سُجّلت القوتان المركِّبتان. اسحب المقياس ② إلى الإطار المنقّط أسفل اليمين لتزيل قوته.', meters[1].grip);
+      if (phase === 'release') return tell('قرّب المقياس ① نحو E حتى يرتخي الخيط ويعود المؤشر الأحمر إلى الصفر، ثم أفلته.', meters[0].grip);
+      if (phase === 'single') return tell('اسحب المقياس ① وحده حتى يصبح مركز الحلقة فوق O، ثم أفلته؛ هكذا تعيد الأثر نفسه الذي أحدثه المقياسان معاً.', meters[0].grip);
+      if (phase === 'readSingle') return tell('عاد مركز الحلقة إلى O، وطول الشريط المطاطي واتجاهه كما كانا مع المقياسين. انقر على المقياس ① لتقرأ القوة المكافئة.', meters[0].grip);
+      if (drawingPhase() && near !== 'paper') return tell('رُسمت القوى الثلاث بمقياس رسم واحد. انقر على رسم القوى أسفل اليسار وقارن الأسهم الثلاثة.', sheet);
       if (phase === 'measure') return near === 'paper'
-        ? tell('笔尖已吸附到交点。沿对角线读出长度，每大格分成十小格。')
-        : tell('点左下的力图，量出对角线的长度。', sheet);
-      if (phase === 'side') return tell('从蓝箭头尖拖出一条与棕箭头平行、同向、等长的边。', pen);
-      if (phase === 'diagonal') return tell('两组对边已平行且等长。从 O 拖到对角顶点，和绿色单表箭头比较。', pen);
+        ? tell('رأس القلم مثبّت على نقطة التقاطع. اقرأ طول القطر؛ كل قسم كبير مقسوم إلى عشرة أقسام صغيرة.')
+        : tell('انقر على رسم القوى أسفل اليسار، وقِس طول القطر.', sheet);
+      if (phase === 'side') return tell('اسحب من رأس السهم الأزرق ضلعاً موازياً للسهم البني، بالاتجاه نفسه والطول نفسه.', pen);
+      if (phase === 'diagonal') return tell('صار كل ضلعين متقابلين متوازيين ومتساويين. اسحب من O إلى الرأس المقابل، وقارن بسهم المقياس الواحد الأخضر.', pen);
       if (phase === 'result' && near === 'paper' && rounds.length === 1)
-        return tell(mark.comparison + '回到全景，换个夹角检验。');
-      if (rounds.length === 1) return tell('点左下的记录纸换一组，用不同夹角检验刚才的发现。', sheet);
-      return tell(rounds.every(r => r.close) ? '两组中，对角线的长度和方向都与单表所测接近。可以掀开课本结论了。'
-        : '两组已测完。对照单表箭头和对角线的偏差，再看课本结论。');
+        return tell(mark.comparison + 'عد إلى المنظر العام، وتحقق بزاوية أخرى.');
+      if (rounds.length === 1) return tell('انقر على ورقة التسجيل أسفل اليسار لتبدأ مجموعة جديدة، وتحقق مما وجدته بزاوية مختلفة.', sheet);
+      return tell(rounds.every(r => r.close) ? 'في المجموعتين، طول القطر واتجاهه قريبان مما قاسه المقياس الواحد. يمكنك الآن كشف الاستنتاج.'
+        : 'انتهى قياس المجموعتين. قارن الفرق بين سهم المقياس الواحد والقطر، ثم انظر في الاستنتاج.');
     }
     function noteRing() {
       enter();
       const dirs = meters.map(m => ({ ...m.dir })), angle = included(dirs);
       const slack = meters.find(m => m.force < 0.32);
-      if (slack) return say('至少一根红针的偏转太小。把这只表往外拖，让两个读数都清楚。', slack.grip);
-      if (angle < 16 || angle > 150) return say('两根绳几乎在一条直线上。改变拉的方向，留出明显的夹角。', meters[1].grip);
+      if (slack) return say('انحراف أحد المؤشرين الأحمرين صغير جداً. اسحب هذا المقياس نحو الخارج حتى تتضح القراءتان.', slack.grip);
+      if (angle < 16 || angle > 150) return say('الخيطان على استقامة واحدة تقريباً. غيّر اتجاه الشد واترك زاوية واضحة بينهما.', meters[1].grip);
       const along = unit(point.x - FIXED.x, point.z - FIXED.z);
       const net = (distance(point, FIXED) - RUBBER_LENGTH) * RUBBER_K;
       const hand = shift(point, along, meterRest + FM.PER_N * net);
       if (net > FM.MAX || meters.some(m => m.force > FM.MAX))
-        return say('拉力太大，测力计量程不够。把表向环移近些再标 O。', meters[0].grip);
+        return say('القوة كبيرة جداً، ومجال مقياس القوة لا يكفي. قرّب المقياس من الحلقة قليلاً ثم علّم O.', meters[0].grip);
       if (hand.x > 0.408 || Math.abs(hand.z) > 0.18)
-        return say('O 太靠纸边，单表没有拉伸的余地。把两表向环移近些再试。', meters[0].grip);
+        return say('النقطة O قريبة جداً من حافة الورقة، فلا يبقى للمقياس الواحد مجال للشد. قرّب المقياسين من الحلقة قليلاً وحاول مرة أخرى.', meters[0].grip);
       if (rounds.length && Math.abs(angle - rounds[0].angle) < 12)
-        return say('这次夹角和上一组太接近。把两根绳再张开或收拢一些。', meters[1].grip);
+        return say('الزاوية هذه المرة قريبة جداً من زاوية المجموعة السابقة. باعد بين الخيطين أو قرّبهما أكثر.', meters[1].grip);
       mark = { o: { ...point }, angle, dirs, values: [null, null] };
       scale = Math.min(0.077, 0.19 / (net + 0.25), 0.062 / Math.max(1, ...meters.map(m => Math.abs(m.dir.z) * (m.force + 0.1)), Math.abs(along.z) * (net + 0.15)));
       rows.add([String(rounds.length + 1), '≈' + Math.round(angle) + '°', '—', '—', '—', '—']);
-      phase = 'readPair'; drawPaper(); guide('O 和绳的方向已标好。');
+      phase = 'readPair'; drawPaper(); guide('عُلّمت النقطة O واتجاها الخيطين.');
     }
     function leave() {
       near = null; pencil = null; form.hidden = true;
@@ -425,7 +425,7 @@ export default {
     }
     function openGauge(i) {
       near = i; ui.fold(false); bar.near(true); form.hidden = false;
-      field.value = ''; fieldName.textContent = (phase === 'readSingle' ? '单表 F' : ['F₁', 'F₂'][i]) + ' / N';
+      field.value = ''; fieldName.textContent = (phase === 'readSingle' ? 'المقياس الواحد F' : ['F₁', 'F₂'][i]) + ' / N';
       const m = meters[i], narrow = innerWidth <= 760;
       const center = group.worldToLocal(m.mesh.localToWorld(new THREE.Vector3(0, narrow ? -0.132 : m.mesh.hookEnd / 2, 0.005)));
       const dist = narrow ? 0.405 : (0.015 - m.mesh.hookEnd) * 1.94;
@@ -436,11 +436,11 @@ export default {
       if (typeof near !== 'number') return;
       const m = meters[near], value = Number(field.value);
       if (!field.value.trim() || !Number.isFinite(value) || value < 0 || value > FM.MAX)
-        return say('这只表的量程是 0 到 5 N，请在量程内读数。');
+        return say('مجال هذا المقياس من 0 إلى \u20665 N\u2069، فاقرأ ضمن هذا المجال.');
       if (Math.abs(value * 5 - Math.round(value * 5)) > 1e-6)
-        return say('每小格是 0.2 N，请记下红针最接近的那一格。');
+        return say('كل قسم صغير \u20660.2 N\u2069؛ سجّل القسم الأقرب إلى المؤشر الأحمر.');
       if (Math.abs(m.force - value) > 0.100001)
-        return say((value > m.force ? '读大了。' : '读小了。') + '从标整数的长刻线向红针数，每小格是 0.2 N。');
+        return say((value > m.force ? 'القراءة أكبر من الصحيح.' : 'القراءة أصغر من الصحيح.') + 'عُدّ من خط التدريج الطويل المرقّم نحو المؤشر الأحمر؛ كل قسم صغير \u20660.2 N\u2069.');
       const i = near, row = rows.rows[rounds.length].slice();
       const last = phase === 'readSingle';
       row[last ? 4 : 2 + i] = value.toFixed(1);
@@ -453,7 +453,7 @@ export default {
         if (mark.values.every(n => n !== null)) { phase = 'park'; if (!rounds.length) bar.done('pair'); }
       }
       leave();
-      if (phase === 'readPair') guide('已按读数画出' + ['蓝', '棕'][i] + '箭头。');
+      if (phase === 'readPair') guide('رُسم حسب القراءة السهم ' + ['الأزرق', 'البني'][i] + '.');
     }
     function openSheet() {
       if (phase === 'result' && rounds.length === 1) { startRound(); return; }
@@ -469,8 +469,8 @@ export default {
       pencil = null;
       if (!snapped) {
         drawPaper();
-        return say(phase === 'side' ? '这条边和棕箭头还不相等或不平行。看着格线，从蓝箭头尖再画一次。'
-          : '这条线没有连到两条虚线的交点。从 O 再画一次。', pen);
+        return say(phase === 'side' ? 'هذا الضلع لا يساوي السهم البني أو لا يوازيه بعد. انظر إلى خطوط الشبكة وارسمه مرة أخرى من رأس السهم الأزرق.'
+          : 'هذا الخط لا يصل إلى نقطة تقاطع الخطين المنقّطين. ارسمه مرة أخرى من O.', pen);
       }
       if (phase === 'side') phase = 'diagonal';
       else {
@@ -481,21 +481,21 @@ export default {
     }
     function showLengthField() {
       ui.fold(false); form.hidden = false; field.value = '';
-      fieldName.textContent = '对角线长度 / 大格';
+      fieldName.textContent = 'طول القطر / قسم كبير';
     }
     function recordLength() {
       if (near !== 'paper') return;
       const end = vertex(), grids = Number(field.value);
       if (!(grids > 0) || Math.abs(grids - distance(origin, end) / gridSize()) > 0.11 ||
           Math.abs(grids * 10 - Math.round(grids * 10)) > 1e-6)
-        return say('从 O 旁的 0 刻线数到对角线末端，读到 0.1 大格。');
+        return say('عُدّ من خط الصفر بجانب O حتى نهاية القطر، واقرأ بدقة 0.1 قسم كبير.');
       const force = grids / 2;
       const direction = unit(end.x - origin.x, end.z - origin.z);
       const angle = included([direction, single.dir]);
       mark.close = angle <= 6 && Math.abs(force - single.value) <= 0.25;
-      mark.comparison = mark.close ? '对角线和单表箭头近乎重合。'
-        : '两支箭头的方向相差约 ' + Math.round(angle) + '°，长度偏差对应约 ' + Math.abs(force - single.value).toFixed(1) + ' N。';
-      calculation.textContent = '按图换算：' + grids + ' 大格 ÷ 2 大格 × 1 N = ' + force + ' N。';
+      mark.comparison = mark.close ? 'القطر وسهم المقياس الواحد متطابقان تقريباً.'
+        : 'يختلف اتجاه السهمين بنحو ' + Math.round(angle) + '°، وفرق الطول يعادل نحو ' + Math.abs(force - single.value).toFixed(1) + ' N.';
+      calculation.textContent = 'التحويل حسب الرسم: ' + grids + ' قسم كبير ÷ 2 قسم كبير × 1 N = ' + force + ' N.';
       const row = rows.rows[rounds.length].slice();
       row[5] = '≈' + force;
       rows.set(rounds.length, row); rounds.push(mark);
@@ -554,7 +554,7 @@ export default {
         (phase === 'park' && i === 1) || ((phase === 'release' || phase === 'single') && i === 0));
       return {
         obj: m.grip, anchor: m.mesh, plane: 'xz', offset: Y, keepOffset: true, enabled,
-        hint: () => !enabled() || ui?.step !== 1 ? '' : canRead(i) ? '点一下：读测力计' : phase === 'park' ? '拖动：放下②表' : phase === 'release' ? '向环推：放松①表' : phase === 'single' ? '拖动：拉环回 O' : '向外拖：拉紧细绳',
+        hint: () => !enabled() || ui?.step !== 1 ? '' : canRead(i) ? 'انقر: اقرأ مقياس القوة' : phase === 'park' ? 'اسحب: ضع المقياس ②' : phase === 'release' ? 'ادفع نحو الحلقة: أرخِ المقياس ①' : phase === 'single' ? 'اسحب: أعِد الحلقة إلى O' : 'اسحب نحو الخارج: شُدّ الخيط',
         onStart() { enter(); start = { handle: { ...m.handle }, dir: { ...m.dir }, contact: contact || { ...m.handle } }; },
         onTap() { if (canRead(i)) openGauge(i); },
         onDrag(p) {
@@ -564,25 +564,25 @@ export default {
           if (phase === 'single') {
             const atO = distance(point, mark.o) <= tol;
             hoop.material.color.set(atO ? 0x278063 : 0x4f6375);
-            if (atO) say('环心已对准 O，松手保留这个位置。', pick);
+            if (atO) say('مركز الحلقة فوق O الآن، أفلِت لتثبّت هذا الموضع.', pick);
             else guide();
           }
         },
         onEnd(moved) {
           if (!moved || canRead(i) || !start) return;
           if (phase === 'park') {
-            if (distance(m.handle, dock) > 0.016) return reject(m, '②表还没放进虚线框，细绳重新接上了。把表平放到框内。');
+            if (distance(m.handle, dock) > 0.016) return reject(m, 'المقياس ② لم يوضع في الإطار المنقّط بعد، فعاد الخيط مشدوداً. ضع المقياس مستوياً داخل الإطار.');
             lifted = false; m.handle = { ...dock }; m.dir = { x: 1, z: 0 };
-            phase = 'release'; updateRig(); drawPaper(); guide('②表已回零。');
+            phase = 'release'; updateRig(); drawPaper(); guide('عاد المقياس ② إلى الصفر.');
           } else if (phase === 'release') {
             if (m.force > 1e-6 || distance(point, m.handle) > meterRest - 0.003)
-              return reject(m, '细绳还没松弛。把①表再向 E 移近些。');
-            phase = 'single'; guide('两个拉力都已撤去。');
+              return reject(m, 'الخيط لم يرتخِ بعد. قرّب المقياس ① نحو E أكثر.');
+            phase = 'single'; guide('أُزيلت القوتان كلتاهما.');
           } else if (phase === 'single') {
             if (distance(point, mark.o) > tol) {
               const lengthOK = Math.abs(distance(point, FIXED) - distance(mark.o, FIXED)) <= tol;
-              return reject(m, lengthOK ? '橡皮条的长度接近了，方向还差一点。横向调整，让环心对准 O。'
-                : '环心还没回到 O，两次拉的效果不同。沿 GO 的方向调整拉力再试。');
+              return reject(m, lengthOK ? 'طول الشريط المطاطي صار قريباً، لكن الاتجاه ينقصه قليل. حرّك جانبياً حتى يصبح مركز الحلقة فوق O.'
+                : 'مركز الحلقة لم يعد إلى O بعد، فأثر الشدّتين مختلف. عدّل الشد على امتداد GO وحاول مرة أخرى.');
             }
             phase = 'readSingle'; guide();
           } else guide();
@@ -592,7 +592,7 @@ export default {
     const penEnabled = () => near === 'paper' && drawingPhase();
     drags.push({
       obj: pen, plane: 'xz', offset: paperY, enabled: penEnabled,
-      hint: () => penEnabled() && ui?.step === 1 ? phase === 'side' ? '拖动：补平行边' : '拖动：画对角线' : '',
+      hint: () => penEnabled() && ui?.step === 1 ? phase === 'side' ? 'اسحب: أكمل الضلع الموازي' : 'اسحب: ارسم القطر' : '',
       onDrag(p) {
         pencil = { x: clamp(p.x, -0.405, -0.12), z: clamp(p.z, 0.05, 0.25) };
         drawPaper();
@@ -603,8 +603,8 @@ export default {
     const sheetEnabled = () => near === null && (drawingPhase() || phase === 'measure' || phase === 'result');
     const desk = draggable(group, drags, {
       tip, taps: [
-        { obj: pick, enabled: ringEnabled, hint: () => ringEnabled() && ui?.step === 1 ? '点一下：标记环心' : '', onTap: noteRing },
-        { obj: sheet, enabled: sheetEnabled, hint: () => !sheetEnabled() || ui?.step !== 1 ? '' : phase === 'result' && rounds.length === 1 ? '点一下：换记录纸' : '点一下：凑近看图', onTap: openSheet },
+        { obj: pick, enabled: ringEnabled, hint: () => ringEnabled() && ui?.step === 1 ? 'انقر: علّم مركز الحلقة' : '', onTap: noteRing },
+        { obj: sheet, enabled: sheetEnabled, hint: () => !sheetEnabled() || ui?.step !== 1 ? '' : phase === 'result' && rounds.length === 1 ? 'انقر: ورقة تسجيل جديدة' : 'انقر: اقترب لرؤية الرسم', onTap: openSheet },
       ],
     });
     const pointer = { ...desk, items: () => desk.items().filter(item => item.enabled()),
@@ -623,7 +623,7 @@ export default {
       calculation.textContent = ''; lifted = false; scale = 0.04; point = { ...E }; form.hidden = true;
       hoop.material.color.set(0x4f6375);
       initialHandles(); updateRig(); drawPaper(); hideTip();
-      guide(rounds.length ? '换个夹角。' : '');
+      guide(rounds.length ? 'غيّر الزاوية.' : '');
     }
     function reset() {
       rounds.length = 0; rows.clear();
@@ -632,7 +632,7 @@ export default {
     }
     startRound();
     const submitReading = (name, value) => ({ name, run() {
-      if (typeof near !== 'number') throw Error('未进入读数视图');
+      if (typeof near !== 'number') throw Error('لم يُفتح عرض القراءة');
       field.value = String(value === undefined ? Math.round(meters[near].force * 5) / 5 : value);
       form.querySelector('button').click();
     } });
@@ -642,46 +642,46 @@ export default {
       return vec(shift(mark.o, d, meterRest + FM.PER_N * net));
     };
     const roundQA = (n, a, b) => [
-      { name: '拉第一只表', drag: meters[0].grip, to: vec(a) },
-      { name: '拉第二只表', drag: meters[1].grip, to: vec(b) },
-      { name: '标 O 和方向', tap: pick },
-      { name: '近看第一只表', tap: meters[0].grip },
-      ...(n === 1 ? [submitReading('误读第一只表', 4.8)] : []),
-      submitReading('记录第一个分力'),
-      { name: '近看第二只表', tap: meters[1].grip }, submitReading('记录第二个分力'),
-      ...(n === 1 ? [{ name: '放在框外', drag: meters[1].grip, to: vec({ x: 0.23, z: 0.145 }) }] : []),
-      { name: '撤去第二只表', drag: meters[1].grip, to: vec(dock) },
-      ...(n === 1 ? [{ name: '带着旧拉力直接拉回 O', drag: meters[0].grip, to: toO },
-        { name: '核对旧拉力尚未撤去', run() { if (phase !== 'release') throw Error('未放松就进入单表测量'); } }] : []),
-      { name: '放松第一只表', drag: meters[0].grip, to: vec(shift(E, unit(1, -0.52), meterRest - 0.021)) },
-      { name: '核对撤力和原标记', run() {
+      { name: 'شد المقياس الأول', drag: meters[0].grip, to: vec(a) },
+      { name: 'شد المقياس الثاني', drag: meters[1].grip, to: vec(b) },
+      { name: 'تعليم O والاتجاهين', tap: pick },
+      { name: 'الاقتراب من المقياس الأول', tap: meters[0].grip },
+      ...(n === 1 ? [submitReading('قراءة خاطئة للمقياس الأول', 4.8)] : []),
+      submitReading('تسجيل القوة المركِّبة الأولى'),
+      { name: 'الاقتراب من المقياس الثاني', tap: meters[1].grip }, submitReading('تسجيل القوة المركِّبة الثانية'),
+      ...(n === 1 ? [{ name: 'وضعه خارج الإطار', drag: meters[1].grip, to: vec({ x: 0.23, z: 0.145 }) }] : []),
+      { name: 'إزالة المقياس الثاني', drag: meters[1].grip, to: vec(dock) },
+      ...(n === 1 ? [{ name: 'الشد إلى O مباشرة مع بقاء القوة السابقة', drag: meters[0].grip, to: toO },
+        { name: 'تحقق: القوة السابقة لم تُزَل بعد', run() { if (phase !== 'release') throw Error('الانتقال إلى قياس المقياس الواحد دون إرخاء'); } }] : []),
+      { name: 'إرخاء المقياس الأول', drag: meters[0].grip, to: vec(shift(E, unit(1, -0.52), meterRest - 0.021)) },
+      { name: 'تحقق من إزالة القوى ومن العلامة الأصلية', run() {
         if (phase !== 'single' || distance(point, E) > tol || meters.some(m => m.force > 1e-6) ||
             distance(point, meters[0].handle) > meterRest - 0.003 || !mark.values.every(v => v > 0))
-          throw Error('两表未回零、细绳未松弛或记录丢失');
+          throw Error('المقياسان لم يعودا إلى الصفر، أو الخيط لم يرتخِ، أو ضاع التسجيل');
       } },
-      ...(n === 1 ? [{ name: '环心偏离 O 就松手', drag: meters[0].grip, to: vec({ x: 0.235, z: -0.045 }) }] : []),
-      { name: '单表拉回 O', drag: meters[0].grip, to: toO },
-      { name: '近看单表', tap: meters[0].grip }, submitReading('记录等效的力'),
-      { name: '近看三个力', tap: sheet },
-      ...(n === 1 ? [{ name: '平行边画短了', drag: pen, to: () => vec(forceTip(0), paperY).lerp(vec(vertex(), paperY), 0.45) }] : []),
-      { name: '补平行边', drag: pen, to: () => vec(vertex(), paperY) },
-      { name: '作对角线', drag: pen, to: () => vec(shift(vertex(), { x: 0, z: 1 }, 0.004), paperY) },
-      ...(n === 1 ? [{ name: '核对量图误读可重试', run() {
-        if (phase !== 'measure') throw Error('对角线未吸附到交点');
+      ...(n === 1 ? [{ name: 'الإفلات ومركز الحلقة بعيد عن O', drag: meters[0].grip, to: vec({ x: 0.235, z: -0.045 }) }] : []),
+      { name: 'إعادة الحلقة إلى O بالمقياس الواحد', drag: meters[0].grip, to: toO },
+      { name: 'الاقتراب من المقياس الواحد', tap: meters[0].grip }, submitReading('تسجيل القوة المكافئة'),
+      { name: 'الاقتراب من القوى الثلاث', tap: sheet },
+      ...(n === 1 ? [{ name: 'الضلع الموازي مرسوم أقصر', drag: pen, to: () => vec(forceTip(0), paperY).lerp(vec(vertex(), paperY), 0.45) }] : []),
+      { name: 'إكمال الضلع الموازي', drag: pen, to: () => vec(vertex(), paperY) },
+      { name: 'رسم القطر', drag: pen, to: () => vec(shift(vertex(), { x: 0, z: 1 }, 0.004), paperY) },
+      ...(n === 1 ? [{ name: 'تحقق: يمكن إعادة القياس بعد قراءة خاطئة للرسم', run() {
+        if (phase !== 'measure') throw Error('القطر غير مثبّت على نقطة التقاطع');
         field.value = '0.2'; form.requestSubmit();
-        if (form.hidden || rows.rows[0][5] !== '—') throw Error('误读已写入记录');
+        if (form.hidden || rows.rows[0][5] !== '—') throw Error('سُجّلت القراءة الخاطئة');
         leave();
-      } }, { name: '回到力图量取长度', tap: sheet }] : []),
-      { name: '按图读对角线长度', run() {
-        if (phase !== 'measure' || form.hidden || rows.rows[n - 1][5] !== '—') throw Error('量图前就填入结果');
+      } }, { name: 'العودة إلى رسم القوى لقياس الطول', tap: sheet }] : []),
+      { name: 'قراءة طول القطر من الرسم', run() {
+        if (phase !== 'measure' || form.hidden || rows.rows[n - 1][5] !== '—') throw Error('كتابة النتيجة قبل القياس على الرسم');
         const grids = Math.floor(distance(origin, vertex()) / gridSize() * 10) / 10;
         field.value = String(grids); form.requestSubmit();
-        if (rows.rows[n - 1][5] !== '≈' + grids / 2) throw Error('记录没有使用本轮量图读数');
+        if (rows.rows[n - 1][5] !== '≈' + grids / 2) throw Error('التسجيل لم يستخدم قراءة هذه الجولة من الرسم');
       } },
-      { name: '核对本组图和记录', run() {
-        if (phase !== 'result' || rounds.length !== n || rows.rows[n - 1].includes('—')) throw Error('本组尚未测完');
+      { name: 'تحقق من رسم هذه المجموعة وتسجيلها', run() {
+        if (phase !== 'result' || rounds.length !== n || rows.rows[n - 1].includes('—')) throw Error('قياس هذه المجموعة لم يكتمل بعد');
         const row = rows.rows[n - 1];
-        if (Math.abs(+row[4] - Number(row[5].slice(1))) > 0.3) throw Error('单表与作图相差超过读数精度');
+        if (Math.abs(+row[4] - Number(row[5].slice(1))) > 0.3) throw Error('الفرق بين المقياس الواحد والرسم أكبر من دقة القراءة');
         leave();
       } },
     ];
@@ -695,9 +695,9 @@ export default {
         source.style.paddingRight = '84px';
         source.style.minHeight = '58px';
         bar.attach({ need: () => ui.need(''), unlock: () => { ui.unlock(); ui.need(''); } });
-        ui.status('G 是固定端，E 是橡皮条自然伸直时的环心位置。');
+        ui.status('G هو الطرف الثابت، وE موضع مركز الحلقة عندما يكون الشريط المطاطي مستقيماً دون شد.');
         ui.controls.append(form, headerPaper);
-        ui.data.append(rows.el, calculation, buttons([{ text: '全部重来', ghost: true, onClick: reset }]).el);
+        ui.data.append(rows.el, calculation, buttons([{ text: 'البدء من جديد بالكامل', ghost: true, onClick: reset }]).el);
         guide();
       },
       update(dt) { bar.update(dt); restoreHandle(dt); tip.show(ui?.step === 1); },
@@ -707,12 +707,12 @@ export default {
         pointer.dispose(); bar.dispose(); paperTex.dispose();
       },
       debug: { bar, qa: qaFlow(pointer, [
-        { name: '绳未拉紧就标记', tap: pick },
+        { name: 'التعليم قبل شد الخيطين', tap: pick },
         ...roundQA(1, { x: 0.245, z: -0.199 }, { x: 0.206, z: 0.19 }),
-        { name: '换纸检验', tap: sheet },
+        { name: 'التحقق بورقة جديدة', tap: sheet },
         ...roundQA(2, { x: 0.272, z: -0.098 }, { x: 0.238, z: 0.1 }),
-        { name: '掀开课本原文', run() {
-          if (!bar.finished || Math.abs(rounds[0].angle - rounds[1].angle) < 12) throw Error('未完成两种夹角的比较');
+        { name: 'كشف النص الأصلي', run() {
+          if (!bar.finished || Math.abs(rounds[0].angle - rounds[1].angle) < 12) throw Error('لم تكتمل المقارنة بزاويتين مختلفتين');
           ui.go(2); ui.el.querySelector('.flap-front').click();
         } },
       ]) },

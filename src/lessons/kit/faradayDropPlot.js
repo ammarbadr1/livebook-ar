@@ -6,7 +6,7 @@ export function faradayDropPlot() {
   const g = el.getContext('2d');
   function draw(drop, trace, prior) {
     const unit = drop ? 'U / V' : 'I / μA';
-    el.setAttribute('aria-label', drop ? '电压随下落时间的变化' : '电流随时间的变化');
+    el.setAttribute('aria-label', drop ? 'تغيّر التوتر مع زمن السقوط' : 'تغيّر شدة التيار مع الزمن');
     const peak = Math.max(trace?.peak || 0, prior?.peak || 0);
     const step = drop ? 0.1 : 5, range = Math.max(step, Math.ceil(peak / step) * step);
     const tMax = drop ? 0.36 : Math.max(1, Math.ceil(Math.max(trace?.time || 0, prior?.time || 0)));

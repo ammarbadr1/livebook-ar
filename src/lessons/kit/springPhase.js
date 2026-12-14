@@ -12,7 +12,7 @@ export class SpringPhase {
     return this.bodies[0].time;
   }
   body(index) {
-    if (index !== 0 && index !== 1) throw new RangeError('只能操作A或B');
+    if (index !== 0 && index !== 1) throw new RangeError('لا يمكن تحريك إلا A أو B');
     return this.bodies[index];
   }
   reset() {
@@ -25,7 +25,7 @@ export class SpringPhase {
     this.releases = [null, null];
   }
   moveCarriage(q) {
-    if (!Number.isFinite(q)) throw new RangeError('夹具位移必须有限');
+    if (!Number.isFinite(q)) throw new RangeError('يجب أن تكون إزاحة الملقط محدودة');
     const offsets = this.bodies.map((b) => b.q - this.carriage);
     const limit = Math.min(
       0.05,

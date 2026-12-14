@@ -63,7 +63,7 @@ export function lcOscillationRig() {
     0.001,
   );
   label('47 μF', 0, 0.0415, 0.14, 0.041, 0.014);
-  label('无极性电容', 0, 0.0085, 0.164, 0.07, 0.01);
+  label('مكثفة غير قطبية', 0, 0.0085, 0.164, 0.07, 0.01);
   // Fixed coil; a few visible turns represent the winding whose measured L is 0.5 H.
   block(group, 0.075, 0.008, 0.115, -0.15, 0.004, -0.015, 0xc9c6ae);
   cylinder(0.009, 0.095, -0.15, 0.037, -0.015, 0x606b67, 'z');
@@ -104,7 +104,7 @@ export function lcOscillationRig() {
   );
   label('L  0.5 H', -0.15, 0.0085, 0.054, 0.068, 0.011);
   block(group, 0.075, 0.044, 0.09, 0.15, 0.022, -0.015, 0x6b7c77);
-  label('6 V 电源', 0.15, 0.0445, -0.015, 0.065, 0.017);
+  label('مولّد \u20666 V\u2069', 0.15, 0.0445, -0.015, 0.065, 0.017);
   const sourceA = peg(0.15, -0.065, 0xa95440),
     sourceB = peg(0.15, 0.038, 0x4f5c57);
   label('+', 0.17, 0.009, -0.064, 0.01, 0.009);
@@ -115,9 +115,9 @@ export function lcOscillationRig() {
   block(group, 0.105, 0.008, 0.095, 0, 0.004, 0.035, 0xd2c8b0);
   const hinge = peg(0, LC_PIVOT_Z),
     throws = [-1, 1].map((s) => peg(s * LC_ARM * Math.sin(LC_THROW), LC_PIVOT_Z - LC_ARM * Math.cos(LC_THROW)));
-  label('线圈', -0.045, 0.0085, 0.008, 0.032, 0.011);
-  label('电源', 0.045, 0.0085, 0.008, 0.032, 0.011);
-  label('断开', 0, 0.0085, -0.002, 0.03, 0.01);
+  label('الوشيعة', -0.045, 0.0085, 0.008, 0.032, 0.011);
+  label('المولّد', 0.045, 0.0085, 0.008, 0.032, 0.011);
+  label('مفصولة', 0, 0.0085, -0.002, 0.03, 0.01);
   const blade = new THREE.Group();
   blade.position.set(0, 0.02, LC_PIVOT_Z);
   group.add(blade);
@@ -176,12 +176,12 @@ export function lcOscillationRig() {
     c.fillStyle = '#334a4c';
     c.textAlign = 'left';
     c.font = 'bold 40px sans-serif';
-    c.fillText('电容两端电压', 28, 48);
+    c.fillText('التوتر بين لبوسي المكثفة', 28, 48);
     c.textAlign = 'right';
     c.fillText(voltage.toFixed(2) + ' V', s.W - 28, 48);
     c.textAlign = 'left';
     c.font = '30px sans-serif';
-    c.fillText(capturing ? '采集中 · 0.4 s' : frozen ? '已保存这次波形 · 点屏幕近看' : '实时 · 最近 0.4 s', 28, 90);
+    c.fillText(capturing ? 'التسجيل جارٍ · \u20660.4 s\u2069' : frozen ? 'حُفظ هذا الشكل الموجي · انقر على الشاشة لتقترب' : 'مباشر · آخر \u20660.4 s\u2069', 28, 90);
     for (let k = 0; k <= 6; k++) {
       const y = s.T + ((s.B - s.T) * k) / 6;
       c.strokeStyle = k === 3 ? '#607e7a' : '#c4cec3';

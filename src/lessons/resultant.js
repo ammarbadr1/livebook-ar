@@ -13,21 +13,21 @@ const WALL = -0.24, X0 = -0.1, KB = 30, KS = 1 / FM.PER_N, HOOK = FM.L + 0.03, Y
 
 export default {
   id: 'resultant',
-  fig: '图8.4-2',
-  title: '研究同一直线上二力的合成',
-  stampText: '探究',
+  fig: '',
+  title: 'دراسة تركيب قوتين لهما حامل واحد',
+  stampText: 'استقصاء',
   predict: {
-    q: '两个测力计同时向右拉，示数分别是 1.2 N 和 1.8 N。<br>只用一个测力计把小圆环拉到同一位置，示数是——',
-    hint: '课本第 34 页「演示」',
+    q: 'مقياسا قوة يشدّان معاً نحو اليمين، وقراءتاهما \u20661.2 N\u2069 و\u20661.8 N\u2069.<br>إذا شددنا الحلقة الصغيرة إلى الموضع نفسه بمقياس واحد فقط، فإن قراءته…',
+    hint: 'الحركة والقوى · تركيب قوتين على حامل واحد',
     options: ['1.8 N', '3.0 N', '0.6 N'],
     answer: 1,
   },
   conclusion: {
     page: 39, rect: [62, 120, 362, 200],
-    quote: '同一直线上的两个力，如果方向相同，合力的大小等于这两个力的大小之和，合力的方向与这两个力的方向相同；如果方向相反，合力的大小等于这两个力的大小之差，合力的方向与较大的力方向一致。',
-    formula: '同向 <i>F</i> = <i>F</i><sub>1</sub> + <i>F</i><sub>2</sub>　　反向 <i>F</i> = <i>F</i><sub>1</sub> − <i>F</i><sub>2</sub>',
-    why: '两次都把小圆环拉到同一位置 O，橡皮筋伸长得一样多——一个力产生的效果和两个力共同产生的效果相同，这个力就叫那两个力的合力（等效替代）。同向时，一个测力计的示数等于两个示数之和；反向时，等于两个示数之差，方向和较大的那个力相同。',
-    src: '课本第 33–35 页 · 第八章 第4节 同一直线上二力的合成',
+    quote: 'إذا كان لقوتين حامل واحد وكانتا بالجهة نفسها، فإن شدة المحصلة تساوي مجموع شدتيهما، وجهتها جهة القوتين؛ وإذا كانتا متعاكستين، فإن شدة المحصلة تساوي الفرق بين شدتيهما، وجهتها جهة القوة الأكبر.',
+    formula: 'بالجهة نفسها \u2066<i>R</i> = <i>F</i><sub>1</sub> + <i>F</i><sub>2</sub>\u2069　　متعاكستان \u2066<i>R</i> = <i>F</i><sub>1</sub> − <i>F</i><sub>2</sub>\u2069',
+    why: 'في المرتين نشدّ الحلقة الصغيرة إلى الموضع نفسه O، فيستطيل الشريط المطاطي المقدار نفسه؛ أي أن الأثر الذي تحدثه قوة واحدة يساوي الأثر الذي تحدثه القوتان معاً، وتُسمّى هذه القوة محصلة القوتين (الاستبدال المكافئ). عندما تكون القوتان بالجهة نفسها تساوي قراءة المقياس الواحد مجموع القراءتين؛ وعندما تكونان متعاكستين تساوي الفرق بينهما، وتكون جهتها جهة القوة الأكبر.',
+    src: 'نموذج مُعرَّب عن مشروع Livebook',
   },
 
   create({ tag, look, back }) {
@@ -73,7 +73,7 @@ export default {
         picks[i].position.set(S.h[i] - d * 0.09, Y, zs[i]);
         const hookX = S.h[i] - d * (HOOK - 0.03 + ext + 0.03);
         ropes[i].scale.y = Math.max(0.001, Math.abs(hookX - x)); ropes[i].position.set((hookX + x) / 2, Y, zs[i] / 2); ropes[i].rotation.set(0, Math.atan2(zs[i], Math.abs(hookX - x)) * Math.sign(hookX - x || 1) * -1, Math.PI / 2);
-        fTags[i].loc(group, S.h[i] - d * 0.2, Y + 0.012, zs[i] * 1.9).text(S.mode === 'one' ? 'F合' : d > 0 ? (S.mode === 'opp' ? 'F₁′' : i ? 'F₂' : 'F₁') : 'F₂′');
+        fTags[i].loc(group, S.h[i] - d * 0.2, Y + 0.012, zs[i] * 1.9).text(S.mode === 'one' ? 'R' : d > 0 ? (S.mode === 'opp' ? 'F₁′' : i ? 'F₂' : 'F₁') : 'F₂′');
       });
       if (!dirs()[1]) fTags[1].loc(group, 0, -9, 0);
       if (S.O != null) { mark.visible = true; mark.position.x = S.O; mTag.loc(group, S.O, 0.012, 0.06).text(S.mode === 'same' || S.Okind === 'same' ? 'O' : 'O′'); } else { mark.visible = false; mTag.loc(group, 0, -9, 0); }
@@ -81,13 +81,13 @@ export default {
     layout();
 
     const markO = () => {
-      if (S.mode === 'one') return status('先用两个测力计把小圆环拉到某个位置，再标记它。');
-      if (Math.abs(S.F[0]) < 0.2 || Math.abs(S.F[1]) < 0.2) return status('两个测力计都要拉紧（都有示数）。');
-      if (S.F.some((f) => Math.abs(f) > FM.MAX)) return status('有一个测力计<b>超过了量程</b>（指针顶到了 5 N 还在往外拉）——这样会拉坏弹簧，也读不出数。把它往回松一点。');
+      if (S.mode === 'one') return status('شُدّ الحلقة الصغيرة أولاً بالمقياسين إلى موضع ما، ثم علّمه.');
+      if (Math.abs(S.F[0]) < 0.2 || Math.abs(S.F[1]) < 0.2) return status('يجب أن يكون المقياسان مشدودين كلاهما (لكل منهما قراءة).');
+      if (S.F.some((f) => Math.abs(f) > FM.MAX)) return status('أحد المقياسين <b>تجاوز مجال قياسه</b> (وصل المؤشر إلى \u20665 N\u2069 وما زلت تشدّ)؛ هكذا يتلف النابض، ولا يمكن القراءة. أرخِه قليلاً.');
       S.O = S.x; S.Okind = S.mode; S.pend = { kind: S.mode, F: [...S.F] }; layout();
       W?.askRead(0);
     };
-    const pointer = draggable(group, picks.map((p, i) => ({ obj: p, plane: 'xz', offset: Y, keepOffset: true, hint: '左右拉测力计', onDrag: (q) => { S.h[i] = dirs()[i] > 0 ? clamp(q.x + 0.09, -0.1, 0.42) : clamp(q.x - 0.09, -0.45, -0.1); W?.drop?.(); } })), { tip: tag('', 'pill'), taps: [{ obj: ringPick, hint: '点一下：标记小圆环现在的位置', onTap: markO }] });
+    const pointer = draggable(group, picks.map((p, i) => ({ obj: p, plane: 'xz', offset: Y, keepOffset: true, hint: 'شُدّ المقياس يميناً ويساراً', onDrag: (q) => { S.h[i] = dirs()[i] > 0 ? clamp(q.x + 0.09, -0.1, 0.42) : clamp(q.x - 0.09, -0.45, -0.1); W?.drop?.(); } })), { tip: tag('', 'pill'), taps: [{ obj: ringPick, hint: 'انقر: علّم الموضع الحالي للحلقة الصغيرة', onTap: markO }] });
 
     return {
       group,
@@ -95,7 +95,7 @@ export default {
       view: { elev: 50, azim: 0, lookY: 0.3, margin: 1.02 },
       pointer,
       mount(ui) {
-        const tb = table(['', 'F₁/N', 'F₂/N', 'F合/N']);
+        const tb = table(['', 'F₁/N', 'F₂/N', '\u2066R/N\u2069']);
         const pick = buttons([0, 1, 2].map(() => ({ text: '', ghost: true, onClick: () => {} })));
         pick.el.hidden = true;
         W = { status: (m) => ui.status(m), drop: () => { if (!pick.el.hidden) { pick.el.hidden = true; back(); } } };
@@ -105,47 +105,47 @@ export default {
           near(i);
           const v = Math.round(Math.abs(val) * 10) / 10;
           const opts = [...new Set([v, +(v + 0.2).toFixed(1), +Math.max(0.1, v - 0.2).toFixed(1)])].sort(() => Math.random() - 0.5);
-          pick.btns.forEach((b, j) => { b.hidden = j >= opts.length; if (b.hidden) return; b.textContent = `${opts[j].toFixed(1)} N`; b.onclick = () => { if (opts[j] !== v) return ui.status('再看看指针（每小格 0.2 N）。'); pick.el.hidden = true; back(); ok(v); }; });
+          pick.btns.forEach((b, j) => { b.hidden = j >= opts.length; if (b.hidden) return; b.textContent = `${opts[j].toFixed(1)} N`; b.onclick = () => { if (opts[j] !== v) return ui.status('انظر إلى المؤشر مرة أخرى (كل قسم صغير \u20660.2 N\u2069).'); pick.el.hidden = true; back(); ok(v); }; });
           pick.el.hidden = false; ui.status(q);
         };
         W.askRead = (k) => {
           const P = S.pend;
-          if (k === 0) return ask(`标记了 ${P.kind === 'same' ? 'O' : 'O′'} 点。读<b>向右拉</b>的测力计：${P.kind === 'same' ? 'F₁' : 'F₁′'} = ?`, P.F[0], (v) => { P.r = [v]; W.askRead(1); }, 0);
-          ask(`再读另一个测力计：${P.kind === 'same' ? 'F₂' : 'F₂′'} = ?`, P.F[1], (v) => { P.r.push(v); S.lastTwo = P; ui.status(`记下了 ${P.r[0]} N 和 ${P.r[1]} N。现在换成<b>一个测力计</b>，把小圆环拉到 ${P.kind === 'same' ? 'O' : 'O′'} 点（红色虚线），读它的示数。`); modeSel.set(2, true); }, 1);
+          if (k === 0) return ask(`عُلّمت النقطة ${P.kind === 'same' ? 'O' : 'O′'}. اقرأ المقياس <b>الذي يشدّ نحو اليمين</b>: \u2066${P.kind === 'same' ? 'F₁' : 'F₁′'} = ?\u2069`, P.F[0], (v) => { P.r = [v]; W.askRead(1); }, 0);
+          ask(`اقرأ الآن المقياس الآخر: \u2066${P.kind === 'same' ? 'F₂' : 'F₂′'} = ?\u2069`, P.F[1], (v) => { P.r.push(v); S.lastTwo = P; ui.status(`سُجّل \u2066${P.r[0]} N\u2069 و\u2066${P.r[1]} N\u2069. الآن استعمل <b>مقياساً واحداً</b>، واشدد الحلقة الصغيرة إلى النقطة ${P.kind === 'same' ? 'O' : 'O′'} (الخط الأحمر المتقطع)، واقرأ قراءته.`); modeSel.set(2, true); }, 1);
         };
         const readOne = () => {
-          if (S.mode !== 'one') return ui.status('先换成“一个测力计”。');
-          if (S.O == null || !S.lastTwo) return ui.status('先用两个测力计拉，标记位置。');
-          if (Math.abs(S.F[0]) > FM.MAX) return ui.status('测力计<b>超过了量程</b>，读不出数。');
-          if (Math.abs(S.x - S.O) > 0.003) return ui.status(`小圆环还没到红线：${S.x < S.O ? '再往右拉一点' : '拉过了，往回松一点'}。`);
+          if (S.mode !== 'one') return ui.status('اختر أولاً «مقياس واحد».');
+          if (S.O == null || !S.lastTwo) return ui.status('اشدد أولاً بالمقياسين، وعلّم الموضع.');
+          if (Math.abs(S.F[0]) > FM.MAX) return ui.status('المقياس <b>تجاوز مجال قياسه</b>، فلا يمكن القراءة.');
+          if (Math.abs(S.x - S.O) > 0.003) return ui.status(`الحلقة الصغيرة لم تصل إلى الخط الأحمر بعد: ${S.x < S.O ? 'اشدد نحو اليمين قليلاً' : 'تجاوزته، فأرخِ قليلاً'}.`);
           const P = S.lastTwo;
-          ask('小圆环到了红线。读这个测力计：F合 = ?', S.F[0], (v) => {
-            tb.add([P.kind === 'same' ? '同向' : '反向', P.r[0].toFixed(1), P.r[1].toFixed(1), v.toFixed(1)]);
+          ask('وصلت الحلقة الصغيرة إلى الخط الأحمر. اقرأ هذا المقياس: \u2066R = ?\u2069', S.F[0], (v) => {
+            tb.add([P.kind === 'same' ? 'بالجهة نفسها' : 'متعاكستان', P.r[0].toFixed(1), P.r[1].toFixed(1), v.toFixed(1)]);
             S.lastTwo = null; S.O = null; layout();
             // 学生自己从这一行数据里找关系（反向时还要说出合力的方向）
             const sum = (P.r[0] + P.r[1]).toFixed(1), dif = (P.r[0] - P.r[1]).toFixed(1);
             const opts = P.kind === 'same'
-              ? [['F合 = F₁ + F₂，方向和两个力相同', 1], ['F合 = F₁ − F₂', 0], ['F合 比 F₁、F₂ 都小', 0]]
-              : [['F合′ = F₁′ − F₂′，方向向右（和较大的力相同）', 1], ['F合′ = F₁′ + F₂′', 0], ['F合′ = F₁′ − F₂′，方向向左', 0]];
+              ? [['\u2066R = F₁ + F₂\u2069، وجهتها جهة القوتين', 1], ['\u2066R = F₁ − F₂\u2069', 0], ['R أصغر من \u2066F₁\u2069 ومن \u2066F₂\u2069', 0]]
+              : [['\u2066R′ = F₁′ − F₂′\u2069، وجهتها نحو اليمين (جهة القوة الأكبر)', 1], ['\u2066R′ = F₁′ + F₂′\u2069', 0], ['\u2066R′ = F₁′ − F₂′\u2069، وجهتها نحو اليسار', 0]];
             const sh = opts.sort(() => Math.random() - 0.5);
             pick.btns.forEach((b, j) => { b.hidden = false; b.textContent = sh[j][0]; b.onclick = () => {
-              if (!sh[j][1]) return ui.status(P.kind === 'same' ? `用表格这一行算一算：${P.r[0]} + ${P.r[1]} = ?  ${P.r[0]} − ${P.r[1]} = ?  哪个和 F合 = ${v} N 一样？` : `用表格这一行算一算，再看一个测力计时是往哪边拉的。`);
+              if (!sh[j][1]) return ui.status(P.kind === 'same' ? `احسب من هذا السطر في الجدول: \u2066${P.r[0]} + ${P.r[1]} = ?\u2069  \u2066${P.r[0]} − ${P.r[1]} = ?\u2069  أيهما يساوي \u2066R = ${v} N\u2069؟` : `احسب من هذا السطر في الجدول، ثم انظر إلى أي جهة شددت بالمقياس الواحد.`);
               pick.el.hidden = true; W.goal.done(P.kind);
-              ui.status(P.kind === 'same' ? `对：${P.r[0]} N + ${P.r[1]} N = ${sum} N，和 F合 = ${v} N 相等。` : `对：${P.r[0]} N − ${P.r[1]} N = ${dif} N，和 F合′ = ${v} N 相等；一个测力计是向右拉的，和较大的 F₁′ 方向相同。`);
+              ui.status(P.kind === 'same' ? `صحيح: \u2066${P.r[0]} N + ${P.r[1]} N = ${sum} N\u2069، وهي تساوي \u2066R = ${v} N\u2069.` : `صحيح: \u2066${P.r[0]} N − ${P.r[1]} N = ${dif} N\u2069، وهي تساوي \u2066R′ = ${v} N\u2069؛ والمقياس الواحد يشدّ نحو اليمين، أي بجهة \u2066F₁′\u2069 الأكبر.`);
             }; });
             pick.el.hidden = false;
-            ui.status('看表格里这一行：F合 和 F₁、F₂ 有什么关系？');
+            ui.status('انظر إلى هذا السطر في الجدول: ما العلاقة بين R و\u2066F₁\u2069 و\u2066F₂\u2069؟');
           });
         };
-        const modeSel = seg('用', ['两个测力计，同向', '两个测力计，反向', '一个测力计'], (_, k) => {
+        const modeSel = seg('باستعمال', ['مقياسين بالجهة نفسها', 'مقياسين متعاكسين', 'مقياس واحد'], (_, k) => {
           S.mode = ['same', 'opp', 'one'][k];
           S.h = S.mode === 'same' ? [0.3, 0.33] : S.mode === 'opp' ? [0.283, -0.302] : [0.3, 0];     // 反向时默认约 3.6 N 和 1.6 N，都在 5 N 量程以内
           pick.el.hidden = true; layout();
         });
-        ui.controls.append(note('<b>拖测力计</b>左右拉；拉好以后<b>点小圆环</b>标记它的位置（红色虚线）。'), modeSel.el, buttons([{ text: '标记小圆环的位置', ghost: true, onClick: markO }, { text: '只用一个测力计时：读示数…', onClick: readOne }]).el, pick.el);
+        ui.controls.append(note('<b>اسحب مقياس القوة</b> يميناً ويساراً لتشدّ؛ وبعد الشد <b>انقر على الحلقة الصغيرة</b> لتعلّم موضعها (الخط الأحمر المتقطع).'), modeSel.el, buttons([{ text: 'علّم موضع الحلقة الصغيرة', ghost: true, onClick: markO }, { text: 'عند استعمال مقياس واحد: اقرأ القراءة…', onClick: readOne }]).el, pick.el);
         ui.data.append(tb.el);
-        W.goal = goals(ui, [['same', '方向相同的两个力：F₁、F₂ 和 F合'], ['opp', '方向相反的两个力：F₁′、F₂′ 和 F合′']]);
-        ui.status('两个测力计都向右拉橡皮筋。<b>拖测力计</b>把小圆环拉到某个位置，然后<b>点小圆环</b>标记。');
+        W.goal = goals(ui, [['same', 'قوتان بالجهة نفسها: \u2066F₁\u2069 و\u2066F₂\u2069 وR'], ['opp', 'قوتان متعاكستان: \u2066F₁′\u2069 و\u2066F₂′\u2069 و\u2066R′\u2069']]);
+        ui.status('المقياسان يشدّان الشريط المطاطي كلاهما نحو اليمين. <b>اسحب مقياس القوة</b> لتشدّ الحلقة الصغيرة إلى موضع ما، ثم <b>انقر على الحلقة الصغيرة</b> لتعلّمه.');
       },
       update() { layout(); },
       debug: { S },

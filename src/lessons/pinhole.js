@@ -12,8 +12,8 @@ import { paint, inked, polyline } from '../live/ink.js';
 const R = 0.045, L = 0.15;          // 罐子半径、长度（小孔在 x = 0，薄膜在 x = L）；“换个条件再试”里可以换长短不同的筒，薄膜到小孔的距离是 S.v
 const AXIS = 0.085;                  // 罐子轴线的高度 = 烛焰中部的高度
 const FLAME_TOP = 0.022, FLAME_BOT = -0.008;   // 烛焰上下沿（相对轴线）
-const HOLES = [{ label: '针尖那么小', r: 0.0008 }, { label: '黄豆那么大', r: 0.0035 }, { label: '手指那么粗', r: 0.008 }];
-const SHAPES = ['圆形', '方形', '三角形'];
+const HOLES = [{ label: 'بحجم رأس الإبرة', r: 0.0008 }, { label: 'بحجم حبة الفول', r: 0.0035 }, { label: 'بغلظ الإصبع', r: 0.008 }];
+const SHAPES = ['دائرة', 'مربع', 'مثلث'];
 // 小孔的形状：圆 / 方 / 正三角形，r 是“半径”（方孔边长 1.8r，三角孔外接圆半径 1.25r，看起来差不多大）
 const holePath = (g, cx, cy, r, shape) => {
   g.beginPath();
@@ -25,20 +25,20 @@ const holePath = (g, cx, cy, r, shape) => {
 
 export default {
   id: 'pinhole',
-  fig: '图4.1-6',
-  title: '小孔成像',
-  stampText: '观察',
+  fig: '',
+  title: 'الخيال في الثقب الضيق (البيت المظلم)',
+  stampText: 'رصد',
   predict: {
-    q: '空罐底部打一个小孔，罐口蒙上半透明的薄膜，把小孔对着烛焰。<br>薄膜上会看到什么？',
-    hint: '课本第 90 页「想想做做」',
-    options: ['正立的烛焰', '倒立的烛焰', '一个和小孔一样形状的光斑'],
+    q: 'نثقب ثقباً صغيراً في قاع علبة فارغة، ونغطي فوهتها بغشاء نصف شفاف، ونوجّه الثقب نحو لهب شمعة.<br>ماذا نرى على الغشاء؟',
+    hint: 'الحرارة والضوء والصوت · الانتشار المستقيم للضوء',
+    options: ['لهب الشمعة معتدلاً', 'لهب الشمعة مقلوباً', 'بقعة ضوئية بشكل الثقب نفسه'],
     answer: 1,
   },
   conclusion: {
     page: 95, rect: [60, 596, 470, 662],      // 课本第 89 页：“……光在同种均匀介质中沿直线传播。”
-    quote: '光在同种均匀介质中沿直线传播。',
-    why: '烛焰上部发出的光沿直线穿过小孔，落到薄膜的下部；下部发出的光落到上部——所以薄膜上的像是<b>倒立</b>的。烛焰离小孔越近，像越大；越远，像越小。小孔要足够小，像才清楚；孔开大了，像就模糊成一团光。<br>像的形状和小孔的形状<b>无关</b>：孔足够小时，换成方孔、三角孔，薄膜上还是烛焰的像。孔开大了，烛焰上每一点都落成一个小孔形状的光斑，叠成一团模糊的光；蜡烛离得越远，这团光越像小孔的形状。',
-    src: '课本第 89–90 页 · 第四章 第1节 光的直线传播',
+    quote: 'ينتشر الضوء في الوسط المتجانس الواحد على خطوط مستقيمة.',
+    why: 'الضوء الصادر عن أعلى اللهب يمر عبر الثقب على خط مستقيم، فيسقط على أسفل الغشاء؛ والضوء الصادر عن أسفله يسقط على أعلى الغشاء؛ لذا يكون الخيال على الغشاء <b>مقلوباً</b>. كلما اقترب اللهب من الثقب كبر الخيال، وكلما ابتعد صغر. ويجب أن يكون الثقب صغيراً بما يكفي ليكون الخيال واضحاً؛ وإذا وُسّع الثقب صار الخيال كتلة ضوء ضبابية.<br>شكل الخيال <b>لا يتعلق</b> بشكل الثقب: إذا كان الثقب صغيراً بما يكفي، فإن تبديله بثقب مربع أو مثلث يُبقي على الغشاء خيال اللهب. وإذا وُسّع الثقب، تصير كل نقطة من اللهب بقعة ضوئية بشكل الثقب، فتتراكب البقع كتلةً ضبابية؛ وكلما ابتعدت الشمعة اقتربت هذه الكتلة من شكل الثقب.',
+    src: 'نموذج مُعرَّب عن مشروع Livebook',
   },
 
   create({ tag, look, back: goBack }) {
@@ -98,7 +98,7 @@ export default {
     rays.group.traverse((o) => { o.renderOrder = 4; });     // 先画光线，薄膜盖在上面
     group.add(rays.group);
 
-    const tU = tag('', 'pill'), tImg = tag('', 'pill'), tHole = tag('小孔', 'pill');
+    const tU = tag('', 'pill'), tImg = tag('', 'pill'), tHole = tag('الثقب', 'pill');
     const S = { u: 0.12, v: L, hole: 0, shape: 0, shapes: new Set([0]), mMax: 0, mMin: 9, lean: 0, blowT: 0, pred: true };
     let G = null;
 
@@ -159,20 +159,20 @@ export default {
       filmTex.needsUpdate = true;
     };
     const labels = (m, hr) => {
-      tU.loc(group, -S.u / 2, 0.01, 0.06).text(`烛焰到小孔 ${(S.u * 100).toFixed(0)} cm`);
+      tU.loc(group, -S.u / 2, 0.01, 0.06).text(`من اللهب إلى الثقب ${(S.u * 100).toFixed(0)} سم`);
       tHole.loc(group, 0, AXIS + R + 0.015, 0);
       // 正倒要学生自己看出来：自己记下“倒立”之前，标签和提示只说大小
-      const inv = S.saw ? '倒立、' : '';
-      const word = m > 1.15 ? `${inv}放大` : m < 0.87 ? `${inv}缩小` : `${inv}和烛焰差不多大`;
-      tImg.loc(group, S.v + 0.01, AXIS + R + 0.02, 0).text(hr > 0.004 ? '一团模糊的光' : `薄膜上：${word}的像`);
+      const inv = S.saw ? 'مقلوب، ' : '';
+      const word = m > 1.15 ? `خيال ${inv}مكبّر` : m < 0.87 ? `خيال ${inv}مصغّر` : `خيال ${inv}بحجم اللهب تقريباً`;
+      tImg.loc(group, S.v + 0.01, AXIS + R + 0.02, 0).text(hr > 0.004 ? 'كتلة ضوء ضبابية' : `على الغشاء: ${word}`);
       S.mMax = Math.max(S.mMax, m); S.mMin = Math.min(S.mMin, m);
       if (!G) return;
-      G.out.set('u', S.u * 100, 0); G.out.set('m', `${m.toFixed(1)} 倍`);
+      G.out.set('u', S.u * 100, 0); G.out.set('m', `\u2066×${m.toFixed(1)}\u2069`);
       if (S.mMax > 1.6) G.goal.done('big');
       if (S.mMin < 0.75) G.goal.done('small');
       if (S.hole === 2) G.goal.done('blur');
       if (S.shapes.size > 1) G.goal.done('shape');
-      G.status(hr > 0.004 ? '孔开大了：烛焰上每一点都在薄膜上变成一个光斑，许多光斑叠在一起，像就模糊了。' : m > 1.15 ? `烛焰离小孔近，薄膜上的像比烛焰还大${S.saw ? '，而且是倒立的' : ''}。` : m < 0.87 ? `烛焰离小孔远，像变小了${S.saw ? '，还是倒立的' : ''}。` : '');
+      G.status(hr > 0.004 ? 'الثقب واسع: كل نقطة من اللهب تصير على الغشاء بقعة ضوئية، وتتراكب بقع كثيرة، فيصبح الخيال ضبابياً.' : m > 1.15 ? `اللهب قريب من الثقب، فالخيال على الغشاء أكبر من اللهب${S.saw ? '، وهو مقلوب' : ''}.` : m < 0.87 ? `اللهب بعيد عن الثقب، فصغر الخيال${S.saw ? '، وما زال مقلوباً' : ''}.` : '');
     };
 
     drawBottom();
@@ -185,60 +185,60 @@ export default {
       view: { elev: 15, azim: 50, lookY: 0.55, lookZ: 0, margin: 1.0 },
       pointer,
       mount(ui) {
-        const out = readout([{ key: 'u', label: '烛焰到小孔的距离', unit: 'cm' }, { key: 'm', label: '像是烛焰的' }]);
-        const su = slider('移动蜡烛（也可以直接拖蜡烛）', { min: 5, max: 32, value: 12, fmt: (v) => `${v} cm`, onInput: (v) => { S.u = v / 100; layout(); } });
-        const hole = seg('小孔有多大', HOLES.map((x) => x.label), (_, k) => { S.hole = k; drawBottom(); layout(); });
-        const shape = seg('小孔的形状', SHAPES, (_, k) => { S.shape = k; S.shapes.add(k); drawBottom(); layout(); ui.status(HOLES[S.hole].r > 0.004 ? `孔开大了：烛焰上每一点在薄膜上都落成一个<b>${SHAPES[k]}</b>的光斑，许多光斑叠成一团模糊的光。` : `换成了${SHAPES[k]}的小孔。看看薄膜上的像变了没有。`); });
+        const out = readout([{ key: 'u', label: 'المسافة من اللهب إلى الثقب', unit: 'cm' }, { key: 'm', label: 'الخيال بالنسبة إلى اللهب' }]);
+        const su = slider('حرّك الشمعة (ويمكنك سحبها مباشرة)', { min: 5, max: 32, value: 12, fmt: (v) => `${v} cm`, onInput: (v) => { S.u = v / 100; layout(); } });
+        const hole = seg('حجم الثقب', HOLES.map((x) => x.label), (_, k) => { S.hole = k; drawBottom(); layout(); });
+        const shape = seg('شكل الثقب', SHAPES, (_, k) => { S.shape = k; S.shapes.add(k); drawBottom(); layout(); ui.status(HOLES[S.hole].r > 0.004 ? `الثقب واسع: كل نقطة من اللهب تسقط على الغشاء بقعةً ضوئية على شكل <b>${SHAPES[k]}</b>، وتتراكب بقع كثيرة كتلةً ضوئية ضبابية.` : `استُبدل الثقب بثقب على شكل ${SHAPES[k]}. انظر هل تغيّر الخيال على الغشاء.`); });
         let close = false;
-        const setClose = (on) => { close = on; rays.group.visible = !on; for (const t of [tU, tImg, tHole]) t.show(!on); peek.btns[0].textContent = on ? '↩ 回到整个实验' : '凑近看薄膜'; };
-        const peek = buttons([{ text: '凑近看薄膜', ghost: true, onClick: () => {
+        const setClose = (on) => { close = on; rays.group.visible = !on; for (const t of [tU, tImg, tHole]) t.show(!on); peek.btns[0].textContent = on ? '↩ العودة إلى التجربة كاملة' : 'اقترب من الغشاء'; };
+        const peek = buttons([{ text: 'اقترب من الغشاء', ghost: true, onClick: () => {
           if (!close) {
             setClose(true);
             look([S.v * 0.45, AXIS + 0.01, 0], [0.62, 0.12, 0.78], 0.42, () => { setClose(false); goBack(); });
             G.goal.done('look');
-            ui.status(S.saw ? '凑近看：真实的烛焰尖朝<b>上</b>、蓝色的焰心和灯芯在下面；薄膜上的烛焰尖朝<b>下</b>，灯芯反而在上面——像是<b>倒立</b>的。再“吹一口气”看看。' : '凑近看：真实的烛焰尖朝<b>上</b>，蓝色的焰心和灯芯在下面。薄膜上的烛焰呢？尖朝哪边，灯芯在哪边？看清了就记下来。');
+            ui.status(S.saw ? 'انظر عن قرب: رأس اللهب الحقيقي نحو <b>الأعلى</b>، وقلب اللهب الأزرق والفتيل في الأسفل؛ أما اللهب على الغشاء فرأسه نحو <b>الأسفل</b>، والفتيل في الأعلى؛ فالخيال <b>مقلوب</b>. والآن «انفخ نفخة» وانظر.' : 'انظر عن قرب: رأس اللهب الحقيقي نحو <b>الأعلى</b>، وقلب اللهب الأزرق والفتيل في الأسفل. فماذا عن اللهب على الغشاء؟ إلى أين يتجه رأسه، وأين الفتيل؟ عندما تتأكد سجّل.');
           } else { setClose(false); goBack(); }
         } }]);
-        const blow = buttons([{ text: '吹一口气', ghost: true, onClick: () => {
+        const blow = buttons([{ text: 'انفخ نفخة', ghost: true, onClick: () => {
           S.blowT = 2.2; G.goal.done('blow');
-          ui.status('烛焰被吹得歪向一边，薄膜上的像却歪向<b>另一边</b>，而且上下颠倒——像相当于烛焰绕小孔转了半圈。');
+          ui.status('مال اللهب بالنفخ إلى جهة، لكن الخيال على الغشاء مال إلى <b>الجهة الأخرى</b>، وانقلب رأساً على عقب؛ وكأن الخيال هو اللهب مُداراً نصف دورة حول الثقب.');
         } }]);
         // 观察记录：学生自己判断“正倒”，程序只填测得的距离和倍数
-        const tb = table(['小孔', '烛焰到小孔/cm', '薄膜到小孔/cm', '像是烛焰的', '正立还是倒立', '清楚吗'], { note: '每记一次，先自己判断像是正立还是倒立。' });
+        const tb = table(['الثقب', 'من اللهب إلى الثقب / سم', 'من الغشاء إلى الثقب / سم', 'الخيال بالنسبة إلى اللهب', 'معتدل أم مقلوب', 'هل هو واضح'], { note: 'في كل تسجيل، احكم أولاً بنفسك: هل الخيال معتدل أم مقلوب.' });
         const rows = [];
         const rec = (upright) => {
           const m = S.v / S.u, hr = HOLES[S.hole].r;
           const key = `${Math.round(S.u * 100)}|${Math.round(S.v * 100)}|${S.hole}|${S.shape}`;
-          if (rows.includes(key)) return ui.status('这一组已经记过了。挪一挪蜡烛，或换一个小孔。');
+          if (rows.includes(key)) return ui.status('سجّلت هذه المجموعة من قبل. حرّك الشمعة قليلاً، أو بدّل الثقب.');
           const right = upright === false;
-          if (!right) return ui.status('再凑近看看薄膜：烛焰尖朝哪边？灯芯在哪边？');
+          if (!right) return ui.status('اقترب من الغشاء مرة أخرى: إلى أين يتجه رأس اللهب؟ وأين الفتيل؟');
           rows.push(key);
           S.saw = true; layout();
-          tb.add([`${SHAPES[S.shape]}，${['针尖', '黄豆', '手指'][S.hole]}大`, Math.round(S.u * 100), Math.round(S.v * 100), `${m.toFixed(1)} 倍`, '倒立', hr > 0.004 ? '模糊' : '清楚']);
+          tb.add([`ثقب على شكل ${SHAPES[S.shape]}، ${['بحجم رأس الإبرة', 'بحجم حبة الفول', 'بغلظ الإصبع'][S.hole]}`, Math.round(S.u * 100), Math.round(S.v * 100), `\u2066×${m.toFixed(1)}\u2069`, 'مقلوب', hr > 0.004 ? 'ضبابي' : 'واضح']);
           if (rows.length >= 3) G.goal.done('rec');
-          ui.status(`记下了第 ${rows.length} 组。${rows.length < 3 ? '换个距离（或换个孔）再记一组。' : ''}`);
+          ui.status(`سُجّلت المجموعة ${rows.length}. ${rows.length < 3 ? 'غيّر المسافة (أو الثقب) وسجّل مجموعة أخرى.' : ''}`);
         };
-        const recBtns = buttons([{ text: '记下：像是正立的', ghost: true, onClick: () => rec(true) }, { text: '记下：像是倒立的', ghost: true, onClick: () => rec(false) }]);
+        const recBtns = buttons([{ text: 'سجّل: الخيال معتدل', ghost: true, onClick: () => rec(true) }, { text: 'سجّل: الخيال مقلوب', ghost: true, onClick: () => rec(false) }]);
         // 换个条件再试：换长短不同的筒，薄膜离小孔远近不同——看像的大小和亮暗
-        const sv = slider('薄膜到小孔（换长短不同的筒）', { min: 8, max: 24, value: L * 100, fmt: (v) => `${v} cm`, onInput: (v) => {
+        const sv = slider('من الغشاء إلى الثقب (بتبديل الأنبوب بأنبوب أطول أو أقصر)', { min: 8, max: 24, value: L * 100, fmt: (v) => `${v} cm`, onInput: (v) => {
           const farther = v / 100 > S.v; S.v = v / 100; layout();
-          ui.status(farther ? '薄膜移远了：像变大，同样多的光摊得更开，像就<b>变暗</b>。' : '薄膜移近了：像变小，同样多的光挤得更紧，像就<b>变亮</b>。');
+          ui.status(farther ? 'أُبعد الغشاء: كبر الخيال، فانتشرت كمية الضوء نفسها على مساحة أوسع، فـ<b>صار الخيال أخفت</b>.' : 'قُرّب الغشاء: صغر الخيال، فتجمعت كمية الضوء نفسها في مساحة أضيق، فـ<b>صار الخيال أسطع</b>.');
         } });
-        const vary = varyBox('蜡烛不动，换长短不同的筒：薄膜离小孔远一些、近一些，看像的大小和亮暗。（蜡烛移近时，穿过小孔的光变多，像也跟着变大，像的亮暗不变。）', sv);
-        ui.controls.append(su.el, hole.el, shape.el, peek.el, blow.el, out.el, recBtns.el, vary, note(`像高 ÷ 烛焰高 = 薄膜到小孔的距离 ÷ 烛焰到小孔的距离（罐子长 ${L * 100} cm）。`));
+        const vary = varyBox('الشمعة ثابتة، ونبدّل الأنبوب بأنابيب مختلفة الطول: نبعد الغشاء عن الثقب أو نقرّبه، ونرى حجم الخيال وسطوعه. (وعند تقريب الشمعة يزداد الضوء المار في الثقب، ويكبر الخيال معه، فلا يتغير سطوعه.)', sv);
+        ui.controls.append(su.el, hole.el, shape.el, peek.el, blow.el, out.el, recBtns.el, vary, note(`طول الخيال ÷ طول اللهب = بُعد الغشاء عن الثقب ÷ بُعد اللهب عن الثقب (طول العلبة ${L * 100} سم).`));
         ui.data.append(tb.el);
-        G = { sv, out, status: (m) => m && ui.status(m), goal: goals(ui, [['look', '凑近看看薄膜上的像是正还是倒'], ['rec', '换不同的距离或小孔，记 3 组观察'], ['blow', '吹一口气，看烛焰和像各往哪边歪'], ['big', '把蜡烛移近，让像比烛焰大'], ['small', '把蜡烛移远，让像比烛焰小'], ['blur', '把小孔开到“手指那么粗”'], ['shape', '换一个形状的小孔，看像变不变']]), sync: () => su.set(Math.round(S.u * 100)) };
-        ui.status('薄膜上的烛焰是正立还是倒立的？');
+        G = { sv, out, status: (m) => m && ui.status(m), goal: goals(ui, [['look', 'اقترب من الغشاء، وانظر: هل الخيال معتدل أم مقلوب'], ['rec', 'غيّر المسافة أو الثقب، وسجّل 3 مجموعات من الرصد'], ['blow', 'انفخ نفخة، وانظر إلى أين يميل اللهب وإلى أين يميل الخيال'], ['big', 'قرّب الشمعة، لتجعل الخيال أكبر من اللهب'], ['small', 'أبعِد الشمعة، لتجعل الخيال أصغر من اللهب'], ['blur', 'وسّع الثقب إلى «بغلظ الإصبع»'], ['shape', 'بدّل شكل الثقب، وانظر هل يتغير الخيال']]), sync: () => su.set(Math.round(S.u * 100)) };
+        ui.status('هل اللهب على الغشاء معتدل أم مقلوب؟');
         layout();
       },
       debug: {
         S,
         qa: [
-          { name: '蜡烛移近', run: () => pointer.items()[0].onDrag(new THREE.Vector3(-0.07, 0, 0)) },
-          { name: '核对：像变大、亮暗不变', run: () => { if (Math.abs(S.v / S.u - L / 0.07) > 1e-6) throw new Error('像的倍数不对'); } },
-          { name: '薄膜移远（换长筒）', run: () => G.sv.set(22, true) },
-          { name: '薄膜移近（换短筒）', run: () => G.sv.set(9, true) },
-          { name: '核对：像距跟着变', run: () => { if (Math.abs(S.v - 0.09) > 1e-6) throw new Error('薄膜没有移到 9 cm'); } },
+          { name: 'تقريب الشمعة', run: () => pointer.items()[0].onDrag(new THREE.Vector3(-0.07, 0, 0)) },
+          { name: 'تحقق: يكبر الخيال ولا يتغير سطوعه', run: () => { if (Math.abs(S.v / S.u - L / 0.07) > 1e-6) throw new Error('نسبة تكبير الخيال غير صحيحة'); } },
+          { name: 'إبعاد الغشاء (أنبوب أطول)', run: () => G.sv.set(22, true) },
+          { name: 'تقريب الغشاء (أنبوب أقصر)', run: () => G.sv.set(9, true) },
+          { name: 'تحقق: يتغير بُعد الخيال معه', run: () => { if (Math.abs(S.v - 0.09) > 1e-6) throw new Error('الغشاء لم يُنقل إلى 9 سم'); } },
         ],
       },
       predicting(on) { S.pred = on; layout(); },

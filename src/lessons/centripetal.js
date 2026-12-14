@@ -27,21 +27,21 @@ const SHAFT = [-0.149, 0.149],
   ARM_ANGLE = Math.atan2(ARM_Y, ARM_X);
 export default {
   id: 'centripetal',
-  fig: '图6.2-4',
-  title: '探究向心力大小的表达式',
-  stampText: '探究',
+  fig: '',
+  title: 'استقصاء عبارة شدة القوة الجاذبة المركزية',
+  stampText: 'استقصاء',
   predict: {
-    q: '怎样分别看出质量、轨道半径和角速度对向心力的影响？',
-    hint: '先猜一组：两球质量、半径相同，左球角速度是右球的两倍，所需向心力是右球的几倍？',
-    options: ['两倍', '四倍', '一半'],
+    q: 'كيف نرى كلاً على حدة أثر الكتلة ونصف قطر المسار والسرعة الزاوية في القوة الجاذبة المركزية؟',
+    hint: 'خمّن أولاً: كتلتا الكرتين ونصفا قطري مساريهما متساوية، والسرعة الزاوية للكرة اليسرى ضعفا سرعة اليمنى؛ فكم ضعفاً تكون القوة الجاذبة المركزية اللازمة لليسرى بالنسبة إلى اليمنى؟',
+    options: ['ضعفين', 'أربعة أضعاف', 'نصفها'],
     answer: 1,
   },
   conclusion: {
     page: 33,
     rect: [87.79, 263.42, 322.79, 403.0],
-    quote: '精确的实验表明，向心力的大小可以表示为 Fn＝mω2r 或者 Fn＝m r v 2',
-    why: '匀速转动时，挡板对球的水平压力指向圆心。球对挡板的反作用力经横臂使套筒下降，左右标尺的露出长度可用来比较向心力。保持角速度相同时，改变半径也会改变线速度；用线速度表示同一关系为 F = mv²/r。',
-    src: '课本第 29 页 · 第六章 第2节 向心力',
+    quote: 'تبيّن التجارب الدقيقة أن شدة القوة الجاذبة المركزية يمكن أن يُعبَّر عنها بـ \u2066F<sub>n</sub> = mω²r\u2069 أو \u2066F<sub>n</sub> = mv²/r\u2069',
+    why: 'عند الدوران المنتظم تتجه قوة ضغط الحاجز الأفقية على الكرة نحو المركز. ورد فعل الكرة على الحاجز ينتقل عبر الذراع الأفقية فيُنزل الجلبة، ويمكن مقارنة القوتين الجاذبتين المركزيتين بطول الجزء الظاهر من المسطرتين اليسرى واليمنى. وعند إبقاء السرعة الزاوية واحدة، فإن تغيير نصف القطر يغيّر السرعة الخطية أيضاً؛ وبالتعبير بالسرعة الخطية تصبح العلاقة نفسها \u2066F = mv²/r\u2069.',
+    src: 'القوى · القوة الجاذبة المركزية',
   },
   create(ctx) {
     const group = new THREE.Group();
@@ -225,9 +225,9 @@ export default {
       ui,
       aim = null;
     const trials = [
-      { id: 'mass', change: '质量加倍', fixed: '半径、角速度相同' },
-      { id: 'radius', change: '半径加倍', fixed: '质量、角速度相同' },
-      { id: 'omega', change: '角速度加倍', fixed: '质量、半径相同' },
+      { id: 'mass', change: 'مضاعفة الكتلة', fixed: 'نصف القطر والسرعة الزاوية متساويان' },
+      { id: 'radius', change: 'مضاعفة نصف القطر', fixed: 'الكتلة والسرعة الزاوية متساويتان' },
+      { id: 'omega', change: 'مضاعفة السرعة الزاوية', fixed: 'الكتلة ونصف القطر متساويان' },
     ];
     const measured = new Set();
     const bar = lessonBar({
@@ -236,13 +236,13 @@ export default {
       back: leave,
       steps: trials.map((_, index) => ({
         id: String(index + 1),
-        title: '第' + (index + 1) + '组对照',
-        todo: '每次只改变一个量，比较两尺露出的格数。',
+        title: 'المقارنة ' + (index + 1) + '',
+        todo: 'غيّر في كل مرة مقداراً واحداً فقط، وقارن عدد الأقسام الظاهرة في المسطرتين.',
         target: () => aim,
       })),
     });
-    const records = table(['左球的变化', '左尺 / 格', '右尺 / 格', '向心力比（左 ÷ 右）'], {
-      note: '格数是从模型标尺上估读的。左右两尺每格代表的力相同。',
+    const records = table(['التغيير في الكرة اليسرى', 'المسطرة اليسرى / قسم', 'المسطرة اليمنى / قسم', 'نسبة القوتين (اليسرى ÷ اليمنى)'], {
+      note: 'عدد الأقسام مقدّر من مسطرة النموذج. وكل قسم في المسطرتين يمثل القوة نفسها.',
     });
     const caption = h('span');
     const input = h('input', {
@@ -261,7 +261,7 @@ export default {
         },
       },
       h('label', {}, caption, input),
-      h('button', { type: 'submit', class: 'go', style: 'width:auto;margin:0' }, '记下'),
+      h('button', { type: 'submit', class: 'go', style: 'width:auto;margin:0' }, 'سجّل'),
     );
     const conditions = h('p', { style: 'font-size:14px;line-height:1.65;color:#544b40' });
     const explanation = h('p', { style: 'line-height:1.55;color:#423d37' });
@@ -320,43 +320,43 @@ export default {
     }
     function guide(prefix = '') {
       const tell = (msg, obj) => say(prefix + msg, obj);
-      if (bar.finished) return tell('三组已记好，可以掀开课本结论。');
-      if (near !== null) return tell('从顶帽下数到套筒上沿，红、白各算一格，估读到半格。');
+      if (bar.finished) return tell('سُجّلت المجموعات الثلاث، فيمكنك كشف استنتاج الكتاب.');
+      if (near !== null) return tell('عُدّ من أسفل الغطاء العلوي حتى الحافة العليا للجلبة، كل شريط أحمر أو أبيض قسم، وقدّر حتى نصف القسم.');
       if (frozen)
-        return tell('两尺已同时定格。点套筒，数露出的红白格。', stations[frozen.readings[0] === null ? 0 : 1].sleeve);
+        return tell('ثبتت المسطرتان معاً. انقر على الجلبة، وعُدّ الأقسام الحمراء والبيضاء الظاهرة.', stations[frozen.readings[0] === null ? 0 : 1].sleeve);
       const factor = isolatedFactor(mass(), radius, level);
       const id = factor && !measured.has(factor) ? factor : trials.find((trial) => !measured.has(trial.id)).id;
       const want = id === 'mass' ? 1 : 0;
-      if (left === null) return tell('把 ' + balls[want].mass * 1000 + ' g 球拖进左槽，贴住挡板。', balls[want].obj);
+      if (left === null) return tell('اسحب الكرة ذات \u2066' + balls[want].mass * 1000 + ' g\u2069 إلى المجرى الأيسر، وألصقها بالحاجز.', balls[want].obj);
       if (level && id !== 'omega')
-        return tell('把皮带向下拖回等径轮槽，使两球角速度相同。', belt);
+        return tell('اسحب الحزام نحو الأسفل عائداً إلى مجرى البكرتين المتساويتين في القطر، لتتساوى السرعتان الزاويتان للكرتين.', belt);
       if (left !== want)
         return tell(
-          (id === 'mass' ? '' : '先恢复两球等质量。') +
-            '把左球拖回球座，再换 ' +
+          (id === 'mass' ? '' : 'أعِد أولاً تساوي كتلتي الكرتين.') +
+            'اسحب الكرة اليسرى عائداً إلى حامل الكرات، ثم استبدل بها الكرة ذات \u2066' +
             balls[want].mass * 1000 +
-            ' g 球。',
+            ' g\u2069.',
           balls[left].obj,
         );
       if ((radius === 0.12) !== (id === 'radius'))
         return tell(
           id === 'radius'
-            ? '两球等质量、角速度相同。把左球移到 12 cm 处的挡板旁。'
-            : '把左球移回 6 cm 处的挡板旁，使两球的轨道半径相同。',
+            ? 'الكرتان متساويتان في الكتلة والسرعة الزاوية. انقل الكرة اليسرى إلى جانب الحاجز عند \u206612 cm\u2069.'
+            : 'أعِد الكرة اليسرى إلى جانب الحاجز عند \u20666 cm\u2069، ليتساوى نصفا قطري مساري الكرتين.',
           balls[left].obj,
         );
       if (id === 'omega' && !level)
-        return tell('两球质量、半径相同。把皮带向上拖到左小右大的轮槽。', belt);
-      tell('绕右轴匀速摇手柄，约一秒半一圈。两尺露格稳定时松手定格。', grip);
+        return tell('الكرتان متساويتان في الكتلة ونصف القطر. اسحب الحزام نحو الأعلى إلى المجرى الذي فيه البكرة اليسرى صغيرة واليمنى كبيرة.', belt);
+      tell('أدِر المقبض حول المحور الأيمن بانتظام، نحو دورة كل ثانية ونصف. وعندما تستقر الأقسام الظاهرة في المسطرتين أفلت لتثبيت القراءة.', grip);
     }
     function showConditions() {
       conditions.textContent =
-        '左球　' +
-        (left === null ? '空槽' : mass() * 1000 + ' g') +
+        'الكرة اليسرى: ' +
+        (left === null ? 'المجرى فارغ' : mass() * 1000 + ' g') +
         ' · ' +
         Math.round(radius * 100) +
-        ' cm　　右球　50 g · 6 cm';
-      conditions.append(h('br'), level ? '上层轮槽 · 左轮直径是右轮的一半' : '下层轮槽 · 左右轮直径相等');
+        ' cm　　الكرة اليمنى: \u206650 g · 6 cm\u2069';
+      conditions.append(h('br'), level ? 'المجرى العلوي · قطر البكرة اليسرى نصف قطر اليمنى' : 'المجرى السفلي · قطرا البكرتين متساويان');
     }
     function leave() {
       near = null;
@@ -368,8 +368,8 @@ export default {
     }
     function inspect(i) {
       near = i;
-      const side = i ? '右' : '左';
-      caption.textContent = side + '尺 / 格';
+      const side = i ? 'المسطرة اليمنى' : 'المسطرة اليسرى';
+      caption.textContent = side + ' / قسم';
       input.value = '';
       form.hidden = false;
       if (ui.el.classList.contains('folded')) ui.fold(false);
@@ -380,10 +380,10 @@ export default {
     function read(value) {
       if (!frozen || near === null || !Number.isFinite(value)) return;
       const div = frozen.divs[near];
-      if (value * 2 !== Math.round(value * 2)) return say('估读到半格，记整数或半格。');
+      if (value * 2 !== Math.round(value * 2)) return say('قدّر حتى نصف القسم، واكتب عدداً صحيحاً أو نصف قسم.');
       if (Math.abs(value - div) > 0.27) {
         return say(
-          value < div ? '数少了。每段白色也算一格，数到套筒上沿。' : '数多了。只数露出的色带，顶帽和套筒都不算。',
+          value < div ? 'عددت أقل من الصحيح. كل شريط أبيض قسم أيضاً، فعُدّ حتى الحافة العليا للجلبة.' : 'عددت أكثر من الصحيح. عُدّ الأشرطة الملونة الظاهرة فقط، دون الغطاء العلوي والجلبة.',
         );
       }
       input.blur();
@@ -391,19 +391,19 @@ export default {
       const other = 1 - near;
       if (frozen.readings[other] === null) {
         inspect(other);
-        return guide((other ? '左' : '右') + '尺记下 ' + value + ' 格。');
+        return guide((other ? 'المسطرة اليسرى' : 'المسطرة اليمنى') + ': سُجّل ' + value + ' أقسام.');
       }
       const [a, b] = frozen.readings;
       const ratio = Number((a / b).toFixed(1));
       const factor = isolatedFactor(mass(), radius, level);
       const trial = trials.find((t) => t.id === factor);
       const message = trial
-        ? trial.fixed + '，左球' + trial.change + '。这次估读的向心力比约为 ' + ratio +
-          '，理论值为 ' + (factor === 'omega' ? 4 : 2) + '。'
+        ? trial.fixed + '، والكرة اليسرى: ' + trial.change + '. نسبة القوتين المقدّرة هذه المرة نحو ' + ratio +
+          '، والقيمة النظرية ' + (factor === 'omega' ? 4 : 2) + '.'
         : mass() === 0.05 && radius === 0.06 && !level
-          ? '两球条件相同，还看不出改变一个量的影响。'
-          : '同时改变了几个量，不能把力的变化归给其中一个。';
-      const changes = [mass() === 0.1 && '质量加倍', radius === 0.12 && '半径加倍', level === 1 && '角速度加倍'].filter(
+          ? 'شروط الكرتين متساوية، فلا يظهر بعد أثر تغيير مقدار واحد.'
+          : 'غُيّرت عدة مقادير معاً، فلا يمكن نسبة تغيّر القوة إلى أحدها.';
+      const changes = [mass() === 0.1 && 'مضاعفة الكتلة', radius === 0.12 && 'مضاعفة نصف القطر', level === 1 && 'مضاعفة السرعة الزاوية'].filter(
         Boolean,
       );
       const sameScale = (n) =>
@@ -411,7 +411,7 @@ export default {
         '<span aria-hidden="true" style="display:block;width:3em;max-width:100%;height:4px;margin:3px auto;background:#e5dfd2"><i style="display:block;height:100%;width:' +
         (100 * n) / BANDS +
         '%;background:#a34836"></i></span>';
-      records.add([changes.join('、') || '条件相同', sameScale(a), sameScale(b), a + ' ÷ ' + b + ' ≈ ' + ratio]);
+      records.add([changes.join('، ') || 'الشروط متساوية', sameScale(a), sameScale(b), a + ' ÷ ' + b + ' ≈ ' + ratio]);
       records.el.hidden = false;
       explanation.textContent = message;
       frozen = null;
@@ -437,7 +437,7 @@ export default {
         obj: b.obj,
         keepOffset: true,
         enabled: stopped,
-        hint: () => (left === i ? '拖球：换位置或放回球座' : '拖动：把球放入左槽'),
+        hint: () => (left === i ? 'اسحب الكرة: غيّر موضعها أو أعِدها إلى الحامل' : 'اسحب: ضع الكرة في المجرى الأيسر'),
         onStart() {
           dragging = b;
           group.attach(b.obj);
@@ -470,14 +470,14 @@ export default {
           const target = targets.find(({ pos }) => b.obj.position.distanceTo(pos) < 0.025);
           if (!target || (left !== null && left !== i)) {
             returning = { ball: b, from: b.obj.position.clone(), to: start, time: 0 };
-            return say(target ? '左槽已有球，先把原球放回球座。' : '球没落到位，已松手。对准球座或挡板旁再放。');
+            return say(target ? 'في المجرى الأيسر كرة، فأعِدها أولاً إلى الحامل.' : 'لم تستقر الكرة في موضعها عند الإفلات. صوّبها نحو الحامل أو جانب الحاجز ثم ضعها.');
           }
           const changedRadius = target.r !== null && radius !== target.r;
           left = target.r === null ? null : i;
           if (left !== null) radius = target.r;
           draw();
           showConditions();
-          guide(left === null ? '左槽空出来了。' : changedRadius ? '左球半径已调到 ' + radius * 100 + ' cm。' : '');
+          guide(left === null ? 'أصبح المجرى الأيسر فارغاً.' : changedRadius ? 'عُدّل نصف قطر مسار الكرة اليسرى إلى \u2066' + radius * 100 + ' cm\u2069.' : '');
         },
       };
     }
@@ -488,7 +488,7 @@ export default {
       enabled: stopped,
       plane: 'xy',
       offset: 0.049,
-      hint: '上下拖：换皮带轮槽',
+      hint: 'اسحب للأعلى وللأسفل: غيّر مجرى الحزام',
       onStart() {
         startLevel = level;
       },
@@ -501,12 +501,12 @@ export default {
         const target = 1 - startLevel;
         if (Math.abs(levelMix - target) > 0.18) {
           returning = { from: levelMix, to: startLevel, time: 0 };
-          return say('皮带没进另一层轮槽，松手退回原槽。');
+          return say('لم يدخل الحزام المجرى الآخر، فعاد إلى مجراه عند الإفلات.');
         }
         level = levelMix = target;
         draw();
         showConditions();
-        guide(level ? '皮带不打滑，右轮转一圈，左轮转两圈。' : '下层两轮等径，角速度相同。');
+        guide(level ? 'الحزام لا ينزلق: عندما تدور البكرة اليمنى دورة، تدور اليسرى دورتين.' : 'البكرتان في المجرى السفلي متساويتان في القطر، فالسرعتان الزاويتان متساويتان.');
       },
     };
     function startTurn(p, time) {
@@ -540,14 +540,14 @@ export default {
       const divs = draw().map((p) => p.force / FORCE_DIV);
       const cue =
         left === null
-          ? '左槽空着，只有右尺露格。'
+          ? 'المجرى الأيسر فارغ، فلا تظهر أقسام إلا في المسطرة اليمنى.'
           : !turn.steady
-            ? '沿同一方向摇，让两尺露出的格数稳定。'
+            ? 'أدِر بالاتجاه نفسه، لتستقر الأقسام الظاهرة في المسطرتين.'
             : Math.min(...divs) < 2
-              ? '露格太少，再摇快一点。'
+              ? 'الأقسام الظاهرة قليلة، فأدِر أسرع قليلاً.'
               : Math.max(...divs) > BANDS - 0.25
-                ? '标尺到头了，再摇慢一点。'
-                : '两尺露格稳定了，现在松手可定格读数。';
+                ? 'بلغت المسطرة نهايتها، فأدِر أبطأ قليلاً.'
+                : 'استقرت الأقسام الظاهرة في المسطرتين، فإذا أفلت الآن تثبت القراءة.';
       if (cue !== turn.cue) {
         turn.cue = cue;
         say(cue);
@@ -560,10 +560,10 @@ export default {
       turn = null;
       const divs = draw().map((p) => p.force / FORCE_DIV);
       let reason;
-      if (left === null) reason = '左槽空着，左尺没有露格。先放球再比较。';
-      else if (!steady) reason = '转速还没稳住。沿同一方向均匀摇动，边摇边松手。';
-      else if (Math.min(...divs) < 2) reason = '露出的格数太少，再摇快一点。';
-      else if (Math.max(...divs) > BANDS - 0.25) reason = '标尺已经到底，再摇慢一点。';
+      if (left === null) reason = 'المجرى الأيسر فارغ، فلا أقسام ظاهرة في المسطرة اليسرى. ضع الكرة أولاً ثم قارن.';
+      else if (!steady) reason = 'سرعة الدوران لم تستقر بعد. أدِر بانتظام بالاتجاه نفسه، وأفلت أثناء الإدارة.';
+      else if (Math.min(...divs) < 2) reason = 'الأقسام الظاهرة قليلة جداً، فأدِر أسرع قليلاً.';
+      else if (Math.max(...divs) > BANDS - 0.25) reason = 'بلغت المسطرة نهايتها، فأدِر أبطأ قليلاً.';
       if (reason) {
         omega = 0;
         draw();
@@ -577,7 +577,7 @@ export default {
       plane: 'xz',
       offset: CRANK,
       enabled: stopped,
-      hint: '绕轴拖：匀速摇手柄',
+      hint: 'اسحب حول المحور: أدِر المقبض بانتظام',
       onStart(p) {
         if (p) startTurn(p, now());
       },
@@ -601,7 +601,7 @@ export default {
       taps: stations.map((s, i) => ({
         obj: s.sleeve,
         enabled: () => !!frozen && near === null && frozen.readings[i] === null,
-        hint: '点一下：凑近数格',
+        hint: 'انقر: اقترب وعُدّ الأقسام',
         onTap: () => inspect(i),
       })),
     });
@@ -648,12 +648,12 @@ export default {
     reset();
     const pos = (object) => group.worldToLocal(object.getWorldPosition(point(0, 0, 0)));
     const moveBall = (i, out) => ({
-      name: out ? '把原球放回球座' : '换球入槽',
+      name: out ? 'أعِد الكرة إلى الحامل' : 'استبدل الكرة وضعها في المجرى',
       drag: balls[i].obj,
       to: out ? () => home(balls[i]) : slot,
     });
     const shiftRadius = (r) => ({
-      name: '把左球移到 ' + r * 100 + ' cm 处',
+      name: 'انقل الكرة اليسرى إلى \u2066' + r * 100 + ' cm\u2069',
       drag: balls[0].obj,
       to: () => slot(r),
     });
@@ -662,7 +662,7 @@ export default {
     };
     // 真鼠标流程的直线拖动不能表达匀速圆弧；在同一手柄采样函数上送入等时、等角的位置。
     const spin = {
-      name: '匀速摇柄，松手定格',
+      name: 'أدِر المقبض بانتظام ثم أفلت لتثبيت القراءة',
       run() {
         const t = now(),
           omegaTest = Math.sqrt((4 * FORCE_DIV) / (0.05 * 0.06));
@@ -673,7 +673,7 @@ export default {
           advanceTurn(at(angle), t + angle / omegaTest);
         }
         finishTurn(t + (2 * Math.PI) / omegaTest);
-        check(frozen, '两侧未定格');
+        check(frozen, 'الجهتان لم تثبتا');
       },
     };
     const submit = (name, value) => ({
@@ -685,37 +685,37 @@ export default {
     });
     const measure = (factor, count, first, wrong = false) => [
       spin,
-      { name: '近看左尺', tap: stations[0].sleeve },
+      { name: 'اقترب من المسطرة اليسرى', tap: stations[0].sleeve },
       ...(wrong
         ? [
-            submit('故意少数一格', first - 1),
+            submit('عدّ قسم أقل عمداً', first - 1),
             {
-              name: '核对误读保留现场',
+              name: 'تحقق من القراءة الخاطئة دون تغيير المشهد',
               run() {
                 check(
                   near === 0 &&
                     frozen.readings[0] === null &&
-                    document.querySelector('.lb-txt').textContent.includes('数少了'),
-                  '误读没有得到纠正',
+                    document.querySelector('.lb-txt').textContent.includes('عددت أقل'),
+                  'لم تُصحَّح القراءة الخاطئة',
                 );
               },
             },
           ]
         : []),
-      submit('记下左尺', first),
-      submit('记下右尺', 4),
+      submit('سجّل المسطرة اليسرى', first),
+      submit('سجّل المسطرة اليمنى', 4),
       {
-        name: '核对本组记录',
+        name: 'تحقق من سجل هذه المجموعة',
         run() {
-          check(measured.has(factor) && measured.size === count && records.rows.length === count, '单变量记录不完整');
+          check(measured.has(factor) && measured.size === count && records.rows.length === count, 'سجل المتغير الواحد ناقص');
         },
       },
     ];
     const qa = qaFlow(desk, [
-      { name: '松手时没有对准球座', drag: balls[0].obj, to: () => slot().lerp(home(balls[0]), 0.5) },
-      { name: '把皮带换到上层轮槽', drag: beltGrip, to: () => pos(beltGrip).add(point(0, LEVEL[1] - LEVEL[0], 0)) },
+      { name: 'لم يُصوَّب نحو الحامل عند الإفلات', drag: balls[0].obj, to: () => slot().lerp(home(balls[0]), 0.5) },
+      { name: 'انقل الحزام إلى المجرى العلوي', drag: beltGrip, to: () => pos(beltGrip).add(point(0, LEVEL[1] - LEVEL[0], 0)) },
       ...measure('omega', 1, 16, true),
-      { name: '把皮带换回等径轮槽', drag: beltGrip, to: () => pos(beltGrip).add(point(0, LEVEL[0] - LEVEL[1], 0)) },
+      { name: 'أعِد الحزام إلى مجرى البكرتين المتساويتين', drag: beltGrip, to: () => pos(beltGrip).add(point(0, LEVEL[0] - LEVEL[1], 0)) },
       shiftRadius(0.12),
       ...measure('radius', 2, 8),
       shiftRadius(0.06),
@@ -723,11 +723,11 @@ export default {
       moveBall(1, false),
       ...measure('mass', 3, 8),
       {
-        name: '掀开课本结论',
+        name: 'اكشف استنتاج الكتاب',
         run() {
           ui.go(2);
           ui.el.querySelector('.flap-front').click();
-          check(bar.finished && ui.el.querySelector('.flap.open'), '原文未解锁');
+          check(bar.finished && ui.el.querySelector('.flap.open'), 'النص الأصلي لم يُفتح');
         },
       },
     ]);
@@ -748,11 +748,11 @@ export default {
             ui.need('');
           },
         });
-        ui.status('挡板对球的压力提供向心力。球推挡板，横臂绕支点转动，压下套筒。露出的格数越多，力越大。');
+        ui.status('قوة ضغط الحاجز على الكرة هي القوة الجاذبة المركزية. تدفع الكرة الحاجز، فتدور الذراع الأفقية حول نقطة ارتكازها وتضغط الجلبة. وكلما كثرت الأقسام الظاهرة كانت القوة أكبر.');
         ui.controls.append(conditions, form);
-        ui.data.append(records.el, explanation, h('button', { class: 'go ghost', onclick: reset }, '全部重来'));
+        ui.data.append(records.el, explanation, h('button', { class: 'go ghost', onclick: reset }, 'ابدأ من جديد'));
         ui.notes.append(
-          h('p', { class: 'note' }, '模型忽略皮带打滑。两侧套筒按同一比例放大行程，松手保留匀速转动时的读数。'),
+          h('p', { class: 'note' }, 'يهمل النموذج انزلاق الحزام. ويكبّر انتقال الجلبتين في الجهتين بالنسبة نفسها، وبعد الإفلات تبقى القراءة كما كانت في الدوران المنتظم.'),
         );
         const fallback = ui.el.querySelector('.answer blockquote');
         if (fallback) fallback.textContent = fallback.textContent.replace('Fn＝mω2r', 'Fₙ＝mω²r').replace('Fn＝m r v 2', 'Fₙ＝mv²/r');

@@ -12,19 +12,19 @@ import { meterProbes } from './kit/meterProbes.js';
 
 export default {
   id: 'multimeter',
-  fig: '图11.5-1',
-  title: '练习使用指针式多用电表',
-  stampText: '测量',
+  fig: '',
+  title: 'التدرّب على استعمال المقياس متعدد الأغراض ذي المؤشر',
+  stampText: 'قياس',
   predict: {
-    q: '怎样用同一只表测灯泡的电压、电流和定值电阻的阻值？从测电压换到测电流，表笔该怎样接？',
-    options: ['断电后拆开一处，将表串入', '保持并联，只换电流挡', '让两表笔直接相碰'],
+    q: 'كيف نقيس بمقياس واحد التوتر بين طرفي مصباح وشدة التيار المار فيه وقيمة مقاومة ثابتة؟ عند الانتقال من قياس التوتر إلى قياس التيار، كيف نصل المسبارين؟',
+    options: ['نقطع التيار، ونفتح الدارة في موضع، ونصل المقياس على التسلسل', 'نُبقيه على التفرع، ونغيّر إلى وضع التيار فقط', 'نجعل المسبارين يتلامسان مباشرة'],
     answer: 0,
   },
   conclusion: {
     page: 76, rect: [216.5, 655.02, 531.56, 718.13],
-    quote: '使用前应该调整指针定位螺丝，使指针指到零刻度。使用时，应先将选择开关旋转到与被测物理量对应的位置上并选择合适的量程。',
-    why: '直流电压挡并联在灯泡两端，直流电流挡串入断开处。电阻挡由表内电池供电。若元件接在电路中，先断开外电源，再拆开元件一端，使它与其他支路隔离。每次换倍率要先短接表笔调零。欧姆刻度右端为零，读数还要乘倍率。',
-    src: '课本第 72 页 · 第十一章 第5节 实验：练习使用多用电表',
+    quote: 'قبل الاستعمال يجب ضبط برغي تثبيت المؤشر، ليشير المؤشر إلى صفر التدريج. وعند الاستعمال، ندير أولاً مفتاح الاختيار إلى الموضع المقابل للمقدار الفيزيائي المقيس، ونختار المجال المناسب.',
+    why: 'وضع التوتر المستمر يوصل على التفرع بين طرفي المصباح، ووضع التيار المستمر يوصل على التسلسل في موضع القطع. ووضع المقاومة يغذّيه عمود داخل المقياس. فإذا كان العنصر موصولاً في دارة، نقطع أولاً المولّد الخارجي، ثم نفصل أحد طرفي العنصر، ليصبح معزولاً عن الفروع الأخرى. وعند كل تغيير للمضاعِف نقصر المسبارين أولاً ونضبط الصفر. وصفر تدريج الأوم في الطرف الأيمن، ويجب ضرب القراءة بالمضاعِف.',
+    src: 'الكهرباء · الدارات الكهربائية',
   },
   create(ctx) {
     const circuit = new Circuit(),
@@ -86,7 +86,7 @@ export default {
     const bothOn = (a, b) => (red.target === a && black.target === b) || (black.target === a && red.target === b);
     const stop = () => METER_STOPS[meter.stop];
     const bias = () => ({ 1: 0.13, 10: -0.11, 100: 0.08 }[stop().multiplier] || 0);
-    const steps = [['zero', '机械调零'], ['volt', '测电压'], ['amp', '测电流'], ['cal', '欧姆调零'], ['ohm', '测电阻'], ['off', '收表']];
+    const steps = [['zero', 'الضبط الميكانيكي للصفر'], ['volt', 'قِس التوتر'], ['amp', 'قِس التيار'], ['cal', 'ضبط صفر الأوم'], ['ohm', 'قِس المقاومة'], ['off', 'أعِد المقياس']];
     let ui, aim, overload = false, near = '', calibrated = false, adjustment = 0, plugReturn, movingPlug;
     const bar = lessonBar({ ...ctx, group, back: leave,
       steps: steps.map(([id, title]) => ({ id, title, todo: title, target: () => ui?.step === 1 ? aim : null })) });
@@ -98,19 +98,19 @@ export default {
           return [[tip.x + 0.038, 0.009, tip.z - 0.016], [tip.x + 0.047, 0.007, tip.z + 0.030], [tip.x + 0.035, 0.007, tip.z + 0.057]];
         }
       },
-      dock: { radius: 0.02, miss: '笔尖没有碰到接点，表笔回到原位。' },
+      dock: { radius: 0.02, miss: 'رأس المسبار لم يلامس نقطة التوصيل، فعاد المسبار إلى موضعه.' },
       homes: { red: [-0.015, 0.001, 0.067], black: [-0.061, 0.001, 0.067] },
       allow(name, target) {
         if (!target) return '';
-        if (stop().mode === 'ohm' && !target.startsWith('R.')) return '欧姆挡由表内电池供电，请测量已脱离电路的电阻。';
-        if (stop().mode === 'amp' && sw.closed) return '开关仍闭合，先断电再接电流表。';
+        if (stop().mode === 'ohm' && !target.startsWith('R.')) return 'وضع الأوم يغذّيه عمود داخل المقياس، فقِس مقاومة منفصلة عن الدارة.';
+        if (stop().mode === 'amp' && sw.closed) return 'القاطعة ما زالت مغلقة؛ اقطع التيار أولاً ثم صِل مقياس الأمبير.';
         const other = name === 'red' ? black : red;
-        if (target === other.target) return '两笔碰在同一接线柱上，请分接两端。';
+        if (target === other.target) return 'لامس المسباران المربط نفسه؛ صِل كلاً منهما بطرف.';
         if (stop().mode === 'amp' && plugged && [other.target, target].every(t => t === lampLeft || t === lampRight))
-          return '电流挡并在灯泡两端会使灯泡短路。先断电，拆开一处导线。';
+          return 'وصل وضع التيار على التفرع بين طرفي المصباح يقصُر المصباح. اقطع التيار أولاً، وافصل السلك في موضع واحد.';
         return '';
       },
-      mayLift: name => sw.closed && stop().mode === 'amp' && pair.probes[name].target ? '先断开开关，再移动串在电路里的表笔。' : '',
+      mayLift: name => sw.closed && stop().mode === 'amp' && pair.probes[name].target ? 'افتح القاطعة أولاً، ثم حرّك المسبار الموصول على التسلسل في الدارة.' : '',
       changed(reason) { guide(reason); },
     });
     const { red, black } = pair.probes;
@@ -126,7 +126,7 @@ export default {
     };
     const readable = () => connected() && meter.fraction > 0 && meter.fraction <= 1 &&
       (stop().mode !== 'ohm' || (meter.fraction >= 0.2 && meter.fraction <= 0.8));
-    const rows = table(['挡位', '刻度', '测量值']);
+    const rows = table(['الوضع', 'التدريج', 'القيمة المقيسة']);
     const field = () => h('input', { type: 'number', step: 'any', inputmode: 'decimal', required: true,
       style: 'width:5.4em;font:inherit;padding:3px 6px;margin-left:6px' });
     const raw = field(), value = field(), rawLabel = h('span'), resultLabel = h('span');
@@ -134,11 +134,11 @@ export default {
       style: 'line-height:1.8;font-variant-numeric:tabular-nums' },
       h('label', { style: 'display:block' }, rawLabel, raw),
       h('label', { style: 'display:block' }, resultLabel, value),
-      h('button', { type: 'submit', class: 'go', style: 'margin-top:6px' }, '记下读数'));
+      h('button', { type: 'submit', class: 'go', style: 'margin-top:6px' }, 'سجّل القراءة'));
     const status = h('p', { class: 'status', style: 'font-variant-numeric:tabular-nums' });
     const bypass = h('figure', { hidden: true, style: 'margin:0 0 8px' },
-      h('figcaption', {}, '若合闸，电流怎样分配？（示意）'),
-      h('div', { html: `<svg viewBox="0 0 264 90" style="display:block;width:100%;max-width:290px" role="img" aria-label="少部分电流通过灯泡，大部分通过低内阻的电流表，超过量程。">
+      h('figcaption', {}, 'لو أُغلقت القاطعة، كيف يتوزع التيار؟ (توضيحي)'),
+      h('div', { html: `<svg viewBox="0 0 264 90" style="display:block;width:100%;max-width:290px" role="img" aria-label="يمر جزء صغير من التيار في المصباح، ومعظمه في مقياس الأمبير ذي المقاومة الداخلية الصغيرة، فيتجاوز المجال.">
         <g fill="none" stroke="#536068" stroke-width="2">
           <path d="M6 43h24m0 0V22h202v21h24 M30 43v28h202V43"/>
           <circle cx="30" cy="43" r="2" fill="#536068"/><circle cx="232" cy="43" r="2" fill="#536068"/>
@@ -149,11 +149,11 @@ export default {
         <path d="M43 67h38v-5l15 9-15 9v-5H43z" fill="#a44e37"/>
         <g text-anchor="middle" font-family="sans-serif" font-size="15">
           <text x="130" y="76" fill="#38494e">A</text>
-          <text x="183" y="17" fill="#38494e">灯泡</text><text x="183" y="65" fill="#93432f">超量程</text>
+          <text x="183" y="17" fill="#38494e">المصباح</text><text x="183" y="65" fill="#93432f">تجاوز المجال</text>
         </g></svg>` }));
     const unit = () => ({ volt: 'V', amp: 'mA', ohm: 'Ω' }[stop().mode]);
     const dcPlaces = () => ({ '2.5 V': 2, '10 V': 1, '50 mA': 1, '500 mA': 0 }[stop().label]);
-    const dcGuide = () => '内圈每小格 0.2，估读到 0.1。按量程换算，四舍五入到 ' + 10 ** -dcPlaces() + ' ' + unit() + '。';
+    const dcGuide = () => 'التدريج الداخلي: كل قسم صغير ⁦0.2⁩، ونقدّر حتى ⁦0.1⁩. حوّل بحسب المجال، وقرّب إلى ' + 10 ** -dcPlaces() + ' ' + unit() + '.';
     const active = () => !pair.returning && !plugReturn;
     const atDesk = () => !near && active() && !bar.finished;
     // 只在玻璃窗上近看；调零、选挡时保留整表，读数时正对两条完整刻度弧。
@@ -186,83 +186,83 @@ export default {
         const offscreen = near && obj && ![meter.selector, meter.zero, meter.trim, meter.group].includes(obj);
         const knob = [meter.zero, meter.trim, meter.selector].includes(obj);
         aim = offscreen ? null : knob ? obj.children[0] : obj || null;
-        if (offscreen) text = '回到全景。' + text;
+        if (offscreen) text = 'عُد إلى المنظر الكامل.' + text;
         bar.say([feedback, text].filter(Boolean).join(' '));
       };
-      status.textContent = '挡位 ' + stop().label + '　·　' + (sw.closed ? '开关闭合' : '开关断开') + '　·　' + (lamp.brightness > 0.1 ? '灯亮' : '灯灭');
+      status.textContent = 'الوضع ' + stop().label + '　·　' + (sw.closed ? 'القاطعة مغلقة' : 'القاطعة مفتوحة') + '　·　' + (lamp.brightness > 0.1 ? 'المصباح مضيء' : 'المصباح مطفأ');
       const show = readable() && near === 'scale';
       if (form.hidden === show) { raw.value = value.value = ''; form.hidden = !show; }
       if (show) {
-        rawLabel.textContent = mode === 'ohm' ? '外圈刻度' : '内圈刻度';
-        resultLabel.textContent = '测量值（' + unit() + '）';
+        rawLabel.textContent = mode === 'ohm' ? 'التدريج الخارجي' : 'التدريج الداخلي';
+        resultLabel.textContent = 'القيمة المقيسة (' + unit() + ')';
       }
-      if (showBypass && mode === 'volt') return set('先转回直流电压挡，再给灯泡通电。', meter.selector);
-      if (!mode) return set('表笔已归位，选择开关已回到 OFF。可以掀开结论了。');
+      if (showBypass && mode === 'volt') return set('أعِد المفتاح أولاً إلى وضع التوتر المستمر، ثم شغّل المصباح.', meter.selector);
+      if (!mode) return set('أُعيد المسباران، وعاد مفتاح الاختيار إلى OFF. يمكنك كشف الاستنتاج.');
       if (mode === 'zero') return near
-        ? set('左右微调定位螺丝，使指针对准内圈左端的 0。', meter.zero)
-        : set('两笔分开，选择开关在 OFF。点表盘近看，检查直流零点。', meter.group);
+        ? set('أدِر برغي التثبيت قليلاً يميناً ويساراً، ليشير المؤشر إلى الصفر في الطرف الأيسر من التدريج الداخلي.', meter.zero)
+        : set('المسباران منفصلان، ومفتاح الاختيار على OFF. انقر على اللوحة لتقترب، وتحقّق من صفر التيار المستمر.', meter.group);
       if (mode === 'off') {
         const p = unparked();
-        if (p) return set('测量完毕，把两支笔尖放回台面同色圆圈。', p.handle);
-        if (stop().mode !== 'off') return set('两支表笔已分开，把选择开关转回 OFF。', meter.selector);
+        if (p) return set('انتهى القياس؛ أعِد رأسي المسبارين إلى الدائرتين اللتين بلونهما على الطاولة.', p.handle);
+        if (stop().mode !== 'off') return set('انفصل المسباران؛ أعِد مفتاح الاختيار إلى OFF.', meter.selector);
         bar.done('off');
         return guide();
       }
       if (mode === 'volt') {
-        if (!plugged) return set('将棕色插头插回灯泡左柱，恢复供电回路。', grip);
-        if (!sw.closed) return set('合上开关，让电池给小灯泡正常供电。', sw.group);
-        if (stop().mode !== 'volt') return set('灯亮了。电源为 1.5 V，转到比估计电压大的直流电压量程。', meter.selector);
-        if (bothOn(lampLeft, lampRight) && meter.fraction < 0) return set('指针向左反偏。交换两笔，让红笔接高电势端。', red.handle);
-        if (red.target !== lampLeft) return set('把红笔尖接到灯泡左柱，这一端连着电源正极。', red.handle);
-        if (black.target !== lampRight) return set('把黑笔尖接到灯泡右柱，使电压表并在灯泡两端。', black.handle);
+        if (!plugged) return set('أعِد القابس البني إلى المربط الأيسر للمصباح، لتعود دارة التغذية.', grip);
+        if (!sw.closed) return set('أغلق القاطعة، ليغذي العمود المصباح الصغير بشكل طبيعي.', sw.group);
+        if (stop().mode !== 'volt') return set('أضاء المصباح. توتر المولّد \u20661.5 V\u2069، فاختر مجال توتر مستمر أكبر من التوتر المتوقع.', meter.selector);
+        if (bothOn(lampLeft, lampRight) && meter.fraction < 0) return set('انحرف المؤشر نحو اليسار بالاتجاه المعاكس. بدّل المسبارين، ليتصل المسبار الأحمر بالطرف الأعلى كموناً.', red.handle);
+        if (red.target !== lampLeft) return set('صِل رأس المسبار الأحمر بالمربط الأيسر للمصباح، وهذا الطرف متصل بالقطب الموجب للمولّد.', red.handle);
+        if (black.target !== lampRight) return set('صِل رأس المسبار الأسود بالمربط الأيمن للمصباح، ليصبح مقياس الفولت على التفرع بين طرفي المصباح.', black.handle);
       } else if (mode === 'amp') {
         if (plugged) {
-          if (sw.closed) return set('断开开关，准备把电流表串入灯泡回路。', sw.group);
-          if (unparked()) return set('灯灭了，把两支表笔放回同色圆圈。', unparked().handle);
-          return set('把灯泡左柱的棕色插头拖到棕圈，留出串联的断口。', grip);
+          if (sw.closed) return set('افتح القاطعة، واستعد لوصل مقياس الأمبير على التسلسل في دارة المصباح.', sw.group);
+          if (unparked()) return set('انطفأ المصباح؛ أعِد المسبارين إلى الدائرتين اللتين بلونهما.', unparked().handle);
+          return set('اسحب القابس البني من المربط الأيسر للمصباح إلى الدائرة البنية، لتترك فتحة للوصل على التسلسل.', grip);
         }
-        if (sw.closed && !bothOn(pin, lampLeft)) return set('断口还没接好，先断开开关。', sw.group);
-        if (stop().mode !== 'amp') return set('导线已拆开。电流大小未知，先选较大的直流电流量程。', meter.selector);
-        if (sw.closed && meter.fraction < 0) return set('指针向左反偏。先断电，再交换两支表笔。', sw.group);
+        if (sw.closed && !bothOn(pin, lampLeft)) return set('الفتحة لم تُوصل بعد، فافتح القاطعة أولاً.', sw.group);
+        if (stop().mode !== 'amp') return set('فُصل السلك. شدة التيار مجهولة، فاختر أولاً مجال تيار مستمر كبيراً.', meter.selector);
+        if (sw.closed && meter.fraction < 0) return set('انحرف المؤشر نحو اليسار بالاتجاه المعاكس. اقطع التيار أولاً، ثم بدّل المسبارين.', sw.group);
         if (!sw.closed && black.target === pin) {
-          if (red.target === lampLeft) return set('两笔接反了。先把黑笔放回黑圈，腾出棕色插头。', black.handle);
-          return set('把黑笔从棕色插头移到灯泡左柱。', black.handle);
+          if (red.target === lampLeft) return set('المسباران معكوسان. أعِد أولاً المسبار الأسود إلى الدائرة السوداء، لتحرّر القابس البني.', black.handle);
+          return set('انقل المسبار الأسود من القابس البني إلى المربط الأيسر للمصباح.', black.handle);
         }
-        if (red.target !== pin) return set('红笔尖接棕色插头，让电流从红笔流入表内。', red.handle);
-        if (black.target !== lampLeft) return set('黑笔尖接灯泡空出的左柱，接通电流的去路。', black.handle);
+        if (red.target !== pin) return set('صِل رأس المسبار الأحمر بالقابس البني، ليدخل التيار المقياس من المسبار الأحمر.', red.handle);
+        if (black.target !== lampLeft) return set('صِل رأس المسبار الأسود بالمربط الأيسر الفارغ للمصباح، ليكتمل طريق التيار.', black.handle);
         if (!sw.closed) {
-          if (overload) return set('已断电，换较大的电流量程再合闸。', meter.selector);
-          return set('电流表已串在断口，合上开关观察指针。', sw.group);
+          if (overload) return set('قُطع التيار؛ اختر مجال تيار أكبر ثم أغلق القاطعة.', meter.selector);
+          return set('وُصل مقياس الأمبير على التسلسل في الفتحة؛ أغلق القاطعة وراقب المؤشر.', sw.group);
         }
-        if (meter.fraction > 1) return set('指针已超过满刻度。断开开关，换较大量程。', sw.group);
+        if (meter.fraction > 1) return set('تجاوز المؤشر نهاية التدريج. افتح القاطعة، واختر مجالاً أكبر.', sw.group);
       } else {
-        if (sw.closed) return set('断开开关，把表笔从灯泡电路移开。', sw.group);
+        if (sw.closed) return set('افتح القاطعة، وأبعد المسبارين عن دارة المصباح.', sw.group);
         const p = [red, black].find(onCircuit);
-        if (p) return set('把笔尖放回同色圆圈，使电表与外电源分开。', p.handle);
-        if (stop().mode !== 'ohm') return set('待测电阻没有接电源。阻值未知，可先用中等倍率 ×10 试测。', meter.selector);
+        if (p) return set('أعِد رأسي المسبارين إلى الدائرتين اللتين بلونهما، ليصبح المقياس منفصلاً عن المولّد الخارجي.', p.handle);
+        if (stop().mode !== 'ohm') return set('المقاومة المراد قياسها غير موصولة بمولّد. قيمتها مجهولة، فيمكنك التجربة أولاً بمضاعِف متوسط \u2066×10\u2069.', meter.selector);
         if (!calibrated) {
           if (!pair.shorted) {
-            if (red.target || black.target) return set('换倍率后要重新调零。把两支笔放回同色圆圈，再将笔尖相碰。', (red.target ? red : black).handle);
-            return set('将一支笔尖拖到另一支笔尖上，短接相当于接入零电阻。', red.handle);
+            if (red.target || black.target) return set('بعد تغيير المضاعِف يجب ضبط الصفر من جديد. أعِد المسبارين إلى الدائرتين اللتين بلونهما، ثم اجعل رأسيهما يتلامسان.', (red.target ? red : black).handle);
+            return set('اسحب رأس أحد المسبارين إلى رأس الآخر؛ فقصرهما يكافئ وصل مقاومة صفرية.', red.handle);
           }
-          return set('两笔已短接。' + (meter.trimOffset > 0 ? '向左' : '向右') + '微调 Ω 旋钮，使针尖对准外圈右端的 0。', meter.trim);
+          return set('قُصر المسباران. ' + (meter.trimOffset > 0 ? 'أدِر زر ⁦Ω⁩ بدقة نحو اليسار' : 'أدِر زر ⁦Ω⁩ بدقة نحو اليمين') + '، ليشير رأس المؤشر إلى الصفر في الطرف الأيمن من التدريج الخارجي.', meter.trim);
         }
-        if (!bothOn('R.a', 'R.b')) return set('两笔分开，各接台前定值电阻的一端。', !red.target ? red.handle : black.handle);
-        if (!readable()) return set('针尖靠近' + (meter.fraction < 0.2 ? '∞ 端，增大' : '零端，减小') + '倍率，让指针落在中间区域。', meter.selector);
+        if (!bothOn('R.a', 'R.b')) return set('افصل المسبارين، وصِل كلاً منهما بأحد طرفي المقاومة الثابتة أمام الطاولة.', !red.target ? red.handle : black.handle);
+        if (!readable()) return set('رأس المؤشر قريب من ' + (meter.fraction < 0.2 ? 'الطرف ∞، فكبّر' : 'طرف الصفر، فصغّر') + ' المضاعِف، ليقع المؤشر في المنطقة الوسطى.', meter.selector);
       }
       if (show && feedback) return set('');
       if (readable()) return show
-        ? set(mode === 'ohm' ? '读外圈红色刻度，乘所选倍率，填入阻值。' : dcGuide())
-        : set('指针已偏转。点表盘近看，读出' + ({ volt: '灯泡两端的电压', amp: '通过灯泡的电流', ohm: '定值电阻的阻值' }[mode]) + '。', meter.group);
+        ? set(mode === 'ohm' ? 'اقرأ التدريج الأحمر الخارجي، واضربه بالمضاعِف المختار، واكتب قيمة المقاومة.' : dcGuide())
+        : set('انحرف المؤشر. انقر على اللوحة لتقترب، واقرأ ' + ({ volt: 'التوتر بين طرفي المصباح', amp: 'شدة التيار المار في المصباح', ohm: 'قيمة المقاومة الثابتة' }[mode]) + '.', meter.group);
     }
     function choose(index) {
       const next = METER_STOPS[index];
       if (index === meter.stop) return guide();
-      if (bar.current === 'zero') return guide('先在 OFF 挡校准指针。');
+      if (bar.current === 'zero') return guide('عاير المؤشر أولاً على وضع OFF.');
       if (bar.current === 'off' && next.mode === 'off' && unparked()) return guide();
       if (sw.closed && (onCircuit(red) || onCircuit(black)) && (stop().mode === 'amp' || next.mode === 'amp'))
-        return guide('带电换电流挡有短路危险，先断开开关。');
-      if (next.mode === 'ohm' && (onCircuit(red) || onCircuit(black))) return guide('先让两支笔离开外电路，再换电阻挡。');
+        return guide('تغيير الوضع إلى التيار والدارة مغذّاة فيه خطر قِصَر؛ افتح القاطعة أولاً.');
+      if (next.mode === 'ohm' && (onCircuit(red) || onCircuit(black))) return guide('أبعد المسبارين عن الدارة الخارجية أولاً، ثم انتقل إلى وضع المقاومة.');
       calibrated = overload = false;
       meter.setStop(index);
       meter.trimOffset = adjustment + bias();
@@ -278,7 +278,7 @@ export default {
       const expected = ohm ? ohmScaleValue(meter.fraction) : meter.fraction * 10;
       // 黑圈每小格 0.2；本电阻在 ×100 挡的指针位于红圈 10 这条刻线上。
       if (a < 0 || Math.abs(a - expected) > (ohm ? 0.5 : 0.101)) {
-        return guide('刻度读' + (a > expected ? '大' : '小') + '了。' + (ohm ? '外圈从右向左增大，刻线疏密不均。' : '内圈从左向右增大，每小格是 0.2。'));
+        return guide('قراءة التدريج ' + (a > expected ? 'أكبر من الصحيح' : 'أصغر من الصحيح') + '. ' + (ohm ? 'التدريج الخارجي يزداد من اليمين إلى اليسار، وخطوطه غير متساوية التباعد.' : 'التدريج الداخلي يزداد من اليسار إلى اليمين، وكل قسم صغير \u20660.2\u2069.'));
       }
       const factor = ohm ? stop().multiplier : stop().range * (mode === 'amp' ? 1000 : 1) / 10;
       if (!ohm && !Number.isInteger(a * 10)) return guide(dcGuide());
@@ -287,12 +287,12 @@ export default {
       const rounded = ohm ? a * factor : Math.round((a * 10) * factor * 10 ** digits / 10) / 10 ** digits;
       if (!ohm && b !== Number(b.toFixed(digits))) return guide(dcGuide());
       if (ohm ? Math.abs(b - rounded) > 0.00001 : b !== rounded)
-        return guide(ohm ? '刻度读对了，阻值还要乘选择开关所指的倍率。' : '刻度读对了。内圈的 10 对应满量程，用刻度数除以 10 再乘量程。');
+        return guide(ohm ? 'قراءة التدريج صحيحة، ويجب ضرب قيمة المقاومة أيضاً بالمضاعِف الذي يشير إليه مفتاح الاختيار.' : 'قراءة التدريج صحيحة. الرقم 10 في التدريج الداخلي يقابل نهاية المجال، فاقسم قراءة التدريج على 10 ثم اضربها بالمجال.');
       const scaleReading = ohm ? String(a) : a.toFixed(1);
       const measurement = ohm ? String(b) : rounded.toFixed(digits);
       rows.add([stop().label, scaleReading, '≈ ' + measurement + ' ' + unit()]);
       const calc = ohm ? a + ' × ' + stop().multiplier : scaleReading + ' ÷ 10 × ' + stop().label;
-      const result = ({ volt: '灯泡两端的电压', amp: '通过灯泡的电流', ohm: '电阻的阻值' }[mode]) + '约为 ' + measurement + ' ' + unit() + '。';
+      const result = ({ volt: 'التوتر بين طرفي المصباح', amp: 'شدة التيار المار في المصباح', ohm: 'قيمة المقاومة' }[mode]) + ' نحو ' + measurement + ' ' + unit() + '.';
       rows.el.hidden = false;
       bar.done(mode);
       leave();
@@ -307,7 +307,7 @@ export default {
       return {
         obj, plane: 'xz', offset: obj.position.y,
         enabled: () => canAdjust(isZero),
-        hint: isZero ? '左右拖：调机械零点' : '左右拖：调欧姆零点',
+        hint: isZero ? 'اسحب يميناً ويساراً: اضبط الصفر الميكانيكي' : 'اسحب يميناً ويساراً: اضبط صفر الأوم',
         onStart() { initial = isZero ? meter.mechanical : adjustment; },
         onDrag(p, from) {
           if (isZero) {
@@ -328,18 +328,18 @@ export default {
           if (isZero && meter.mechanical === 0) {
             bar.done('zero');
             leave();
-            return guide('指针对准直流零点了。');
+            return guide('أشار المؤشر إلى صفر التيار المستمر.');
           }
           if (!isZero) {
-            if (stop().mode !== 'ohm' || !pair.shorted) return guide('只有在电阻挡短接两笔，才能校准欧姆零点。');
+            if (stop().mode !== 'ohm' || !pair.shorted) return guide('لا يُضبط صفر الأوم إلا بقصر المسبارين على وضع المقاومة.');
             calibrated = meter.trimOffset === 0;
             if (calibrated) {
               bar.done('cal');
               leave();
-              return guide('短接时指针指向 0 Ω，这一倍率已调零。');
+              return guide('عند القصر يشير المؤشر إلى \u20660 Ω\u2069، فضُبط الصفر لهذا المضاعِف.');
             }
           }
-          guide('指针还没对准零线。');
+          guide('المؤشر لم يشر إلى خط الصفر بعد.');
         },
         onTap: inspect,
       };
@@ -348,7 +348,7 @@ export default {
       const p = i === 0 ? red : black;
       return { ...d, obj: p.grip.children.find(c => c.userData.pick), anchor: p.handle,
         enabled: () => atDesk() && bar.current !== 'zero',
-        hint: i === 0 ? '拖笔尖：移动红表笔' : '拖笔尖：移动黑表笔' };
+        hint: i === 0 ? 'اسحب رأس المسبار: حرّك المسبار الأحمر' : 'اسحب رأس المسبار: حرّك المسبار الأسود' };
     });
     const switchPick = new THREE.Mesh(new THREE.BoxGeometry(0.062, 0.032, 0.025),
       new THREE.MeshBasicMaterial({ visible: false }));
@@ -357,10 +357,10 @@ export default {
     sw.group.add(switchPick);
     function toggle() {
       if (!sw.closed && stop().mode === 'amp' && plugged && bothOn(lampLeft, lampRight)) {
-        return guide('电流表内阻小，若合闸，大部分电流会流过电流表。', true);
+        return guide('مقاومة مقياس الأمبير الداخلية صغيرة، فلو أُغلقت القاطعة لمر معظم التيار في مقياس الأمبير.', true);
       }
       if (!sw.closed && stop().mode === 'amp' && (onCircuit(red) || onCircuit(black)) && (plugged || !bothOn(pin, lampLeft)))
-        return guide('电流挡还没有串在断口，保持断电。');
+        return guide('وضع التيار لم يوصل على التسلسل في الفتحة بعد، فأبقِ التيار مقطوعاً.');
       sw.toggle();
       if (sw.closed && stop().mode === 'amp') overload = meter.fraction > 1;
       guide();
@@ -370,7 +370,7 @@ export default {
     let previewStop;
     const selectDrag = {
       obj: meter.selector, plane: 'xz', offset: meter.selector.position.y, enabled: canSelect,
-      hint: '点或转：近看或选挡',
+      hint: 'انقر أو أدِر: اقترب أو اختر الوضع',
       onStart() { previewStop = meter.stop; },
       onDrag(p) {
         const local = meter.group.worldToLocal(group.localToWorld(p.clone()));
@@ -386,7 +386,7 @@ export default {
     };
     const plugDrag = {
       obj: grip, anchor: plug, plane: 'xz', offset: 0.025, keepOffset: true,
-      enabled: canMovePlug, hint: '拖动：拔插灯泡导线',
+      enabled: canMovePlug, hint: 'اسحب: انزع سلك المصباح أو صِله',
       onStart() { movingPlug = false; },
       onDrag(p) {
         if (sw.closed) return;
@@ -401,19 +401,19 @@ export default {
       },
       onEnd(moved) {
         if (!moved) return;
-        if (sw.closed) return guide('开关仍闭合，先断电再拔插导线。');
+        if (sw.closed) return guide('القاطعة ما زالت مغلقة؛ اقطع التيار أولاً ثم انزع السلك أو صِله.');
         if (!movingPlug) return;
         movingPlug = false;
         const dest = plugged ? loose : attached;
         if (Math.hypot(plug.position.x - dest.x, plug.position.z - dest.z) <= 0.018) parkPlug(!plugged);
         else plugReturn = { start: plug.position.clone(), t: 0 };
-        guide(plugReturn ? '插头没有对准，回到原位。' : '');
+        guide(plugReturn ? 'القابس لم يُصوَّب، فعاد إلى موضعه.' : '');
       },
     };
     const tapItems = [
-      { obj: switchPick, enabled: () => atDesk() && bar.current !== 'zero', hint: () => sw.closed ? '点一下：断开开关' : '点一下：闭合开关', onTap: toggle },
-      { obj: windowPick, enabled: () => !near && active() && !bar.finished, hint: '点一下：近看表盘', onTap: inspect },
-      { obj: meter.face, enabled: canSelect, hint: '点挡位：转选择开关', onTap(ray) {
+      { obj: switchPick, enabled: () => atDesk() && bar.current !== 'zero', hint: () => sw.closed ? 'انقر: افتح القاطعة' : 'انقر: أغلق القاطعة', onTap: toggle },
+      { obj: windowPick, enabled: () => !near && active() && !bar.finished, hint: 'انقر: اقترب من اللوحة', onTap: inspect },
+      { obj: meter.face, enabled: canSelect, hint: 'انقر على الوضع: أدِر مفتاح الاختيار', onTap(ray) {
         const hit = ray.intersectObject(meter.face)[0];
         if (!hit) return;
         const p = meter.group.worldToLocal(hit.point.clone());
@@ -459,12 +459,12 @@ export default {
     const target = id => circuit.terminalWorld(id);
     const select = index => {
       const a = -Math.PI * 0.66 + index * Math.PI / 4;
-      return { name: '选 ' + METER_STOPS[index].label, drag: meter.selector,
+      return { name: 'اختر ' + METER_STOPS[index].label, drag: meter.selector,
         to: () => center(meter.selector).add(point(0.023 * Math.sin(a), 0, -0.023 * Math.cos(a))) };
     };
     const turn = (isZero, delta) => {
       const obj = isZero ? meter.zero : meter.trim;
-      const step = qaFlow(desk, [{ name: isZero ? '调直流零点' : '调欧姆零点', drag: obj,
+      const step = qaFlow(desk, [{ name: isZero ? 'اضبط صفر التيار المستمر' : 'اضبط صفر الأوم', drag: obj,
         to: () => center(obj).add(point(delta, 0, 0)) }])[0];
       step.run = () => {
         const d = desk.items().find(it => it.obj === obj), start = center(obj);
@@ -476,15 +476,15 @@ export default {
       return { name, drag: probeDrags[i].obj,
         to: () => (typeof to === 'string' ? target(to) : to()).clone().setY(0.025) };
     }
-    const home = i => carry(i, () => (i ? black : red).home, i ? '收黑笔' : '收红笔');
-    const short = () => carry(0, () => black.handle.position, '短接笔尖');
-    const pressSwitch = { name: '拨开关', tap: switchPick };
-    const zoom = { name: '近看表盘', tap: windowPick };
+    const home = i => carry(i, () => (i ? black : red).home, i ? 'أعِد المسبار الأسود' : 'أعِد المسبار الأحمر');
+    const short = () => carry(0, () => black.handle.position, 'اقصُر رأسي المسبارين');
+    const pressSwitch = { name: 'حرّك القاطعة', tap: switchPick };
+    const zoom = { name: 'اقترب من اللوحة', tap: windowPick };
     function write(name, a, b, next) {
       return { name, run() {
-        if (form.hidden) throw Error('未进入读数');
+        if (form.hidden) throw Error('لم تُفتح القراءة');
         raw.value = String(a); value.value = String(b); form.querySelector('button').click();
-        if (bar.current !== next) throw Error(name + '之后步骤错误');
+        if (bar.current !== next) throw Error(name + 'خطأ في الخطوات اللاحقة');
       } };
     }
     return {
@@ -511,7 +511,7 @@ export default {
         const src = ui.el.querySelector('.answer .src');
         src.style.paddingRight = '78px'; src.style.minHeight = '54px';
         ui.controls.append(status, bypass, form);
-        ui.data.append(rows.el, work, h('button', { class: 'go ghost', onclick: reset }, '全部重来'));
+        ui.data.append(rows.el, work, h('button', { class: 'go ghost', onclick: reset }, 'ابدأ من جديد'));
         reset();
       },
       update(dt) {
@@ -529,28 +529,28 @@ export default {
       },
       debug: { bar, qa: [
         zoom, turn(true, -0.0128), pressSwitch, select(4),
-        carry(0, () => point(0, 0, 0), '放偏后归位'), carry(0, lampLeft, '红笔接高电势端'), carry(1, lampRight, '黑笔接低电势端'),
-        zoom, write('错读直流刻度', 4, 1, 'volt'), write('量程换算错误', 5.9, 5.9, 'volt'),
-        write('内圈估读位数过多', 5.92, 1.48, 'volt'), write('电压位数过多', 5.9, 1.47001, 'volt'),
-        write('换算中点应进位', 5.9, 1.47, 'volt'), write('记下电压', 5.9, 1.48, 'amp'),
+        carry(0, () => point(0, 0, 0), 'أعِده بعد وضعه منحرفاً'), carry(0, lampLeft, 'المسبار الأحمر على الطرف الأعلى كموناً'), carry(1, lampRight, 'المسبار الأسود على الطرف الأدنى كموناً'),
+        zoom, write('قراءة خاطئة لتدريج التيار المستمر', 4, 1, 'volt'), write('خطأ في التحويل بحسب المجال', 5.9, 5.9, 'volt'),
+        write('أرقام كثيرة جداً في تقدير التدريج الداخلي', 5.92, 1.48, 'volt'), write('أرقام كثيرة جداً في التوتر', 5.9, 1.47001, 'volt'),
+        write('في التحويل يجب تقريب نقطة المنتصف إلى الأعلى', 5.9, 1.47, 'volt'), write('سجّل التوتر', 5.9, 1.48, 'amp'),
         pressSwitch, select(7), pressSwitch,
-        { name: '并联电流挡拒绝合闸并显示分流示意', run() {
-          if (sw.closed || bypass.hidden) throw Error('缺少断电保护或分流反馈');
+        { name: 'رفض الإغلاق مع وضع التيار على التفرع وعرض توزّع التيار', run() {
+          if (sw.closed || bypass.hidden) throw Error('تنقص حماية قطع التيار أو تغذية توزّع التيار');
         } },
-        home(0), home(1), { name: '拆开灯泡一端', drag: grip, to: () => loose.clone().setY(0.025) },
-        carry(0, lampLeft, '红笔误接灯泡'), carry(1, pin, '黑笔误接插头'), pressSwitch, pressSwitch,
-        { name: '反接断电后指向黑笔', run() {
-          if (sw.closed || aim !== black.handle || !bypass.hidden) throw Error('未引导腾出插头');
+        home(0), home(1), { name: 'افصل أحد طرفي المصباح', drag: grip, to: () => loose.clone().setY(0.025) },
+        carry(0, lampLeft, 'المسبار الأحمر موصول خطأً بالمصباح'), carry(1, pin, 'المسبار الأسود موصول خطأً بالقابس'), pressSwitch, pressSwitch,
+        { name: 'بعد قطع التيار للوصل المعكوس يُوجَّه إلى المسبار الأسود', run() {
+          if (sw.closed || aim !== black.handle || !bypass.hidden) throw Error('لم يُوجَّه إلى تحرير القابس');
         } },
-        home(1), carry(0, pin, '红笔接插头'), carry(1, lampLeft, '黑笔移到断口'), pressSwitch, zoom, write('记下电流', 2.4, 120, 'cal'),
+        home(1), carry(0, pin, 'المسبار الأحمر على القابس'), carry(1, lampLeft, 'انقل المسبار الأسود إلى الفتحة'), pressSwitch, zoom, write('سجّل التيار', 2.4, 120, 'cal'),
         pressSwitch, home(0), home(1), select(2), short(), turn(false, 0.011),
-        carry(0, 'R.a', '红笔接电阻'), carry(1, 'R.b', '试测偏转太小'), select(3),
-        home(0), home(1), short(), turn(false, -0.019), carry(0, 'R.a', '红笔重接电阻'), carry(1, 'R.b', '针尖落在中间区域'),
-        zoom, write('漏乘倍率', 10, 10, 'ohm'), write('记下电阻', 10, 1000, 'off'), home(0), home(1), select(0),
-        { name: '掀开结论', run() {
-          if (!bar.finished || rows.rows.length !== 3 || !parked(red) || !parked(black)) throw Error('测量或收表未完成');
+        carry(0, 'R.a', 'المسبار الأحمر على المقاومة'), carry(1, 'R.b', 'انحراف صغير جداً في التجربة'), select(3),
+        home(0), home(1), short(), turn(false, -0.019), carry(0, 'R.a', 'أعِد وصل المسبار الأحمر بالمقاومة'), carry(1, 'R.b', 'رأس المؤشر في المنطقة الوسطى'),
+        zoom, write('نسيان الضرب بالمضاعِف', 10, 10, 'ohm'), write('سجّل المقاومة', 10, 1000, 'off'), home(0), home(1), select(0),
+        { name: 'اكشف الاستنتاج', run() {
+          if (!bar.finished || rows.rows.length !== 3 || !parked(red) || !parked(black)) throw Error('لم يكتمل القياس أو إعادة المقياس');
           ui.go(2); ui.el.querySelector('.flap-front').click();
-          if (!ui.el.querySelector('.flap.open')) throw Error('结论没有打开');
+          if (!ui.el.querySelector('.flap.open')) throw Error('الاستنتاج لم يُفتح');
         } },
       ].map(s => s.mouse ? s : qaFlow(desk, [s])[0]) },
       dispose() {

@@ -66,7 +66,7 @@ function artwork(g, stops, ac, largeSelector) {
     if (i % 5 === 0) text(String(i / 5), ...xy(i / 50, DC_RADIUS - 39), 32);
   }
   text(ac ? 'V ~' : 'V · mA', 600, 398, 33);
-  text('机械调零', 600, 804, 24);
+  text('الضبط الميكانيكي للصفر', 600, 804, 24);
   for (const [i, s] of stops.entries()) {
     const a = selectorAngle(i, stops.length);
     const radius = largeSelector ? 315 : 215;
@@ -86,7 +86,7 @@ function artwork(g, stops, ac, largeSelector) {
       s.mode === 'ohm' ? '#814737' : '#253438',
     );
   }
-  text('Ω 调零', 1000, 889, 28);
+  text('ضبط صفر \u2066Ω\u2069', 1000, 889, 28);
   text('−', 876, 1585, 40);
   text('+', 1080, 1585, 40);
 }

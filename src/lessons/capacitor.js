@@ -7,20 +7,20 @@ import { buttons, chart, h, note, table } from './kit/ui.js';
 import { drawSchematic } from './kit/circuit.js';
 import { qaFlow } from './kit/chemlesson.js';
 
-const chargeTask = '把黑柄拨到 1 给电容器充电，看指针偏向哪边，等电压表示数稳定。';
-const dischargeTask = '电压稳定了，电流表指针已回到零线附近。拨到 2，通过电阻放电。';
-const complete = '放电时指针反向偏转，又回到零线附近；电压也降到了零。可以掀开课本原文了。';
+const chargeTask = 'حرّك المقبض الأسود إلى 1 لشحن المكثفة، وانظر إلى أي جهة ينحرف المؤشر، وانتظر حتى تستقر قراءة مقياس الفولت.';
+const dischargeTask = 'استقر التوتر، وعاد مؤشر مقياس الأمبير إلى قرب خط الصفر. حرّكه إلى 2، لتتفرغ المكثفة عبر المقاومة.';
+const complete = 'عند التفريغ انحرف المؤشر بالاتجاه المعاكس، ثم عاد إلى قرب خط الصفر؛ وانخفض التوتر أيضاً إلى الصفر. يمكنك كشف نص الكتاب.';
 
 const wireTasks = [
-  '开关保持中位。把开关引出的线头拖到电流表的红柱。',
-  '把电容器正极引出的线头拖到电流表的黑柱，使电流表串入回路。',
-  '把数字电压表的红线头拖到电容器的正极。',
-  '把数字电压表的黑线头拖到电容器的负极，使电压表并联在两极之间。',
+  'أبقِ القاطعة في الوضع الأوسط. اسحب طرف السلك الخارج من القاطعة إلى المربط الأحمر لمقياس الأمبير.',
+  'اسحب طرف السلك الخارج من القطب الموجب للمكثفة إلى المربط الأسود لمقياس الأمبير، ليصبح مقياس الأمبير على التسلسل في الدارة.',
+  'اسحب طرف السلك الأحمر لمقياس الفولت الرقمي إلى القطب الموجب للمكثفة.',
+  'اسحب طرف السلك الأسود لمقياس الفولت الرقمي إلى القطب السالب للمكثفة، ليصبح مقياس الفولت على التفرع بين اللبوسين.',
 ];
 const colors = ['#69665e', '#ad4d30', '#226e83'];
 
 function wiringDiagram() {
-  const canvas = h('canvas', { width: 340, height: 135, role: 'img', 'aria-label': '图 10.4-1　电容器的充、放电电路',
+  const canvas = h('canvas', { width: 340, height: 135, role: 'img', 'aria-label': 'دارة شحن المكثفة وتفريغها',
     style: 'width:100%;height:auto' });
   const g = canvas.getContext('2d');
   g.fillStyle = '#fbf8f1'; g.fillRect(0, 0, 340, 135);
@@ -39,23 +39,23 @@ function wiringDiagram() {
 
 export default {
   id: 'capacitor',
-  fig: '图10.4-1',
-  title: '观察电容器的充、放电现象',
-  stampText: '观察',
+  fig: '',
+  title: 'رصد شحن المكثفة وتفريغها',
+  stampText: 'رصد',
   predict: {
-    q: '电容器怎样“装进”和“倒出”电荷？先接 1 充电，再接 2 放电，同一只电流表的指针会怎样偏转？',
-    options: ['先向一侧偏，放电时向另一侧偏', '两次都向同一侧偏', '放电时始终指零'],
+    q: 'كيف «تُملأ» المكثفة بالشحنات و«تُفرَّغ» منها؟ نصلها أولاً بـ 1 لنشحنها، ثم بـ 2 لنفرّغها، فكيف ينحرف مؤشر مقياس الأمبير نفسه؟',
+    options: ['ينحرف أولاً إلى جهة، وعند التفريغ إلى الجهة الأخرى', 'ينحرف في المرتين إلى الجهة نفسها', 'يشير إلى الصفر دائماً عند التفريغ'],
     answer: 0,
-    hint: '比较电流在同一只电流表中的方向。',
+    hint: 'قارن جهة التيار في مقياس الأمبير نفسه.',
   },
   conclusion: {
     crops: [
       { page: 42, rect: [216.38, 695.23, 537.38, 759.22] },
       { page: 43, rect: [63.79, 54.2, 384.89, 161.5] },
     ],
-    quote: '随着两极板之间电势差的增大，充电电流逐渐减小至0，此时电容器两极板带有一定的等量异种电荷。即使断开电源，两极板上的电荷由于相互吸引而仍然被保存在电容器中。……把开关S接2，电容器对电阻R放电。观察电流表可以知道，放电电流由电容器的正极板经过电阻R流向电容器的负极板，正负电荷中和。此时两极板所带的电荷量减小，电势差减小，放电电流也减小，最后两极板电势差以及放电电流都等于0。',
-    why: '充电时两极板分别积累等量异种电荷，电压升高，电流逐渐减小。开关断开后电荷暂时保留。接通放电回路时电容器通过电阻放电，电压降低，电流逐渐趋近零。',
-    src: '课本第 38–39 页 · 第十章 第4节 电容器的电容',
+    quote: 'بازدياد فرق الكمون بين اللبوسين، يتناقص تيار الشحن تدريجياً حتى يصبح صفراً، وعندئذ يحمل اللبوسان شحنتين متساويتين ومتعاكستين. وحتى إذا فصلنا المولّد، تبقى الشحنات على اللبوسين محفوظة في المكثفة بسبب تجاذبها. … نصل القاطعة S بـ 2، فتتفرغ المكثفة في المقاومة R. ومن مقياس الأمبير نعرف أن تيار التفريغ يسري من اللبوس الموجب عبر المقاومة R إلى اللبوس السالب، فتتعادل الشحنات الموجبة والسالبة. وعندئذ تنقص شحنة اللبوسين، وينقص فرق الكمون، وينقص تيار التفريغ أيضاً، حتى يصبح فرق الكمون بين اللبوسين وتيار التفريغ كلاهما صفراً.',
+    why: 'عند الشحن يتراكم على اللبوسين شحنتان متساويتان ومتعاكستان، فيرتفع التوتر وتتناقص شدة التيار تدريجياً. وبعد فتح القاطعة تبقى الشحنات مؤقتاً. وعند وصل دارة التفريغ تتفرغ المكثفة عبر المقاومة، فينخفض التوتر وتقترب شدة التيار تدريجياً من الصفر.',
+    src: 'الكهرباء · شحن المكثفة وتفريغها',
   },
   create(ctx) {
     const rig = capacitorRig(), { group, pivot, radius, throwAngle } = rig;
@@ -73,30 +73,30 @@ export default {
     const stable = () => contact === 0 || Math.abs(voltage - (contact === 1 ? SOURCE_VOLTS : 0)) < 0.005;
     const target = () => near || held || (contact && !stable()) ? null : rig.handle;
     const bar = lessonBar({ ...ctx, group, back: leave, steps: [
-      { id: 'wire', title: '按图接线', todo: wireTasks[0],
+      { id: 'wire', title: 'صِل بحسب المخطط', todo: wireTasks[0],
         target: () => movingLead || retract ? null : rig.leads[nextLead()]?.tip },
-      { id: 'charge', title: '接 1 充电', todo: chargeTask, target },
-      { id: 'discharge', title: '接 2 放电', todo: dischargeTask, target },
+      { id: 'charge', title: 'صِل بـ 1 للشحن', todo: chargeTask, target },
+      { id: 'discharge', title: 'صِل بـ 2 للتفريغ', todo: dischargeTask, target },
     ] });
 
     function guide() {
       if (!bar.has('wire')) { bar.say(wireTasks[nextLead()]); return; }
       if (near) {
-        bar.say('左边看电流表的零线和指针，右边读两极板间的电压。回到全景可再拨开关。');
+        bar.say('على اليسار انظر إلى خط الصفر في مقياس الأمبير وإلى المؤشر، وعلى اليمين اقرأ التوتر بين اللبوسين. عُد إلى المنظر الكامل لتحرّك القاطعة مرة أخرى.');
         return;
       }
       if (contact === 0) {
         if (voltage >= 0.005) {
-          bar.say('刀片断开，电流为零，电压仍保持原值。' + (bar.has('charge') ? '拨到 2 看放电。' : '拨回 1 继续充电。'));
-        } else bar.say(bar.finished ? '电流和电压都已接近零，可以再充一次电。' : chargeTask);
+          bar.say('الشفرة مفصولة، والتيار صفر، والتوتر باقٍ على قيمته.' + (bar.has('charge') ? 'حرّكها إلى 2 وانظر إلى التفريغ.' : 'أعِدها إلى 1 لتتابع الشحن.'));
+        } else bar.say(bar.finished ? 'اقترب التيار والتوتر كلاهما من الصفر، فيمكنك الشحن مرة أخرى.' : chargeTask);
       } else if (contact === 1) {
-        bar.say(stable() ? dischargeTask : '电流从电源正极流向正极板，指针右偏后回落。保持接 1，看电压升高到稳定。');
+        bar.say(stable() ? dischargeTask : 'يسري التيار من القطب الموجب للمولّد إلى اللبوس الموجب، فينحرف المؤشر نحو اليمين ثم يعود. أبقِها على 1، وانظر كيف يرتفع التوتر حتى يستقر.');
       } else if (startV < 0.005) {
-        bar.say('两只表都指零，没有可观察到的放电电流。拨到 1 先充电。');
+        bar.say('المقياسان يشيران إلى الصفر، فلا يوجد تيار تفريغ يمكن رصده. حرّكها إلى 1 لتشحن أولاً.');
       } else if (!bar.has('charge')) {
-        bar.say('还没充满就接了 2，电压从刚才的值下降。拨回 1，等电压稳定。');
+        bar.say('وصلتها بـ 2 قبل أن تكتمل الشحنة، فانخفض التوتر من قيمته السابقة. أعِدها إلى 1، وانتظر حتى يستقر التوتر.');
       } else {
-        bar.say(stable() ? complete : '指针左偏，电流从正极板经电阻流向负极板。保持接 2，看电流和电压怎样降到零。');
+        bar.say(stable() ? complete : 'انحرف المؤشر نحو اليسار؛ فالتيار يسري من اللبوس الموجب عبر المقاومة إلى اللبوس السالب. أبقِها على 2، وانظر كيف ينخفض التيار والتوتر إلى الصفر.');
       }
     }
     function readForm() {
@@ -115,7 +115,7 @@ export default {
       current = observeCapacitor(startV, contact, 0).current;
       if (trace || current !== 0) {
         if (next === 1 && startV >= 0.005) {
-          resumeNotes.append(h('div', {}, `${clock.toFixed(1)} s 续充，起始电压 ${startV.toFixed(2)} V。`));
+          resumeNotes.append(h('div', {}, `متابعة الشحن عند \u2066${clock.toFixed(1)} s\u2069، والتوتر الابتدائي \u2066${startV.toFixed(2)} V\u2069.`));
         }
         trace = { slot: next, points: [[clock, current * 1000]], color: colors[next], dash: next === 0, width: 5 };
         segments.push(trace);
@@ -141,9 +141,9 @@ export default {
       bar.near(false); clearReading(); readForm(); guide();
     }
     function record(readVoltage = '—') {
-      const slot = ['中位断开', '接 1 充电', '接 2 放电'][contact];
-      const trend = ['保持原值', '升高后稳定', '降至零'][contact];
-      const cells = [slot, Math.abs(startV - voltage) < 0.005 && contact ? '示数稳定' : trend, readVoltage];
+      const slot = ['الوضع الأوسط مفصول', 'موصولة بـ 1 للشحن', 'موصولة بـ 2 للتفريغ'][contact];
+      const trend = ['يبقى على قيمته', 'يرتفع ثم يستقر', 'ينخفض إلى الصفر'][contact];
+      const cells = [slot, Math.abs(startV - voltage) < 0.005 && contact ? 'القراءة مستقرة' : trend, readVoltage];
       const index = records.rows.findIndex(row => row[0] === slot);
       if (index < 0) records.add(cells);
       else records.set(index, cells);
@@ -153,11 +153,11 @@ export default {
       event.preventDefault();
       if (!near || !stable()) return;
       const value = Number(input.value), shown = Number(voltage.toFixed(2));
-      if (!input.value.trim() || !Number.isFinite(value)) reading.textContent = '填入数字电压表上的读数。';
+      if (!input.value.trim() || !Number.isFinite(value)) reading.textContent = 'اكتب القراءة الظاهرة على مقياس الفولت الرقمي.';
       else if (Math.abs(value - shown) > 0.00001)
-        reading.textContent = '读数偏' + (value > shown ? '大' : '小') + '了。看清右边电压表的小数点和两位小数。';
+        reading.textContent = 'قراءتك ' + (value > shown ? 'أكبر من الصحيح' : 'أصغر من الصحيح') + '. انظر جيداً إلى الفاصلة العشرية والرقمين بعدها في مقياس الفولت على اليمين.';
       else {
-        reading.textContent = '读对了，电压表显示 ' + shown.toFixed(2) + ' V。';
+        reading.textContent = 'قراءتك صحيحة، يعرض مقياس الفولت ⁦' + shown.toFixed(2) + ' V\u2069.';
         record(shown.toFixed(2));
       }
     }
@@ -169,7 +169,7 @@ export default {
     const wireDrags = rig.leads.map(lead => ({
       obj: lead.tip, plane: 'xz', offset: lead.home.y, keepOffset: true,
       enabled: () => !lead.connected && !retract && !near,
-      hint: '拖线头到接线柱',
+      hint: 'اسحب طرف السلك إلى المربط',
       onStart() { movingLead = lead; },
       onDrag(p) {
         const distance = p.distanceTo(onPlane(lead.socket, lead.home.y));
@@ -181,7 +181,7 @@ export default {
         if (!moved) return;
         if (lead.tip.position.distanceTo(lead.socket) > 0.011) {
           retract = { lead, from: lead.tip.position.clone(), t: 0 };
-          bar.say('线头没接好，对照图再试一次。');
+          bar.say('طرف السلك لم يوصل جيداً؛ قارن بالمخطط وحاول مرة أخرى.');
           return;
         }
         lead.connected = true;
@@ -192,7 +192,7 @@ export default {
     }));
     const desk = draggable(group, [...wireDrags, {
       obj: rig.grip, anchor: rig.grip, keepOffset: true, plane: 'xz', offset: rig.neutral.y,
-      hint: '左右拨：切换触点', enabled: () => bar.has('wire') && !near && !returning,
+      hint: 'حرّك يميناً ويساراً: بدّل نقطة التماس', enabled: () => bar.has('wire') && !near && !returning,
       onStart() { held = true; origin = contact; releaseSlot = origin; },
       onDrag(p) {
         const raw = Math.atan2(p.x - pivot.x, pivot.z - p.z);
@@ -205,13 +205,13 @@ export default {
         const slot = releaseSlot == null ? origin : releaseSlot;
         if (releaseSlot == null) {
           returning = { from: angle, slot, t: 0 };
-          bar.say('刀片没停在触点或中位，松手后回到原位。');
+          bar.say('الشفرة لم تستقر على نقطة تماس أو في الوسط، فعادت إلى موضعها عند الإفلات.');
         } else {
           setAngle(slotAngle(slot)); guide();
         }
       },
     }], { taps: [rig.dial, rig.screen].map(obj => ({
-      obj, enabled: () => bar.has('wire') && !near, hint: '点一下：近看两只表', onTap: inspect,
+      obj, enabled: () => bar.has('wire') && !near, hint: 'انقر: اقترب من المقياسين', onTap: inspect,
     })) });
     const tip = ctx.tag('', 'pill');
     tip.show(false);
@@ -227,7 +227,7 @@ export default {
       c.clearRect(0, 0, 300, 55);
       c.font = '14px sans-serif'; c.textAlign = 'center'; c.textBaseline = 'middle';
       for (const [y, positive] of [[14, true], [40, false]]) {
-        c.fillStyle = '#454b49'; c.fillText(positive ? '正极板' : '负极板', 28, y);
+        c.fillStyle = '#454b49'; c.fillText(positive ? 'اللبوس الموجب' : 'اللبوس السالب', 28, y);
         c.fillStyle = '#e9e6dc'; c.fillRect(58, y - 10, 236, 20);
         c.fillStyle = '#817e72'; c.fillRect(58, y + (positive ? 10 : -11), 236, 1);
         c.fillStyle = '#324442';
@@ -256,32 +256,32 @@ export default {
       bar.undo('wire', 'charge', 'discharge'); ui.relock(); ctx.reframe(); guide();
     }
     const qa = qaFlow(desk, [
-      { name: '接错柱后线头归位', drag: rig.leads[0].tip, to: () => onPlane(rig.leads[1].socket, rig.leads[0].home.y) },
-      { name: '核对断开的接线', run() {
+      { name: 'يعود طرف السلك بعد وصله بمربط خاطئ', drag: rig.leads[0].tip, to: () => onPlane(rig.leads[1].socket, rig.leads[0].home.y) },
+      { name: 'تحقق من الأسلاك المفصولة', run() {
         if (nextLead() !== 0 || !rig.leads[0].tip.position.equals(rig.leads[0].home) || desk.items().find(d => d.obj === rig.grip).enabled())
-          throw Error('未接好两表就允许合闸，或线头未归位');
+          throw Error('سُمح بالإغلاق قبل وصل المقياسين، أو لم يعُد طرف السلك');
       } },
       ...rig.leads.map((lead, i) => ({ name: wireTasks[i], drag: lead.tip, to: () => onPlane(lead.socket, lead.home.y) })),
-      { name: '先接 2，两表仍指零', drag: rig.grip, to: atAngle(throwAngle), scale: 1 },
-      { name: '接 1 观察充电', drag: rig.grip, to: atAngle(-throwAngle).add(new ctx.THREE.Vector3(-0.018, 0, 0)), wait: 1, scale: 1 },
-      { name: '中途断开，观察电压保持', drag: rig.grip, to: atAngle(0) },
-      { name: '近看电表', tap: rig.screen },
-      { name: '核对断开时的读数', run() {
-        if (!near || contact !== 0 || voltage !== startV || voltage <= 0 || current !== 0) throw Error('断开观察失败');
+      { name: 'الوصل بـ 2 أولاً، والمقياسان يشيران إلى الصفر', drag: rig.grip, to: atAngle(throwAngle), scale: 1 },
+      { name: 'صِل بـ 1 وارصد الشحن', drag: rig.grip, to: atAngle(-throwAngle).add(new ctx.THREE.Vector3(-0.018, 0, 0)), wait: 1, scale: 1 },
+      { name: 'افصل أثناء الشحن، وارصد بقاء التوتر', drag: rig.grip, to: atAngle(0) },
+      { name: 'اقترب من المقياسين', tap: rig.screen },
+      { name: 'تحقق من القراءة عند الفصل', run() {
+        if (!near || contact !== 0 || voltage !== startV || voltage <= 0 || current !== 0) throw Error('فشل رصد الفصل');
         input.value = '9'; form.querySelector('button').click();
-        if (!reading.textContent.includes('偏大')) throw Error('错读没有反馈');
+        if (!reading.textContent.includes('أكبر من الصحيح')) throw Error('لم تُعطَ تغذية راجعة للقراءة الخاطئة');
         input.value = voltage.toFixed(2); form.querySelector('button').click();
-        if (!reading.textContent.includes('读对了')) throw Error('正确读数未确认');
+        if (!reading.textContent.includes('قراءتك صحيحة')) throw Error('لم تُؤكَّد القراءة الصحيحة');
         leave();
       } },
-      { name: '重新接 1，等电压稳定', drag: rig.grip, to: atAngle(-throwAngle), wait: 20 },
-      { name: '直接从 1 拨到 2，观察反向电流', drag: rig.grip, to: atAngle(throwAngle), wait: 20 },
-      { name: '核对两条曲线和结论', run() {
+      { name: 'صِل بـ 1 من جديد، وانتظر استقرار التوتر', drag: rig.grip, to: atAngle(-throwAngle), wait: 20 },
+      { name: 'حرّكها مباشرة من 1 إلى 2، وارصد التيار المعاكس', drag: rig.grip, to: atAngle(throwAngle), wait: 20 },
+      { name: 'تحقق من المنحنيين والاستنتاج', run() {
         const charges = segments.filter(s => s.slot === 1), open = segments.find(s => !s.slot);
         if (!bar.finished || charges.length < 2 || charges[0].points[0][1] !== 6 ||
             !open || open.points.at(-1)[0] <= open.points[0][0] || open.points.some(p => p[1] !== 0) ||
             !resumeNotes.childElementCount || trace.points[0][1] >= -5.99 || !stable())
-          throw Error('记录与两表不符');
+          throw Error('السجل لا يطابق المقياسين');
         ui.go(2); ui.el.querySelector('.flap-front').click();
       } },
     ]);
@@ -313,27 +313,27 @@ export default {
       mount(panel) {
         ui = panel;
         bar.attach({ need: () => ui.need(''), unlock: () => ui.unlock() });
-        ui.status('极板上的电荷和导线上的电流箭头均为示意。');
-        plates = h('canvas', { width: 300, height: 55, role: 'img', 'aria-label': '两极板所带的等量异种电荷', style: 'width:100%;height:auto;display:block' });
+        ui.status('الشحنات على اللبوسين وأسهم التيار على الأسلاك توضيحية.');
+        plates = h('canvas', { width: 300, height: 55, role: 'img', 'aria-label': 'الشحنتان المتساويتان والمتعاكستان على اللبوسين', style: 'width:100%;height:auto;display:block' });
         drawPlates();
         diagram = wiringDiagram();
         ui.controls.append(diagram, plates);
         input = h('input', { type: 'text', inputmode: 'decimal', autocomplete: 'off', style: 'width:5em;margin:0 .5em;padding:.2em .4em;font:inherit' });
         form = h('form', { class: 'ctl', hidden: true, onsubmit: checkReading },
-          h('label', {}, '电压表读数（V） ', input), h('button', { type: 'submit', class: 'go ghost', style: 'width:auto;margin:0;padding:.2em .7em' }, '核对'));
+          h('label', {}, 'قراءة مقياس الفولت \u2066(V)\u2069 ', input), h('button', { type: 'submit', class: 'go ghost', style: 'width:auto;margin:0;padding:.2em .7em' }, 'تحقق'));
         reading = h('p', { class: 'note', 'aria-live': 'polite' }); form.append(reading);
         ui.controls.append(form);
         graph = chart({
           x: { label: 't / s', min: 0, max: 16 },
           y: { label: 'I / mA', min: -6.5, max: 6.5, ticks: [-6, -3, 0, 3, 6] },
           series: segments,
-          legend: '<b style="color:#ad4d30">接 1 充电</b>　<b style="color:#226e83">接 2 放电</b>　断开（虚线）',
+          legend: '<b style="color:#ad4d30">موصولة بـ 1 للشحن</b>　<b style="color:#226e83">موصولة بـ 2 للتفريغ</b>　مفصولة (متقطع)',
         });
         resumeNotes = h('div', { class: 'note' });
-        records = table(['开关位置', '电压变化', '自读电压 / V']);
+        records = table(['وضع القاطعة', 'تغيّر التوتر', 'التوتر المقروء \u2066/ V\u2069']);
         records.el.hidden = true;
-        ui.data.append(graph.el, resumeNotes, records.el, buttons([{ text: '全部重来', ghost: true, onClick: reset }]).el);
-        ui.notes.append(note('模型取电源 6 V、电阻 1 kΩ、电容 2200 μF，忽略漏电。电流流入电容器正极板时取正。'));
+        ui.data.append(graph.el, resumeNotes, records.el, buttons([{ text: 'ابدأ من جديد', ghost: true, onClick: reset }]).el);
+        ui.notes.append(note('يفترض النموذج مولّداً \u20666 V\u2069، ومقاومة \u20661 kΩ\u2069، ومكثفة \u20662200 μF\u2069، ويهمل التسرّب. ونعدّ التيار موجباً عندما يدخل اللبوس الموجب للمكثفة.'));
         const source = ui.el.querySelector('.answer .src');
         source.style.paddingRight = '84px'; source.style.minHeight = '48px';
         readForm(); guide(); rig.draw(0, 0);

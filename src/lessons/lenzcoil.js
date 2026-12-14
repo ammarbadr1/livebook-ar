@@ -8,21 +8,21 @@ import { buttons, h } from './kit/ui.js';
 
 const UP = 0.101, TOP_STOP = 0.125, DOWN = 0.009;
 const outside = COIL_HEIGHT + 0.012, inside = COIL_HEIGHT - 0.01;
-const conditions = ['N 极插入', 'S 极插入', 'N 极抽出', 'S 极抽出'];
-const currents = ['顺时针', '逆时针'], fields = ['向下', '向上'];
-const guideIn = '再向下拖，让滑块白线到下标记。';
-const guideOut = '再向上拖，让滑块白线到上标记。';
-const returning = '还没到标记，磁体正在退回。';
-const retry = '这次没看清偏向。等表针回零，再重做这一项。';
-const blocked = '先向上抽出，让滑块白线到上标记，再横拖换极。';
+const conditions = ['إدخال القطب N', 'إدخال القطب S', 'إخراج القطب N', 'إخراج القطب S'];
+const currents = ['باتجاه عقارب الساعة', 'بعكس اتجاه عقارب الساعة'], fields = ['نحو الأسفل', 'نحو الأعلى'];
+const guideIn = 'تابع السحب نحو الأسفل، حتى يصل الخط الأبيض للزالقة إلى العلامة السفلى.';
+const guideOut = 'تابع السحب نحو الأعلى، حتى يصل الخط الأبيض للزالقة إلى العلامة العليا.';
+const returning = 'لم يصل إلى العلامة بعد، والمغناطيس يعود إلى مكانه.';
+const retry = 'لم تُرَ جهة الانحراف بوضوح هذه المرة. انتظر حتى يعود المؤشر إلى الصفر، ثم أعِد هذا البند.';
+const blocked = 'أخرجه أولاً نحو الأعلى حتى يصل الخط الأبيض للزالقة إلى العلامة العليا، ثم اسحبه أفقياً لتبدّل القطب.';
 const visibleDeflection = 0.10;
-const conclusionQuote = '感应电流具有这样的方向，即感应电流的磁场总要阻碍引起感应电流的磁通量的变化。';
-const calibration = '按图中接线，表针右偏对应俯视逆时针电流，左偏对应顺时针电流。';
+const conclusionQuote = 'للتيار المتحرض جهة بحيث يعاكس الحقلُ المغناطيسي للتيار المتحرض دائماً تغيّرَ التدفق المغناطيسي الذي سبّبه.';
+const calibration = 'بحسب الوصل في المخطط، انحراف المؤشر نحو اليمين يقابل تياراً بعكس اتجاه عقارب الساعة إذا نظرنا من الأعلى، وانحرافه نحو اليسار يقابل تياراً باتجاه عقارب الساعة.';
 
 // 留下运动时的偏向；这里和课本插图一样，只示意方向，不表示电流大小。
 function dialSketch(sign) {
   const canvas = h('canvas', { width: 48, height: 29, role: 'img',
-    'aria-label': sign > 0 ? '运动时表针右偏' : '运动时表针左偏', style: 'display:block;margin:auto;width:43px' });
+    'aria-label': sign > 0 ? 'عند الحركة ينحرف المؤشر نحو اليمين' : 'عند الحركة ينحرف المؤشر نحو اليسار', style: 'display:block;margin:auto;width:43px' });
   const c = canvas.getContext('2d');
   c.strokeStyle = '#756e60';
   c.beginPath(); c.arc(24, 27, 23, -2.38, -0.76); c.stroke();
@@ -35,19 +35,19 @@ function dialSketch(sign) {
 
 export default {
   id: 'lenzcoil',
-  fig: '图2.1-1',
-  title: '探究影响感应电流方向的因素',
-  stampText: '探究',
+  fig: '',
+  title: 'استقصاء العوامل المؤثرة في جهة التيار المتحرض',
+  stampText: 'استقصاء',
   predict: {
-    q: '感应电流的方向与哪些因素有关？把 N 极和 S 极分别插入同一个闭合线圈，表针会怎样偏转？',
-    options: ['两次偏向相反', '两次偏向相同', '只有一次会偏转'],
+    q: 'بأي العوامل تتعلق جهة التيار المتحرض؟ إذا أدخلنا القطب N ثم القطب S في الوشيعة المغلقة نفسها، فكيف ينحرف المؤشر؟',
+    options: ['ينحرف في المرتين بجهتين متعاكستين', 'ينحرف في المرتين بالجهة نفسها', 'ينحرف في مرة واحدة فقط'],
     answer: 0,
   },
   conclusion: {
     page: 30, rect: [216.66, 298.9, 537.63, 385.06],
     quote: conclusionQuote,
-    why: '磁通量增加时，感应电流产生的磁场与原磁场方向相反；磁通量减小时，两者方向相同。同一磁极插入和抽出时，俯视线圈的电流方向相反。',
-    src: '课本第 26 页 · 第二章 第1节 楞次定律',
+    why: 'عندما يزداد التدفق المغناطيسي، يكون الحقل الذي يولّده التيار المتحرض معاكساً للحقل الأصلي؛ وعندما ينقص التدفق، يكون بجهته. وعند إدخال القطب نفسه وإخراجه تكون جهة التيار في الوشيعة، إذا نظرنا من الأعلى، متعاكسة.',
+    src: 'المغناطيسية والتحريض · قانون لنز',
   },
   create(ctx) {
     const rig = lenzRig(inside, outside), root = new THREE.Group();
@@ -65,35 +65,35 @@ export default {
       const expected = (field ? fields : currents)[Number(positive)];
       if (select.value !== expected) {
         select.value = '';
-        say(field ? '右手四指沿' + record.current + '方向弯曲，拇指' + expected + '，这就是线圈内的磁场方向。'
-          : '针尖在零线' + (positive ? '右' : '左') + '侧。按图中接线，俯视电流应为' + expected + '。');
+        say(field ? 'اثنِ أصابع اليد اليمنى الأربعة ' + record.current + '، فيشير الإبهام ' + expected + '؛ وهذا هو اتجاه الحقل داخل الوشيعة.'
+          : 'رأس المؤشر على ' + (positive ? 'يمين' : 'يسار') + ' خط الصفر. وبحسب الوصل في المخطط، يجب أن يكون التيار إذا نظرنا من الأعلى ' + expected + '.');
         return;
       }
       record[kind] = expected;
       renderRow(row);
       if (field) {
-        say(row < 2 ? '插入时磁通量增大，感应电流的磁场与原磁场反向。'
-          : '抽出时磁通量减小，感应电流的磁场与原磁场同向。');
+        say(row < 2 ? 'عند الإدخال يزداد التدفق المغناطيسي، فيكون حقل التيار المتحرض معاكساً للحقل الأصلي.'
+          : 'عند الإخراج ينقص التدفق المغناطيسي، فيكون حقل التيار المتحرض بجهة الحقل الأصلي.');
       } else {
-        say('从线圈上方看，电流沿' + expected + '方向。用右手判断它产生的磁场。');
+        say('إذا نظرنا من أعلى الوشيعة، يسري التيار ' + expected + '. حدّد بيدك اليمنى الحقل الذي يولّده.');
       }
     }
     function directionCell(i, kind, options, label) {
       const r = records[i];
       if (!r || (kind === 'field' && !r.current)) return '—';
       if (r[kind]) return r[kind];
-      const select = h('select', { 'aria-label': conditions[i] + '的' + label,
+      const select = h('select', { 'aria-label': conditions[i] + ' — ' + label,
         style: 'font:inherit;color:#244d71;background:#fffaf0;border:1px solid #b6b4a7;border-radius:4px;max-width:100%',
         onchange: () => fillDirection(i, kind, r.sign, select) },
-        h('option', { value: '' }, '填写'), options.map(s => h('option', { value: s }, s)));
+        h('option', { value: '' }, 'اختر'), options.map(s => h('option', { value: s }, s)));
       return select;
     }
     function renderRow(i) {
       const r = records[i], tr = body.children[i];
       tr.textContent = '';
       const values = [conditions[i], r ? dialSketch(r.sign) : '—',
-        r ? fields[i % 2] : '—', directionCell(i, 'current', currents, '俯视电流方向'),
-        directionCell(i, 'field', fields, '感应磁场方向')];
+        r ? fields[i % 2] : '—', directionCell(i, 'current', currents, 'جهة التيار من الأعلى'),
+        directionCell(i, 'field', fields, 'جهة الحقل المتحرض')];
       tr.append(...values.map(value => h('td', { style: 'height:34px;padding:2px 1px' }, value)));
     }
     function remember(entering, sign) {
@@ -104,7 +104,7 @@ export default {
         renderRow(i);
         if (records.every(Boolean)) { ui.unlock(); ui.need(''); }
       }
-      say(conditions[i] + '时表针' + (sign > 0 ? '右偏' : '左偏') + '，穿过线圈的磁通量' + (entering ? '增大。' : '减小。'));
+      say(conditions[i] + ': ينحرف المؤشر ' + (sign > 0 ? 'نحو اليمين' : 'نحو اليسار') + '، والتدفق المغناطيسي عبر الوشيعة ' + (entering ? 'يزداد.' : 'ينقص.'));
     }
     function draw() {
       rig.pose(bottom, rotation);
@@ -169,7 +169,7 @@ export default {
     const drag = {
       obj: rig.pick, plane: 'xy', keepOffset: true, anchor: rig.carrier,
       enabled: () => !settling,
-      hint: () => ui?.step === 1 ? '拖磁体：上下移或横拖翻转' : '',
+      hint: () => ui?.step === 1 ? 'اسحب المغناطيس: حرّكه للأعلى وللأسفل، أو اسحبه أفقياً لتقلبه' : '',
       onStart() {
         if (ui.step !== 1) ui.go(1);
         sample(elapsed());
@@ -226,7 +226,7 @@ export default {
           const turn = Math.round((rotation - hand.rotation) / Math.PI);
           settle('flip', hand.rotation + turn * Math.PI);
           if (turn) north = !north;
-          say(turn ? (north ? 'N' : 'S') + ' 极现在朝下，可以再次插入线圈。' : '磁体已转回原位。横拖到另一极朝下再松手，就能换极。');
+          say(turn ? (north ? 'N' : 'S') + ': صار هذا القطب نحو الأسفل، ويمكنك إدخاله في الوشيعة مرة أخرى.' : 'عاد المغناطيس إلى وضعه الأصلي. اسحبه أفقياً حتى يصبح القطب الآخر نحو الأسفل ثم أفلته، فيتبدّل القطب.');
         }
         if (hand.kind === 'slide' && Math.abs(bottom - hand.bottom) > 0.0001 &&
             (!hand.crossed || (bottom > inside && bottom < outside))) {
@@ -251,13 +251,13 @@ export default {
       return { name, wait: 0, run() {
         const ready = () => !hand && !settling && pendingNeedle === null && Math.abs(needle) < 0.02;
         for (let frame = 0; frame < 300 && !ready(); frame++) advance(1 / 60);
-        check(ready(), name + '：器材未归位或表针未回零');
+        check(ready(), name + ': لم تعُد الأدوات إلى مواضعها أو لم يعُد المؤشر إلى الصفر');
         verify?.();
       } };
     }
     function qaSelect(row, value) {
       const select = body.children[row].querySelector('select');
-      check(select, '记录格没有可填选项');
+      check(select, 'لا توجد خيارات لملء خانة السجل');
       select.value = value;
       select.dispatchEvent(new Event('change'));
     }
@@ -266,15 +266,15 @@ export default {
       size: { w: 0.33, d: 0.15, h: 0.22 }, view: { elev: 20, azim: 3, frameMargin: 1.10 },
       mount(panel) {
         ui = panel;
-        ui.status('比较四种情况下的感应电流方向。每次先等表针回零，再拖磁体。插入时让滑块白线到下标记，抽出时到上标记。抽出后横拖换极。');
-        const headings = ['磁极运动', '表针示意', '原磁场', '俯视电流', '感应磁场'];
-        sheet = h('table', { class: 'data', 'aria-label': '四种情况的实验记录', style: 'width:100%;table-layout:fixed;text-align:center' },
+        ui.status('قارن جهة التيار المتحرض في الحالات الأربع. انتظر في كل مرة حتى يعود المؤشر إلى الصفر، ثم اسحب المغناطيس. عند الإدخال أوصل الخط الأبيض للزالقة إلى العلامة السفلى، وعند الإخراج إلى العلامة العليا. وبعد الإخراج اسحبه أفقياً لتبدّل القطب.');
+        const headings = ['حركة القطب', 'المؤشر (توضيحي)', 'الحقل الأصلي', 'التيار من الأعلى', 'الحقل المتحرض'];
+        sheet = h('table', { class: 'data', 'aria-label': 'سجل التجربة للحالات الأربع', style: 'width:100%;table-layout:fixed;text-align:center' },
           h('thead', {}, h('tr', {}, headings.map(s => h('th', { style: 'padding:4px 1px' }, s)))), body);
         ui.controls.append(feedback);
         // 空白表只供预览；有观察后再放进会随关页保存的数据区。
         ui.data.before(sheet);
         ui.data.after(h('p', { class: 'note' }, calibration),
-          buttons([{ text: '全部重做', ghost: true, onClick: reset }]).el);
+          buttons([{ text: 'أعِد كل شيء', ghost: true, onClick: reset }]).el);
         for (const select of ui.el.querySelectorAll('.prev-record select')) select.replaceWith('—');
         ui.el.querySelector('.answer').style.paddingBottom = '72px';
       },
@@ -283,51 +283,51 @@ export default {
       debug: {
         get state() { return { bottom, north, inCoil, needle, records }; },
         qa: qaFlow(pointer, [
-          move('刚进入线圈口就松手', COIL_HEIGHT - 0.005),
-          afterMove('短拖归位且没有记录', () => {
-            check(bottom === UP && !records.some(Boolean) && feedback.textContent === guideIn, '短拖未归位或被误记');
+          move('الإفلات فور دخول فوهة الوشيعة', COIL_HEIGHT - 0.005),
+          afterMove('يعود بعد سحب قصير دون تسجيل', () => {
+            check(bottom === UP && !records.some(Boolean) && feedback.textContent === guideIn, 'السحب القصير لم يعُد أو سُجّل خطأً');
           }),
-          move('N 极插入', DOWN),
-          afterMove('核对 N 极插入', () => check(inCoil && records[0]?.sign === 1, 'N 极插入未记录右偏')),
-          move('刚抽出线圈口就松手', COIL_HEIGHT + 0.005),
-          afterMove('抽出未到标记，回位后保留插入记录', () => {
-            check(inCoil && Math.abs(bottom - DOWN) < 0.001 && records[0]?.sign === 1 && !records[2] && feedback.textContent === guideOut, '短拖抽出被误记');
+          move('إدخال القطب N', DOWN),
+          afterMove('تحقق من إدخال القطب N', () => check(inCoil && records[0]?.sign === 1, 'لم يُسجَّل انحراف نحو اليمين عند إدخال القطب N')),
+          move('الإفلات فور الخروج من فوهة الوشيعة', COIL_HEIGHT + 0.005),
+          afterMove('الإخراج لم يصل إلى العلامة، ويبقى سجل الإدخال بعد العودة', () => {
+            check(inCoil && Math.abs(bottom - DOWN) < 0.001 && records[0]?.sign === 1 && !records[2] && feedback.textContent === guideOut, 'سُجّل السحب القصير للإخراج خطأً');
           }),
-          move('在线圈中尝试翻转', DOWN, 0.065),
-          { name: '线圈挡住翻转', run() { check(north && feedback.textContent === blocked, '磁体在线圈中翻转'); } },
-          move('N 极抽出', UP),
-          afterMove('核对 N 极抽出', () => check(!inCoil && records[2]?.sign === -1, 'N 极抽出未记录左偏')),
-          move('翻转磁体', UP, 0.065),
-          afterMove('核对翻转到位', () => check(!north, 'S 极未转到下方')),
-          move('S 极插入', DOWN),
-          afterMove('核对 S 极插入', () => check(inCoil && records[1]?.sign === -1, 'S 极插入未记录左偏')),
-          move('S 极抽出', UP),
-          afterMove('核对四种方向和静止回零', () => {
-            check(!north && !inCoil && Math.abs(needle) < 0.02, '磁体位置或回零异常');
-            check(records.every((r, i) => r?.sign === [1, -1, -1, 1][i]), '记录与四次偏转不符');
-            check(!ui.el.querySelector('.flap.locked'), '四次观察后结论未解锁');
+          move('محاولة القلب داخل الوشيعة', DOWN, 0.065),
+          { name: 'الوشيعة تمنع القلب', run() { check(north && feedback.textContent === blocked, 'انقلب المغناطيس داخل الوشيعة'); } },
+          move('إخراج القطب N', UP),
+          afterMove('تحقق من إخراج القطب N', () => check(!inCoil && records[2]?.sign === -1, 'لم يُسجَّل انحراف نحو اليسار عند إخراج القطب N')),
+          move('اقلب المغناطيس', UP, 0.065),
+          afterMove('تحقق من اكتمال القلب', () => check(!north, 'القطب S لم يصل إلى الأسفل')),
+          move('إدخال القطب S', DOWN),
+          afterMove('تحقق من إدخال القطب S', () => check(inCoil && records[1]?.sign === -1, 'لم يُسجَّل انحراف نحو اليسار عند إدخال القطب S')),
+          move('إخراج القطب S', UP),
+          afterMove('تحقق من الجهات الأربع والعودة إلى الصفر عند السكون', () => {
+            check(!north && !inCoil && Math.abs(needle) < 0.02, 'خلل في موضع المغناطيس أو في العودة إلى الصفر');
+            check(records.every((r, i) => r?.sign === [1, -1, -1, 1][i]), 'السجل لا يطابق الانحرافات الأربعة');
+            check(!ui.el.querySelector('.flap.locked'), 'لم يُفتح الاستنتاج بعد الرصود الأربعة');
           }),
-          { name: '把 N 极插入的电流方向填反', run() {
-            qaSelect(0, '顺时针');
-            check(!records[0].current && feedback.textContent.includes('针尖在零线右侧'), '未指出误读的偏向');
+          { name: 'ملء جهة التيار عند إدخال القطب N معكوسة', run() {
+            qaSelect(0, 'باتجاه عقارب الساعة');
+            check(!records[0].current && feedback.textContent.includes('رأس المؤشر على يمين'), 'لم يُبيَّن الانحراف المقروء خطأً');
           } },
-          { name: '按四次观察填写电流与磁场', run() {
+          { name: 'املأ التيار والحقل بحسب الرصود الأربعة', run() {
             for (const [i, positive] of [1, 0, 0, 1].entries()) {
               qaSelect(i, currents[positive]);
               qaSelect(i, fields[positive]);
-              check(records[i].field === fields[positive], '未记下磁场方向');
+              check(records[i].field === fields[positive], 'لم تُسجَّل جهة الحقل');
             }
           } },
-          { name: '对照课本结论', run() {
+          { name: 'قارن باستنتاج الكتاب', run() {
             ui.go(2);
             ui.el.querySelector('.flap-front').click();
             const answer = ui.el.querySelector('.flap.open .answer');
-            check(answer?.querySelector('.page-crop') || answer?.querySelector('blockquote')?.textContent === conclusionQuote, '未掀开课本原文');
+            check(answer?.querySelector('.page-crop') || answer?.querySelector('blockquote')?.textContent === conclusionQuote, 'لم يُكشف نص الكتاب');
           } },
-          { name: '全部重做', run() {
+          { name: 'أعِد كل شيء', run() {
             reset();
-            check(north && bottom === UP && !records.some(Boolean) && ui.step === 0, '初始条件没有恢复');
-            check(ui.el.querySelector('.flap.locked') && !ui.data.querySelector('tr'), '重做后仍有本轮记录');
+            check(north && bottom === UP && !records.some(Boolean) && ui.step === 0, 'لم تُستعد الشروط الابتدائية');
+            check(ui.el.querySelector('.flap.locked') && !ui.data.querySelector('tr'), 'ما زالت سجلات هذه الجولة موجودة بعد الإعادة');
           } },
         ]),
       },

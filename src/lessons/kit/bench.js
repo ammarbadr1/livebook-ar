@@ -82,7 +82,7 @@ export class Bench {
         this.pressPoint = e ? { x: e.clientX, y: e.clientY } : null;
         this.pressDirection = ray.ray.direction.clone();
         if (hit.term) {
-          if (this.circuit.wires.length >= this.maxWires) { this.onChange?.(this.circuit, { msg: '导线太多了，先拆掉几根（点导线就能拆）。' }); return true; }
+          if (this.circuit.wires.length >= this.maxWires) { this.onChange?.(this.circuit, { msg: 'الأسلاك كثيرة، أزل بعضها أولاً (انقر على السلك لإزالته).' }); return true; }
           this.drag = { from: hit.term, moved: false };
           return true;
         }
@@ -129,13 +129,13 @@ export class Bench {
         const C = this.circuit;
         if (d.from) {
           if (d.to) {
-            if (C.wires.some((w) => key(w.a, w.b) === key(d.from, d.to))) this.onChange?.(C, { msg: '这两个接线柱之间已经有一根导线了。' });
+            if (C.wires.some((w) => key(w.a, w.b) === key(d.from, d.to))) this.onChange?.(C, { msg: 'يوجد سلك بين هذين المربطين.' });
             else { C.wire(d.from, d.to); C.solve(); this.onChange?.(C, { added: [d.from, d.to] }); }
           }
           return true;
         }
         if (d.wire && !d.moved) {
-          if (this.locked.has(key(d.wire.a, d.wire.b))) { this.onChange?.(C, { msg: '这根导线是实验里固定好的。' }); return true; }
+          if (this.locked.has(key(d.wire.a, d.wire.b))) { this.onChange?.(C, { msg: 'هذا السلك مثبّت في التجربة.' }); return true; }
           C.removeWire(d.wire.a, d.wire.b); C.solve(); this.onChange?.(C, { removed: [d.wire.a, d.wire.b] });
           return true;
         }

@@ -30,20 +30,20 @@ const CRIT = Math.asin(1 / N_WATER) / deg;
 
 export default {
   id: 'refraction',
-  fig: '图4.4-3',
-  title: '光的折射',
-  stampText: '观察',
+  fig: '',
+  title: 'انكسار الضوء',
+  stampText: 'رصد',
   predict: {
-    q: '让一束激光从空气斜射入水中，光在水面处会怎样？',
-    options: ['沿原来的方向直线前进', '偏向远离法线的一侧', '偏向靠近法线的一侧'],
+    q: 'نوجّه حزمة ليزر من الهواء إلى الماء بشكل مائل. ماذا يحدث للضوء عند سطح الماء؟',
+    options: ['يتابع سيره على استقامته', 'ينحرف مبتعداً عن الناظم', 'ينحرف مقترباً من الناظم'],
     answer: 2,
   },
-  worldTable: { headers: ['入射角', '折射角', '光的去向'], cols: [0.3, 0.3, 0.4] },
+  worldTable: { headers: ['زاوية الورود', 'زاوية الانكسار', 'مسار الضوء'], cols: [0.3, 0.3, 0.4] },
   conclusion: {
     page: 110, rect: [160, 324, 462, 472],      // 课本第 104 页：“当光从空气斜射入水中……光路可逆。”
-    quote: '光从空气斜射入水中时，传播方向发生了偏折，这种现象叫作光的折射。',
-    why: '光从空气斜射入水中时，折射光线向法线方向偏折，<b>折射角小于入射角</b>；入射角增大，折射角也增大。光垂直射入水中时，传播方向不变。在折射现象中，<b>光路是可逆的</b>。看水中的硬币：硬币反射的光从水中斜射入空气时，折射角大于入射角，人眼逆着折射光线看去，看到的是比实际位置<b>偏高</b>的虚像——所以水看起来比实际的浅。',
-    src: '课本第 104 页 · 第四章 第4节 光的折射',
+    quote: 'عندما ينتقل الضوء من الهواء إلى الماء بشكل مائل يتغير اتجاه انتشاره، وتُسمّى هذه الظاهرة انكسار الضوء.',
+    why: 'عندما ينتقل الضوء من الهواء إلى الماء بشكل مائل، ينحرف الشعاع المنكسر مقترباً من الناظم، فتكون <b>زاوية الانكسار أصغر من زاوية الورود</b>؛ وإذا ازدادت زاوية الورود ازدادت زاوية الانكسار أيضاً. وإذا سقط الضوء على الماء عمودياً لا يتغير اتجاه انتشاره. وفي الانكسار يكون <b>مسار الضوء عكوساً</b>. انظر إلى قطعة النقود في الماء: عندما ينتقل الضوء المنعكس عنها من الماء إلى الهواء بشكل مائل، تكون زاوية الانكسار أكبر من زاوية الورود، والعين ترى على امتداد الشعاع المنكسر خيالاً وهمياً <b>أعلى</b> من الموضع الحقيقي؛ لذا يبدو الماء أقل عمقاً مما هو في الحقيقة.',
+    src: 'نموذج مُعرَّب عن مشروع Livebook',
   },
 
   create({ tag, look, back, camera }) {
@@ -80,7 +80,7 @@ export default {
     const prot = new THREE.Mesh(new THREE.CircleGeometry(0.075, 64), new THREE.MeshBasicMaterial({ map: protTex, transparent: true, depthWrite: false }));
     prot.position.copy(onScale(0, Y0)); prot.renderOrder = 1;
     laserScene.add(prot);
-    const tN = tag('法线', 'pill');
+    const tN = tag('الناظم', 'pill');
     // 激光笔 + 幽灵笔（光路可逆的提示）
     const pen = laserPen();
     laserScene.add(pen);
@@ -126,7 +126,7 @@ export default {
     coinInner.add(eye);
     const coinRays = new RayView({ width: 2, glow: 6 });
     coinInner.add(coinRays.group);
-    const tEye = tag('从这里看', 'pill');
+    const tEye = tag('انظر من هنا', 'pill');
     const observer = new THREE.Vector3();
 
     // ======================= 场景切换（纸卡） =======================
@@ -174,33 +174,33 @@ export default {
       if (G.i > 0.5) arcAt(G.i, !G.fromWater, G.side, 0xd4006c);
       if (r != null && r > 0.5 && !S.pred) arcAt(r, G.fromWater, -G.side, 0x2f7fd8);
       const half = (G.i / 2) * deg, hr = ((r ?? 0) / 2) * deg;
-      tI.loc(laserScene, G.side * Math.sin(half) * 0.055, Y0 + (G.fromWater ? -1 : 1) * Math.cos(half) * 0.055, 0.004).text(`入射角 ${f(G.i)}°`);
-      tR.loc(laserScene, -G.side * Math.sin(hr) * 0.055, Y0 + (G.fromWater ? 1 : -1) * Math.cos(hr) * 0.055, 0.004).text(tir ? '全反射：没有折射光' : S.rows.some((row) => r != null && Math.abs(row.r - r) < 0.05) ? `折射角 ${f(r)}°` : '折射角 ?').show(r != null || tir);
+      tI.loc(laserScene, G.side * Math.sin(half) * 0.055, Y0 + (G.fromWater ? -1 : 1) * Math.cos(half) * 0.055, 0.004).text(`زاوية الورود \u2066${f(G.i)}°\u2069`);
+      tR.loc(laserScene, -G.side * Math.sin(hr) * 0.055, Y0 + (G.fromWater ? 1 : -1) * Math.cos(hr) * 0.055, 0.004).text(tir ? 'انعكاس كلي: لا يوجد شعاع منكسر' : S.rows.some((row) => r != null && Math.abs(row.r - r) < 0.05) ? `زاوية الانكسار \u2066${f(r)}°\u2069` : 'زاوية الانكسار ?').show(r != null || tir);
       tR.el.style.color = '#2f7fd8';
       tN.loc(laserScene, 0.012, Y0 + 0.135, 0);
       // 状态
       if (!W) return;
-      W.out.set('i', `${f(G.i)}°`); W.out.set('r', tir ? '全反射' : r == null ? '—' : `${f(r)}°`); W.out.set('dir', G.fromWater ? '水 → 空气' : '空气 → 水');
+      W.out.set('i', `${f(G.i)}°`); W.out.set('r', tir ? 'انعكاس كلي' : r == null ? '—' : `${f(r)}°`); W.out.set('dir', G.fromWater ? 'ماء ← هواء' : 'هواء ← ماء');
       const L = S.lastAir;
-      if (G.i < 0.5) W.status('光<b>垂直</b>射到水面：传播方向不变。');
-      else if (tir) { W.status(`光从水中射向空气，入射角超过约 ${CRIT.toFixed(0)}° 时，光全部被反射回水中，空气中没有折射光（这叫全反射，高中会学到）。`); }
+      if (G.i < 0.5) W.status('يسقط الضوء على سطح الماء <b>عمودياً</b>: لا يتغير اتجاه انتشاره.');
+      else if (tir) { W.status(`عندما يتجه الضوء من الماء إلى الهواء، وتتجاوز زاوية الورود نحو \u2066${CRIT.toFixed(0)}°\u2069، ينعكس الضوء كله عائداً إلى الماء، ولا يوجد شعاع منكسر في الهواء (ويُسمّى هذا الانعكاس الكلي، وستدرسه في المرحلة الثانوية).`); }
       else if (L && G.fromWater && Math.abs(G.i - L.r) < 0.6) {
-        W.status(`光从水中以 ${f(G.i)}° 射向水面——看空气中的光：它正好沿着原来的入射光射出去了（读一读折射角，和原来的入射角 ${f(L.i)}° 比一比）。光沿原路返回：<b>光路可逆</b>。`);
+        W.status(`يتجه الضوء من الماء نحو سطح الماء بزاوية \u2066${f(G.i)}°\u2069؛ انظر إلى الضوء في الهواء: إنه يخرج تماماً على امتداد الشعاع الوارد الأصلي (اقرأ زاوية الانكسار، وقارنها بزاوية الورود الأصلية \u2066${f(L.i)}°\u2069). عاد الضوء على مساره نفسه: <b>مسار الضوء عكوس</b>.`);
         W.done('reverse');
-      } else W.status(G.fromWater ? '光从水中斜射入空气。看量角器：折射光比入射光离法线<b>更远还是更近</b>？读出折射角，记下来。' : '光从空气斜射入水中。看量角器：折射光比入射光离法线<b>更远还是更近</b>？读出折射角，记下来。');
+      } else W.status(G.fromWater ? 'ينتقل الضوء من الماء إلى الهواء بشكل مائل. انظر إلى المنقلة: هل الشعاع المنكسر <b>أبعد عن الناظم أم أقرب إليه</b> من الشعاع الوارد؟ اقرأ زاوية الانكسار وسجّلها.' : 'ينتقل الضوء من الهواء إلى الماء بشكل مائل. انظر إلى المنقلة: هل الشعاع المنكسر <b>أبعد عن الناظم أم أقرب إليه</b> من الشعاع الوارد؟ اقرأ زاوية الانكسار وسجّلها.');
     };
 
     const record = () => {
       const c = S.cur;
       if (!c || c.tir || c.i < 0.5) return;
-      if (S.rows.some((row) => Math.abs(row.i - c.i) < 0.05 && row.fromWater === c.fromWater)) return W.status('这一组已经记过了。换一个角度。');
+      if (S.rows.some((row) => Math.abs(row.i - c.i) < 0.05 && row.fromWater === c.fromWater)) return W.status('سجّلت هذه المجموعة من قبل. غيّر الزاوية.');
       const f = (x) => (Math.round(x * 10) / 10).toString();
       // 学生自己从量角器上读折射角（读到整数度）
       const rr = Math.round(c.r), opts = [...new Set([rr, Math.round(90 - c.r), Math.round(c.i)])].filter((x) => x !== rr || true).slice(0, 3).sort(() => Math.random() - 0.5);
-      W.ask(`从量角器上读出<b>折射角</b>（折射光和法线的夹角，读到整数度）：`, opts.map((x) => `${x}°`), `${rr}°`, (opt) => opt === `${Math.round(90 - c.r)}°` ? '折射角是折射光和<b>法线</b>的夹角，不是和水面的夹角。' : '再看看折射光对着量角器的哪条刻度（从法线量起）。', () => {
+      W.ask(`اقرأ من المنقلة <b>زاوية الانكسار</b> (الزاوية بين الشعاع المنكسر والناظم، بالدرجات الصحيحة):`, opts.map((x) => `${x}°`), `${rr}°`, (opt) => opt === `${Math.round(90 - c.r)}°` ? 'زاوية الانكسار هي الزاوية بين الشعاع المنكسر و<b>الناظم</b>، وليست الزاوية مع سطح الماء.' : 'انظر مرة أخرى إلى أي تدريجة في المنقلة يقابل الشعاع المنكسر (مقيسةً من الناظم).', () => {
         S.rows.push(c);
-        W.record([`${f(c.i)}°`, `${rr}°`, c.fromWater ? '水 → 空气' : '空气 → 水']);
-        if (!c.fromWater) { S.lastAir = c; W.status(`记下了：入射角 ${f(c.i)}°，折射角约 ${rr}°。换一个角度再测，或者试试“逆着刚才的折射光射回去”。`); }
+        W.record([`${f(c.i)}°`, `${rr}°`, c.fromWater ? 'ماء ← هواء' : 'هواء ← ماء']);
+        if (!c.fromWater) { S.lastAir = c; W.status(`سُجّل: زاوية الورود \u2066${f(c.i)}°\u2069، وزاوية الانكسار نحو \u2066${rr}°\u2069. غيّر الزاوية وقِس مرة أخرى، أو جرّب «أعِد الضوء بعكس الشعاع المنكسر».`); }
         if (S.rows.filter((row) => !row.fromWater).length >= 3) W.done('air3');
         layoutLaser();
       });
@@ -232,9 +232,9 @@ export default {
       coinRays.set([{ pts, color: visible ? 0xffc23a : 0xd9c48a }], (x, y) => new THREE.Vector3(x, y, 0.036));
       tEye.loc(coinInner, eyeP.x + 0.02, eyeP.y + 0.02, 0);
       if (!W || S.eyeView) return;
-      if (visible && lv > 0) W.status('加水后，硬币发出的光从水中斜射入空气时<b>偏折</b>，越过杯沿进入了眼睛。从眼睛的位置看看。');
-      else if (lv > 0) W.status('还看不到硬币。再加点水。');
-      else W.status('空杯。点“从眼睛的位置看”，确认看不到杯底的硬币。');
+      if (visible && lv > 0) W.status('بعد إضافة الماء، <b>ينحرف</b> الضوء الصادر عن قطعة النقود عندما ينتقل من الماء إلى الهواء بشكل مائل، فيتجاوز حافة الكأس ويدخل العين. انظر من موضع العين.');
+      else if (lv > 0) W.status('ما زالت قطعة النقود غير مرئية. أضف قليلاً من الماء.');
+      else W.status('الكأس فارغة. انقر «انظر من موضع العين»، وتأكد أنك لا ترى قطعة النقود في قاع الكأس.');
     };
 
     // 从眼睛的位置看：镜头就在眼睛那里；看到的是“像”，不是光路
@@ -261,7 +261,7 @@ export default {
       if (airHeight <= 0 || depth <= 0) {
         coin.visible = true;
         coinImg.visible = false;
-        reportEye(depth <= 0 ? '空杯。转动视角看杯沿怎样遮挡硬币，再加水试试。' : '从水面上方观察硬币。');
+        reportEye(depth <= 0 ? 'الكأس فارغة. أدِر زاوية النظر لترى كيف تحجب حافة الكأس قطعة النقود، ثم أضف الماء وجرّب.' : 'ارصد قطعة النقود من فوق سطح الماء.');
         return;
       }
       const dx = observer.x - coin.position.x, dz = observer.z - coin.position.z;
@@ -276,7 +276,7 @@ export default {
       // 出射光线到杯口高度时仍在内壁以内，才能从这个角度看到硬币中心。
       const rimFraction = fraction + (1 - fraction) * Math.min(1, (CH - S.level) / airHeight);
       const clear = coinImg.visible && Math.hypot(coin.position.x + dx * rimFraction, coin.position.z + dz * rimFraction) < CR - WALL;
-      reportEye(clear ? '从这里看，硬币的<b>像</b>比杯底高。' : '从这个角度，杯壁挡住了硬币。换个角度或加些水再看。', clear);
+      reportEye(clear ? 'من هنا يبدو <b>خيال</b> قطعة النقود أعلى من قاع الكأس.' : 'من هذه الزاوية يحجب جدار الكأس قطعة النقود. غيّر الزاوية أو أضف بعض الماء ثم انظر.', clear);
     };
     const eyeLook = (on) => {
       S.eyeView = on;
@@ -315,7 +315,7 @@ export default {
     layoutLaser();
     onScene('laser');
     tEye.show(false);
-    const reverse = () => { const L = S.lastAir; if (!L) return W?.status('先让光从空气射入水中，记下一组。'); S.phi = (180 - L.r) * -L.side; layoutLaser(); W.sync(); };
+    const reverse = () => { const L = S.lastAir; if (!L) return W?.status('اجعل الضوء أولاً ينتقل من الهواء إلى الماء، وسجّل مجموعة.'); S.phi = (180 - L.r) * -L.side; layoutLaser(); W.sync(); };
 
     return {
       group,
@@ -323,30 +323,30 @@ export default {
       view: { elev: 18, azim: 0, lookY: 0.4, margin: 1.5 },
       pointer,
       mount(ui) {
-        const out = readout([{ key: 'i', label: '入射角' }, { key: 'r', label: '折射角', secret: true }, { key: 'dir', label: '光的去向', span: true }]);
-        const which = seg('做哪个', ['激光射入水中', '让硬币出现'], (_, k) => { pop.switchTo(k ? 'coin' : 'laser'); laserBox.hidden = k === 1; coinBox.hidden = k === 0; ui.status(k ? '杯底放着一枚硬币。眼睛的位置固定，空杯时杯沿刚好挡住硬币。慢慢往杯里加水，看看会怎样。' : '激光从空气斜射入水中。改变入射角，看折射光线怎样偏折。'); });
-        const from = seg('光从哪里射来', ['空气 → 水', '水 → 空气'], (_, k) => { const i = Math.min(geom().i, k ? 45 : 80); S.phi = (k ? 180 - i : i) * (geom().side || -1); layoutLaser(); sync(); });
+        const out = readout([{ key: 'i', label: 'زاوية الورود' }, { key: 'r', label: 'زاوية الانكسار', secret: true }, { key: 'dir', label: 'مسار الضوء', span: true }]);
+        const which = seg('ماذا تفعل', ['الليزر يدخل الماء', 'اجعل قطعة النقود تظهر'], (_, k) => { pop.switchTo(k ? 'coin' : 'laser'); laserBox.hidden = k === 1; coinBox.hidden = k === 0; ui.status(k ? 'في قاع الكأس قطعة نقود. موضع العين ثابت، وعندما تكون الكأس فارغة تحجب حافتها قطعة النقود تماماً. أضف الماء إلى الكأس ببطء، وانظر ماذا يحدث.' : 'ينتقل الليزر من الهواء إلى الماء بشكل مائل. غيّر زاوية الورود، وانظر كيف ينحرف الشعاع المنكسر.'); });
+        const from = seg('من أين يأتي الضوء', ['هواء ← ماء', 'ماء ← هواء'], (_, k) => { const i = Math.min(geom().i, k ? 45 : 80); S.phi = (k ? 180 - i : i) * (geom().side || -1); layoutLaser(); sync(); });
         const ANG = [0, 20, 30, 45, 60];
-        const ang = seg('入射角（也可以直接拖激光笔）', ANG.map((a) => `${a}°`), (_, k) => { const g = geom(); S.phi = (g.fromWater ? 180 - ANG[k] : ANG[k]) * (g.side || -1); if (ANG[k] === 0) S.phi = g.fromWater ? 180 : 0; layoutLaser(); });
-        const acts = buttons([{ text: '记下这一组', onClick: () => record() }, { text: '逆着折射光射回去', ghost: true, onClick: () => reverse() }, { text: '凑近看量角器', ghost: true, onClick: () => { group.updateMatrixWorld(true); const l = group.worldToLocal(prot.getWorldPosition(new THREE.Vector3())); look([l.x, l.y, l.z], [0, 0.1, 1], 0.2, () => back()); } }]);
-        const tb = table(['入射角', '折射角', '光的去向']);
-        const water = seg('往杯里加水', ['空杯', '加一半', '加满'], (_, k) => { S.level = LEVELS[k]; layoutCoin(); });
+        const ang = seg('زاوية الورود (ويمكنك سحب قلم الليزر مباشرة)', ANG.map((a) => `${a}°`), (_, k) => { const g = geom(); S.phi = (g.fromWater ? 180 - ANG[k] : ANG[k]) * (g.side || -1); if (ANG[k] === 0) S.phi = g.fromWater ? 180 : 0; layoutLaser(); });
+        const acts = buttons([{ text: 'سجّل هذه المجموعة', onClick: () => record() }, { text: 'أعِد الضوء بعكس الشعاع المنكسر', ghost: true, onClick: () => reverse() }, { text: 'اقترب من المنقلة', ghost: true, onClick: () => { group.updateMatrixWorld(true); const l = group.worldToLocal(prot.getWorldPosition(new THREE.Vector3())); look([l.x, l.y, l.z], [0, 0.1, 1], 0.2, () => back()); } }]);
+        const tb = table(['زاوية الورود', 'زاوية الانكسار', 'مسار الضوء']);
+        const water = seg('أضف الماء إلى الكأس', ['كأس فارغة', 'نصف ممتلئة', 'ممتلئة'], (_, k) => { S.level = LEVELS[k]; layoutCoin(); });
         const laserBox = document.createElement('div'), coinBox = document.createElement('div');
-        laserBox.append(from.el, ang.el, out.el, acts.el, note('注意避免激光射入眼睛。'));
-        const eyeBtn = buttons([{ text: '👁 从眼睛的位置看', ghost: true, onClick: () => { eyeLook(!S.eyeView); syncEye(S.eyeView); } }]);
-        const syncEye = (on) => { eyeBtn.btns[0].textContent = on ? '↩ 回到旁边看（看光路）' : '👁 从眼睛的位置看'; };
-        coinBox.append(eyeBtn.el, water.el, note('眼睛的位置固定不动。空杯时，杯沿刚好挡住杯底的硬币。从旁边看可以看到光是怎么走的。'));
+        laserBox.append(from.el, ang.el, out.el, acts.el, note('احذر أن يدخل الليزر في العين.'));
+        const eyeBtn = buttons([{ text: '👁 انظر من موضع العين', ghost: true, onClick: () => { eyeLook(!S.eyeView); syncEye(S.eyeView); } }]);
+        const syncEye = (on) => { eyeBtn.btns[0].textContent = on ? '↩ عد إلى النظر من الجانب (لترى مسار الضوء)' : '👁 انظر من موضع العين'; };
+        coinBox.append(eyeBtn.el, water.el, note('موضع العين ثابت لا يتحرك. عندما تكون الكأس فارغة تحجب حافتها قطعة النقود في القاع تماماً. ومن الجانب ترى كيف يسير الضوء.'));
         coinBox.hidden = true;
         ui.controls.append(which.el, laserBox, coinBox);
         ui.data.append(tb.el);
-        const G = goals(ui, [['air3', '光从空气射入水中：换 3 个入射角，各记一次'], ['perp', '让光垂直射到水面'], ['reverse', '让光逆着折射光射回去'], ['coin', '从眼睛的位置看，让杯底的硬币“出现”']]);
+        const G = goals(ui, [['air3', 'الضوء من الهواء إلى الماء: سجّل عند 3 زوايا ورود مختلفة'], ['perp', 'اجعل الضوء يسقط على سطح الماء عمودياً'], ['reverse', 'أعِد الضوء بعكس الشعاع المنكسر'], ['coin', 'انظر من موضع العين، واجعل قطعة النقود في القاع «تظهر»']]);
         const sync = () => { const g = geom(); from.set(g.fromWater ? 1 : 0); const k = ANG.findIndex((a) => Math.abs(a - g.i) < 0.05); ang.set(k); };
         const askB = buttons([0, 1, 2].map(() => ({ text: '', ghost: true, onClick: () => {} })));
         askB.el.hidden = true;
         ui.controls.append(askB.el);
         W = { out, status: (m) => ui.status(m), done: (id) => G.done(id), record: (cells) => { tb.add(cells); out.reveal('r'); }, sync, syncEye,
           ask: (q, opts, right, hint, ok) => { askB.btns.forEach((b, j) => { b.hidden = j >= opts.length; if (b.hidden) return; b.textContent = opts[j]; b.onclick = () => { if (opts[j] !== right) return ui.status(hint(opts[j])); askB.el.hidden = true; ok(); }; }); askB.el.hidden = false; ui.status(q); } };
-        ui.status('拖动激光笔，看光在水面怎样偏折。');
+        ui.status('اسحب قلم الليزر، وانظر كيف ينحرف الضوء عند سطح الماء.');
         layoutLaser(); sync();
       },
       predicting(on) { S.pred = on; layoutLaser(); },

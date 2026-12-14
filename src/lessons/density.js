@@ -7,9 +7,9 @@ import { canvasTex } from './kit/props.js';
 import { paint, inked } from '../live/ink.js';
 
 const MAT = {
-  al: { label: '铝块', rho: 2.7, color: 0xc9ced6, line: '#7a8494' },
-  fe: { label: '铁块', rho: 7.9, color: 0x6b7280, line: '#2b2f3a' },
-  wood: { label: '木块', rho: 0.5, color: 0xd9b07a, line: '#c0813a' },
+  al: { label: 'قطعة ألمنيوم', rho: 2.7, color: 0xc9ced6, line: '#7a8494' },
+  fe: { label: 'قطعة حديد', rho: 7.9, color: 0x6b7280, line: '#2b2f3a' },
+  wood: { label: 'قطعة خشب', rho: 0.5, color: 0xd9b07a, line: '#c0813a' },
 };
 const BLOCKS = [
   ['al', 1, 2, 2], ['al', 2, 2, 2], ['al', 2, 2, 3], ['al', 2, 3, 3], ['al', 2, 2, 5],
@@ -21,21 +21,21 @@ const SCALE = new THREE.Vector3(0.16, 0, 0.02);
 
 export default {
   id: 'density',
-  fig: '图6.2-2',
-  title: '探究同种物质的质量与体积的关系',
-  stampText: '探究',
+  fig: '',
+  title: 'دراسة العلاقة بين كتلة مادة واحدة وحجمها',
+  stampText: 'استقصاء',
   predict: {
-    q: '一个铝块的体积是另一个铝块的 2 倍。<br>它的质量——',
-    hint: '课本第 144–145 页「实验」',
-    options: ['也是 2 倍', '比 2 倍多', '比 2 倍少'],
+    q: 'حجم قطعة ألمنيوم ضعف حجم قطعة ألمنيوم أخرى.<br>كتلتها…',
+    hint: 'الحركة والميكانيك · حساب الكثافة لجسم صلب',
+    options: ['ضعف كتلة الأخرى أيضاً', 'أكبر من الضعف', 'أصغر من الضعف'],
     answer: 0,
   },
   conclusion: {
     page: 151, rect: [62, 508, 362, 652],          // 课本第 145 页
-    quote: '同种物质的质量与体积之比是一定的，物质不同，这个比值一般也不同。在物理学中，某种物质组成的物体的质量与它的体积之比叫作这种物质的密度。',
+    quote: 'نسبة كتلة المادة الواحدة إلى حجمها ثابتة، وتختلف هذه النسبة عادة من مادة إلى أخرى. وفي الفيزياء نسمّي نسبة كتلة جسم مصنوع من مادة ما إلى حجمه كثافةَ هذه المادة.',
     formula: '<i>ρ</i> = <i>m</i> / <i>V</i>',
-    why: '铝块的 m–V 图像是一条过原点的直线：质量与体积成正比，比值 m/V 约为 2.7 g/cm³，和铝块的大小无关。铁块的直线更陡（7.9 g/cm³），木块的更平（约 0.5 g/cm³）。所以质量与体积之比反映了物质本身的一种特性——密度。',
-    src: '课本第 144–145 页 · 第六章 第2节 密度',
+    why: 'الخط البياني \u2066m–V\u2069 لقطع الألمنيوم مستقيم يمر بالمبدأ: الكتلة تتناسب طرداً مع الحجم، والنسبة \u2066m/V\u2069 نحو \u20662.7 g/cm³\u2069، ولا تتعلق بحجم القطعة. ومستقيم الحديد أشد ميلاً (\u20667.9 g/cm³\u2069)، ومستقيم الخشب أقل ميلاً (نحو \u20660.5 g/cm³\u2069). لذا تعبّر نسبة الكتلة إلى الحجم عن خاصية من خصائص المادة نفسها، هي الكثافة.',
+    src: 'نموذج مُعرَّب عن مشروع Livebook',
   },
 
   create({ tag }) {
@@ -62,7 +62,7 @@ export default {
       lcdTex.needsUpdate = true;
     };
     drawLcd(0);
-    tag('电子秤', 'pill').loc(group, SCALE.x, 0.005, SCALE.z + 0.07);
+    tag('ميزان إلكتروني', 'pill').loc(group, SCALE.x, 0.005, SCALE.z + 0.07);
     // 木块
     const blocks = BLOCKS.map(([k, a, b, c], i) => {
       const M = MAT[k];
@@ -73,8 +73,8 @@ export default {
       group.add(m);
       return m;
     });
-    tag('铝块', 'pill').loc(group, -0.075, 0.005, -0.07);
-    tag('铁块、木块', 'pill').loc(group, -0.1, 0.005, 0.08);
+    tag('قطع الألمنيوم', 'pill').loc(group, -0.075, 0.005, -0.07);
+    tag('قطع الحديد والخشب', 'pill').loc(group, -0.1, 0.005, 0.08);
     const dims = [tag('', 'pill'), tag('', 'pill'), tag('', 'pill')];
     const S = { on: null, rows: [] };
     let W = null, onPick = () => {};
@@ -100,9 +100,9 @@ export default {
       const b = S.on;
       if (b) {
         const u = b.userData, p = b.position;
-        dims[0].loc(group, p.x, p.y - (u.c * CM) / 2, p.z + (u.b * CM) / 2 + 0.012).text(`长 ${u.a.toFixed(1)} cm`);
-        dims[1].loc(group, p.x + (u.a * CM) / 2 + 0.02, p.y - (u.c * CM) / 2, p.z).text(`宽 ${u.b.toFixed(1)} cm`);
-        dims[2].loc(group, p.x - (u.a * CM) / 2 - 0.02, p.y, p.z).text(`高 ${u.c.toFixed(1)} cm`);
+        dims[0].loc(group, p.x, p.y - (u.c * CM) / 2, p.z + (u.b * CM) / 2 + 0.012).text(`الطول \u2066${u.a.toFixed(1)} cm\u2069`);
+        dims[1].loc(group, p.x + (u.a * CM) / 2 + 0.02, p.y - (u.c * CM) / 2, p.z).text(`العرض \u2066${u.b.toFixed(1)} cm\u2069`);
+        dims[2].loc(group, p.x - (u.a * CM) / 2 - 0.02, p.y, p.z).text(`الارتفاع \u2066${u.c.toFixed(1)} cm\u2069`);
         drawLcd(p.distanceTo(new THREE.Vector3(SCALE.x, 0.024 + (u.c * CM) / 2, SCALE.z - 0.008)) < 0.003 ? u.mass : 0);
       } else { dims.forEach((d) => d.loc(group, 0, -9, 0)); drawLcd(0); }
     };
@@ -115,27 +115,27 @@ export default {
       mount(ui) {
         const choices = buttons([0, 1, 2].map((j) => ({ text: '', ghost: true, onClick: () => answer(j) })));
         choices.el.hidden = true;
-        S.guard = guard(choices.el, () => `${S.on?.userData.i}`, () => { cur = null; ui.status("秤上的金属块换了，刚才那道题作废。"); });     // 条件变了，待答的题作废
-        const tb = table(['被测物体', 'm/g', 'V/cm³', 'm/V（g/cm³）']);
-        const ch = chart({ x: { label: 'V/cm³', min: 0, max: 30 }, y: { label: 'm/g', min: 0, max: 70 }, series: Object.values(MAT).map((M) => ({ color: M.line, points: [], dots: true })), legend: '<span style="color:#7a8494">●</span> 铝　<span style="color:#2b2f3a">●</span> 铁　<span style="color:#c0813a">●</span> 木' });
+        S.guard = guard(choices.el, () => `${S.on?.userData.i}`, () => { cur = null; ui.status('بُدّلت القطعة المعدنية على الميزان، فأُلغي السؤال السابق.'); });     // 条件变了，待答的题作废
+        const tb = table(['الجسم المقيس', 'm/g', 'V/cm³', 'm/V (g/cm³)']);
+        const ch = chart({ x: { label: 'V/cm³', min: 0, max: 30 }, y: { label: 'm/g', min: 0, max: 70 }, series: Object.values(MAT).map((M) => ({ color: M.line, points: [], dots: true })), legend: '<span style="color:#7a8494">●</span> ألمنيوم　<span style="color:#2b2f3a">●</span> حديد　<span style="color:#c0813a">●</span> خشب' });
         let cur = null;
         onPick = () => {
           choices.el.hidden = true; cur = null;
           const b = S.on;
-          if (!b) return ui.status('点一块放到电子秤上。');
+          if (!b) return ui.status('انقر على قطعة لتضعها على الميزان الإلكتروني.');
           const u = b.userData;
-          if (S.rows.some((r) => r.i === u.i)) return ui.status(`这块${MAT[u.k].label}已经测过了，换一块。`);
+          if (S.rows.some((r) => r.i === u.i)) return ui.status(`قِست قطعة ${MAT[u.k].label} هذه من قبل؛ اختر قطعة أخرى.`);
           const V = u.V;
           const opts = [...new Set([V, u.a + u.b + u.c, u.a * u.b * 2 + u.b * u.c * 2 + u.a * u.c * 2])].slice(0, 3).sort(() => Math.random() - 0.5);
           cur = { u, opts };
           choices.btns.forEach((x, j) => { x.hidden = j >= opts.length; x.textContent = `V = ${opts[j]} cm³`; });
           choices.el.hidden = false; S.guard?.arm();
-          ui.status(`读电子秤得到质量 m。再用刻度尺量出的长、宽、高算出它的<b>体积</b> V：`);
+          ui.status(`اقرأ الكتلة m من الميزان الإلكتروني. ثم احسب <b>حجمها</b> V من الطول والعرض والارتفاع المقيسة بالمسطرة:`);
         };
         const answer = (j) => {
           if (!cur) return;
           const u = cur.u;
-          if (cur.opts[j] !== u.V) return ui.status(cur.opts[j] === u.a + u.b + u.c ? '长、宽、高加起来不是体积。长方体的体积 = 长 × 宽 × 高。' : '这是长方体六个面的面积之和（表面积），不是体积。');
+          if (cur.opts[j] !== u.V) return ui.status(cur.opts[j] === u.a + u.b + u.c ? 'مجموع الطول والعرض والارتفاع ليس الحجم. حجم متوازي المستطيلات = الطول × العرض × الارتفاع.' : 'هذا مجموع مساحات الوجوه الستة لمتوازي المستطيلات (المساحة الكلية)، وليس الحجم.');
           choices.el.hidden = true;
           S.rows.push({ i: u.i, k: u.k, m: u.mass, V: u.V });
           const n = S.rows.filter((r) => r.k === u.k).length;
@@ -144,13 +144,13 @@ export default {
           ch.draw();
           if (S.rows.filter((r) => r.k === 'al').length >= 4) W.goal.done('al');
           if (['fe', 'wood'].some((k) => S.rows.filter((r) => r.k === k).length >= 2)) W.goal.done('other');
-          ui.status(`记下了：m = ${u.mass.toFixed(1)} g，V = ${u.V} cm³，m/V = ${(u.mass / u.V).toFixed(2)} g/cm³。把它拿下来（再点一下），换一块。`);
+          ui.status(`سُجّل: \u2066m = ${u.mass.toFixed(1)} g\u2069، \u2066V = ${u.V} cm³\u2069، \u2066m/V = ${(u.mass / u.V).toFixed(2)} g/cm³\u2069. أنزِلها (انقر مرة أخرى)، واختر قطعة أخرى.`);
           cur = null;
         };
-        ui.controls.append(note('<b>点一块</b>放到电子秤上，再点一下拿下来。'), choices.el);
+        ui.controls.append(note('<b>انقر على قطعة</b> لتضعها على الميزان الإلكتروني، وانقر مرة أخرى لتنزلها.'), choices.el);
         ui.data.append(tb.el, ch.el);
-        W = { status: (m) => ui.status(m), goal: goals(ui, [['al', '测 4 个大小不同的铝块，描 m–V 图像'], ['other', '再测 2 个铁块（或木块），和铝块比一比']]) };
-        ui.status('点一个铝块放到电子秤上。');
+        W = { status: (m) => ui.status(m), goal: goals(ui, [['al', 'قِس 4 قطع ألمنيوم مختلفة الحجم، وارسم الخط البياني \u2066m–V\u2069'], ['other', 'قِس قطعتي حديد (أو خشب)، وقارنهما بالألمنيوم']]) };
+        ui.status('انقر على قطعة ألمنيوم لتضعها على الميزان الإلكتروني.');
       },
       update() { S.guard?.check(); place(); },
       debug: { S, blocks },

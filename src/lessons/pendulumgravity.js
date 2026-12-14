@@ -8,22 +8,22 @@ import { table, chart, h } from './kit/ui.js';
 
 const DEG = Math.PI / 180;
 const HOME = SUSPEND.x - 0.14, ALIGNED = SUSPEND.x - RADIUS - 0.028;
-const stages = [['length', '量摆长'], ['time', '测多次全振动'], ['repeat', '复测取平均']];
-const first = '把竖尺向右拖到摆线旁，量悬点到球心的距离。';
+const stages = [['length', 'قياس طول النواس'], ['time', 'قياس عدة اهتزازات كاملة'], ['repeat', 'إعادة القياس وأخذ المتوسط']];
+const first = 'اسحب المسطرة الشاقولية يميناً إلى جانب الخيط، وقِس المسافة من نقطة التعليق إلى مركز الكرة.';
 const cm = n => (n * 100).toFixed(1);
 
 export default {
-  id: 'pendulumgravity', fig: '图2.5-1', title: '用单摆测量重力加速度', stampText: '测量',
+  id: 'pendulumgravity', fig: 'الصف التاسع · التجربة 19', title: 'قياس تسارع الجاذبية بالنواس البسيط', stampText: 'قياس',
   predict: {
-    q: '用单摆测这里的重力加速度，要量哪两个量？',
-    options: ['摆线的长度和周期', '悬点到球心的距离和周期', '摆球的质量和周期'], answer: 1,
+    q: 'لقياس تسارع الجاذبية هنا بالنواس البسيط، ما الكميتان اللتان يجب قياسهما؟',
+    options: ['طول الخيط وزمن الدور', 'المسافة من نقطة التعليق إلى مركز الكرة وزمن الدور', 'كتلة الكرة وزمن الدور'], answer: 1,
   },
   conclusion: {
     page: 55, rect: [64.0, 359.0, 381.0, 440.0],
-    quote: '当摆角较小时，单摆做简谐运动，根据其周期公式可得',
+    quote: 'عندما تكون زاوية الانحراف صغيرة، يهتز النواس البسيط اهتزازاً توافقياً بسيطاً، ومن علاقة زمن دوره نحصل على',
     formula: 'g = 4π²l / T²',
-    why: '摆线长加上球半径就是摆长。把多次全振动的总时间除以次数，起停时的反应误差就分摊到多个周期里。',
-    src: '课本第 51 页 · 第二章 第5节 实验：用单摆测量重力加速度',
+    why: 'طول النواس هو طول الخيط مضافاً إليه نصف قطر الكرة. وعندما نقسم الزمن الكلي لعدة اهتزازات كاملة على عددها، يتوزع خطأ رد الفعل عند التشغيل والإيقاف على عدة أدوار.',
+    src: 'المنهاج: الصف التاسع · الاهتزازات والأمواج · التجربة 19 — نموذج مُعرَّب عن مشروع Livebook',
   },
   create(ctx) {
     const rig = gravityPendulumRig(), { group, scale, ball, grip, caseFace } = rig;
@@ -38,42 +38,42 @@ export default {
     const stepBar = document.querySelector('.lbar');
     let shortOverview = false, holding = false, layoutPending = false, adjusting = false;
     const say = (message, obj = null) => { target = obj; bar.say(message); };
-    const labels = ['悬点刻度 / cm', '球顶刻度 / cm', '球心刻度 / cm'];
+    const labels = ['تدريجة نقطة التعليق / سم', 'تدريجة قمة الكرة / سم', 'تدريجة مركز الكرة / سم'];
     const heights = () => [SUSPEND.y, SUSPEND.y - length + RADIUS, SUSPEND.y - length];
     const scaleValue = () => (rig.ruler.position.y - heights()[readings.length]) * 100;
     const field = (label, step) => h('input', { type: 'number', step, inputmode: step === '1' ? 'numeric' : 'decimal',
       'aria-label': label, style: 'width:5.5em;font:inherit;padding:4px 6px' });
-    const rulerInput = field(labels[0], '0.1'), count = field('全振动次数 N', '1'), time = field('停表读数 t / s', '0.01');
+    const rulerInput = field(labels[0], '0.1'), count = field('عدد الاهتزازات الكاملة N', '1'), time = field('قراءة ساعة الإيقاف \u2066t / s\u2069', '0.01');
     const rulerLabel = h('span'), rulerLine = h('label', {}, rulerLabel, '　', rulerInput);
     function form(rows, caption, submit) {
       return h('form', { hidden: true, novalidate: true, onsubmit(e) { e.preventDefault(); submit(); } },
         rows.map(label => h('div', { class: 'read-row' }, label)), h('button', { class: 'go', type: 'submit' }, caption));
     }
-    const rulerForm = form([rulerLine], '记下刻度', readLength);
-    const timerForm = form([h('label', {}, '全振动次数 N　', count), h('label', {}, '停表读数 t / s　', time)], '记录这组', record);
-    const log = table(['l / m', 'N / 次', 't / s', 'T / s', 'g / (m/s²)']);
+    const rulerForm = form([rulerLine], 'سجّل التدريجة', readLength);
+    const timerForm = form([h('label', {}, 'عدد الاهتزازات الكاملة N　', count), h('label', {}, 'قراءة ساعة الإيقاف \u2066t / s\u2069　', time)], 'سجّل هذه المجموعة', record);
+    const log = table(['l / m', 'N / مرة', 't / s', 'T / s', 'g / (m/s²)']);
     const work = h('p', { class: 'note' }), average = h('p', { class: 'note' });
     const graph = chart({ preserveAspect: true,
       x: { label: 'l / m', min: 0, max: 0.9 }, y: { label: 'T² / s²', min: 0, max: 4 },
       series: [{ points, dots: true, line: false, color: '#28656f' }] });
     const comparison = h('div', { class: 'sum-ctx', hidden: true });
     const data = h('div', {}, log.el, graph.el, average, comparison);
-    const resetButton = h('button', { class: 'go ghost', onclick: reset }, '全部重来');
+    const resetButton = h('button', { class: 'go ghost', onclick: reset }, 'البدء من جديد بالكامل');
 
     function guide() {
-      if (bar.finished) return say('三组都已记录。用各组 g 的平均值表示这次测量的结果。');
+      if (bar.finished) return say('سُجّلت المجموعات الثلاث. نعبّر عن نتيجة هذا القياس بمتوسط قيم g في المجموعات.');
       if (view === 'ruler') {
-        const prompts = ['平视细线离开夹子的地方，读悬点刻度。每小格是 1 mm。',
-          '悬点已记下。读球的上边缘，先量出摆线有多长。',
-          '沿三角尺的上边读球心刻度。球顶到球心的距离就是半径。'];
+        const prompts = ['انظر أفقياً إلى المكان الذي يخرج منه الخيط من الملقط، واقرأ تدريجة نقطة التعليق. كل قسم صغير 1 مم.',
+          'سُجّلت نقطة التعليق. اقرأ الحافة العليا للكرة، لتعرف أولاً طول الخيط.',
+          'اقرأ تدريجة مركز الكرة على امتداد الحافة العليا للمثلث. المسافة من قمة الكرة إلى مركزها هي نصف القطر.'];
         return say(prompts[readings.length]);
       }
-      if (pending) return say('表停了。把自己数的全振动次数和表上的秒数记下来。');
-      if (start) return say('起表时球向' + (start.dir > 0 ? '右' : '左') + '过中线。每次同向回来数一次，数满 20 次或更多再按表。', caseFace);
-      if (running) return say('球心经过红色中线时按表，记作第 0 次，同时记住运动方向。', caseFace);
-      if (measured !== null) return say('向旁边轻拉摆球，松手让它小角度摆动。', ball);
+      if (pending) return say('توقفت الساعة. سجّل عدد الاهتزازات الكاملة الذي عددته، وعدد الثواني على الساعة.');
+      if (start) return say('عند تشغيل الساعة كانت الكرة تعبر الخط الأوسط نحو ' + (start.dir > 0 ? 'اليمين' : 'اليسار') + '. عُدّ مرة كلما عادت عابرةً بالاتجاه نفسه، واضغط الساعة بعد 20 مرة أو أكثر.', caseFace);
+      if (running) return say('اضغط الساعة عندما يعبر مركز الكرة الخط الأوسط الأحمر، واعتبرها المرة 0، وتذكّر اتجاه الحركة.', caseFace);
+      if (measured !== null) return say('اسحب الكرة جانباً بلطف، ثم أفلتها لتهتز بزاوية صغيرة.', ball);
       if (!aligned) return say(first, scale);
-      say('点竖尺凑近读数。摆长的起点在夹子下方的悬点。', scale);
+      say('انقر على المسطرة الشاقولية لتقترب وتقرأ. يبدأ طول النواس من نقطة التعليق تحت الملقط.', scale);
     }
     function closeView() {
       if (view || shortOverview) ctx.back();
@@ -137,19 +137,19 @@ export default {
     function readLength() {
       if (view !== 'ruler') return;
       const value = rulerInput.valueAsNumber, correct = scaleValue(), k = readings.length;
-      if (!Number.isFinite(value)) return say('先把看到的厘米数写下来。');
+      if (!Number.isFinite(value)) return say('اكتب أولاً عدد السنتيمترات الذي تراه.');
       if (Math.abs(value - correct) > 0.055) {
-        if (k === 2 && Math.abs(value - readings[1]) < 0.07) return say('这是球顶的刻度，还差一个半径。沿球最宽处水平读尺。');
-        return say(['从细线离开夹子的下沿平视尺面。', '从细线接触球顶的地方平视尺面。', '从球最宽的地方平视尺面。'][k] + '每 10 小格是 1 cm。');
+        if (k === 2 && Math.abs(value - readings[1]) < 0.07) return say('هذه تدريجة قمة الكرة، وينقصها نصف قطر. اقرأ المسطرة أفقياً عند أعرض موضع في الكرة.');
+        return say(['انظر أفقياً إلى المسطرة عند الحافة السفلى للملقط حيث يخرج الخيط.', 'انظر أفقياً إلى المسطرة عند النقطة التي يلامس فيها الخيط قمة الكرة.', 'انظر أفقياً إلى المسطرة عند أعرض موضع في الكرة.'][k] + 'كل 10 أقسام صغيرة تساوي 1 سم.');
       }
       readings.push(value);
-      work.textContent = '悬点 ' + readings[0].toFixed(1) + ' cm' + (k > 0 ? '，球顶 ' + readings[1].toFixed(1) + ' cm' : '') + '。';
+      work.textContent = 'نقطة التعليق ' + readings[0].toFixed(1) + ' cm' + (k > 0 ? '، قمة الكرة ' + readings[1].toFixed(1) + ' cm' : '') + '.';
       if (k < 2) { readView(); return; }
       const cord = readings[1] - readings[0], radius = value - readings[1];
       measured = (value - readings[0]) / 100;
-      work.textContent = '摆线长 ' + cord.toFixed(1) + ' cm，球半径 ' + radius.toFixed(1) + ' cm。摆长 l = ' + cm(measured) + ' cm。';
+      work.textContent = 'طول الخيط ' + cord.toFixed(1) + ' سم، ونصف قطر الكرة ' + radius.toFixed(1) + ' سم. طول النواس l = ' + cm(measured) + ' cm.';
       bar.done('length'); closeView();
-      say('量到球心才是完整的摆长。轻拉摆球，松手让它小角度摆动。', ball);
+      say('طول النواس الكامل يُقاس حتى مركز الكرة. اسحب الكرة بلطف وأفلتها لتهتز بزاوية صغيرة.', ball);
     }
     function tick(dt) {
       if (!running) return;
@@ -157,7 +157,7 @@ export default {
       angle = state.angle; omega = state.omega; elapsed += dt;
       for (const cross of state.crossings) turns[cross.direction]++;
       rig.pose(length, angle);
-      if (start) rig.display(elapsed - start.t, '计时中');
+      if (start) rig.display(elapsed - start.t, 'التوقيت جارٍ');
     }
     function press() {
       if (!running || bar.finished) return;
@@ -165,15 +165,15 @@ export default {
       if (pending) { pending = null; timerForm.hidden = true; }
       const mark = timingMark(angle, omega, amplitude, turns);
       if (!start) {
-        if (!mark.atCenter) return say('球心还没到红色中线。经过中线时再起表。', caseFace);
-        start = { ...mark, t: elapsed }; rig.display(0, '计时中'); guide(); return;
+        if (!mark.atCenter) return say('مركز الكرة لم يصل إلى الخط الأوسط الأحمر بعد. شغّل الساعة عندما يعبره.', caseFace);
+        start = { ...mark, t: elapsed }; rig.display(0, 'التوقيت جارٍ'); guide(); return;
       }
       stopped = Number((elapsed - start.t).toFixed(2));
       const n = mark.ordinal - start.ordinal, same = mark.dir === start.dir;
-      start = null; rig.display(stopped, '已停表');
-      if (!same || !mark.atCenter) return say('起停的位置或方向不同，这一段没有数齐全振动。同向过中线时重新计时。', caseFace);
-      if (n < 20) return say('只计了 ' + n + ' 次。再起表，数满 20 次，让起停误差分摊到更多周期。', caseFace);
-      if (amplitude > 5 * DEG) return say('摆角偏大，小角度公式不够准。把球带回中线，小幅拉开再测。', ball);
+      start = null; rig.display(stopped, 'توقفت الساعة');
+      if (!same || !mark.atCenter) return say('موضع التشغيل والإيقاف أو اتجاههما مختلفان، فلم تُعَدّ في هذا المقطع اهتزازات كاملة. أعِد التوقيت عندما تعبر الكرة الخط بالاتجاه نفسه.', caseFace);
+      if (n < 20) return say('عددت ' + n + ' مرات فقط. شغّل الساعة مرة أخرى وعُدّ 20 مرة، ليتوزع خطأ التشغيل والإيقاف على أدوار أكثر.', caseFace);
+      if (amplitude > 5 * DEG) return say('زاوية الانحراف كبيرة، فعلاقة الزوايا الصغيرة ليست دقيقة. أعِد الكرة إلى الخط الأوسط، واسحبها قليلاً ثم قِس.', ball);
       pending = { n, t: stopped };
       count.value = time.value = ''; timerForm.hidden = false;
       if (ui.el.classList.contains('folded')) ui.fold(false); guide();
@@ -181,25 +181,25 @@ export default {
     function record() {
       if (!pending) return;
       const n = count.valueAsNumber, t = time.valueAsNumber;
-      if (n !== pending.n) return say('次数和同向过中线的次数对不上。起表算 0，向对面再回来才算 1。可再按表重测。', caseFace);
-      if (t !== pending.t) return say('核对停住的表盘，连同小数点后两位一起读。');
+      if (n !== pending.n) return say('العدد لا يطابق عدد مرات العبور بالاتجاه نفسه. عند التشغيل يُحسب 0، ولا يُحسب 1 إلا بعد الذهاب إلى الجهة المقابلة والعودة. يمكنك إعادة القياس.', caseFace);
+      if (t !== pending.t) return say('تحقق من شاشة الساعة المتوقفة، واقرأ معها المرتبتين بعد الفاصلة.');
       const row = { l: measured, n, t, ...pendulumEstimate(measured, t, n) };
       samples.push(row); points.push([row.l, row.period ** 2]); graph.draw();
       log.add([row.l.toFixed(3), String(n), t.toFixed(2), row.period.toFixed(3), row.gravity.toFixed(2)]);
-      work.textContent = 'T = ' + t.toFixed(2) + ' ÷ ' + n + ' ≈ ' + row.period.toFixed(3) + ' s；g = 4π² × ' +
-        row.l.toFixed(3) + ' / T² ≈ ' + row.gravity.toFixed(2) + ' m/s²。';
+      work.textContent = 'T = ' + t.toFixed(2) + ' ÷ ' + n + ' ≈ ' + row.period.toFixed(3) + ' s؛ g = 4π² × ' +
+        row.l.toFixed(3) + ' / T² ≈ ' + row.gravity.toFixed(2) + ' m/s².';
       graph.el.hidden = false; pending = null; timerForm.hidden = true; closeView(); bar.done('time');
       if (samples.length === 3) {
         const mean = samples.reduce((sum, s) => sum + s.gravity, 0) / samples.length;
-        average.textContent = '平均 g = (' + samples.map(s => s.gravity.toFixed(2)).join(' + ') + ') / 3 ≈ ' + mean.toFixed(2) + ' m/s²。';
+        average.textContent = 'المتوسط g = (' + samples.map(s => s.gravity.toFixed(2)).join(' + ') + ') / 3 ≈ ' + mean.toFixed(2) + ' m/s².';
         comparison.replaceChildren(
-          h('div', {}, '模拟设定 g = ' + GRAVITY + ' m/s²，与本轮平均值相差约 ' + Math.abs(mean - GRAVITY).toFixed(2) + ' m/s²。'),
-          h('div', {}, '想一想，摆长读数和起停表的时机会怎样影响算出的 g？'),
-          h('div', {}, '选做：查一查当地的重力加速度，和你的测量结果比较。'));
+          h('div', {}, 'قيمة g في المحاكاة = ' + GRAVITY + ' m/s²، والفرق بينها وبين متوسط هذه الجولة نحو ' + Math.abs(mean - GRAVITY).toFixed(2) + ' m/s².'),
+          h('div', {}, 'فكّر: كيف تؤثر قراءة طول النواس وتوقيت تشغيل الساعة وإيقافها في قيمة g المحسوبة؟'),
+          h('div', {}, 'اختياري: ابحث عن تسارع الجاذبية في منطقتك، وقارنه بنتيجة قياسك.'));
         comparison.hidden = false;
         bar.done('repeat'); guide();
         comparison.scrollIntoView({ block: 'nearest' });
-      } else say('第 ' + samples.length + ' 组已上图。测三组取平均。可再按表，或把球带回中线、拖线端换摆长。', ball);
+      } else say('رُسمت المجموعة ' + samples.length + ' على الخط البياني. قِس ثلاث مجموعات وخذ المتوسط. يمكنك إعادة تشغيل الساعة، أو إعادة الكرة إلى الخط الأوسط وسحب طرف الخيط لتغيير طول النواس.', ball);
     }
     const ready = () => !bar.finished && !returning && !adjusting;
     const hint = text => () => ui?.step === 1 ? text : '';
@@ -210,19 +210,19 @@ export default {
     canvas.addEventListener('pointerleave', hideTip);
     const pointer = draggable(group, [
       { obj: scale, plane: 'xy', offset: -0.012, enabled: () => ready() && !view && !running && measured === null,
-        hint: () => ui?.step !== 1 ? '' : aligned ? '点一下：凑近读尺' : '向右拖：把尺靠近摆线',
+        hint: () => ui?.step !== 1 ? '' : aligned ? 'انقر: اقترب لقراءة المسطرة' : 'اسحب يميناً: قرّب المسطرة من الخيط',
         onStart() { grabX = rig.ruler.position.x; },
         onDrag(p, from) { if (from && !aligned) rig.ruler.position.x = clamp(grabX + p.x - from.x, HOME - 0.09, ALIGNED); },
         onEnd(moved) {
           if (aligned || !moved) return;
           if (rig.ruler.position.x < ALIGNED - 0.006) {
-            returning = { x: rig.ruler.position.x, t: 0 }; say('尺离摆线还远。把尺拖到球旁再松手。', scale);
+            returning = { x: rig.ruler.position.x, t: 0 }; say('المسطرة ما زالت بعيدة عن الخيط. اسحبها إلى جانب الكرة ثم أفلتها.', scale);
           } else { aligned = true; rig.ruler.position.x = ALIGNED; readView(); }
         },
         onTap() { if (aligned) readView(); else guide(); } },
       { obj: ball, plane: 'xy', offset: SUSPEND.z, enabled: () => ready() && measured !== null && !pending && view !== 'ruler',
-        hint: () => ui?.step !== 1 ? '' : running ? '拖回中线：停住摆球' : '左右拖：拉开摆球',
-        onStart() { catching = running; grabAngle = angle; running = false; omega = 0; start = null; rig.display(0, '待计时'); },
+        hint: () => ui?.step !== 1 ? '' : running ? 'اسحب إلى الخط الأوسط: أوقف الكرة' : 'اسحب يميناً ويساراً: أبعِد الكرة',
+        onStart() { catching = running; grabAngle = angle; running = false; omega = 0; start = null; rig.display(0, 'بانتظار التوقيت'); },
         onDrag(p, from) {
           if (!from) return;
           const x = clamp(length * Math.sin(grabAngle) + p.x - from.x, -0.16, 0.16);
@@ -233,23 +233,23 @@ export default {
           amplitude = Math.abs(angle); running = amplitude > 0.35 * DEG; turns = { 1: 0, '-1': 0 }; elapsed = 0;
           if (!running) {
             angle = 0; rig.pose(length, angle); closeView();
-            return say('球已停稳。可上下拖线端换摆长，也可轻拉摆球再测。', grip);
+            return say('الكرة مستقرة. يمكنك سحب طرف الخيط للأعلى أو للأسفل لتغيير طول النواس، أو سحب الكرة بلطف والقياس مرة أخرى.', grip);
           }
           watchView(); guide();
-          if (amplitude > 5 * DEG) say('摆角约 ' + Math.round(amplitude / DEG) + '°，小角度公式会有偏差。拖回中线，轻拉到 5° 以内。', ball);
+          if (amplitude > 5 * DEG) say('زاوية الانحراف نحو ' + Math.round(amplitude / DEG) + '°، فتنحرف علاقة الزوايا الصغيرة. اسحب الكرة إلى الخط الأوسط، ثم أبعِدها بلطف إلى أقل من 5°.', ball);
         } },
       { obj: grip, plane: 'xy', offset: SUSPEND.z, enabled: () => ready() && !running && !view && !pending,
-        hint: hint('按住松夹，上下拖线'),
-        onStart() { grabLength = length; adjusting = true; rig.openClamp(true); say('铁夹已松开。上下拖线端调摆长，松手夹紧。'); },
+        hint: hint('اضغط لفتح الملقط، واسحب الخيط للأعلى أو للأسفل'),
+        onStart() { grabLength = length; adjusting = true; rig.openClamp(true); say('الملقط مفتوح. اسحب طرف الخيط للأعلى أو للأسفل لتغيير طول النواس، ثم أفلِت ليُغلق.'); },
         onDrag(p, from) { if (from) { length = clamp(grabLength + p.y - from.y, 0.46, 0.83); rig.pose(length, 0); } },
         onEnd() {
           adjusting = false; rig.openClamp(false);
           if (Math.abs(length - grabLength) < 1e-6) { guide(); return; }
-          readings = []; measured = null; work.textContent = ''; rig.display(0, '待计时');
-          if (aligned) { readView(); say('铁夹已夹紧。重新读悬点刻度，量出这一组的摆长。'); } else guide();
+          readings = []; measured = null; work.textContent = ''; rig.display(0, 'بانتظار التوقيت');
+          if (aligned) { readView(); say('أُغلق الملقط. اقرأ تدريجة نقطة التعليق من جديد، وقِس طول النواس لهذه المجموعة.'); } else guide();
         } },
     ], { tip, taps: [{ obj: caseFace, enabled: () => ready() && running && view !== 'ruler',
-      hint: () => ui?.step !== 1 ? '' : !view ? '点一下：近看停表' : start ? '点一下：停表' : '点一下：起表', onTap: press }] });
+      hint: () => ui?.step !== 1 ? '' : !view ? 'انقر: اقترب من ساعة الإيقاف' : start ? 'انقر: أوقف الساعة' : 'انقر: شغّل الساعة', onTap: press }] });
 
     function reset() {
       adjusting = false; rig.openClamp(false); holding = layoutPending = false;
@@ -257,7 +257,7 @@ export default {
       readings = []; samples.length = points.length = 0; length = 0.64;
       angle = omega = amplitude = elapsed = stopped = 0; turns = { 1: 0, '-1': 0 }; lastFrame = null;
       rig.ruler.position.set(HOME, SUSPEND.y + 0.035, -0.012);
-      rig.pose(length, 0); rig.display(0, '待计时');
+      rig.pose(length, 0); rig.display(0, 'بانتظار التوقيت');
       work.textContent = average.textContent = ''; count.value = time.value = rulerInput.value = '';
       log.clear(); graph.draw(); graph.el.hidden = timerForm.hidden = comparison.hidden = true;
       bar.undo(...stages.map(s => s[0])); ui?.relock(); ui?.fold(false); guide();
@@ -266,8 +266,8 @@ export default {
     // 从起表到停表逐帧积分，与课堂里使用同一套过线计数和停表逻辑。
     let qaClock = false;
     function crossing(dir, n = 0) {
-      return { name: '等球同向过线 ' + n + ' 次', run() {
-        if (!running) throw Error('摆球未释放');
+      return { name: 'انتظر أن تعبر الكرة الخط بالاتجاه نفسه ' + n + ' مرة', run() {
+        if (!running) throw Error('الكرة لم تُفلت');
         qaClock = true;
         const threshold = start ? start.ordinal + n : turns[dir] + 1;
         for (let i = 0; i < 9000; i++) {
@@ -275,46 +275,46 @@ export default {
           tick(1 / 120);
           if (turns[dir] > before && turns[dir] >= threshold) return;
         }
-        throw Error('未观察到预期过线');
+        throw Error('لم يُرصد العبور المتوقع');
       } };
     }
     function qaRead(k, wrong = false) {
-      return { name: (wrong ? '误读' : '记录') + labels[k], run() {
-        if (view !== 'ruler' || readings.length !== k) throw Error('读尺位置不符');
+      return { name: (wrong ? 'قراءة خاطئة' : 'تسجيل') + labels[k], run() {
+        if (view !== 'ruler' || readings.length !== k) throw Error('موضع قراءة المسطرة غير صحيح');
         rulerInput.value = String(wrong ? readings[1] : Number(scaleValue().toFixed(1)));
         rulerForm.querySelector('button').click();
-        if (wrong && (readings.length !== k || !document.querySelector('.lb-txt').textContent.includes('半径'))) throw Error('球顶误读未被指出');
+        if (wrong && (readings.length !== k || !document.querySelector('.lb-txt').textContent.includes('نصف قطر'))) throw Error('لم يُنبَّه إلى القراءة الخاطئة لقمة الكرة');
       } };
     }
     function trial(i) {
       return [
         qaRead(0), qaRead(1), ...(i === 0 ? [qaRead(2, true)] : []), qaRead(2),
-        { name: '轻拉后松手', drag: ball, to: () => point(SUSPEND.x + 0.036, SUSPEND.y - length, SUSPEND.z) },
-        crossing(1), { name: '同向过线起表', tap: caseFace },
-        ...(i === 0 ? [crossing(1, 1), { name: '只计一次便停表', tap: caseFace }, crossing(1), { name: '重新起表', tap: caseFace }] : []),
-        crossing(1, 20), { name: '数齐后停表', tap: caseFace },
-        ...(i === 0 ? [{ name: '抄错停表小数', run() {
-          if (!pending) throw Error('未停表'); count.value = '20'; time.value = String(pending.t + 1);
-          timerForm.querySelector('button').click(); if (samples.length || !pending) throw Error('误读进了记录');
+        { name: 'سحب بلطف ثم إفلات', drag: ball, to: () => point(SUSPEND.x + 0.036, SUSPEND.y - length, SUSPEND.z) },
+        crossing(1), { name: 'تشغيل الساعة عند العبور بالاتجاه نفسه', tap: caseFace },
+        ...(i === 0 ? [crossing(1, 1), { name: 'إيقاف الساعة بعد مرة واحدة', tap: caseFace }, crossing(1), { name: 'إعادة تشغيل الساعة', tap: caseFace }] : []),
+        crossing(1, 20), { name: 'إيقاف الساعة بعد اكتمال العدّ', tap: caseFace },
+        ...(i === 0 ? [{ name: 'خطأ في نقل المراتب العشرية للساعة', run() {
+          if (!pending) throw Error('الساعة لم تتوقف'); count.value = '20'; time.value = String(pending.t + 1);
+          timerForm.querySelector('button').click(); if (samples.length || !pending) throw Error('دخلت القراءة الخاطئة في التسجيل');
         } }] : []),
-        { name: '记入第 ' + (i + 1) + ' 组', run() {
-          if (pending?.n !== 20) throw Error('计数不符');
+        { name: 'سُجّل في المجموعة ' + (i + 1) + '', run() {
+          if (pending?.n !== 20) throw Error('العدد غير مطابق');
           count.value = '20'; time.value = pending.t.toFixed(2); timerForm.querySelector('button').click();
-          if (samples.length !== i + 1 || points.length !== i + 1) throw Error('记录没有上图');
+          if (samples.length !== i + 1 || points.length !== i + 1) throw Error('التسجيل لم يُرسم على الخط البياني');
         } },
       ];
     }
     const qa = qaFlow(pointer, [
-      { name: '竖尺未靠近便松手', drag: scale, to: () => local(scale).add(point(0.022, 0, 0)) },
-      { name: '把竖尺靠在摆线旁', drag: scale, to: () => local(scale).setX(ALIGNED) },
+      { name: 'إفلات المسطرة قبل تقريبها', drag: scale, to: () => local(scale).add(point(0.022, 0, 0)) },
+      { name: 'وضع المسطرة الشاقولية بجانب الخيط', drag: scale, to: () => local(scale).setX(ALIGNED) },
       ...trial(0),
       ...[0.50, 0.77].flatMap((len, i) => [
-        { name: '把摆球带回中线', drag: ball, to: () => point(SUSPEND.x, SUSPEND.y - length, SUSPEND.z) },
-        { name: '拖线端调整摆长', drag: grip, to: () => local(grip).add(point(0, len - length, 0)) },
+        { name: 'إعادة الكرة إلى الخط الأوسط', drag: ball, to: () => point(SUSPEND.x, SUSPEND.y - length, SUSPEND.z) },
+        { name: 'سحب طرف الخيط لتغيير طول النواس', drag: grip, to: () => local(grip).add(point(0, len - length, 0)) },
         ...trial(i + 1),
       ]),
-      { name: '掀开课本结论', run() {
-        if (!bar.finished || samples.length !== 3 || !average.textContent.includes('m/s²')) throw Error('三组测量未完成');
+      { name: 'كشف الاستنتاج', run() {
+        if (!bar.finished || samples.length !== 3 || !average.textContent.includes('m/s²')) throw Error('لم تكتمل المجموعات الثلاث');
         qaClock = false; ui.go(2); ui.el.querySelector('.flap-front').click();
       } },
     ]);
@@ -353,7 +353,7 @@ export default {
         if (ui.el.querySelector('.page-crop')) ui.el.querySelector('.answer .formula').hidden = true;
         const source = ui.el.querySelector('.answer .src');
         source.style.paddingRight = '82px'; source.style.minHeight = '48px';
-        ui.status('模拟实验 · 细线不易伸长，小球密实。');
+        ui.status('تجربة محاكاة · الخيط لا يكاد يستطيل، والكرة مصمتة.');
         ui.controls.append(rulerForm, timerForm);
         ui.data.append(work, data);
         ui.notes.append(resetButton);

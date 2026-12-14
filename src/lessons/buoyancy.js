@@ -10,27 +10,27 @@ import { meterHanger, forceMeter } from './kit/forcemeter.js';
 import { paint, hull } from '../live/ink.js';
 
 const G0 = 3.0, V = 100e-6, CH = 0.08, CR = Math.sqrt(V / CH / Math.PI);   // 圆柱体
-const LIQ = [{ label: '水', rho: 1000, color: 0x9fd3ec }, { label: '酒精', rho: 800, color: 0xd8ecf2 }, { label: '盐水', rho: 1200, color: 0x8cc6e0 }];
+const LIQ = [{ label: 'ماء', rho: 1000, color: 0x9fd3ec }, { label: 'كحول', rho: 800, color: 0xd8ecf2 }, { label: 'ماء مالح', rho: 1200, color: 0x8cc6e0 }];
 const BR = 0.045, BH = 0.21, L0 = 0.15, BX = 0;      // 杯子够深：圆柱体浸没以后还能再往下放约 6 cm
 const AB = Math.PI * (BR * 0.95) ** 2, AC = Math.PI * CR * CR;
 
 export default {
   id: 'buoyancy',
-  fig: '图10.1-5',
-  title: '探究浮力的大小与哪些因素有关',
-  stampText: '探究',
+  fig: '',
+  title: 'دراسة العوامل التي تتعلق بها شدة الدافعة',
+  stampText: 'استقصاء',
   predict: {
-    q: '圆柱体已经<b>浸没</b>在水中。再把它往下放得更深一些（不碰杯底），<br>测力计的示数会——',
-    hint: '课本第 66 页「实验」',
-    options: ['变小（浮力变大）', '变大（浮力变小）', '不变'],
+    q: 'الأسطوانة <b>مغمورة كلياً</b> في الماء. إذا أنزلناها أعمق قليلاً (دون أن تلمس قاع الكأس)،<br>فإن قراءة مقياس القوة…',
+    hint: 'القوى والتوازن · مقارنة وزن الجسم في الهواء والماء',
+    options: ['تصغر (تكبر الدافعة)', 'تكبر (تصغر الدافعة)', 'لا تتغير'],
     answer: 2,
   },
   conclusion: {
     page: 70, rect: [160, 482, 456, 576],      // 课本第 66 页
-    quote: '实验结果表明：物体在液体中所受浮力的大小，与它浸在液体中的体积有关，与液体的密度有关；物体浸在液体中的体积越大，液体的密度越大，所受的浮力就越大。',
-    formula: '<i>F</i><sub>浮</sub> = <i>G</i> − <i>F</i>',
-    why: '圆柱体浸入得越多，测力计的示数越小，说明浮力越大。浸没以后再往下放，浸在液体中的体积不再变化，示数也不变——浮力和浸没的深度无关（有人以为“越深浮力越大”，是因为没浸没之前，越往下浸入的体积越大）。浸没在盐水中示数最小、酒精中最大：液体的密度越大，浮力越大。',
-    src: '课本第 65–66 页 · 第十章 第1节 浮力',
+    quote: 'تبيّن نتائج التجربة أن شدة الدافعة المؤثرة في جسم داخل سائل تتعلق بحجم الجزء المغمور منه في السائل، وبكثافة السائل؛ فكلما كبر حجم الجزء المغمور، وكلما كبرت كثافة السائل، كانت الدافعة أكبر.',
+    formula: '\u2066<i>F</i><sub>A</sub> = <i>G</i> − <i>F</i>\u2069',
+    why: 'كلما غُمر جزء أكبر من الأسطوانة صغرت قراءة مقياس القوة، أي أن الدافعة تكبر. وبعد الغمر الكامل، إذا أنزلناها أعمق لا يتغير حجم الجزء المغمور، فلا تتغير القراءة؛ أي أن الدافعة لا تتعلق بعمق الغمر (ويظن بعضهم أن «الدافعة تكبر كلما زاد العمق»؛ لأن حجم الجزء المغمور يكبر مع النزول قبل الغمر الكامل). والقراءة عند الغمر في الماء المالح أصغر ما يمكن، وفي الكحول أكبر ما يمكن: كلما كبرت كثافة السائل كبرت الدافعة.',
+    src: 'نموذج مُعرَّب عن مشروع Livebook',
   },
 
   create({ tag, look, back }) {
@@ -92,7 +92,7 @@ export default {
       thread.position.set(BX, hookY, 0); thread.scale.y = Math.max(0.001, hookY - (S.yb + CH));
       bk.setLevel(S.level);
       pick.position.set(BX, S.top - 0.13, 0);
-      tSub.loc(group, BX + BR + 0.035, S.yb + CH / 2, 0).text(S.sub < 0.001 ? '在空气中' : S.sub >= CH - 0.0005 ? `浸没，下表面深 ${((S.level - S.yb) * 100).toFixed(1)} cm` : `浸入 ${(S.sub * 100).toFixed(1)} cm（${Math.round((S.sub / CH) * 100)}%）`);
+      tSub.loc(group, BX + BR + 0.035, S.yb + CH / 2, 0).text(S.sub < 0.001 ? 'في الهواء' : S.sub >= CH - 0.0005 ? `مغمورة كلياً، وعمق قاعدتها \u2066${((S.level - S.yb) * 100).toFixed(1)} cm\u2069` : `المغمور منها \u2066${(S.sub * 100).toFixed(1)} cm\u2069 (\u2066${Math.round((S.sub / CH) * 100)}%\u2069)`);
     };
     solve(); layout();
 
@@ -102,38 +102,38 @@ export default {
       view: { elev: 8, azim: 0, lookY: 0.52, margin: 1.08 },
       pointer,
       mount(ui) {
-        const liq = seg('烧杯里的液体', LIQ.map((l) => l.label), (_, k) => { S.liq = k; bk.setColor(LIQ[k].color, k === 1 ? 0.4 : 0.55); });
+        const liq = seg('السائل في الكأس', LIQ.map((l) => l.label), (_, k) => { S.liq = k; bk.setColor(LIQ[k].color, k === 1 ? 0.4 : 0.55); });
         const choices = buttons([0, 1, 2].map((j) => ({ text: '', ghost: true, onClick: () => answer(j) })));
         choices.el.hidden = true;
-        S.guard = guard(choices.el, () => `${S.liq}|${Math.round(S.F * 10)}`, () => { cur = null; back(); ui.status("圆柱体的位置或液体变了，示数也变了——刚才那道读数题作废。重新点读数。"); });     // 条件变了，待答的题作废
-        const tb = table(['液体', '浸入情况', '示数 F/N', '浮力 F浮/N']);
+        S.guard = guard(choices.el, () => `${S.liq}|${Math.round(S.F * 10)}`, () => { cur = null; back(); ui.status('تغيّر موضع الأسطوانة أو السائل، فتغيّرت القراءة، وأُلغي سؤال القراءة السابق. انقر على القراءة من جديد.'); });     // 条件变了，待答的题作废
+        const tb = table(['السائل', 'حالة الغمر', 'القراءة \u2066F/N\u2069', 'الدافعة \u2066F<sub>A</sub>/N\u2069']);
         let cur = null;
         const nearBtn = () => [...ui.controls.querySelectorAll('button')].find((b) => /凑近看测力计|回到整个实验/.test(b.textContent));
-        const nearMeter = () => { const c = sc.pointer.getWorldPosition(new THREE.Vector3()); look(group.worldToLocal(c).toArray(), [0, 0.1, 1], 0.16, () => back()); S.near = true; const b = nearBtn(); if (b) b.textContent = '↩ 回到整个实验'; };
-        const back0 = back; back = () => { back0(); S.near = false; const b = nearBtn(); if (b) b.textContent = '凑近看测力计'; };
+        const nearMeter = () => { const c = sc.pointer.getWorldPosition(new THREE.Vector3()); look(group.worldToLocal(c).toArray(), [0, 0.1, 1], 0.16, () => back()); S.near = true; const b = nearBtn(); if (b) b.textContent = '↩ العودة إلى التجربة كاملة'; };
+        const back0 = back; back = () => { back0(); S.near = false; const b = nearBtn(); if (b) b.textContent = 'اقترب من مقياس القوة'; };
         ask = () => {
-          if (S.rest) return ui.status('圆柱体碰到杯底了，杯底也在托着它，这时的示数不能用。往上提一点。');
+          if (S.rest) return ui.status('لامست الأسطوانة قاع الكأس، فالقاع يحملها أيضاً، ولا تصلح هذه القراءة. ارفعها قليلاً.');
           const r = Math.round(S.F * 10) / 10;
           const opts = [...new Set([r, +(r + 0.2).toFixed(1), +(Math.max(0, r - 0.2)).toFixed(1)])].sort(() => Math.random() - 0.5);
           cur = { r, opts, sub: S.sub, depth: S.level - S.yb, liq: S.liq };
           choices.btns.forEach((b, j) => { b.hidden = j >= opts.length; b.textContent = `${opts[j]?.toFixed(1)} N`; });
           choices.el.hidden = false; S.guard?.arm();
           nearMeter();      // 凑近看测力计的指针（手机上尤其需要）
-          ui.status('测力计的示数是多少？（每小格 0.2 N）');
+          ui.status('كم قراءة مقياس القوة؟ (كل قسم صغير \u20660.2 N\u2069)');
         };
         const answer = (j) => {
           if (!cur) return;
-          if (cur.opts[j] !== cur.r) return ui.status('再看一看指针的位置。');
+          if (cur.opts[j] !== cur.r) return ui.status('انظر إلى موضع المؤشر مرة أخرى.');
           choices.el.hidden = true; back();
           const c = cur; cur = null;
-          if (c.sub < 0.001) { S.G = c.r; W.goal.done('g'); tb.add(['（空气中）', '—', c.r.toFixed(1), '0']); return ui.status(`圆柱体的重力 G = ${c.r.toFixed(1)} N。现在把它慢慢浸入水中。`); }
-          if (S.G == null) return ui.status('先在空气中测出圆柱体的重力 G。');
+          if (c.sub < 0.001) { S.G = c.r; W.goal.done('g'); tb.add(['(في الهواء)', '—', c.r.toFixed(1), '0']); return ui.status(`ثقل الأسطوانة \u2066G = ${c.r.toFixed(1)} N\u2069. الآن اغمرها ببطء في الماء.`); }
+          if (S.G == null) return ui.status('قِس أولاً ثقل الأسطوانة G في الهواء.');
           const full = c.sub >= CH - 0.0005;
           const fb = +(S.G - c.r).toFixed(1);
           S.rows.push({ liq: c.liq, full, frac: Math.round((c.sub / CH) * 4) / 4, depth: Math.round(c.depth * 200) / 2, fb });
-          tb.add([LIQ[c.liq].label, full ? `浸没，深 ${(c.depth * 100).toFixed(1)} cm` : `浸入 ${Math.round((c.sub / CH) * 100)}%`, c.r.toFixed(1), fb.toFixed(1)]);
+          tb.add([LIQ[c.liq].label, full ? `مغمورة كلياً، والعمق \u2066${(c.depth * 100).toFixed(1)} cm\u2069` : `المغمور \u2066${Math.round((c.sub / CH) * 100)}%\u2069`, c.r.toFixed(1), fb.toFixed(1)]);
           const R = S.rows;
-          ui.status(`浮力 F浮 = G − F = ${S.G.toFixed(1)} N − ${c.r.toFixed(1)} N = ${fb.toFixed(1)} N。`);
+          ui.status(`الدافعة \u2066F<sub>A</sub> = G − F = ${S.G.toFixed(1)} N − ${c.r.toFixed(1)} N = ${fb.toFixed(1)} N\u2069.`);
           // 某一组对照的数据够了：让学生自己从表里说出关系，答对才算完成这个目标
           const ready = {
             vol: new Set(R.filter((x) => x.liq === 0 && !x.full).map((x) => x.frac)).size >= 2 && R.some((x) => x.liq === 0 && x.full),
@@ -143,23 +143,23 @@ export default {
           const id = ['vol', 'depth', 'rho'].find((k) => ready[k] && !W.goal.has(k));
           if (id) W.law(id);
         };
-        ui.controls.append(liq.el, buttons([{ text: '读数并记录…', onClick: () => ask() }, { text: '凑近看测力计', ghost: true, onClick: () => (S.near ? back() : nearMeter()) }]).el, choices.el, note('<b>上下拖动测力计</b>（铁夹跟着升降），让圆柱体慢慢浸入液体。圆柱体侧面每 2 cm 有一条刻线，高 8 cm，体积 100 cm³。'));
+        ui.controls.append(liq.el, buttons([{ text: 'اقرأ وسجّل…', onClick: () => ask() }, { text: 'اقترب من مقياس القوة', ghost: true, onClick: () => (S.near ? back() : nearMeter()) }]).el, choices.el, note('<b>اسحب مقياس القوة للأعلى أو للأسفل</b> (يرتفع الملقط الحديدي معه أو ينخفض)، لتغمر الأسطوانة في السائل ببطء. على جانب الأسطوانة خط كل 2 سم، وارتفاعها 8 سم، وحجمها \u2066100 cm³\u2069.'));
         ui.data.append(tb.el);
         const lq = buttons([0, 1, 2].map(() => ({ text: '', ghost: true, onClick: () => {} })));
         lq.el.hidden = true;
         ui.controls.prepend(lq.el);
         const LAW = {
-          vol: { q: '看表里水中的几行：圆柱体<b>浸入水中的体积</b>越大，浮力——', opts: ['越大', '越小', '不变'], ok: '对：在同种液体中，物体<b>排开液体的体积越大</b>，受到的浮力越大。' },
-          depth: { q: '看表里浸没在水中、深度不同的几行：浸没以后，深度变大，浮力——', opts: ['不变', '越大', '越小'], ok: '对：浸没以后，浮力和浸没的<b>深度无关</b>（排开液体的体积不变）。' },
-          rho: { q: '看表里浸没在不同液体中的几行：液体的密度越大，浮力——', opts: ['越大', '越小', '不变'], ok: '对：排开液体的体积相同时，<b>液体的密度越大</b>，浮力越大。' },
+          vol: { q: 'انظر إلى أسطر الماء في الجدول: كلما كبر <b>حجم الجزء المغمور</b> من الأسطوانة في الماء، فإن الدافعة…', opts: ['تكبر', 'تصغر', 'لا تتغير'], ok: 'صحيح: في السائل نفسه، كلما <b>كبر حجم السائل المزاح</b> كبرت الدافعة.' },
+          depth: { q: 'انظر إلى أسطر الغمر الكلي في الماء بأعماق مختلفة: بعد الغمر الكلي، إذا زاد العمق فإن الدافعة…', opts: ['لا تتغير', 'تكبر', 'تصغر'], ok: 'صحيح: بعد الغمر الكلي <b>لا تتعلق</b> الدافعة بعمق الغمر (حجم السائل المزاح لا يتغير).' },
+          rho: { q: 'انظر إلى أسطر الغمر الكلي في سوائل مختلفة: كلما كبرت كثافة السائل، فإن الدافعة…', opts: ['تكبر', 'تصغر', 'لا تتغير'], ok: 'صحيح: عند تساوي حجم السائل المزاح، كلما <b>كبرت كثافة السائل</b> كبرت الدافعة.' },
         };
         const law = (id) => {
           const c = LAW[id], sh = [0, 1, 2].sort(() => Math.random() - 0.5);
-          lq.btns.forEach((b, j) => { b.textContent = c.opts[sh[j]]; b.onclick = () => { if (sh[j]) return ui.status('对照表格里的那几行，看最后一列“浮力”。'); lq.el.hidden = true; W.goal.done(id); ui.status(c.ok); }; });
+          lq.btns.forEach((b, j) => { b.textContent = c.opts[sh[j]]; b.onclick = () => { if (sh[j]) return ui.status('قارن تلك الأسطر في الجدول، وانظر إلى العمود الأخير «الدافعة».'); lq.el.hidden = true; W.goal.done(id); ui.status(c.ok); }; });
           lq.el.hidden = false; ui.status(c.q);
         };
-        W = { law, status: (m) => ui.status(m), goal: goals(ui, [['g', '在空气中测出圆柱体的重力 G'], ['vol', '在水中，浸入不同的体积（含浸没）各测一次'], ['depth', '浸没后，改变深度再测'], ['rho', '浸没在不同的液体中']]) };
-        ui.status('先在空气中读出测力计的示数——这就是圆柱体的重力 G。');
+        W = { law, status: (m) => ui.status(m), goal: goals(ui, [['g', 'قِس ثقل الأسطوانة G في الهواء'], ['vol', 'في الماء: قِس مرة عند كل حجم مغمور مختلف (ومنها الغمر الكلي)'], ['depth', 'بعد الغمر الكلي، غيّر العمق وقِس مرة أخرى'], ['rho', 'اغمرها كلياً في سوائل مختلفة']]) };
+        ui.status('اقرأ أولاً مقياس القوة في الهواء؛ هذه القراءة هي ثقل الأسطوانة G.');
       },
       update() { S.guard?.check(); solve(); layout(); },
       debug: { S },

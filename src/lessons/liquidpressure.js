@@ -8,28 +8,28 @@ import { draggable, clamp } from './kit/interact.js';
 import { beaker, canvasTex, stand } from './kit/props.js';
 import { paint, inked, hull } from '../live/ink.js';
 
-const LIQ = [{ label: '水', rho: 1.0, color: 0x9fd3ec }, { label: '酒精', rho: 0.8, color: 0xd8ecf2 }, { label: '盐水', rho: 1.2, color: 0x8cc6e0 }];
+const LIQ = [{ label: 'ماء', rho: 1.0, color: 0x9fd3ec }, { label: 'كحول', rho: 0.8, color: 0xd8ecf2 }, { label: 'ماء مالح', rho: 1.2, color: 0x8cc6e0 }];
 const BX = -0.08, BR = 0.05, BH = 0.16, LV = 0.13;      // 烧杯、液面高度
 const UX = 0.085, UG = 0.034, U0 = 0.16, UH = 0.24;       // U 形管：中心、两管间距、静止液面、管顶高度
 const CM = 0.01;                                          // 1 cm（场景里按真实尺寸）
 
 export default {
   id: 'liquidpressure',
-  fig: '图9.2-2',
-  title: '探究液体压强与哪些因素有关',
-  stampText: '探究',
+  fig: '',
+  title: 'استقصاء العوامل التي يتعلق بها ضغط السوائل',
+  stampText: 'استقصاء',
   predict: {
-    q: '探头在水中的深度不变，把橡皮膜从朝上转到朝侧面、朝下。<br>U 形管两边液面的高度差会——',
-    hint: '课本第 46 页「实验」图9.2-3',
-    options: ['朝下时最大', '朝上时最大', '不变'],
+    q: 'عمق المجس في الماء ثابت، وندير الغشاء المطاطي من الأعلى إلى الجانب ثم إلى الأسفل.<br>فرق ارتفاع السائل في فرعي الأنبوب U…',
+    hint: 'الموائع · ضغط السوائل',
+    options: ['يكون أكبر ما يمكن عندما يتجه نحو الأسفل', 'يكون أكبر ما يمكن عندما يتجه نحو الأعلى', 'لا يتغير'],
     answer: 2,
   },
   conclusion: {
     page: 51, rect: [62, 50, 360, 158],       // 课本第 47 页
-    quote: '在液体内部的同一深度，向各个方向的压强都相等；深度越大，压强越大；液体内部压强的大小还与液体的密度有关，在深度相同时，液体的密度越大，压强越大。',
+    quote: 'في العمق نفسه داخل السائل يكون الضغط متساوياً في جميع الاتجاهات؛ وكلما ازداد العمق ازداد الضغط؛ ويتعلق ضغط السائل أيضاً بكثافته، فعند العمق نفسه، كلما كانت كثافة السائل أكبر كان الضغط أكبر.',
     formula: '<i>p</i> = <i>ρgh</i>',
-    why: '探头上的橡皮膜受到液体的压强，膜向里凹，把软管里的空气压向 U 形管，左管液面下降、右管上升；两边液面的高度差越大，表示探头处的压强越大。同一深度转动探头，高度差不变；探头越深，高度差越大；深度相同时，盐水中的高度差比水大，酒精中的比水小。“深度”是从液面往下量的竖直距离。',
-    src: '课本第 45–47 页 · 第九章 第2节 液体的压强',
+    why: 'يخضع الغشاء المطاطي على المجس لضغط السائل، فيتقعّر نحو الداخل، ويدفع الهواء في الأنبوب المرن نحو الأنبوب U، فينخفض السائل في الفرع الأيسر ويرتفع في الأيمن؛ وكلما كبر فرق الارتفاع بين الفرعين، دلّ ذلك على ضغط أكبر عند المجس. وعند إدارة المجس في العمق نفسه لا يتغير فرق الارتفاع؛ وكلما ازداد عمق المجس ازداد فرق الارتفاع؛ وعند العمق نفسه يكون فرق الارتفاع في الماء المالح أكبر منه في الماء، وفي الكحول أصغر منه في الماء. و«العمق» هو المسافة الشاقولية المقيسة من سطح السائل نحو الأسفل.',
+    src: 'الموائع · ضغط السوائل',
   },
 
   create({ tag }) {
@@ -129,8 +129,8 @@ export default {
         hose.geometry.dispose(); hose.geometry = new THREE.TubeGeometry(c, 60, 0.0028, 8, false);
       }
       pick.position.set(px, py, 0);
-      dTag.loc(group, BX - BR - 0.03, py, 0).text(S.depth > 0 ? `深度 ${(S.depth * 100).toFixed(1)} cm` : '探头在液面上方');
-      hTag.loc(group, UX + UG / 2 + 0.03, U0 + 0.105, 0).text('U 形管压强计');
+      dTag.loc(group, BX - BR - 0.03, py, 0).text(S.depth > 0 ? `العمق \u2066${(S.depth * 100).toFixed(1)} cm\u2069` : 'المجس فوق سطح السائل');
+      hTag.loc(group, UX + UG / 2 + 0.03, U0 + 0.105, 0).text('مقياس الضغط ذو الأنبوب U');
     };
     layout();
 
@@ -140,16 +140,16 @@ export default {
       view: { elev: 8, azim: 0, lookY: 0.5, margin: 1.12 },
       pointer,
       mount(ui) {
-        const liq = seg('容器里的液体', LIQ.map((l) => l.label), (_, k) => { S.liq = k; bk.setColor(LIQ[k].color, k === 1 ? 0.4 : 0.55); });
-        const dir = seg('橡皮膜朝', ['上', '侧面', '下'], (_, k) => { S.dir = ['up', 'side', 'down'][k]; });
+        const liq = seg('السائل في الوعاء', LIQ.map((l) => l.label), (_, k) => { S.liq = k; bk.setColor(LIQ[k].color, k === 1 ? 0.4 : 0.55); });
+        const dir = seg('جهة الغشاء المطاطي', ['الأعلى', 'الجانب', 'الأسفل'], (_, k) => { S.dir = ['up', 'side', 'down'][k]; });
         const choices = buttons([0, 1, 2].map((j) => ({ text: '', ghost: true, onClick: () => answer(j) })));
         choices.el.hidden = true;
-        S.guard = guard(choices.el, () => `${S.liq}|${S.dir}|${Math.round(S.depth * 200)}`, () => { cur = null; ui.status("探头的位置、方向或液体变了，刚才那道读数题作废。"); });     // 条件变了，待答的题作废
-        const tb = table(['液体', '深度 h/cm', '橡皮膜朝', '高度差 Δh/cm']);
+        S.guard = guard(choices.el, () => `${S.liq}|${S.dir}|${Math.round(S.depth * 200)}`, () => { cur = null; ui.status('تغيّر موضع المجس أو جهته أو السائل، فأُلغي سؤال القراءة السابق.'); });     // 条件变了，待答的题作废
+        const tb = table(['السائل', 'العمق \u2066h/cm\u2069', 'جهة الغشاء', 'فرق الارتفاع \u2066Δh/cm\u2069']);
         let cur = null;
         ask = () => {
-          if (!S.checked) return ui.status('实验前先检查装置：用手指按一按橡皮膜，看 U 形管两边的液面会不会变化（会变化说明不漏气）。');
-          if (S.depth <= 0.002) return ui.status('先把探头放进液体里——拖动探头上下移动。');
+          if (!S.checked) return ui.status('قبل التجربة تحقّق من الجهاز: اضغط الغشاء المطاطي بإصبعك، وانظر هل يتغير السائل في فرعي الأنبوب U (إذا تغير فالجهاز لا يسرّب الهواء).');
+          if (S.depth <= 0.002) return ui.status('ضع المجس أولاً في السائل؛ اسحبه للأعلى وللأسفل.');
           const dcm = Math.round(S.depth * 200) / 2;        // 深度取到 0.5 cm
           S.depth = dcm / 100;
           const v = Math.round(LIQ[S.liq].rho * dcm * 2) / 2;
@@ -157,31 +157,31 @@ export default {
           cur = { v, opts, dcm };
           choices.btns.forEach((b, j) => (b.textContent = `${opts[j].toFixed(1)} cm`));
           choices.el.hidden = false; S.guard?.arm();
-          ui.status('读 U 形管两边液面的<b>高度差</b>（左边低于 0 的格数 + 右边高于 0 的格数，每小格 0.5 cm）：');
+          ui.status('اقرأ <b>فرق ارتفاع</b> السائل في فرعي الأنبوب U (عدد الأقسام تحت الصفر في الأيسر + عدد الأقسام فوق الصفر في الأيمن، وكل قسم صغير \u20660.5 cm\u2069):');
         };
         const answer = (j) => {
           if (!cur) return;
-          if (cur.opts[j] !== cur.v) return ui.status('高度差是两边液面之差：左边降了多少，加上右边升了多少。');
+          if (cur.opts[j] !== cur.v) return ui.status('فرق الارتفاع هو الفرق بين سطحي السائل: مقدار انخفاض الأيسر مضافاً إليه مقدار ارتفاع الأيمن.');
           choices.el.hidden = true;
           const row = { liq: S.liq, d: cur.dcm, dir: S.dir, dh: cur.v };
           S.rows.push(row);
-          tb.add([LIQ[S.liq].label, cur.dcm.toFixed(1), { up: '上', side: '侧面', down: '下' }[S.dir], cur.v.toFixed(1)]);
+          tb.add([LIQ[S.liq].label, cur.dcm.toFixed(1), { up: 'الأعلى', side: 'الجانب', down: 'الأسفل' }[S.dir], cur.v.toFixed(1)]);
           const R = S.rows;
           if (new Set(R.filter((r) => r.liq === 0 && r.d === cur.dcm).map((r) => r.dir)).size >= 3) W.goal.done('dir');
           if (new Set(R.filter((r) => r.liq === 0 && r.dir === S.dir).map((r) => r.d)).size >= 2) W.goal.done('depth');
           if (new Set(R.filter((r) => r.d === cur.dcm && r.dir === S.dir).map((r) => r.liq)).size >= 2) W.goal.done('rho');
-          ui.status(`记下了：${LIQ[S.liq].label}中，深度 ${cur.dcm.toFixed(1)} cm，膜朝${{ up: '上', side: '侧面', down: '下' }[S.dir]}，高度差 ${cur.v.toFixed(1)} cm。`);
+          ui.status(`سُجّل: في ${LIQ[S.liq].label}، العمق \u2066${cur.dcm.toFixed(1)} cm\u2069، والغشاء نحو ${{ up: 'الأعلى', side: 'الجانب', down: 'الأسفل' }[S.dir]}، وفرق الارتفاع \u2066${cur.v.toFixed(1)} cm\u2069.`);
           cur = null;
         };
         const btns = buttons([
-          { text: '用手指按一按橡皮膜', ghost: true, onClick: () => { if (S.depth > 0.002) return ui.status('把探头提出液面再检查。'); S.press = 0.04; S.checked = true; setTimeout(() => (S.press = 0), 900); W.goal.done('check'); ui.status('一按，左管液面下降、右管上升；松开又回到原位——装置不漏气，可以开始实验了。'); } },
-          { text: '读数并记录…', onClick: () => ask() },
+          { text: 'اضغط الغشاء المطاطي بإصبعك', ghost: true, onClick: () => { if (S.depth > 0.002) return ui.status('ارفع المجس فوق سطح السائل ثم تحقّق.'); S.press = 0.04; S.checked = true; setTimeout(() => (S.press = 0), 900); W.goal.done('check'); ui.status('عند الضغط انخفض السائل في الفرع الأيسر وارتفع في الأيمن؛ وعند الإفلات عاد إلى موضعه؛ فالجهاز لا يسرّب الهواء، ويمكنك بدء التجربة.'); } },
+          { text: 'اقرأ وسجّل…', onClick: () => ask() },
         ]);
-        ui.controls.append(btns.el, liq.el, dir.el, choices.el, note('<b>上下拖动探头</b>改变它在液体中的深度。深度从液面往下量。'));
+        ui.controls.append(btns.el, liq.el, dir.el, choices.el, note('<b>اسحب المجس للأعلى وللأسفل</b> لتغيّر عمقه في السائل. والعمق يُقاس من سطح السائل نحو الأسفل.'));
         ui.data.append(tb.el);
-        W = { status: (m) => ui.status(m), goal: goals(ui, [['check', '实验前检查装置是否漏气'], ['dir', '在水中同一深度，橡皮膜朝上、朝侧面、朝下各测一次'], ['depth', '在水中改变探头的深度'], ['rho', '同一深度，换用密度不同的液体']]) };
+        W = { status: (m) => ui.status(m), goal: goals(ui, [['check', 'قبل التجربة تحقّق من أن الجهاز لا يسرّب الهواء'], ['dir', 'في العمق نفسه داخل الماء، قِس مرة والغشاء نحو الأعلى، ومرة نحو الجانب، ومرة نحو الأسفل'], ['depth', 'غيّر عمق المجس في الماء'], ['rho', 'في العمق نفسه، استعمل سائلاً مختلف الكثافة']]) };
         S.depth = -0.02;
-        ui.status('探头还在液面上方。先用手指按一按橡皮膜，检查装置是否漏气。');
+        ui.status('المجس ما زال فوق سطح السائل. اضغط أولاً الغشاء المطاطي بإصبعك، لتتحقق من أن الجهاز لا يسرّب الهواء.');
       },
       update(dt) { S.guard?.check();
         S.dh += (dhTarget() - S.dh) * Math.min(1, dt * 6);

@@ -198,7 +198,7 @@ export function acGeneratorRig() {
     led.add(glow);
     return { group: led, mat, glow, polarities };
   });
-  const wiringLabels = ['同向并联', '反向并联'].map((label) =>
+  const wiringLabels = ['تفرع بالاتجاه نفسه', 'تفرع متعاكس'].map((label) =>
     caption(lampBoard, label, 0.218, 0.015, -0.041, 0.068, 0.015));
   const yellowSeat = cylinder(lampBoard, 0.016, 0.005, 0.245, 0.022, 0.016, 0x796d53);
   const yellowPick = block(lampBoard, 0.034, 0.034, 0.034, 0.245, 0.034, 0.016, 0xffffff);
@@ -217,7 +217,7 @@ export function acGeneratorRig() {
   const sites = [0.168, 0.351].map((x) => new THREE.Vector3(x, 0.033, 0.111));
   for (const [i, site] of sites.entries()) {
     for (const dx of [-0.012, 0.012]) cylinder(group, 0.007, 0.01, site.x + dx, 0.019, site.z, 0x49534d);
-    caption(group, i ? '灯板' : '电流表', site.x, 0.015, 0.138, 0.056, 0.016);
+    caption(group, i ? 'لوحة المصابيح' : 'مقياس التيار', site.x, 0.015, 0.138, 0.056, 0.016);
   }
   for (const [x, end] of [
     [0.16, -0.012],
@@ -264,12 +264,12 @@ export function acGeneratorRig() {
     g.font = '600 34px sans-serif';
     g.fillText('mA', 132, 340);
     g.font = '600 28px sans-serif';
-    g.fillText('内阻 180 Ω', 337, 340);
+    g.fillText('مقاومته الداخلية \u2066180 Ω\u2069', 337, 340);
   });
   const face = new THREE.Mesh(new THREE.PlaneGeometry(0.111, 0.08), new THREE.MeshBasicMaterial({ map: dial }));
   face.position.z = 0.0095;
   meter.add(face);
-  const overload = textPlate('超量程', { w: 0.043, h: 0.014, color: '#94321c', bg: '#fff1d5', font: 'bold 135px sans-serif' });
+  const overload = textPlate('تجاوز المجال', { w: 0.043, h: 0.014, color: '#94321c', bg: '#fff1d5', font: 'bold 135px sans-serif' });
   overload.position.set(-0.029, -0.015, 0.0105);
   meter.add(overload);
   const needle = new THREE.Group();

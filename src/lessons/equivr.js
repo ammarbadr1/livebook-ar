@@ -11,21 +11,21 @@ const R2S = [1, 2.5, 5, 10];
 
 export default {
   id: 'equivr',
-  fig: '图17.4-1',
-  title: '欧姆定律在串、并联电路中的应用',
-  stampText: '推理',
+  fig: '',
+  title: 'تطبيق قانون أوم في الوصل على التسلسل والتفرع',
+  stampText: 'استنتاج',
   predict: {
-    q: '电阻 R₁ 与 R₂ 串联，接在电压不变的电源上。<br>再闭合并在 R₂ 两端的开关 S₂（把 R₂ 短路），电流表的示数会——',
-    hint: '课本第 105 页「例题1」',
-    options: ['变大', '变小', '不变'],
+    q: 'المقاومتان \u2066R₁\u2069 و\u2066R₂\u2069 على التسلسل، موصولتان بمولّد توتره ثابت.<br>إذا أغلقنا القاطعة \u2066S₂\u2069 الموصولة على التفرع بين طرفي \u2066R₂\u2069 (فتُقصَر \u2066R₂\u2069)، فإن قراءة مقياس الأمبير…',
+    hint: 'الكهرباء · ربط المقاومات',
+    options: ['تزداد', 'تنقص', 'لا تتغير'],
     answer: 0,
   },
   conclusion: {
     page: 113, rect: [62, 130, 362, 364],     // 课本第 107 页
-    quote: '欧姆定律公式中的电压、电流、电阻是对同一个研究对象而言的……在解决串、并联电路的问题时，我们可以先选择某个导体为研究对象，用欧姆定律求解通过它的电流或它两端的电压，再通过该导体与其他导体的串、并联关系求得题目的答案。',
-    formula: '串联 <i>I</i> = <i>I</i><sub>1</sub> = <i>I</i><sub>2</sub>，<i>U</i> = <i>U</i><sub>1</sub> + <i>U</i><sub>2</sub>　　并联 <i>U</i> = <i>U</i><sub>1</sub> = <i>U</i><sub>2</sub>，<i>I</i> = <i>I</i><sub>1</sub> + <i>I</i><sub>2</sub>',
-    why: '例题1：S₂ 闭合时 R₂ 被短路，只有 R₁ 接在 18 V 上，I = 0.9 A，R₁ = 20 Ω；S₂ 断开后 R₁、R₂ 串联，要 U₁ = 16 V，电流 I = 0.8 A，R₂ 分到 2 V，R₂ = 2.5 Ω。例题2：S₂ 断开时只有 R₁，U = 1.2 A × 10 Ω = 12 V；S₂ 闭合后两个电阻并联，R₂ 的电流 0.3 A，R₂ = 40 Ω。整个电路的电阻：串联时 R₁ + R₂ = 22.5 Ω，比任何一个都大；并联时 12 V ÷ 1.5 A = 8 Ω，比任何一个都小。',
-    src: '课本第 105–107 页 · 第十七章 第4节 欧姆定律在串、并联电路中的应用',
+    quote: 'التوتر وشدة التيار والمقاومة في عبارة قانون أوم تخص الجسم المدروس نفسه… وعند حل مسائل الوصل على التسلسل والتفرع، يمكننا أن نختار أولاً ناقلاً ما موضوعاً للدراسة، فنحسب بقانون أوم شدة التيار المار فيه أو التوتر بين طرفيه، ثم نستنتج الجواب من علاقة وصله على التسلسل أو التفرع مع النواقل الأخرى.',
+    formula: 'على التسلسل \u2066<i>I</i> = <i>I</i><sub>1</sub> = <i>I</i><sub>2</sub>، <i>U</i> = <i>U</i><sub>1</sub> + <i>U</i><sub>2</sub>\u2069　　على التفرع \u2066<i>U</i> = <i>U</i><sub>1</sub> = <i>U</i><sub>2</sub>، <i>I</i> = <i>I</i><sub>1</sub> + <i>I</i><sub>2</sub>\u2069',
+    why: 'المثال 1: عندما تُغلق \u2066S₂\u2069 تُقصَر \u2066R₂\u2069، فلا يبقى إلا \u2066R₁\u2069 موصولة على \u206618 V\u2069، و\u2066I = 0.9 A\u2069، و\u2066R₁ = 20 Ω\u2069؛ وبعد فتح \u2066S₂\u2069 تصبح \u2066R₁\u2069 و\u2066R₂\u2069 على التسلسل، ولكي يكون \u2066U₁ = 16 V\u2069 يجب أن تكون \u2066I = 0.8 A\u2069، فيكون نصيب \u2066R₂\u2069 \u20662 V\u2069، و\u2066R₂ = 2.5 Ω\u2069. المثال 2: عندما تكون \u2066S₂\u2069 مفتوحة لا يوجد إلا \u2066R₁\u2069، و\u2066U = 1.2 A × 10 Ω = 12 V\u2069؛ وبعد إغلاق \u2066S₂\u2069 تصبح المقاومتان على التفرع، وتيار \u2066R₂\u2069 \u20660.3 A\u2069، و\u2066R₂ = 40 Ω\u2069. مقاومة الدارة كلها: على التسلسل \u2066R₁ + R₂ = 22.5 Ω\u2069، أكبر من كل منهما؛ وعلى التفرع \u206612 V ÷ 1.5 A = 8 Ω\u2069، أصغر من كل منهما.',
+    src: 'الكهرباء · ربط المقاومات على التسلسل وعلى التفرع',
   },
 
   create({ tag }) {
@@ -49,7 +49,7 @@ export default {
         A = C.add(meterPart('A', { type: 'A' }), [0.19, -0.03]);
         V = C.add(meterPart('V', { type: 'V' }), [-0.06, 0.1]);
         C.wire('E.+', 'R2.a').wire('R2.b', 'R1.a').wire('R1.b', 'A.3').wire('A.-', 'S1.b').wire('S1.a', 'E.-').wire('S2.a', 'R2.a').wire('S2.b', 'R2.b').wire('V.15', 'R2.a').wire('V.-', 'R2.b');
-        for (const [txt, x, z] of [['S₁', 0.07, 0.13], ['S₂', -0.05, -0.128], [`R₂ = ${R2S[S.r2]} Ω`, -0.05, 0.005], ['R₁', 0.08, 0.005], ['电压表测 R₂', -0.06, 0.15]]) tags.push(tag(txt, 'pill').loc(group, x, 0.005, z));
+        for (const [txt, x, z] of [['S₁', 0.07, 0.13], ['S₂', -0.05, -0.128], [`R₂ = ${R2S[S.r2]} Ω`, -0.05, 0.005], ['R₁', 0.08, 0.005], ['مقياس الفولت يقيس \u2066R₂\u2069', -0.06, 0.15]]) tags.push(tag(txt, 'pill').loc(group, x, 0.005, z));
       } else {
         // 图17.4-3：上面 S₂、R₂ 一条支路；中间 R₁；右边电流表；下面 S₁、电源
         C.add(psuPart('E', { U: 12 }), [0.05, 0.1]);
@@ -82,17 +82,17 @@ export default {
       if (ev.msg) return W.status(ev.msg);
       const { i, u } = rd();
       W.out.set('i', i, 1); W.out.set('u', V ? u.toFixed(1) : '—');
-      W.out.set('s', `S₁ ${S1.closed ? '闭合' : '断开'}，S₂ ${S2.closed ? '闭合' : '断开'}`);
-      if (!standard()) return W.status(`电路和例题的电路图<b>不一样了</b>（有导线被拆掉或改接了），现在电流表示数 ${i.toFixed(1)} A。这时的读数不能拿来算例题。点“按例题重新接好”再做。`);
-      if (!S1.closed) return W.status('点开关 S₁ 把它闭合。');
+      W.out.set('s', `S₁ ${S1.closed ? 'مغلقة' : 'مفتوحة'}، S₂ ${S2.closed ? 'مغلقة' : 'مفتوحة'}`);
+      if (!standard()) return W.status(`الدارة <b>لم تعد مطابقة</b> لمخطط المثال (نُزع سلك أو غُيّر وصله)، وقراءة مقياس الأمبير الآن \u2066${i.toFixed(1)} A\u2069. لا تصلح هذه القراءة لحل المثال. انقر «أعِد الوصل كما في المثال» ثم تابع.`);
+      if (!S1.closed) return W.status('انقر على القاطعة \u2066S₁\u2069 لإغلاقها.');
       if (S.ex === 1) {
-        if (S2.closed) { ask('ex1R1', `S₂ 闭合，R₂ 被短路，电路里只有 R₁ 接在 18 V 上。电流表示数 ${i.toFixed(1)} A。<b>R₁ 是多少？</b>`, ['20 Ω', '0.05 Ω', '16.2 Ω'], 0, '对：R₁ = 18 V ÷ 0.9 A = 20 Ω。现在断开 S₂。'); return; }
+        if (S2.closed) { ask('ex1R1', `\u2066S₂\u2069 مغلقة، فقُصِرت \u2066R₂\u2069، ولا يبقى في الدارة إلا \u2066R₁\u2069 موصولة على \u206618 V\u2069. قراءة مقياس الأمبير \u2066${i.toFixed(1)} A\u2069. <b>كم تساوي ⁦R₁⁩؟</b>`, ['20 Ω', '0.05 Ω', '16.2 Ω'], 0, 'صحيح: \u2066R₁ = 18 V ÷ 0.9 A = 20 Ω\u2069. افتح الآن \u2066S₂\u2069.'); return; }
         const u1 = 18 - Math.abs(V.value || 0);
-        if (Math.abs(Math.abs(V.value) - 2) < 0.05) { W.goal.done('ex1R2'); return W.status(`R₂ = ${R2S[S.r2]} Ω：电压表（测 R₂）示数 2 V，电流 ${i.toFixed(1)} A，R₁ 两端的电压 U₁ = 18 V − 2 V = <b>16 V</b>。和例题算的一样。`); }
-        return W.status(`S₂ 断开，R₁ 和 R₂ 串联：电流 ${i.toFixed(1)} A，R₂ 两端 ${u.toFixed(1)} V，R₁ 两端约 ${u1.toFixed(1)} V。要让 R₁ 两端的电压变为 16 V，R₂ 应该选多大？先算一算，再换 R₂ 试试。`);
+        if (Math.abs(Math.abs(V.value) - 2) < 0.05) { W.goal.done('ex1R2'); return W.status(`\u2066R₂ = ${R2S[S.r2]} Ω\u2069: قراءة مقياس الفولت (يقيس ⁦R₂⁩) \u20662 V\u2069، وشدة التيار \u2066${i.toFixed(1)} A\u2069، والتوتر بين طرفي ⁦R₁⁩ هو \u2066U₁ = 18 V − 2 V = <b>16 V</b>\u2069. وهذا مطابق لحساب المثال.`); }
+        return W.status(`\u2066S₂\u2069 مفتوحة، و⁦R₁⁩ و⁦R₂⁩ على التسلسل: شدة التيار \u2066${i.toFixed(1)} A\u2069، والتوتر بين طرفي ⁦R₂⁩ \u2066${u.toFixed(1)} V\u2069، وبين طرفي ⁦R₁⁩ نحو \u2066${u1.toFixed(1)} V\u2069. لكي يصبح التوتر بين طرفي ⁦R₁⁩ \u206616 V\u2069، كم يجب أن تكون ⁦R₂⁩؟ احسب أولاً، ثم غيّر ⁦R₂⁩ وجرّب.`);
       }
-      if (!S2.closed) { ask('ex2U', `S₁ 闭合、S₂ 断开：只有 R₁ = 10 Ω 接在电路中，电流表示数 ${i.toFixed(1)} A。<b>R₁ 两端的电压是多少？</b>`, ['12 V', '8.3 V', '0.12 V'], 0, '对：U₁ = 1.2 A × 10 Ω = 12 V。现在闭合 S₂。'); return; }
-      ask('ex2R2', `S₂ 也闭合了：R₁ 和 R₂ 并联，电流表示数变为 ${i.toFixed(1)} A。<b>R₂ 是多少？</b>`, ['40 Ω', '8 Ω', '30 Ω'], 0, `对：两个电阻并联，U₂ = U₁ = 12 V，I₂ = 1.5 A − 1.2 A = 0.3 A，R₂ = 12 V ÷ 0.3 A = 40 Ω。整个电路的电阻 12 V ÷ 1.5 A = 8 Ω，比 R₁、R₂ 都小。`);
+      if (!S2.closed) { ask('ex2U', `\u2066S₁\u2069 مغلقة و\u2066S₂\u2069 مفتوحة: لا يوجد في الدارة إلا \u2066R₁ = 10 Ω\u2069، وقراءة مقياس الأمبير \u2066${i.toFixed(1)} A\u2069. <b>كم التوتر بين طرفي ⁦R₁⁩؟</b>`, ['12 V', '8.3 V', '0.12 V'], 0, 'صحيح: \u2066U₁ = 1.2 A × 10 Ω = 12 V\u2069. أغلق الآن \u2066S₂\u2069.'); return; }
+      ask('ex2R2', `أُغلقت \u2066S₂\u2069 أيضاً: صارت ⁦R₁⁩ و⁦R₂⁩ على التفرع، وأصبحت قراءة مقياس الأمبير \u2066${i.toFixed(1)} A\u2069. <b>كم تساوي ⁦R₂⁩؟</b>`, ['40 Ω', '8 Ω', '30 Ω'], 0, `صحيح: المقاومتان على التفرع، \u2066U₂ = U₁ = 12 V\u2069، و\u2066I₂ = 1.5 A − 1.2 A = 0.3 A\u2069، و\u2066R₂ = 12 V ÷ 0.3 A = 40 Ω\u2069. ومقاومة الدارة كلها \u206612 V ÷ 1.5 A = 8 Ω\u2069، أصغر من ⁦R₁⁩ ومن ⁦R₂⁩.`);
     };
 
     return {
@@ -101,8 +101,8 @@ export default {
       view: { elev: 48, azim: 0, lookY: 0.25, margin: 1.0 },
       pointer: { down: (r, e) => bench.pointer().down(r, e), move: (r, e) => bench.pointer().move(r, e), up: (r, e) => bench.pointer().up(r, e) },
       mount(ui) {
-        const out = readout([{ key: 'i', label: '电流表', unit: 'A' }, { key: 'u', label: '电压表', unit: 'V' }, { key: 's', label: '开关', span: true }]);
-        const ex = seg('例题', ['例题1（图17.4-1）', '例题2（图17.4-3）'], (_, k) => { S.ex = k + 1; r2.el.hidden = !!k; build(); });
+        const out = readout([{ key: 'i', label: 'مقياس الأمبير', unit: 'A' }, { key: 'u', label: 'مقياس الفولت', unit: 'V' }, { key: 's', label: 'القاطعة', span: true }]);
+        const ex = seg('المثال', ['المثال 1 (على التسلسل)', 'المثال 2 (على التفرع)'], (_, k) => { S.ex = k + 1; r2.el.hidden = !!k; build(); });
         const r2 = seg('R₂', R2S.map((r) => `${r} Ω`), (_, k) => { S.r2 = k; const c1 = S1.closed, c2 = S2.closed; build(); S1.closed = c1; S2.closed = c2; C.solve(); judge(); }, { value: 3 });
         const choices = buttons([0, 1, 2].map((j) => ({ text: '', ghost: true, onClick: () => answer(j) })));
         choices.el.hidden = true;
@@ -113,7 +113,7 @@ export default {
           if (S.step[id]) { W.status(ok.replace(/^对：/, '')); choices.el.hidden = true; return; }
           // 读数和例题对不上（比如电源接触不良、电表接错），就不出这道题
           const want = { ex1R1: 0.9, ex2U: 1.2, ex2R2: 1.5 }[id];
-          if (want != null && Math.abs(rd().i - want) > 0.05) { choices.el.hidden = true; cur = null; return W.status(`电流表示数是 ${rd().i.toFixed(1)} A，和例题的电路对不上。检查一下电路，或者点“按例题重新接好”。`); }
+          if (want != null && Math.abs(rd().i - want) > 0.05) { choices.el.hidden = true; cur = null; return W.status(`قراءة مقياس الأمبير \u2066${rd().i.toFixed(1)} A\u2069، وهي لا توافق دارة المثال. تحقّق من الدارة، أو انقر «أعِد الوصل كما في المثال».`); }
           cur = { id, opts, right, ok, key: keyNow() };
           W.status(q);
           choices.btns.forEach((b, j) => (b.textContent = opts[j]));
@@ -122,16 +122,16 @@ export default {
         const answer = (j) => {
           dropStale();
           if (!cur) return;
-          if (j !== cur.right) return ui.status(`不对。${cur.id === 'ex1R1' ? '用欧姆定律：R = U / I。' : cur.id === 'ex2U' ? 'U = I R。' : '并联时 R₂ 两端的电压也是 12 V；通过 R₂ 的电流是两次示数之差。'}`);
+          if (j !== cur.right) return ui.status(`غير صحيح. ${cur.id === 'ex1R1' ? 'استعمل قانون أوم: ⁦R = U / I⁩.' : cur.id === 'ex2U' ? '⁦U = I R⁩.' : 'في الوصل على التفرع يكون التوتر بين طرفي ⁦R₂⁩ أيضاً ⁦12 V⁩؛ والتيار المار في ⁦R₂⁩ هو الفرق بين القراءتين.'}`);
           S.step[cur.id] = true;
           W.goal.done(cur.id);
           choices.el.hidden = true;
           ui.status(cur.ok);
           cur = null;
         };
-        const rewire = buttons([{ text: '按例题重新接好', ghost: true, onClick: () => { build(); } }]);
-        ui.controls.append(ex.el, r2.el, out.el, choices.el, rewire.el, note('电路已经按课本的电路图连好，电源电压不变。点开关闭合 / 断开；先自己算，再选答案。'));
-        W = { out, status: (m) => ui.status(m), goal: goals(ui, [['ex1R1', '例题1：求 R₁'], ['ex1R2', '例题1：找出使 R₁ 两端电压为 16 V 的 R₂'], ['ex2U', '例题2：求 R₁ 两端的电压'], ['ex2R2', '例题2：求 R₂']]) };
+        const rewire = buttons([{ text: 'أعِد الوصل كما في المثال', ghost: true, onClick: () => { build(); } }]);
+        ui.controls.append(ex.el, r2.el, out.el, choices.el, rewire.el, note('وُصلت الدارة بحسب مخطط الكتاب، وتوتر المولّد ثابت. انقر على القاطعة لتغلقها أو تفتحها؛ احسب بنفسك أولاً، ثم اختر الجواب.'));
+        W = { out, status: (m) => ui.status(m), goal: goals(ui, [['ex1R1', 'المثال 1: احسب \u2066R₁\u2069'], ['ex1R2', 'المثال 1: جِد \u2066R₂\u2069 التي تجعل التوتر بين طرفي \u2066R₁\u2069 يساوي \u206616 V\u2069'], ['ex2U', 'المثال 2: احسب التوتر بين طرفي \u2066R₁\u2069'], ['ex2R2', 'المثال 2: احسب \u2066R₂\u2069']]) };
         build();
       },
       update(dt) { C?.update(dt); bench?.update(dt); },

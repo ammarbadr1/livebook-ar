@@ -14,18 +14,18 @@ const SRC = { x: -0.2, y: PY - 0.056 }, DIR = { x: Math.cos(0.349), y: Math.sin(
 
 export default {
   id: 'prism',
-  fig: '图4.5-2',
-  title: '光的色散',
+  fig: '',
+  title: 'تحليل الضوء',
   predict: {
-    q: '让一束太阳光（白光）穿过三棱镜，射到后面的白屏上。<br>白屏上会看到什么？',
-    hint: '课本第 107 页「演示」',
-    options: ['一个白色的光斑', '一条彩色的光带，从红到紫', '只有一种颜色的光斑'],
+    q: 'نوجّه حزمة من ضوء الشمس (ضوء أبيض) عبر موشور ثلاثي، فتسقط على حاجز أبيض خلفه.<br>ماذا نرى على الحاجز الأبيض؟',
+    hint: 'البصريات · الموشور وتحليل الضوء',
+    options: ['بقعة ضوئية بيضاء', 'حزمة ملونة من الأحمر حتى البنفسجي', 'بقعة ضوئية بلون واحد فقط'],
     answer: 1,
   },
   conclusion: {
-    quote: '太阳光是白光，它射入、射出棱镜会发生折射，被分解成各种颜色的光，这种现象叫作光的色散。',
-    why: '白屏上从上到下依次是<b>红、橙、黄、绿、蓝、靛、紫</b>。三棱镜对紫光的偏折最大，对红光的偏折最小。反过来，把红、绿、蓝三种色光按不同比例混合，就可以得到各种颜色——红、绿、蓝叫作<b>色光的三原色</b>。在红光之外，温度计的示数也会升高：那里有看不见的<b>红外线</b>。',
-    src: '课本第 107–109 页 · 第四章 第5节 光的色散',
+    quote: 'ضوء الشمس ضوء أبيض، وعند دخوله الموشور وخروجه منه ينكسر، فيتحلل إلى أضواء مختلفة الألوان، وتُسمّى هذه الظاهرة تحليل الضوء.',
+    why: 'على الحاجز الأبيض من الأعلى إلى الأسفل بالترتيب: <b>أحمر، برتقالي، أصفر، أخضر، أزرق، نيلي، بنفسجي</b>. والموشور يحرف الضوء البنفسجي أكثر من غيره، والأحمر أقل من غيره. وبالعكس، إذا مزجنا الأضواء الملونة الثلاثة الأحمر والأخضر والأزرق بنسب مختلفة نحصل على ألوان كثيرة؛ لذا تُسمّى الأحمر والأخضر والأزرق <b>الألوان الأساسية للضوء</b>. وخارج الضوء الأحمر ترتفع قراءة ميزان الحرارة أيضاً: فهناك ضوء غير مرئي هو <b>الأشعة تحت الحمراء</b>.',
+    src: 'البصريات · تحليل الضوء',
   },
 
   create({ tag }) {
@@ -158,12 +158,12 @@ export default {
       // 温度计读数：在色带上升温，红端外升得最多（红外线），紫端外几乎不变
       const y = S.thY;
       thG.position.set(SCREEN_X - 0.014, y, 0.025);   // 横放的玻璃泡全在迎光面前
-      let rise = 0.3, zone = '色带外';
+      let rise = 0.3, zone = 'خارج الحزمة الملونة';
       if (S.stripe) {
         const { top, bot } = S.stripe, span = top - bot;
-        if (y > top && y < top + span * 0.7) { rise = 6.5; zone = '红光外侧（看不见）'; }
-        else if (y <= top && y >= bot) { const k = (y - bot) / span; rise = 1.5 + 3.5 * k; zone = SPECTRUM[Math.round((1 - k) * 6)].name + '光处'; }
-        else if (y < bot && y > bot - span * 0.6) { rise = 0.6; zone = '紫光外侧'; }
+        if (y > top && y < top + span * 0.7) { rise = 6.5; zone = 'خارج الضوء الأحمر (غير مرئي)'; }
+        else if (y <= top && y >= bot) { const k = (y - bot) / span; rise = 1.5 + 3.5 * k; zone = 'عند اللون ' + SPECTRUM[Math.round((1 - k) * 6)].name; }
+        else if (y < bot && y > bot - span * 0.6) { rise = 0.6; zone = 'خارج الضوء البنفسجي'; }
       }
       S.rise = rise; S.zone = zone;
       tTh.loc(dispersion, SCREEN_X - 0.03, y + 0.02, 0.03).text('');      // 在哪个区域要学生自己看
@@ -186,7 +186,7 @@ export default {
       mixTex.needsUpdate = true;
       torches.forEach((t, i) => (t.children[1].material.opacity = 1, t.children[1].visible = S.rgb[i] > 0));
       const key = S.rgb.map((v) => (v > 0.5 ? 1 : 0)).join('');
-      const names = { '110': '黄色', '011': '青色', '101': '品红', '111': '白色' };
+      const names = { '110': 'أصفر', '011': 'سماوي', '101': 'أرجواني', '111': 'أبيض' };
       // 光变了：正在问的那道题如果不是现在这个组合，就作废（再按现在看到的重新问）
       if (G?.mixKey && G.mixKey() !== key) G.dropMix();
       if (names[key] && !S.mixTried.has(key) && G?.askMix && G.mixKey() !== key) G.askMix(key, names[key]);
@@ -212,15 +212,15 @@ export default {
       view: { elev: 10, azim: -20, lookY: 0.48, margin: 1.05 },
       pointer,
       mount(ui) {
-        const out = readout([{ key: 't', label: '温度计示数', unit: '℃' }]);
-        const mode = seg('做哪个', ['光的色散', '色光的混合'], (_, k) => { S.mode = k; layout(); });
-        const ang = slider('转动三棱镜', { min: -20, max: 20, value: 0, fmt: (v) => `${v}°`, onInput: (v) => { S.angle = v; layout(); if (Math.abs(v) >= 6) G.goal.done('see'); } });
-        const thy = slider('温度计的高度（也可以直接拖）', { min: 2, max: 19, value: 13, fmt: (v) => `${v} cm`, onInput: (v) => { S.thY = v / 100; layout(); } });
-        const mixes = ['红', '绿', '蓝'].map((c, i) => slider(`${c}光的强度`, { min: 0, max: 100, value: S.rgb[i] * 100, fmt: (v) => `${v}%`, onInput: (v) => { S.rgb[i] = v / 100; layoutMix(); } }));
-        const d1 = h('div', {}, ang.el, thy.el, out.el, note('把温度计放到彩带的不同位置，等一会儿看示数（升温多少是示意值）。'));
+        const out = readout([{ key: 't', label: 'قراءة ميزان الحرارة', unit: '℃' }]);
+        const mode = seg('ماذا تفعل', ['تحليل الضوء', 'مزج الأضواء الملونة'], (_, k) => { S.mode = k; layout(); });
+        const ang = slider('أدِر الموشور', { min: -20, max: 20, value: 0, fmt: (v) => `${v}°`, onInput: (v) => { S.angle = v; layout(); if (Math.abs(v) >= 6) G.goal.done('see'); } });
+        const thy = slider('ارتفاع ميزان الحرارة (ويمكنك سحبه مباشرة)', { min: 2, max: 19, value: 13, fmt: (v) => `${v} cm`, onInput: (v) => { S.thY = v / 100; layout(); } });
+        const mixes = ['الأحمر', 'الأخضر', 'الأزرق'].map((c, i) => slider(`شدة الضوء ${c}`, { min: 0, max: 100, value: S.rgb[i] * 100, fmt: (v) => `${v}%`, onInput: (v) => { S.rgb[i] = v / 100; layoutMix(); } }));
+        const d1 = h('div', {}, ang.el, thy.el, out.el, note('ضع ميزان الحرارة في مواضع مختلفة من الحزمة الملونة، وانتظر قليلاً ثم انظر إلى قراءته (مقدار الارتفاع قيمة توضيحية).'));
         const mixQ = buttons([0, 1, 2].map(() => ({ text: '', ghost: true, onClick: () => {} })));
         mixQ.el.hidden = true;
-        const d2 = h('div', {}, ...mixes.map((m) => m.el), mixQ.el, note('三束色光照在黑色的墙上，看看重叠部分是什么颜色。'));
+        const d2 = h('div', {}, ...mixes.map((m) => m.el), mixQ.el, note('ثلاث حزم ضوئية ملونة تسقط على جدار أسود؛ انظر ما لون الجزء المتداخل.'));
         mode.onChange = null;
         const switchMode = (k) => { d1.hidden = k !== 0; d2.hidden = k !== 1; };
         ui.controls.append(mode.el, d1, d2);
@@ -228,20 +228,20 @@ export default {
         switchMode(0);
         G = {
           out, status: (m) => ui.status(m),
-          goal: goals(ui, [['see', '转动三棱镜，看彩带怎么移动'], ['ir', '用温度计找到“看不见的光”'], ['mix', '把红、绿、蓝三种光混合成白光（再试一种别的组合）']]),
+          goal: goals(ui, [['see', 'أدِر الموشور، وانظر كيف تتحرك الحزمة الملونة'], ['ir', 'جِد بميزان الحرارة «الضوء غير المرئي»'], ['mix', 'امزج الأضواء الأحمر والأخضر والأزرق لتحصل على الضوء الأبيض (ثم جرّب تركيباً آخر)']]),
           syncA: () => ang.set(S.angle),
           syncTh: () => thy.set(Math.round(S.thY * 100)),
           // 色光混合：学生看重叠部分，说出是什么颜色
           mixKey: () => S.asking || null,
-          dropMix: () => { if (S.asking) { S.asking = null; mixQ.el.hidden = true; ui.status('光变了，刚才那道题作废。看看现在墙上重叠的那一块。'); } },
+          dropMix: () => { if (S.asking) { S.asking = null; mixQ.el.hidden = true; ui.status('تغيّر الضوء، فأُلغي السؤال السابق. انظر الآن إلى الجزء المتداخل على الجدار.'); } },
           askMix: (key, right) => {
             S.asking = key;
-            const all = ['白色', '黄色', '青色', '品红', '黑色'], opts = [...new Set([right, ...all.filter((x) => x !== right).sort(() => Math.random() - 0.5)])].slice(0, 3).sort(() => Math.random() - 0.5);
-            mixQ.btns.forEach((b, j) => { b.textContent = opts[j]; b.onclick = () => { const now = S.rgb.map((v) => (v > 0.5 ? 1 : 0)).join(''); if (now !== key || S.asking !== key) { mixQ.el.hidden = true; S.asking = null; return ui.status('光已经变了，这道题不算。'); } if (opts[j] !== right) return ui.status('再看看三束光（或两束光）<b>重叠</b>的那一块是什么颜色。'); mixQ.el.hidden = true; S.asking = null; S.mixTried.add(key); ui.status(`对，重叠部分是<b>${right}</b>。${S.mixTried.has('111') ? '' : '再把三种光都打开看看。'}`); if (S.mixTried.has('111') && S.mixTried.size >= 2) G.goal.done('mix'); }; });
-            mixQ.el.hidden = false; ui.status('看墙上光重叠的那一块：它是什么颜色？');
+            const all = ['أبيض', 'أصفر', 'سماوي', 'أرجواني', 'أسود'], opts = [...new Set([right, ...all.filter((x) => x !== right).sort(() => Math.random() - 0.5)])].slice(0, 3).sort(() => Math.random() - 0.5);
+            mixQ.btns.forEach((b, j) => { b.textContent = opts[j]; b.onclick = () => { const now = S.rgb.map((v) => (v > 0.5 ? 1 : 0)).join(''); if (now !== key || S.asking !== key) { mixQ.el.hidden = true; S.asking = null; return ui.status('تغيّر الضوء، فلا يُحتسب هذا السؤال.'); } if (opts[j] !== right) return ui.status('انظر مرة أخرى: ما لون الجزء الذي <b>تتداخل</b> فيه الحزم الثلاث (أو الحزمتان)؟'); mixQ.el.hidden = true; S.asking = null; S.mixTried.add(key); ui.status(`صحيح، لون الجزء المتداخل <b>${right}</b>. ${S.mixTried.has('111') ? '' : 'شغّل الأضواء الثلاثة كلها وانظر.'}`); if (S.mixTried.has('111') && S.mixTried.size >= 2) G.goal.done('mix'); }; });
+            mixQ.el.hidden = false; ui.status('انظر إلى الجزء المتداخل من الضوء على الجدار: ما لونه؟');
           },
         };
-        ui.status('白光从左边的狭缝射来，经过三棱镜，在白屏上分成了彩色光带。');
+        ui.status('يأتي الضوء الأبيض من الشق على اليسار، ويعبر الموشور، فيتحلل على الحاجز الأبيض إلى حزمة ملونة.');
         this._out = out;
       },
       update(dt) {
@@ -250,8 +250,8 @@ export default {
         temp += (target - temp) * Math.min(1, dt * 0.6);
         th.setTemp(temp);
         this._out.set('t', temp, 1);
-        if (S.irSaid && S.zone !== S.lastZone) { S.lastZone = S.zone; if (!S.zone.startsWith('红光外')) G.status(`温度计现在在${S.zone}。刚才在<b>红光外侧</b>时示数升得最高（红外线）。`); }
-        if (S.zone?.startsWith('红光外') && temp > 25 && !S.irSaid) { S.lastZone = S.zone; S.irSaid = true; G.goal.done('ir'); G.status('这里在红光的外侧，屏上什么颜色也看不到，温度计的示数却升得最高——这里有<b>看不见的光</b>：红外线。'); }
+        if (S.irSaid && S.zone !== S.lastZone) { S.lastZone = S.zone; if (!S.zone.startsWith('خارج الضوء الأحمر')) G.status(`ميزان الحرارة الآن: ${S.zone}. وكانت قراءته أعلى ما يمكن عندما كان <b>خارج الضوء الأحمر</b> (الأشعة تحت الحمراء).`); }
+        if (S.zone?.startsWith('خارج الضوء الأحمر') && temp > 25 && !S.irSaid) { S.lastZone = S.zone; S.irSaid = true; G.goal.done('ir'); G.status('هنا خارج الضوء الأحمر، ولا يُرى على الحاجز أي لون، لكن قراءة ميزان الحرارة ارتفعت أكثر من أي مكان؛ فهنا <b>ضوء غير مرئي</b>: الأشعة تحت الحمراء.'); }
       },
     };
   },

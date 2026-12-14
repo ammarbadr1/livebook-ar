@@ -7,19 +7,19 @@ import { buttons, table, note } from './kit/ui.js';
 
 export default {
   id: 'amperedirection',
-  fig: '图1.1-1',
-  title: '观察安培力的方向',
-  stampText: '观察',
+  fig: 'الصف التاسع · التجربة 16',
+  title: 'رصد جهة القوة الكهرطيسية (قوة لابلاس)',
+  stampText: 'رصد',
   predict: {
-    q: '通电导体棒已偏向一侧，只交换上下磁极，棒将偏向哪里？',
-    options: ['仍偏向原来一侧', '偏向相反一侧', '保持在中央'],
+    q: 'انحرف القضيب الناقل الذي يمر فيه تيار إلى جهة ما. إذا بدّلنا القطبين العلوي والسفلي فقط، فإلى أين ينحرف القضيب؟',
+    options: ['ينحرف إلى الجهة نفسها', 'ينحرف إلى الجهة المعاكسة', 'يبقى في الوسط'],
     answer: 1,
   },
   conclusion: {
     page: 7, rect: [57.78, 265.34, 378.87, 433.72],
-    quote: '众多事实表明，通电导线在磁场中所受安培力的方向与电流方向、磁感应强度的方向都垂直（图1.1-2）。',
-    why: '只反转磁场或只反转电流，安培力都会反向。两者都反转时，安培力恢复原方向。用左手定则检查，四指指向约定电流方向，磁场穿入掌心，拇指所指是受力方向。',
-    src: '课本第 3 页 · 第一章 第1节 磁场对通电导线的作用力',
+    quote: 'تدل وقائع كثيرة على أن جهة القوة الكهرطيسية التي يخضع لها ناقل يمر فيه تيار في حقل مغناطيسي عمودية على جهة التيار وعلى جهة الحقل المغناطيسي.',
+    why: 'إذا عكسنا الحقل وحده أو التيار وحده، تنعكس جهة القوة الكهرطيسية. وإذا عكسناهما معاً، تعود القوة إلى جهتها الأصلية. للتحقق استعمل قاعدة اليد اليسرى: تشير الأصابع الأربعة إلى جهة التيار الاصطلاحية، وتدخل خطوط الحقل في راحة الكف، فيشير الإبهام إلى جهة القوة.',
+    src: 'المنهاج: الصف التاسع · الكهرباء والمغناطيسية · التجربة 16 — نموذج مُعرَّب عن مشروع Livebook',
   },
   create(ctx) {
     const rig = ampereRig(),
@@ -41,12 +41,12 @@ export default {
       group,
       back: leave,
       steps: [
-        { id: 'base', title: '通电看偏转', todo: '合上电键，看棒偏向电源还是另一侧。', target: () => aim },
-        { id: 'field', title: '只换磁极', todo: '断电后翻转蹄形磁体，保持接线，再通电。', target: () => aim },
+        { id: 'base', title: 'مرّر التيار وراقب الانحراف', todo: 'أغلق القاطعة، وانظر هل ينحرف القضيب نحو المولّد أم إلى الجهة الأخرى.', target: () => aim },
+        { id: 'field', title: 'تبديل القطبين فقط', todo: 'بعد قطع التيار اقلب المغناطيس النعلي، وأبقِ الأسلاك كما هي، ثم مرّر التيار.', target: () => aim },
         {
           id: 'current',
-          title: '只换电流',
-          todo: '断电，保持磁极位置，对调电源上的两根线，再通电。',
+          title: 'تبديل التيار فقط',
+          todo: 'اقطع التيار، وأبقِ القطبين في مكانهما، وبدّل السلكين على المولّد، ثم مرّر التيار.',
           target: () => aim,
         },
       ],
@@ -65,34 +65,34 @@ export default {
       bar.say(s);
     }
     function guide() {
-      if (bar.finished) return say('已比较两组单变量实验。只换磁极、只换电流，棒的偏转方向都反过来了。');
+      if (bar.finished) return say('قارنت مجموعتين بتغيير متغير واحد في كل منهما. عند تبديل القطبين فقط، وعند تبديل التيار فقط، انعكست جهة انحراف القضيب.');
       if (draggedLead !== undefined) return;
       if (rig.sw.closed && connection.includes(null))
-        return say('电路还未接通。断开电键，再把两根线接到不同的电源端子。', rig.sw.group);
+        return say('الدارة لم تُغلق بعد. افتح القاطعة، ثم صِل السلكين بمربطين مختلفين في المولّد.', rig.sw.group);
       if (connection.includes(null))
         return say(
-          '把取下的线接到另一极。若接线柱被占，先把那根线拖到台面。点电源可近看。',
+          'صِل السلك المنزوع بالقطب الآخر. إذا كان المربط مشغولاً، فاسحب ذلك السلك أولاً إلى الطاولة. انقر على المولّد لتقترب.',
           rig.plugs[connection.indexOf(null)],
         );
       const sign = connection[0] === 0 ? 1 : -1;
-      if (closeView) return say('两根线已接好。回到全景，合上电键观察悬棒。');
+      if (closeView) return say('السلكان موصولان. عد إلى المنظر العام، وأغلق القاطعة وراقب القضيب المعلّق.');
       if (!observed.has(key(polarity, sign)))
         return say(
-          rig.sw.closed ? '观察悬线。棒离开正中后，看它偏向电源还是远离电源。' : '合上电键，看这次棒偏向哪一侧。',
+          rig.sw.closed ? 'راقب خيطي التعليق. عندما يبتعد القضيب عن الوسط، انظر هل ينحرف نحو المولّد أم بعيداً عنه.' : 'أغلق القاطعة، وانظر إلى أي جهة ينحرف القضيب هذه المرة.',
           rig.sw.group,
         );
-      if (rig.sw.closed) return say('点电键断电，等棒摆回中间，再只改变一个条件。', rig.sw.group);
-      if (!bar.has('field')) return say('接线保持原样，上下拖蹄形磁体的端部，将磁极翻面。', rig.magnet);
-      return say('磁极保持原样。点电源近看，把一根线头先拖到桌面，再对调两根线。', rig.plugs[0]);
+      if (rig.sw.closed) return say('انقر على القاطعة لقطع التيار، وانتظر حتى يعود القضيب إلى الوسط، ثم غيّر شرطاً واحداً فقط.', rig.sw.group);
+      if (!bar.has('field')) return say('أبقِ الأسلاك كما هي، واسحب طرف المغناطيس النعلي للأعلى أو للأسفل لتقلب القطبين.', rig.magnet);
+      return say('أبقِ القطبين كما هما. انقر على المولّد لتقترب، واسحب طرف أحد السلكين أولاً إلى الطاولة، ثم بدّل السلكين.', rig.plugs[0]);
     }
     function record(sign) {
       const k = key(polarity, sign);
       if (observed.has(k)) return;
       observed.add(k);
       rows.add([
-        polarity ? '上 N 下 S' : '上 S 下 N',
-        sign > 0 ? 'A 到 B' : 'B 到 A',
-        state.angle > 0 ? '偏向电源' : '远离电源',
+        polarity ? 'N في الأعلى وS في الأسفل' : 'S في الأعلى وN في الأسفل',
+        sign > 0 ? 'من A إلى B' : 'من B إلى A',
+        state.angle > 0 ? 'نحو المولّد' : 'بعيداً عن المولّد',
       ]);
       bar.done('base');
       if (observed.has(key(1 - polarity, sign))) bar.done('field');
@@ -124,12 +124,12 @@ export default {
           obj: rig.magnet,
           plane: 'xy',
           offset: 0,
-          hint: '上下拖磁极，退出翻面再推入',
+          hint: 'اسحب القطبين للأعلى أو للأسفل، أخرِج المغناطيس واقلبه ثم أدخله',
           onStart() {
             flipping = !rig.sw.closed && !settling;
           },
           onDrag(p, start) {
-            if (rig.sw.closed) return say('先点电键断电，再翻转磁体。', rig.sw.group);
+            if (rig.sw.closed) return say('انقر على القاطعة أولاً لقطع التيار، ثم اقلب المغناطيس.', rig.sw.group);
             if (start && flipping) {
               const stroke = clamp(Math.abs(p.y - start.y) / 0.066, 0, 1);
               flipPosition = polarity ? 1 - stroke : stroke;
@@ -148,12 +148,12 @@ export default {
           obj: plug,
           plane: 'xz',
           offset: 0.052,
-          hint: '拖下线头，接到另一电源端子',
+          hint: 'اسحب طرف السلك، وصِله بمربط آخر في المولّد',
           onStart() {
             draggedLead = i;
           },
           onDrag(p) {
-            if (rig.sw.closed) return say('先断开电键，再移动线头。', rig.sw.group);
+            if (rig.sw.closed) return say('افتح القاطعة أولاً، ثم حرّك طرف السلك.', rig.sw.group);
             rig.lead(i, new THREE.Vector3(p.x, 0.052, p.z));
           },
           onEnd(moved) {
@@ -179,7 +179,7 @@ export default {
         taps: [
           {
             obj: rig.source.group,
-            hint: '近看电源接线柱',
+            hint: 'الاقتراب من مربطي المولّد',
             onTap() {
               closeView = true;
               bar.near(true);
@@ -189,9 +189,9 @@ export default {
           },
           {
             obj: rig.sw.group,
-            hint: '合上或断开电键',
+            hint: 'إغلاق القاطعة أو فتحها',
             onTap() {
-              if (settling || flipping) return say('等磁体回到支架定位处，再合上电键。', rig.magnet);
+              if (settling || flipping) return say('انتظر حتى يعود المغناطيس إلى موضعه في الحامل، ثم أغلق القاطعة.', rig.magnet);
               rig.sw.toggle();
               guide();
             },
@@ -214,13 +214,13 @@ export default {
       mount(panel) {
         ui = panel;
         bar.attach(panel);
-        rows = table(['磁极', '棒中电流', '偏转']);
+        rows = table(['القطبان', 'التيار في القضيب', 'الانحراف']);
         panel.data.append(rows.el);
         panel.notes.append(
           note(
-            '先观察棒在两根悬线下的静止位置。下方 N 极、上方 S 极时，间隙磁场向上。电流方向由电源正极经电键、导线和棒流向负极，以电源所在的一侧作偏转方向参照。',
+            'لاحظ أولاً موضع سكون القضيب تحت خيطي التعليق. عندما يكون القطب N في الأسفل والقطب S في الأعلى، يكون الحقل في الفجوة متجهاً للأعلى. تتجه شدة التيار من القطب الموجب للمولّد عبر القاطعة والأسلاك والقضيب إلى القطب السالب، ونأخذ الجهة التي فيها المولّد مرجعاً لجهة الانحراف.',
           ),
-          buttons([{ text: '全部重做', onClick: reset }]).el,
+          buttons([{ text: 'إعادة كل شيء', onClick: reset }]).el,
         );
         guide();
       },

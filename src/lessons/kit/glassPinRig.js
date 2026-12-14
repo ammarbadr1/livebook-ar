@@ -92,7 +92,7 @@ export function glassPinRig() {
   work.add(rail);
   const knob = box(0.041, 0.009, 0.022, 0x50716f);
   eye.add(knob);
-  engraving(eye, '观察', 0.04, 0.016, 0, 0.0048, 0);
+  engraving(eye, 'انظر', 0.04, 0.016, 0, 0.0048, 0);
   eye.position.set(0.025, 0.0085, EYE_Z);
   const dock = box(0.198, 0.002, 0.071, 0xaa8864);
   dock.position.set(DOCK_X, 0.001, 0);

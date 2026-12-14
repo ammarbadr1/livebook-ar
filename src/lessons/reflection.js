@@ -12,18 +12,18 @@ const PENS = ['#d33a2c', '#2f6fd0', '#2e9b4f', '#a24bd0', '#e08a1e'];
 
 export default {
   id: 'reflection',
-  fig: '图4.2-3',
-  title: '探究光反射时的规律',
+  fig: '',
+  title: 'دراسة قانون انعكاس الضوء',
   predict: {
-    q: '让一束光贴着纸板射到平面镜上的 O 点。<br>入射角增大时，反射角会怎样变化？',
-    hint: '课本第 94 页「实验」：入射角 ∠i、反射角 ∠r 都从法线 ON 量起',
-    options: ['反射角变小', '反射角也变大，而且总和入射角相等', '反射角不变，总是 45°'],
+    q: 'نوجّه حزمة ضوئية ملاصقة للوح الورقي نحو النقطة O على مرآة مستوية.<br>إذا ازدادت زاوية الورود، فكيف تتغير زاوية الانعكاس؟',
+    hint: 'الحرارة والضوء والصوت · انعكاس الضوء عن المرآة. تُقاس زاوية الورود i وزاوية الانعكاس r من الناظم ON',
+    options: ['تصغر زاوية الانعكاس', 'تكبر زاوية الانعكاس أيضاً، وتساوي زاوية الورود دائماً', 'لا تتغير زاوية الانعكاس، فهي \u206645°\u2069 دائماً'],
     answer: 1,
   },
   conclusion: {
-    quote: '在反射现象中，反射光线、入射光线和法线在同一平面内；反射光线和入射光线分别位于法线两侧；反射角等于入射角。',
-    why: '这就是<b>光的反射定律</b>。把纸板 NOF 向后折，纸板上就看不到反射光了——说明反射光线、入射光线和法线在同一平面内。让光逆着原来的反射光射到镜面，它会逆着原来的入射光射出：<b>在反射现象中，光路可逆</b>。',
-    src: '课本第 94–95 页 · 第四章 第2节 光的反射',
+    quote: 'في الانعكاس يقع الشعاع المنعكس والشعاع الوارد والناظم في مستوٍ واحد؛ ويقع الشعاعان المنعكس والوارد على جانبي الناظم؛ وزاوية الانعكاس تساوي زاوية الورود.',
+    why: 'هذا هو <b>قانون انعكاس الضوء</b>. إذا ثنينا اللوح NOF إلى الخلف لا نرى الشعاع المنعكس عليه؛ وهذا يدل على أن الشعاع المنعكس والشعاع الوارد والناظم في مستوٍ واحد. وإذا وجّهنا الضوء نحو المرآة بعكس الشعاع المنعكس الأصلي، فإنه ينعكس بعكس الشعاع الوارد الأصلي: <b>في الانعكاس يكون مسار الضوء عكوساً</b>.',
+    src: 'نموذج مُعرَّب عن مشروع Livebook',
   },
 
   create({ tag, camera }) {
@@ -147,9 +147,9 @@ export default {
       tI.loc(group, inSide * Math.sin(i / 2) * 0.05, Math.cos(i / 2) * 0.05, 0.004).text(`<i>i</i> ${S.i}°`);
       tR.loc(group, -inSide * Math.sin(i / 2) * 0.05, Math.cos(i / 2) * 0.05, 0.004).text(S.rows.includes(S.i) ? `<i>r</i> ${S.i}°` : '<i>r</i> ?').show(outOnPaper);     // 反射角要学生自己从量角器上读
       if (G) {
-        G.out.set('i', `${S.i}°`); G.out.set('r', outOnPaper ? `${S.i}°` : '看不到');
+        G.out.set('i', `${S.i}°`); G.out.set('r', outOnPaper ? `${S.i}°` : 'لا يُرى');
         if (folded) G.goal.done('fold');
-        G.status(folded ? '把纸板 NOF 向后折了：纸板上<b>看不到</b>反射光。' : S.reverse ? '光沿着原来的反射光方向射入，反射后沿原来的入射光射出。' : '');
+        G.status(folded ? 'ثُني اللوح NOF إلى الخلف: <b>لا نرى</b> الشعاع المنعكس على اللوح.' : S.reverse ? 'يرد الضوء باتجاه الشعاع المنعكس الأصلي، فينعكس باتجاه الشعاع الوارد الأصلي.' : '');
       }
     };
     layout();
@@ -172,22 +172,22 @@ export default {
         oLabel.show(front);
       },
       mount(ui) {
-        const out = readout([{ key: 'i', label: '入射角 ∠<i>i</i>' }, { key: 'r', label: '反射角 ∠<i>r</i>', secret: true }]);
-        const ang = seg('入射角（也可以拖动激光笔）', ['20°', '30°', '40°', '50°', '60°', '70°'], (v) => { S.i = parseInt(v, 10); layout(); }, { value: 2 });
-        const fold = seg('纸板 NOF', ['摊平', '向后折 30°', '向后折 60°'], (_, k) => { S.fold = [0, 30, 60][k]; layout(); });
-        const dir = seg('入射光', ['从 E 侧射入', '逆着原来的反射光射入'], (_, k) => {
+        const out = readout([{ key: 'i', label: 'زاوية الورود \u2066∠<i>i</i>\u2069' }, { key: 'r', label: 'زاوية الانعكاس \u2066∠<i>r</i>\u2069', secret: true }]);
+        const ang = seg('زاوية الورود (ويمكنك سحب قلم الليزر)', ['20°', '30°', '40°', '50°', '60°', '70°'], (v) => { S.i = parseInt(v, 10); layout(); }, { value: 2 });
+        const fold = seg('اللوح NOF', ['مفرود', 'مثني للخلف \u206630°\u2069', 'مثني للخلف \u206660°\u2069'], (_, k) => { S.fold = [0, 30, 60][k]; layout(); });
+        const dir = seg('الضوء الوارد', ['يرد من جهة E', 'يرد بعكس الشعاع المنعكس الأصلي'], (_, k) => {
           S.reverse = k === 1; layout();
           if (S.reverse) G.goal.done('reverse');
         });
-        const tb = table(['序号', '∠<i>i</i>', '∠<i>r</i>']);
-        const btn = buttons([{ text: '描下光路，记录角度', onClick: () => {
-          if (S.fold > 2) return ui.status('先把纸板摊平，才能在纸板上描出反射光。');
-          if (S.reverse) return ui.status('记录时让光从 E 侧射入。');
-          if (S.rows.includes(S.i)) return ui.status('这个角度已经记过了，换一个入射角。');
+        const tb = table(['الرقم', '∠<i>i</i>', '∠<i>r</i>']);
+        const btn = buttons([{ text: 'ارسم مسار الضوء، وسجّل الزاويتين', onClick: () => {
+          if (S.fold > 2) return ui.status('افرد اللوح أولاً، حتى تستطيع رسم الشعاع المنعكس عليه.');
+          if (S.reverse) return ui.status('عند التسجيل اجعل الضوء يرد من جهة E.');
+          if (S.rows.includes(S.i)) return ui.status('سجّلت هذه الزاوية من قبل؛ غيّر زاوية الورود.');
           // 先让学生读反射角：量角器从法线 ON 量起
           const r = S.i, opts = [...new Set([r, 90 - r, r + 10])].sort(() => Math.random() - 0.5);
           pick.btns.forEach((b, j) => { b.hidden = j >= opts.length; b.textContent = `∠r = ${opts[j]}°`; b.onclick = () => {
-            if (opts[j] !== r) return ui.status(opts[j] === 90 - r ? '反射角是反射光和<b>法线 ON</b> 的夹角，不是和镜面的夹角。从 ON 开始数。' : '再看看反射光对着量角器的哪条刻度（从法线 ON 量起）。');
+            if (opts[j] !== r) return ui.status(opts[j] === 90 - r ? 'زاوية الانعكاس هي الزاوية بين الشعاع المنعكس و<b>الناظم ON</b>، وليست الزاوية مع سطح المرآة. ابدأ العدّ من ON.' : 'انظر مرة أخرى إلى أي تدريجة في المنقلة يقابل الشعاع المنعكس (مقيسةً من الناظم ON).');
             pick.el.hidden = true;
             S.rows.push(S.i);
             traces.push({ i: S.i, r: S.i, color: PENS[traces.length % PENS.length], reverse: false });
@@ -195,23 +195,23 @@ export default {
             tb.add([S.rows.length, `${S.i}°`, `${r}°`]);
             out.reveal('r');
             if (S.rows.length >= 3) G.goal.done('rows');
-            ui.status(`描下了第 ${S.rows.length} 条光路：∠i = ${S.i}°，∠r = ${r}°。${S.rows.length < 3 ? '换一个入射角再试。' : '比较每一行的 ∠i 和 ∠r。'}`);
+            ui.status(`رُسم مسار الضوء ${S.rows.length}: \u2066∠i = ${S.i}°\u2069، \u2066∠r = ${r}°\u2069. ${S.rows.length < 3 ? 'غيّر زاوية الورود وجرّب مرة أخرى.' : 'قارن ⁦∠i⁩ و⁦∠r⁩ في كل سطر.'}`);
           }; });
           pick.el.hidden = false; S.guard?.arm();
-          ui.status('从量角器上读出<b>反射角</b> ∠r（反射光和法线 ON 的夹角）：');
+          ui.status('اقرأ من المنقلة <b>زاوية الانعكاس</b> \u2066∠r\u2069 (الزاوية بين الشعاع المنعكس والناظم ON):');
         } }]);
         const pick = buttons([0, 1, 2].map(() => ({ text: '', ghost: true, onClick: () => {} })));
         pick.el.hidden = true;
-        S.guard = guard(pick.el, () => `${S.i}|${S.fold}|${S.reverse}`, () => { ui.status("入射角或纸板变了，刚才那道读数题作废。"); });     // 条件变了，待答的题作废
-        ui.controls.append(ang.el, fold.el, dir.el, out.el, btn.el, pick.el, note('激光笔可以沿量角器拖动；纸板 NOF 也可以直接用鼠标往后扳。'));
+        S.guard = guard(pick.el, () => `${S.i}|${S.fold}|${S.reverse}`, () => { ui.status('تغيّرت زاوية الورود أو اللوح، فأُلغي سؤال القراءة السابق.'); });     // 条件变了，待答的题作废
+        ui.controls.append(ang.el, fold.el, dir.el, out.el, btn.el, pick.el, note('يمكن سحب قلم الليزر على امتداد المنقلة؛ ويمكنك أيضاً ثني اللوح NOF إلى الخلف بالفأرة مباشرة.'));
         ui.data.append(tb.el);
         G = {
           out, status: (m) => m && ui.status(m),
-          goal: goals(ui, [['rows', '用 3 个不同的入射角各描一次光路'], ['fold', '把纸板 NOF 向后折'], ['reverse', '让光逆着反射光射入']]),
+          goal: goals(ui, [['rows', 'ارسم مسار الضوء مرة عند كل من 3 زوايا ورود مختلفة'], ['fold', 'اثنِ اللوح NOF إلى الخلف'], ['reverse', 'اجعل الضوء يرد بعكس الشعاع المنعكس']]),
           sync: () => ang.set([20, 30, 40, 50, 60, 70].indexOf(S.i)),
           syncFold: () => fold.set(S.fold < 15 ? 0 : S.fold < 45 ? 1 : 2),
         };
-        ui.status('注意避免激光射入眼睛。拖动激光笔，看反射光怎么变。');
+        ui.status('احذر أن يدخل الليزر في العين. اسحب قلم الليزر، وانظر كيف يتغير الشعاع المنعكس.');
         layout();
       },
     };

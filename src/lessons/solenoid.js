@@ -15,20 +15,20 @@ const EARTH = [0, -30];
 
 export default {
   id: 'solenoid',
-  fig: '图20.2-3',
-  title: '通电螺线管的磁场',
-  stampText: '探究',
+  fig: 'الصف التاسع · التجربة 15',
+  title: 'الحقل المغناطيسي لوشيعة يمر فيها تيار',
+  stampText: 'استقصاء',
   predict: {
-    q: '通电螺线管周围放了一圈小磁针。<b>把电池正负极对调</b>（电流反向），小磁针会——',
-    hint: '课本第 153–154 页「实验」',
-    options: ['不变', '都转过来，指向相反', '只有两端的转'],
+    q: 'وضعنا حول وشيعة يمر فيها تيار حلقة من الإبر المغناطيسية الصغيرة. <b>إذا بدّلنا قطبي البطارية</b> (فانعكست جهة التيار)، فإن الإبر…',
+    hint: 'الكهرباء والمغناطيسية · دراسة تأثير التيار الكهربائي في المجال المغناطيسي',
+    options: ['لا تتغير', 'تدور كلها فتشير إلى الاتجاه المعاكس', 'تدور الإبر عند الطرفين فقط'],
     answer: 1,
   },
   conclusion: {
     crops: [{ page: 161, rect: [62, 50, 362, 240] }],
-    quote: '实验表明，通电螺线管外部的磁场和条形磁体的磁场一样。通电螺线管的两端相当于条形磁体的两个极，它们的极性跟螺线管中电流的方向有关。这种关系可以用安培定则来表述：用右手握住螺线管，让四指指向螺线管中电流的方向，则拇指所指的那端就是螺线管的 N 极。',
-    why: '没通电时，小磁针只受地磁场作用，都指南北。一通电，螺线管两端就像条形磁体的两极，周围的小磁针按条形磁体那样排列；断电后又回到原来的方向。把电源正负极对调，或者改变导线的绕法，电流环绕的方向反过来，螺线管的 N、S 极也就对调了。螺线管里插入铁棒，铁棒被磁化，磁场强得多。',
-    src: '课本第 153–155 页 · 第二十章 第2节 电生磁',
+    quote: 'تبيّن التجربة أن الحقل المغناطيسي خارج وشيعة يمر فيها تيار يشبه حقل مغناطيس مستقيم. فطرفا الوشيعة يقابلان قطبي المغناطيس المستقيم، ويتعلق نوع كل قطب بجهة التيار في الوشيعة. ويمكن التعبير عن هذه العلاقة بقاعدة اليد اليمنى: نقبض على الوشيعة باليد اليمنى بحيث تشير الأصابع الأربعة إلى جهة التيار في لفّاتها، فيشير الإبهام إلى الطرف الذي هو القطب الشمالي N للوشيعة.',
+    why: 'قبل مرور التيار لا تتأثر الإبر الصغيرة إلا بالحقل المغناطيسي الأرضي، فتشير كلها إلى الشمال والجنوب. وعند مرور التيار يصبح طرفا الوشيعة كقطبي مغناطيس مستقيم، فتترتب الإبر حولها كما تترتب حول المغناطيس المستقيم؛ وبعد قطع التيار تعود إلى اتجاهها الأصلي. وإذا بدّلنا قطبي المولّد، أو غيّرنا طريقة لفّ السلك، تنعكس جهة دوران التيار، فيتبادل القطبان N وS للوشيعة. وإذا أدخلنا في الوشيعة قضيباً من الحديد فإنه يتمغنط، ويصبح الحقل المغناطيسي أقوى بكثير.',
+    src: 'المنهاج: الصف التاسع · الكهرباء والمغناطيسية · التجربة 15 — نموذج مُعرَّب عن مشروع Livebook',
   },
 
   create({ tag, look, back }) {
@@ -58,7 +58,7 @@ export default {
     group.add(coil, iron);
     const ironHome = new THREE.Vector3(0, CR * 0.5 + 0.001, -PD / 2 - 0.03), ironIn = new THREE.Vector3(0, CR + 0.004, 0);
     iron.position.copy(ironHome);
-    const ironTag = tag('铁棒', 'pill');
+    const ironTag = tag('قضيب حديد', 'pill');
     // 电流点：沿螺旋线流动
     const NDOT = 80;
     const dots = new THREE.InstancedMesh(new THREE.SphereGeometry(0.0016, 6, 4), new THREE.MeshBasicMaterial({ color: 0xfff2a8 }), NDOT);
@@ -88,13 +88,13 @@ export default {
     const shaker = new THREE.Group();
     const jar = hull(new THREE.Mesh(new THREE.CylinderGeometry(0.011, 0.011, 0.036, 18), paint(0x9aa3b2)), 0.001); jar.position.y = 0.018;
     shaker.add(jar); shaker.position.set(PW / 2 + 0.035, 0, -0.05); group.add(shaker);
-    tag('铁屑', 'pill').loc(group, shaker.position.x, 0.005, shaker.position.z + 0.022);
+    tag('برادة حديد', 'pill').loc(group, shaker.position.x, 0.005, shaker.position.z + 0.022);
     let lines = null;
     // ---- 电池、开关、导线 ----
     const bat = battery('E', { cells: 2 }); bat.group.position.set(-0.04, 0, PD / 2 + 0.045); bat.group.scale.setScalar(0.8);
     const sw = switchPart('S'); sw.group.position.set(0.09, 0, PD / 2 + 0.045);
     group.add(bat.group, sw.group);
-    tag('点电池盒：正负极对调', 'pill').loc(group, -0.04, 0.005, PD / 2 + 0.075);
+    tag('انقر على علبة البطارية: بدّل القطبين', 'pill').loc(group, -0.04, 0.005, PD / 2 + 0.075);
     const wires = [];
     const wire = (pts) => { const m = new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts.map((p) => new THREE.Vector3(...p))), 30, 0.0013, 6, false), paint(0xe08a3c)); m.name = "circuit-lead"; group.add(m); wires.push(m); };
     const connect = () => {
@@ -128,26 +128,26 @@ export default {
     const status = (m) => W?.status(m);
     const toggle = () => {
       sw.closed = !sw.closed; S.on = sw.closed; redraw();
-      if (S.on) { S.seen.add('on'); status('通电了！小磁针转了起来，按一定的规律排列。和条形磁体周围的小磁针比一比。'); }
-      else { if (S.seen.has('on')) W?.goal.done('off'); status('断电了：小磁针又回到原来的方向（指南北）。'); }
+      if (S.on) { S.seen.add('on'); status('مرّ التيار! دارت الإبر الصغيرة وترتبت بنظام معيّن. قارنها بالإبر حول مغناطيس مستقيم.'); }
+      else { if (S.seen.has('on')) W?.goal.done('off'); status('انقطع التيار: عادت الإبر إلى اتجاهها الأصلي (نحو الشمال والجنوب).'); }
       W?.sync();
     };
     const flipBat = () => {
       S.flip *= -1; connect(); redraw();
-      if (S.on) { W?.goal.done('reverse'); status('电源正负极对调后，电流反向——小磁针都<b>转过来</b>了，螺线管的 N、S 极对调。'); }
-      else status('电池盒掉了个头（正负极对调）。闭合开关看看。');
+      if (S.on) { W?.goal.done('reverse'); status('بعد تبديل قطبي المولّد انعكست جهة التيار، فـ<b>دارت</b> الإبر كلها، وتبادل القطبان N وS للوشيعة.'); }
+      else status('قُلبت علبة البطارية (تبدّل القطبان). أغلق القاطعة وانظر.');
       W?.sync();
     };
-    const toggleIron = () => { S.iron = !S.iron; redraw(); if (S.iron && S.on) W?.goal.done('iron'); status(S.iron ? '铁棒插进了螺线管：铁棒被磁化，磁场强得多（铁屑排得更明显）。' : '铁棒拿出来了。'); W?.sync(); };
-    const sprinkle = () => { fl.sprinkle(2400); S.shaken = true; S.tapped = 0; status('撒了铁屑。<b>点一下玻璃板</b>轻轻敲一敲。'); };
-    const tap = () => { if (!S.shaken) return status('先点铁屑瓶撒铁屑。'); if (!S.on) return status('没通电，铁屑不会排列。先闭合开关。'); fl.tap(poles(), inside); S.tapped++; if (S.tapped >= 2) { W?.goal.done('filings'); status('铁屑排成的图样和条形磁体的一样：通电螺线管外部的磁场和条形磁体的相似。'); } };
-    const drags = cps.map((c) => ({ obj: c, plane: 'xz', offset: PY, keepOffset: true, hint: '拖到别的位置', onDrag: (p) => c.position.set(clamp(p.x, -PW / 2 + 0.012, PW / 2 - 0.012), PY + 0.0015, clamp(p.z, -PD / 2 + 0.012, PD / 2 - 0.012)) }));
+    const toggleIron = () => { S.iron = !S.iron; redraw(); if (S.iron && S.on) W?.goal.done('iron'); status(S.iron ? 'أُدخل قضيب الحديد في الوشيعة: تمغنط القضيب، وصار الحقل أقوى بكثير (ترتّب البرادة أوضح).' : 'أُخرج قضيب الحديد.'); W?.sync(); };
+    const sprinkle = () => { fl.sprinkle(2400); S.shaken = true; S.tapped = 0; status('نُثرت برادة الحديد. <b>انقر على اللوح الزجاجي</b> لتنقره نقراً خفيفاً.'); };
+    const tap = () => { if (!S.shaken) return status('انقر أولاً على قارورة البرادة لتنثرها.'); if (!S.on) return status('لا يمر تيار، فلن تترتب البرادة. أغلق القاطعة أولاً.'); fl.tap(poles(), inside); S.tapped++; if (S.tapped >= 2) { W?.goal.done('filings'); status('الشكل الذي ترتبت عليه البرادة يشبه شكلها حول المغناطيس المستقيم: الحقل خارج الوشيعة التي يمر فيها تيار يشبه حقل المغناطيس المستقيم.'); } };
+    const drags = cps.map((c) => ({ obj: c, plane: 'xz', offset: PY, keepOffset: true, hint: 'اسحبها إلى موضع آخر', onDrag: (p) => c.position.set(clamp(p.x, -PW / 2 + 0.012, PW / 2 - 0.012), PY + 0.0015, clamp(p.z, -PD / 2 + 0.012, PD / 2 - 0.012)) }));
     const pointer = draggable(group, drags, { tip: tag('', 'pill'), taps: [
-      { obj: sw.group, hint: () => (sw.closed ? '点一下：断开' : '点一下：通电'), onTap: toggle },
-      { obj: bat.group, hint: '点一下：电池盒掉个头（电流反向）', onTap: flipBat },
-      { obj: iron, hint: () => (S.iron ? '点一下：把铁棒拿出来' : '点一下：把铁棒插进螺线管'), onTap: toggleIron },
-      { obj: shaker, hint: '点一下：撒铁屑', onTap: sprinkle },
-      { obj: plate, hint: '点一下：轻敲玻璃板', onTap: tap },
+      { obj: sw.group, hint: () => (sw.closed ? 'انقر: افتح الدارة' : 'انقر: مرّر التيار'), onTap: toggle },
+      { obj: bat.group, hint: 'انقر: اقلب علبة البطارية (اعكس جهة التيار)', onTap: flipBat },
+      { obj: iron, hint: () => (S.iron ? 'انقر: أخرج قضيب الحديد' : 'انقر: أدخل قضيب الحديد في الوشيعة'), onTap: toggleIron },
+      { obj: shaker, hint: 'انقر: انثر البرادة', onTap: sprinkle },
+      { obj: plate, hint: 'انقر: انقر اللوح الزجاجي برفق', onTap: tap },
     ] });
 
     return {
@@ -156,29 +156,29 @@ export default {
       view: { elev: 58, azim: 0, lookY: 0.2, margin: 1.05 },
       pointer,
       mount(ui) {
-        const wind = seg('导线的绕法', ['绕法一', '绕法二（反着绕）'], (_, k) => { S.wind = k ? -1 : 1; buildHelix(); redraw(); if (k && S.on) W.goal.done('wind'); });
-        const ln = seg('磁感线', ['不画', '画出来'], (_, k) => { S.lines = !!k; redraw(); });
+        const wind = seg('طريقة لفّ السلك', ['اللفّ الأول', 'اللفّ الثاني (معاكس)'], (_, k) => { S.wind = k ? -1 : 1; buildHelix(); redraw(); if (k && S.on) W.goal.done('wind'); });
+        const ln = seg('خطوط الحقل', ['إخفاء', 'إظهار'], (_, k) => { S.lines = !!k; redraw(); });
         const btns = buttons([
-          { text: '开关', ghost: true, onClick: toggle },
-          { text: '电池正负极对调', ghost: true, onClick: flipBat },
-          { text: '插入 / 拿出铁棒', ghost: true, onClick: toggleIron },
-          { text: '撒铁屑', ghost: true, onClick: sprinkle },
-          { text: '轻敲玻璃板', ghost: true, onClick: tap },
+          { text: 'القاطعة', ghost: true, onClick: toggle },
+          { text: 'تبديل قطبي البطارية', ghost: true, onClick: flipBat },
+          { text: 'إدخال / إخراج قضيب الحديد', ghost: true, onClick: toggleIron },
+          { text: 'نثر البرادة', ghost: true, onClick: sprinkle },
+          { text: 'نقر اللوح الزجاجي', ghost: true, onClick: tap },
           // 用安培定则要看清线圈前面那几匝导线里电流往哪边走（近看时先把玻璃板上的铁屑藏起来，免得挡住线圈）
-          { text: '凑近看线圈的电流方向', ghost: true, onClick: () => { fl.mesh.visible = false; look([-0.03, CR + 0.004, 0], [0.1, 0.25, 1], 0.12, () => { fl.mesh.visible = true; back(); }); ui.status('凑近看：线圈<b>朝着你的这一面</b>，导线里的电流（红色小箭头、流动的小点）是往上走还是往下走？右手握住螺线管，四指指向电流的方向，大拇指所指的那端就是 N 极。点空白处回去（铁屑会重新出现）。'); } },
+          { text: 'الاقتراب لرؤية جهة التيار في اللفّات', ghost: true, onClick: () => { fl.mesh.visible = false; look([-0.03, CR + 0.004, 0], [0.1, 0.25, 1], 0.12, () => { fl.mesh.visible = true; back(); }); ui.status('انظر عن قرب: في <b>وجه الوشيعة المقابل لك</b>، هل يصعد التيار في السلك (الأسهم الحمراء الصغيرة والنقاط المتحركة) أم ينزل؟ اقبض على الوشيعة بيدك اليمنى، والأصابع الأربعة باتجاه التيار، فيكون الطرف الذي يشير إليه الإبهام هو القطب N. انقر على مكان فارغ لتعود (وستظهر البرادة من جديد).'); } },
         ]);
         // 安培定则：看电流的环绕方向，判断哪端是 N 极
-        const quiz = buttons([{ text: '左端是 N 极', ghost: true, onClick: () => answer(-1) }, { text: '右端是 N 极', ghost: true, onClick: () => answer(1) }]);
+        const quiz = buttons([{ text: 'الطرف الأيسر هو القطب N', ghost: true, onClick: () => answer(-1) }, { text: 'الطرف الأيمن هو القطب N', ghost: true, onClick: () => answer(1) }]);
         const answer = (k) => {
-          if (!S.on) return ui.status('先通电。');
-          if (k !== north()) return ui.status('用<b>右手</b>握住螺线管，四指指向线圈中电流的方向（看黄色的电流点怎样绕），拇指所指的那端就是 N 极。再看一看。');
+          if (!S.on) return ui.status('مرّر التيار أولاً.');
+          if (k !== north()) return ui.status('اقبض على الوشيعة بيدك <b>اليمنى</b>، والأصابع الأربعة باتجاه التيار في اللفّات (انظر كيف تدور نقاط التيار الصفراء)، فيكون الطرف الذي يشير إليه الإبهام هو القطب N. انظر مرة أخرى.');
           S.seen.add(`q${S.flip}${S.wind}`); endTags.forEach((t) => (t._shown = true));
-          ui.status('对！右手握住螺线管，四指沿电流方向，拇指指的那端是 N 极——这就是<b>安培定则</b>。小磁针的指向也是这样。');
+          ui.status('صحيح! نقبض على الوشيعة باليد اليمنى، والأصابع الأربعة باتجاه التيار، فيشير الإبهام إلى القطب N؛ وهذه هي <b>قاعدة اليد اليمنى</b>. وكذلك تدل عليه اتجاهات الإبر الصغيرة.');
           if ([...S.seen].filter((x) => x.startsWith('q')).length >= 2) W.goal.done('ampere');
         };
-        ui.controls.append(note('<b>点开关</b>通电；<b>点电池盒</b>把正负极对调；<b>点铁棒</b>插进螺线管；<b>拖小磁针</b>换位置；<b>点铁屑瓶</b>撒铁屑、<b>点玻璃板</b>敲一敲。面板按钮也能做。'), btns.el, wind.el, ln.el, note('<b>安培定则</b>：看电流在线圈里怎么绕，判断——'), quiz.el);
-        W = { status: (m) => ui.status(m), sync: () => { endTags.forEach((t) => (t._shown = false)); }, goal: goals(ui, [['off', '通电、断电，看小磁针的变化'], ['filings', '撒铁屑看通电螺线管外部磁场的样子'], ['reverse', '通电时把电池正负极对调'], ['ampere', '用安培定则判断两次 N 极在哪端'], ['iron', '插入铁棒']]) };
-        ui.status('螺线管还没通电，小磁针都指南北（受地磁场作用）。<b>点开关</b>通电。');
+        ui.controls.append(note('<b>انقر على القاطعة</b> لتمرير التيار؛ و<b>انقر على علبة البطارية</b> لتبديل القطبين؛ و<b>انقر على قضيب الحديد</b> لإدخاله في الوشيعة؛ و<b>اسحب إبرة مغناطيسية</b> لتغيّر موضعها؛ و<b>انقر على قارورة البرادة</b> لتنثرها، و<b>على اللوح الزجاجي</b> لتنقره. ويمكنك أيضاً استعمال أزرار اللوحة.'), btns.el, wind.el, ln.el, note('<b>قاعدة اليد اليمنى</b>: انظر كيف يدور التيار في اللفّات، واحكم…'), quiz.el);
+        W = { status: (m) => ui.status(m), sync: () => { endTags.forEach((t) => (t._shown = false)); }, goal: goals(ui, [['off', 'مرّر التيار واقطعه، وراقب تغيّر الإبر الصغيرة'], ['filings', 'انثر البرادة لترى شكل الحقل خارج الوشيعة التي يمر فيها تيار'], ['reverse', 'بدّل قطبي البطارية والتيار مارّ'], ['ampere', 'حدّد بقاعدة اليد اليمنى طرف القطب N في المرتين'], ['iron', 'أدخل قضيب الحديد']]) };
+        ui.status('لا يمر تيار في الوشيعة بعد، والإبر الصغيرة كلها تشير إلى الشمال والجنوب (بتأثير الحقل الأرضي). <b>انقر على القاطعة</b> لتمرير التيار.');
       },
       update(dt) {
         S.t += dt;
@@ -186,7 +186,7 @@ export default {
         for (const c of cps) c.update(fieldAt(P, c.position.x, c.position.z).map((v) => v * 1), dt, EARTH);
         fl.update(dt);
         iron.position.lerp(S.iron ? ironIn : ironHome, Math.min(1, dt * 6));
-        ironTag.loc(group, iron.position.x + CL / 2 + 0.03, iron.position.y, iron.position.z).text(S.iron ? '' : '铁棒');
+        ironTag.loc(group, iron.position.x + CL / 2 + 0.03, iron.position.y, iron.position.z).text(S.iron ? '' : 'قضيب حديد');
         // 电流点（初始从正极经左端流入线圈，经右端和开关回到负极）
         const m = new THREE.Matrix4();
         placeArrows();

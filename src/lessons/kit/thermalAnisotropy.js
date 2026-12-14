@@ -2,10 +2,10 @@
 // Jannettaz (1873), pp. 13–14, 53: one specimen had thermal-ellipse axis ratio 1.08.
 // kx/ky = 1.08²; the absolute 2.4 W/(m K) scale is nominal, not that measurement.
 export const THERMAL_SAMPLES = Object.freeze([
-  Object.freeze({ id: 'glass', name: '玻璃片', kx: 1.2, ky: 1.2, thickness: 0.00045, rho: 2500, cp: 800 }),
+  Object.freeze({ id: 'glass', name: 'صفيحة زجاج', kx: 1.2, ky: 1.2, thickness: 0.00045, rho: 2500, cp: 800 }),
   Object.freeze({
     id: 'mica',
-    name: '云母解理片（指定晶向样片）',
+    name: 'صفيحة ميكا مفلوقة (عينة باتجاه بلّوري محدد)',
     kx: 2.4 * 1.08 ** 2,
     ky: 2.4,
     thickness: 0.0003,
@@ -48,7 +48,7 @@ export class ThermalAnisotropy {
       p.meltLow <= p.ambient ||
       [p.waxMassArea, p.waxCp, p.latent, p.surfaceLoss, p.power, p.ironLoss, p.contactG].some((x) => x < 0)
     )
-      throw new RangeError('传热参数无效');
+      throw new RangeError('معاملات انتقال الحرارة غير صالحة');
     this.dx = p.side / p.n;
     this.area = this.dx ** 2;
     this.plates = THERMAL_SAMPLES.map((m) => ({
@@ -72,7 +72,7 @@ export class ThermalAnisotropy {
     }
   }
   setPower(on) {
-    if (typeof on !== 'boolean') throw new RangeError('电源状态无效');
+    if (typeof on !== 'boolean') throw new RangeError('حالة التيار غير صالحة');
     this.on = on;
   }
   temperature(e, s) {
@@ -95,7 +95,7 @@ export class ThermalAnisotropy {
         Math.abs(x) > this.p.side / 2 ||
         Math.abs(y) > this.p.side / 2)
     )
-      throw new RangeError('接触位置无效');
+      throw new RangeError('موضع التلامس غير صالح');
     if (index === null) {
       this.contact = null;
       this.weights = [];
@@ -119,7 +119,7 @@ export class ThermalAnisotropy {
     for (const pair of this.weights) pair[1] /= sum;
   }
   advance(dt) {
-    if (!Number.isFinite(dt) || dt < 0) throw new RangeError('时间步无效');
+    if (!Number.isFinite(dt) || dt < 0) throw new RangeError('خطوة الزمن غير صالحة');
     if (!dt) return;
     const p = this.p,
       n = p.n,

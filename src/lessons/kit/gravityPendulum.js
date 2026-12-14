@@ -44,7 +44,7 @@ export function pendulumSeries(samples) {
         !Number.isFinite(s.l) || s.l <= 0 || !Number.isFinite(s.t) || s.t <= 0 || !Number.isInteger(s.n) || s.n <= 0,
     )
   )
-    throw new RangeError('至少需要三组有效摆长、总时间和全振动次数');
+    throw new RangeError('يلزم ثلاث مجموعات صالحة على الأقل من طول النواس والزمن الكلي وعدد الاهتزازات الكاملة');
   const rows = samples.map((s) => {
     const estimate = pendulumEstimate(s.l, s.t, s.n);
     return { l: s.l, t: s.t, n: s.n, ...estimate, squared: estimate.period ** 2 };
@@ -53,7 +53,7 @@ export function pendulumSeries(samples) {
     const xMean = rows.reduce((sum, r) => sum + r.l, 0) / rows.length;
     const yMean = rows.reduce((sum, r) => sum + r[key], 0) / rows.length;
     const xx = rows.reduce((sum, r) => sum + (r.l - xMean) ** 2, 0);
-    if (xx < 1e-12) throw new RangeError('摆长不能全部相同');
+    if (xx < 1e-12) throw new RangeError('يجب ألا تكون أطوال النواس كلها متساوية');
     const slope = rows.reduce((sum, r) => sum + (r.l - xMean) * (r[key] - yMean), 0) / xx;
     const intercept = yMean - slope * xMean;
     const residuals = rows.map((r) => r[key] - (slope * r.l + intercept));

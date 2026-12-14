@@ -42,10 +42,10 @@ export function thermalAnisotropyRig() {
     wax.position.set(x, 0.19055, 0);
     wax.name = i ? 'mica-wax' : 'glass-wax';
     group.add(wax);
-    label(i ? '云母·指定晶向' : '玻璃', x, -0.064);
+    label(i ? 'ميكا · اتجاه بلّوري محدد' : 'زجاج', x, -0.064);
     return { sheet, wax, texture: tex };
   });
-  label('薄层石蜡 · 背面加热', 0, 0.085, 0.19);
+  label('طبقة رقيقة من الشمع · تسخين من الخلف', 0, 0.085, 0.19);
   block(group, 0.3, 0.003, 0.055, 0, 0.0015, 0, 0xb8ada0);
   for (const z of [-0.022, 0.022]) block(group, 0.3, 0.004, 0.002, 0, 0.005, z, 0x92999b);
   const carriage = new THREE.Group();
@@ -70,7 +70,7 @@ export function thermalAnisotropyRig() {
   const power = block(group, 0.072, 0.026, 0.052, 0.135, 0.013, 0.123, 0x667b78);
   const button = block(group, 0.025, 0.006, 0.018, 0.135, 0.029, 0.126, 0x48534e);
   button.name = 'heater-power';
-  label('电源', 0.135, 0.164, 0.06);
+  label('التيار', 0.135, 0.164, 0.06);
   const legend = textPlate('20 W', { w: 0.05, h: 0.013, color: '#f6f0db', font: 'bold 85px sans-serif' });
   legend.position.set(0.135, 0.014, 0.1495);
   group.add(legend);

@@ -12,9 +12,9 @@ const fixed = [
   ['S.a', 'E.-'],
 ];
 const links = [
-  ['E.+', 'A.0.6', '断开开关，从电池红柱拖线到电流表的 0.6 A 柱，把电流表串入负载支路。'],
-  ['V.3', 'E.+', '电流表已串入。把电压表的 3 V 柱接到电池正极。'],
-  ['V.-', 'S.b', '把电压表黑柱接到开关右柱。这样，电压表就并在电流表和滑动变阻器组成的串联支路两端。'],
+  ['E.+', 'A.0.6', 'افتح القاطعة، واسحب سلكاً من المربط الأحمر للبطارية إلى مربط \u20660.6 A\u2069 في مقياس الأمبير، لتصل مقياس الأمبير على التسلسل في فرع الحمل.'],
+  ['V.3', 'E.+', 'وُصل مقياس الأمبير على التسلسل. صِل مربط \u20663 V\u2069 في مقياس الفولت بالقطب الموجب للبطارية.'],
+  ['V.-', 'S.b', 'صِل المربط الأسود لمقياس الفولت بالمربط الأيمن للقاطعة. وهكذا يصبح مقياس الفولت موصولاً على التفرع بين طرفي الفرع المؤلف من مقياس الأمبير والمقاومة المتغيرة على التسلسل.'],
 ];
 const readingTolerance = meter => meter.range / 30 * 0.55;
 function bestLine(points) {
@@ -27,19 +27,19 @@ function bestLine(points) {
 }
 export default {
   id: 'batteryemf',
-  fig: '图12.3-1',
-  title: '电池电动势和内阻的测量',
-  stampText: '测量',
+  fig: '',
+  title: 'قياس القوة المحركة الكهربائية لبطارية ومقاومتها الداخلية',
+  stampText: 'قياس',
   predict: {
-    q: '怎样用两块电表测出一节旧干电池的电动势和内阻？先猜一猜：减小外电阻，电流增大，路端电压会怎样变？',
-    options: ['升高', '降低', '保持不变'],
+    q: 'كيف نقيس بمقياسين القوة المحركة الكهربائية لعمود جاف قديم ومقاومته الداخلية؟ خمّن أولاً: إذا أنقصنا المقاومة الخارجية فازدادت شدة التيار، فكيف يتغير التوتر بين طرفي المولّد؟',
+    options: ['يرتفع', 'ينخفض', 'يبقى ثابتاً'],
     answer: 1,
   },
   conclusion: {
     page: 94, rect: [217.39, 533.68, 531.74, 739.31],
-    quote: '直线与U坐标轴的交点值表示断路时的路端电压，这时的电压U 等于电源的电动势E。……另外，如果从直线方程U＝－ I r ＋E的角度理解，通过求解U-I图像斜率的绝对值也可以求出电源的内阻r……',
-    why: '电源有内阻，路端电压 U = E − Ir。电压表的内阻远大于负载电阻，本实验近似用电流表读数表示电源电流。测量范围内取多组点，再把拟合直线延长到 I = 0；求斜率时取直线上相距较远的两点。',
-    src: '课本第 90 页 · 第十二章 第3节 实验：电池电动势和内阻的测量',
+    quote: 'قيمة نقطة تقاطع المستقيم مع محور U تمثل التوتر بين طرفي المولّد عندما تكون الدارة مفتوحة، وعندئذ يساوي التوتر U القوة المحركة الكهربائية للمولّد E. … ومن جهة أخرى، إذا فهمنا الأمر من معادلة المستقيم \u2066U = −Ir + E\u2069، يمكننا أيضاً حساب المقاومة الداخلية للمولّد r من القيمة المطلقة لميل المخطط \u2066U-I\u2069…',
+    why: 'للمولّد مقاومة داخلية، والتوتر بين طرفيه \u2066U = E − Ir\u2069. ومقاومة مقياس الفولت الداخلية أكبر بكثير من مقاومة الحمل، لذا نعدّ في هذه التجربة قراءة مقياس الأمبير تقريباً شدة تيار المولّد. نأخذ عدة نقاط ضمن مجال القياس، ثم نمدّ المستقيم الموافق حتى \u2066I = 0\u2069؛ ولحساب الميل نأخذ نقطتين متباعدتين على المستقيم.',
+    src: 'الكهرباء · القوة المحركة الكهربائية',
   },
   create(ctx) {
     const group = new THREE.Group();
@@ -74,37 +74,37 @@ export default {
     let ui, near = null, first = null, aim = null, gripped = null, returning = null;
     let tested = false, mustOpen = false, line = null, zoomAxis = false;
     const bar = lessonBar({ ...ctx, group, back: leave, steps: [
-      { id: 'wire', title: '接两块表', todo: links[0][2], target: () => aim },
-      { id: 'power', title: '大阻值试测', todo: '先增大电阻，限制合闸时的电流。', target: () => aim },
-      { id: 'measure', title: '调阻读表', todo: '逐次减小电阻，记录至少四组电流和路端电压。', target: () => aim },
-      { id: 'graph', title: '从图求 E、r', todo: '断开开关，用各组读数作直线，求电动势和内阻。', target: () => aim },
+      { id: 'wire', title: 'صِل المقياسين', todo: links[0][2], target: () => aim },
+      { id: 'power', title: 'تجربة بمقاومة كبيرة', todo: 'زد المقاومة أولاً، لتحدّ من شدة التيار عند الإغلاق.', target: () => aim },
+      { id: 'measure', title: 'غيّر المقاومة واقرأ المقياسين', todo: 'أنقص المقاومة مرة بعد مرة، وسجّل أربع مجموعات على الأقل من شدة التيار والتوتر بين طرفي المولّد.', target: () => aim },
+      { id: 'graph', title: 'احسب E وr من المخطط', todo: 'افتح القاطعة، وارسم بالقراءات مستقيماً، واحسب القوة المحركة الكهربائية والمقاومة الداخلية.', target: () => aim },
     ] });
     const say = (msg, obj = null) => { aim = obj; bar.say(msg); };
-    const meterName = m => m === A ? '电流表' : '电压表';
+    const meterName = m => m === A ? 'مقياس الأمبير' : 'مقياس الفولت';
     const field = name => h('input', { type: 'number', inputmode: 'decimal', step: 'any', 'aria-label': name,
       style: 'width:5em;padding:4px;font:inherit' });
     const button = (text, fn) => h('button', { type: 'button', class: 'go', onclick: fn }, text);
-    const readField = field('表盘读数'), readLabel = h('span');
+    const readField = field('قراءة اللوحة'), readLabel = h('span');
     const readForm = h('form', { hidden: true, onsubmit(e) { e.preventDefault(); submitReading(); } },
-      h('label', {}, readLabel, readField), h('button', { class: 'go', type: 'submit' }, '记下读数'));
-    const records = table(['组', 'I / A', 'U / V']);
+      h('label', {}, readLabel, readField), h('button', { class: 'go', type: 'submit' }, 'سجّل القراءة'));
+    const records = table(['المجموعة', 'I / A', 'U / V']);
     const plot = chart({ x: { label: 'I / A', min: 0, max: 0.6 }, y: { label: 'U / V', min: 0, max: 1.6 },
       preserveAspect: true, height: 180, series: [
         { points: fitted, color: '#975336' }, { points, dots: true, line: false, color: '#28656f' },
       ] });
-    const axes = button('展开电压刻度', () => { zoomAxis = !zoomAxis; drawPlot(); });
-    const fit = button('画趋势直线', fitLine);
-    const eField = field('电动势 E'), rField = field('内阻 r');
+    const axes = button('وسّع تدريج التوتر', () => { zoomAxis = !zoomAxis; drawPlot(); });
+    const fit = button('ارسم مستقيم الاتجاه', fitLine);
+    const eField = field('القوة المحركة الكهربائية E'), rField = field('المقاومة الداخلية r');
     const estimates = h('form', { hidden: true, onsubmit(e) { e.preventDefault(); accept(); } },
       h('label', {}, 'E / V ', eField), h('label', {}, '　r / Ω ', rField),
-      h('button', { type: 'submit', class: 'go' }, '核对读图'));
+      h('button', { type: 'submit', class: 'go' }, 'تحقق من قراءة المخطط'));
     const result = h('div', { style: 'margin:10px 0;font-size:15px;line-height:1.6;color:#393e43;white-space:pre-line' });
     const extrapolation = note('');
     extrapolation.hidden = true;
     const graphActions = h('div', { hidden: true }, extrapolation, h('div', { class: 'btn-row', style: 'margin-bottom:9px' }, axes, fit), estimates, result);
-    const diagram = h('canvas', { width: 360, height: 150, 'aria-label': '图12.3-1 的测量电路',
+    const diagram = h('canvas', { width: 360, height: 150, 'aria-label': 'دارة القياس',
       style: 'display:block;width:100%;height:auto' });
-    const diagramBox = h('div', {}, diagram, note('图 12.3-1　电流表串联，电压表并联'));
+    const diagramBox = h('div', {}, diagram, note('مقياس الأمبير على التسلسل، ومقياس الفولت على التفرع'));
     function drawCircuit() {
       const g = diagram.getContext('2d');
       g.fillStyle = '#fbf8f1'; g.fillRect(0, 0, 360, 150);
@@ -139,38 +139,38 @@ export default {
       if (bar.has('measure') && !sw.closed) {
         graphActions.hidden = false;
         ui.fold(false);
-        return say(line ? slopePrompt() : '开关已断开。展开电压刻度，观察各点的分布，再画趋势直线。');
+        return say(line ? slopePrompt() : 'القاطعة مفتوحة. وسّع تدريج التوتر، وارصد توزّع النقاط، ثم ارسم مستقيم الاتجاه.');
       }
       graphActions.hidden = true;
       const stillUnsafe = missing || extra || A.over || V.over || A.reverse || V.reverse || (!tested && load.pos < 0.85);
       if (sw.closed && (mustOpen || stillUnsafe)) {
-        if (mustOpen && !stillUnsafe) return say('先断开开关，确认接线和阻值后再合闸。', knob);
+        if (mustOpen && !stillUnsafe) return say('افتح القاطعة أولاً، وتأكد من الوصل وقيمة المقاومة، ثم أغلقها.', knob);
         mustOpen = true;
-        const fault = A.over || V.over ? '指针越过满刻度了' : A.reverse || V.reverse ? '指针反偏了' :
-          missing || extra ? '接线还不能测量' : '接入电阻偏小，起始电流偏大';
-        return say(fault + '。断开开关，检查接线或增大电阻。', knob);
+        const fault = A.over || V.over ? 'تجاوز المؤشر نهاية التدريج' : A.reverse || V.reverse ? 'انحرف المؤشر بالاتجاه المعاكس' :
+          missing || extra ? 'الوصل لا يسمح بالقياس بعد' : 'المقاومة الموصولة صغيرة، والتيار في البداية كبير';
+        return say(fault + '. افتح القاطعة، وتحقّق من الوصل أو زد المقاومة.', knob);
       }
       if (missing || extra) {
         tested = false;
         bar.undo('wire', 'power');
         diagramBox.hidden = false;
-        return extra ? say('有接线柱接错了。点错线拆下，再按电路图连接。') : say(missing[2], cap(missing[0]));
+        return extra ? say('أحد المرابط موصول خطأً. انقر على السلك الخاطئ لتنزعه، ثم صِل بحسب مخطط الدارة.') : say(missing[2], cap(missing[0]));
       }
       bar.done('wire');
       if (!sw.closed) return load.pos < 0.85 && !tested
-        ? say('两表已接好。向右拖滑片，先用较大电阻限制合闸电流。', grip)
-        : say('点刀柄合闸，两表的指针偏转就能读数。', knob);
+        ? say('وُصل المقياسان. اسحب الزالقة نحو اليمين، لتحدّ أولاً بمقاومة كبيرة من تيار الإغلاق.', grip)
+        : say('انقر على ذراع القاطعة لإغلاقها، فينحرف مؤشرا المقياسين وتمكن القراءة.', knob);
       tested = true;
       bar.done('power');
       diagramBox.hidden = true;
-      if (bar.has('measure')) return say('各组读数已拉开，断开开关后用图线求电动势和内阻。', knob);
-      say(points.length ? '点表盘，读同一滑片位置的电流和路端电压。' :
-        '两根指针都偏转了。点一块表盘，读出同一滑片位置的电流和路端电压。', A.dial);
+      if (bar.has('measure')) return say('تباعدت القراءات، فافتح القاطعة واحسب القوة المحركة والمقاومة الداخلية من المخطط.', knob);
+      say(points.length ? 'انقر على لوحة المقياس، واقرأ شدة التيار والتوتر عند موضع الزالقة نفسه.' :
+        'انحرف المؤشران كلاهما. انقر على لوحة أحد المقياسين، واقرأ شدة التيار والتوتر بين طرفي المولّد عند موضع الزالقة نفسه.', A.dial);
     }
     function closeView() { near = null; ctx.back(); bar.near(false); readForm.hidden = true; }
     function leave() {
       closeView();
-      if (first) say('保持滑片不动，点另一块表补全这一组。', first.meter === A ? V.dial : A.dial);
+      if (first) say('أبقِ الزالقة ثابتة، وانقر على المقياس الآخر لتكمل هذه المجموعة.', first.meter === A ? V.dial : A.dial);
       else changed(c);
     }
     function inspect(m) {
@@ -184,65 +184,65 @@ export default {
       ui.fold(false);
       readForm.hidden = false;
       readField.value = '';
-      readLabel.textContent = m === A ? '电流 I / A　' : '路端电压 U / V　';
-      say(m === A ? '接的是 0.6 A 量程，读内圈刻度，估读到相邻刻线之间。' : '接的是 3 V 量程，读内圈刻度，估读到相邻刻线之间。');
+      readLabel.textContent = m === A ? 'شدة التيار \u2066I / A\u2069　' : 'التوتر بين طرفي المولّد \u2066U / V\u2069　';
+      say(m === A ? 'الموصول هو مجال \u20660.6 A\u2069، فاقرأ التدريج الداخلي، وقدّر بين خطين متجاورين.' : 'الموصول هو مجال \u20663 V\u2069، فاقرأ التدريج الداخلي، وقدّر بين خطين متجاورين.');
     }
     function submitReading() {
       if (!near || !ready()) return;
       const m = near, unit = m === A ? ' A' : ' V', tolerance = readingTolerance(m);
       const value = readField.valueAsNumber;
-      if (!Number.isFinite(value)) return say('先把指针所指的数填进读数框。');
+      if (!Number.isFinite(value)) return say('اكتب أولاً الرقم الذي يشير إليه المؤشر في إطار القراءة.');
       if (value < 0 || value > m.range || Math.abs(value - m.value) > tolerance) {
         const wrongRange = Math.abs(value / 5 - m.value) < tolerance;
-        return say(wrongRange ? '读到外圈了。接线柱选的是小量程，沿同一指针读内圈。' :
-          meterName(m) + '读数偏' + (value < m.value ? '小' : '大') + '。内圈每小格 ' + (m === A ? '0.02 A' : '0.1 V') + '，看指针落在哪两格之间。');
+        return say(wrongRange ? 'قرأت التدريج الخارجي. المربط المختار هو المجال الصغير، فاقرأ التدريج الداخلي على امتداد المؤشر نفسه.' :
+          meterName(m) + ': قراءتك ' + (value < m.value ? 'أصغر من الصحيح' : 'أكبر من الصحيح') + '. كل قسم صغير في التدريج الداخلي ⁦' + (m === A ? '0.02 A' : '0.1 V') + '⁩، فانظر بين أي قسمين يقع المؤشر.');
       }
       const reading = +value.toFixed(m === A ? 3 : 2);
       if (!first || first.meter === m) {
         first = { meter: m, value: reading };
         inspect(m === A ? V : A);
-        return say(meterName(m) + '读对了，约 ' + reading + unit + '。保持滑片不动，读另一块表的内圈刻度。');
+        return say(meterName(m) + ': قراءتك صحيحة، نحو ⁦' + reading + unit + '⁩. أبقِ الزالقة ثابتة، واقرأ التدريج الداخلي للمقياس الآخر.');
       }
       const i = m === A ? reading : first.value, u = m === V ? reading : first.value;
       first = null;
       closeView();
       if (points.some(p => Math.abs(p[0] - i) < 0.0199))
-        return say('这组电流和已有读数太接近。把滑片再移一段，让图上的点分开。', grip);
+        return say('شدة التيار في هذه المجموعة قريبة جداً من القراءات السابقة. حرّك الزالقة مسافة أخرى، لتتباعد النقاط على المخطط.', grip);
       const last = points[points.length - 1];
       points.push([i, u]);
       records.add([String(points.length), i.toFixed(3), u.toFixed(2)]);
       records.el.hidden = plot.el.hidden = false;
       const span = Math.max(...points.map(p => p[0])) - Math.min(...points.map(p => p[0]));
-      let trend = '第一组读数已落在图上。共取至少四组，让各点分开。';
+      let trend = 'وقعت المجموعة الأولى على المخطط. خذ أربع مجموعات على الأقل، واجعل النقاط متباعدة.';
       let remeasure = false;
       if (last) {
         const di = i - last[0], du = u - last[1];
         // 两次估读的偏差可方向相反。用记录精度比较，避免浮点减法把边界判作明显变化。
         remeasure = Math.abs(+di.toFixed(3)) <= 2 * readingTolerance(A) ||
           Math.abs(+du.toFixed(2)) <= 2 * readingTolerance(V) || di * du >= 0;
-        trend = remeasure ? '这两次的录入读数可能受估读影响。拉开电流间距再测一组。' :
-          '这两次的录入读数中，较大的电流对应较低的电压。';
+        trend = remeasure ? 'قد تتأثر القراءتان المسجلتان بالتقدير. باعد بين قيمتي شدة التيار وقِس مجموعة أخرى.' :
+          'في هاتين القراءتين، يقابل التيار الأكبر توتراً أصغر.';
       }
       if (points.length >= 4 && span >= 0.15) {
         bar.done('measure');
         line = null; fitted.length = 0;
         estimates.hidden = true; fit.hidden = false; eField.value = rField.value = '';
-        say(trend + '已记够四组，可断开开关，看各组点的整体趋势。', knob);
-      } else say(trend + (remeasure ? '' : '向左拖滑片减小电阻，再测一组。') +
-        (points.length >= 4 ? '让最大和最小电流至少相差 0.15 A。' : ''), grip);
+        say(trend + 'سُجّلت أربع مجموعات، فيمكنك فتح القاطعة ورؤية الاتجاه العام للنقاط.', knob);
+      } else say(trend + (remeasure ? '' : 'اسحب الزالقة نحو اليسار لتنقص المقاومة، وقِس مجموعة أخرى.') +
+        (points.length >= 4 ? 'اجعل الفرق بين أكبر شدة تيار وأصغرها \u20660.15 A\u2069 على الأقل.' : ''), grip);
       drawPlot();
     }
     const farI = () => Math.floor(Math.max(...points.map(p => p[0])) * 20) / 20;
-    const slopePrompt = () => '读 I = 0 处的电压得 E，再读虚线处的电压。用这段电压降除以 ' + farI().toFixed(2) + ' A 得 r。';
+    const slopePrompt = () => 'اقرأ التوتر عند ⁦I = 0⁩ فتحصل على E، ثم اقرأ التوتر عند الخط المتقطع. واقسم هبوط التوتر هذا على ⁦' + farI().toFixed(2) + ' A⁩ فتحصل على r.';
     function drawPlot() {
       plot.x.max = line && !zoomAxis ? Math.max(0.6, Math.ceil(10 * line.e / line.r) / 10) : 0.6;
       plot.y.min = zoomAxis && points.length ? Math.max(0, Math.floor((Math.min(...points.map(p => p[1])) - 0.06) * 10) / 10) : 0;
       plot.y.max = Math.max(1.6, line ? Math.ceil(line.e * 10) / 10 : 0);
-      axes.textContent = zoomAxis ? '查看完整坐标轴' : '展开电压刻度';
+      axes.textContent = zoomAxis ? 'اعرض المحورين كاملين' : 'وسّع تدريج التوتر';
       fitted.length = 0;
       extrapolation.hidden = !line || zoomAxis;
       if (line) {
-        extrapolation.textContent = '延长到 U = 0，横截距约为 ' + (line.e / line.r).toFixed(2) + ' A，这是从图线推算的短路电流。';
+        extrapolation.textContent = 'بالمد حتى ⁦U = 0⁩ يكون التقاطع مع المحور الأفقي نحو ⁦' + (line.e / line.r).toFixed(2) + ' A⁩، وهذا تيار القِصَر المستنتج من المخطط.';
         const right = Math.min(plot.x.max, (line.e - plot.y.min) / line.r);
         fitted.push([0, line.e], [right, line.e - right * line.r]);
       }
@@ -268,17 +268,17 @@ export default {
       if (!line || sw.closed || bar.finished) return;
       const e = eField.valueAsNumber, r = rField.valueAsNumber;
       if (!Number.isFinite(e) || Math.abs(e - line.e) > 0.04)
-        return say('再看纵轴。直线在 I = 0 处的高度才是电动势。');
+        return say('انظر إلى المحور العمودي مرة أخرى. ارتفاع المستقيم عند \u2066I = 0\u2069 هو القوة المحركة الكهربائية.');
       if (!Number.isFinite(r) || Math.abs(r - line.r) > 0.16)
-        return say('电动势读对了。取下降的电压差，除以正的电流增量，内阻应为正值。');
+        return say('قراءة القوة المحركة صحيحة. خذ فرق التوتر الهابط، واقسمه على الزيادة الموجبة في شدة التيار، فتكون المقاومة الداخلية موجبة.');
       const i = farI(), u = line.e - i * line.r;
-      result.textContent = '本轮读数的拟合直线随电流增大而下降。\n纵截距　E ≈ ' + line.e.toFixed(2) + ' V\n内阻　r = |ΔU/ΔI|\n≈ (' +
-        line.e.toFixed(2) + ' − ' + u.toFixed(2) + ') V / ' + i.toFixed(2) + ' A ≈ ' + line.r.toFixed(1) + ' Ω\n' +
-        `模拟依据课本第 90 页的 U = E − Ir。本课设定 E = ${cell.E} V，r = ${cell.r} Ω，滑动变阻器的最大阻值为 ${load.Rmax} Ω。`;
+      result.textContent = 'المستقيم الموافق لقراءات هذه الجولة يهبط بازدياد شدة التيار.\nالتقاطع مع المحور العمودي　⁦E ≈ ' + line.e.toFixed(2) + ' V⁩\nالمقاومة الداخلية　⁦r = |ΔU/ΔI|⁩\n⁦≈ (' +
+        line.e.toFixed(2) + ' − ' + u.toFixed(2) + ') V / ' + i.toFixed(2) + ' A ≈ ' + line.r.toFixed(1) + ' Ω⁩\n' +
+        `تعتمد المحاكاة على ⁦U = E − Ir⁩. القيم المضبوطة في هذا الدرس: ⁦E = ${cell.E} V⁩، و⁦r = ${cell.r} Ω⁩، وأكبر مقاومة للمقاومة المتغيرة ⁦${load.Rmax} Ω⁩.`;
       result.hidden = false;
       estimates.hidden = true;
       bar.done('graph');
-      say('截距给出断路时的电压，斜率的绝对值给出内阻。可以掀开课本结论了。');
+      say('التقاطع يعطي التوتر عندما تكون الدارة مفتوحة، والقيمة المطلقة للميل تعطي المقاومة الداخلية. يمكنك كشف استنتاج الكتاب.');
     }
     const tip = h('div', { class: 'hover-tip' });
     const canvas = document.getElementById('c');
@@ -290,12 +290,12 @@ export default {
       items.push(item);
       return item;
     };
-    for (const p of bench.posts) register(p.pick, 'post', () => sw.closed ? '点开关：先断电' : '拖动：连接接线柱', p.id);
-    register(knob, 'switch', () => sw.closed ? '点一下：断开开关' : '点一下：合上开关');
-    register(hinge.children[0], 'switch', () => sw.closed ? '点一下：断开开关' : '点一下：合上开关');
-    register(sw.group.children[0], 'switch', () => sw.closed ? '点一下：断开开关' : '点一下：合上开关');
-    register(grip, 'slider', () => '左右拖：改变电阻');
-    for (const m of [A, V]) register(m.dial, 'meter', () => '点一下：近看' + meterName(m), m);
+    for (const p of bench.posts) register(p.pick, 'post', () => sw.closed ? 'انقر على القاطعة: اقطع التيار أولاً' : 'اسحب: صِل المرابط', p.id);
+    register(knob, 'switch', () => sw.closed ? 'انقر: افتح القاطعة' : 'انقر: أغلق القاطعة');
+    register(hinge.children[0], 'switch', () => sw.closed ? 'انقر: افتح القاطعة' : 'انقر: أغلق القاطعة');
+    register(sw.group.children[0], 'switch', () => sw.closed ? 'انقر: افتح القاطعة' : 'انقر: أغلق القاطعة');
+    register(grip, 'slider', () => 'اسحب يميناً ويساراً: غيّر المقاومة');
+    for (const m of [A, V]) register(m.dial, 'meter', () => 'انقر: اقترب' + meterName(m), m);
     const objects = items.map(it => it.obj);
     function pick(ray) {
       const hit = ray.intersectObjects(objects, false)[0];
@@ -303,7 +303,7 @@ export default {
       const wire = ray.intersectObjects(c.wireGroup.children, false)[0]?.object.userData.wire;
       if (!wire) return null;
       const locked = bench.locked.has([wire.a, wire.b].sort().join('~'));
-      return { kind: 'wire', hint: () => sw.closed ? '点开关：先断电' : locked ? '点一下：查看固定线' : '点一下：拆下导线' };
+      return { kind: 'wire', hint: () => sw.closed ? 'انقر على القاطعة: اقطع التيار أولاً' : locked ? 'انقر: اعرض السلك الثابت' : 'انقر: انزع السلك' };
     }
     let pressed = null;
     function stopReturn() { returning = null; bench.temp.visible = false; }
@@ -320,7 +320,7 @@ export default {
         else if (hit.kind === 'slider') {
           const p = slideAt(ray);
           if (p) gripped = { offset: load.slider.position.x - p.x };
-        } else if (sw.closed) say('先断开开关，再改接导线。', knob);
+        } else if (sw.closed) say('افتح القاطعة أولاً، ثم غيّر وصل الأسلاك.', knob);
         else {
           wiring.down(ray, e);
           const next = topology().missing;
@@ -388,13 +388,13 @@ export default {
     }
     const tap = (name, obj) => ({ name, mouse: { kind: 'tap', obj }, run() { if (obj === knob) { sw.toggle(); changed(c); } else inspect(A); } });
     const drag = (name, obj, to, run) => ({ name, mouse: { kind: 'drag', obj, to }, run });
-    const setSlide = pos => drag('移动滑片', grip, () => load.group.position.clone().add(new THREE.Vector3((pos - 0.5) * load.L, grip.position.y, 0)),
+    const setSlide = pos => drag('حرّك الزالقة', grip, () => load.group.position.clone().add(new THREE.Vector3((pos - 0.5) * load.L, grip.position.y, 0)),
       () => { load.setPos(pos); changed(c); });
-    const qaRead = (m, wrong = false) => ({ name: wrong ? '错读大量程' : '登记' + meterName(m), run() {
-      if (near !== m) throw new Error('未进入相应表盘');
+    const qaRead = (m, wrong = false) => ({ name: wrong ? 'قراءة خاطئة للمجال الكبير' : 'سجّل' + meterName(m), run() {
+      if (near !== m) throw new Error('لم تُفتح لوحة المقياس المناسبة');
       readField.value = (m.value * (wrong ? 5 : 1)).toFixed(m === A ? 3 : 2);
       readForm.querySelector('button').click();
-      if ((near === m) !== wrong) throw new Error('读数反馈状态错误');
+      if ((near === m) !== wrong) throw new Error('حالة التغذية الراجعة للقراءة خاطئة');
     } });
     return {
       group, pointer, reset, toggles: ['steps'],
@@ -407,8 +407,8 @@ export default {
         document.body.append(tip);
         result.hidden = records.el.hidden = plot.el.hidden = true;
         ui.controls.append(readForm, diagramBox);
-        ui.data.append(note('模拟测量'), plot.el, graphActions, records.el);
-        ui.notes.append(button('全部重做', reset));
+        ui.data.append(note('قياس محاكى'), plot.el, graphActions, records.el);
+        ui.notes.append(button('أعِد كل شيء', reset));
         changed(c);
       },
       update(dt) {
@@ -422,18 +422,18 @@ export default {
         if (ui?.step !== 1 && tip.classList.contains('on')) hideTip();
       },
       debug: { bar, picks: { slider: grip }, qa: [
-        ...links.map(([a, b]) => drag('连线 ' + a + ' → ' + b, post(a).pick, () => c.terminalWorld(b),
+        ...links.map(([a, b]) => drag('وصل ' + a + ' → ' + b, post(a).pick, () => c.terminalWorld(b),
           () => { c.wire(a, b); c.solve(); changed(c); })),
-        tap('小阻值试合', knob), tap('断开后调整', knob), setSlide(0.98), tap('大阻值合闸', knob),
+        tap('إغلاق تجريبي بمقاومة صغيرة', knob), tap('التعديل بعد الفتح', knob), setSlide(0.98), tap('الإغلاق بمقاومة كبيرة', knob),
         ...[0.98, 0.50, 0.23, 0.095].flatMap((pos, k) => [
-          ...(k ? [setSlide(pos)] : []), tap('近看电流表', A.dial), ...(k ? [] : [qaRead(A, true)]), qaRead(A), qaRead(V),
+          ...(k ? [setSlide(pos)] : []), tap('اقترب من مقياس الأمبير', A.dial), ...(k ? [] : [qaRead(A, true)]), qaRead(A), qaRead(V),
         ]),
-        tap('测完断电', knob),
-        { name: '展开电压轴并作图', run() { axes.click(); fit.click(); if (!line || points.length !== 4) throw new Error('缺少读数或图线'); } },
-        { name: '由纵截距和斜率求参数', run() {
+        tap('اقطع التيار بعد القياس', knob),
+        { name: 'وسّع محور التوتر وارسم', run() { axes.click(); fit.click(); if (!line || points.length !== 4) throw new Error('تنقص القراءات أو المستقيم'); } },
+        { name: 'احسب الثوابت من التقاطع والميل', run() {
           eField.value = line.e.toFixed(2); rField.value = line.r.toFixed(2);
           estimates.querySelector('button').click();
-          if (!bar.finished || result.hidden) throw new Error('图线参数未核对');
+          if (!bar.finished || result.hidden) throw new Error('لم يُتحقّق من ثوابت المخطط');
         } },
       ] },
       dispose() { canvas.removeEventListener('pointerleave', hideTip); hideTip(); tip.remove(); bar.dispose(); },

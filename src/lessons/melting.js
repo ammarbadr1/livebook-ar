@@ -8,24 +8,24 @@ import { paint, hull, glassEdge } from '../live/ink.js';
 
 const START = 26;
 const SUBS = {
-  hypo: { name: '海波', mp: 48, cs: 1, cl: 1.4, L: 26, color: 0xf2f2ec, liquid: 0xe8f3f6 },
-  wax: { name: '石蜡', cs: 1.2, color: 0xf6eecf, liquid: 0xf2e6b8 },
+  hypo: { name: 'الهيبو', mp: 48, cs: 1, cl: 1.4, L: 26, color: 0xf2f2ec, liquid: 0xe8f3f6 },
+  wax: { name: 'شمع البارافين', cs: 1.2, color: 0xf6eecf, liquid: 0xf2e6b8 },
 };
 
 export default {
   id: 'melting',
-  fig: '图3.2-2',
-  title: '探究固体熔化时温度的变化规律',
+  fig: '',
+  title: 'استقصاء تغيّر درجة حرارة جسم صلب أثناء انصهاره',
   predict: {
-    q: '用酒精灯持续加热海波。<br>海波熔化的过程中，它的温度会怎样？',
-    hint: '课本第 64–65 页「实验」',
-    options: ['一直升高', '保持不变', '先降低后升高'],
+    q: 'نسخّن الهيبو باستمرار بمصباح كحولي.<br>كيف تتغير درجة حرارته أثناء انصهاره؟',
+    hint: 'الحرارة والغازات · التحولات الحرارية للمواد',
+    options: ['ترتفع باستمرار', 'تبقى ثابتة', 'تنخفض ثم ترتفع'],
     answer: 1,
   },
   conclusion: {
-    quote: '有些固体在熔化时尽管被不断加热，温度却保持不变，有固定的熔化温度，例如冰、海波、各种金属。这类固体叫作晶体。',
-    why: '晶体熔化时的温度叫作<b>熔点</b>（海波约 48 ℃）。海波在熔化前温度不断升高，熔化时温度保持不变，熔化后温度继续升高，熔化过程中要不断吸热。石蜡在熔化时，只要不断地吸热，温度就不断上升，没有固定的熔化温度——这类固体叫作<b>非晶体</b>。同一种晶体的凝固点和它的熔点相同。',
-    src: '课本第 64–66 页 · 第三章 第2节 熔化和凝固',
+    quote: 'بعض الأجسام الصلبة تبقى درجة حرارتها ثابتة أثناء انصهارها رغم التسخين المستمر، ولها درجة انصهار محددة، مثل الجليد والهيبو والمعادن. وتُسمّى هذه الأجسام الصلبة: أجساماً متبلورة.',
+    why: 'درجة الحرارة التي ينصهر عندها الجسم المتبلور تُسمّى <b>درجة الانصهار</b> (للهيبو نحو \u206648 ℃\u2069). ترتفع درجة حرارة الهيبو قبل الانصهار باستمرار، وتبقى ثابتة أثناء الانصهار، ثم تتابع الارتفاع بعده، ويمتص الحرارة باستمرار أثناء الانصهار. أما شمع البارافين فما دام يمتص الحرارة ترتفع درجة حرارته باستمرار أثناء انصهاره، وليس له درجة انصهار محددة؛ وتُسمّى هذه الأجسام <b>أجساماً غير متبلورة</b>. ودرجة تجمّد الجسم المتبلور تساوي درجة انصهاره.',
+    src: 'الحرارة والغازات · الانصهار والتجمّد',
   },
 
   create({ tag, look, back }) {
@@ -104,7 +104,7 @@ export default {
 
     // 直接点酒精灯：没点着就点火，点着了就熄灭（和纸卡上的按钮做同一件事）
     let lampTap = null, G_ask = null;
-    const tLamp = tag('点酒精灯点火', 'pill');
+    const tLamp = tag('انقر على المصباح الكحولي لإشعاله', 'pill');
     const pointer = draggable(group, [{ obj: lamp, onTap: () => lampTap?.() }], { taps: [{ obj: th, onTap: () => lookTh() }] });
     // 凑近看温度计：对准液柱顶端（温度计可能挂在别的组里，换算到实验的坐标）
     const lookTh = () => { group.updateMatrixWorld(true); const l = group.worldToLocal(th.localToWorld(new THREE.Vector3(0.006, th.yOf(S.T), 0))); look([l.x, l.y, l.z], [0.15, 0.05, 1], 0.09, () => back()); };
@@ -115,12 +115,12 @@ export default {
       size: { w: 0.30, d: 0.12, h: 0.32 },
       view: { elev: 12, azim: -24, lookY: 0.42, margin: 1.0 },
       mount(ui) {
-        const out = readout([{ key: 'T', label: '温度', unit: '℃', secret: true }, { key: 't', label: '加热时间', unit: 'min' }]);
-        const sub = seg('试管里装', ['海波（晶体）', '石蜡（非晶体）'], (_, k) => { S.sub = k ? 'wax' : 'hypo'; for (const g of grains) g.material.color.setHex(SUBS[S.sub].color); liq.material.color.setHex(SUBS[S.sub].liquid); reset(); });
-        const btn = buttons([{ text: '🔥 点燃酒精灯，开始记录', onClick: () => { if (S.t > 0 && !S.heat) { reset(); } S.heat = true; S.recording = true; } }, { text: '熄灭', ghost: true, onClick: () => { S.heat = false; } }]);
+        const out = readout([{ key: 'T', label: 'درجة الحرارة', unit: '℃', secret: true }, { key: 't', label: 'زمن التسخين', unit: 'min' }]);
+        const sub = seg('في أنبوب الاختبار', ['الهيبو (متبلور)', 'شمع البارافين (غير متبلور)'], (_, k) => { S.sub = k ? 'wax' : 'hypo'; for (const g of grains) g.material.color.setHex(SUBS[S.sub].color); liq.material.color.setHex(SUBS[S.sub].liquid); reset(); });
+        const btn = buttons([{ text: '🔥 أشعل المصباح الكحولي، وابدأ التسجيل', onClick: () => { if (S.t > 0 && !S.heat) { reset(); } S.heat = true; S.recording = true; } }, { text: 'أطفئ', ghost: true, onClick: () => { S.heat = false; } }]);
         lampTap = () => (S.heat ? btn.btns[1] : btn.btns[0]).click();
-        const ch = chart({ x: { label: '时间/min', min: 0, max: 15 }, y: { label: '温度/℃', min: 20, max: 80 }, series: [{ color: '#d9483b', points: [], dots: true }, { color: '#2f7fd8', points: [], dots: true }], fit: true, legend: '红：海波　蓝：石蜡（两条曲线都会留着，方便比较）' });
-        const tb = table(['时间/min', '温度/℃', '状态']);
+        const ch = chart({ x: { label: 'الزمن \u2066/min\u2069', min: 0, max: 15 }, y: { label: 'درجة الحرارة \u2066/℃\u2069', min: 20, max: 80 }, series: [{ color: '#d9483b', points: [], dots: true }, { color: '#2f7fd8', points: [], dots: true }], fit: true, legend: 'الأحمر: الهيبو　الأزرق: شمع البارافين (يبقى المنحنيان كلاهما، لتسهل المقارنة)' });
+        const tb = table(['الزمن \u2066/min\u2069', 'درجة الحرارة \u2066/℃\u2069', 'الحالة']);
         // 每到整分钟，计时暂停，学生读温度计、看试管里的状态，记一行
         const ask = buttons([0, 1, 2].map(() => ({ text: '', ghost: true, onClick: () => {} })));
         ask.el.hidden = true;
@@ -128,35 +128,35 @@ export default {
         G_ask = (m, T, state) => {
           const Tr = Math.round(T);
           const ts = [...new Set([Tr, Tr + 2, Tr - 2])].sort(() => Math.random() - 0.5);
-          q(`第 <b>${m} min</b>（计时暂停）：读温度计，现在是多少 ℃？`, ts.map((x) => `${x} ℃`), ts.indexOf(Tr), '再看看温度计液柱的顶端（每小格 1 ℃）。点温度计可以凑近看。', () => {
-            const states = S.sub === 'wax' ? ['固态', '变软、变稀', '液态'] : ['固态', '固液共存', '液态'];
+          q(`الدقيقة <b>\u2066${m} min\u2069</b> (التوقيت متوقف): اقرأ ميزان الحرارة، كم درجة الحرارة الآن بالـ ℃؟`, ts.map((x) => `${x} ℃`), ts.indexOf(Tr), 'انظر مرة أخرى إلى قمة عمود السائل في ميزان الحرارة (كل قسم صغير \u20661 ℃\u2069). انقر على الميزان لتقترب.', () => {
+            const states = S.sub === 'wax' ? ['صلبة', 'تلين وتميع', 'سائلة'] : ['صلبة', 'صلبة وسائلة معاً', 'سائلة'];
             const si = states.indexOf(state);
             const finish = () => {
               G.ch.series[S.sub === 'wax' ? 1 : 0].points.push([m, Tr]); G.ch.draw();
               G.tb.add([String(m), String(Tr), m % 2 ? '' : state]);
               out.reveal('T');
               S.paused = false;
-              if (m >= 15) { S.recording = false; S.heat = false; G.goal.done(S.sub); ui.status(S.sub === 'hypo' ? '看你画的曲线：海波熔化时有一段<b>水平</b>的线——温度保持不变，但酒精灯一直在加热，它一直在吸热。' : '看你画的曲线：石蜡的温度<b>一直在升高</b>，没有固定的熔化温度。'); }
-              else ui.status(`记下了第 ${m} min。继续加热……`);
+              if (m >= 15) { S.recording = false; S.heat = false; G.goal.done(S.sub); ui.status(S.sub === 'hypo' ? 'انظر إلى المنحني الذي رسمته: عند انصهار الهيبو يوجد جزء <b>أفقي</b>؛ أي أن درجة الحرارة ثابتة، مع أن المصباح الكحولي يسخّن باستمرار، فهو يمتص الحرارة باستمرار.' : 'انظر إلى المنحني الذي رسمته: درجة حرارة شمع البارافين <b>ترتفع باستمرار</b>، وليس له درجة انصهار محددة.'); }
+              else ui.status(`سُجّلت الدقيقة ${m}. تابع التسخين…`);
             };
             if (m % 2) return finish();      // 状态每 2 min 看一次，温度每分钟都读
-            q(`${Tr} ℃。再看试管里的${SUBS[S.sub].name}：它现在是什么状态？`, states, si, '凑近看看试管：还有没有固体颗粒？有没有液体？', finish);
+            q(`\u2066${Tr} ℃\u2069. انظر الآن إلى ${SUBS[S.sub].name} في أنبوب الاختبار: ما حالته الآن؟`, states, si, 'اقترب من أنبوب الاختبار: هل بقيت حبيبات صلبة؟ هل يوجد سائل؟', finish);
           });
         };
-        const lookBtn = buttons([{ text: '凑近看温度计', ghost: true, onClick: () => lookTh() }]);
-        ui.controls.append(sub.el, btn.el, ask.el, lookBtn.el, out.el, note('时间加快了：1 min 用 1.5 s 演示。每到整分钟计时会停一下，你读温度计、看状态，记一行。用“水浴法”加热，物质受热均匀、温度上升较慢，便于观察。'));
+        const lookBtn = buttons([{ text: 'اقترب من ميزان الحرارة', ghost: true, onClick: () => lookTh() }]);
+        ui.controls.append(sub.el, btn.el, ask.el, lookBtn.el, out.el, note('الزمن مسرَّع: الدقيقة الواحدة تُعرض في \u20661.5 s\u2069. عند كل دقيقة كاملة يتوقف التوقيت قليلاً، فتقرأ ميزان الحرارة، وترى الحالة، وتسجّل سطراً. ونسخّن بطريقة «الحمّام المائي»، فتسخن المادة بانتظام وترتفع درجة حرارتها ببطء، فيسهل الرصد.'));
         ui.data.append(ch.el, tb.el);
         G = {
           out, ch, tb, ui,
-          goal: goals(ui, [['hypo', '加热海波，直到全部熔化'], ['wax', '加热石蜡，对比两条曲线']]),
+          goal: goals(ui, [['hypo', 'سخّن الهيبو حتى ينصهر كله'], ['wax', 'سخّن شمع البارافين، وقارن المنحنيين']]),
           reset: () => { ch.series[S.sub === 'wax' ? 1 : 0].points = []; ch.draw(); tb.clear(); },
         };
         this._G = G;
-        ui.status('点燃酒精灯（点灯或按钮）。每到整分钟，读一次温度计、看一次状态。');
+        ui.status('أشعل المصباح الكحولي (بالنقر على المصباح أو بالزر). عند كل دقيقة كاملة اقرأ ميزان الحرارة مرة، وانظر إلى الحالة مرة.');
       },
       update(dt, t) {
         lamp.flame.setOn(S.heat);
-        tLamp.loc(group, lamp.position.x + 0.05, 0.03, 0.03).text(S.heat ? '点一下熄灭' : '点酒精灯点火');
+        tLamp.loc(group, lamp.position.x + 0.05, 0.03, 0.03).text(S.heat ? 'انقر لتطفئ' : 'انقر على المصباح الكحولي لإشعاله');
         lamp.flame.update(t);
         if (S.heat && !S.paused) {
           const SPEED = 1 / 1.5;      // 1.5 s = 1 min
@@ -178,7 +178,7 @@ export default {
         if (S.recording && !S.paused && S.t >= S.nextRead) {
           const m = Math.round(S.nextRead);
           S.t = S.nextRead; S.paused = true; S.nextRead += 1;
-          const state = S.sub === 'wax' ? (S.frac < 0.05 ? '固态' : S.frac < 0.95 ? '变软、变稀' : '液态') : S.frac <= 0.001 ? '固态' : S.frac < 0.999 ? '固液共存' : '液态';
+          const state = S.sub === 'wax' ? (S.frac < 0.05 ? 'صلبة' : S.frac < 0.95 ? 'تلين وتميع' : 'سائلة') : S.frac <= 0.001 ? 'صلبة' : S.frac < 0.999 ? 'صلبة وسائلة معاً' : 'سائلة';
           G_ask?.(m, S.T, state);
         }
       },

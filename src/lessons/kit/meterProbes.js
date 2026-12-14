@@ -151,7 +151,7 @@ export function meterProbes(
       plane: 'xz',
       offset: 0.008,
       keepOffset: true,
-      hint: '拖动' + (name === 'red' ? '红' : '黑') + '表笔，让金属尖端接触接线柱',
+      hint: 'اسحب المسبار ' + (name === 'red' ? 'الأحمر' : 'الأسود') + '، لتلامس رأسه المعدني المربط',
       onStart() {
         origin = p.handle.position.clone();
         originalTarget = p.target;

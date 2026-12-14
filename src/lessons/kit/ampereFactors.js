@@ -27,7 +27,7 @@ export class AmpereFactors {
         this.p.sourceOhms + this.p.ballastOhms + this.p.meterOhms + this.p.leadOhms > 0
       )
     )
-      throw new RangeError('装置参数无效');
+      throw new RangeError('ثوابت الجهاز غير صالحة');
     this.reset();
   }
   reset() {
@@ -37,16 +37,16 @@ export class AmpereFactors {
     this.connections = [1, 2];
   }
   setPosition(v) {
-    if (!Number.isFinite(v)) throw new RangeError('滑片位置无效');
+    if (!Number.isFinite(v)) throw new RangeError('موضع الزالقة غير صالح');
     this.position = Math.max(0, Math.min(1, v));
   }
   setClosed(v) {
-    if (typeof v !== 'boolean') throw new RangeError('开关状态无效');
+    if (typeof v !== 'boolean') throw new RangeError('حالة القاطعة غير صالحة');
     this.closed = v;
   }
   connect(red, black) {
     if (![red, black].every((i) => i === null || (Number.isInteger(i) && i >= 0 && i < 4)))
-      throw new RangeError('接线点无效');
+      throw new RangeError('نقطة الوصل غير صالحة');
     this.connections = [red, black];
   }
   get signedLength() {
@@ -88,7 +88,7 @@ export class AmpereFactors {
     ];
   }
   advance(dt) {
-    if (!(Number.isFinite(dt) && dt >= 0)) throw new RangeError('时间步无效');
+    if (!(Number.isFinite(dt) && dt >= 0)) throw new RangeError('خطوة الزمن غير صالحة');
     if (!dt) return;
     const n = Math.ceil(dt * 480),
       h = dt / n;

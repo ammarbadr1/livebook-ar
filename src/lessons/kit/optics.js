@@ -24,7 +24,7 @@ export function wavelengthColor(nm) {
   else r = 1;
   return new THREE.Color(r, g, b);
 }
-export const SPECTRUM = [{ nm: 680, name: '红' }, { nm: 610, name: '橙' }, { nm: 580, name: '黄' }, { nm: 530, name: '绿' }, { nm: 480, name: '蓝' }, { nm: 445, name: '靛' }, { nm: 410, name: '紫' }];
+export const SPECTRUM = [{ nm: 680, name: 'أحمر' }, { nm: 610, name: 'برتقالي' }, { nm: 580, name: 'أصفر' }, { nm: 530, name: 'أخضر' }, { nm: 480, name: 'أزرق' }, { nm: 445, name: 'نيلي' }, { nm: 410, name: 'بنفسجي' }];
 /** 玻璃的色散（柯西公式，夸大一点让颜色分得开） */
 export const glassN = (nm) => 1.5 + 12000 / (nm * nm) * 1.6;
 

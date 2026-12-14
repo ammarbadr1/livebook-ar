@@ -9,26 +9,26 @@ import { buttons, h, table } from './kit/ui.js';
 const names = ['B', 'A'];
 const homeX = (i) => i ? REST : -REST;
 const rounded = (v) => (Math.round(v * 5) / 5).toFixed(1);
-const goal = '比较两个挂钩在同一时刻受到的拉力。';
-const tryIt = '快拉、慢拉都可以：两个挂钩之间的这一对力，任何时刻都大小相等、方向相反（课本第 70 页用力传感器显示）。弹簧测力计的指针在慢拉、停住时读。';
-const pulled = 'B 钩受 A 向右的拉力 F，A 钩受 B 向左的拉力 F′。';
-const locked = '刚才拔销时两表还在受力，固定销留在原处。回零后可以换端。';
+const goal = 'قارن قوتي الشد المؤثرتين في الخطافين في اللحظة نفسها.';
+const tryIt = 'يمكنك الشد بسرعة أو ببطء: زوج القوتين بين الخطافين متساويتان شدةً ومتعاكستان جهةً في كل لحظة (وتُظهره مستشعرات القوة). أما مؤشر مقياس القوة النابضي فيُقرأ عند الشد البطيء أو عند التوقف.';
+const pulled = 'الخطاف B يخضع لقوة شد F من A نحو اليمين، والخطاف A يخضع لقوة شد \u2066F′\u2069 من B نحو اليسار.';
+const locked = 'عند نزع المسمار قبل قليل كان المقياسان ما زالا مشدودين، فبقي مسمار التثبيت في مكانه. بعد عودتهما إلى الصفر يمكنك تبديل الطرف.';
 
 export default {
   id: 'actionreaction',
-  fig: '图3.3-3',
-  title: '作用力与反作用力',
-  stampText: '实验',
+  fig: 'الصف التاسع · التجربة 4',
+  title: 'الفعل ورد الفعل',
+  stampText: 'تجربة',
   predict: {
-    q: '大人跟小孩掰手腕，很容易就把小孩的手压在桌面上。那么，他们施加给对方的力，大小相等吗？',
-    options: ['大人施加的力更大', '两个力一样大', '小孩施加的力更大'],
+    q: 'يتبارى رجل وطفل في ليّ الذراع، فيضغط الرجل يد الطفل على الطاولة بسهولة. هل القوتان اللتان يؤثر بهما كل منهما في الآخر متساويتان؟',
+    options: ['قوة الرجل أكبر', 'القوتان متساويتان', 'قوة الطفل أكبر'],
     answer: 1,
   },
   conclusion: {
     page: 73, rect: [63.78, 384.77, 378.81, 448.2],
-    quote: '牛顿经过研究指出： 两个物体之间的作用力和反作用力总是大小相等， 方向相反， 作用在同一条直线上。这就是牛顿第三定律 （Newton’s third law）。',
-    why: '掰手腕时，大人和小孩施加给对方的力也一样大。一个力作用在小孩的手上，另一个力作用在大人的手上。',
-    src: '课本第 69 页 · 第三章 第3节 牛顿第三定律',
+    quote: 'بيّن نيوتن أن قوتي الفعل ورد الفعل بين جسمين متساويتان دائماً شدةً، ومتعاكستان جهةً، ولهما حامل واحد. وهذا هو قانون نيوتن الثالث.',
+    why: 'في ليّ الذراع أيضاً تتساوى القوتان اللتان يؤثر بهما الرجل والطفل كلٌّ في الآخر. إحدى القوتين تؤثر في يد الطفل، والأخرى في يد الرجل.',
+    src: 'المنهاج: الصف التاسع · الميكانيك والطاقة · التجربة 4 — نموذج مُعرَّب عن مشروع Livebook',
   },
   create(ctx) {
     const plot = forcePlot(), rig = actionReactionRig(plot.texture);
@@ -40,7 +40,7 @@ export default {
       const label = ctx.tag(i ? 'F′' : 'F').loc(arrow, 0.78, 0, 0);
       label.el.style.cssText = `font:italic bold clamp(14px,1.3vw,20px) Georgia,serif;color:${COLORS[i]};margin:-12px 0 0 ${i ? -6 : 6}px;text-shadow:0 0 3px white`;
     });
-    const diagramLabel = ctx.tag('示意').loc(rig.arrows[0], 0, 0, 0);
+    const diagramLabel = ctx.tag('رسم توضيحي').loc(rig.arrows[0], 0, 0, 0);
     diagramLabel.el.style.cssText = 'font:12px/1.1 sans-serif;color:#49524b;margin-top:13px';
     const readings = rig.meters.map((m, i) => {
       const card = ctx.tag('', 'pill sticky');
@@ -52,7 +52,7 @@ export default {
     const toolbar = document.getElementById('viewctl');
     const chart = plot.texture.canvas;
     chart.style.cssText = 'width:100%;height:auto;display:block;margin:6px 0;border:1px solid #9aa79a';
-    chart.setAttribute('aria-label', '拉力随时间的变化');
+    chart.setAttribute('aria-label', 'تغيّر قوة الشد مع الزمن');
     function layout() {
       rig.monitor.visible = !narrow.matches;
       board.scale.z = narrow.matches ? 0.52 : 1;
@@ -62,7 +62,7 @@ export default {
     }
     layout();
     narrow.addListener(layout);
-    const rows = table(['轮次', '固定端', 'A / N', 'B / N']);
+    const rows = table(['الجولة', 'الطرف المثبّت', 'A / N', 'B / N']);
     let fixed = 0, state, panel, feedback, held = false, peak = 0;
     let unloading = null, pinHeld = false, returnPin = null;
     const pinHome = () => new THREE.Vector3(homeX(fixed), 0.026, AXIS_Z);
@@ -82,7 +82,7 @@ export default {
     const pulls = rig.meters.map((m, i) => ({
       obj: m.pick, plane: 'xz', offset: RING_Y, keepOffset: true, anchor: m.body,
       enabled: () => i !== fixed && !pinHeld && !returnPin,
-      hint: () => i !== fixed && panel?.step === 1 ? '拖提环：向外拉' : '',
+      hint: () => i !== fixed && panel?.step === 1 ? 'اسحب حلقة الرفع: شُدّ نحو الخارج' : '',
       onStart() {
         enter();
         held = true; unloading = null; peak = state.force;
@@ -100,7 +100,7 @@ export default {
         if (peak >= 0.1) {
           rows.add([String(rows.rows.length + 1), names[fixed], rounded(peak), rounded(peak)]);
           if (rows.rows.length === 1) { panel.unlock(); panel.need(''); }
-          say('这次两钩所受拉力的最大值都约为 ' + rounded(peak) + ' N。两表回零后，可把固定销拖到另一端。');
+          say('هذه المرة كانت القيمة العظمى لقوتي الشد في الخطافين كلتيهما نحو ' + rounded(peak) + ' N. بعد عودة المقياسين إلى الصفر يمكنك سحب مسمار التثبيت إلى الطرف الآخر.');
         }
         if (state.force > 1e-8)
           unloading = { x: handles[i].x, time: performance.now() };
@@ -108,7 +108,7 @@ export default {
     }));
     const pinDrag = {
       obj: rig.pinPick, anchor: rig.pin, plane: 'xz', offset: 0.026, keepOffset: true,
-      hint: () => panel?.step === 1 ? '拖固定销：换一端' : '',
+      hint: () => panel?.step === 1 ? 'اسحب مسمار التثبيت: بدّل الطرف' : '',
       enabled: () => !returnPin,
       onStart() {
         enter();
@@ -129,8 +129,8 @@ export default {
         const socket = handles.findIndex((h) => Math.hypot(p.x - h.x, p.z - h.z) < 0.048);
         if (moved && socket >= 0) {
           fixed = socket; draw();
-          say(names[fixed] + ' 已固定，现在可以拉 ' + names[1 - fixed] + '。');
-        } else if (moved) say('固定销没对准提环，回到了原来的销孔。');
+          say(names[fixed] + ' مثبّت الآن، ويمكنك شد ' + names[1 - fixed] + '.');
+        } else if (moved) say('مسمار التثبيت لم يكن مقابل حلقة الرفع، فعاد إلى ثقبه الأصلي.');
         if (moved) returnPin = { from: p.clone(), to: pinHome(), time: performance.now() };
       },
     };
@@ -155,8 +155,8 @@ export default {
         ui.status(goal);
         feedback = h('p', { class: 'status', 'aria-live': 'polite' });
         ui.controls.append(h('div', {}, h('p', { class: 'note' }, tryIt), chart, feedback));
-        ui.data.append(h('p', { class: 'note' }, '每次拉动时两钩所受拉力的最大值（约）'), rows.el,
-          buttons([{ text: '全部重做', ghost: true, onClick: reset }]).el);
+        ui.data.append(h('p', { class: 'note' }, 'القيمة العظمى لقوتي الشد في الخطافين في كل شدّة (تقريباً)'), rows.el,
+          buttons([{ text: 'إعادة كل شيء', ghost: true, onClick: reset }]).el);
       },
       update() {
         const now = performance.now();
@@ -181,29 +181,29 @@ export default {
       debug: {
         get state() { return { fixed, force: state.force, peak, samples: plot.samples, rows: rows.rows }; },
         qa: qaFlow(pointer, [
-          { name: '固定 B 拉 A', drag: pulls[1].obj, to: target(1, 2), wait: 0.6 },
-          { name: '加大拉力', drag: pulls[1].obj, to: target(1, 4), wait: 0.6 },
-          { name: '核对两组记录与卸载', run() {
-            check(rows.rows.length === 2 && state.force < 1e-8, '未记录或未卸载');
+          { name: 'تثبيت B وشد A', drag: pulls[1].obj, to: target(1, 2), wait: 0.6 },
+          { name: 'زيادة قوة الشد', drag: pulls[1].obj, to: target(1, 4), wait: 0.6 },
+          { name: 'تحقق من التسجيلين ومن إزالة الحمل', run() {
+            check(rows.rows.length === 2 && state.force < 1e-8, 'لم يُسجَّل أو لم يُزَل الحمل');
             for (let k = 0; k < 2; k++) {
               const row = rows.rows[k];
-              check(row[2] === row[3] && Math.abs(+row[2] - 2 * (k + 1)) <= 0.2, '双表示数有误');
+              check(row[2] === row[3] && Math.abs(+row[2] - 2 * (k + 1)) <= 0.2, 'خطأ في قراءتي المقياسين');
             }
-            check(plot.samples.some(s => s.b > 3.7) && plot.samples.every(s => s.a === -s.b), '曲线缺失或不对称');
+            check(plot.samples.some(s => s.b > 3.7) && plot.samples.every(s => s.a === -s.b), 'المنحني مفقود أو غير متناظر');
           } },
-          { name: '受力时尝试拔销', run() {
+          { name: 'محاولة نزع المسمار أثناء الشد', run() {
             pulls[1].onStart(); pulls[1].onDrag(target(1, 2)); pulls[1].onEnd();
             pinDrag.onStart(); pinDrag.onDrag(target(1)); pinDrag.onEnd(true);
-            check(fixed === 0 && feedback.textContent === locked && !pinHeld, '带载换端');
+            check(fixed === 0 && feedback.textContent === locked && !pinHeld, 'تبديل الطرف تحت الحمل');
           }, wait: 0.6 },
-          { name: '把固定销拖到两环之间', drag: rig.pinPick, to: new THREE.Vector3(0, 0.026, 0.16), wait: 0.5 },
-          { name: '核对固定销归位', run() { check(fixed === 0 && rig.pin.position.distanceTo(pinHome()) < 0.001, '固定销没有归位'); } },
-          { name: '换到 A 端固定', drag: rig.pinPick, to: target(1), wait: 0.5 },
-          { name: '固定 A 拉 B', drag: pulls[0].obj, to: target(0, 3), wait: 0.6 },
-          { name: '核对换端后受力', run() {
+          { name: 'سحب مسمار التثبيت إلى ما بين الحلقتين', drag: rig.pinPick, to: new THREE.Vector3(0, 0.026, 0.16), wait: 0.5 },
+          { name: 'تحقق من عودة مسمار التثبيت إلى مكانه', run() { check(fixed === 0 && rig.pin.position.distanceTo(pinHome()) < 0.001, 'مسمار التثبيت لم يعد إلى مكانه'); } },
+          { name: 'تثبيت الطرف A', drag: rig.pinPick, to: target(1), wait: 0.5 },
+          { name: 'تثبيت A وشد B', drag: pulls[0].obj, to: target(0, 3), wait: 0.6 },
+          { name: 'تحقق من القوى بعد تبديل الطرف', run() {
             const row = rows.rows[rows.rows.length - 1];
-            check(fixed === 1 && row[1] === 'A' && row[2] === row[3] && Math.abs(+row[2] - 3) <= 0.2, '换端后读数不符');
-            check(plot.samples.some(s => s.b > 2.7) && plot.samples.every(s => s.a === -s.b), '换端后方向有误');
+            check(fixed === 1 && row[1] === 'A' && row[2] === row[3] && Math.abs(+row[2] - 3) <= 0.2, 'القراءة غير مطابقة بعد تبديل الطرف');
+            check(plot.samples.some(s => s.b > 2.7) && plot.samples.every(s => s.a === -s.b), 'الجهة خاطئة بعد تبديل الطرف');
           } },
         ]),
       },

@@ -13,25 +13,25 @@ const NUT_C = 0.012, NUT_TRAVEL = 0.008, NUT_ROD = 0.026;     // 平衡螺母：
 const DIV = 0.2;                                   // 标尺的分度值（g）
 const TICK = 0.1;                                  // 分度盘上一小格对应左右两盘相差多少克
 const THETA_PER_G = 0.024 / TICK;                  // 相差 1 g，横梁稳定后转多少（弧度），超过就碰到限位
-const OBJECTS = [{ name: '橡皮', m: 23.4, color: 0xf6a3a8, size: 0.022 }, { name: '铅笔盒', m: 86.8, color: 0x5b8fd6, size: 0.04 }, { name: '金属块', m: 157.0, color: 0xb8c2cf, size: 0.026 }];
+const OBJECTS = [{ name: 'ممحاة', m: 23.4, color: 0xf6a3a8, size: 0.022 }, { name: 'علبة أقلام', m: 86.8, color: 0x5b8fd6, size: 0.04 }, { name: 'قطعة معدنية', m: 157.0, color: 0xb8c2cf, size: 0.026 }];
 
 export default {
   id: 'balance',
-  fig: '图6.1-4',
-  title: '用托盘天平测量物体的质量',
+  fig: '',
+  title: 'قياس الكتلة بالميزان ذي الكفتين',
   predict: {
-    q: '天平放好后，游码已经移到零刻度线处，可是指针偏向分度盘的<b>右侧</b>（就像现在这样）。<br>该怎样调节平衡螺母？',
-    hint: '课本第 143 页「练习与应用」第 3 题',
-    options: ['向左调', '向右调', '不用调螺母，往右盘加砝码'],
+    q: 'وُضع الميزان في مكانه، ونُقل الراكب إلى خط الصفر، لكن المؤشر ينحرف إلى <b>يمين</b> لوحة التدريج (كما الآن).<br>كيف نضبط برغي التوازن؟',
+    hint: 'الحركة والميكانيك · قياس الكتل',
+    options: ['نحرّكه نحو اليسار', 'نحرّكه نحو اليمين', 'لا نحرّك البرغي، بل نضيف أثقالاً إلى الكفة اليمنى'],
     answer: 0,
   },
 
-  stampText: '测量',
+  stampText: 'قياس',
   conclusion: {
     page: 148, rect: [40, 290, 460, 412],      // 课本第 142 页：托盘天平的使用步骤 2、3
-    quote: '把被测物体放在左盘中，在右盘中加减砝码，并调节游码在标尺上的位置，直到横梁恢复水平平衡。这时右盘中砝码的总质量加上游码在标尺上所对应的质量，就等于被测物体的质量。',
-    why: '使用前：把天平放在水平台上，把游码移到标尺左端的零刻度线处，调节横梁上的<b>平衡螺母</b>，使指针指在分度盘的中线处。称量时：左物右码，用镊子按从大到小的顺序加减砝码；<b>称量过程中不能再调平衡螺母</b>。物体所含物质的多少叫作质量，质量不随物体的形状、状态、位置而改变。',
-    src: '课本第 140–142 页 · 第六章 第1节 质量',
+    quote: 'نضع الجسم المراد قياسه في الكفة اليسرى، ونضيف الأثقال المعيارية إلى الكفة اليمنى أو نزيلها، ونحرّك الراكب على المسطرة، حتى يعود الذراع إلى التوازن الأفقي. عندئذ تساوي كتلة الجسم مجموعَ كتل الأثقال في الكفة اليمنى مضافاً إليه الكتلة المقابلة لموضع الراكب على المسطرة.',
+    why: 'قبل الاستعمال: ضع الميزان على سطح أفقي، وانقل الراكب إلى خط الصفر في الطرف الأيسر للمسطرة، واضبط <b>برغي التوازن</b> على الذراع حتى يشير المؤشر إلى منتصف لوحة التدريج. وعند الوزن: الجسم في اليسار والأثقال في اليمين، ونضيف الأثقال أو نزيلها بالملقط من الأكبر إلى الأصغر؛ و<b>لا يجوز ضبط برغي التوازن أثناء الوزن</b>. الكتلة هي مقدار ما يحويه الجسم من مادة، ولا تتغير بتغيّر شكل الجسم أو حالته أو مكانه.',
+    src: 'نموذج مُعرَّب عن مشروع Livebook',
   },
 
   create({ tag, look, back }) {
@@ -148,7 +148,7 @@ export default {
     };
 
     // 指针偏向重的一边（课本：指针偏右，说明右边重，平衡螺母向左调）
-    const pointerDir = () => (S.angle > 0.012 ? '偏左' : S.angle < -0.012 ? '偏右' : '指在中线');
+    const pointerDir = () => (S.angle > 0.012 ? 'نحو اليسار' : S.angle < -0.012 ? 'نحو اليمين' : 'على الخط الأوسط');
     const settled = () => Math.abs(S.w) < 0.01;
 
     // 直接拖游码：在横梁的局部坐标里取 x，按分度值吸附
@@ -170,7 +170,7 @@ export default {
       c.userData.w = w; group.add(c);
       return c;
     });
-    tag('砝码盒', 'pill').loc(group, 0.19, 0, 0.05);
+    tag('علبة الأثقال', 'pill').loc(group, 0.19, 0, 0.05);
     const syncBox = () => {
       // 盘里有几个这种质量的砝码，盒里就少几个
       const used = {};
@@ -180,18 +180,18 @@ export default {
     };
     let nut0 = null;
     const beamPtr = draggable(beam, [
-      { obj: rider, plane: 'xy', offset: 0.007, hint: '左右拖游码', onDrag: (p) => {
+      { obj: rider, plane: 'xy', offset: 0.007, hint: 'اسحب الراكب يميناً ويساراً', onDrag: (p) => {
         const g = Math.round(Math.max(0, Math.min(5, ((p.x - X0) / SPAN) * 5)) / DIV) * DIV;
         if (g !== S.rider) { S.rider = +g.toFixed(1); onRider?.(S.rider); }
       } },
-      ...nuts.map((n) => ({ obj: n, plane: 'xy', offset: 0, hint: '左右拖：旋动平衡螺母', onStart: (p) => { nut0 = p ? { x: p.x, v: S.nut } : null; }, onDrag: (p) => { if (nut0) A.nut?.(Math.round(Math.max(-1, Math.min(1, nut0.v + (p.x - nut0.x) / 0.2)) * 20) / 20); } })),     // 拧一下走 0.05（一小格的一半）；拖 1 cm 走 0.05，拖得准
+      ...nuts.map((n) => ({ obj: n, plane: 'xy', offset: 0, hint: 'اسحب يميناً ويساراً: أدِر برغي التوازن', onStart: (p) => { nut0 = p ? { x: p.x, v: S.nut } : null; }, onDrag: (p) => { if (nut0) A.nut?.(Math.round(Math.max(-1, Math.min(1, nut0.v + (p.x - nut0.x) / 0.2)) * 20) / 20); } })),     // 拧一下走 0.05（一小格的一半）；拖 1 cm 走 0.05，拖得准
     ], { tip: tag('', 'pill') });
     const pickIn = (ray, objs) => { const hit = ray.intersectObjects(objs.filter((o) => o.visible), true)[0]; if (!hit) return null; for (let o = hit.object; o; o = o.parent) if (objs.includes(o)) return o; return null; };
     const tablePtr = draggable(group, [], { tip: tag('', 'pill'), taps: [
-      ...objMeshes.map((m, k) => ({ obj: m, hint: '点一下：放到左盘上', onTap: () => A.putObj?.(k) })),
-      ...boxW.map((c) => ({ obj: c, hint: `点一下：用镊子把 ${c.userData.w} g 砝码夹到右盘`, onTap: () => A.addW?.(c.userData.w) })),
-      { obj: content[1], hint: '点一下：用镊子把这个砝码夹回盒里', onTap: (ray) => { const c = pickIn(ray, content[1].children); if (c) A.removeW?.(c.userData.i); } },
-      { obj: content[0], hint: '点一下：把物体拿下来', onTap: () => A.takeObj?.() },
+      ...objMeshes.map((m, k) => ({ obj: m, hint: 'انقر: ضعه في الكفة اليسرى', onTap: () => A.putObj?.(k) })),
+      ...boxW.map((c) => ({ obj: c, hint: `انقر: انقل بالملقط ثقلاً ${c.userData.w} غ إلى الكفة اليمنى`, onTap: () => A.addW?.(c.userData.w) })),
+      { obj: content[1], hint: 'انقر: أعِد هذا الثقل بالملقط إلى العلبة', onTap: (ray) => { const c = pickIn(ray, content[1].children); if (c) A.removeW?.(c.userData.i); } },
+      { obj: content[0], hint: 'انقر: أنزِل الجسم', onTap: () => A.takeObj?.() },
     ] });
     const pointer = {
       down: (r, e) => beamPtr.down(r, e) || tablePtr.down(r, e),
@@ -206,65 +206,65 @@ export default {
       size: { w: 0.46, d: 0.18, h: 0.18 },
       view: { elev: 14, azim: -10, lookY: 0.45, margin: 1.06 },
       mount(ui) {
-        const out = readout([{ key: 'p', label: '指针' }, { key: 'm', label: '砝码 + 游码', unit: 'g', secret: '自己数砝码、读游码' }]);
-        A.nut = (v, fromSlider) => { S.nut = Math.round(v * 100) / 100; if (!fromSlider) nut.set(Math.round(S.nut * 100)); if (S.calibrated && S.obj < 0 && !S.onRight.length && Math.abs(imbal()) > TICK / 2) { S.calibrated = false; G?.goal.undo('cal'); } if (S.obj >= 0 || S.onRight.length) { S.nutAfterLoad = true; ui.status('<b>称量过程中不能调节平衡螺母！</b>只能加减砝码、移动游码。'); } };
-        const nut = slider('平衡螺母（也可以直接拖横梁两端的螺母）', { min: -100, max: 100, value: 60, fmt: (v) => (v > 0 ? `向右 ${v}` : v < 0 ? `向左 ${-v}` : '中间'), onInput: (v) => A.nut(v / 100, true) });
-        const rid = slider(`游码（分度值 ${DIV} g，读游码左端；也可以直接拖游码）`, { min: 0, max: 5, step: DIV, value: 0, fmt: (v) => (v ? '已移动' : '零刻度'), onInput: (v) => { S.rider = Math.round(v / DIV) * DIV; } });
+        const out = readout([{ key: 'p', label: 'المؤشر' }, { key: 'm', label: 'الأثقال + الراكب', unit: 'g', secret: 'عُدّ الأثقال واقرأ الراكب بنفسك' }]);
+        A.nut = (v, fromSlider) => { S.nut = Math.round(v * 100) / 100; if (!fromSlider) nut.set(Math.round(S.nut * 100)); if (S.calibrated && S.obj < 0 && !S.onRight.length && Math.abs(imbal()) > TICK / 2) { S.calibrated = false; G?.goal.undo('cal'); } if (S.obj >= 0 || S.onRight.length) { S.nutAfterLoad = true; ui.status('<b>لا يجوز ضبط برغي التوازن أثناء الوزن!</b> يمكنك فقط إضافة الأثقال أو إزالتها وتحريك الراكب.'); } };
+        const nut = slider('برغي التوازن (يمكنك أيضاً سحب البرغيين في طرفي الذراع مباشرة)', { min: -100, max: 100, value: 60, fmt: (v) => (v > 0 ? `نحو اليمين ${v}` : v < 0 ? `نحو اليسار ${-v}` : 'في الوسط'), onInput: (v) => A.nut(v / 100, true) });
+        const rid = slider(`الراكب (أصغر تدريجة ${DIV} غ، اقرأ الطرف الأيسر للراكب؛ ويمكنك سحبه مباشرة)`, { min: 0, max: 5, step: DIV, value: 0, fmt: (v) => (v ? 'مُحرَّك' : 'خط الصفر'), onInput: (v) => { S.rider = Math.round(v / DIV) * DIV; } });
         onRider = (g) => rid.set(g);
         let near = false;
         // 窄屏（手机）看不全整条标尺：镜头对准游码附近
-        const peek = buttons([{ text: '凑近看标尺', ghost: true, onClick: () => {
+        const peek = buttons([{ text: 'اقترب من المسطرة', ghost: true, onClick: () => {
           near = !near;
-          if (near) { look([innerWidth < 760 ? gToX(Math.min(4, Math.max(1, S.rider))) : 0, 0.088, 0.01], [0, 0.15, 1], 0.12, () => { near = false; peek.btns[0].textContent = '凑近看标尺'; back(); }); peek.btns[0].textContent = '↩ 看整台天平'; ui.status('读游码<b>左端</b>（红线）对着的刻度。每一小格是 0.2 g。'); }
-          else { back(); peek.btns[0].textContent = '凑近看标尺'; }
+          if (near) { look([innerWidth < 760 ? gToX(Math.min(4, Math.max(1, S.rider))) : 0, 0.088, 0.01], [0, 0.15, 1], 0.12, () => { near = false; peek.btns[0].textContent = 'اقترب من المسطرة'; back(); }); peek.btns[0].textContent = '↩ انظر إلى الميزان كاملاً'; ui.status('اقرأ التدريجة المقابلة لـ<b>الطرف الأيسر</b> للراكب (الخط الأحمر). كل قسم صغير \u20660.2 g\u2069.'); }
+          else { back(); peek.btns[0].textContent = 'اقترب من المسطرة'; }
         } }]);
         A.putObj = (k) => {
-          if (!S.calibrated) { ui.status('先把游码移到零刻度线处，调节平衡螺母，让指针指在分度盘中线。'); objSel.set(-1); return; }
-          if (S.obj >= 0 && S.obj !== k) return ui.status('左盘里已经有东西了。先点它拿下来（或点“拿下物体和砝码，重新调平衡”）。');
-          S.obj = k; objSel.set(k); rebuildContent(); ui.status(`左盘放上了${OBJECTS[k].name}。用镊子从砝码盒里<b>按从大到小</b>的顺序往右盘加砝码（点盒里的砝码）。`);
+          if (!S.calibrated) { ui.status('انقل الراكب أولاً إلى خط الصفر، واضبط برغي التوازن حتى يشير المؤشر إلى منتصف لوحة التدريج.'); objSel.set(-1); return; }
+          if (S.obj >= 0 && S.obj !== k) return ui.status('في الكفة اليسرى شيء من قبل. انقر عليه أولاً لتنزله (أو انقر «أنزِل الجسم والأثقال وأعِد ضبط التوازن»).');
+          S.obj = k; objSel.set(k); rebuildContent(); ui.status(`وُضع في الكفة اليسرى: ${OBJECTS[k].name}. انقل بالملقط الأثقال من العلبة إلى الكفة اليمنى <b>من الأكبر إلى الأصغر</b> (انقر على الثقل في العلبة).`);
         };
-        A.takeObj = () => { if (S.obj < 0) return; if (S.onRight.length) return ui.status('先把右盘的砝码夹回盒里。'); S.obj = -1; objSel.set(-1); rebuildContent(); };
-        A.addW = (w) => { if (S.obj < 0) return ui.status('先在左盘放被测物体（点桌上的东西）。'); if (S.onRight.filter((x) => x === w).length >= WEIGHTS.filter((x) => x === w).length) return ui.status(`${w} g 的砝码已经用完了。`); S.onRight.push(w); rebuildContent(); };
+        A.takeObj = () => { if (S.obj < 0) return; if (S.onRight.length) return ui.status('أعِد أولاً أثقال الكفة اليمنى إلى العلبة.'); S.obj = -1; objSel.set(-1); rebuildContent(); };
+        A.addW = (w) => { if (S.obj < 0) return ui.status('ضع أولاً الجسم المراد قياسه في الكفة اليسرى (انقر على الشيء الموجود على الطاولة).'); if (S.onRight.filter((x) => x === w).length >= WEIGHTS.filter((x) => x === w).length) return ui.status(`نفدت أثقال ${w} غ.`); S.onRight.push(w); rebuildContent(); };
         A.removeW = (i) => { S.onRight.splice(i, 1); rebuildContent(); };
-        const objSel = seg('左盘放被测物体（也可以点桌上的东西）', OBJECTS.map((o) => o.name), (_, k) => A.putObj(k));
+        const objSel = seg('ضع الجسم المراد قياسه في الكفة اليسرى (أو انقر على الشيء الموجود على الطاولة)', OBJECTS.map((o) => o.name), (_, k) => A.putObj(k));
         objSel.set(-1);
         const wBtns = WEIGHTS.map((w) => h('button', { onclick: () => A.addW(w) }, `+${w} g`));
-        const clear = buttons([{ text: '取下最后放的砝码', ghost: true, onClick: () => { S.onRight.pop(); rebuildContent(); } }]);
-        const tb = table(['物体', '砝码/g', '游码/g', '质量/g']);
-        const rec = buttons([{ text: '读数并记录', onClick: () => {
+        const clear = buttons([{ text: 'أزِل آخر ثقل وضعته', ghost: true, onClick: () => { S.onRight.pop(); rebuildContent(); } }]);
+        const tb = table(['الجسم', 'الأثقال / غ', 'الراكب / غ', 'الكتلة / غ']);
+        const rec = buttons([{ text: 'اقرأ وسجّل', onClick: () => {
           if (S.obj < 0) return;
-          if (!settled()) return ui.status('横梁还在摆动，等指针停下来再读。');
-          if (S.nutAfterLoad) return ui.status('刚才在称量中调了平衡螺母，结果不准。拿下物体和砝码，重新调平衡后再称。');
-          if (Math.abs(imbal()) > TICK / 2 + 1e-9) return ui.status(`指针${pointerDir()}，横梁还没有平衡：${imbal() > 0 ? '右盘轻了，加砝码或把游码往右移' : '右盘重了，减砝码或把游码往左移'}。`);
+          if (!settled()) return ui.status('الذراع ما زال يتأرجح؛ انتظر حتى يتوقف المؤشر ثم اقرأ.');
+          if (S.nutAfterLoad) return ui.status('ضبطت برغي التوازن أثناء الوزن قبل قليل، فالنتيجة غير دقيقة. أنزِل الجسم والأثقال، واضبط التوازن من جديد ثم زِن.');
+          if (Math.abs(imbal()) > TICK / 2 + 1e-9) return ui.status(`المؤشر ${pointerDir()}، والذراع لم يتوازن بعد: ${imbal() > 0 ? 'الكفة اليمنى أخف؛ أضف ثقلاً أو حرّك الراكب نحو اليمين' : 'الكفة اليمنى أثقل؛ أزِل ثقلاً أو حرّك الراكب نحو اليسار'}.`);
           const m = rightMass() + S.rider;
           const o = OBJECTS[S.obj];
           // 学生自己读：砝码的总质量 + 游码左端对着的刻度
           if (!S.answered) {
             const opts = [...new Set([m, rightMass() + S.rider + 0.2, rightMass() + (5 - S.rider), rightMass()].map((x) => +x.toFixed(1)))].slice(0, 3).sort(() => Math.random() - 0.5);
             pick.btns.forEach((b, j) => { b.hidden = j >= opts.length; if (b.hidden) return; b.textContent = `${opts[j].toFixed(1)} g`; b.onclick = () => {
-              if (opts[j] !== +m.toFixed(1)) return ui.status(opts[j] === +rightMass().toFixed(1) ? '别忘了加上游码的读数。' : '游码读它的<b>左端</b>对着的刻度（每小格 0.2 g），再加上右盘所有砝码的质量。可以“凑近看标尺”。');
+              if (opts[j] !== +m.toFixed(1)) return ui.status(opts[j] === +rightMass().toFixed(1) ? 'لا تنسَ أن تضيف قراءة الراكب.' : 'اقرأ التدريجة المقابلة لـ<b>الطرف الأيسر</b> للراكب (كل قسم صغير \u20660.2 g\u2069)، ثم أضف كتل كل الأثقال في الكفة اليمنى. يمكنك «الاقتراب من المسطرة».');
               pick.el.hidden = true; S.answered = true; out.reveal('m'); rec.btns[0].click(); S.answered = false;
             }; });
             pick.el.hidden = false; S.guard?.arm();
-            return ui.status('数一数右盘里的砝码，再读游码：<b>物体的质量是多少？</b>');
+            return ui.status('عُدّ الأثقال في الكفة اليمنى، ثم اقرأ الراكب: <b>كم كتلة الجسم؟</b>');
           }
           const old = S.rows.findIndex((r) => r.name === o.name);
           const row = { name: o.name, w: rightMass(), r: S.rider, m };
           if (old >= 0) S.rows[old] = row; else S.rows.push(row);
           tb.clear();
           for (const r of S.rows) tb.add([r.name, r.w, r.r.toFixed(1), r.m.toFixed(1)]);
-          ui.status(`${o.name}的质量 = ${rightMass()} g + ${S.rider.toFixed(1)} g = <b>${m.toFixed(1)} g</b>。${old >= 0 ? '（重新称过，已更正）' : ''}`);
+          ui.status(`كتلة ${o.name} = \u2066${rightMass()} g + ${S.rider.toFixed(1)} g = <b>${m.toFixed(1)} g</b>\u2069. ${old >= 0 ? '(أُعيد الوزن وصُحّحت القيمة)' : ''}`);
           if (S.rows.length >= 2) G.goal.done('two');
-        } }, { text: '拿下物体和砝码，重新调平衡', ghost: true, onClick: () => { S.obj = -1; S.onRight = []; S.nutAfterLoad = false; S.calibrated = false; S.stage = 'setup'; rebuildContent(); objSel.set(-1); rid.set(0, true); ui.status('游码归零，调节平衡螺母使横梁平衡。'); } }]);
+        } }, { text: 'أنزِل الجسم والأثقال وأعِد ضبط التوازن', ghost: true, onClick: () => { S.obj = -1; S.onRight = []; S.nutAfterLoad = false; S.calibrated = false; S.stage = 'setup'; rebuildContent(); objSel.set(-1); rid.set(0, true); ui.status('أعِد الراكب إلى الصفر، واضبط برغي التوازن حتى يتوازن الذراع.'); } }]);
         const pick = buttons([0, 1, 2].map(() => ({ text: '', ghost: true, onClick: () => {} })));
         pick.el.hidden = true;
-        S.guard = guard(pick.el, () => `${S.obj}|${S.onRight.join()}|${S.rider}|${S.nut}`, () => { ui.status("盘里的东西、砝码或游码变了，刚才那道读数题作废。平衡后再读。"); });     // 条件变了，待答的题作废
-        ui.controls.append(h('div', { class: 'bar-title' }, '① 调节天平'), rid.el, peek.el, nut.el,
-          h('div', { class: 'bar-title' }, '② 称量'), objSel.el, h('div', { class: 'ctl-label' }, '右盘加砝码（从大到小；也可以直接点砝码盒里的砝码）'), h('div', { class: 'seg', style: 'margin-bottom:8px' }, wBtns), clear.el, out.el, rec.el, pick.el);
+        S.guard = guard(pick.el, () => `${S.obj}|${S.onRight.join()}|${S.rider}|${S.nut}`, () => { ui.status('تغيّر ما في الكفتين أو الأثقال أو الراكب، فأُلغي سؤال القراءة السابق. اقرأ بعد أن يتوازن الميزان.'); });     // 条件变了，待答的题作废
+        ui.controls.append(h('div', { class: 'bar-title' }, '① ضبط الميزان'), rid.el, peek.el, nut.el,
+          h('div', { class: 'bar-title' }, '② الوزن'), objSel.el, h('div', { class: 'ctl-label' }, 'أضف الأثقال إلى الكفة اليمنى (من الأكبر إلى الأصغر؛ ويمكنك النقر على الأثقال في العلبة مباشرة)'), h('div', { class: 'seg', style: 'margin-bottom:8px' }, wBtns), clear.el, out.el, rec.el, pick.el);
         ui.data.append(tb.el);
-        G = { out, ui, goal: goals(ui, [['cal', '游码归零，调平衡螺母使横梁平衡'], ['two', '称出两个物体的质量']]) };
+        G = { out, ui, goal: goals(ui, [['cal', 'أعِد الراكب إلى الصفر، واضبط برغي التوازن حتى يتوازن الذراع'], ['two', 'زِن جسمين']]) };
         this._G = G;
-        ui.status('天平的横梁不平衡：指针偏向一侧。先调节天平。');
+        ui.status('ذراع الميزان غير متوازن: المؤشر منحرف إلى جهة. اضبط الميزان أولاً.');
       },
       debug: { S },
       update(dt) { S.guard?.check();
@@ -280,13 +280,13 @@ export default {
         }
         rider.position.x = gToX(S.rider);     // 游码左端对准读数
         nuts.forEach((n) => (n.position.x = n.position.x > 0 ? ARM + NUT_C + S.nut * NUT_TRAVEL : -(ARM + NUT_C) + S.nut * NUT_TRAVEL));
-        tN.loc(group, 0, 0.1 + NEEDLE + 0.012, 0.01).text(`指针${pointerDir()}`);
+        tN.loc(group, 0, 0.1 + NEEDLE + 0.012, 0.01).text(`المؤشر ${pointerDir()}`);
         const G = this._G;
         if (!G) return;
         G.out.set('p', pointerDir());
         G.out.set('m', rightMass() + S.rider, 1);
         if (!S.calibrated && S.obj < 0 && !S.onRight.length && S.rider === 0 && Math.abs(imbal()) <= TICK / 2 && settled()) {
-          S.calibrated = true; G.goal.done('cal'); G.ui.status('横梁平衡了，指针指在分度盘的中线处。现在在左盘放上要称的物体。');
+          S.calibrated = true; G.goal.done('cal'); G.ui.status('توازن الذراع، والمؤشر يشير إلى منتصف لوحة التدريج. ضع الآن في الكفة اليسرى الجسم الذي تريد وزنه.');
         }
       },
     };

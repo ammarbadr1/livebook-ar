@@ -13,20 +13,20 @@ import { paint, inked, hull, arrow, MAGENTA } from '../live/ink.js';
 
 export default {
   id: 'motor',
-  fig: '图20.4-3',
-  title: '磁场对通电导线的作用 · 电动机',
-  stampText: '探究',
+  fig: '',
+  title: 'تأثير الحقل المغناطيسي في ناقل يمر فيه تيار · المحرك الكهربائي',
+  stampText: 'استقصاء',
   predict: {
-    q: '导体棒放在蹄形磁体的磁场里，通电后向外滚。<br><b>同时</b>把电流方向和磁场方向都反过来，导体棒会——',
-    hint: '课本第 162 页',
-    options: ['向里滚', '还是向外滚', '不动'],
+    q: 'قضيب ناقل في حقل مغناطيس على شكل نعل فرس، يتدحرج نحو الخارج عند إمرار التيار.<br>إذا عكسنا جهة التيار وجهة الحقل <b>معاً</b>، فإن القضيب…',
+    hint: 'المغناطيسية والتحريض · المحرك الكهربائي',
+    options: ['يتدحرج نحو الداخل', 'يبقى يتدحرج نحو الخارج', 'لا يتحرك'],
     answer: 1,
   },
   conclusion: {
     crops: [{ page: 168, rect: [160, 50, 460, 145] }, { page: 168, rect: [160, 592, 460, 664] }, { page: 169, rect: [60, 44, 360, 70] }],
-    quote: '通电导线在磁场中要受到力的作用，力的方向跟电流的方向、磁场的方向都有关系，当电流的方向或者磁场的方向变得相反时，通电导线受力的方向也变得相反。……线圈不能连续转动，是因为线圈越过了平衡位置以后，受到的力阻碍它的转动。如果在线圈越过了平衡位置后，设法改变线圈中电流的方向，线圈将会继续转动。',
-    why: '只改变电流方向，或只改变磁场方向，导体棒受力方向都反过来；两个都改变，受力方向不变。线圈的两条边电流方向相反，受力方向也相反，于是线圈转动；转到线圈平面和磁场垂直（平衡位置）时，两边的力在一条直线上，不再使它转。没有换向器，它越过平衡位置后受力反过来把它拉回去。换向器在线圈刚转过平衡位置时自动改变线圈中的电流方向，力的作用就一直使它朝同一个方向转——电动机就是这样把电能转化为机械能的。',
-    src: '课本第 161–163 页 · 第二十章 第4节 电动机',
+    quote: 'يخضع الناقل الذي يمر فيه تيار في الحقل المغناطيسي لقوة، وجهة هذه القوة تتعلق بجهة التيار وبجهة الحقل كليهما، فإذا انعكست جهة التيار أو جهة الحقل انعكست جهة القوة المؤثرة في الناقل. … والإطار لا يستطيع الدوران باستمرار، لأنه بعد تجاوزه وضع التوازن يخضع لقوة تعيق دورانه. فإذا عكسنا جهة التيار في الإطار بعد تجاوزه وضع التوازن، تابع الإطار الدوران.',
+    why: 'إذا عكسنا جهة التيار وحدها أو جهة الحقل وحدها، انعكست جهة القوة المؤثرة في القضيب؛ وإذا عكسناهما معاً، بقيت جهة القوة كما هي. وجهتا التيار في ضلعي الإطار متعاكستان، فالقوتان عليهما متعاكستان أيضاً، فيدور الإطار؛ وعندما يصل إلى وضع يكون فيه مستوي الإطار عمودياً على الحقل (وضع التوازن)، تقع القوتان على مستقيم واحد، فلا تديرانه. ومن دون المبدّل، تنعكس القوة بعد تجاوزه وضع التوازن فتعيده. أما المبدّل فيعكس جهة التيار في الإطار تلقائياً فور تجاوزه وضع التوازن، فتديره القوة دائماً بالاتجاه نفسه؛ وهكذا يحوّل المحرك الكهربائي الطاقة الكهربائية إلى طاقة ميكانيكية.',
+    src: 'المغناطيسية والتحريض · القوة على ناقل يمر فيه تيار',
   },
 
   create({ tag, look, back: goBack, reframe }) {
@@ -86,7 +86,7 @@ export default {
       else { comm.position.set(0.045, 0.006, 0.07); comm.rotation.set(Math.PI / 2, 0, 0); }
       brushes.forEach((b) => (b.visible = S.comm));
       commPick.position.copy(comm.position);
-      tComm.loc(group, comm.position.x, comm.position.y + 0.018, comm.position.z).text(S.comm || S.scene !== 'coil' ? '' : '换向器');
+      tComm.loc(group, comm.position.x, comm.position.y + 0.018, comm.position.z).text(S.comm || S.scene !== 'coil' ? '' : 'المبدّل');
     };
     group.add(coilG);
     const tNS = [tag('N', 'mag big'), tag('S', 'mag big')];
@@ -104,21 +104,21 @@ export default {
       wire([[-0.06 + 0.022, 0.02, 0.11], [0.0, 0.02, 0.13], [0.041, 0.022, 0.135], [0.08 - 0.052 * 0.75, 0.018 * 0.75, 0.119]]);
     };
     const setScene = (k) => { if (S.scene !== k) reframe?.(); S.scene = k; rodG.visible = k === 'rod'; coilG.visible = k === 'coil'; sw.closed = false; S.on = false; buildWires(); placeComm?.(); };
-    const setComm = (on) => { S.comm = on; S.swings = 0; S.turned = 0; placeComm(); buildWires(); W?.syncComm(); status(on ? '把换向器套在了转轴上，两个电刷压着它。每当线圈转过平衡位置，电刷就换接到另一个半环上——线圈中的电流方向改变了。闭合开关看看。' : '拆下了换向器：线圈两端直接接电源。'); };
+    const setComm = (on) => { S.comm = on; S.swings = 0; S.turned = 0; placeComm(); buildWires(); W?.syncComm(); status(on ? 'رُكّب المبدّل على المحور، ويضغط عليه مسّاحان. وكلما تجاوز الإطار وضع التوازن، انتقل المسّاح إلى نصف الحلقة الآخر؛ فتغيّرت جهة التيار في الإطار. أغلق القاطعة وانظر.' : 'نُزع المبدّل: طرفا الإطار موصولان بالمولّد مباشرة.'); };
     setScene('rod');
 
-    const toggle = () => { sw.closed = !sw.closed; S.on = sw.closed; if (S.on) status(S.scene === 'rod' ? '通电了：导体棒受到力的作用，沿导轨滚动起来。' : '通电了，看线圈怎样转。'); };
-    const flipI = () => { W?.dropDir?.(); S.Iflip *= -1; bat.group.rotation.y = S.Iflip > 0 ? 0 : Math.PI; status('电源正负极对调了：导体棒中的电流方向反过来。'); S.dirty = true; };
-    const flipB = () => { W?.dropDir?.(); S.Bflip *= -1; armT.material = S.Bflip > 0 ? armMat.top : armMat.bot; armB.material = S.Bflip > 0 ? armMat.bot : armMat.top; status('蹄形磁体的上下磁极调换了：磁场方向反过来。'); S.dirty = true; };
+    const toggle = () => { sw.closed = !sw.closed; S.on = sw.closed; if (S.on) status(S.scene === 'rod' ? 'مرّ التيار: خضع القضيب لقوة، فبدأ يتدحرج على السكتين.' : 'مرّ التيار، فانظر كيف يدور الإطار.'); };
+    const flipI = () => { W?.dropDir?.(); S.Iflip *= -1; bat.group.rotation.y = S.Iflip > 0 ? 0 : Math.PI; status('بُدّل قطبا المولّد: انعكست جهة التيار في القضيب.'); S.dirty = true; };
+    const flipB = () => { W?.dropDir?.(); S.Bflip *= -1; armT.material = S.Bflip > 0 ? armMat.top : armMat.bot; armB.material = S.Bflip > 0 ? armMat.bot : armMat.top; status('بُدّل القطبان العلوي والسفلي للمغناطيس: انعكست جهة الحقل.'); S.dirty = true; };
     let th0 = null;
     const pointer = draggable(group, [
-      { obj: rod, plane: 'xz', offset: 0.022, keepOffset: true, hint: '拖导体棒，放回导轨中间', enabled: () => S.scene === 'rod', onDrag: (p) => { S.rodZ = clamp(p.z - 0.01, -0.07, 0.07); S.rodV = 0; } },
-      { obj: coilPick, plane: 'xy', offset: 0, hint: '上下拖：把线圈转到某个位置', enabled: () => S.scene === 'coil', onStart: (p) => { th0 = p ? { y: p.y, th: S.th } : null; S.w = 0; S.hold = true; }, onDrag: (p) => { if (th0) S.th = th0.th + (p.y - th0.y) * 25; S.w = 0; }, onEnd: () => { S.hold = false; S.swings = 0; } },
+      { obj: rod, plane: 'xz', offset: 0.022, keepOffset: true, hint: 'اسحب القضيب، وأعِده إلى منتصف السكتين', enabled: () => S.scene === 'rod', onDrag: (p) => { S.rodZ = clamp(p.z - 0.01, -0.07, 0.07); S.rodV = 0; } },
+      { obj: coilPick, plane: 'xy', offset: 0, hint: 'اسحب للأعلى وللأسفل: أدِر الإطار إلى وضع ما', enabled: () => S.scene === 'coil', onStart: (p) => { th0 = p ? { y: p.y, th: S.th } : null; S.w = 0; S.hold = true; }, onDrag: (p) => { if (th0) S.th = th0.th + (p.y - th0.y) * 25; S.w = 0; }, onEnd: () => { S.hold = false; S.swings = 0; } },
     ], { tip: tag('', 'pill'), taps: [
-      { obj: sw.group, hint: () => (sw.closed ? '点一下：断开' : '点一下：闭合开关'), onTap: toggle },
-      { obj: bat.group, hint: '点一下：电源正负极对调', onTap: flipI },
-      { obj: shoe, hint: '点一下：上下磁极调换', enabled: () => S.scene === 'rod', onTap: flipB },
-      { obj: commPick, hint: () => (S.comm ? '点一下：拆下换向器' : '点一下：把换向器装到转轴上'), enabled: () => S.scene === 'coil', onTap: () => S.scene === 'coil' && setComm(!S.comm) },
+      { obj: sw.group, hint: () => (sw.closed ? 'انقر: افتح' : 'انقر: أغلق القاطعة'), onTap: toggle },
+      { obj: bat.group, hint: 'انقر: بدّل قطبي المولّد', onTap: flipI },
+      { obj: shoe, hint: 'انقر: بدّل القطبين العلوي والسفلي', enabled: () => S.scene === 'rod', onTap: flipB },
+      { obj: commPick, hint: () => (S.comm ? 'انقر: انزع المبدّل' : 'انقر: ركّب المبدّل على المحور'), enabled: () => S.scene === 'coil', onTap: () => S.scene === 'coil' && setComm(!S.comm) },
     ] });
 
     return {
@@ -127,40 +127,40 @@ export default {
       view: { elev: 22, azim: -25, lookY: 0.35, margin: 1.05 },
       pointer,
       mount(ui) {
-        const sc = seg('做哪个', ['① 磁场中的导体棒', '② 通电线圈'], (_, k) => { setScene(k ? 'coil' : 'rod'); status(k ? '线圈放在 N、S 两极之间。先<b>拖线圈</b>转到某个位置，再闭合开关。' : '导体棒 ab 放在蹄形磁体的磁场里。<b>点开关</b>通电。'); });
-        const cm = seg('换向器', ['没有（直接接电源）', '装上换向器'], (_, k) => setComm(!!k));
-        const btns = buttons([{ text: '开关', ghost: true, onClick: toggle }, { text: '电流反向', ghost: true, onClick: flipI }, { text: '磁极调换', ghost: true, onClick: flipB }, { text: '导体棒放回中间', ghost: true, onClick: () => { S.rodZ = -0.03; S.rodV = 0; } }, { text: '凑近看换向器', ghost: true, onClick: () => { if (S.scene !== 'coil') return status('先选“② 通电线圈”。'); if (!S.comm) return status('换向器还在桌上，先点它装到转轴上。'); look([0, 0.05, 0.055], [0.15, 0.35, 1], 0.07, () => goBack()); status('两个半环跟着线圈一起转，两个电刷不动。看：线圈每转过平衡位置，左边的电刷就从一个半环换到另一个半环上。点场景任意处回去。'); } }]);
-        ui.controls.append(sc.el, note('可以直接<b>点开关、点电源、点磁体</b>；拖导体棒、拖线圈；<b>点桌上的换向器</b>把它装到转轴上。'), btns.el, cm.el);
+        const sc = seg('ماذا تفعل', ['① القضيب في الحقل المغناطيسي', '② الإطار الذي يمر فيه تيار'], (_, k) => { setScene(k ? 'coil' : 'rod'); status(k ? 'الإطار بين القطبين N وS. <b>اسحب الإطار</b> أولاً إلى وضع ما، ثم أغلق القاطعة.' : 'القضيب ab في حقل مغناطيس على شكل نعل فرس. <b>انقر على القاطعة</b> لإمرار التيار.'); });
+        const cm = seg('المبدّل', ['بلا مبدّل (موصول بالمولّد مباشرة)', 'ركّب المبدّل'], (_, k) => setComm(!!k));
+        const btns = buttons([{ text: 'القاطعة', ghost: true, onClick: toggle }, { text: 'اعكس التيار', ghost: true, onClick: flipI }, { text: 'بدّل القطبين', ghost: true, onClick: flipB }, { text: 'أعِد القضيب إلى الوسط', ghost: true, onClick: () => { S.rodZ = -0.03; S.rodV = 0; } }, { text: 'اقترب من المبدّل', ghost: true, onClick: () => { if (S.scene !== 'coil') return status('اختر أولاً «② الإطار الذي يمر فيه تيار».'); if (!S.comm) return status('المبدّل ما زال على الطاولة؛ انقر عليه أولاً لتركّبه على المحور.'); look([0, 0.05, 0.055], [0.15, 0.35, 1], 0.07, () => goBack()); status('نصفا الحلقة يدوران مع الإطار، والمسّاحان ثابتان. انظر: كلما تجاوز الإطار وضع التوازن، انتقل المسّاح الأيسر من نصف حلقة إلى الآخر. انقر في أي مكان من المشهد لتعود.'); } }]);
+        ui.controls.append(sc.el, note('يمكنك <b>النقر على القاطعة، وعلى المولّد، وعلى المغناطيس</b> مباشرة؛ وسحب القضيب وسحب الإطار؛ و<b>النقر على المبدّل على الطاولة</b> لتركيبه على المحور.'), btns.el, cm.el);
         // 导体棒每换一种条件，学生自己说它往哪边滚，记进表格；最后比较
-        const tb = table(['电流方向', '磁场方向', '导体棒运动']);
+        const tb = table(['جهة التيار', 'جهة الحقل', 'حركة القضيب']);
         ui.data.append(tb.el);
         let pend = null;
-        const dirQ = buttons(['向外（朝你）滚', '向里滚'].map((t, j) => ({ text: t, ghost: true, onClick: () => {
+        const dirQ = buttons(['يتدحرج نحو الخارج (نحوك)', 'يتدحرج نحو الداخل'].map((t, j) => ({ text: t, ghost: true, onClick: () => {
           if (!pend) return;
           const ans = j ? -1 : 1;
           if (pend.cmp) {
-            if ((ans === 1) !== pend.same) return ui.status('对照表格第一行和最后一行再看看。');
-          } else if (ans !== pend.dir) return ui.status('再看看导体棒往哪边滚（可以把它放回中间再试一次）。');
+            if ((ans === 1) !== pend.same) return ui.status('قارن السطر الأول والسطر الأخير في الجدول مرة أخرى.');
+          } else if (ans !== pend.dir) return ui.status('انظر مرة أخرى إلى أي جهة يتدحرج القضيب (ويمكنك إعادته إلى الوسط والتجربة مرة أخرى).');
           if (!pend.cmp) {
             const { key, dir } = pend;
-            tb.add([key[0] === '-' ? '<i>b</i> → <i>a</i>（对调）' : '<i>a</i> → <i>b</i>', key.endsWith('-1') ? '上 S 下 N（调换）' : '上 N 下 S', dir > 0 ? '向外' : '向里']);
+            tb.add([key[0] === '-' ? '<i>b</i> ← <i>a</i> (معكوسة)' : '<i>a</i> → <i>b</i>', key.endsWith('-1') ? 'في الأعلى S وفي الأسفل N (مبدّلان)' : 'في الأعلى N وفي الأسفل S', dir > 0 ? 'نحو الخارج' : 'نحو الداخل']);
             W.goal.done('move'); if (key === '-11') W.goal.done('revI'); if (key === '1-1') W.goal.done('revB');
             if (key === '-1-1' && S.first) {
               pend = { cmp: true, same: S.first === dir };
-              dirQ.btns[0].textContent = '和第一次相同'; dirQ.btns[1].textContent = '和第一次相反';
-              return ui.status('电流和磁场方向<b>都</b>反过来了。和表格第一行比，导体棒的运动方向——');
+              dirQ.btns[0].textContent = 'مثل المرة الأولى'; dirQ.btns[1].textContent = 'عكس المرة الأولى';
+              return ui.status('انعكست جهة التيار وجهة الحقل <b>كلتاهما</b>. بالمقارنة مع السطر الأول في الجدول، فإن جهة حركة القضيب…');
             }
             if (key === '11') S.first = dir;
             pend = null; dirQ.el.hidden = true;
-            return ui.status(key === '11' ? '记下了。试试把电源正负极对调（只改变电流方向），或者把磁极调换（只改变磁场方向）。' : '记下了。和第一行比一比：只改变一个方向，受力方向就反过来。');
+            return ui.status(key === '11' ? 'سُجّل. جرّب تبديل قطبي المولّد (تغيير جهة التيار وحدها)، أو تبديل قطبي المغناطيس (تغيير جهة الحقل وحدها).' : 'سُجّل. قارن بالسطر الأول: إذا غيّرت جهة واحدة فقط انعكست جهة القوة.');
           }
-          pend = null; dirQ.el.hidden = true; dirQ.btns[0].textContent = '向外（朝你）滚'; dirQ.btns[1].textContent = '向里滚';
-          ui.status('对：电流方向和磁场方向<b>同时</b>改变，受力方向不变。通电导线在磁场中受力的方向，跟电流方向和磁场方向都有关。');
+          pend = null; dirQ.el.hidden = true; dirQ.btns[0].textContent = 'يتدحرج نحو الخارج (نحوك)'; dirQ.btns[1].textContent = 'يتدحرج نحو الداخل';
+          ui.status('صحيح: إذا تغيّرت جهة التيار وجهة الحقل <b>معاً</b>، لا تتغير جهة القوة. فجهة القوة المؤثرة في ناقل يمر فيه تيار في حقل مغناطيسي تتعلق بجهة التيار وبجهة الحقل كليهما.');
         } })));
         dirQ.el.hidden = true;
         ui.controls.prepend(dirQ.el);
-        W = { dropDir: () => { if (pend && !pend.cmp) { S.seen.delete(pend.key); pend = null; dirQ.el.hidden = true; } }, asking: () => !!pend, askDir: (key, dir) => { pend = { key, dir }; dirQ.el.hidden = false; ui.status(`电流${key[0] === '-' ? '从 b 到 a' : '从 a 到 b'}，磁场${key.endsWith('-1') ? '上 S 下 N' : '上 N 下 S'}。导体棒往哪边滚？`); }, syncComm: () => cm.set(S.comm ? 1 : 0), status: (m) => ui.status(m), goal: goals(ui, [['move', '通电，看导体棒怎样运动'], ['revI', '只改变电流方向'], ['revB', '只改变磁场方向'], ['osc', '没有换向器时，线圈能连续转动吗'], ['run', '装上换向器，让线圈连续转动']]) };
-        ui.status('导体棒 ab 放在蹄形磁体的磁场里。<b>点开关</b>通电，看它怎样运动。');
+        W = { dropDir: () => { if (pend && !pend.cmp) { S.seen.delete(pend.key); pend = null; dirQ.el.hidden = true; } }, asking: () => !!pend, askDir: (key, dir) => { pend = { key, dir }; dirQ.el.hidden = false; ui.status(`التيار ${key[0] === '-' ? 'من b إلى a' : 'من a إلى b'}، والحقل ${key.endsWith('-1') ? 'في الأعلى S وفي الأسفل N' : 'في الأعلى N وفي الأسفل S'}. إلى أي جهة يتدحرج القضيب؟`); }, syncComm: () => cm.set(S.comm ? 1 : 0), status: (m) => ui.status(m), goal: goals(ui, [['move', 'أمرِر التيار، وانظر كيف يتحرك القضيب'], ['revI', 'غيّر جهة التيار وحدها'], ['revB', 'غيّر جهة الحقل وحدها'], ['osc', 'من دون المبدّل، هل يستطيع الإطار الدوران باستمرار؟'], ['run', 'ركّب المبدّل، ليدور الإطار باستمرار']]) };
+        ui.status('القضيب ab في حقل مغناطيس على شكل نعل فرس. <b>انقر على القاطعة</b> لإمرار التيار، وانظر كيف يتحرك.');
       },
       update(dt) {
         const h = Math.min(dt, 1 / 30);
@@ -200,8 +200,8 @@ export default {
           const pa = new THREE.Vector3(-r * Math.cos(S.th), 0.045 - r * Math.sin(S.th), 0.03), pc = new THREE.Vector3(r * Math.cos(S.th), 0.045 + r * Math.sin(S.th), 0.03);
           fArrows[0].visible = fArrows[1].visible = S.on && !!F;
           if (F) { fArrows[0].set(pa, new THREE.Vector3(0, F, 0)); fArrows[1].set(pc, new THREE.Vector3(0, -F, 0)); }
-          if (S.on && !S.comm && S.swings > 4 && Math.abs(S.w) < 0.5 && !S.seen.has('osc')) { S.seen.add('osc'); W?.goal.done('osc'); status('线圈转过平衡位置后，受到的力反过来阻碍它，来回摆了几下，停在<b>平衡位置</b>（线圈平面和磁场垂直）。它不能连续转动。'); }
-          if (S.on && S.comm && S.turned > Math.PI * 4 && !S.seen.has('run')) { S.seen.add('run'); W?.goal.done('run'); status('装上换向器，线圈<b>连续转动</b>起来了：每转过平衡位置，换向器就改变线圈中的电流方向。这就是直流电动机。'); }
+          if (S.on && !S.comm && S.swings > 4 && Math.abs(S.w) < 0.5 && !S.seen.has('osc')) { S.seen.add('osc'); W?.goal.done('osc'); status('بعد أن تجاوز الإطار وضع التوازن، انعكست القوة المؤثرة فيه فأعاقته، فتأرجح ذهاباً وإياباً، ثم توقف في <b>وضع التوازن</b> (مستوي الإطار عمودي على الحقل). فهو لا يستطيع الدوران باستمرار.'); }
+          if (S.on && S.comm && S.turned > Math.PI * 4 && !S.seen.has('run')) { S.seen.add('run'); W?.goal.done('run'); status('بعد تركيب المبدّل صار الإطار <b>يدور باستمرار</b>: كلما تجاوز وضع التوازن، عكس المبدّل جهة التيار في الإطار. وهذا هو محرك التيار المستمر.'); }
         }
       },
       debug: { S, toggle, flipI, flipB, setScene },

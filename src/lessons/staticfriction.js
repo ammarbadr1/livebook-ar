@@ -15,12 +15,12 @@ const overshot = (s) => s.slipped && (s.slidingPeak - s.onsetForce >= division /
 
 export default {
   id: 'staticfriction',
-  fig: '图3.2-4',
-  title: '测量最大静摩擦力',
-  stampText: '测量',
+  fig: '',
+  title: 'قياس أكبر قوة احتكاك سكوني',
+  stampText: 'قياس',
   predict: {
-    q: '水平拉木块，什么时候测力计的示数能告诉你最大静摩擦力？',
-    options: ['木块还没动，轻轻拉时', '木块即将开始运动时', '木块已经滑动后'],
+    q: 'نشدّ قطعة خشبية أفقياً، فمتى تخبرك قراءة مقياس القوة بأكبر قوة احتكاك سكوني؟',
+    options: ['عندما نشدّ بلطف والقطعة لم تتحرك بعد', 'عندما توشك القطعة أن تبدأ الحركة', 'بعد أن تبدأ القطعة بالانزلاق'],
     answer: 1,
   },
   conclusion: {
@@ -28,9 +28,9 @@ export default {
       { page: 69, rect: [57.77, 505.08, 384.7, 631.19] },
       { page: 70, rect: [216.48, 369.33, 531.52, 477.16] },
     ],
-    quote: '由于这时相互接触的两个物体之间只有相对运动的趋势，而没有相对运动，所以这时的摩擦力叫作静摩擦力（static frictional force）。静摩擦力的方向总是跟物体相对运动趋势的方向相反。只要沙发与地面间没有产生相对运动，静摩擦力的大小就随着推力的增大而增大，并与推力保持大小相等。……静摩擦力的增大有一个限度。图3.2-5中木块所受静摩擦力的最大值Fmax在数值上等于物体即将开始运动时的拉力。两物体之间实际产生的静摩擦力F在0与最大静摩擦力Fmax之间，即0 < F ≤ Fmax',
-    why: '木块静止时，静摩擦力与水平拉力大小相等、方向相反。木块即将运动时，静摩擦力达到最大。缓慢拉动时，可以从纸团留下的位置读出木块即将运动时的拉力。',
-    src: '课本第 65–66 页 · 第三章 第2节 摩擦力',
+    quote: 'بما أن الجسمين المتلامسين في هذه الحالة لديهما ميل إلى الحركة النسبية دون حركة نسبية فعلية، تُسمّى قوة الاحتكاك هنا قوة الاحتكاك السكوني. وجهة قوة الاحتكاك السكوني تعاكس دائماً جهة ميل الجسم إلى الحركة النسبية. وما دام لا توجد حركة نسبية بين الأريكة والأرض، فإن شدة قوة الاحتكاك السكوني تزداد بازدياد قوة الدفع، وتبقى مساوية لها. … ولازدياد قوة الاحتكاك السكوني حدّ. فالقيمة العظمى لقوة الاحتكاك السكوني F<sub>max</sub> المؤثرة في القطعة تساوي عددياً قوة الشد لحظة توشك أن تبدأ الحركة. وقوة الاحتكاك السكوني الفعلية F بين جسمين تقع بين الصفر والقيمة العظمى F<sub>max</sub>، أي \u20660 < F ≤ F<sub>max</sub>\u2069.',
+    why: 'عندما تكون القطعة ساكنة، تكون قوة الاحتكاك السكوني مساوية لقوة الشد الأفقية بالشدة ومعاكسة لها بالجهة. وعندما توشك القطعة أن تتحرك، تبلغ قوة الاحتكاك السكوني قيمتها العظمى. وعند الشد البطيء، يمكن قراءة قوة الشد لحظة توشك القطعة أن تتحرك من الموضع الذي تتركه كرة الورق.',
+    src: 'القوى · الاحتكاك السكوني والحركي',
   },
   create(ctx) {
     const rig = staticFrictionRig();
@@ -40,17 +40,17 @@ export default {
       x: { label: 't / s', min: 0, max: 2 }, y: { label: 'F / N', min: 0, max: 5, ticks: [0, 1, 2, 3, 4, 5] },
       series: [{ points: trace, color: '#b24430' }], height: 130,
     });
-    const rows = table(['木块', '观察记录']);
-    const caption = h('p', { class: 'note' }, '本次拉动的拉力随时间变化（模型）');
+    const rows = table(['قطعة خشبية', 'سجل الرصد']);
+    const caption = h('p', { class: 'note' }, 'تغيّر قوة الشد مع الزمن في هذا السحب (نموذج)');
     const record = h('div', {}, caption, graph.el);
     let ui, s, inserted, held, unload, near, returnDrag, draggingBlock, blockStart, target;
     let retry, reading, t, nextDraw, aim, onset, release;
     graph.extra = (c, X, Y) => {
-      const peak = inserted && overshot(s) ? [s.slidingPeakTime, s.slidingPeak, '滑动后峰值'] : null;
+      const peak = inserted && overshot(s) ? [s.slidingPeakTime, s.slidingPeak, 'القمة بعد الانزلاق'] : null;
       for (const mark of [onset, peak || release]) {
         if (!mark) continue;
         const [time, force, label] = mark;
-        const x = X(time), y = Y(force), first = label === '刚动';
+        const x = X(time), y = Y(force), first = label === 'بدأت الحركة';
         c.fillStyle = c.strokeStyle = first ? '#8c392a' : '#38556b';
         c.beginPath(); c.arc(x, y, 4, 0, 2 * Math.PI); c.fill();
         c.font = '22px sans-serif'; c.textAlign = 'left';
@@ -62,27 +62,27 @@ export default {
       }
     };
     const steps = [
-      ['light', '轻拉木块', '向右轻拉提环。红针偏离零刻度、木块仍贴着起线时松手。'],
-      ['paper', '塞小纸团', '把小纸团拖到红针靠木块的一侧，让它记下红针到过的最远位置。'],
-      ['pull', '拉到刚动', '向右慢慢拉提环，直到木块离开起线。留意它刚动时红针的变化。'],
-      ['read', '读最大拉力', '点测力计看全尺，用纸团留下的位置读出最大静摩擦力。'],
+      ['light', 'اشدد القطعة بلطف', 'اشدد الحلقة نحو اليمين بلطف. عندما يبتعد المؤشر الأحمر عن الصفر والقطعة ما زالت على خط البداية، أفلت.'],
+      ['paper', 'ضع كرة الورق', 'اسحب كرة الورق الصغيرة إلى جانب المؤشر الأحمر القريب من القطعة، لتسجّل أبعد موضع بلغه المؤشر.'],
+      ['pull', 'اشدد حتى تبدأ الحركة', 'اشدد الحلقة نحو اليمين ببطء، حتى تغادر القطعة خط البداية. انتبه إلى تغيّر المؤشر الأحمر لحظة بدء حركتها.'],
+      ['read', 'اقرأ أكبر قوة شد', 'انقر على مقياس القوة لترى التدريج كاملاً، واقرأ أكبر قوة احتكاك سكوني من موضع كرة الورق.'],
     ];
     const boardSurface = new THREE.Group();
     boardSurface.position.y = BOARD;
     group.add(boardSurface);
     const bar = lessonBar({ ...ctx, group: boardSurface, back: leave, steps: steps.map(([id, title, todo]) => ({ id, title, todo, target: () => aim })) });
     const status = (text) => ui?.status(text);
-    const field = h('input', { type: 'number', step: 'any', inputmode: 'decimal', 'aria-label': '纸团读数（N）' });
+    const field = h('input', { type: 'number', step: 'any', inputmode: 'decimal', 'aria-label': 'قراءة كرة الورق \u2066(N)\u2069' });
     field.style.cssText = 'width:5em;padding:5px 8px;font-size:16px';
     const form = h('form', { onsubmit(e) { e.preventDefault(); read(); } },
-      h('label', {}, '纸团读数 ', field, ' N　'), h('button', { class: 'go ghost', type: 'submit' }, '记下读数'));
-    const help = '每小格 0.2 N。找纸团朝零刻度的一边，读到最近的一条刻线。';
+      h('label', {}, 'قراءة كرة الورق ', field, ' N　'), h('button', { class: 'go ghost', type: 'submit' }, 'سجّل القراءة'));
+    const help = 'كل قسم صغير \u20660.2 N\u2069. ابحث عن جانب كرة الورق المتجه نحو الصفر، واقرأ أقرب خط تدريج.';
     function guide() {
       aim = null;
-      if (retry) { aim = unload || draggingBlock || returnDrag ? null : rig.block; bar.say('把木块向左拖回起线，重新轻拉。'); }
+      if (retry) { aim = unload || draggingBlock || returnDrag ? null : rig.block; bar.say('اسحب القطعة نحو اليسار عائداً إلى خط البداية، واشدد بلطف من جديد.'); }
       else if (near) bar.say(help);
-      else if (bar.finished) bar.say('你已读出木块即将运动时的拉力，可以掀开课本结论了。');
-      else if (held || unload || returnDrag) bar.say(held && s.slipped ? '木块已离开起线。看红针和纸团怎样分开，再松手。' : '');
+      else if (bar.finished) bar.say('قرأت قوة الشد لحظة توشك القطعة أن تتحرك، فيمكنك كشف استنتاج الكتاب.');
+      else if (held || unload || returnDrag) bar.say(held && s.slipped ? 'غادرت القطعة خط البداية. انظر كيف ينفصل المؤشر الأحمر عن كرة الورق، ثم أفلت.' : '');
       else {
         aim = { light: meter.ring, paper, pull: meter.ring, read: paper }[bar.current];
         bar.say('');
@@ -101,16 +101,16 @@ export default {
     function read() {
       if (!near) return;
       const value = field.valueAsNumber, tick = nearestTick(s.peak) * division;
-      if (!Number.isFinite(value) || value < 0 || value > FM.MAX) return status('这把测力计的量程是 0～5 N。');
+      if (!Number.isFinite(value) || value < 0 || value > FM.MAX) return status('مجال قياس هذا المقياس \u20660～5 N\u2069.');
       if (Math.abs(tick - value) > 0.001) {
-        status(value === 0 ? '你读到的是松手后的红针。纸团仍停在刚才的最高读数处。'
-          : '读数偏' + (value > tick ? '大' : '小') + '了。看纸团右边缘，每两个整数刻度之间有五小格。');
+        status(value === 0 ? 'ما قرأته هو المؤشر الأحمر بعد الإفلات. أما كرة الورق فما زالت عند أعلى قراءة سابقة.'
+          : 'قراءتك ' + (value > tick ? 'أكبر من الصحيح' : 'أصغر من الصحيح') + '. انظر إلى الحافة اليمنى لكرة الورق؛ بين كل تدريجتين صحيحتين خمسة أقسام صغيرة.');
         return;
       }
       reading = value;
-      rows.add(['刚要动', '最大静摩擦力约 ' + value.toFixed(1) + ' N']);
+      rows.add(['توشك أن تتحرك', 'أكبر قوة احتكاك سكوني نحو ⁦' + value.toFixed(1) + ' N\u2069']);
       bar.done('read'); leave();
-      status('木块刚要动时，静摩擦力达到最大，约为 ' + value.toFixed(1) + ' N。');
+      status('عندما توشك القطعة أن تتحرك تبلغ قوة الاحتكاك السكوني قيمتها العظمى، وهي نحو ⁦' + value.toFixed(1) + ' N\u2069.');
     }
     function newTrace() {
       onset = release = null; trace.length = 0; trace.push([0, 0]);
@@ -139,7 +139,7 @@ export default {
       inserted = false; paper.position.copy(home); draw();
       if (bar.has('light')) bar.undo('paper', 'pull', 'read');
       onset = release = null; trace.length = 0; record.hidden = true; graph.draw();
-      status('木块已回到起线。'); guide();
+      status('عادت القطعة إلى خط البداية.'); guide();
     }
     function reset() {
       if (near) leave();
@@ -147,18 +147,18 @@ export default {
       bar.undo(...steps.map(([id]) => id)); rewind(); ui?.relock(); status(''); guide();
     }
     function endPull() {
-      if (s.tension > 0.2) release = [t, s.tension, '松手'];
+      if (s.tension > 0.2) release = [t, s.tension, 'الإفلات'];
       held = false; unload = s.handle > s.x || s.v > 0;
       if (s.slipped && (!inserted || overshot(s))) {
         retry = true;
-        status(inserted ? '木块刚动后，指针又把纸团推远了。把木块拖回起线，再慢慢拉。'
-          : '木块越过了起线。这次拉得太远，看不到它保持静止时的情形。');
+        status(inserted ? 'بعد أن بدأت القطعة الحركة، دفع المؤشر كرة الورق أبعد. اسحب القطعة إلى خط البداية، واشدد ببطء من جديد.'
+          : 'تجاوزت القطعة خط البداية. شددت كثيراً هذه المرة، فلم ترَ حالتها وهي ساكنة.');
       } else if (!s.slipped && s.peak >= 0.2 && bar.current === 'light') {
-        rows.add(['静止', '红针偏转，木块仍在起线']);
-        bar.done('light'); status('木块没动，红针却偏了。静摩擦力与向右的拉力等大，方向向左。');
+        rows.add(['ساكنة', 'انحرف المؤشر الأحمر، والقطعة ما زالت على خط البداية']);
+        bar.done('light'); status('لم تتحرك القطعة، لكن المؤشر الأحمر انحرف. قوة الاحتكاك السكوني تساوي قوة الشد نحو اليمين بالشدة، وجهتها نحو اليسار.');
       } else if (s.slipped) {
-        bar.done('pull'); status('这次缓拉，纸团保留的读数与木块即将运动时的读数一致。');
-      } else if (s.peak > 0 && inserted) status('木块还在起线，纸团只记下了木块静止时的拉力。再拉远一些。');
+        bar.done('pull'); status('في هذا الشد البطيء، القراءة التي تحتفظ بها كرة الورق توافق القراءة لحظة توشك القطعة أن تتحرك.');
+      } else if (s.peak > 0 && inserted) status('القطعة ما زالت على خط البداية، وكرة الورق سجّلت فقط قوة الشد والقطعة ساكنة. اشدد أبعد قليلاً.');
       guide();
     }
     // 纸团从木板升到指针所在的高度。沿连接两个落点的斜面拾取，两端都在鼠标下面。
@@ -178,14 +178,14 @@ export default {
     const pointer = draggable(group, [
       { obj: grip, anchor: meter, keepOffset: true, plane: 'xz', offset: AXIS,
         enabled: () => !retry && !unload && (bar.current === 'light' || bar.current === 'pull'),
-        hint: tip('向右拖：水平拉木块'),
+        hint: tip('اسحب نحو اليمين: اشدد القطعة أفقياً'),
         onStart() { held = true; target = s.handle; status(''); newTrace(); guide(); },
         onDrag(p) { target = clamp(p.x - RING, 0, 0.118); },
         onEnd() { advance(1 / 480); endPull(); },
       },
       { obj: paperPick, anchor: paper, keepOffset: true, plane: 'xz', offset: AXIS + 0.008,
         enabled: () => (bar.current === 'paper' && !unload && !returnDrag) || canRead(),
-        hint: () => ui?.step === 1 ? (inserted ? '点一下：近看全尺' : '拖纸团：塞到红针旁') : '',
+        hint: () => ui?.step === 1 ? (inserted ? 'انقر: اقترب من التدريج كاملاً' : 'اسحب كرة الورق: ضعها بجانب المؤشر الأحمر') : '',
         onTap() { if (canRead()) inspect(); },
         onStart() { paperOffset = handRay ? paper.position.clone().sub(paperAtHand()) : null; },
         onDrag(p) {
@@ -196,14 +196,14 @@ export default {
         onEnd(moved) {
           if (inserted || !moved) return;
           if (paper.position.distanceTo(seat()) > 0.013) {
-            returnTo(paper, home); status('纸团没贴到红针，指针推不到它。'); guide(); return;
+            returnTo(paper, home); status('كرة الورق لا تلامس المؤشر الأحمر، فلا يستطيع دفعها.'); guide(); return;
           }
           inserted = true; s.peak = 0; draw(); bar.done('paper');
-          status('纸团贴住红针了。红针能推它前进，退回时会和它分开。'); guide();
+          status('لامست كرة الورق المؤشر الأحمر. يستطيع المؤشر دفعها إلى الأمام، وعند رجوعه ينفصل عنها.'); guide();
         },
       },
       { obj: blockPick, anchor: rig.block, keepOffset: true, plane: 'xz', offset: BOARD + 0.025,
-        enabled: () => retry && !unload && !returnDrag, hint: tip('向左拖：木块归位'),
+        enabled: () => retry && !unload && !returnDrag, hint: tip('اسحب نحو اليسار: أعِد القطعة'),
         onStart() { draggingBlock = true; blockStart = s.x; guide(); },
         onDrag(p) { s.handle = s.x = clamp(p.x - BLOCK, 0, blockStart); draw(); },
         onEnd() {
@@ -216,14 +216,14 @@ export default {
         },
       },
     ], { tip: ctx.tag('', 'pill'), taps: [
-      { obj: face, enabled: canRead, hint: tip('点一下：近看全尺'), onTap: inspect },
+      { obj: face, enabled: canRead, hint: tip('انقر: اقترب من التدريج كاملاً'), onTap: inspect },
     ] });
     function advance(dt) {
       const before = s.slipped, previousPeak = s.slidingPeak;
       pullTo(s, held ? target : Math.max(s.x, s.handle - dt * 0.25), dt, t);
       draw();
       if (!before && s.slipped && held) {
-        onset = [s.onsetTime, s.onsetForce, '刚动'];
+        onset = [s.onsetTime, s.onsetForce, 'بدأت الحركة'];
         trace.push(onset.slice(0, 2)); guide();
       }
       if (s.slidingPeak > previousPeak && s.slidingPeak > s.onsetForce) trace.push([s.slidingPeakTime, s.slidingPeak]);
@@ -245,7 +245,7 @@ export default {
       mount(panel) {
         ui = panel; bar.attach({ need() {}, unlock() { panel.unlock(); panel.need(''); } });
         panel.controls.append(form); panel.data.append(record, rows.el);
-        panel.notes.append(h('button', { class: 'go ghost', onclick: reset }, '全部重来'));
+        panel.notes.append(h('button', { class: 'go ghost', onclick: reset }, 'ابدأ من جديد'));
         const src = panel.el.querySelector('.answer .src');
         src.style.minHeight = '54px'; src.style.paddingRight = '76px';
         guide();
@@ -263,17 +263,17 @@ export default {
       },
       dispose() { pointer.dispose(); bar.dispose(); },
       debug: { bar, qa: qaFlow(pointer, [
-        { name: '轻拉但木块不动', drag: grip, to: vec(RING + 0.032, AXIS, 0) },
-        { name: '纸团放偏', drag: paperPick, to: vec(home.x - 0.045, home.y, home.z) },
-        { name: '纸团退回原处', run() { if (inserted || !paper.position.equals(home)) throw Error('错放未归位'); } },
-        { name: '塞到指针下', drag: paperPick, to: () => seat() },
-        { name: '尚未拉动便松手', drag: grip, to: vec(RING + 0.043, AXIS, 0) },
-        { name: '缓拉至木块起动', drag: grip, to: vec(RING + 0.0719, AXIS, 0) },
-        { name: '对照回零指针和纸团', tap: paperPick },
-        { name: '误读回零指针', run() { enterRead(0); if (!near || bar.finished) throw Error('误读通过'); } },
-        { name: '记录纸团所在刻度', run() { enterRead(nearestTick(s.peak) * division); } },
-        { name: '掀开课本原文', run() {
-          if (!bar.finished || rows.rows.length !== 2 || reading < 2.8 || reading > 3.2 || !s.slipped || s.tension || s.x <= 0) throw Error('缺少测量记录或木块未起动');
+        { name: 'شدّ لطيف والقطعة لا تتحرك', drag: grip, to: vec(RING + 0.032, AXIS, 0) },
+        { name: 'كرة الورق في غير موضعها', drag: paperPick, to: vec(home.x - 0.045, home.y, home.z) },
+        { name: 'كرة الورق تعود إلى مكانها', run() { if (inserted || !paper.position.equals(home)) throw Error('وُضعت خطأً ولم تُعَد'); } },
+        { name: 'ضعها عند المؤشر', drag: paperPick, to: () => seat() },
+        { name: 'الإفلات قبل الشد', drag: grip, to: vec(RING + 0.043, AXIS, 0) },
+        { name: 'شدّ بطيء حتى تتحرك القطعة', drag: grip, to: vec(RING + 0.0719, AXIS, 0) },
+        { name: 'قارن المؤشر العائد إلى الصفر بكرة الورق', tap: paperPick },
+        { name: 'قراءة المؤشر العائد خطأً', run() { enterRead(0); if (!near || bar.finished) throw Error('قُبلت القراءة الخاطئة'); } },
+        { name: 'سجّل التدريجة عند كرة الورق', run() { enterRead(nearestTick(s.peak) * division); } },
+        { name: 'اكشف نص الكتاب', run() {
+          if (!bar.finished || rows.rows.length !== 2 || reading < 2.8 || reading > 3.2 || !s.slipped || s.tension || s.x <= 0) throw Error('ينقص سجل القياس أو لم تتحرك القطعة');
           ui.go(2); ui.el.querySelector('.flap-front').click();
         } },
       ]) },

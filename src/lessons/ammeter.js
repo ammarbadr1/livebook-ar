@@ -7,20 +7,20 @@ import { Bench, nets } from './kit/bench.js';
 
 export default {
   id: 'ammeter',
-  fig: '图15.4-3',
-  title: '用电流表测量电流',
-  stampText: '测量',
+  fig: 'الصف التاسع · التجربة 9',
+  title: 'قياس الشدة بمقياس الشدة',
+  stampText: 'قياس',
   predict: {
-    q: '要用电流表测量通过小灯泡的电流，电流表应该怎样接？',
-    hint: '课本第 56 页',
-    options: ['和小灯泡并联', '和小灯泡串联', '直接接在电池两极上'],
+    q: 'لنقيس بمقياس الشدة التيار المارّ في مصباح صغير، كيف يجب أن نصل المقياس؟',
+    hint: 'الكهرباء والمغناطيسية · قياس شدة التيار الكهربائي',
+    options: ['على التفرع مع المصباح', 'على التسلسل مع المصباح', 'مباشرة بين قطبي البطارية'],
     answer: 1,
   },
   conclusion: {
     page: 62, rect: [40, 362, 342, 522],     // 课本第 56 页：电流表的连接（第一、第二）
-    quote: '第一，必须将电流表和被测的用电器串联。第二，必须让电流从红色（“＋”号）接线柱流进，再从黑色（“－”号）接线柱流出。第三，必须正确选择电流表的测量范围。',
-    why: '电流表的电阻很小。和灯串联时，它几乎不影响电路，测的就是通过灯的电流；如果误把它和灯并联，电流几乎全部从电流表通过，电流很大，很容易损坏电流表；直接接到电源两极上更危险。接 “0.6” 接线柱时读表盘下排的数（分度值 0.02 A），接 “3” 时读上排（分度值 0.1 A）。不能估计电流大小时，先用大量程<b>试触</b>。',
-    src: '课本第 56–57 页 · 第十五章 第4节 电流的测量',
+    quote: 'أولاً، يجب أن يوصل مقياس الشدة على التسلسل مع الجهاز المقيس. ثانياً، يجب أن يدخل التيار من المربط الأحمر (إشارة «+») ويخرج من المربط الأسود (إشارة «−»). ثالثاً، يجب اختيار مجال القياس المناسب.',
+    why: 'مقاومة مقياس الشدة صغيرة جداً. عندما يوصل على التسلسل مع المصباح لا يكاد يؤثر في الدارة، ويقيس التيار المارّ في المصباح؛ وإذا وُصل خطأً على التفرع مع المصباح، يمر التيار كله تقريباً في المقياس، فتكون الشدة كبيرة جداً، ويتلف المقياس بسهولة؛ ووصله مباشرة بين قطبي المولّد أخطر. عند الوصل بالمربط «0.6» نقرأ أرقام الصف السفلي (أصغر تدريجة \u20660.02 A\u2069)، وعند الوصل بالمربط «3» نقرأ الصف العلوي (أصغر تدريجة \u20660.1 A\u2069). وإذا لم نستطع تقدير الشدة، نبدأ بالمجال الكبير بـ<b>لمسة سريعة</b>.',
+    src: 'المنهاج: الصف التاسع · الكهرباء والمغناطيسية · التجربة 9 — نموذج مُعرَّب عن مشروع Livebook',
   },
 
   create({ tag, look, back }) {
@@ -31,7 +31,7 @@ export default {
     const L = C.add(lampPart('L'), [-0.08, 0.06]);
     const A = C.add(meterPart('A', { type: 'A' }), [0.09, 0.0]);
     group.add(C.group);
-    for (const [txt, x, z] of [['电源', -0.04, -0.12], ['开关', -0.14, -0.09], ['小灯泡', -0.08, 0.095], ['电流表', 0.09, 0.05]]) tag(txt, 'pill').loc(group, x, 0.005, z);
+    for (const [txt, x, z] of [['المولّد', -0.04, -0.12], ['القاطعة', -0.14, -0.09], ['المصباح الصغير', -0.08, 0.095], ['مقياس الشدة', 0.09, 0.05]]) tag(txt, 'pill').loc(group, x, 0.005, z);
 
     let W = null;
     const S = { rows: [], ranges: new Set() };
@@ -53,18 +53,18 @@ export default {
       if (ev.msg) return W.status(ev.msg);
       W.stale?.();
       const h = how(), v = A.value || 0;
-      W.out.set('r', A.range ? `0 ~ ${A.range} A` : '—');
-      W.out.set('l', lit() ? '亮' : '不亮');
-      if (h === 'parallel' || h === 'battery') { W.goal.done('wrong'); return W.status(`<b>电流表接错了！</b>${h === 'parallel' ? '电流表和小灯泡并联：电流几乎全从电流表流过，小灯泡不亮' : '电流表直接接在了电源两极上'}，指针一下打到了头——这样很容易损坏电流表。快拆掉那根导线。`); }
-      if (h === 'series' && A.reverse) { W.goal.done('reverse'); return W.status('指针向<b>左</b>偏了：电流是从“−”接线柱流进去的，正负接线柱接反了。'); }
-      if (h === 'series' && A.over) return W.status('指针超过了最大刻度：测量范围选小了，换接 “3” 接线柱。');
+      W.out.set('r', A.range ? `\u20660 ~ ${A.range} A\u2069` : '—');
+      W.out.set('l', lit() ? 'يضيء' : 'لا يضيء');
+      if (h === 'parallel' || h === 'battery') { W.goal.done('wrong'); return W.status(`<b>وُصل مقياس الشدة خطأً!</b> ${h === 'parallel' ? 'مقياس الشدة على التفرع مع المصباح: يمر التيار كله تقريباً في المقياس، والمصباح لا يضيء' : 'مقياس الشدة موصول مباشرة بين قطبي المولّد'}، وانحرف المؤشر إلى النهاية دفعة واحدة؛ وهكذا يتلف المقياس بسهولة. أزِل ذلك السلك فوراً.`); }
+      if (h === 'series' && A.reverse) { W.goal.done('reverse'); return W.status('انحرف المؤشر نحو <b>اليسار</b>: دخل التيار من المربط «−»، أي أن المربطين الموجب والسالب معكوسان.'); }
+      if (h === 'series' && A.over) return W.status('تجاوز المؤشر أكبر تدريجة: المجال المختار صغير، فانقل الوصل إلى المربط «3».');
       if (h === 'series') {
         W.goal.done('series');
         S.ranges.add(A.range);
-        return W.status(`电流表和灯串联，电流从“+”流进，指针向右偏转了。${A.range > 1 ? '接的是 “3” 接线柱——看上排的刻度。' : '接的是 “0.6” 接线柱——看下排的刻度。'}凑近看看指针指在哪一格，然后记录读数。`);
+        return W.status(`مقياس الشدة على التسلسل مع المصباح، والتيار يدخل من «+»، وانحرف المؤشر نحو اليمين. ${A.range > 1 ? 'الوصل بالمربط «3»؛ اقرأ تدريجات الصف العلوي.' : 'الوصل بالمربط «0.6»؛ اقرأ تدريجات الصف السفلي.'} اقترب وانظر إلى أي قسم يشير المؤشر، ثم سجّل القراءة.`);
       }
-      if (!sw.closed && circuit.wires.length >= 3) return W.status('开关还是断开的。');
-      return W.status('先把电源、开关、小灯泡和电流表连成一个电路。电流表的 “−” 接线柱是黑色的，“0.6”“3” 是红色的。');
+      if (!sw.closed && circuit.wires.length >= 3) return W.status('القاطعة ما زالت مفتوحة.');
+      return W.status('صِل أولاً المولّد والقاطعة والمصباح ومقياس الشدة في دارة واحدة. المربط «−» في مقياس الشدة أسود، والمربطان «0.6» و«3» أحمران.');
     };
     const bench = new Bench(C, group, { onChange: judge, unscrew: false });
 
@@ -77,20 +77,20 @@ export default {
       view: { elev: 40, azim: 0, lookY: 0.3, margin: 1.0 },
       pointer: bench.pointer(),
       mount(ui) {
-        const out = readout([{ key: 'r', label: '测量范围' }, { key: 'l', label: '小灯泡' }]);
-        const tb = table(['接线柱', '测量范围/A', '分度值/A', '读数/A'], { note: '读数要你自己看表盘填——点“记录”时，选你读到的数。' });
-        const close = buttons([{ text: '凑近看电流表', ghost: true, onClick: () => {
+        const out = readout([{ key: 'r', label: 'مجال القياس' }, { key: 'l', label: 'المصباح الصغير' }]);
+        const tb = table(['المربط', 'مجال القياس \u2066/A\u2069', 'أصغر تدريجة \u2066/A\u2069', 'القراءة \u2066/A\u2069'], { note: 'عليك أن تقرأ التدريجة بنفسك وتكتبها؛ عند النقر على «سجّل» اختر القيمة التي قرأتها.' });
+        const close = buttons([{ text: 'اقترب من مقياس الشدة', ghost: true, onClick: () => {
           near = !near;
-          if (near) { look([0.09, 0.056, 0.02], [0, 0.2, 1], 0.14, () => { near = false; close.btns[0].textContent = '凑近看电流表'; back(); }); close.btns[0].textContent = '↩ 回到整个电路'; }
-          else { back(); close.btns[0].textContent = '凑近看电流表'; }
+          if (near) { look([0.09, 0.056, 0.02], [0, 0.2, 1], 0.14, () => { near = false; close.btns[0].textContent = 'اقترب من مقياس الشدة'; back(); }); close.btns[0].textContent = '↩ العودة إلى الدارة كاملة'; }
+          else { back(); close.btns[0].textContent = 'اقترب من مقياس الشدة'; }
         } }]);
         // 读数练习：给 3 个候选读数，学生选自己看到的
-        const pick = buttons([{ text: '记录读数…', onClick: () => ask() }]);
+        const pick = buttons([{ text: 'سجّل القراءة…', onClick: () => ask() }]);
         const choices = buttons([{ text: '', ghost: true, onClick: () => answer(0) }, { text: '', ghost: true, onClick: () => answer(1) }, { text: '', ghost: true, onClick: () => answer(2) }]);
         choices.el.hidden = true;
         let opts = [];
         const ask = () => {
-          if (how() !== 'series' || A.reverse || A.over) return ui.status('先把电流表正确地串联进电路，让指针正常偏转。');
+          if (how() !== 'series' || A.reverse || A.over) return ui.status('صِل مقياس الشدة أولاً على التسلسل بشكل صحيح في الدارة، حتى ينحرف المؤشر انحرافاً طبيعياً.');
           const v = Math.abs(A.value), r = A.range, div = r > 1 ? 0.1 : 0.02;
           const right = Math.round(v / div) * div;
           const wrongScale = r > 1 ? right / 5 : right * 5;           // 读错了排（量程看反了）
@@ -100,24 +100,24 @@ export default {
           if (!near) close.btns[0].click();     // 自动凑近，按钮也跟着变成“回到整个电路”
           choices.btns.forEach((b, i) => (b.textContent = `${opts[i]} A`));
           choices.el.hidden = false;
-          ui.status(`接的是 “${r}” 接线柱。看表盘${r > 1 ? '上排' : '下排'}的刻度，你读到多少？`);
+          ui.status(`الوصل بالمربط «${r}». انظر إلى ${r > 1 ? 'الصف العلوي' : 'الصف السفلي'} من التدريجات: كم تقرأ؟`);
         };
         const answer = (i) => {
-          if (!opts.snap || opts.snap !== snap()) { choices.el.hidden = true; opts = []; if (near) close.btns[0].click(); return ui.status('电路变了（量程、接法或读数和出题时不一样），这道题作废。重新点“记录读数…”。'); }
+          if (!opts.snap || opts.snap !== snap()) { choices.el.hidden = true; opts = []; if (near) close.btns[0].click(); return ui.status('تغيّرت الدارة (المجال أو طريقة الوصل أو القراءة ليست كما كانت عند طرح السؤال)، فأُلغي هذا السؤال. انقر «سجّل القراءة…» من جديد.'); }
           const r = A.range;
-          if (opts[i] !== opts.right) return ui.status(opts[i] === +(opts.right * (r > 1 ? 0.2 : 5)).toFixed(2) ? `读错排了：接 “${r}” 接线柱，要读${r > 1 ? '上排' : '下排'}的数。` : '再仔细数一数：指针过了几小格？');
+          if (opts[i] !== opts.right) return ui.status(opts[i] === +(opts.right * (r > 1 ? 0.2 : 5)).toFixed(2) ? `قرأت الصف الخطأ: عند الوصل بالمربط «${r}» يجب أن تقرأ أرقام ${r > 1 ? 'الصف العلوي' : 'الصف السفلي'}.` : 'عُدّ مرة أخرى بانتباه: كم قسماً صغيراً تجاوز المؤشر؟');
           choices.el.hidden = true; if (near) close.btns[0].click();
-          if (S.rows.includes(r)) return ui.status('这个量程已经记过了，换另一个量程再测一次。');
+          if (S.rows.includes(r)) return ui.status('سجّلت هذا المجال من قبل؛ انتقل إلى المجال الآخر وقِس مرة أخرى.');
           S.rows.push(r);
-          tb.add([`“−”和“${r}”`, `0 ~ ${r}`, r > 1 ? 0.1 : 0.02, opts.right]);
+          tb.add([`«−» و«${r}»`, `\u20660 ~ ${r}\u2069`, r > 1 ? 0.1 : 0.02, opts.right]);
           if (S.rows.length >= 2) W.goal.done('both');
-          ui.status(`记下了 ${opts.right} A。${S.rows.length < 2 ? '换接另一个量程的接线柱，再测一次。' : '两个量程测的是同一个电流。大量程每小格 0.1 A，只能读到 0.1 A；小量程每小格 0.02 A，读得更准——两次读数在各自的精度内是一致的。'}`);
+          ui.status(`سُجّل \u2066${opts.right} A\u2069. ${S.rows.length < 2 ? 'انقل الوصل إلى مربط المجال الآخر، وقِس مرة أخرى.' : 'المجالان قاسا الشدة نفسها. في المجال الكبير كل قسم صغير ⁦0.1 A⁩، فلا نقرأ إلا حتى ⁦0.1 A⁩؛ وفي المجال الصغير كل قسم صغير ⁦0.02 A⁩، فالقراءة أدق، والقراءتان متوافقتان كل ضمن دقته.'}`);
         };
-        ui.controls.append(note('<b>连导线</b>：按住接线柱拖到另一个接线柱。<b>拆导线</b>：点导线。点开关合上/断开。'), out.el, close.el, pick.el, choices.el, buttons([{ text: '示范一种接法', ghost: true, onClick: demo }, { text: '拆掉全部导线', ghost: true, onClick: () => { C.clearWires(); C.solve(); judge(C); } }]).el);
+        ui.controls.append(note('<b>لوصل سلك</b>: اضغط على مربط واسحب إلى مربط آخر. <b>لإزالة سلك</b>: انقر عليه. وانقر على القاطعة لإغلاقها أو فتحها.'), out.el, close.el, pick.el, choices.el, buttons([{ text: 'عرض طريقة توصيل نموذجية', ghost: true, onClick: demo }, { text: 'إزالة كل الأسلاك', ghost: true, onClick: () => { C.clearWires(); C.solve(); judge(C); } }]).el);
         ui.data.append(tb.el);
         // 出题时的条件：接法正确、量程、读数；任何一个变了，旧题就作废
         const snap = () => (how() === 'series' && !A.reverse && !A.over ? `${A.range}|${Math.abs(A.value).toFixed(3)}` : 'bad');
-        W = { stale: () => { if (opts.snap && opts.snap !== snap()) { opts = []; choices.el.hidden = true; if (near) close.btns[0].click(); } }, out, status: (m) => ui.status(m), goal: goals(ui, [['series', '把电流表正确地串联在电路里'], ['both', '分别用 0.6 A 和 3 A 两个量程，读数并记录'], ['reverse', '试试把正负接线柱接反'], ['wrong', '试试把电流表和小灯泡并联（看看为什么不行）']]) };
+        W = { stale: () => { if (opts.snap && opts.snap !== snap()) { opts = []; choices.el.hidden = true; if (near) close.btns[0].click(); } }, out, status: (m) => ui.status(m), goal: goals(ui, [['series', 'صِل مقياس الشدة على التسلسل في الدارة بشكل صحيح'], ['both', 'اقرأ وسجّل بمجالي \u20660.6 A\u2069 و\u20663 A\u2069 كلٍّ على حدة'], ['reverse', 'جرّب أن تعكس المربطين الموجب والسالب'], ['wrong', 'جرّب أن تصل مقياس الشدة على التفرع مع المصباح (وانظر لماذا لا يصح)']]) };
         judge(C);
       },
       update(dt) { C.update(dt); bench.update(dt); },

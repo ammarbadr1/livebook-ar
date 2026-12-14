@@ -111,7 +111,7 @@ export function forcedVibrationRig(model) {
       0.00035,
     );
     beams.push(light);
-    label(group, i ? 'B 软弹簧' : 'A 硬弹簧', BODY_X[i], 0.105, 0.052, 0.07);
+    label(group, i ? 'B نابض لين' : 'A نابض صلب', BODY_X[i], 0.105, 0.052, 0.07);
     wire(
       group,
       [
@@ -123,7 +123,7 @@ export function forcedVibrationRig(model) {
     );
   });
   const power = block(group, 0.025, 0.018, 0.012, -0.17, 0.045, 0.096, 0x9a5546);
-  label(group, '电源', -0.17, 0.022, 0.097, 0.034, 0.012);
+  label(group, 'التيار', -0.17, 0.022, 0.097, 0.034, 0.012);
   const knob = cylinder(group, 0.018, 0.012, -0.115, 0.048, 0.099, 0x424e51);
   knob.rotation.x = Math.PI / 2;
   // Separate pointer pivots in the front (xy) plane with the knob's angle.
@@ -131,9 +131,9 @@ export function forcedVibrationRig(model) {
   needle.position.set(-0.115, 0.048, 0.107);
   group.add(needle);
   block(needle, 0.002, 0.014, 0.001, 0, 0.007, 0, 0xebdfbe);
-  label(group, '转速', -0.115, 0.019, 0.098, 0.038, 0.012);
+  label(group, 'السرعة', -0.115, 0.019, 0.098, 0.038, 0.012);
   const record = block(group, 0.025, 0.019, 0.012, 0.173, 0.045, 0.096, 0x967b4e);
-  label(group, '测周期', 0.173, 0.021, 0.097, 0.05, 0.012);
+  label(group, 'قِس الدور', 0.173, 0.021, 0.097, 0.05, 0.012);
   const tex = canvasTex(1000, 420, () => {});
   textures.push(tex);
   const screen = new THREE.Mesh(new THREE.PlaneGeometry(0.215, 0.07), new THREE.MeshBasicMaterial({ map: tex }));
@@ -160,10 +160,10 @@ export function forcedVibrationRig(model) {
     g.fillRect(0, 0, 1000, 420);
     g.fillStyle = '#345052';
     g.font = 'bold 47px sans-serif';
-    g.fillText('光电周期计 · f / Hz', 25, 58);
+    g.fillText('مقياس الدور الضوئي · \u2066f / Hz\u2069', 25, 58);
     g.font = '38px sans-serif';
     g.fillText(status, 25, 115);
-    ['驱动', '钩码 A', '钩码 B'].forEach((name, i) => {
+    ['المحرِّض', 'الثقل A', 'الثقل B'].forEach((name, i) => {
       const x = 30 + i * 330;
       g.font = '42px sans-serif';
       g.fillText(name, x, 190);
@@ -171,7 +171,7 @@ export function forcedVibrationRig(model) {
       g.fillText(values?.[i]?.toFixed(2) ?? '—', x, 270);
     });
     g.font = '35px sans-serif';
-    g.fillText(`各测 3 个完整周期 · 已记录 ${count} 组`, 25, 360);
+    g.fillText(`ثلاثة أدوار كاملة لكل منها · سُجّلت ${count} مجموعات`, 25, 360);
     tex.needsUpdate = true;
   }
   return {

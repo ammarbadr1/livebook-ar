@@ -120,7 +120,7 @@ export function ampereFactorsRig() {
   // Red cable goes from the ballast to the rod; black returns to the supply.
   sockets.slice(1, 3).forEach((p, i) => lead(i, p));
   swing(0);
-  caption(group, '2—3：4 cm    1—4：12 cm', -0.02, 0.0004, 0.12, 0.19, 0.015);
-  caption(group, '三块磁体保持不动', -0.015, 0.0004, -0.13, 0.17, 0.014);
+  caption(group, '2—3: 4 cm    1—4: 12 cm', -0.02, 0.0004, 0.12, 0.19, 0.015);
+  caption(group, 'المغانط الثلاثة تبقى ثابتة', -0.015, 0.0004, -0.13, 0.17, 0.014);
   return { group, rod, threads, observation, sockets, plugs, source, sw, rheostat, meter, swing, lead };
 }

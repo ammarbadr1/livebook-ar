@@ -48,7 +48,7 @@ function dialTexture() {
       if (major) g.fillText(String(k), c + c * 0.62 * s, c + c * 0.62 * v);
     }
     g.font = '42px sans-serif';
-    g.fillText('绝对压强 / kPa', c, c * 1.48);
+    g.fillText('الضغط المطلق \u2066/ kPa\u2069', c, c * 1.48);
   });
 }
 export function gasColumnRig() {

@@ -11,10 +11,10 @@ const Y0 = 0.02;           // 木板上表面离纸面的高度
 const SLOW = 0.5;          // 慢放
 
 const SURFACES = [
-  { id: 'towel', name: '毛巾（选做）', mu: 0.5, force: '最大', color: 0x5b8fd6 },
-  { id: 'cotton', name: '棉布', mu: 0.25, force: '较大', color: 0xd29a3a },
-  { id: 'wood', name: '木板', mu: 0.12, force: '较小', color: 0x8d6a3d },
-  { id: 'ideal', name: '理想·光滑', mu: 0, force: '为零', color: 0x2aa58c, imagined: true },
+  { id: 'towel', name: 'منشفة (اختياري)', mu: 0.5, force: 'الأكبر', color: 0x5b8fd6 },
+  { id: 'cotton', name: 'قماش قطني', mu: 0.25, force: 'كبيرة', color: 0xd29a3a },
+  { id: 'wood', name: 'لوح خشبي', mu: 0.12, force: 'صغيرة', color: 0x8d6a3d },
+  { id: 'ideal', name: 'مثالي · أملس', mu: 0, force: 'معدومة', color: 0x2aa58c, imagined: true },
 ];
 
 function canvasTex(THREE, w, h, draw, repeat = [1, 1]) {
@@ -69,21 +69,21 @@ function surfaceTextures(THREE) {
 
 export default {
   id: 'newton',
-  fig: '图8.1-2',
-  title: '阻力对物体运动的影响',
+  fig: '',
+  title: 'أثر المقاومة في حركة الجسم',
   predict: {
-    q: '玩滑板车时，不再蹬地，滑板车运动一段时间后就会停下来。<br>你认为运动需要力来维持吗？',
-    hint: '课本第 19 页「问题」',
-    options: ['需要——没有力推着，物体就会停下来', '不需要——物体停下来，是因为受到了阻力', '说不准，要看物体有多重'],
+    q: 'عند ركوب لوح التزلج، إذا توقفنا عن الدفع بالقدم، يتوقف اللوح بعد مدة.<br>هل تحتاج الحركة إلى قوة تحافظ عليها؟',
+    hint: 'الحركة والقوى · دراسة تأثير القوة في حركة جسم',
+    options: ['نعم؛ إذا لم تدفعه قوة يتوقف الجسم', 'لا؛ يتوقف الجسم لأنه يخضع لمقاومة', 'لا يمكن الجزم، فالأمر يتعلق بثقل الجسم'],
     answer: 1,
   },
-  need: '在棉布、木板上各让小车滑一次（毛巾可以多试）',
-  stampText: '推理',
+  need: 'دع العربة تنزلق مرة على القماش القطني ومرة على اللوح الخشبي (ويمكنك تجربة المنشفة أيضاً)',
+  stampText: 'استنتاج',
   conclusion: {
     page: 24, rect: [160, 262, 462, 452],     // 课本第 20 页：牛顿第一定律原文 + “通过进一步的推理而概括出来的”
-    quote: '一切物体总保持匀速直线运动状态或静止状态，除非作用在它上面的力迫使它改变这种状态。',
-    why: '去掉棉布，小车受到的阻力减小，滑行的距离变大。伽利略推测：如果运动的物体受到的阻力为 0，速度就不会减小，物体将以恒定不变的速度永远运动下去。<b>物体的运动并不需要力来维持，运动的物体之所以会停下来，是因为受到了阻力。</b>阻力为 0 的表面现实中做不到——牛顿第一定律是在实验的基础上通过推理得出的。（模型中各表面的阻力系数为示意值。）',
-    src: '课本第 19–20 页 · 第八章 第1节 牛顿第一定律',
+    quote: 'يحافظ كل جسم على حالة السكون أو الحركة المستقيمة المنتظمة، ما لم تؤثر فيه قوة تجبره على تغيير هذه الحالة.',
+    why: 'عندما نزيل القماش القطني تقل المقاومة التي تخضع لها العربة، فتزداد المسافة التي تقطعها. واستنتج غاليليو أنه لو كانت المقاومة المؤثرة في الجسم المتحرك معدومة، لما نقصت سرعته، ولتابع الحركة بسرعة ثابتة إلى ما لا نهاية. <b>فحركة الجسم لا تحتاج إلى قوة تحافظ عليها، والجسم المتحرك يتوقف لأنه يخضع لمقاومة.</b> والسطح عديم المقاومة لا يمكن تحقيقه في الواقع؛ فقانون نيوتن الأول استُنتج بالتفكير المبني على التجربة. (معاملات المقاومة للسطوح في النموذج قيم توضيحية.)',
+    src: 'نموذج مُعرَّب عن مشروع Livebook',
   },
 
 
@@ -162,7 +162,7 @@ export default {
     world.add(vArrow, fArrow);
     const vTag = tag('<i>v</i>', 'mag big'); vTag.el.style.color = '#2f7fd8';
     const fTag = tag('<i>f</i>', 'mag big');
-    const endTag = tag('如果没有阻力……它将一直运动下去 →', 'pill');
+    const endTag = tag('لو لم توجد مقاومة… لتابعت الحركة دون توقف ←', 'pill');
     endTag.show(false);
 
     // ---- 标记旗 ----
@@ -299,23 +299,23 @@ export default {
 
       mount(ui) {
         const segBtns = SURFACES.map((sf) => h('button', { onclick: () => setSurface(sf) }, sf.name));
-        const relBtn = h('button', { class: 'go', onclick: () => release() }, '▶ 松手，让小车滑下');
-        const resetBtn = h('button', { class: 'go ghost', onclick: () => reset() }, '↺ 放回顶端');
+        const relBtn = h('button', { class: 'go', onclick: () => release() }, '▶ أفلِت العربة لتنزلق');
+        const resetBtn = h('button', { class: 'go ghost', onclick: () => reset() }, '↺ أعِدها إلى الأعلى');
         const out = { v: h('b'), s: h('b'), vb: h('b') };
         const quiz = h('div', { class: 'btn-row', hidden: true, style: 'margin-bottom:12px' });
         ui.controls.append(
           quiz,
-          h('div', { class: 'ctl' }, h('div', { class: 'ctl-label' }, '水平面上铺什么'), h('div', { class: 'seg' }, segBtns)),
+          h('div', { class: 'ctl' }, h('div', { class: 'ctl-label' }, 'ماذا نفرش على السطح الأفقي'), h('div', { class: 'seg' }, segBtns)),
           h('div', { class: 'btn-row' }, relBtn, resetBtn),
-          h('p', { class: 'note' }, '小车每次都从斜面顶端由静止滑下（画面慢放 ×0.5）。也可以直接点小车。'),
+          h('p', { class: 'note' }, 'تنزلق العربة في كل مرة من السكون من أعلى السطح المائل (الصورة مبطّأة ×0.5). ويمكنك أيضاً النقر على العربة مباشرة.'),
           h('div', { class: 'readout', style: 'margin-top:12px' },
-            h('div', {}, h('span', {}, '速度 v'), out.v),
-            h('div', {}, h('span', {}, '在水平面上滑行'), out.s),
-            h('div', { style: 'grid-column: span 2' }, h('span', {}, '到达斜面底端时的速度（每次都一样）'), out.vb)));
+            h('div', {}, h('span', {}, 'السرعة v'), out.v),
+            h('div', {}, h('span', {}, 'تنزلق على السطح الأفقي'), out.s),
+            h('div', { style: 'grid-column: span 2' }, h('span', {}, 'السرعة عند أسفل السطح المائل (واحدة في كل مرة)'), out.vb)));
 
         const tbody = h('tbody');
         ui.data.append(
-          h('table', { class: 'data' }, h('thead', {}, h('tr', {}, h('th', {}, '表面'), h('th', {}, '阻力'), h('th', {}, '滑行距离'))), tbody));
+          h('table', { class: 'data' }, h('thead', {}, h('tr', {}, h('th', {}, 'السطح'), h('th', {}, 'المقاومة'), h('th', {}, 'مسافة الانزلاق'))), tbody));
         const chart = h('canvas', { class: 'chart', width: 680, height: 300 });
         ui.data.append(chart);
 
@@ -326,12 +326,12 @@ export default {
           g.strokeStyle = '#cfc6b5'; g.lineWidth = 2;
           g.beginPath(); g.moveTo(left, 16); g.lineTo(left, base); g.lineTo(W - 16, base); g.stroke();
           g.fillStyle = '#8b8170'; g.font = '22px PingFang SC, sans-serif';
-          g.fillText('距离', 4, 30);
+          g.fillText('المسافة', 4, 30);
           const tops = [];
           SURFACES.forEach((sf, i) => {
             const x = left + 16 + i * (bw + gap), d = S.runs[sf.id];
             g.fillStyle = '#5e5648'; g.textAlign = 'center';
-            g.fillText(sf.name.replace('理想·', ''), x + bw / 2, base + 30);
+            g.fillText(sf.name.replace('مثالي · ', ''), x + bw / 2, base + 30);
             if (d == null) return;
             const hgt = d === Infinity ? base - 14 : (d / maxD) * (base - 24);
             g.fillStyle = '#' + sf.color.toString(16).padStart(6, '0');
@@ -350,7 +350,7 @@ export default {
             for (const p of tops.slice(1)) g.lineTo(...p);
             const last = tops[tops.length - 1];
             g.lineTo(last[0] + bw + gap, 10); g.stroke(); g.setLineDash([]);
-            g.fillStyle = '#2aa58c'; g.fillText('推理：阻力为零 → 一直运动', W - 300, 34);
+            g.fillStyle = '#2aa58c'; g.fillText('استنتاج: المقاومة معدومة ← حركة دائمة', W - 300, 34);
           }
         };
 
@@ -359,7 +359,7 @@ export default {
           for (const sf of SURFACES) {
             const d = S.runs[sf.id];
             if (d == null) continue;
-            tbody.append(h('tr', { class: sf === S.surface ? 'new' : '' }, h('td', {}, sf.name), h('td', {}, sf.force), h('td', {}, d === Infinity ? '一直运动' : `${d.toFixed(2)} m`)));
+            tbody.append(h('tr', { class: sf === S.surface ? 'new' : '' }, h('td', {}, sf.name), h('td', {}, sf.force), h('td', {}, d === Infinity ? 'حركة دائمة' : `${d.toFixed(2)} m`)));
           }
           drawChart();
         };
@@ -369,33 +369,33 @@ export default {
           b.innerHTML = SURFACES[i].name + (S.runs[SURFACES[i].id] != null ? '<span class="tick">✓</span>' : '');
         });
         listeners.state = () => {
-          relBtn.textContent = S.phase === 'run' ? '滑行中…' : S.phase === 'ready' ? '▶ 松手，让小车滑下' : '▶ 再滑一次';
+          relBtn.textContent = S.phase === 'run' ? 'تنزلق…' : S.phase === 'ready' ? '▶ أفلِت العربة لتنزلق' : '▶ انزلاق آخر';
           relBtn.disabled = S.phase === 'run';
         };
         listeners.run = (sf, d) => {
           refreshTable();
           listeners.surface();
           const left = ['cotton', 'wood'].filter((k) => S.runs[k] == null).map((k) => SURFACES.find((x) => x.id === k).name);
-          if (d === Infinity) ui.status('在想象中的光滑表面上，小车的速度一点也没有减小，冲出木板后还会一直运动下去。');
-          else if (left.length) ui.status(`在<b>${sf.name}</b>上滑行了 <b>${d.toFixed(2)} m</b>。换一种表面再试试？`);
-          if (left.length) { ui.need(`还需要在：${left.join('、')} 上各滑一次`); return; }
+          if (d === Infinity) ui.status('على السطح الأملس المتخيَّل لا تنقص سرعة العربة أبداً، وبعد أن تتجاوز اللوح الخشبي تتابع الحركة دون توقف.');
+          else if (left.length) ui.status(`انزلقت على <b>${sf.name}</b> مسافة <b>\u2066${d.toFixed(2)} m\u2069</b>. هل تجرّب سطحاً آخر؟`);
+          if (left.length) { ui.need(`ما زال مطلوباً أن تنزلق مرة على كل من: ${left.join('، ')}`); return; }
           if (S.reasoned || S.asking) return;
           // 两种真实表面都做了：先让学生比较，再推理阻力为零时会怎样
           S.asking = true;
           const ask = (q, opts, hint, ok) => {
             quiz.innerHTML = ''; quiz.hidden = false;
             [0, 1, 2].sort(() => Math.random() - 0.5).forEach((k) => quiz.append(h('button', { class: 'go ghost', html: opts[k], onclick: () => { if (k) return ui.status(hint); ok(); } })));
-            ui.status(q); ui.need('还需要：比较两次的结果，推理阻力为零时会怎样');
+            ui.status(q); ui.need('ما زال مطلوباً: قارن النتيجتين، واستنتج ماذا يحدث عندما تنعدم المقاومة');
           };
-          ask(`看表格：小车在棉布上滑了 ${S.runs.cotton.toFixed(2)} m，在木板上滑了 ${S.runs.wood.toFixed(2)} m。表面越光滑（阻力越小），小车——`, ['滑得越远，速度减小得越慢', '滑得越近', '滑得一样远'], '比一比表格里两种表面的距离。', () =>
-            ask('如果表面绝对光滑，小车<b>一点阻力也不受</b>，它会——', ['一直以同样的速度运动下去', '慢慢停下来', '立刻停下来'], '阻力越小，速度减小得越慢；阻力为零，速度还会减小吗？', () => {
+          ask(`انظر إلى الجدول: انزلقت العربة على القماش القطني \u2066${S.runs.cotton.toFixed(2)} m\u2069، وعلى اللوح الخشبي \u2066${S.runs.wood.toFixed(2)} m\u2069. كلما كان السطح أملس (المقاومة أصغر)، فإن العربة…`, ['تنزلق أبعد، وتنقص سرعتها أبطأ', 'تنزلق مسافة أقصر', 'تنزلق المسافة نفسها'], 'قارن المسافتين للسطحين في الجدول.', () =>
+            ask('لو كان السطح أملس تماماً، فلا تخضع العربة <b>لأي مقاومة</b>، فإنها…', ['تتابع الحركة بالسرعة نفسها دون توقف', 'تتوقف تدريجياً', 'تتوقف فوراً'], 'كلما صغرت المقاومة نقصت السرعة أبطأ؛ فإذا انعدمت المقاومة، هل تنقص السرعة؟', () => {
               quiz.hidden = true; S.reasoned = true; S.asking = false; drawChart(); ui.unlock();
-              ui.status('对：<b>阻力越小，小车滑得越远；如果不受阻力，它将以恒定的速度永远运动下去。</b>这是推理出来的，现实中做不到——可以选“理想·光滑”看一看想象的情形。');
+              ui.status('صحيح: <b>كلما صغرت المقاومة انزلقت العربة أبعد؛ ولو لم تخضع لمقاومة لتابعت الحركة بسرعة ثابتة إلى ما لا نهاية.</b> وهذا استنتاج لا يمكن تحقيقه في الواقع؛ ويمكنك اختيار «مثالي · أملس» لترى الحالة المتخيَّلة.');
             }));
         };
         this._out = out;
         listeners.surface(); listeners.state(); drawChart();
-        ui.status('选一种表面，然后松手。');
+        ui.status('اختر سطحاً، ثم أفلِت العربة.');
       },
 
       update(dt) {

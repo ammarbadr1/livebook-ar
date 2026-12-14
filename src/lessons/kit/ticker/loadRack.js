@@ -52,7 +52,7 @@ export function loadRack(rig, loads, enabled, mount) {
       offset: 0.06,
       keepOffset: true,
       enabled: () => enabled() && item.load !== selected,
-      hint: () => item.load * 1000 + ' g 槽码：拖到挂钩上',
+      hint: () => item.load * 1000 + ' غ: اسحبه إلى الخطاف',
       onStart() {
         dragging = item;
       },

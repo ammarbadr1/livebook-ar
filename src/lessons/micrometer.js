@@ -15,12 +15,12 @@ const WIRE_X = ANVIL_X + DIAMETER / 2000, HOME_Z = -0.032, WIRE_HALF = 0.018;
 
 export default {
   id: 'micrometer',
-  fig: '图11.3-4',
-  title: '螺旋测微器测电阻丝直径',
-  stampText: '测量',
+  fig: '',
+  title: 'قياس قطر سلك مقاومة بالميكرومتر اللولبي',
+  stampText: 'قياس',
   predict: {
-    q: '怎样用螺旋测微器量出电阻丝的直径？如果微分筒边缘露出了一条半毫米线，这半毫米该算在哪里？',
-    options: ['计入固定刻度', '只读整毫米', '计入可动刻度'],
+    q: 'كيف نقيس قطر سلك مقاومة بالميكرومتر اللولبي؟ إذا ظهر عند حافة الأسطوانة الدوّارة خط نصف مليمتر، فأين نحسب هذا النصف مليمتر؟',
+    options: ['نضيفه إلى قراءة التدريجة الثابتة', 'نقرأ المليمترات الصحيحة فقط', 'نضيفه إلى قراءة التدريجة الدوّارة'],
     answer: 0,
   },
   conclusion: {
@@ -28,9 +28,9 @@ export default {
       { page: 68, rect: [216.49, 675.89, 537.5, 761.66] },
       { page: 69, rect: [87.78, 54.73, 345.33, 98.5] },
     ],
-    quote: '读数时，先读固定刻度B上的刻度，如图11. 3-5，观察到B 上的半毫米刻度线已露出，故B 上的读数为 6.5 mm ；再读E 上的刻度，考虑到每一格对应0.01 mm，可知E上的读数为……22.5×0.01 mm＝0.225 mm综合B 及E 的读数得到被测长度为6.725 mm。',
-    why: '微分筒每一格对应 0.01 mm，可以估读到 0.001 mm。露出的半毫米刻线也要计入。靠近电阻丝时改用微调旋钮，棘轮打滑表示已达到测量压力。',
-    src: '课本第 64–65 页 · 第十一章 第3节 实验：导体电阻率的测量',
+    quote: 'عند القراءة نقرأ أولاً تدريجة الأسطوانة الثابتة B: نلاحظ أن خط نصف المليمتر على B قد ظهر، فقراءة B هي \u20666.5 mm\u2069؛ ثم نقرأ تدريجة الأسطوانة الدوّارة E، وكل قسم منها يقابل \u20660.01 mm\u2069، فقراءة E هي… \u206622.5 × 0.01 mm = 0.225 mm\u2069؛ وبجمع قراءتي B وE يكون الطول المقيس \u20666.725 mm\u2069.',
+    why: 'كل قسم في الأسطوانة الدوّارة يقابل \u20660.01 mm\u2069، ويمكن التقدير حتى \u20660.001 mm\u2069. ويجب أن يُحسب أيضاً خط نصف المليمتر الظاهر. وعند الاقتراب من السلك نستعمل زر الضبط الدقيق، وانزلاق السقّاطة يدل على بلوغ ضغط القياس المناسب.',
+    src: 'القياس والحركة · استخدام الميكرومتر اللولبي',
   },
   create(ctx) {
     const tool = micrometerTool({ textbookScale: true }), group = tool.group;
@@ -82,13 +82,13 @@ export default {
     let savedGap, savedTurns, formula = '';
     const minimum = () => inserted ? DIAMETER : 0;
     const openEnough = () => gap >= DIAMETER + 0.12;
-    const checkedZero = '两测面合拢时，确认微分筒左缘正对固定刻度的 0 刻线。';
-    const backOff = '大旋钮已把螺杆顶到电阻丝。向下拖大旋钮退开一点，再用微调旋钮轻夹。';
-    const openWire = '向下拖大旋钮，张开测面，给电阻丝留出空隙。';
-    const feedWire = '测面已张开。沿木座向前拖电阻丝，把它送到两测面之间。';
-    const fineTurn = '向上拖最右端的微调旋钮，听到“喀喀”声就停。';
-    const approach = '电阻丝已放好。向上拖大旋钮，使螺杆靠近电阻丝，再换微调旋钮。';
-    const readScales = '先读微分筒左缘露出的固定刻度，再沿横线估读可动刻度，填入笔记本。';
+    const checkedZero = 'عند إطباق سطحي القياس، تحقّق من أن الحافة اليسرى للأسطوانة الدوّارة تقابل تماماً خط الصفر في التدريجة الثابتة.';
+    const backOff = 'دفع الزر الكبير المحورَ حتى لامس السلك. اسحب الزر الكبير نحو الأسفل لتبعده قليلاً، ثم أطبِق بلطف بزر الضبط الدقيق.';
+    const openWire = 'اسحب الزر الكبير نحو الأسفل، لتفتح سطحي القياس وتترك فراغاً للسلك.';
+    const feedWire = 'انفتح سطحا القياس. اسحب السلك على امتداد القاعدة الخشبية نحو الأمام، لتضعه بين سطحي القياس.';
+    const fineTurn = 'اسحب زر الضبط الدقيق في أقصى اليمين نحو الأعلى، وتوقف عندما تسمع صوت «طق طق».';
+    const approach = 'وُضع السلك. اسحب الزر الكبير نحو الأعلى، ليقترب المحور من السلك، ثم انتقل إلى زر الضبط الدقيق.';
+    const readScales = 'اقرأ أولاً التدريجة الثابتة الظاهرة عند الحافة اليسرى للأسطوانة الدوّارة، ثم قدّر قراءة التدريجة الدوّارة على امتداد الخط الأفقي، واكتبهما في الدفتر.';
     // 两条引线的端点分别钉在固定零刻线和微分筒左缘的表面。
     function zeroLabel(text, y, radius) {
       const tag = ctx.tag('').loc(group, SCALE_ZERO, AXIS_Y + y, Math.sqrt(radius * radius - y * y)).show(false);
@@ -98,15 +98,15 @@ export default {
       tag.el.append(label);
       return tag;
     }
-    const zeroLabels = [zeroLabel('固定刻度 B 的 0 刻线', -0.00134, 0.0044), zeroLabel('微分筒 E 的左缘', 0.0026, 0.00455)];
+    const zeroLabels = [zeroLabel('خط الصفر في التدريجة الثابتة B', -0.00134, 0.0044), zeroLabel('الحافة اليسرى للأسطوانة الدوّارة E', 0.0026, 0.00455)];
     const bar = lessonBar({ ...ctx, group, back: leave, steps: [
-      { id: 'zero', title: '合拢查零', todo: '向上拖微调旋钮，轻合两测面，检查零线是否对齐。', target },
-      { id: 'place', title: '放入电阻丝', todo: openWire, target },
-      { id: 'measure', title: '轻夹电阻丝', todo: approach, target },
-      { id: 'read', title: '读两套刻度', todo: readScales, target },
+      { id: 'zero', title: 'أطبِق وتحقّق من الصفر', todo: 'اسحب زر الضبط الدقيق نحو الأعلى، لتطبق سطحي القياس بلطف، وتحقّق من انطباق خطي الصفر.', target },
+      { id: 'place', title: 'ضع السلك', todo: openWire, target },
+      { id: 'measure', title: 'أطبِق على السلك بلطف', todo: approach, target },
+      { id: 'read', title: 'اقرأ التدريجتين', todo: readScales, target },
     ] });
-    const mainField = field('固定刻度 B / mm');
-    const drumField = field('可动刻度 E / 格');
+    const mainField = field('التدريجة الثابتة B \u2066/ mm\u2069');
+    const drumField = field('التدريجة الدوّارة E \u2066/\u2069 قسم');
     function field(label) {
       const input = h('input', { type: 'text', inputmode: 'decimal', autocomplete: 'off', 'aria-label': label,
         style: 'box-sizing:border-box;width:100%;margin-top:4px;padding:5px 8px;border:1px solid #8a8270;background:#fffdf6;color:#243743;font:16px/1.3 sans-serif' });
@@ -114,8 +114,8 @@ export default {
     }
     const form = h('form', { hidden: true, style: 'margin:0 0 14px', onsubmit(e) { e.preventDefault(); submit(); } },
       h('div', { style: 'display:flex;gap:10px;margin:8px 0' }, mainField.el, drumField.el),
-      h('button', { class: 'go', type: 'submit' }, '核对读数'));
-    const records = table(['固定刻度 / mm', '可动刻度 / 格', '直径 / mm']);
+      h('button', { class: 'go', type: 'submit' }, 'تحقق من القراءة'));
+    const records = table(['التدريجة الثابتة \u2066/ mm\u2069', 'التدريجة الدوّارة / قسم', 'القطر \u2066/ mm\u2069']);
     function target() {
       if (near || returning || bar.finished) return null;
       if (locked && !slipped) return tool.screw;
@@ -129,11 +129,11 @@ export default {
       if (near === 'zero') return bar.say(checkedZero);
       if (near === 'read') return bar.say(formula || readScales);
       if (formula) return bar.say(formula);
-      if (locked && !slipped) return bar.say('螺杆已锁住。点锁紧柄松开，再转旋钮。');
+      if (locked && !slipped) return bar.say('المحور مقفل. انقر على ذراع القفل لترخيه، ثم أدر الزر.');
       if (!zeroed) return bar.say(null);
       if (!inserted) return bar.say(openEnough() ? feedWire : openWire);
       if (coarseContact) return bar.say(backOff);
-      if (slipped) return bar.say('棘轮已打滑，测面轻轻夹住了电阻丝。点刻度近看读数。');
+      if (slipped) return bar.say('انزلقت السقّاطة، فأطبق سطحا القياس على السلك بلطف. انقر على التدريجة لتقترب وتقرأ.');
       bar.say(gap - DIAMETER > 0.18 ? approach : fineTurn);
     }
     function enter() { if (ui?.step === 0) ui.go(1); }
@@ -163,15 +163,15 @@ export default {
       const expected = micrometerReading(gap);
       const mainOK = coarse === expected.sleeve;
       const drumOK = Math.abs(division - expected.division) <= 0.101 && Math.abs(division * 10 - Math.round(division * 10)) < 1e-6;
-      if (!Number.isFinite(coarse) || !Number.isFinite(division)) return bar.say('两栏都要填数字。固定刻度填毫米数，可动刻度填格数。');
+      if (!Number.isFinite(coarse) || !Number.isFinite(division)) return bar.say('يجب أن تملأ الخانتين برقمين. في التدريجة الثابتة اكتب المليمترات، وفي الدوّارة اكتب عدد الأقسام.');
       if (!mainOK || !drumOK) {
-        const main = mainOK ? '固定刻度读对了。' : '固定刻度再看一眼：零线旁露出的半毫米线也要算。';
-        const drum = drumOK ? '可动刻度读对了。' : '可动刻度再看一眼：横线落在第 12 和第 13 格之间，估读到十分之一格。';
+        const main = mainOK ? 'قراءة التدريجة الثابتة صحيحة.' : 'انظر إلى التدريجة الثابتة مرة أخرى: خط نصف المليمتر الظاهر قرب خط الصفر يجب أن يُحسب أيضاً.';
+        const drum = drumOK ? 'قراءة التدريجة الدوّارة صحيحة.' : 'انظر إلى التدريجة الدوّارة مرة أخرى: يقع الخط الأفقي بين القسمين 12 و13، فقدّر حتى عُشر القسم.';
         return bar.say(main + drum);
       }
       const value = coarse + division / 100;
       records.add([coarse.toFixed(1), division.toFixed(1), value.toFixed(3)]);
-      formula = '半毫米线已计入。直径 = ' + coarse.toFixed(1) + ' mm + ' + division.toFixed(1) + ' × 0.01 mm = ' + value.toFixed(3) + ' mm。';
+      formula = 'حُسب خط نصف المليمتر. القطر = ⁦' + coarse.toFixed(1) + ' mm + ' + division.toFixed(1) + ' × 0.01 mm = ' + value.toFixed(3) + ' mm\u2069.';
       form.hidden = true;
       bar.done('read');
       guide();
@@ -180,7 +180,7 @@ export default {
     function roll(obj, fine, radius) {
       let tooth;
       return { obj, plane: 'xz', offset: AXIS_Y, enabled: () => !near && !returning,
-        hint: () => hint(fine ? '上下拖：转微调旋钮' : '上下拖：转大旋钮'),
+        hint: () => hint(fine ? 'اسحب للأعلى وللأسفل: أدر زر الضبط الدقيق' : 'اسحب للأعلى وللأسفل: أدر الزر الكبير'),
         onStart() { enter(); savedGap = gap; savedTurns = ratchetTurns; tooth = undefined; },
         onDrag(p, from) {
           if (!from || locked) return;
@@ -221,7 +221,7 @@ export default {
     }
     const wireDrag = {
       obj: wirePick, anchor: wire, keepOffset: true, plane: 'xz', offset: AXIS_Y,
-      enabled: () => !near && !returning, hint: () => hint(inserted ? '向后拖：取回电阻丝' : '向前拖：送入电阻丝'),
+      enabled: () => !near && !returning, hint: () => hint(inserted ? 'اسحب للخلف: أعِد السلك' : 'اسحب للأمام: أدخل السلك'),
       onStart: enter,
       onDrag(p) {
         if (inserted && gap <= DIAMETER) return;
@@ -230,10 +230,10 @@ export default {
       },
       onEnd(moved) {
         if (!moved) return;
-        if (inserted && gap <= DIAMETER) return bar.say('电阻丝还夹在测面之间。先张开测面再取出。');
+        if (inserted && gap <= DIAMETER) return bar.say('السلك ما زال بين سطحي القياس. افتح السطحين أولاً ثم أخرجه.');
         let message;
-        if (!inserted && !zeroed) message = '测量前先合拢空测面，检查零位。';
-        else if (!inserted && !openEnough()) message = '测面挡住了丝头。再张开一点，让电阻丝能通过。';
+        if (!inserted && !zeroed) message = 'قبل القياس أطبِق سطحي القياس فارغين، وتحقّق من الصفر.';
+        else if (!inserted && !openEnough()) message = 'سطحا القياس يمنعان رأس السلك. افتحهما أكثر قليلاً ليمر السلك.';
         else if (Math.abs(wire.position.z) <= 0.004) {
           if (!inserted) {
             inserted = true; slipped = false;
@@ -244,7 +244,7 @@ export default {
             inserted = false; slipped = false;
             if (!bar.finished) bar.undo('place', 'measure');
           }
-        } else message = '电阻丝还没放到位，松手后退回原位。';
+        } else message = 'السلك لم يصل إلى موضعه بعد، فعاد إلى مكانه عند الإفلات.';
         const to = inserted ? 0 : HOME_Z;
         if (wire.position.z !== to) returning = { from: wire.position.z, to, t: 0 };
         if (message) bar.say(message); else guide();
@@ -257,14 +257,14 @@ export default {
     const desk = draggable(group, [roll(tool.grip, false, 0.0067), roll(finePick, true, 0.004), wireDrag], {
       tip,
       taps: [
-        { obj: tool.screw, hint: () => hint(locked ? '点一下：松开螺杆' : '点一下：锁住螺杆'), onTap() {
+        { obj: tool.screw, hint: () => hint(locked ? 'انقر: أرخِ المحور' : 'انقر: اقفل المحور'), onTap() {
           enter(); locked = !locked;
           tool.screw.rotation.y = locked ? 1.25 : 0;
-          if (locked && slipped) bar.say('螺杆已锁住，刻度保持在原位。点刻度近看。');
-          else if (!locked) bar.say('锁紧柄已松开，旋钮可以转动了。');
+          if (locked && slipped) bar.say('المحور مقفل، والتدريجة باقية في موضعها. انقر على التدريجة لتقترب.');
+          else if (!locked) bar.say('أُرخي ذراع القفل، فصار الزر يدور.');
           else guide();
         } },
-        ...[tool.scale, tool.sleevePick].map(obj => ({ obj, enabled: () => slipped, hint: () => slipped ? hint('点一下：近看刻度') : '', onTap: inspect })),
+        ...[tool.scale, tool.sleevePick].map(obj => ({ obj, enabled: () => slipped, hint: () => slipped ? hint('انقر: اقترب من التدريجة') : '', onTap: inspect })),
       ],
     });
     function reset() {
@@ -302,28 +302,28 @@ export default {
       } };
     }
     const qa = [
-      rollStep('合拢查零', finePick, -0.025),
-      { name: '检查零位后回到全景', run() { if (near !== 'zero') throw Error('未显示零位'); leave(); } },
-      { name: '测面闭合时送丝', drag: wirePick, to: vec(WIRE_X, AXIS_Y, 0) },
-      rollStep('张开测面', tool.grip, 0.046),
-      rollStep('继续张开', tool.grip, 0.044),
-      { name: '放入电阻丝', drag: wirePick, to: vec(WIRE_X, AXIS_Y, 0) },
-      rollStep('大旋钮靠近', tool.grip, -0.032),
-      rollStep('大旋钮顶到电阻丝', tool.grip, -0.025),
-      rollStep('原位补转微调', finePick, -0.012),
-      { name: '粗调顶住后仍须退开', run() {
+      rollStep('أطبِق وتحقّق من الصفر', finePick, -0.025),
+      { name: 'بعد التحقق من الصفر عُد إلى المنظر الكامل', run() { if (near !== 'zero') throw Error('لم يظهر الصفر'); leave(); } },
+      { name: 'إدخال السلك والسطحان مطبقان', drag: wirePick, to: vec(WIRE_X, AXIS_Y, 0) },
+      rollStep('افتح سطحي القياس', tool.grip, 0.046),
+      rollStep('تابع الفتح', tool.grip, 0.044),
+      { name: 'ضع السلك', drag: wirePick, to: vec(WIRE_X, AXIS_Y, 0) },
+      rollStep('قرّب الزر الكبير', tool.grip, -0.032),
+      rollStep('الزر الكبير يدفع حتى السلك', tool.grip, -0.025),
+      rollStep('تدوير إضافي دقيق في الموضع نفسه', finePick, -0.012),
+      { name: 'بعد الضبط الخشن يجب الإبعاد', run() {
         inspect();
         if (gap !== DIAMETER || near || bar.current !== 'measure' || document.querySelector('.lb-txt').textContent !== backOff)
-          throw Error('粗调接触后补转微调应留在轻夹步骤，并提示退开');
+          throw Error('التدوير الدقيق الإضافي بعد ملامسة الضبط الخشن يبقى في خطوة الإطباق اللطيف، مع التنبيه إلى الإبعاد');
       } },
-      rollStep('大旋钮退开一点', tool.grip, 0.012),
-      rollStep('微调至棘轮打滑', finePick, -0.025),
-      { name: '点刻度读数', tap: tool.scale },
-      entry('漏读半毫米', '0', '12.5', () => !bar.finished && document.querySelector('.lb-txt').textContent.includes('可动刻度读对了')),
-      entry('误读可动刻度', '0.5', '13', () => !bar.finished && document.querySelector('.lb-txt').textContent.includes('固定刻度读对了')),
-      entry('记录电阻丝直径', '0.5', '12.5', () => records.rows.length === 1 && records.rows[0][2] === '0.625'),
-      { name: '掀开课本原文', run() {
-        if (!bar.finished) throw Error('测量未完成');
+      rollStep('أبعد الزر الكبير قليلاً', tool.grip, 0.012),
+      rollStep('اضبط بدقة حتى تنزلق السقّاطة', finePick, -0.025),
+      { name: 'انقر على التدريجة واقرأ', tap: tool.scale },
+      entry('نسيان نصف المليمتر', '0', '12.5', () => !bar.finished && document.querySelector('.lb-txt').textContent.includes('قراءة التدريجة الدوّارة صحيحة')),
+      entry('قراءة خاطئة للتدريجة الدوّارة', '0.5', '13', () => !bar.finished && document.querySelector('.lb-txt').textContent.includes('قراءة التدريجة الثابتة صحيحة')),
+      entry('سجّل قطر السلك', '0.5', '12.5', () => records.rows.length === 1 && records.rows[0][2] === '0.625'),
+      { name: 'اكشف نص الكتاب', run() {
+        if (!bar.finished) throw Error('القياس لم يكتمل');
         leave(); ui.go(2); ui.el.querySelector('.flap-front').click();
       } },
     ].map(step => step.mouse ? step : qaFlow(desk, [step])[0]);
@@ -342,15 +342,15 @@ export default {
       mount(panel) {
         ui = panel;
         bar.attach({ need: () => ui.need(''), unlock() { ui.unlock(); ui.need(''); } });
-        ui.status('左边是固定刻度 B。右边的可动刻度 E 一周有 50 格，螺杆每圈移动 0.5 mm，每格对应 0.01 mm。');
+        ui.status('على اليسار التدريجة الثابتة B. وعلى اليمين التدريجة الدوّارة E، وفي دورتها الكاملة 50 قسماً، ويتقدم المحور في كل دورة \u20660.5 mm\u2069، فكل قسم يقابل \u20660.01 mm\u2069.');
         ui.controls.append(form);
-        ui.data.append(records.el, h('button', { class: 'go ghost', onclick: reset }, '全部重来'));
+        ui.data.append(records.el, h('button', { class: 'go ghost', onclick: reset }, 'ابدأ من جديد'));
         ui.el.querySelector('.answer').style.paddingBottom = '76px';
         ui.el.querySelector('.flap-front').addEventListener('click', () => {
           if (!records.rows.length) return;
           const verdict = ui.el.querySelector('.verdict'), guess = ui.prediction();
-          const prefix = guess === null ? '' : '你的预测：“' + panel.el.querySelectorAll('.opt')[guess].textContent + '”。';
-          verdict.textContent = prefix + '这根电阻丝的实读直径为 ' + records.rows[records.rows.length - 1][2] + ' mm。下方是课本图 11.3-5 的读数示例。';
+          const prefix = guess === null ? '' : 'توقّعك: «' + panel.el.querySelectorAll('.opt')[guess].textContent + '».';
+          verdict.textContent = prefix + 'القطر المقروء فعلاً لهذا السلك \u2066' + records.rows[records.rows.length - 1][2] + ' mm\u2069. وفي الأسفل مثال القراءة من الكتاب.';
         });
         guide();
       },

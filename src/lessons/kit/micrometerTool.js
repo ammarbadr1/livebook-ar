@@ -202,14 +202,14 @@ export function readMicrometerTick(tool, gap, coarse, ray) {
   if (coarse === null) {
     const x = tool.group.worldToLocal(hit.point.clone()).x;
     if (hit.object !== tool.sleeve && !(gap < 1e-8 && Math.abs(x - SCALE_ZERO) < 0.00024))
-      return { error: '先读左边的固定套筒。' };
+      return { error: 'اقرأ أولاً الأسطوانة الثابتة على اليسار.' };
     const n = Math.round((x - SCALE_ZERO) * 2000) / 2;
-    if (n !== expected.sleeve) return { error: '从微分筒左缘向左找，点刚露出的最后一条刻线。' };
+    if (n !== expected.sleeve) return { error: 'ابحث من الحافة اليسرى للأسطوانة الدوّارة نحو اليسار، وانقر على آخر خط ظاهر.' };
     return { coarse: n };
   }
   if (hit.object !== tool.scale) return {};
   let n = Math.round((((0.5 - hit.uv.y) * THIMBLE_DIVISIONS + 50) % 50) * 10) / 10;
   if (n === 50 || (expected.division === 0 && n >= 49.8)) n = 0;
-  if (Math.abs(n - expected.division) > 0.21) return { error: '沿固定套筒的长横线，点它延长到微分筒上的位置。' };
+  if (Math.abs(n - expected.division) > 0.21) return { error: 'على امتداد الخط الأفقي الطويل في الأسطوانة الثابتة، انقر على الموضع الذي يقابله على الأسطوانة الدوّارة.' };
   return { division: n, value: coarse + n / 100 };
 }

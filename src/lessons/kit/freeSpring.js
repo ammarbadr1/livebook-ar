@@ -27,7 +27,7 @@ export class FreeSpring {
       p.maxDisplacement <= 0 ||
       p.maxDisplacement >= (p.mass * p.gravity) / p.stiffness
     )
-      throw new RangeError('需要正质量、刚度及原长；限定欠阻尼和始终拉伸的操作范围');
+      throw new RangeError('يلزم كتلة موجبة وصلابة وطول أصلي؛ ونطاق العمل محدد بتخامد ضعيف ونابض مشدود دائماً');
     this.reset();
   }
 
@@ -73,8 +73,8 @@ export class FreeSpring {
   }
 
   move(q) {
-    if (!this.held) throw new Error('先抓住原钢球，再移动');
-    if (!finite(q)) throw new RangeError('位移必须有限');
+    if (!this.held) throw new Error('أمسك الكرة الفولاذية أولاً، ثم حرّكها');
+    if (!finite(q)) throw new RangeError('يجب أن تكون الإزاحة محدودة');
     const limit = this.parameters.maxDisplacement;
     const next = Math.max(-limit, Math.min(limit, q));
     this.handWork += 0.5 * this.parameters.stiffness * (next ** 2 - this.q ** 2);
@@ -104,8 +104,8 @@ export class FreeSpring {
 
   startRecording({ interval = 0.04, duration = 4 } = {}) {
     if (!finite(interval, duration) || interval < 0.001 || duration < interval || duration > 60)
-      throw new RangeError('采样间隔至少1ms，记录时长不超过60s');
-    if (this.recording?.active) throw new Error('本次位置记录尚未结束');
+      throw new RangeError('يجب ألا تقل فترة أخذ العينات عن \u20661 ms\u2069، وألا تزيد مدة التسجيل على \u206660 s\u2069');
+    if (this.recording?.active) throw new Error('تسجيل المواضع الحالي لم ينتهِ بعد');
     this.recording = { start: this.time, interval, duration, active: true };
     this.samples = [{ t: 0, q: this.q, held: this.held }];
   }
@@ -115,7 +115,7 @@ export class FreeSpring {
   }
 
   advance(dt) {
-    if (!finite(dt) || dt < 0) throw new RangeError('时间增量必须有限且非负');
+    if (!finite(dt) || dt < 0) throw new RangeError('يجب أن تكون زيادة الزمن محدودة وغير سالبة');
     this.accumulator += dt;
     const h = 0.001;
     while (this.accumulator + 1e-12 >= h) {

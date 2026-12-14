@@ -7,20 +7,20 @@ import { Bench, nets } from './kit/bench.js';
 
 export default {
   id: 'circuit',
-  fig: '图15.2-8',
-  title: '通路、断路和短路',
-  stampText: '探究',
+  fig: '',
+  title: 'الدارة المغلقة والمفتوحة والقصيرة',
+  stampText: 'استقصاء',
   predict: {
-    q: '两个小灯泡串联，都在发光。<br>用一根导线把小灯泡 L₁ 的两端连起来，会怎样？',
-    hint: '课本第 48 页「演示」图15.2-8',
-    options: ['两个灯都更亮了', 'L₁ 熄灭，L₂ 更亮了', '两个灯都熄灭了'],
+    q: 'مصباحان صغيران على التسلسل، وكلاهما مضيء.<br>إذا وصلنا طرفي المصباح \u2066L₁\u2069 بسلك توصيل، ماذا يحدث؟',
+    hint: 'الكهرباء · الدارة الكهربائية البسيطة',
+    options: ['يزداد إضاءة المصباحين كليهما', 'ينطفئ \u2066L₁\u2069، ويزداد \u2066L₂\u2069 إضاءة', 'ينطفئ المصباحان كلاهما'],
     answer: 1,
   },
   conclusion: {
     page: 54, rect: [160, 76, 462, 242],    // 课本第 48 页：通路、断路、短路
-    quote: '正常接通的电路，即用电器能够工作的电路叫作通路。电路中如果某处被切断，电路中就不会有电流通过，这种情况叫作断路。直接用导线将电源的正、负极连接起来，这种情况下电源被短路……这是不允许的！',
-    why: '电路由电源、用电器、开关和导线组成。小灯泡 L₁ 被导线短路后，电流通过这根导线绕过了 L₁，L₁ 就熄灭了；电路里只剩 L₂，它两端的电压变大，所以更亮。如果直接用导线把电源正负极连起来，电流很大，可能烧坏电源。',
-    src: '课本第 47–48 页 · 第十五章 第2节 电流和电路',
+    quote: 'الدارة الموصولة بشكل طبيعي، أي التي يمكن أن يعمل فيها الجهاز الكهربائي، تُسمّى دارة مغلقة. وإذا انقطعت الدارة في موضع ما فلا يمر فيها تيار، وتُسمّى هذه الحالة دارة مفتوحة. وإذا وصلنا قطبي المولّد الموجب والسالب مباشرة بسلك، يحدث في المولّد قِصَر (دارة قصيرة)… وهذا غير مسموح!',
+    why: 'تتألف الدارة من مولّد وجهاز كهربائي وقاطعة وأسلاك توصيل. عندما يُقصَر المصباح \u2066L₁\u2069 بسلك، يمر التيار في هذا السلك متجاوزاً \u2066L₁\u2069، فينطفئ؛ ولا يبقى في الدارة إلا \u2066L₂\u2069، فيزداد التوتر بين طرفيه، فيضيء أكثر. وإذا وصلنا قطبي المولّد مباشرة بسلك، تكون شدة التيار كبيرة جداً، وقد يتلف المولّد.',
+    src: 'نموذج مُعرَّب عن مشروع Livebook',
   },
 
   create({ tag, look, back }) {
@@ -31,7 +31,7 @@ export default {
     const L1 = C.add(lampPart('L1'), [-0.07, 0.055]);
     const L2 = C.add(lampPart('L2'), [0.07, 0.055]);
     group.add(C.group);
-    for (const [p, txt, x, z] of [[bat, '电源', 0.02, -0.11], [sw, '开关 S', -0.11, -0.105], [L1, '小灯泡 L₁', -0.07, 0.09], [L2, '小灯泡 L₂', 0.07, 0.09]]) tag(txt, 'pill').loc(group, x, 0.005, z);
+    for (const [p, txt, x, z] of [[bat, 'المولّد', 0.02, -0.11], [sw, 'القاطعة S', -0.11, -0.105], [L1, 'المصباح \u2066L₁\u2069', -0.07, 0.09], [L2, 'المصباح \u2066L₂\u2069', 0.07, 0.09]]) tag(txt, 'pill').loc(group, x, 0.005, z);
     void L1; void L2;
 
     let W = null;
@@ -46,23 +46,23 @@ export default {
       const shortBat = bat.short;
       const l1Shorted = f('L1.a') === f('L1.b') && (l2 || shortBat);
       const l2Shorted = f('L2.a') === f('L2.b') && (l1 || shortBat);
-      W.out.set('s', sw.closed ? '合上' : '断开');
-      W.out.set('l', [l1 ? 'L₁ 亮' : 'L₁ 不亮', l2 ? 'L₂ 亮' : 'L₂ 不亮'].join('，'));
+      W.out.set('s', sw.closed ? 'مغلقة' : 'مفتوحة');
+      W.out.set('l', [l1 ? '\u2066L₁\u2069 مضيء' : '\u2066L₁\u2069 غير مضيء', l2 ? '\u2066L₂\u2069 مضيء' : '\u2066L₂\u2069 غير مضيء'].join('، '));
       W.out.set('i', Math.abs(bat.I || 0), 2);
       if (shortBat) {
         S.seen.add('short');
         W.goal.done('short');
-        return W.status('<b>电源被短路了！</b>电流很大（约 ' + Math.abs(bat.I).toFixed(1) + ' A），电池在发烫，导线变红——这是不允许的。快点那根导线把它拆掉！');
+        return W.status('<b>حدث قِصَر في المولّد!</b> شدة التيار كبيرة جداً (نحو \u2066' + Math.abs(bat.I).toFixed(1) + ' A\u2069)، والبطارية تسخن، والسلك يحمرّ؛ وهذا غير مسموح. انقر فوراً على ذلك السلك لتنزعه!');
       }
       if (l1 || l2) {
         W.goal.done('lit');
         if (l1 && l2) { S.seen.add('both'); W.goal.done('both'); }
-        if ((l1Shorted && !l1 && l2) || (l2Shorted && !l2 && l1)) { W.goal.done('lampShort'); return W.status(`导线把 ${l1Shorted ? 'L₁' : 'L₂'} 的两端连了起来：电流从这根导线<b>绕过</b>了它，它熄灭了；另一个灯两端电压变大，更亮了——这个灯被<b>短路</b>了。`); }
-        return W.status(l1 && l2 ? '两个灯都亮了。现在用一根导线，把其中一个灯的两端连起来试试。' : '<b>通路</b>：电流从电源正极出发，经过开关、小灯泡回到负极，灯亮了。再断开开关看看。');
+        if ((l1Shorted && !l1 && l2) || (l2Shorted && !l2 && l1)) { W.goal.done('lampShort'); return W.status(`وصل السلك طرفي ${l1Shorted ? '⁦L₁⁩' : '⁦L₂⁩'}: فمرّ التيار في هذا السلك <b>متجاوزاً</b> المصباح، فانطفأ؛ وازداد التوتر بين طرفي المصباح الآخر، فأضاء أكثر؛ لقد <b>قُصِر</b> هذا المصباح.`); }
+        return W.status(l1 && l2 ? 'أضاء المصباحان كلاهما. الآن صِل بسلك طرفي أحد المصباحين وجرّب.' : '<b>دارة مغلقة</b>: يخرج التيار من القطب الموجب للمولّد، ويمر في القاطعة والمصباح ويعود إلى القطب السالب، فيضيء المصباح. افتح القاطعة الآن وانظر.');
       }
-      if (S.everLit && !sw.closed) { W.goal.done('open'); return W.status('开关断开：电路在开关处被切断，没有电流通过——这是<b>断路</b>，灯不亮。'); }
-      if (!circuit.wires.length) return W.status('从电池盒的接线柱按住，拖到开关的接线柱上，就连上了一根导线。');
-      return W.status(sw.closed ? '灯还没亮：检查一下电路是不是从正极出发，经过开关和灯，回到了负极。' : '开关是断开的。点一下开关把它合上。');
+      if (S.everLit && !sw.closed) { W.goal.done('open'); return W.status('القاطعة مفتوحة: انقطعت الدارة عند القاطعة، فلا يمر تيار؛ هذه <b>دارة مفتوحة</b>، والمصباح لا يضيء.'); }
+      if (!circuit.wires.length) return W.status('اضغط على مربط علبة البطارية واسحبه إلى مربط القاطعة، فيُوصل سلك.');
+      return W.status(sw.closed ? 'المصباح لم يضئ بعد: تحقق هل تبدأ الدارة من القطب الموجب، وتمر بالقاطعة والمصباح، وتعود إلى القطب السالب.' : 'القاطعة مفتوحة. انقر عليها لتغلقها.');
     };
 
     const bench = new Bench(C, group, { unscrew: false, onChange: (c, ev) => { if ([L1, L2].some(lit)) S.everLit = true; judge(c, ev); } });
@@ -79,10 +79,10 @@ export default {
       view: { elev: 42, azim: 0, lookY: 0.3, margin: 1.0 },
       pointer: bench.pointer(),
       mount(ui) {
-        const out = readout([{ key: 's', label: '开关' }, { key: 'i', label: '电路中的电流', unit: 'A' }, { key: 'l', label: '小灯泡', span: true }]);
-        const btn = buttons([{ text: '示范一种接法', ghost: true, onClick: demo }, { text: '拆掉全部导线', ghost: true, onClick: () => { C.clearWires(); C.solve(); judge(C); } }]);
-        ui.controls.append(note('<b>连导线</b>：按住一个接线柱，拖到另一个接线柱上松开。<b>拆导线</b>：点一下导线。<b>开关</b>：点一下开关。'), out.el, btn.el);
-        W = { out, status: (m) => ui.status(m), goal: goals(ui, [['lit', '连一个通路，让小灯泡亮起来'], ['open', '断开开关，看看断路'], ['both', '让两个小灯泡都亮起来'], ['lampShort', '用一根导线把其中一个灯短路'], ['short', '试一试：把电源正负极直接连起来会怎样']]) };
+        const out = readout([{ key: 's', label: 'القاطعة' }, { key: 'i', label: 'شدة التيار في الدارة', unit: 'A' }, { key: 'l', label: 'المصباح', span: true }]);
+        const btn = buttons([{ text: 'اعرض طريقة توصيل نموذجية', ghost: true, onClick: demo }, { text: 'انزع كل الأسلاك', ghost: true, onClick: () => { C.clearWires(); C.solve(); judge(C); } }]);
+        ui.controls.append(note('<b>وصل سلك</b>: اضغط على مربط، واسحبه إلى مربط آخر وأفلته. <b>نزع سلك</b>: انقر على السلك. <b>القاطعة</b>: انقر عليها.'), out.el, btn.el);
+        W = { out, status: (m) => ui.status(m), goal: goals(ui, [['lit', 'صِل دارة مغلقة، ليضيء المصباح'], ['open', 'افتح القاطعة، وشاهد الدارة المفتوحة'], ['both', 'اجعل المصباحين كليهما يضيئان'], ['lampShort', 'اقصُر أحد المصباحين بسلك'], ['short', 'جرّب: ماذا يحدث إذا وصلنا قطبي المولّد مباشرة']]) };
         judge(C);
       },
       update(dt) { C.update(dt); bench.update(dt); },

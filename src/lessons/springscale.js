@@ -15,20 +15,20 @@ const TOPY = 0.37;                                         // 吊挂点高度
 
 export default {
   id: 'springscale',
-  fig: '图7.2-2',
-  title: '用弹簧测力计测量力',
-  stampText: '测量',
+  fig: '',
+  title: 'قياس القوة بمقياس القوة النابضي',
+  stampText: 'قياس',
   predict: {
-    q: '一个弹簧测力计的最大测量值是 5 N。<br>用手使劲拉，拉到远超过 5 N 会怎样？',
-    hint: '课本第 8 页',
-    options: ['读数一直增大，没有影响', '弹簧可能被拉坏，测力计就不准了', '指针停在 5 N 不动'],
+    q: 'أكبر قيمة يقيسها مقياس قوة نابضي \u20665 N\u2069.<br>ماذا يحدث إذا شددناه باليد بقوة تتجاوز \u20665 N\u2069 بكثير؟',
+    hint: 'القوى والتوازن · دراسة قوى الشد والضغط',
+    options: ['تستمر القراءة في الزيادة، ولا يحدث شيء', 'قد يتلف النابض، فيصبح المقياس غير دقيق', 'يتوقف المؤشر عند \u20665 N\u2069 ولا يتحرك'],
     answer: 1,
   },
   conclusion: {
     page: 12, rect: [196, 94, 456, 262],       // 课本第 8 页
-    quote: '测量力的大小的工具叫作测力计。在弹性限度内，弹簧受到的拉力越大，弹簧的伸长量就越大。……使用弹簧测力计的时候，首先要看清它的测量范围。加在弹簧测力计上的力不允许超过它的最大测量值，否则会损坏弹簧测力计。',
-    why: '使用弹簧测力计要注意：① 先看清测量范围和分度值（这个测力计 0~5 N，每小格 0.2 N）；② 使用前检查指针是否指在零刻度线，不在就调零；③ 被测的力不能超过最大测量值；④ 测力时，要使测力计内弹簧的轴线方向跟所测力的方向一致；⑤ 读数时，视线要正对刻度线。水平拖动文具袋时，要沿水平方向匀速拉动，示数才等于桌面对文具袋的摩擦力。',
-    src: '课本第 8 页 · 第七章 第2节 弹力',
+    quote: 'الأداة التي نقيس بها شدة القوة تُسمّى مقياس القوة. وضمن حد المرونة، كلما زادت قوة الشد في النابض زادت استطالته. وعند استعمال مقياس القوة النابضي يجب أولاً أن نعرف مجال قياسه. ولا يجوز أن تتجاوز القوة المؤثرة فيه أكبر قيمة يقيسها، وإلا تلف المقياس.',
+    why: 'انتبه عند استعمال مقياس القوة النابضي: ① اعرف أولاً مجال القياس وأصغر تدريجة (هذا المقياس من 0 إلى \u20665 N\u2069، وكل قسم صغير \u20660.2 N\u2069)؛ ② تحقق قبل الاستعمال أن المؤشر على خط الصفر، وإلا فاضبطه على الصفر؛ ③ لا تتجاوز القوة المقيسة أكبر قيمة يقيسها المقياس؛ ④ عند القياس يكون محور النابض باتجاه القوة المقيسة؛ ⑤ عند القراءة يكون النظر عمودياً على خط التدريج. وعند جرّ حقيبة الأدوات أفقياً، يجب أن نجرّها أفقياً بسرعة ثابتة، حتى تساوي القراءة قوة احتكاك الطاولة بالحقيبة.',
+    src: 'نموذج مُعرَّب عن مشروع Livebook',
   },
 
   create({ tag, look, back }) {
@@ -48,7 +48,7 @@ export default {
     const loop = new THREE.Mesh(new THREE.TorusGeometry(0.006, 0.0015, 6, 14), paint(0x2b2f3a));
     bag.add(bagBody, zip, loop);
     group.add(bag);
-    const handTag = tag('手', 'pill');
+    const handTag = tag('اليد', 'pill');
     // 状态
     const S = { mode: 'hang', pull: 0, zero: 0.2, broken: false, hits: new Set(), bag: false, xr: 0.13, xb: -0.02, vb: 0, steady: 0, F: 0, drag: false };
     let W = null;
@@ -62,7 +62,7 @@ export default {
         sc.set(S.F, S.zero + (S.broken ? 0.6 : 0), S.broken, S.zero);
         if (S.bag) { bag.visible = true; bag.rotation.set(0, 0, 0); bag.position.set(0, TOPY + sc.hookEnd - 0.036, -0.03); loop.position.set(0, 0.038, 0); }
         else bag.visible = false;
-        handTag.loc(group, 0, TOPY + sc.hookEnd - 0.012, -0.012).text(S.bag ? '' : '拖挂钩');
+        handTag.loc(group, 0, TOPY + sc.hookEnd - 0.012, -0.012).text(S.bag ? '' : 'اسحب الخطاف');
       } else {
         // 测力计横放在桌面上（侧立，刻度朝着你），挂钩钩住文具袋，手拉圆环
         sc.rotation.z = -Math.PI / 2;
@@ -71,7 +71,7 @@ export default {
         bag.visible = true;
         bag.position.set(S.xb, 0, 0.1);
         loop.position.set(0.039, 0.016, 0); loop.rotation.set(Math.PI / 2, 0, 0);
-        handTag.loc(group, S.xr + 0.012, 0.05, 0.1).text('拖圆环');
+        handTag.loc(group, S.xr + 0.012, 0.05, 0.1).text('اسحب الحلقة');
       }
     };
     // 水平时：圆环在 xr，挂钩在 xr − (板长 + 伸长)，钩住文具袋右端
@@ -85,7 +85,7 @@ export default {
     group.add(pickNut);
     let setZero = () => {}, nut0 = null;
 
-    const pointer = draggable(group, [{ obj: pickNut, plane: 'xy', offset: 0, hint: '左右拖：拧调零螺母', enabled: () => S.mode === 'hang', onStart: (p) => { nut0 = p ? { x: p.x, v: S.zero } : null; }, onDrag: (p) => { if (nut0) setZero(clamp(nut0.v - (p.x - nut0.x) / 0.05 * 0.2, -0.4, 0.4)); } }, { obj: pickHook, plane: 'xy', offset: -0.03, onStart: () => { S.drag = true; }, onEnd: () => { S.drag = false; if (S.mode === 'hang' && !S.bag) S.pull = 0; }, onDrag: (p) => {
+    const pointer = draggable(group, [{ obj: pickNut, plane: 'xy', offset: 0, hint: 'اسحب يميناً ويساراً: أدِر برغي الضبط على الصفر', enabled: () => S.mode === 'hang', onStart: (p) => { nut0 = p ? { x: p.x, v: S.zero } : null; }, onDrag: (p) => { if (nut0) setZero(clamp(nut0.v - (p.x - nut0.x) / 0.05 * 0.2, -0.4, 0.4)); } }, { obj: pickHook, plane: 'xy', offset: -0.03, onStart: () => { S.drag = true; }, onEnd: () => { S.drag = false; if (S.mode === 'hang' && !S.bag) S.pull = 0; }, onDrag: (p) => {
       if (S.mode === 'hang') {
         if (S.bag) return;
         // 手往下拉：拉力 = 伸长 / 每牛伸长
@@ -103,40 +103,40 @@ export default {
       view: { elev: 14, azim: 0, lookY: 0.5, margin: 1.15 },
       pointer,
       mount(ui) {
-        const out = readout([{ key: 'r', label: '指针指的刻度', unit: 'N', secret: true }, { key: 'm', label: '' }]);
-        const zero = slider('调零（旋动顶上的调零螺母，也可以直接拖螺母）', { min: -40, max: 40, value: 20, fmt: () => '看指针是否对准零刻度线', onInput: (v) => setZero(v / 100, true) });
+        const out = readout([{ key: 'r', label: 'التدريجة التي يشير إليها المؤشر', unit: 'N', secret: true }, { key: 'm', label: '' }]);
+        const zero = slider('الضبط على الصفر (أدِر البرغي في الأعلى، أو اسحبه مباشرة)', { min: -40, max: 40, value: 20, fmt: () => 'انظر هل المؤشر مقابل خط الصفر', onInput: (v) => setZero(v / 100, true) });
         // 调零：面板滑块和拖螺母都走这里
         setZero = (v, fromSlider) => {
-          if (S.bag || S.pull > 0.05 || S.mode !== 'hang') { zero.set(Math.round(S.zero * 100)); status('调零要在<b>不受力</b>的时候：先取下挂着的东西，竖直挂好再调。'); return; }
+          if (S.bag || S.pull > 0.05 || S.mode !== 'hang') { zero.set(Math.round(S.zero * 100)); status('يُضبط الصفر و<b>المقياس غير مشدود</b>: أزِل أولاً الشيء المعلّق، وعلّق المقياس شاقولياً ثم اضبطه.'); return; }
           const was = S.zero;
           S.zero = Math.abs(v) < 0.025 ? 0 : Math.round(v * 100) / 100;
           if (!fromSlider || S.zero === 0) zero.set(Math.round(S.zero * 100));
-          if (S.zero === 0 && was !== 0) { W.goal.done('zero'); status('指针和零刻度线重合了。现在拖住下面的挂钩往下拉，分别拉到 1 N、3 N、5 N，感受一下这几个力。'); }
+          if (S.zero === 0 && was !== 0) { W.goal.done('zero'); status('انطبق المؤشر على خط الصفر. الآن اسحب الخطاف في الأسفل نحو الأسفل حتى \u20661 N\u2069 و\u20663 N\u2069 و\u20665 N\u2069، لتشعر بهذه القوى.'); }
         };
         const choices = buttons([0, 1, 2].map((j) => ({ text: '', ghost: true, onClick: () => answer(j) })));
         choices.el.hidden = true;
         ask = (id, q, opts0, right0, ok, hint) => { const order = opts0.map((_, i) => i).sort(() => Math.random() - 0.5); const opts = order.map((i) => opts0[i]), right = order.indexOf(right0); asked = { id, opts, right, ok, hint }; status(q); choices.btns.forEach((b, j) => (b.textContent = opts[j])); choices.el.hidden = false; };
         const answer = (j) => { if (!asked) return; if (j !== asked.right) return status(asked.hint); choices.el.hidden = true; W.goal.done(asked.id); if (asked.id === 'f1' || asked.id === 'f2') out.reveal('r'); const a = asked; asked = null; status(a.ok); };
         const acts = buttons([
-          { text: '挂上文具袋', onClick: () => {
-            if (S.mode !== 'hang') return status('先把测力计挂回铁架台上。');
-            if (S.zero !== 0 || S.broken) return status(S.broken ? '弹簧被拉坏了，测出来不准——换一个新的测力计。' : '指针还没有对准零刻度线，这样测出来的力不准——<b>先调零</b>。');
+          { text: 'علّق حقيبة الأدوات', onClick: () => {
+            if (S.mode !== 'hang') return status('أعِد المقياس أولاً إلى الحامل الحديدي.');
+            if (S.zero !== 0 || S.broken) return status(S.broken ? 'تلف النابض، فالقياس غير دقيق؛ بدّله بمقياس جديد.' : 'المؤشر ليس مقابل خط الصفر بعد، فالقوة المقيسة لن تكون دقيقة؛ <b>اضبطه على الصفر أولاً</b>.');
             S.bag = true; S.pull = 0; layout();
-            setTimeout(() => ask('f1', '文具袋静止后，看指针指在哪一格：<b>F₁ = ?</b>', ['2.4 N', '2.2 N', '12 N'], 0, '对：F₁ = 2.4 N（2 N 下面再数 2 小格，每小格 0.2 N）。', '再数一数：每一小格是 0.2 N，指针在 2 N 下面第几格？'), 900);
+            setTimeout(() => ask('f1', 'بعد أن تسكن حقيبة الأدوات، انظر إلى أي قسم يشير المؤشر: <b>\u2066F₁ = ?\u2069</b>', ['2.4 N', '2.2 N', '12 N'], 0, 'صحيح: \u2066F₁ = 2.4 N\u2069 (قسمان صغيران تحت \u20662 N\u2069، وكل قسم صغير \u20660.2 N\u2069).', 'عُدّ مرة أخرى: كل قسم صغير \u20660.2 N\u2069، فكم قسماً تحت \u20662 N\u2069 يشير إليه المؤشر؟'), 900);
           } },
-          { text: '沿水平方向拖文具袋', ghost: true, onClick: () => {
-            if (S.zero !== 0 || S.broken) return status(S.broken ? '弹簧被拉坏了——换一个新的测力计。' : '先调零。');
+          { text: 'اسحب حقيبة الأدوات أفقياً', ghost: true, onClick: () => {
+            if (S.zero !== 0 || S.broken) return status(S.broken ? 'تلف النابض؛ بدّله بمقياس جديد.' : 'اضبطه على الصفر أولاً.');
             S.mode = 'flat'; S.bag = false; S.xr = 0.24; S.xb = 0.24 - hookOffset() - 0.035; S.vb = 0; S.F = 0; layout();
             look([0.12, 0.03, 0.1], [0, 0.55, 1], 0.8, () => back());       // 镜头移到桌面上
-            status('测力计横过来，钩住桌上的文具袋。<b>按住圆环向右拖</b>，让文具袋在桌面上匀速移动。');
+            status('وُضع المقياس أفقياً، وعُلّق بحقيبة الأدوات على الطاولة. <b>اضغط على الحلقة واسحب نحو اليمين</b>، لتتحرك الحقيبة على الطاولة بسرعة ثابتة.');
           } },
-          { text: '挂回铁架台', ghost: true, onClick: () => { S.mode = 'hang'; S.bag = false; S.pull = 0; layout(); back(); status('测力计竖直挂在铁架台上。'); } },
-          { text: '换一个新的测力计', ghost: true, onClick: () => { S.broken = false; S.zero = 0.2; zero.set(20); if (S.mode !== 'hang') back(); S.mode = 'hang'; S.bag = false; layout(); status('换了一个新的测力计——它的指针也没有对准零刻度线，记得先调零。'); } },
+          { text: 'أعِده إلى الحامل الحديدي', ghost: true, onClick: () => { S.mode = 'hang'; S.bag = false; S.pull = 0; layout(); back(); status('المقياس معلّق شاقولياً على الحامل الحديدي.'); } },
+          { text: 'بدّله بمقياس جديد', ghost: true, onClick: () => { S.broken = false; S.zero = 0.2; zero.set(20); if (S.mode !== 'hang') back(); S.mode = 'hang'; S.bag = false; layout(); status('بُدّل المقياس بمقياس جديد، ومؤشره أيضاً ليس مقابل خط الصفر؛ تذكّر أن تضبطه على الصفر أولاً.'); } },
         ]);
-        ui.controls.append(acts.el, zero.el, out.el, choices.el, note('左右拖顶上的<b>调零螺母</b>可以调零；拖动<b>挂钩</b>可以用手往下拉；水平拖动时拖<b>圆环</b>。'));
-        W = { out, status: (m) => ui.status(m), goal: goals(ui, [['div', '认清测量范围和分度值'], ['zero', '检查指针是否对准零刻度线，调零'], ['feel', '用手拉挂钩，分别拉到 1 N、3 N、5 N'], ['f1', '挂上文具袋，读出 F₁'], ['f2', '沿水平方向匀速拖动文具袋，读出 F₂']]) };
+        ui.controls.append(acts.el, zero.el, out.el, choices.el, note('اسحب <b>برغي الضبط</b> في الأعلى يميناً ويساراً لتضبط الصفر؛ واسحب <b>الخطاف</b> لتشدّ باليد نحو الأسفل؛ وعند السحب الأفقي اسحب <b>الحلقة</b>.'));
+        W = { out, status: (m) => ui.status(m), goal: goals(ui, [['div', 'تعرّف إلى مجال القياس وأصغر تدريجة'], ['zero', 'تحقق أن المؤشر مقابل خط الصفر، واضبطه على الصفر'], ['feel', 'شُدّ الخطاف باليد حتى \u20661 N\u2069 و\u20663 N\u2069 و\u20665 N\u2069'], ['f1', 'علّق حقيبة الأدوات واقرأ \u2066F₁\u2069'], ['f2', 'اسحب حقيبة الأدوات أفقياً بسرعة ثابتة، واقرأ \u2066F₂\u2069']]) };
         layout();
-        ask('div', '先看清这个弹簧测力计：最大测量值 5 N。<b>每一小格表示多少牛？</b>', ['0.1 N', '0.2 N', '0.5 N'], 1, '对：1 N 之间有 5 小格，每小格 0.2 N。再看看指针——它指在零刻度线上吗？', '数一数 0 和 1.0 之间有几小格。');
+        ask('div', 'انظر أولاً إلى مقياس القوة النابضي هذا: أكبر قيمة يقيسها \u20665 N\u2069. <b>كم نيوتن يمثّل كل قسم صغير؟</b>', ['0.1 N', '0.2 N', '0.5 N'], 1, 'صحيح: بين كل نيوتنين متتاليين 5 أقسام صغيرة، وكل قسم \u20660.2 N\u2069. انظر الآن إلى المؤشر: هل هو على خط الصفر؟', 'عُدّ كم قسماً صغيراً بين 0 و\u20661.0\u2069.');
       },
       update(dt) {
         if (S.mode === 'flat') {
@@ -155,21 +155,21 @@ export default {
           // 文具袋匀速移动了一会儿：让学生读此时的示数
           if (S.steady > 0.6 && !asked && W && !W.goal.has('f2')) {
             S.steady = -99;
-            ask('f2', '文具袋在桌面上匀速移动。<b>此时测力计的示数 F₂ = ?</b>', ['1.0 N', '1.2 N', '2.4 N'], 0, '对：F₂ = 1.0 N。匀速拖动时，测力计的拉力和桌面对文具袋的摩擦力大小相等——比它的重 2.4 N 小得多。', '看匀速移动时指针停在哪里。刚开始拉动的一瞬间示数会大一点，那时还没有匀速。');
+            ask('f2', 'تتحرك حقيبة الأدوات على الطاولة بسرعة ثابتة. <b>كم قراءة المقياس الآن \u2066F₂ = ?\u2069</b>', ['1.0 N', '1.2 N', '2.4 N'], 0, 'صحيح: \u2066F₂ = 1.0 N\u2069. عند السحب بسرعة ثابتة تتساوى قوة شد المقياس وقوة احتكاك الطاولة بالحقيبة، وهي أصغر كثيراً من ثقلها \u20662.4 N\u2069.', 'انظر أين يتوقف المؤشر عندما تتحرك الحقيبة بسرعة ثابتة. في لحظة بدء السحب تكون القراءة أكبر قليلاً، لأن الحركة لم تصبح منتظمة بعد.');
           }
           if (S.F > MAX * 1.1) S.broken = true;
         } else if (S.mode === 'hang' && !S.bag) {
           S.F = S.pull;
           for (const f of [1, 3, 5]) if (Math.abs(S.pull - f) < 0.1 && S.drag) S.hits.add(f);
-          if (S.hits.size === 3 && W && !W.goal.has('feel')) { W.goal.done('feel'); status('1 N、3 N、5 N 都拉到了：拉力越大，弹簧伸得越长。现在点“挂上文具袋”。'); }
-          if (S.pull > 5.2 && S.pull <= 6 && S.drag) status('<b>超过最大测量值了！</b>别再往下拉，会把弹簧拉坏。');
-          if (S.pull > 6 && !S.broken) { S.broken = true; status('<b>弹簧被拉坏了：</b>松手后指针回不到零刻度线了。加在弹簧测力计上的力不能超过它的最大测量值。点“换一个新的测力计”。'); }
+          if (S.hits.size === 3 && W && !W.goal.has('feel')) { W.goal.done('feel'); status('شددت حتى \u20661 N\u2069 و\u20663 N\u2069 و\u20665 N\u2069: كلما زادت قوة الشد استطال النابض أكثر. الآن انقر «علّق حقيبة الأدوات».'); }
+          if (S.pull > 5.2 && S.pull <= 6 && S.drag) status('<b>تجاوزت أكبر قيمة يقيسها المقياس!</b> لا تشدّ أكثر، وإلا تلف النابض.');
+          if (S.pull > 6 && !S.broken) { S.broken = true; status('<b>تلف النابض:</b> بعد الإفلات لم يعد المؤشر إلى خط الصفر. لا يجوز أن تتجاوز القوة المؤثرة في مقياس القوة أكبر قيمة يقيسها. انقر «بدّله بمقياس جديد».'); }
         }
         layout();
         group.worldToLocal(sc.nut.getWorldPosition(pickNut.position));
         pickHook.position.set(S.mode === 'hang' ? 0 : S.xr, S.mode === 'hang' ? TOPY + sc.hookEnd : 0.026, S.mode === 'hang' ? -0.03 : 0.1);
         W?.out.set('r', Math.max(0, reading()).toFixed(1));
-        W?.out.set('m', S.broken ? '弹簧被拉坏了' : S.mode === 'flat' ? (S.vb > 0.005 ? '文具袋在动' : '文具袋没动') : S.bag ? '挂着文具袋' : S.pull > 0.05 ? '手在拉' : '');
+        W?.out.set('m', S.broken ? 'تلف النابض' : S.mode === 'flat' ? (S.vb > 0.005 ? 'الحقيبة تتحرك' : 'الحقيبة لا تتحرك') : S.bag ? 'حقيبة الأدوات معلّقة' : S.pull > 0.05 ? 'اليد تشدّ' : '');
       },
       debug: { S },
     };

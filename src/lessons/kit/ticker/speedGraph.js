@@ -5,7 +5,7 @@ export function speedGraph(onPoint) {
   canvas.width = 960;
   canvas.height = 672;
   canvas.style.cssText = 'display:block;width:100%;cursor:crosshair;touch-action:manipulation';
-  canvas.setAttribute('aria-label', '小车的速度—时间图');
+  canvas.setAttribute('aria-label', 'الخط البياني لسرعة العربة بدلالة الزمن');
   const g = canvas.getContext('2d');
   let rows = [],
     placed = 0,

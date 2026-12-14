@@ -4,6 +4,7 @@ import { getBook, bookList, bookHref } from '../content/index.js';
 import { stamps } from '../ui/Panel.js';
 
 const SUBJECTS = [
+  { key: 'wuli', name: 'الفيزياء', color: '#2f7bb5', icon: '⚛' },
   { key: 'huaxue', name: 'الكيمياء', color: '#6a58b0', icon: '⚗' },
   { key: 'shuxue', name: 'الرياضيات', color: '#1f93b8', icon: '∑' },
   { key: 'dili', name: 'الجغرافيا', color: '#2f8f7a', icon: '◍' },
@@ -52,7 +53,7 @@ export async function bootHomeAr() {
   const page = el('main', { class: 'arh', dir: 'rtl', lang: 'ar' },
     el('header', {},
       el('h1', {}, 'التجارب التفاعلية'),
-      el('p', {}, 'تجارب ثلاثية الأبعاد مأخوذة من كتب الكيمياء والرياضيات والجغرافيا. اختر تجربة لتفتحها: توقّع أولًا، ثم جرّب بنفسك، ثم قارن بخلاصة الكتاب.'),
+      el('p', {}, 'تجارب ثلاثية الأبعاد مأخوذة من كتب الفيزياء والكيمياء والرياضيات والجغرافيا. اختر تجربة لتفتحها: توقّع أولًا، ثم جرّب بنفسك، ثم قارن بخلاصة الكتاب.'),
       nav),
     sections,
     el('footer', {}, 'مبني على مشروع ', el('a', { href: 'https://github.com/derekfuture/livebook', target: '_blank', rel: 'noopener' }, 'livebook'),

@@ -11,21 +11,21 @@ const TOP = 0.7, WG = 0.5;          // 横梁高一些：6 个钩码时滑轮组
 
 export default {
   id: 'efficiency',
-  fig: '图12.4-2',
-  title: '测量滑轮组的机械效率',
-  stampText: '测量',
+  fig: 'الصف التاسع · التجربة 5',
+  title: 'قياس مردود جملة بكرات (الشغل المفيد والشغل الكلي)',
+  stampText: 'قياس',
   predict: {
-    q: '用同一个滑轮组提升钩码。钩码越重，滑轮组的机械效率——',
-    hint: '课本第 120 页「想想议议」',
-    options: ['越高', '越低', '不变'],
+    q: 'نرفع أثقالاً بجملة البكرات نفسها. كلما زاد ثقل الأثقال، فإن مردود جملة البكرات…',
+    hint: 'الميكانيك والطاقة · دراسة الشغل الميكانيكي',
+    options: ['يزداد', 'يقلّ', 'لا يتغير'],
     answer: 0,
   },
   conclusion: {
     page: 124, rect: [160, 512, 456, 622],      // 课本第 120 页
-    quote: '提高机械效率可以充分发挥机械设备的作用，对节能减排、提高经济效益有重要的意义。提高机械效率的主要办法是改进结构，使机械设备更合理、更轻巧。',
-    formula: '<i>η</i> = <i>W</i><sub>有用</sub> / <i>W</i><sub>总</sub> = <i>Gh</i> / <i>Fs</i>',
-    why: '提升钩码时，拉力做的总功 W总 = Fs，其中只有 W有用 = Gh 是我们需要的；另外还要把动滑轮一起提起来，还要克服绳和轮之间的摩擦——这部分是额外功。同一个滑轮组，额外功变化不大，钩码越重，有用功在总功里占的比例越大，机械效率越高。所以三次测得的机械效率不一样：影响滑轮组机械效率的因素有物重、动滑轮重、摩擦等。机械效率总小于 1。',
-    src: '课本第 119–120 页 · 第十二章 第4节 机械效率',
+    quote: 'رفع المردود يتيح الاستفادة الكاملة من الآلات، وله أهمية كبيرة في توفير الطاقة وتقليل الهدر وزيادة الفائدة الاقتصادية. والطريقة الأساسية لرفع المردود تحسين تصميم الآلة، لتصبح أكثر ملاءمة وأخف وزناً.',
+    formula: '\u2066<i>η</i> = <i>W</i><sub>مفيد</sub> / <i>W</i><sub>كلي</sub> = <i>Gh</i> / <i>Fs</i>\u2069',
+    why: 'عند رفع الأثقال يكون الشغل الكلي الذي تبذله قوة الشد \u2066W = Fs\u2069، والشغل الذي نحتاجه منه هو الشغل المفيد \u2066W = Gh\u2069 فقط؛ وعلينا أيضاً أن نرفع البكرة المتحركة معها، وأن نتغلب على الاحتكاك بين الحبل والبكرات، وهذا هو الشغل الإضافي. في جملة البكرات نفسها لا يتغير الشغل الإضافي كثيراً، فكلما زاد ثقل الأثقال كبرت نسبة الشغل المفيد إلى الشغل الكلي، وارتفع المردود. لذا تختلف قيم المردود في القياسات الثلاثة: يتأثر مردود جملة البكرات بثقل الجسم وثقل البكرة المتحركة والاحتكاك. والمردود دائماً أصغر من 1.',
+    src: 'المنهاج: الصف التاسع · الميكانيك والطاقة · التجربة 5 — نموذج مُعرَّب عن مشروع Livebook',
   },
 
   create({ tag, look, back }) {
@@ -71,18 +71,18 @@ export default {
       view: { elev: 4, azim: 0, lookY: 0.46, margin: 0.98 },
       pointer,
       mount(ui) {
-        const nw = seg('钩码（每个 0.5 N）', ['2 个', '4 个', '6 个'], (_, k) => { S.nW = [2, 4, 6][k]; build(); layout(); S.drop?.(); });
+        const nw = seg('الأثقال (كل منها \u20660.5 N\u2069)', ['اثنان', 'أربعة', 'ستة'], (_, k) => { S.nW = [2, 4, 6][k]; build(); layout(); S.drop?.(); });
         const choices = buttons([0, 1, 2].map((j) => ({ text: '', ghost: true, onClick: () => answer(j) })));
         choices.el.hidden = true;
-        const tb = table(['序号', 'G/N', 'h/m', 'W有用/J', 'F/N', 's/m', 'W总/J', 'η']);
+        const tb = table(['الرقم', 'G/N', 'h/m', 'الشغل المفيد \u2066/J\u2069', 'F/N', 's/m', 'الشغل الكلي \u2066/J\u2069', 'η']);
         // 一次测量 = 一个快照（拉到的位置、钩码重、拉力）。之后钩码被放下、拉得更高、换了钩码，没答完的题就作废。
         let cur = null;
         const drop = () => { if (cur) { cur = null; choices.el.hidden = true; back(); } };
         S.drop = drop;
         const ask = () => {
           const I = R.info;
-          if (I.h < 0.04) return ui.status('把钩码匀速提起来一段（至少 4 cm），再读拉力。');
-          if (S.rows.some((r) => r.G === I.G)) return ui.status('这么重的钩码已经测过了，换一组钩码。');
+          if (I.h < 0.04) return ui.status('ارفع الأثقال بسرعة ثابتة مسافة ما (4 سم على الأقل)، ثم اقرأ قوة الشد.');
+          if (S.rows.some((r) => r.G === I.G)) return ui.status('قِست هذا الثقل من قبل؛ بدّل مجموعة الأثقال.');
           const Fr = Math.round(I.F * 10) / 10;      // 读到 0.1 N 的估读
           const naive = +(I.G / 3).toFixed(1);
           const opts = [...new Set([Fr, +(Fr + 0.2).toFixed(1), naive === Fr ? +(Fr - 0.2).toFixed(1) : naive])].sort(() => Math.random() - 0.5);
@@ -91,41 +91,41 @@ export default {
           choices.btns.forEach((b, j) => { b.hidden = j >= opts.length; b.textContent = `${opts[j].toFixed(1)} N`; });
           choices.el.hidden = false;
           { const c = R.meter.getWorldPosition(new THREE.Vector3()); look(outer.worldToLocal(c).add(new THREE.Vector3(0, -0.06, 0)).toArray(), [0, 0.05, 1], 0.3, () => back()); }     // 凑近看测力计
-          ui.status('<b>保持住</b>，读测力计的示数 F（每小格 0.2 N，估读到 0.1 N）：');
+          ui.status('<b>ثبّت المقياس</b>، واقرأ قوة الشد F على مقياس القوة (كل قسم صغير \u20660.2 N\u2069، وقدّر حتى \u20660.1 N\u2069):');
         };
         const answer = (j) => {
           if (!cur) return;
           const sn = cur.snap;
           if (cur.step === 'F') {
-            if (cur.opts[j] !== cur.Fr) return ui.status(cur.opts[j] === cur.naive ? '这是“物重的三分之一”——实际的拉力还要算上动滑轮的重和摩擦。看测力计的指针。' : '再看一看指针的位置。');
+            if (cur.opts[j] !== cur.Fr) return ui.status(cur.opts[j] === cur.naive ? 'هذا «ثلث ثقل الجسم»؛ أما قوة الشد الفعلية فيدخل فيها أيضاً ثقل البكرة المتحركة والاحتكاك. انظر إلى مؤشر مقياس القوة.' : 'انظر إلى موضع المؤشر مرة أخرى.');
             // 第二问：学生自己算机械效率
             const eta = (sn.G * sn.h) / (cur.Fr * sn.sEnd);
             const pct = (x) => `${Math.round(x * 100)}%`;
             const opts = [...new Set([pct(eta), pct(Math.min(1, (sn.G * sn.sEnd) / (cur.Fr * sn.sEnd * 3))), pct((cur.Fr * sn.sEnd) / (sn.G * sn.h) / 3)])].sort(() => Math.random() - 0.5);
             cur = { ...cur, step: 'eta', eta, right: pct(eta), opts2: opts };
             choices.btns.forEach((b, k) => { b.hidden = k >= opts.length; b.textContent = opts[k]; });
-            return ui.status(`F = ${cur.Fr.toFixed(1)} N。钩码升高 h = ${sn.h.toFixed(2)} m，绳端移动 s = ${sn.sEnd.toFixed(2)} m（看虚线和刻度）。<b>机械效率 η = W有用 / W总 = ?</b>`);
+            return ui.status(`\u2066F = ${cur.Fr.toFixed(1)} N\u2069. ارتفعت الأثقال \u2066h = ${sn.h.toFixed(2)} m\u2069، وانتقل طرف الحبل \u2066s = ${sn.sEnd.toFixed(2)} m\u2069 (انظر إلى الخطوط المتقطعة والتدريجات). <b>المردود η = الشغل المفيد ÷ الشغل الكلي = ?</b>`);
           }
-          if (cur.opts2[j] !== cur.right) return ui.status('W有用 = Gh（提钩码做的功），W总 = Fs（拉力做的功），η = W有用 ÷ W总。');
+          if (cur.opts2[j] !== cur.right) return ui.status('الشغل المفيد \u2066= Gh\u2069 (شغل رفع الأثقال)، والشغل الكلي \u2066= Fs\u2069 (شغل قوة الشد)، والمردود η = الشغل المفيد ÷ الشغل الكلي.');
           choices.el.hidden = true; back();
           const wy = sn.G * sn.h, wz = cur.Fr * sn.sEnd;
-          if (!(sn.h > 0 && wz > 0 && Number.isFinite(cur.eta))) { cur = null; return ui.status('这组数据无效，重新测。'); }
+          if (!(sn.h > 0 && wz > 0 && Number.isFinite(cur.eta))) { cur = null; return ui.status('هذه القياسات غير صالحة؛ أعِد القياس.'); }
           S.rows.push({ G: sn.G, eta: cur.eta });
           tb.add([String(S.rows.length), sn.G.toFixed(1), sn.h.toFixed(2), wy.toFixed(3), cur.Fr.toFixed(1), sn.sEnd.toFixed(2), wz.toFixed(3), cur.right]);
           if (S.rows.length >= 3) W.goal.done('three');
           // 结论按学生自己记下的数说：严格变大才说“越重越高”，否则如实说分辨不出
-          let tail = '改变钩码的数量，再测一次。';
+          let tail = 'غيّر عدد الأثقال، وقِس مرة أخرى.';
           if (S.rows.length >= 3) {
             const r = [...S.rows].sort((a, b) => a.G - b.G).map((x) => Math.round(x.eta * 100));
-            tail = r.every((x, i) => i === 0 || x > r[i - 1]) ? `按 G 从小到大，η 是 ${r.join('%、')}%：<b>提升的物体越重，机械效率越高</b>（额外功差不多，有用功变多了）。` : `按 G 从小到大，η 是 ${r.join('%、')}%：在这个读数精度下有几次分辨不出差别。想一想：怎样测才能看得更清楚？`;
+            tail = r.every((x, i) => i === 0 || x > r[i - 1]) ? `بترتيب G من الأصغر إلى الأكبر، المردود η هو ${r.map((x) => '⁦' + x + '%⁩').join('، ')}: <b>كلما زاد ثقل الجسم المرفوع ارتفع المردود</b> (الشغل الإضافي متقارب، والشغل المفيد زاد).` : `بترتيب G من الأصغر إلى الأكبر، المردود η هو ${r.map((x) => '⁦' + x + '%⁩').join('، ')}: بهذه الدقة في القراءة لم نستطع تمييز الفرق في بعض المرات. فكّر: كيف نقيس لنرى الفرق بوضوح أكبر؟`;
           }
-          ui.status(`W有用 = ${wy.toFixed(3)} J，W总 = ${wz.toFixed(3)} J，η = ${cur.right}。${tail}`);
+          ui.status(`الشغل المفيد \u2066= ${wy.toFixed(3)} J\u2069، والشغل الكلي \u2066= ${wz.toFixed(3)} J\u2069، والمردود \u2066η = ${cur.right}\u2069. ${tail}`);
           cur = null;
         };
-        ui.controls.append(nw.el, buttons([{ text: '读拉力并记录…', onClick: ask }, { text: '放下钩码', ghost: true, onClick: () => { S.s = 0; S.drop?.(); } }]).el, choices.el, note('<b>拖动测力计</b>竖直向上匀速拉，钩码升高 h、绳端移动 s（虚线标出了起点和终点）。'));
+        ui.controls.append(nw.el, buttons([{ text: 'اقرأ قوة الشد وسجّلها…', onClick: ask }, { text: 'أنزِل الأثقال', ghost: true, onClick: () => { S.s = 0; S.drop?.(); } }]).el, choices.el, note('<b>اسحب مقياس القوة</b> شاقولياً للأعلى بسرعة ثابتة، فترتفع الأثقال مسافة h، وينتقل طرف الحبل مسافة s (الخطوط المتقطعة تعلّم نقطتي البداية والنهاية).'));
         ui.data.append(tb.el);
-        W = { status: (m) => ui.status(m), goal: goals(ui, [['three', '用 3 组不同数量的钩码，各测一次机械效率']]) };
-        ui.status('按图12.4-2 装好了滑轮组。拖动测力计向上拉，把钩码匀速提起来。');
+        W = { status: (m) => ui.status(m), goal: goals(ui, [['three', 'قِس المردود مرة بكل من 3 مجموعات مختلفة العدد من الأثقال']]) };
+        ui.status('جملة البكرات مركّبة. اسحب مقياس القوة للأعلى، وارفع الأثقال بسرعة ثابتة.');
       },
       update() { layout(); },
       debug: { S },

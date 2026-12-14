@@ -10,27 +10,27 @@ import { forceMeter, FM } from './kit/forcemeter.js';
 import { paint, inked } from '../live/ink.js';
 
 const GB = 2, GW = 1;                        // 木块重 2 N，每个钩码 1 N
-const BOARDS = [{ label: '光滑的长木板', mu: 0.3 }, { label: '表面粗糙的长木板', mu: 0.5 }];
+const BOARDS = [{ label: 'لوح خشبي أملس', mu: 0.3 }, { label: 'لوح خشبي خشن السطح', mu: 0.5 }];
 const BY = 0.012, BW = 0.09, BL = 0.46;      // 木板厚度、木块长、木板长
 const K = 1 / FM.PER_N, HOOK = FM.L + 0.03;  // 弹簧劲度、圆环到挂钩末端的距离
 const Z = 0;
 
 export default {
   id: 'friction',
-  fig: '图8.3-4',
-  title: '探究滑动摩擦力',
-  stampText: '探究',
+  fig: '',
+  title: 'استقصاء قوة الاحتكاك الانزلاقي',
+  stampText: 'استقصاء',
   predict: {
-    q: '用弹簧测力计水平拉木块匀速滑动。<br>在木块上再放一个钩码（压力变大），滑动摩擦力会——',
-    hint: '课本第 28–29 页',
-    options: ['变大', '变小', '不变'],
+    q: 'نشدّ قطعة خشبية أفقياً بمقياس القوة النابضي فتنزلق بانتظام.<br>إذا وضعنا ثقلاً آخر فوق القطعة (فتزداد قوة الضغط)، فإن قوة الاحتكاك الانزلاقي…',
+    hint: 'الحركة والقوى · العوامل المؤثرة في قوة الاحتكاك',
+    options: ['تزداد', 'تنقص', 'لا تتغير'],
     answer: 0,
   },
   conclusion: {
     page: 33, rect: [62, 556, 362, 664],          // 课本第 29 页
-    quote: '滑动摩擦力的大小与接触面所受的压力有关，接触面受到的压力越大，滑动摩擦力越大；滑动摩擦力的大小还与接触面的粗糙程度有关，接触面越粗糙，滑动摩擦力越大。另外，滑动摩擦力的大小还与接触面的材料有关。',
-    why: '木块匀速滑动时，在水平方向受到的拉力和滑动摩擦力是一对平衡力，所以测力计的示数等于滑动摩擦力。拉得不匀速时，拉力不等于摩擦力，示数忽大忽小；刚要拉动的一瞬间示数最大（那是最大静摩擦力）。把测力计固定、拉动下面的木板，木块相对桌面不动，不论木板拉得快慢，示数都等于滑动摩擦力，读数就稳定了。',
-    src: '课本第 28–29 页 · 第八章 第3节 摩擦力',
+    quote: 'تتعلق شدة قوة الاحتكاك الانزلاقي بقوة الضغط على سطح التماس؛ فكلما ازدادت قوة الضغط ازدادت قوة الاحتكاك الانزلاقي؛ وتتعلق أيضاً بدرجة خشونة سطح التماس؛ فكلما كان السطح أخشن ازدادت قوة الاحتكاك الانزلاقي. وتتعلق كذلك بمادة سطحي التماس.',
+    why: 'عندما تنزلق القطعة الخشبية بانتظام، تكون قوة الشد وقوة الاحتكاك الانزلاقي المؤثرتان فيها أفقياً قوتين متوازنتين، لذا تساوي قراءة المقياس قوة الاحتكاك الانزلاقي. وإذا لم يكن الشد منتظماً فإن قوة الشد لا تساوي قوة الاحتكاك، فتتذبذب القراءة؛ وتكون القراءة أكبر ما يمكن لحظة بدء الحركة (وهي أكبر قوة احتكاك سكوني). وإذا ثبّتنا المقياس وسحبنا اللوح من تحت القطعة، تبقى القطعة ساكنة بالنسبة إلى الطاولة، ومهما كانت سرعة سحب اللوح تساوي القراءة قوة الاحتكاك الانزلاقي، فتستقر القراءة.',
+    src: 'نموذج مُعرَّب عن مشروع Livebook',
   },
 
   create({ tag }) {
@@ -78,7 +78,7 @@ export default {
       post.position.set(sc.position.x + 0.012, 0.03, Z);
       post.visible = S.mode === 'board';
       pick.position.set(sc.position.x, BY + 0.02, Z);
-      hTag.loc(group, S.mode === 'hand' ? sc.position.x + 0.02 : S.bx - BL / 2 + 0.03, 0.06, Z).text(S.mode === 'hand' ? '拖圆环' : '拖木板');
+      hTag.loc(group, S.mode === 'hand' ? sc.position.x + 0.02 : S.bx - BL / 2 + 0.03, 0.06, Z).text(S.mode === 'hand' ? 'اسحب الحلقة' : 'اسحب اللوح');
     };
 
     return {
@@ -87,43 +87,43 @@ export default {
       view: { elev: 24, azim: 0, lookY: 0.3, margin: 1.05 },
       pointer,
       mount(ui) {
-        const out = readout([{ key: 'f', label: '测力计示数', unit: 'N', secret: true }, { key: 'p', label: '压力', unit: 'N' }, { key: 's', label: '木块', span: true }]);
-        const surf = seg('长木板', BOARDS.map((b) => b.label), (_, k) => { S.surf = k; reset(); });
-        const wt = seg('木块上的钩码', ['不放', '1 个', '2 个'], (_, k) => { S.nW = k; reset(); });
-        const mode = seg('怎样拉', ['手拉测力计，拉木块', '改进：测力计固定，拉木板'], (_, k) => { S.mode = k ? 'board' : 'hand'; reset(); if (k) S.xr = 0; W.status(k ? '测力计的圆环固定在右边的支架上。<b>按住木板向左拖</b>——快一点慢一点都可以，看测力计的示数。' : '<b>按住测力计的圆环向右拖</b>，尽量让木块匀速滑动。'); });
+        const out = readout([{ key: 'f', label: 'قراءة المقياس', unit: 'N', secret: true }, { key: 'p', label: 'قوة الضغط', unit: 'N' }, { key: 's', label: 'قطعة خشبية', span: true }]);
+        const surf = seg('لوح خشبي طويل', BOARDS.map((b) => b.label), (_, k) => { S.surf = k; reset(); });
+        const wt = seg('الأثقال على القطعة', ['بلا أثقال', 'ثقل واحد', 'ثقلان'], (_, k) => { S.nW = k; reset(); });
+        const mode = seg('طريقة الشد', ['نشد المقياس باليد فيسحب القطعة', 'تحسين: نثبّت المقياس ونسحب اللوح'], (_, k) => { S.mode = k ? 'board' : 'hand'; reset(); if (k) S.xr = 0; W.status(k ? 'حلقة المقياس مثبتة بالحامل على اليمين. <b>اضغط على اللوح واسحبه نحو اليسار</b>؛ بسرعة أو ببطء كما تشاء، وراقب قراءة المقياس.' : '<b>اضغط على حلقة المقياس واسحبها نحو اليمين</b>، وحاول أن تجعل القطعة تنزلق بانتظام.'); });
         const choices = buttons([0, 1, 2].map((j) => ({ text: '', ghost: true, onClick: () => answer(j) })));
         choices.el.hidden = true;
         cancelReading = () => { choices.el.hidden = true; };
-        S.guard = guard(choices.el, () => `${S.surf}|${S.nW}|${S.mode}`, () => { cur = null; ui.status("条件变了（换了木板、钩码或拉法），刚才那道读数题作废。"); });     // 条件变了，待答的题作废
-        const tb = table(['次数', '接触面', '压力 F压/N', '滑动摩擦力 f/N']);
+        S.guard = guard(choices.el, () => `${S.surf}|${S.nW}|${S.mode}`, () => { cur = null; ui.status('تغيّرت الشروط (اللوح أو الأثقال أو طريقة الشد)، فأُلغي سؤال القراءة السابق.'); });     // 条件变了，待答的题作废
+        const tb = table(['الرقم', 'سطح التماس', 'قوة الضغط \u2066N/N\u2069', 'قوة الاحتكاك الانزلاقي \u2066f/N\u2069']);
 
         ask = () => {
-          if (!S.sample) return ui.status(S.mode === 'hand' ? '示数还不稳定：木块要<b>匀速</b>滑动时，拉力才等于滑动摩擦力。拖得慢一点、稳一点。' : '先拖动木板，让木块和木板之间相对滑动。');
-          if (S.rows.some((r) => r.surf === S.surf && r.n === S.nW)) return ui.status('这种情况已经记过了，换压力或换木板。');
+          if (!S.sample) return ui.status(S.mode === 'hand' ? 'القراءة غير مستقرة بعد: لا تساوي قوة الشد قوة الاحتكاك الانزلاقي إلا عندما تنزلق القطعة <b>بانتظام</b>. اسحب أبطأ وبثبات أكثر.' : 'اسحب اللوح أولاً، لتنزلق القطعة واللوح أحدهما بالنسبة إلى الآخر.');
+          if (S.rows.some((r) => r.surf === S.surf && r.n === S.nW)) return ui.status('سجّلت هذه الحالة من قبل؛ غيّر قوة الضغط أو اللوح.');
           const f = S.sample.f;
           const opts = [...new Set([f, +(f + 0.2).toFixed(1), +(f - 0.2).toFixed(1)])].filter((x) => x > 0).sort(() => Math.random() - 0.5);
           cur = { f, opts, surf: S.surf, n: S.nW };
           choices.btns.forEach((b, j) => { b.hidden = j >= opts.length; b.textContent = `${opts[j]?.toFixed(1)} N`; });
           choices.el.hidden = false; S.guard?.arm();
-          ui.status('已保留刚才稳定滑动时的读数，指针显示这次测量值。测力计的示数是多少？');
+          ui.status('احتُفظ بقراءة الانزلاق المستقر الأخيرة، والمؤشر يبيّن القيمة المقيسة. كم قراءة المقياس؟');
         };
         const answer = (j) => {
           if (!cur) return;
-          if (cur.opts[j] !== cur.f) return ui.status('再看一看指针（每小格 0.2 N，可以估读到 0.1 N）。');
+          if (cur.opts[j] !== cur.f) return ui.status('انظر إلى المؤشر مرة أخرى (كل قسم صغير \u20660.2 N\u2069، ويمكن التقدير حتى \u20660.1 N\u2069).');
           choices.el.hidden = true;
           out.reveal('f');
           S.rows.push({ surf: cur.surf, n: cur.n, f: cur.f });
-          tb.add([String(S.rows.length), BOARDS[cur.surf].label.replace('的长木板', ''), (GB + GW * cur.n).toFixed(1), cur.f.toFixed(1)]);
+          tb.add([String(S.rows.length), BOARDS[cur.surf].label.replace('لوح خشبي ', ''), (GB + GW * cur.n).toFixed(1), cur.f.toFixed(1)]);
           const smooth = S.rows.filter((r) => r.surf === 0).map((r) => r.n), rough = S.rows.filter((r) => r.surf === 1).map((r) => r.n);
           if (new Set(smooth).size >= 2) W.goal.done('press');
           if (rough.some((n) => smooth.includes(n))) W.goal.done('rough');
-          ui.status(`记下了：压力 ${(GB + GW * cur.n).toFixed(1)} N，滑动摩擦力 ${cur.f.toFixed(1)} N。${new Set(smooth).size < 2 ? '在木块上放钩码改变压力，再测一次。' : !rough.some((n) => smooth.includes(n)) ? '换表面粗糙的长木板，保持压力不变，再测。' : ''}`);
+          ui.status(`سُجّل: قوة الضغط \u2066${(GB + GW * cur.n).toFixed(1)} N\u2069، وقوة الاحتكاك الانزلاقي \u2066${cur.f.toFixed(1)} N\u2069. ${new Set(smooth).size < 2 ? 'ضع أثقالاً على القطعة لتغيّر قوة الضغط، وقِس مرة أخرى.' : !rough.some((n) => smooth.includes(n)) ? 'استبدل اللوح الخشن السطح، وحافظ على قوة الضغط نفسها، وقِس.' : ''}`);
           cur = null;
         };
-        ui.controls.append(surf.el, wt.el, mode.el, buttons([{ text: '读数并记录…', onClick: () => ask() }, { text: '木块放回左端', ghost: true, onClick: reset }]).el, choices.el, out.el, note('木块重 2 N，每个钩码 1 N。'));
+        ui.controls.append(surf.el, wt.el, mode.el, buttons([{ text: 'اقرأ وسجّل…', onClick: () => ask() }, { text: 'أعِد القطعة إلى الطرف الأيسر', ghost: true, onClick: reset }]).el, choices.el, out.el, note('ثقل القطعة \u20662 N\u2069، وثقل كل ثقل \u20661 N\u2069.'));
         ui.data.append(tb.el);
-        W = { out, status: (m) => ui.status(m), goal: goals(ui, [['press', '在光滑木板上，用两种不同的压力各测一次'], ['rough', '换表面粗糙的长木板，保持压力不变再测'], ['improve', '试试改进的方法：测力计固定，拉动木板']]) };
-        ui.status('<b>按住测力计的圆环向右拖</b>，让木块在长木板上匀速滑动。');
+        W = { out, status: (m) => ui.status(m), goal: goals(ui, [['press', 'على اللوح الأملس، قِس مرة عند كل من قوتي ضغط مختلفتين'], ['rough', 'استبدل اللوح الخشن السطح، وقِس بقوة الضغط نفسها'], ['improve', 'جرّب الطريقة المحسّنة: ثبّت المقياس واسحب اللوح']]) };
+        ui.status('<b>اضغط على حلقة المقياس واسحبها نحو اليمين</b>، لتنزلق القطعة على اللوح الطويل بانتظام.');
       },
       update(dt) { S.guard?.check();
         const h = Math.min(dt, 1 / 30);
@@ -136,7 +136,7 @@ export default {
           if (S.xb > 0.06) { S.xb = 0.06; S.vb = 0; }
           const moving = S.vb > 0.004;
           S.steady = moving && Math.abs(S.F - fk()) < 0.08 ? S.steady + dt : Math.max(0, S.steady - dt * 3);
-          W?.out.set('s', S.xb >= 0.06 ? '到了木板右端，放回左端再拉' : moving ? (S.steady > 0.5 ? '匀速滑动' : '在滑动（还不匀速）') : S.F > 0.02 ? '没拉动（静摩擦）' : '静止');
+          W?.out.set('s', S.xb >= 0.06 ? 'وصلت إلى الطرف الأيمن من اللوح؛ أعِدها إلى اليسار واسحب مجدداً' : moving ? (S.steady > 0.5 ? 'تنزلق بانتظام' : 'تنزلق (لم تنتظم بعد)') : S.F > 0.02 ? 'لم تتحرك (احتكاك سكوني)' : 'ساكنة');
         } else {
           // 拉木板：测力计右端固定；木块受弹簧拉力（向右）和木板给的摩擦力（木板向左动时向左）
           S.bv *= S.drag ? 1 : 0.8;          // 松手后木板很快停下
@@ -149,11 +149,11 @@ export default {
           const sliding = Math.abs(S.bv) > 0.004;
           S.steady = sliding && Math.abs(S.F - fk()) < 0.08 ? S.steady + dt : Math.max(0, S.steady - dt * 3);
           if (S.steady >= 0.5) W?.goal.done('improve');
-          W?.out.set('s', sliding ? '木板在动，木块相对桌面静止' : '静止');
+          W?.out.set('s', sliding ? 'اللوح يتحرك، والقطعة ساكنة بالنسبة إلى الطاولة' : 'ساكنة');
         }
-        if (S.steady >= 0.5 && !S.sample) { S.sample = {f: Math.round(fk() * 10) / 10}; W?.status('已捕捉到稳定滑动的读数，松开鼠标后点<b>读数并记录…</b>。'); }
+        if (S.steady >= 0.5 && !S.sample) { S.sample = {f: Math.round(fk() * 10) / 10}; W?.status('التُقطت قراءة الانزلاق المستقر؛ بعد إفلات الفأرة انقر <b>اقرأ وسجّل…</b>.'); }
         layout();
-        if (cur) W?.out.set('s', '查看刚才稳定滑动的读数');
+        if (cur) W?.out.set('s', 'عرض قراءة الانزلاق المستقر الأخيرة');
         W?.out.set('f', cur?.f ?? S.F, 1); W?.out.set('p', N(), 1);
       },
       debug: { S },

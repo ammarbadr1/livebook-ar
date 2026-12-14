@@ -47,7 +47,7 @@ export function staticFrictionRig() {
   line.position.set(BLOCK - 0.045, BOARD + 0.00015, 0);
   group.add(board, line, block, meter);
   const label = canvasTex(230, 100, (c, w, h) => {
-    c.fillStyle = '#51412c'; c.textAlign = 'center'; c.font = 'bold 78px sans-serif'; c.fillText('起点', w / 2, h * 0.82);
+    c.fillStyle = '#51412c'; c.textAlign = 'center'; c.font = 'bold 78px sans-serif'; c.fillText('خط البداية', w / 2, h * 0.82);
   });
   printFace(group, 0.031, 0.014, label, line.position.x, BOARD + 0.0004, 0.069).material.transparent = true;
 

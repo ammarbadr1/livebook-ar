@@ -5,7 +5,7 @@ export function generatorPlot() {
   canvas.height = 420;
   canvas.style.cssText =
     'display:block;width:100%;height:auto;background:#fbf8ee;border:1px solid #c3c7b6;border-radius:4px;box-sizing:border-box';
-  canvas.setAttribute('aria-label', '线圈端视图与电流随时间变化的图像（示意）');
+  canvas.setAttribute('aria-label', 'منظر طرف الإطار ومنحني التيار بدلالة الزمن (توضيحي)');
   const g = canvas.getContext('2d'),
     samples = [];
   const left = 42,
@@ -17,7 +17,7 @@ export function generatorPlot() {
     samples.push({ t, ma: amps * 1000, neutral });
     while (samples.length > 1 && samples[0].t < t - 4) samples.shift();
   }
-  function draw(theta = 0, amps = 0, circuit = '回路断开') {
+  function draw(theta = 0, amps = 0, circuit = 'الدارة مفتوحة') {
     const last = samples[samples.length - 1],
       end = last ? last.t : 0;
     const start = Math.max(0, end - 4);
@@ -62,21 +62,21 @@ export function generatorPlot() {
     g.fillText('AB', cx + dx + (dx < -1 ? -7 : 7), cy + dy + 4);
     g.textAlign = 'left';
     g.fillStyle = '#334d47';
-    g.fillText('从手柄端看（示意）', 112, 21);
+    g.fillText('من جهة المقبض', 112, 21);
     g.font = '13px sans-serif';
-    g.fillText('虚线为中性面', 112, 41);
+    g.fillText('الخط المتقطع هو المستوي المحايد', 112, 41);
     g.fillStyle = '#465b51';
     g.textAlign = 'right';
     g.fillText(circuit, right, 21);
     g.textAlign = 'left';
-    g.fillText(Math.abs(amps) < 1e-7 ? 'AB 边无电流' : amps > 0 ? 'AB 边电流：B → A' : 'AB 边电流：A → B', 112, 61);
+    g.fillText(Math.abs(amps) < 1e-7 ? 'لا تيار في الضلع AB' : amps > 0 ? 'التيار في الضلع AB: \u2066B → A\u2069' : 'التيار في الضلع AB: \u2066A → B\u2069', 112, 61);
     g.restore();
     g.translate(0, 70);
     g.font = '13px sans-serif';
     g.fillStyle = '#3b514d';
-    g.fillText('电流 i / mA（模型估算）', 7, 16);
+    g.fillText('شدة التيار \u2066i / mA\u2069 (تقدير النموذج)', 7, 16);
     g.textAlign = 'right';
-    g.fillText('时间 t / s', right, 16);
+    g.fillText('الزمن \u2066t / s\u2069', right, 16);
     const line = (x, y, xx, yy, color) => {
       g.strokeStyle = color;
       g.beginPath();

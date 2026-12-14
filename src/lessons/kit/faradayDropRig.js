@@ -108,7 +108,7 @@ export function faradayDropRig(upperMark, lowerMark) {
   const ruler = new THREE.Mesh(new THREE.PlaneGeometry(0.038, 0.574), new THREE.MeshBasicMaterial({ map: rulerTex }));
   ruler.position.set(-0.054, 0.325, 0.018);
   tower.add(ruler);
-  label(tower, '距管口 / cm', -0.055, 0.632, 0.018, 0.075);
+  label(tower, 'البعد عن فوهة الأنبوب \u2066/ cm\u2069', -0.055, 0.632, 0.018, 0.075);
   const coil = new THREE.Group();
   group.add(coil);
   const shell = new THREE.Mesh(new THREE.CylinderGeometry(0.03, 0.03, COIL_THICKNESS, 48, 1, true), paint(0xb47b48));
@@ -164,9 +164,9 @@ export function faradayDropRig(upperMark, lowerMark) {
   block(gate, 0.004, 0.016, 0.02, 0.01, 0, 0, 0x9fa8a6);
   block(gate, 0.055, 0.004, 0.006, 0.038, 0, 0.013, 0x9fa8a6);
   const gateHandle = block(gate, 0.023, 0.015, 0.025, 0.067, 0, 0, 0x8a6346);
-  label(tower, '拉柄松夹', 0.085, 0.642, 0.025, 0.07);
+  label(tower, 'اسحب المقبض لفتح الملقط', 0.085, 0.642, 0.025, 0.07);
   block(tower, 0.065, 0.015, 0.065, 0, 0.0075, 0, 0x9f8e70);
-  label(tower, '接盘', 0, 0.019, 0.034, 0.036);
+  label(tower, 'الصحن', 0, 0.019, 0.034, 0.036);
   const magnets = [1, 2].map((strength, i) => {
     const m = new THREE.Group();
     for (const sign of [-1, 1])
@@ -176,7 +176,7 @@ export function faradayDropRig(upperMark, lowerMark) {
     m.position.set(i === 0 ? 0 : MAGNET_DOCKS[i], i === 0 ? DROP_TOP : 0.035, 0);
     group.add(m);
     block(tower, 0.045, 0.015, 0.045, MAGNET_DOCKS[i], 0.0075, 0, 0xa69b80);
-    label(tower, i === 0 ? '磁体 A' : '磁体 B · 较强', MAGNET_DOCKS[i], 0.02, 0.026, i === 0 ? 0.05 : 0.085);
+    label(tower, i === 0 ? 'المغناطيس A' : 'المغناطيس B · أقوى', MAGNET_DOCKS[i], 0.02, 0.026, i === 0 ? 0.05 : 0.085);
     return m;
   });
   const fields = magnets.map((m, i) => {
@@ -188,7 +188,7 @@ export function faradayDropRig(upperMark, lowerMark) {
   });
   const handStand = new THREE.Group(); group.add(handStand);
   cyl(handStand, 0.0045, 0.243, 0.075, 0.1315, -0.055, 0x829799);
-  for (const [y, name] of [[upperMark, '上标记'], [lowerMark, '下标记']]) {
+  for (const [y, name] of [[upperMark, 'العلامة العليا'], [lowerMark, 'العلامة السفلى']]) {
     block(handStand, 0.022, 0.0015, 0.003, 0.093, y + 0.023, -0.055, 0x375651);
     label(handStand, name, 0.122, y + 0.023, -0.055, 0.038, 0.013);
   }
@@ -260,7 +260,7 @@ export function faradayDropRig(upperMark, lowerMark) {
     g.fillStyle = '#faf4e6'; g.fillRect(0, 0, w, 550);
     g.fillStyle = '#284b4b'; g.fillRect(0, 0, w, 85);
     g.font = 'bold 40px sans-serif'; g.textAlign = 'left'; g.fillStyle = '#fff9e9';
-    g.fillText(drop ? '电压传感器' : '灵敏电流表', 30, 57);
+    g.fillText(drop ? 'حسّاس التوتر' : 'مقياس تيار حساس', 30, 57);
     g.textAlign = 'right'; g.font = '34px Georgia'; g.fillText(drop ? 'V' : 'μA', w - 28, 55);
     g.strokeStyle = '#c9bfa9'; g.lineWidth = 3;
     g.beginPath(); g.moveTo(split, 120); g.lineTo(split, 474); g.stroke();
@@ -277,8 +277,8 @@ export function faradayDropRig(upperMark, lowerMark) {
     g.strokeStyle = '#a44130'; g.lineWidth = 9; g.lineCap = 'round';
     g.beginPath(); g.moveTo(x, y); g.lineTo(...radial(1.02 * ratio, r - 15)); g.stroke();
     g.fillStyle = '#435956'; g.beginPath(); g.arc(x, y, 14, 0, 2 * Math.PI); g.fill();
-    g.font = '32px sans-serif'; g.fillText(Math.abs(signal) > range ? '超量程' : state, x, 447);
-    g.font = 'bold 32px sans-serif'; g.fillText('线圈俯视', fluxX, 156);
+    g.font = '32px sans-serif'; g.fillText(Math.abs(signal) > range ? 'تجاوز المجال' : state, x, 447);
+    g.font = 'bold 32px sans-serif'; g.fillText('الوشيعة من الأعلى', fluxX, 156);
     g.strokeStyle = '#ad7046'; g.lineWidth = 9; g.beginPath(); g.arc(fluxX, fluxY, 83, 0, 2 * Math.PI); g.stroke();
     g.fillStyle = '#207b78';
     for (let j = 0; j < Math.round(Math.min(1, fraction) * 32); j++) {
@@ -286,7 +286,7 @@ export function faradayDropRig(upperMark, lowerMark) {
       const px = fluxX + radius * Math.cos(angle), py = fluxY + radius * Math.sin(angle);
       g.beginPath(); g.arc(px, py, 5.2, 0, 2 * Math.PI); g.fill();
     }
-    g.font = '30px sans-serif'; g.fillText('磁感线穿出', fluxX, 418); g.fillText('（示意）', fluxX, 458);
+    g.font = '30px sans-serif'; g.fillText('خطوط الحقل الخارجة', fluxX, 418); g.fillText('(توضيحي)', fluxX, 458);
     tex.needsUpdate = true;
   }
   moveCoil(0.2);

@@ -11,25 +11,25 @@ import { Particles } from './kit/fx.js';
 import { paint, inked, hull } from '../live/ink.js';
 
 const M = 0.2, P = 100, T0 = 20, TGT = 50, FAST = 15;
-const LIQ = [{ name: '水', c: 4200, color: 0xcfe6f3 }, { name: '食用油', c: 2100, color: 0xe9c95a }];
+const LIQ = [{ name: 'الماء', c: 4200, color: 0xcfe6f3 }, { name: 'زيت الطعام', c: 2100, color: 0xe9c95a }];
 
 export default {
   id: 'specificheat',
-  fig: '图13.1-2',
-  title: '比较不同物质吸热的情况',
-  stampText: '探究',
+  fig: '',
+  title: 'مقارنة امتصاص الحرارة في مواد مختلفة',
+  stampText: 'استقصاء',
   predict: {
-    q: '用相同的电加热器，把质量相等的水和食用油从 20 ℃ 加热到 50 ℃。<br>哪一杯需要加热的时间长（吸收的热量多）？',
-    hint: '课本第 3 页',
-    options: ['水', '食用油', '一样长'],
+    q: 'بمسخّنين كهربائيين متماثلين، نسخّن كتلتين متساويتين من الماء وزيت الطعام من \u206620 ℃\u2069 إلى \u206650 ℃\u2069.<br>أي الكأسين تحتاج زمن تسخين أطول (تمتص حرارة أكثر)؟',
+    hint: 'الحرارة والغازات · السعة الحرارية النوعية',
+    options: ['الماء', 'زيت الطعام', 'الزمن نفسه'],
     answer: 0,
   },
   conclusion: {
     crops: [{ page: 9, rect: [62, 308, 362, 352] }, { page: 9, rect: [62, 413, 362, 540] }],
-    quote: '实验表明：质量相等的水和食用油，升高的温度相同时，水吸收的热量比食用油多。……大量实验表明：不同物质，在质量相等、升高的温度相同时，吸收的热量一般不同。……一定质量的某种物质，在温度升高时吸收的热量与它的质量和升高的温度乘积之比，叫作这种物质的比热容。',
+    quote: 'تبيّن التجربة أن: لكتلتين متساويتين من الماء وزيت الطعام، عند الارتفاع نفسه في درجة الحرارة، يمتص الماء حرارة أكثر مما يمتص الزيت. … وتبيّن تجارب كثيرة أن: المواد المختلفة، عند تساوي الكتلة والارتفاع في درجة الحرارة، تمتص عموماً كميات مختلفة من الحرارة. … ونسمّي نسبة كمية الحرارة التي تمتصها كتلة من مادة ما عند ارتفاع درجة حرارتها، إلى جداء كتلتها في مقدار ارتفاع درجة حرارتها: السعة الحرارية النوعية لهذه المادة.',
     formula: '<i>c</i> = <i>Q</i> / (<i>m</i>Δ<i>t</i>)　　<i>Q</i> = <i>cm</i>Δ<i>t</i>',
-    why: '两个加热器相同，相同时间里两杯液体吸收的热量相同，所以加热时间的长短就表示吸收热量的多少（转换法）。实验中控制质量相同、升高的温度相同，只让物质的种类不同（控制变量法）。水升高 30 ℃ 用的时间约是食用油的 2 倍，吸收的热量也约是 2 倍——水的比热容约是食用油的 2 倍。反过来看：吸收同样多的热量，水的温度升高得少。',
-    src: '课本第 2–3 页 · 第十三章 第1节 热量 比热容',
+    why: 'المسخّنان متماثلان، فتمتص الكأسان في الزمن نفسه كمية الحرارة نفسها، لذا يدل طول زمن التسخين على مقدار الحرارة الممتصة (طريقة التحويل). وفي التجربة نثبّت الكتلة والارتفاع في درجة الحرارة، ونغيّر نوع المادة فقط (طريقة ضبط المتغيرات). يحتاج الماء ليرتفع \u206630 ℃\u2069 زمناً يقارب ضعفي زمن زيت الطعام، والحرارة التي يمتصها تقارب الضعفين أيضاً؛ فالسعة الحرارية النوعية للماء نحو ضعفي سعة زيت الطعام. وبالعكس: إذا امتصّا الكمية نفسها من الحرارة، ترتفع درجة حرارة الماء أقل.',
+    src: 'الحرارة والغازات · السعة الحرارية النوعية',
   },
 
   create({ tag, look, back }) {
@@ -72,16 +72,16 @@ export default {
     let W = null;
     const status = (m) => W?.status(m);
     const toggle = (c) => {
-      if (c.done != null && !c.on) return status(`${c.L.name}已经测完了（加热 ${c.done.toFixed(0)} s）。点“重新开始”可以再做一次。`);
-      if (c.stop && !c.on) return status(`先读出${c.L.name}断电时温度计的示数（下面选一个）。`);
+      if (c.done != null && !c.on) return status(`انتهى قياس ${c.L.name} (التسخين \u2066${c.done.toFixed(0)} s\u2069). انقر «ابدأ من جديد» لتعيد التجربة.`);
+      if (c.stop && !c.on) return status(`اقرأ أولاً ما يشير إليه ميزان الحرارة في ${c.L.name} لحظة قطع التيار (اختر قيمة في الأسفل).`);
       c.on = !c.on;
-      if (c.on) status(`${c.L.name}的加热器通电了，开始计时。眼睛盯住温度计，升到 ${TGT} ℃ 就断电。`);
+      if (c.on) status(`شُغّل مسخّن ${c.L.name}، وبدأ التوقيت. راقب ميزان الحرارة، وعندما يصل إلى \u2066${TGT} ℃\u2069 اقطع التيار.`);
       else askStop(c);
     };
     let askStop = () => {};
     const pointer = draggable(group, [], { tip: tag('', 'pill'), taps: [
-      ...cups.map((c) => ({ obj: c.plug, hint: () => (c.on ? '点一下：断电（停止计时）' : '点一下：给加热器通电'), onTap: () => toggle(c) })),
-      ...cups.map((c) => ({ obj: c.th, hint: '点一下：凑近看温度计', onTap: () => look([c.x - 0.006, 0.012 + c.th.yOf(c.T), 0.005], [0, 0.1, 1], 0.12, () => back()) })),
+      ...cups.map((c) => ({ obj: c.plug, hint: () => (c.on ? 'انقر: اقطع التيار (أوقف التوقيت)' : 'انقر: شغّل المسخّن'), onTap: () => toggle(c) })),
+      ...cups.map((c) => ({ obj: c.th, hint: 'انقر: اقترب من ميزان الحرارة', onTap: () => look([c.x - 0.006, 0.012 + c.th.yOf(c.T), 0.005], [0, 0.1, 1], 0.12, () => back()) })),
     ] });
 
     return {
@@ -90,8 +90,8 @@ export default {
       view: { elev: 14, azim: 0, lookY: 0.45, margin: 1.1 },
       pointer,
       mount(ui) {
-        const out = readout([{ key: 'a', label: '水的加热时间', unit: 's' }, { key: 'b', label: '油的加热时间', unit: 's' }, { key: 'ta', label: '水温', unit: '℃', secret: true }, { key: 'tb', label: '油温', unit: '℃', secret: true }]);
-        const tb = table(['物质', '质量 m/g', '初温/℃', '末温/℃', '加热时间/s']);
+        const out = readout([{ key: 'a', label: 'زمن تسخين الماء', unit: 's' }, { key: 'b', label: 'زمن تسخين الزيت', unit: 's' }, { key: 'ta', label: 'حرارة الماء', unit: '℃', secret: true }, { key: 'tb', label: 'حرارة الزيت', unit: '℃', secret: true }]);
+        const tb = table(['المادة', 'الكتلة \u2066m/g\u2069', 'درجة الحرارة الابتدائية \u2066/℃\u2069', 'درجة الحرارة النهائية \u2066/℃\u2069', 'زمن التسخين \u2066/s\u2069']);
         const choices = buttons([0, 1, 2].map(() => ({ text: '', ghost: true, onClick: () => {} })));
         choices.el.hidden = true;
         // 每杯断电时把“加热时间、温度”拍成快照排队等学生读数；两杯的问题互不覆盖，重新开始会全部作废
@@ -103,48 +103,48 @@ export default {
           const opts = [...new Set([T, T + 3, T - 3])].sort(() => Math.random() - 0.5);
           choices.btns.forEach((b, j) => { b.hidden = j >= opts.length; b.textContent = `${c.L.name} ${opts[j]} ℃`; b.onclick = () => {
             if (c.stop?.T !== T || queue[0] !== c) return;
-            if (opts[j] !== T) return status(`再看看${c.L.name}的温度计（每小格 1 ℃）。点温度计可以凑近看。`);
+            if (opts[j] !== T) return status(`انظر مرة أخرى إلى ميزان الحرارة في ${c.L.name} (كل قسم صغير \u20661 ℃\u2069). انقر على الميزان لتقترب.`);
             queue.shift(); c.stop = null;
-            if (Math.abs(T - TGT) > 2) { c.t = 0; c.T = T0; c.done = null; status(`${c.L.name}断电时是 ${T} ℃——要升到 ${TGT} ℃ 才断电（升高的温度要相同，才能比较）。这杯液体放凉了，重新加热。`); return ask(); }
+            if (Math.abs(T - TGT) > 2) { c.t = 0; c.T = T0; c.done = null; status(`كانت حرارة ${c.L.name} لحظة قطع التيار \u2066${T} ℃\u2069، والمطلوب قطع التيار عند \u2066${TGT} ℃\u2069 (يجب أن يتساوى الارتفاع في درجة الحرارة لتصح المقارنة). بردت هذه الكأس، فسخّنها من جديد.`); return ask(); }
             c.done = t;
             S.chart.series[cups.indexOf(c)].points = c.pts.filter((q) => q[0] <= t).concat([[t, T]]); S.chart.x.max = Math.max(300, Math.ceil(Math.max(...cups.map((x) => x.done || 0)) / 50) * 50); S.chart.draw();
             tb.add([c.L.name, String(M * 1000), String(T0), String(T), t.toFixed(0)]);
             out.reveal(c === cups[0] ? 'ta' : 'tb');
             const other = cups.find((x) => x !== c);
             const [w, o] = cups.map((x) => x.done);
-            if (w > 0 && o > 0 && Number.isFinite(w / o)) { W.goal.done('both'); status(`水用了 ${w.toFixed(0)} s，食用油用了 ${o.toFixed(0)} s。升高相同的温度，水用的时间是油的约 ${(w / o).toFixed(1)} 倍——<b>水吸收的热量多</b>。`); }
-            else status(`${c.L.name}：升到 ${T} ℃ 用了 ${t.toFixed(0)} s。${other.stop ? `再读${other.L.name}的温度计。` : other.on ? '另一杯还在加热。' : `再给${other.L.name}加热到 ${TGT} ℃。`}`);
+            if (w > 0 && o > 0 && Number.isFinite(w / o)) { W.goal.done('both'); status(`استغرق الماء \u2066${w.toFixed(0)} s\u2069، وزيت الطعام \u2066${o.toFixed(0)} s\u2069. عند الارتفاع نفسه في درجة الحرارة، زمن الماء نحو \u2066${(w / o).toFixed(1)}\u2069 ضعفاً من زمن الزيت؛ <b>فالماء يمتص حرارة أكثر</b>.`); }
+            else status(`${c.L.name}: احتاج إلى \u2066${t.toFixed(0)} s\u2069 ليصل إلى \u2066${T} ℃\u2069. ${other.stop ? `اقرأ الآن ميزان حرارة ${other.L.name}.` : other.on ? 'الكأس الأخرى ما زالت تُسخَّن.' : `سخّن الآن ${other.L.name} حتى ⁦${TGT} ℃⁩.`}`);
             ask();
           }; });
           choices.el.hidden = false;
         };
         askStop = (c) => {
-          if (c.t < 1) { c.t = 0; c.T = T0; return status(`${c.L.name}刚通电就断开了，还没开始加热。`); }
+          if (c.t < 1) { c.t = 0; c.T = T0; return status(`قُطع تيار ${c.L.name} فور تشغيله، فلم يبدأ التسخين بعد.`); }
           c.stop = { T: Math.round(c.T), t: c.t };
           queue.push(c);
-          if (queue[0] === c) { ask(); status(`${c.L.name}断电了（加热 ${c.t.toFixed(0)} s）。读温度计：现在是多少 ℃？`); }
-          else status(`${c.L.name}也断电了。先读完${queue[0].L.name}的温度，再读${c.L.name}的。`);
+          if (queue[0] === c) { ask(); status(`قُطع تيار ${c.L.name} (التسخين \u2066${c.t.toFixed(0)} s\u2069). اقرأ ميزان الحرارة: كم درجة الحرارة الآن بالـ ℃؟`); }
+          else status(`قُطع تيار ${c.L.name} أيضاً. اقرأ أولاً حرارة ${queue[0].L.name}، ثم حرارة ${c.L.name}.`);
         };
         const reset = () => {
           queue.length = 0; choices.el.hidden = true; tb.clear(); W.goal.undo('both');
           cups.forEach((c, i) => { c.on = false; c.T = T0; c.t = 0; c.done = null; c.stop = null; c.pts = []; S.chart.series[i].points = []; }); S.chart.x.max = 300; S.chart.draw();
-          status('重新开始：两杯都放凉到 20 ℃，表格清空。');
+          status('البدء من جديد: بردت الكأسان كلتاهما إلى \u206620 ℃\u2069، ومُسح الجدول.');
         };
         const btns = buttons([
-          { text: '水 通/断电', ghost: true, onClick: () => toggle(cups[0]) },
-          { text: '油 通/断电', ghost: true, onClick: () => toggle(cups[1]) },
-          { text: '同时通电', ghost: true, onClick: () => cups.forEach((c) => { if (!c.on && c.done == null && !c.stop) toggle(c); }) },
-          { text: '重新开始', ghost: true, onClick: reset },
+          { text: 'الماء: تشغيل/قطع', ghost: true, onClick: () => toggle(cups[0]) },
+          { text: 'الزيت: تشغيل/قطع', ghost: true, onClick: () => toggle(cups[1]) },
+          { text: 'شغّل الاثنين معاً', ghost: true, onClick: () => cups.forEach((c) => { if (!c.on && c.done == null && !c.stop) toggle(c); }) },
+          { text: 'ابدأ من جديد', ghost: true, onClick: reset },
         ]);
-        ui.controls.append(note(`两杯液体的质量都是 200 g，初温都是 ${T0} ℃，加热器相同。<b>点加热器的插头</b>通电，升到 ${TGT} ℃ 时再点一下断电（手有快慢，断电时在 ${TGT - 2}–${TGT + 2} ℃ 之间都算升到了）。<b>点温度计</b>凑近读数。（时间加快了 ${FAST} 倍）`), btns.el, choices.el, out.el);
+        ui.controls.append(note(`كتلة كل من السائلين \u2066200 g\u2069، ودرجة الحرارة الابتدائية لكل منهما \u2066${T0} ℃\u2069، والمسخّنان متماثلان. <b>انقر على قابس المسخّن</b> لتشغيل التيار، وعندما تصل الحرارة إلى \u2066${TGT} ℃\u2069 انقر مرة أخرى لقطعه (سرعة اليد تختلف، فقطع التيار بين \u2066${TGT - 2}–${TGT + 2} ℃\u2069 يُعدّ وصولاً). <b>انقر على ميزان الحرارة</b> لتقترب وتقرأ. (الزمن مسرَّع \u2066${FAST}\u2069 مرة)`), btns.el, choices.el, out.el);
         // 温度—时间图像：两杯一起画，一眼看出哪杯升温快
-        const ch = chart({ x: { label: '加热时间 t/s', min: 0, max: 300 }, y: { label: '温度 / ℃', min: 20, max: 60 }, series: [{ color: '#2f7fd8', points: [], line: true }, { color: '#d9a21c', points: [], line: true }], legend: '<span style="color:#2f7fd8">━</span> 水　<span style="color:#d9a21c">━</span> 食用油　（虚线是 50 ℃；读完温度计、记下数以后才画出来）', height: 150 });
+        const ch = chart({ x: { label: 'زمن التسخين \u2066t/s\u2069', min: 0, max: 300 }, y: { label: 'درجة الحرارة \u2066/ ℃\u2069', min: 20, max: 60 }, series: [{ color: '#2f7fd8', points: [], line: true }, { color: '#d9a21c', points: [], line: true }], legend: '<span style="color:#2f7fd8">━</span> الماء　<span style="color:#d9a21c">━</span> زيت الطعام　(الخط المتقطع هو ⁦50 ℃⁩؛ ويُرسم المنحني بعد قراءة الميزان وتسجيل القيمة)', height: 150 });
         ch.extra = (g, X, Y) => { g.save(); g.setLineDash([8, 6]); g.strokeStyle = '#c0392b'; g.lineWidth = 2; g.beginPath(); g.moveTo(X(0), Y(TGT)); g.lineTo(X(300), Y(TGT)); g.stroke(); g.restore(); };
         S.chart = ch;
         ui.data.append(tb.el, ch.el);
         ch.draw();
-        W = { out, status: (m) => ui.status(m), goal: goals(ui, [['both', `把水和食用油都从 ${T0} ℃ 加热到 ${TGT} ℃，比较加热时间`]]) };
-        ui.status('点两杯中间的“两杯同时通电”，或者分别点加热器的插头。');
+        W = { out, status: (m) => ui.status(m), goal: goals(ui, [['both', `سخّن الماء وزيت الطعام كليهما من ⁦${T0} ℃⁩ إلى ⁦${TGT} ℃⁩، وقارن زمني التسخين`]]) };
+        ui.status('انقر «شغّل الاثنين معاً» بين الكأسين، أو انقر على قابس كل مسخّن على حدة.');
       },
       update(dt) {
         for (const [i, c] of cups.entries()) {
@@ -158,7 +158,7 @@ export default {
           c.shimmer.update(dt, (p, d) => { p.p.addScaledVector(p.v, d); p.p.x += Math.sin(p.age * 6 + p.size * 999) * 0.0002; const k = p.age / p.life; p.alpha = Math.sin(Math.PI * k) * 0.35; return p.p.y < 0.058; });
           if (c.on && (!c.pts.length || c.t - c.pts[c.pts.length - 1][0] > 3)) c.pts.push([c.t, c.T]);     // 先记着，读完数才画出来（不然看图就知道温度了）
           W?.out.set(i ? 'b' : 'a', c.t, 0); W?.out.set(i ? 'tb' : 'ta', c.T, 1);
-          if (c.on && c.T > TGT + 6 && !c.warned) { c.warned = true; status(`${c.L.name}已经超过 ${TGT} ℃ 了，赶快断电。`); }
+          if (c.on && c.T > TGT + 6 && !c.warned) { c.warned = true; status(`تجاوز ${c.L.name} درجة \u2066${TGT} ℃\u2069، فاقطع التيار فوراً.`); }
           if (!c.on) c.warned = false;
         }
       },

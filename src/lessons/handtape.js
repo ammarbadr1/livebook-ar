@@ -53,44 +53,44 @@ function constructionDiagram() {
       g.lineTo(partX, partY);
       g.stroke();
     }
-    label('线圈', 142, 49, 151, 87, true);
-    label('振片', 244, 49, 284, 103, true);
-    label('永久磁体', 370, 32, 365, 52, true);
-    label('振针', 459, 92, 400, 148, true);
-    label('复写纸', 550, 135, 443, 177, true);
-    label('限位孔', 282, 267, 271, 190, false);
-    label('纸带', 568, 247, 567, 191, false);
+    label('الوشيعة', 142, 49, 151, 87, true);
+    label('الصفيحة المهتزة', 244, 49, 284, 103, true);
+    label('مغناطيس دائم', 370, 32, 365, 52, true);
+    label('إبرة الطَّرق', 459, 92, 400, 148, true);
+    label('ورق كربون', 550, 135, 443, 177, true);
+    label('ثقب التوجيه', 282, 267, 271, 190, false);
+    label('الشريط الورقي', 568, 247, 567, 191, false);
   });
   const canvas = pic.canvas;
   canvas.style.cssText = 'width:100%;height:auto;display:block';
   canvas.setAttribute('role', 'img');
-  canvas.setAttribute('aria-label', '电磁打点计时器构造示意');
+  canvas.setAttribute('aria-label', 'مخطط بنية المؤقّت الكهرطيسي ذي النقاط');
   const el = h(
     'figure',
     { style: 'margin:12px 0' },
     canvas,
-    h('figcaption', { class: 'note' }, '电磁打点计时器构造示意'),
+    h('figcaption', { class: 'note' }, 'مخطط بنية المؤقّت الكهرطيسي ذي النقاط'),
   );
   return { el, dispose: () => pic.dispose() };
 }
 export default {
   id: 'handtape',
-  fig: '图1.3-2',
-  title: '手拉纸带测速度',
-  stampText: '测量',
+  fig: '',
+  title: 'قياس السرعة بشريط ورقي نسحبه باليد',
+  stampText: 'قياس',
   predict: {
-    q: '你先慢后快地拉同一条纸带，计时器仍每隔 0.02 s 打一点。哪一段的点距更大？',
-    options: ['慢拉时', '快拉时', '两段一样大'],
+    q: 'تسحب الشريط نفسه ببطء أولاً ثم بسرعة، والمؤقّت يطبع نقطة كل \u20660.02 s\u2069 دائماً. في أي جزء تكون المسافات بين النقاط أكبر؟',
+    options: ['عند السحب البطيء', 'عند السحب السريع', 'متساوية في الجزأين'],
     answer: 1,
-    hint: '怎样用这行点估计打下 E 点时纸带的速度？',
+    hint: 'كيف نقدّر بهذا الصف من النقاط سرعة الشريط لحظة طُبعت النقطة E؟',
   },
   conclusion: {
     page: 27,
     rect: [63.75, 492.1, 384.8, 662.06],
     quote:
-      '我们可以这样考虑：E点在D、G两点之间， D、G两点间的平均速度我们可以求出。如果不要求很精确，用这个平均速度粗略地代表E点的瞬时速度，也未尝不可。不过，如果把包含E点在内的间隔取得小一些，例如取图1.3-3中的DF线段，那么经过D、F两点所用的时间Δt就会变短，用两点间的位移Δx和时间Δt算出的平均速度代表纸带在E点的瞬时速度，就会精确一些。D、F 两点离E点越近，算出的平均速度越接近E点的瞬时速度。',
-    why: '尺量位移，打点间隔给出时间。DG 有五个间隔，DF 有三个，两段都包含 E。对于平滑变化的速度，缩短取样时间通常能更好地反映附近的运动；取得太短，同样的读尺误差又会占更大比例。',
-    src: '课本第 23 页 · 第一章 第3节 位置变化快慢的描述——速度',
+      'يمكننا التفكير هكذا: النقطة E تقع بين النقطتين D وG، ويمكننا حساب السرعة الوسطية بين D وG. وإذا لم نطلب دقة كبيرة، فلا بأس أن نعدّ هذه السرعة الوسطية تقريباً للسرعة اللحظية عند E. لكن إذا أخذنا فترة أصغر تحتوي E، مثل القطعة DF، فإن الزمن Δt اللازم للانتقال من D إلى F يصبح أقصر، والسرعة الوسطية المحسوبة من الانتقال Δx والزمن Δt بين النقطتين تمثل السرعة اللحظية للشريط عند E بدقة أكبر. وكلما اقتربت D وF من E، اقتربت السرعة الوسطية المحسوبة من السرعة اللحظية عند E.',
+    why: 'المسطرة تعطي الانتقال، وفاصل الطباعة يعطي الزمن. في DG خمس فترات، وفي DF ثلاث، والقطعتان كلتاهما تحتويان E. عندما تتغير السرعة بسلاسة، فإن تقصير زمن العيّنة يعبّر عادة عن الحركة القريبة بشكل أفضل؛ لكن إذا قصُر كثيراً صار خطأ قراءة المسطرة نفسه نسبة أكبر.',
+    src: 'القياس والحركة · السرعة من منحني الموقع والزمن',
   },
   create(ctx) {
     const group = new THREE.Group(),
@@ -136,7 +136,7 @@ export default {
       board.position.set(x, (SLOT_Y - 0.001) / 2, 0);
       group.add(board);
     }
-    const direction = textPlate('← 运动正方向', {
+    const direction = textPlate('جهة الحركة الموجبة →', {
       w: 0.135, h: 0.026, font: 'bold 72px sans-serif', color: '#294953', bg: '#f7edcf',
     });
     direction.position.set(-0.18, 0.022, 0.028);
@@ -227,19 +227,19 @@ export default {
       fit: true,
       height: 125,
       series: [{ points: estimates, line: false, dots: true }],
-      legend: '以第一个移开的点为零时刻。图中各点表示对 E 点速度的估计，正值表示纸带向左运动。',
+      legend: 'نعدّ أول نقطة ابتعدت لحظة الصفر. كل نقطة في الرسم تمثل تقديراً لسرعة النقطة E، والقيمة الموجبة تعني أن الشريط يتحرك نحو اليسار.',
     });
     const now = () => performance.now() / 1000;
     const pulled = () => threaded.x - grip.position.x;
     const atPullLimit = () => grip.position.x <= threaded.x - LIMIT;
     const steps = [
-      ['fix', '固定计时器', '找到铜色线圈和打点的振针，拧紧底座前的螺钉，固定计时器。'],
-      ['install', '安装纸带', '底座固定好了。把右边的纸带头向左穿过限位孔，直到左端露出。'],
-      ['mark', '通电拉带', '纸带穿好了。点开关接通电源，让振针开始打点。'],
-      ['take', '取下纸带', '灯灭了。继续向左抽纸带，直到右端离开限位孔。'],
-      ['count', '数点计时', '在纸带上选一段点迹清楚的地方，点一下放大。'],
-      ['measure', '量位移', '用尺读出 D、G 的位置，求出 DG 的位移。'],
-      ['short', '估计瞬时速度', '保留 D 的读数，再量较短的 DF 段。'],
+      ['fix', 'ثبّت المؤقّت', 'ابحث عن الوشيعة النحاسية اللون وإبرة الطَّرق، وشدّ البرغي أمام القاعدة لتثبيت المؤقّت.'],
+      ['install', 'ركّب الشريط', 'ثُبّتت القاعدة. أدخل رأس الشريط من اليمين نحو اليسار عبر ثقب التوجيه، حتى يظهر طرفه الأيسر.'],
+      ['mark', 'شغّل التيار واسحب الشريط', 'رُكّب الشريط. انقر على القاطعة لتشغيل التيار، فتبدأ إبرة الطَّرق بطباعة النقاط.'],
+      ['take', 'انزع الشريط', 'انطفأ المصباح. تابع سحب الشريط نحو اليسار حتى يخرج طرفه الأيمن من ثقب التوجيه.'],
+      ['count', 'عُدّ النقاط واحسب الزمن', 'اختر على الشريط جزءاً نقاطه واضحة، وانقر عليه لتكبيره.'],
+      ['measure', 'قِس الانتقال', 'اقرأ بالمسطرة موضعي D وG، واحسب الانتقال DG.'],
+      ['short', 'قدّر السرعة اللحظية', 'احتفظ بقراءة D، ثم قِس القطعة الأقصر DF.'],
     ];
     function target() {
       if (near || returning || phase === 'retry') return null;
@@ -289,7 +289,7 @@ export default {
     const field = h('input', { type: 'number', step: 'any', inputmode: 'decimal', style: 'width:5.5em' });
     const label = h('label', { for: 'handtape-value' });
     field.id = 'handtape-value';
-    const submit = h('button', { class: 'go ghost', type: 'submit' }, '记下');
+    const submit = h('button', { class: 'go ghost', type: 'submit' }, 'سجّل');
     const form = h(
       'form',
       {
@@ -304,62 +304,62 @@ export default {
     );
     const header = h(
       'select',
-      { 'aria-label': '时间、位移的先后顺序' },
-      ...['选择栏目', '时间 / s', '位移 / mm'].map((t, i) => h('option', { value: i }, t)),
+      { 'aria-label': 'ترتيب الزمن والانتقال' },
+      ...['اختر العمود', 'الزمن \u2066/ s\u2069', 'الانتقال \u2066/ mm\u2069'].map((t, i) => h('option', { value: i }, t)),
     );
-    const design = h('label', {}, '区间后先记 ', header);
+    const design = h('label', {}, 'بعد اسم الفترة سجّل أولاً ', header);
     header.onchange = () => {
       if (!Number(header.value)) return;
       firstColumn = Number(header.value);
-      const cols = ['时间 / s', '位移 / mm'];
+      const cols = ['الزمن \u2066/ s\u2069', 'الانتقال \u2066/ mm\u2069'];
       if (firstColumn === 2) cols.reverse();
-      records = table(['E 时刻 / s', '区间', ...cols, '平均速度 / (m/s)'], {
-        note: '取向左为正方向。纸带上的点从左到右依次打出，两点的尺读数之差给出位移大小。',
+      records = table(['لحظة E \u2066/ s\u2069', 'الفترة', ...cols, 'السرعة الوسطية \u2066/ (m/s)\u2069'], {
+        note: 'نختار جهة اليسار موجبة. طُبعت النقاط على الشريط من اليسار إلى اليمين بالترتيب، والفرق بين قراءتي المسطرة لنقطتين يعطي مقدار الانتقال.',
       });
       ui.data.prepend(records.el);
-      say('表头已定。数一数从 D 到 G 有几个打点间隔。');
+      say('تحدّد رأس الجدول. عُدّ كم فترة طباعة بين D وG.');
       fields();
     };
     const work = h('p', { class: 'note', style: 'color:#394955;font-size:14px;line-height:1.55' });
-    const status = ['DG 间隔数', 'D 的尺读数 / mm', 'G 的尺读数 / mm', 'DF 间隔数', 'F 的尺读数 / mm'];
+    const status = ['عدد فترات DG', 'قراءة المسطرة عند D \u2066/ mm\u2069', 'قراءة المسطرة عند G \u2066/ mm\u2069', 'عدد فترات DF', 'قراءة المسطرة عند F \u2066/ mm\u2069'];
     function fields() {
       design.hidden = !(near && !firstColumn);
       form.hidden = !(near && firstColumn && reading < 5);
       label.textContent = (status[reading] || '') + ' ';
-      field.setAttribute('aria-label', status[reading] || '读数');
+      field.setAttribute('aria-label', status[reading] || 'القراءة');
       field.value = '';
     }
     function record() {
       if (form.hidden) return;
       const n = reading === 0 || reading === 3 ? Number(field.value) : Math.round(Number(field.value) * 10) / 10;
-      if (!field.value || !Number.isFinite(n)) return say('先填入你数出的间隔数或读到的刻度值。');
+      if (!field.value || !Number.isFinite(n)) return say('اكتب أولاً عدد الفترات الذي عددته أو قيمة التدريجة التي قرأتها.');
       if (reading === 0 || reading === 3) {
         const j = reading === 0 ? 5 : 3;
-        if (n !== j) return say('相邻两点之间才算一个间隔。从 D 出发，逐格数到终点。');
+        if (n !== j) return say('الفترة الواحدة هي ما بين نقطتين متجاورتين. ابدأ من D، وعُدّ فترة فترة حتى النهاية.');
         counts.push(n);
         if (reading === 0) bar.done('count');
         say(
           n +
-            ' 个间隔共 ' +
+            ' فترات، مدتها ⁦' +
             n +
             ' × 0.02 s = ' +
             (n * PERIOD).toFixed(2) +
-            ' s。' +
-            (reading === 0 ? '沿 D 点向下读尺。尺上数字是厘米，每小格 1 mm，估读到 0.1 mm。' : '沿 F 点读尺，和 D 的读数相减。'),
+            ' s\u2069.' +
+            (reading === 0 ? 'اقرأ المسطرة تحت النقطة D. الأرقام على المسطرة بالسنتيمتر، وكل قسم صغير \u20661 mm\u2069، وقدّر حتى \u20660.1 mm\u2069.' : 'اقرأ المسطرة عند النقطة F، واطرح منها قراءة D.'),
         );
       } else {
         const j = reading === 1 ? 0 : reading === 2 ? 5 : 3;
         const diff = n - segment[j].x * 1000;
         if (Math.abs(diff) > 0.7)
-          return say('读数偏' + (diff > 0 ? '大' : '小') + '。对准点的中心，尺上 1 cm 要记作 10 mm。');
+          return say('القراءة ' + (diff > 0 ? 'أكبر من الصحيح' : 'أصغر من الصحيح') + '. صوّب نحو مركز النقطة، و\u20661 cm\u2069 على المسطرة يُكتب \u206610 mm\u2069.');
         values.push(n);
         if (reading === 1) {
           rawReadings = h('span');
           work.append(rawReadings, h('br'));
         }
-        rawReadings.textContent = '尺读数（mm）　' +
+        rawReadings.textContent = 'قراءات المسطرة \u2066(mm)\u2069　' +
           values.map((value, i) => ['D', 'G', 'F'][i] + ' ' + value.toFixed(1)).join('　');
-        if (reading === 1) say('已记下 D 的读数。沿 G 点向下读同一把尺。');
+        if (reading === 1) say('سُجّلت قراءة D. اقرأ المسطرة نفسها تحت النقطة G.');
         else {
           const name = reading === 2 ? 'DG' : 'DF';
           const dx = +(n - values[0]).toFixed(1),
@@ -382,27 +382,27 @@ export default {
               'span',
               {},
               name +
-                '：(' +
+                ': (' +
                 n.toFixed(1) +
                 ' − ' +
                 values[0].toFixed(1) +
                 ') mm = ' +
                 dx.toFixed(1) +
-                ' mm；' +
+                ' mm؛ ' +
                 (dx / 1000).toFixed(4) +
                 ' m ÷ ' +
                 dt.toFixed(2) +
                 ' s ≈ ' +
                 v.toFixed(3) +
-                ' m/s。',
+                ' m/s.',
             ),
             h('br'),
           );
           bar.done(reading === 2 ? 'measure' : 'short');
           say(
             reading === 2
-              ? 'DG 的平均速度可以粗估 E 点速度。改用较短的 DF，先数间隔。'
-              : 'DF 包含 E，时间更短，它的平均速度描述的是更靠近 E 的这段运动。可以掀开结论了。',
+              ? 'السرعة الوسطية في DG تقدير تقريبي لسرعة E. انتقل الآن إلى القطعة الأقصر DF، وعُدّ فتراتها أولاً.'
+              : 'تحتوي DF النقطة E، وزمنها أقصر، فسرعتها الوسطية تصف حركة أقرب إلى E. يمكنك كشف الاستنتاج.',
           );
         }
       }
@@ -430,8 +430,8 @@ export default {
         Math.max(0.16, (segment[5].x - segment[0].x + 0.04) * 2.2),
         leave,
       );
-      if (!firstColumn) say('已标出这段点迹。选好时间、位移两栏的顺序，再数点。');
-      else if (reading < 5) say('继续记录' + status[reading] + '。');
+      if (!firstColumn) say('حُدّد هذا الجزء من النقاط. اختر ترتيب عمودي الزمن والانتقال، ثم عُدّ النقاط.');
+      else if (reading < 5) say('تابع التسجيل' + status[reading] + '.');
       fields();
     }
     function leave() {
@@ -439,8 +439,8 @@ export default {
       ctx.back();
       bar.near(false);
       fields();
-      if (reading === 5) say('点纸带另一处，可以估计另一个时刻的速度。');
-      else say('点纸带，凑近看点迹和尺上的刻度。');
+      if (reading === 5) say('انقر على موضع آخر من الشريط، لتقدّر السرعة في لحظة أخرى.');
+      else say('انقر على الشريط، واقترب لترى النقاط وتدريجات المسطرة.');
     }
     function fix() {
       bolt.rotation.y = Math.PI / 2;
@@ -454,14 +454,14 @@ export default {
         powered = true;
         origin = now();
         trace = handTrace(origin, pulled());
-        say('灯亮了。取向左为正方向，抓住纸带左端向左水平拉，试试改变手速。');
+        say('أضاء المصباح. نختار جهة اليسار موجبة؛ أمسك الطرف الأيسر للشريط واسحبه أفقياً نحو اليسار، وجرّب تغيير سرعة يدك.');
       } else {
         trace.sample(now(), pulled());
         powered = false;
         segment = comparison(trace.marks);
         phase = 'extract';
         bar.done('mark');
-        if (!segment) say('已断电。点迹不足以分辨六个连续点，先向左抽出这条纸带。');
+        if (!segment) say('قُطع التيار. النقاط لا تكفي لتمييز ست نقاط متتالية؛ اسحب هذا الشريط نحو اليسار وأخرجه أولاً.');
       }
       draw();
     }
@@ -481,12 +481,12 @@ export default {
       enabled: () => !returning && ['install', 'mark', 'extract', 'lay'].includes(phase),
       hint: () =>
         phase === 'install'
-          ? '向左拖：穿过限位孔'
+          ? 'اسحب نحو اليسار: عبر ثقب التوجيه'
           : phase === 'lay'
-            ? '向前拖：放到尺旁'
+            ? 'اسحب نحو الأمام: ضعه بجانب المسطرة'
             : phase === 'extract'
-              ? '向左拖：抽出纸带'
-              : '向左拖：拉动纸带',
+              ? 'اسحب نحو اليسار: أخرج الشريط'
+              : 'اسحب نحو اليسار: اسحب الشريط',
       onStart() {
         start = grip.position.clone();
         held = true;
@@ -528,30 +528,30 @@ export default {
         if (!moved) return;
         if (phase === 'install') {
           if (grip.position.x > threaded.x + 0.003)
-            return rebound(home, '带头还没穿出来。沿槽再向左推，让左端露出。');
+            return rebound(home, 'رأس الشريط لم يخرج بعد. ادفعه على امتداد المجرى نحو اليسار، حتى يظهر طرفه الأيسر.');
           grip.position.copy(threaded);
           phase = 'mark';
           bar.done('install');
         } else if (phase === 'mark') {
-          if (!powered) return rebound(start, '灯没亮，拉过的纸带上没有点。先接通电源。');
+          if (!powered) return rebound(start, 'المصباح لم يضئ، فلا نقاط على الشريط المسحوب. شغّل التيار أولاً.');
           trace.sample(now(), pulled());
           segment = comparison(trace.marks);
-          if (segment) say('纸带上留下了一行点。打完点，立即点开关断电。');
-          else if (atPullLimit()) say('纸带已拉到底，清晰的点还不够。先断电，取下纸带平放，换新后拉慢一些。');
-          else say('清晰的点还不够。继续平稳地拉出一段，再断电。');
+          if (segment) say('ترك الشريط صفاً من النقاط. بعد انتهاء الطباعة انقر على القاطعة فوراً لقطع التيار.');
+          else if (atPullLimit()) say('سُحب الشريط إلى آخره، والنقاط الواضحة لا تكفي. اقطع التيار أولاً، وانزع الشريط وضعه مستوياً، ثم استبدل به شريطاً جديداً واسحبه أبطأ.');
+          else say('النقاط الواضحة لا تكفي بعد. تابع سحب جزء آخر بثبات، ثم اقطع التيار.');
         } else if (phase === 'extract') {
-          if (grip.position.x > extracted.x + 0.002) return say('右端还在孔里。继续向左抽到纸带完全离开。');
+          if (grip.position.x > extracted.x + 0.002) return say('الطرف الأيمن ما زال في الثقب. تابع السحب نحو اليسار حتى يخرج الشريط كله.');
           phase = 'lay';
           guide.visible = true;
-          say('纸带已离开计时器。拖到尺旁的浅色带上，平放后数点。');
+          say('خرج الشريط من المؤقّت. اسحبه إلى الشريط الفاتح بجانب المسطرة، وضعه مستوياً ثم عُدّ النقاط.');
         } else if (phase === 'lay') {
           if (Math.abs(grip.position.z - LANE) > 0.014 || Math.abs(grip.position.x - ruled.x) > 0.025)
-            return rebound(extracted, '纸带还没对齐。把纸带两端对齐尺旁浅色带的两端。');
+            return rebound(extracted, 'الشريط لم يُحاذَ بعد. اجعل طرفي الشريط يحاذيان طرفي الشريط الفاتح بجانب المسطرة.');
           grip.position.copy(ruled);
           guide.visible = false;
           if (!segment) {
             phase = 'retry';
-            say('这条纸带没有足够清晰的连续点。换新纸带，再通电拉一段。');
+            say('ليس على هذا الشريط نقاط متتالية واضحة بما يكفي. استبدل به شريطاً جديداً، وشغّل التيار واسحب جزءاً آخر.');
             retry.hidden = false;
           } else {
             phase = 'select';
@@ -563,17 +563,17 @@ export default {
     const pointer = draggable(group, [gripDrag], {
       tip: ctx.tag('', 'pill'),
       taps: [
-        { obj: bolt, enabled: () => phase === 'fix', hint: '点一下：拧紧螺钉', onTap: fix },
+        { obj: bolt, enabled: () => phase === 'fix', hint: 'انقر: شدّ البرغي', onTap: fix },
         {
           obj: switchPick,
           enabled: () => phase === 'mark' && !returning,
-          hint: () => (powered ? '点一下：断开电源' : '点一下：接通电源'),
+          hint: () => (powered ? 'انقر: اقطع التيار' : 'انقر: شغّل التيار'),
           onTap: toggle,
         },
         {
           obj: paper,
           enabled: () => !near && ['select', 'read'].includes(phase),
-          hint: '点一下：近看点迹',
+          hint: 'انقر: اقترب من النقاط',
           onTap: inspect,
         },
       ],
@@ -599,7 +599,7 @@ export default {
       bar.undo(...steps.slice(1).map((s) => s[0]));
       bar.say(null);
     }
-    const retry = h('button', { class: 'go ghost', onclick: newTape }, '换新纸带');
+    const retry = h('button', { class: 'go ghost', onclick: newTape }, 'شريط جديد');
     function reset() {
       newTape();
       phase = 'fix';
@@ -618,7 +618,7 @@ export default {
       return spec.run ? { ...step, run: spec.run } : step;
     };
     function pullUntilMarked() {
-      if (!powered || phase !== 'mark' || returning) throw Error('纸带还未准备好通电拉动');
+      if (!powered || phase !== 'mark' || returning) throw Error('الشريط غير جاهز للسحب مع التيار');
       gripDrag.onStart();
       const from = grip.position.clone(), began = now();
       function move() {
@@ -666,9 +666,9 @@ export default {
       mount(panel) {
         ui = panel;
         bar.attach({ ...ui, need: () => ui.need('') });
-        ui.status('线圈通入 50 Hz 交流电，振片带动振针，每隔 0.02 s 透过复写纸在纸带上留一个点。');
+        ui.status('يمر في الوشيعة تيار متناوب تواتره \u206650 Hz\u2069، فتحرّك الصفيحة المهتزة إبرة الطَّرق، فتترك نقطة على الشريط عبر ورق الكربون كل \u20660.02 s\u2069.');
         ui.controls.append(anatomy.el, design, form, retry);
-        ui.data.append(work, graph.el, h('button', { class: 'go ghost', onclick: reset }, '全部重来'));
+        ui.data.append(work, graph.el, h('button', { class: 'go ghost', onclick: reset }, 'ابدأ من جديد'));
         const source = ui.el.querySelector('.answer .src');
         source.style.paddingRight = '85px';
         source.style.minHeight = '46px';
@@ -696,36 +696,36 @@ export default {
       debug: {
         bar,
         qa: [
-          { name: '固定底座', tap: bolt },
-          dragTo('穿好纸带', threaded),
-          dragTo('断电拉带', point(threaded.x - 0.038, SLOT_Y, 0)),
-          { name: '接通电源', tap: switchPick },
-          { ...dragTo('水平拉带', point(threaded.x - LIMIT, SLOT_Y, 0)), run: pullUntilMarked },
-          { name: '确认点迹', run() {
-            if (!segment) throw Error('水平拉带后没有六个可分辨的连续打点');
+          { name: 'ثبّت القاعدة', tap: bolt },
+          dragTo('أدخل الشريط', threaded),
+          dragTo('سحب الشريط دون تيار', point(threaded.x - 0.038, SLOT_Y, 0)),
+          { name: 'شغّل التيار', tap: switchPick },
+          { ...dragTo('اسحب الشريط أفقياً', point(threaded.x - LIMIT, SLOT_Y, 0)), run: pullUntilMarked },
+          { name: 'تحقق من النقاط', run() {
+            if (!segment) throw Error('بعد السحب الأفقي لا توجد ست نقاط متتالية مميزة');
           } },
-          { name: '关闭电源', tap: switchPick },
-          dragTo('抽出纸带', extracted),
-          dragTo('平放尺旁', layTarget),
-          { name: '选段近看', tap: paper },
+          { name: 'اقطع التيار', tap: switchPick },
+          dragTo('أخرج الشريط', extracted),
+          dragTo('ضعه مستوياً بجانب المسطرة', layTarget),
+          { name: 'اختر جزءاً واقترب', tap: paper },
           {
-            name: '设计表头',
+            name: 'صمّم رأس الجدول',
             run() {
               header.value = '1';
               header.dispatchEvent(new Event('change'));
             },
           },
-          input('把点数当间隔数', () => 6),
-          input('数 DG 间隔', () => 5),
-          input('误读 D', () => mm(0) + 10),
-          input('读 D', () => mm(0)),
-          input('读 G', () => mm(5)),
-          input('数 DF 间隔', () => 3),
-          input('读 F', () => mm(3)),
+          input('عدّ النقاط على أنها فترات', () => 6),
+          input('عُدّ فترات DG', () => 5),
+          input('قراءة خاطئة لـ D', () => mm(0) + 10),
+          input('اقرأ D', () => mm(0)),
+          input('اقرأ G', () => mm(5)),
+          input('عُدّ فترات DF', () => 3),
+          input('اقرأ F', () => mm(3)),
           {
-            name: '查看结论',
+            name: 'اعرض الاستنتاج',
             run() {
-              if (!bar.finished || records.rows.length !== 2) throw Error('两次测量未完成');
+              if (!bar.finished || records.rows.length !== 2) throw Error('لم يكتمل القياسان');
               ui.go(2);
               ui.el.querySelector('.flap-front').click();
             },

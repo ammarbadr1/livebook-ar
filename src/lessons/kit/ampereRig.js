@@ -68,8 +68,8 @@ export function ampereRig() {
     magnet.position.set(0, MID, -0.078 * travel);
     magnet.rotation.z = Math.PI * Math.max(0, Math.min(1, 3 * t - 1));
   }
-  const source = psuPart('直流电源', { U: 3 }),
-    sw = switchPart('电键');
+  const source = psuPart('مولّد تيار مستمر', { U: 3 }),
+    sw = switchPart('القاطعة');
   source.group.position.set(0.11, 0, 0.09);
   sw.group.position.set(-0.015, 0, 0.095);
   group.add(source.group, sw.group);

@@ -15,20 +15,20 @@ const MAX_STACK = 6;
 
 export default {
   id: 'lever',
-  fig: '图12.1-3',
-  title: '探究杠杆的平衡条件',
+  fig: '',
+  title: 'استقصاء شرط توازن الرافعة',
   predict: {
-    q: '在杠杆左侧距支点 3 格处挂 2 个钩码。<br>要在右侧距支点 2 格处挂几个钩码，杠杆才能在水平位置平衡？',
-    hint: '课本第 105 页「实验」：每个钩码重 0.5 N，每格 2 cm',
-    options: ['2 个', '3 个', '4 个'],
+    q: 'علّقنا ثقلين على يسار الرافعة على بعد 3 أقسام من نقطة الارتكاز.<br>كم ثقلاً يجب أن نعلّق على اليمين على بعد قسمين من نقطة الارتكاز لتتوازن الرافعة أفقياً؟',
+    hint: 'الحركة والقوى · ثقل كل قطعة \u20660.5 N\u2069، وطول كل قسم \u20662 cm\u2069',
+    options: ['ثقلان', '3 أثقال', '4 أثقال'],
     answer: 1,
   },
-  need: '让杠杆平衡 3 次，每次换不同的挂法，并记录数据',
+  need: 'وازن الرافعة 3 مرات، بطريقة تعليق مختلفة في كل مرة، وسجّل البيانات',
   conclusion: {
-    quote: '要使杠杆平衡，需要满足以下条件：动力 × 动力臂 = 阻力 × 阻力臂',
+    quote: 'لكي تتوازن الرافعة يجب أن يتحقق الشرط: القوة المحرّكة × ذراعها = القوة المقاومة × ذراعها',
     formula: '<i>F</i><sub>1</sub><i>l</i><sub>1</sub> = <i>F</i><sub>2</sub><i>l</i><sub>2</sub>',
-    why: '左侧 2 个钩码挂在 3 格处：1 N × 0.06 m = 0.06 N·m；右侧 3 个钩码挂在 2 格处：1.5 N × 0.04 m = 0.06 N·m，两边相等，杠杆就平衡了。力大的一侧，力臂要短；力小的一侧，力臂要长。<br>这个平衡条件就是<b>阿基米德发现的杠杆原理</b>。',
-    src: '课本第 105–106 页 · 第十二章 第1节 杠杆',
+    why: 'على اليسار ثقلان على بعد 3 أقسام: \u20661 N × 0.06 m = 0.06 N·m\u2069؛ وعلى اليمين 3 أثقال على بعد قسمين: \u20661.5 N × 0.04 m = 0.06 N·m\u2069؛ الطرفان متساويان، فتتوازن الرافعة. في الجهة ذات القوة الأكبر يكون الذراع أقصر؛ وفي الجهة ذات القوة الأصغر يكون الذراع أطول.<br>وشرط التوازن هذا هو <b>قانون الرافعة الذي اكتشفه أرخميدس</b>.',
+    src: 'نموذج مُعرَّب عن مشروع Livebook',
   },
 
   create({ THREE, ink, tag }) {
@@ -131,7 +131,7 @@ export default {
     for (const t of Object.values(lTags)) t.el.style.color = '#2a3040';
     const dims = new THREE.Group();
     pivot.add(dims);
-    const okTag = tag('✓ 平衡', 'pill big');
+    const okTag = tag('✓ متوازنة', 'pill big');
     okTag.el.style.color = '#2f8a4c';
 
     // ---- 状态 ----
@@ -246,11 +246,11 @@ export default {
           const plus = h('button', { onclick: () => { const st = S.stacks[side]; st[key] = Math.min(key === 'pos' ? HOLES : MAX_STACK, st[key] + 1); changed(); } }, '+');
           return { el: h('div', { class: 'seg', style: 'align-items:center' }, h('span', { style: 'flex:0 0 72px;font-size:13px;color:var(--ink2)' }, label), minus, out, plus), out };
         };
-        const L = { n: stepper(-1, 'n', '钩码数'), pos: stepper(-1, 'pos', '离支点') };
-        const R = { n: stepper(1, 'n', '钩码数'), pos: stepper(1, 'pos', '离支点') };
+        const L = { n: stepper(-1, 'n', 'عدد الأثقال'), pos: stepper(-1, 'pos', 'البعد عن نقطة الارتكاز') };
+        const R = { n: stepper(1, 'n', 'عدد الأثقال'), pos: stepper(1, 'pos', 'البعد عن نقطة الارتكاز') };
         for (const s of [L.n, L.pos, R.n, R.pos]) { s.out.style.cssText = 'flex:0 0 64px;text-align:center;font:600 15px/1 var(--sans)'; }
         const balance = { a: h('div', { class: 'fill', style: 'background:#d4006c' }), b: h('div', { class: 'fill', style: 'background:#3d7fd8' }), ao: h('output'), bo: h('output') };
-        const recBtn = h('button', { class: 'go', onclick: () => record() }, '记录这一组数据');
+        const recBtn = h('button', { class: 'go', onclick: () => record() }, 'سجّل هذه المجموعة');
         // F×l 的比较条：学生自己从表格里找出规律以前不显示（不然盯着两个数配平就行了）
         let barsBox = null;
         const law = h('div', { class: 'btn-row', hidden: true, style: 'margin-bottom:12px' });
@@ -258,44 +258,44 @@ export default {
         const askLaw = () => {
           law.innerHTML = '';
           [0, 1, 2].sort(() => Math.random() - 0.5).forEach((k) => law.append(h('button', { class: 'go ghost', html: LAW[k], onclick: () => {
-            if (k) return ui.status('用表格里的数算一算：每一行，左右两边的哪种算法得数相等？');
+            if (k) return ui.status('احسب بأرقام الجدول: في كل سطر، أي طريقة حساب تعطي ناتجاً متساوياً للطرفين؟');
             law.hidden = true; barsBox.hidden = false; ui.unlock();
-            ui.status('对：杠杆平衡时，<b>动力 × 动力臂 = 阻力 × 阻力臂</b>。下面的两条色条显示了两边的乘积，再换几种挂法看看是不是总相等。');
+            ui.status('صحيح: عندما تتوازن الرافعة يكون <b>القوة المحرّكة × ذراعها = القوة المقاومة × ذراعها</b>. يبيّن الشريطان الملوّنان في الأسفل جداء كل طرف؛ جرّب طرق تعليق أخرى، وانظر هل يتساويان دائماً.');
           } })));
-          law.hidden = false; ui.need('还需要：从表格里找出杠杆的平衡条件');
-          ui.status('记了 3 组。看看表格：杠杆平衡时，动力、动力臂、阻力、阻力臂之间有什么关系？');
+          law.hidden = false; ui.need('ما زال مطلوباً: استخرج من الجدول شرط توازن الرافعة');
+          ui.status('سجّلت 3 مجموعات. انظر إلى الجدول: عندما تتوازن الرافعة، ما العلاقة بين القوة المحرّكة وذراعها والقوة المقاومة وذراعها؟');
         };
-        const clearBtn = h('button', { class: 'go ghost', onclick: () => { S.stacks[-1].n = 0; S.stacks[1].n = 0; changed(); } }, '清空钩码');
+        const clearBtn = h('button', { class: 'go ghost', onclick: () => { S.stacks[-1].n = 0; S.stacks[1].n = 0; changed(); } }, 'أزِل الأثقال');
         ui.controls.append(
-          h('p', { class: 'note', style: 'margin:0 0 10px' }, '点杠杆上的小孔挂钩码（再点同一个孔加一个），点钩码取下一个。也可以用下面的按钮。'),
-          h('div', { class: 'ctl' }, h('div', { class: 'ctl-label' }, '左侧：阻力 F₂'), L.n.el, h('div', { style: 'height:6px' }), L.pos.el),
-          h('div', { class: 'ctl' }, h('div', { class: 'ctl-label' }, '右侧：动力 F₁'), R.n.el, h('div', { style: 'height:6px' }), R.pos.el),
+          h('p', { class: 'note', style: 'margin:0 0 10px' }, 'انقر على ثقب في الرافعة لتعلّق ثقلاً (وانقر على الثقب نفسه لتضيف آخر)، وانقر على ثقل لتنزعه. ويمكنك أيضاً استعمال الأزرار في الأسفل.'),
+          h('div', { class: 'ctl' }, h('div', { class: 'ctl-label' }, 'اليسار: القوة المقاومة \u2066F₂\u2069'), L.n.el, h('div', { style: 'height:6px' }), L.pos.el),
+          h('div', { class: 'ctl' }, h('div', { class: 'ctl-label' }, 'اليمين: القوة المحرّكة \u2066F₁\u2069'), R.n.el, h('div', { style: 'height:6px' }), R.pos.el),
           (barsBox = h('div', { style: 'margin:4px 0 12px', hidden: true },
             h('div', { class: 'ebar', style: 'grid-template-columns:76px 1fr 80px' }, h('span', { html: '<i>F</i>₂ × <i>l</i>₂' }), h('div', { class: 'track' }, balance.b), balance.bo),
             h('div', { class: 'ebar', style: 'grid-template-columns:76px 1fr 80px' }, h('span', { html: '<i>F</i>₁ × <i>l</i>₁' }), h('div', { class: 'track' }, balance.a), balance.ao))),
           h('div', { class: 'btn-row' }, recBtn, clearBtn), law);
         const tbody = h('tbody');
         ui.data.append(h('table', { class: 'data' },
-          h('thead', {}, h('tr', {}, ...['序号', '动力<br><i>F</i><sub>1</sub>/N', '动力臂<br><i>l</i><sub>1</sub>/m', '阻力<br><i>F</i><sub>2</sub>/N', '阻力臂<br><i>l</i><sub>2</sub>/m'].map((t) => h('th', { html: t })))), tbody),
-          h('p', { class: 'note' }, '表格和课本第 106 页的一样。'));
+          h('thead', {}, h('tr', {}, ...['الرقم', 'القوة المحرّكة<br>\u2066<i>F</i><sub>1</sub>/N\u2069', 'ذراع القوة المحرّكة<br>\u2066<i>l</i><sub>1</sub>/m\u2069', 'القوة المقاومة<br>\u2066<i>F</i><sub>2</sub>/N\u2069', 'ذراع القوة المقاومة<br>\u2066<i>l</i><sub>2</sub>/m\u2069'].map((t) => h('th', { html: t })))), tbody),
+          h('p', { class: 'note' }, 'جدول البيانات للتجربة.'));
 
         const record = () => {
-          if (S.balancedT < 0.25) return ui.status('杠杆还没有在水平位置静止平衡，先调好钩码。');
+          if (S.balancedT < 0.25) return ui.status('الرافعة لم تستقر متوازنة أفقياً بعد؛ اضبط الأثقال أولاً.');
           const r = S.stacks[1], l = S.stacks[-1];
           const row = { F1: r.n * F_HOOK, l1: r.pos * GRID, F2: l.n * F_HOOK, l2: l.pos * GRID };
-          if (S.rows.some((x) => x.F1 === row.F1 && x.l1 === row.l1 && x.F2 === row.F2 && x.l2 === row.l2)) return ui.status('这组已经记过了，换一种挂法再试。');
+          if (S.rows.some((x) => x.F1 === row.F1 && x.l1 === row.l1 && x.F2 === row.F2 && x.l2 === row.l2)) return ui.status('سجّلت هذه المجموعة من قبل؛ جرّب طريقة تعليق أخرى.');
           S.rows.push(row);
           tbody.append(h('tr', { class: 'new' }, h('td', {}, String(S.rows.length)), h('td', {}, row.F1.toFixed(1)), h('td', {}, row.l1.toFixed(2)), h('td', {}, row.F2.toFixed(1)), h('td', {}, row.l2.toFixed(2))));
           if (S.rows.length >= 3 && barsBox.hidden) return askLaw();
-          ui.status(`记下了第 ${S.rows.length} 组。${S.rows.length < 3 ? '换一种挂法（改变钩码数或位置），再让杠杆平衡。' : ''}`);
-          if (S.rows.length < 3) ui.need(`还需要再平衡并记录 ${3 - S.rows.length} 组，并找出平衡条件`);
+          ui.status(`سُجّلت المجموعة ${S.rows.length}. ${S.rows.length < 3 ? 'غيّر طريقة التعليق (عدد الأثقال أو موضعها)، ثم وازن الرافعة من جديد.' : ''}`);
+          if (S.rows.length < 3) ui.need(`ما زال مطلوباً أن توازن وتسجّل ${3 - S.rows.length} مجموعة أخرى، وتستخرج شرط التوازن`);
         };
 
         let wasBalanced = false;
         listeners.change = () => {
           const l = S.stacks[-1], r = S.stacks[1];
-          L.n.out.textContent = `${l.n} 个`; L.pos.out.textContent = `${l.pos} 格`;
-          R.n.out.textContent = `${r.n} 个`; R.pos.out.textContent = `${r.pos} 格`;
+          L.n.out.textContent = `${l.n}`; L.pos.out.textContent = `${l.pos} قسم`;
+          R.n.out.textContent = `${r.n}`; R.pos.out.textContent = `${r.pos} قسم`;
           const a = r.n * F_HOOK * r.pos * GRID, b = l.n * F_HOOK * l.pos * GRID, max = 0.3;
           balance.a.style.width = `${(a / max) * 100}%`; balance.b.style.width = `${(b / max) * 100}%`;
           balance.ao.textContent = `${a.toFixed(2)} N·m`; balance.bo.textContent = `${b.toFixed(2)} N·m`;
@@ -303,13 +303,13 @@ export default {
         };
         this._tick = () => {
           const now = S.balancedT > 0.25;
-          if (now && !wasBalanced) ui.status('✓ 杠杆在水平位置平衡了！可以记录数据。');
+          if (now && !wasBalanced) ui.status('✓ توازنت الرافعة أفقياً! يمكنك تسجيل البيانات.');
           if (!now && wasBalanced) ui.status('');
           recBtn.disabled = !now;
           wasBalanced = now;
         };
         listeners.change();
-        ui.status('左边已经挂好了 2 个钩码（3 格处）。在右边挂钩码，让杠杆水平平衡。');
+        ui.status('على اليسار ثقلان معلّقان (على بعد 3 أقسام). علّق أثقالاً على اليمين، لتتوازن الرافعة أفقياً.');
       },
 
       update(dt) {

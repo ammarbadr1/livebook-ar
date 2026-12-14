@@ -89,9 +89,9 @@ export class Circuit {
   terminalWorld(id, out = new THREE.Vector3()) {
     const [pn, tn] = splitId(id);
     const p = this.parts.get(pn);
-    if (!p) throw new Error(`没有元件 ${pn}`);
+    if (!p) throw new Error(`لا يوجد عنصر ${pn}`);
     const t = p.terminals[tn];
-    if (!t) throw new Error(`${pn} 没有端子 ${tn}`);
+    if (!t) throw new Error(`${pn} ليس له طرف ${tn}`);
     out.set(...t);
     p.group.updateMatrixWorld(true);
     p.group.localToWorld(out);
@@ -318,7 +318,7 @@ export function psuPart(name, { U = 6, r = 0.01 } = {}) {
     c.fillStyle = '#16233a'; c.fillRect(20, 16, 150, 62);
     c.fillStyle = '#ff6a3d'; c.font = 'bold 50px Menlo, monospace'; c.textAlign = 'right'; c.fillText(`${U}`, 140, 66);
     c.fillStyle = '#ffd2c2'; c.font = 'bold 26px sans-serif'; c.fillText('V', 165, 66);
-    c.fillStyle = '#1d2433'; c.font = '20px sans-serif'; c.textAlign = 'left'; c.fillText('学生电源', 24, 112);
+    c.fillStyle = '#1d2433'; c.font = '20px sans-serif'; c.textAlign = 'left'; c.fillText('المولّد', 24, 112);
   });
   const panel = new THREE.Mesh(new THREE.PlaneGeometry(0.078, 0.039), new THREE.MeshBasicMaterial({ map: face }));
   panel.position.set(0, 0.02, 0.0211);

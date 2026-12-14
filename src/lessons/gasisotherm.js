@@ -13,8 +13,8 @@ const lengthError = 0.5, pressureError = 2.5;
 const volumeError = lengthError * areaCm2 / 10;
 const volumeAxis = { min: 0, max: 4.5, ticks: [0, 1, 2, 3, 4], label: 'V / cm³' };
 const inverseAxis = { min: 0, max: 0.7, ticks: [0, 0.2, 0.4, 0.6], label: '(1/V) / cm⁻³' };
-const goal = '同一团空气温度不变时，压强和体积有什么关系？';
-const first = '把红褐色橡胶套拖到筒底开口，封住同一团空气。';
+const goal = 'ما العلاقة بين ضغط كتلة الهواء نفسها وحجمها عندما تبقى درجة حرارتها ثابتة؟';
+const first = 'اسحب الغطاء المطاطي البني المحمر إلى الفتحة في أسفل الأسطوانة، لتحبس كتلة الهواء نفسها.';
 
 function referenceFor(data) {
   const ranges = data.map(({ v, p }) => [(v - volumeError) * (p - pressureError), (v + volumeError) * (p + pressureError)]);
@@ -31,26 +31,26 @@ function predictionEvidence(data) {
       pair = [large, small]; closest = difference;
     }
   }
-  const reading = row => `${row.v.toFixed(2)} cm³、${row.p} kPa`;
-  return pair ? `本轮实测：${reading(pair[0])} → ${reading(pair[1])}。` :
-    '本轮没有体积约为二比一的一对读数。由等温反比关系推得：体积减半，压强变为原来的两倍。';
+  const reading = row => `${row.v.toFixed(2)} cm³، ${row.p} kPa`;
+  return pair ? `القياس الفعلي في هذه الجولة: \u2066${reading(pair[0])} → ${reading(pair[1])}\u2069.` :
+    'لا يوجد في هذه الجولة زوج قراءات نسبة حجميهما نحو اثنين إلى واحد. ومن علاقة التناسب العكسي في التحول متساوي الحرارة نستنتج: إذا نقص الحجم إلى النصف، صار الضغط ضعفي ما كان.';
 }
 
 export default {
   id: 'gasisotherm',
-  fig: '图2.2-1',
-  title: '探究气体等温变化的规律',
-  stampText: '探究',
+  fig: '',
+  title: 'استقصاء قانون التحول متساوي درجة الحرارة للغاز',
+  stampText: 'استقصاء',
   predict: {
-    q: '同一团空气保持原来的温度，体积压到原来的一半，压强会怎样变？',
-    options: ['变为原来的两倍', '保持不变', '变为原来的一半'],
+    q: 'كتلة الهواء نفسها تبقى بدرجة حرارتها الأصلية، ونضغطها حتى يصير حجمها نصف ما كان. فكيف يتغير الضغط؟',
+    options: ['يصير ضعفي ما كان', 'يبقى ثابتاً', 'يصير نصف ما كان'],
     answer: 0,
   },
   conclusion: {
     page: 28, rect: [216.5, 486.49, 531.5, 583.92],
-    quote: '英国科学家玻意耳和法国科学家马略特各自通过实验发现，一定质量的某种气体，在温度不变的情况下，压强p 与体积V 成反比……',
-    why: '若 p–1/V 图上的测量点靠近同一条过原点的直线，就支持压强与体积成反比。',
-    src: '课本第 24 页 · 第二章 第2节 气体的等温变化',
+    quote: 'اكتشف العالم الإنكليزي بويل والعالم الفرنسي ماريوت، كلٌّ بتجاربه، أن ضغط كتلة معينة من غاز ما p يتناسب عكساً مع حجمها V عندما تبقى درجة حرارتها ثابتة…',
+    why: 'إذا كانت نقاط القياس على المخطط \u2066p–1/V\u2069 قريبة من خط مستقيم واحد يمر بالمبدأ، فهذا يدعم تناسب الضغط عكساً مع الحجم.',
+    src: 'الحرارة والغازات · العلاقة بين ضغط الغاز وحجمه',
   },
   create(ctx) {
     const rig = gasColumnRig();
@@ -60,36 +60,36 @@ export default {
     let ui, target, view, returning, column = null, reference = null;
     let sealed = false, dragging = false, settled = true;
     let fraction = 0, inverse = false;
-    const steps = [['seal', '封闭空气'], ['read', '测第一组'], ['vary', '改变体积'], ['graph', '换轴检验']];
+    const steps = [['seal', 'احبس الهواء'], ['read', 'قِس المجموعة الأولى'], ['vary', 'غيّر الحجم'], ['graph', 'بدّل المحور وتحقّق']];
     const bar = lessonBar({ ...ctx, group, back: leave,
       steps: steps.map(([id, title]) => ({ id, title, todo: title, target: () => ui?.step === 1 ? target : null })) });
-    const rows = table(['柱长 / mm', 'V / cm³', 'p / kPa', '1/V / cm⁻³']);
+    const rows = table(['طول العمود \u2066/ mm\u2069', 'V / cm³', 'p / kPa', '1/V / cm⁻³']);
     const calc = h('p', { class: 'note' });
     const field = h('input', { type: 'number', inputmode: 'decimal', step: 'any', required: true,
       style: 'width:5em;padding:.28em .4em;margin:0 .5em;font:inherit' });
     const label = h('span');
-    const record = h('button', { type: 'submit', class: 'go', style: 'width:auto;margin:0;padding:.35em .8em' }, '记下');
+    const record = h('button', { type: 'submit', class: 'go', style: 'width:auto;margin:0;padding:.35em .8em' }, 'سجّل');
     const form = h('form', { hidden: true, onsubmit: e => { e.preventDefault(); read(); } }, h('label', {}, label, field), record);
     const plot = chart({ x: volumeAxis, y: { min: 0, max: 300, ticks: [0, 100, 200, 300], label: 'p / kPa' }, height: 154 });
-    const flip = buttons([{ text: '换成 p–1/V 图', onClick() {
+    const flip = buttons([{ text: 'حوّل إلى المخطط \u2066p–1/V\u2069', onClick() {
       if (!bar.has('vary')) return;
       inverse = !inverse;
       choices.el.hidden = key.hidden = true;
-      flip.btns[0].textContent = inverse ? '换回 p–V 图' : '换成 p–1/V 图';
+      flip.btns[0].textContent = inverse ? 'عُد إلى المخطط \u2066p–V\u2069' : 'حوّل إلى المخطط \u2066p–1/V\u2069';
       guide();
     } }]);
-    const choices = buttons(['接近', '不接近'].map(text => ({ text, ghost: true, onClick() {
+    const choices = buttons(['قريبة', 'غير قريبة'].map(text => ({ text, ghost: true, onClick() {
       if (!inverse || fraction !== 1 || reference) return;
       reference = referenceFor(data);
       choices.el.hidden = true;
-      key.textContent = `你的判断：${text}。虚线：反比参考。`;
+      key.textContent = `حكمك: ${text}. الخط المتقطع: مرجع التناسب العكسي.`;
       key.hidden = false;
       bar.done('graph'); drawGraph(); guide();
     } })));
     const key = h('p', { class: 'note' });
     function evidence() {
-      return `按尺、表各半小格估计，${data.length} 个点中有 ${reference.count} 个与参考线相符。` +
-        (reference.count === data.length ? '这组读数支持反比关系。' : '有点偏离，先复核读数，再考虑其他关系。');
+      return `بتقدير نصف قسم صغير في المسطرة والمقياس، توافق ${reference.count} من ${data.length} نقاط خط المرجع.` +
+        (reference.count === data.length ? 'هذه القراءات تدعم علاقة التناسب العكسي.' : 'يوجد انحراف بسيط؛ راجع القراءات أولاً، ثم فكّر في علاقات أخرى.');
     }
     function drawGraph() {
       plot.x = fraction === 0 ? volumeAxis : fraction === 1 ? inverseAxis : { min: 0, max: 1, ticks: [], label: '' };
@@ -127,19 +127,19 @@ export default {
     const stable = () => !dragging && Math.abs(air.temperature - ROOM_T) < 0.65;
     const repeat = () => data.some(d => Math.abs(d.length - length) < 0.001);
     function guide(prefix = '') {
-      if (inverse && fraction === 1) return say(reference ? evidence() : '只看散点：它们接近同一条过原点的直线吗？');
-      if (bar.has('vary')) return say(inverse ? '每个点保持原来的高度，横坐标换成体积的倒数。' :
-        prefix + '点“换成 p–1/V 图”，检验压强与体积是否成反比。');
+      if (inverse && fraction === 1) return say(reference ? evidence() : 'انظر إلى النقاط فقط: هل هي قريبة من خط مستقيم واحد يمر بالمبدأ؟');
+      if (bar.has('vary')) return say(inverse ? 'تحتفظ كل نقطة بارتفاعها، ويصبح محورها الأفقي مقلوب الحجم.' :
+        prefix + 'انقر «حوّل إلى المخطط ⁦p–1/V⁩»، لتتحقق هل يتناسب الضغط عكساً مع الحجم.');
       if (!sealed) return say(prefix + first, cap);
-      if (!stable()) return say('柱塞停住后表针还在动，空气正在恢复室温。等表针停稳再读。', face);
-      if (view === 'dial') return say('沿针尖读绝对压强，每小格 5 kPa。');
-      if (view === 'scale') return say('平视柱塞下沿的红边，读空气柱长，每小格 1 mm。');
-      if (column !== null) return say(prefix + '点压力表，读同一体积下的压强。', face);
+      if (!stable()) return say('توقّف المكبس لكن المؤشر ما زال يتحرك؛ فالهواء يعود إلى درجة حرارة الغرفة. انتظر حتى يستقر المؤشر ثم اقرأ.', face);
+      if (view === 'dial') return say('اقرأ الضغط المطلق عند رأس المؤشر، وكل قسم صغير \u20665 kPa\u2069.');
+      if (view === 'scale') return say('انظر أفقياً إلى الحافة الحمراء أسفل المكبس، واقرأ طول عمود الهواء، وكل قسم صغير \u20661 mm\u2069.');
+      if (column !== null) return say(prefix + 'انقر على مقياس الضغط، واقرأ الضغط عند الحجم نفسه.', face);
       if (repeat()) {
-        if (data.length >= 4) return say('这些点挤在一起。把柱塞再推低或拉高，让体积范围更宽些。', grip);
-        return say(prefix + '缓慢推拉棕色握柄，选不同体积，共测四组。', grip);
+        if (data.length >= 4) return say('هذه النقاط متقاربة جداً. ادفع المكبس أكثر أو اسحبه أعلى، ليتسع مجال الحجوم.', grip);
+        return say(prefix + 'ادفع المقبض البني أو اسحبه ببطء، واختر حجوماً مختلفة، وقِس أربع مجموعات.', grip);
       }
-      return say(prefix + '点筒旁刻度尺，量空气柱长。', ruler);
+      return say(prefix + 'انقر على المسطرة بجانب الأسطوانة، وقِس طول عمود الهواء.', ruler);
     }
     function leave() {
       if (view) ctx.back();
@@ -151,8 +151,8 @@ export default {
     }
     function inspect(which) {
       if (!sealed || !stable() || bar.has('vary')) return guide();
-      if (repeat()) return guide('这个位置已记过。');
-      if (which === 'dial' && column === null) return guide('先量柱长。');
+      if (repeat()) return guide('سُجّل هذا الموضع من قبل.');
+      if (which === 'dial' && column === null) return guide('قِس طول العمود أولاً.');
       view = which;
       const scale = which === 'scale';
       const targetY = scale ? ZERO_Y + 0.026 : holder.position.y + STEM;
@@ -161,7 +161,7 @@ export default {
       ctx.look([scale ? 0.008 : 0, targetY, scale ? 0.00585 : DIAL_FRONT], [0, 0, 1],
         scale ? (portrait ? 0.14 : 0.18) : (portrait ? 0.115 : 0.15), leave);
       bar.near(true);
-      label.textContent = scale ? '柱长 l / mm' : '压强 p / kPa';
+      label.textContent = scale ? 'طول العمود \u2066l / mm\u2069' : 'الضغط \u2066p / kPa\u2069';
       field.value = '';
       form.hidden = false;
       if (innerWidth <= 760) form.scrollIntoView({ block: 'nearest' });
@@ -172,24 +172,24 @@ export default {
       if (!Number.isFinite(v) || !view || !stable()) return;
       if (view === 'scale') {
         const delta = v - length * 1000;
-        if (Math.abs(delta) > lengthError) return say(`柱长读${delta > 0 ? '大' : '小'}了。看与红边平齐的刻度，每小格 1 mm。`);
+        if (Math.abs(delta) > lengthError) return say(`قراءة طول العمود ${delta > 0 ? 'أكبر' : 'أصغر'} من الصحيح. انظر إلى التدريجة المحاذية للحافة الحمراء، وكل قسم صغير ⁦1 mm⁩.`);
         const cm = v / 10, volume = cm * areaCm2;
         const cmText = String(Number(cm.toPrecision(14)));
-        column = { raw: field.value, volume, formula: `${field.value} mm = ${cmText} cm；V = Sl = ${areaCm2.toFixed(2)} cm² × ${cmText} cm ≈ ${volume.toFixed(2)} cm³` };
+        column = { raw: field.value, volume, formula: `${field.value} mm = ${cmText} cm؛ V = Sl = ${areaCm2.toFixed(2)} cm² × ${cmText} cm ≈ ${volume.toFixed(2)} cm³` };
         calc.textContent = column.formula;
-        leave(); guide('已由柱长算出体积。');
+        leave(); guide('حُسب الحجم من طول العمود.');
         return;
       }
       const delta = v - air.pressure / 1000;
-      if (Math.abs(delta) > pressureError) return say(`压强读${delta > 0 ? '大' : '小'}了。从有数字的长刻线数到针尖，每小格 5 kPa。`);
+      if (Math.abs(delta) > pressureError) return say(`قراءة الضغط ${delta > 0 ? 'أكبر' : 'أصغر'} من الصحيح. عُدّ من الخط الطويل المرقّم حتى رأس المؤشر، وكل قسم صغير ⁦5 kPa⁩.`);
       const p = Number(v.toFixed(1));
       const previous = data[data.length - 1];
       const volume = column.volume;
       data.push({ v: volume, p, length });
       rows.add([column.raw, volume.toFixed(2), String(p), (1 / volume).toFixed(3)]);
       calc.textContent = `${column.formula}　·　1/V ≈ ${(1 / volume).toFixed(3)} cm⁻³`;
-      const compare = !previous ? '第一组读数落在图上了。' :
-        `比上一组体积${volume > previous.v ? '大' : '小'}，压强${p === previous.p ? '读数相同' : p > previous.p ? '升高' : '降低'}。`;
+      const compare = !previous ? 'وقعت المجموعة الأولى على المخطط.' :
+        `الحجم ${volume > previous.v ? 'أكبر' : 'أصغر'} من المجموعة السابقة، والضغط ${p === previous.p ? 'قراءته نفسها' : p > previous.p ? 'ارتفع' : 'انخفض'}.`;
       column = null;
       bar.done('read');
       const volumes = data.map(d => d.v);
@@ -209,7 +209,7 @@ export default {
       rows.clear();
       calc.textContent = '';
       flip.el.hidden = true;
-      flip.btns[0].textContent = '换成 p–1/V 图';
+      flip.btns[0].textContent = 'حوّل إلى المخطط \u2066p–1/V\u2069';
       bar.undo('seal', 'read', 'vary', 'graph');
       drawGraph();
     }
@@ -220,7 +220,7 @@ export default {
       const seated = aligned && cap.position.y >= SEAT.y - 0.002 && cap.position.y <= SEAT.y + 0.0006;
       if (sealed ? cap.position.distanceTo(destination) > 0.008 : !seated) {
         returning = { from: cap.position.clone(), time: 0 };
-        say(sealed ? '橡胶套仍封着筒口。' : '筒口还敞着。对准细管的下端再松手。', cap);
+        say(sealed ? 'الغطاء المطاطي ما زال يسد فتحة الأسطوانة.' : 'فتحة الأسطوانة ما زالت مفتوحة. صوّب نحو الطرف السفلي للأنبوب الرفيع ثم أفلت.', cap);
         return;
       }
       cap.position.copy(destination);
@@ -228,18 +228,18 @@ export default {
       air = openAir(length);
       settled = true;
       if (sealed) {
-        bar.done('seal'); guide('筒口已封住，空气的质量固定了。');
+        bar.done('seal'); guide('سُدّت فتحة الأسطوانة، فصارت كتلة الهواء ثابتة.');
       } else {
-        clearData(); guide('筒口已打开，本组记录已清空。');
+        clearData(); guide('فُتحت فتحة الأسطوانة، ومُسح سجل هذه المجموعة.');
       }
     }
     const desk = () => !view && !returning && !bar.has('vary') && ui?.step !== 2;
     const tip = ctx.tag('', 'pill');
     const pointer = draggable(group, [
       { obj: capPick, anchor: cap, keepOffset: true, enabled: desk,
-        hint: () => sealed ? '拖：取下橡胶套' : '拖：套住筒底开口',
+        hint: () => sealed ? 'اسحب: انزع الغطاء المطاطي' : 'اسحب: سدّ الفتحة أسفل الأسطوانة',
         onDrag(p) { cap.position.set(p.x, clamp(p.y, CAP_HOME.y, ZERO_Y + 0.008), 0); }, onEnd: putCap },
-      { obj: grip, anchor: holder, keepOffset: true, enabled: desk, hint: '上下拖：推拉柱塞',
+      { obj: grip, anchor: holder, keepOffset: true, enabled: desk, hint: 'اسحب للأعلى وللأسفل: ادفع المكبس أو اسحبه',
         onDrag(p) {
           const next = clamp(p.y - ZERO_Y, MIN_LENGTH, MAX_LENGTH);
           if (next === length) return;
@@ -249,11 +249,11 @@ export default {
         },
         onEnd(moved) {
           dragging = false;
-          if (moved) guide(sealed ? '' : '空气通过开口进出，表针停在大气压附近。');
+          if (moved) guide(sealed ? '' : 'يدخل الهواء ويخرج عبر الفتحة، فيستقر المؤشر قرب الضغط الجوي.');
         } },
     ], { tip, taps: [
-      { obj: ruler, enabled: desk, hint: '点一下：凑近读柱长', onTap: () => inspect('scale') },
-      { obj: face, enabled: desk, hint: '点一下：凑近读压强', onTap: () => inspect('dial') },
+      { obj: ruler, enabled: desk, hint: 'انقر: اقترب واقرأ طول العمود', onTap: () => inspect('scale') },
+      { obj: face, enabled: desk, hint: 'انقر: اقترب واقرأ الضغط', onTap: () => inspect('dial') },
     ] });
     const hideTip = () => tip.loc(group, 0, -9, 0);
     const stepBar = document.querySelector('.lbar');
@@ -278,20 +278,20 @@ export default {
     reset();
     function qaRead(name, which, value, wrong = false) {
       return { name, run() {
-        if (view !== which || form.hidden) throw Error('读数框没有打开');
+        if (view !== which || form.hidden) throw Error('إطار القراءة لم يُفتح');
         field.value = String(typeof value === 'function' ? value() : value);
         record.click();
-        if (Boolean(view) !== wrong) throw Error('交读数后的状态不符');
+        if (Boolean(view) !== wrong) throw Error('الحالة بعد تسليم القراءة غير مطابقة');
       } };
     }
     const measure = (i, l) => [
-      ...(i ? [{ name: '推拉柱塞 ' + i, drag: grip, to: new THREE.Vector3(0, ZERO_Y + l, 0), wait: 14 }] : []),
-      { name: '近看柱长 ' + i, tap: ruler },
-      ...(!i ? [qaRead('把体积当作柱长', 'scale', 3.2, true)] : []),
-      qaRead('记下柱长 ' + i, 'scale', () => (length * 1000).toFixed(1)),
-      { name: '近看表盘 ' + i, tap: face },
-      ...(!i ? [qaRead('错读压强', 'dial', 150, true)] : []),
-      qaRead('记下压强 ' + i, 'dial', () => Math.round(air.pressure / 1000)),
+      ...(i ? [{ name: 'حرّك المكبس ' + i, drag: grip, to: new THREE.Vector3(0, ZERO_Y + l, 0), wait: 14 }] : []),
+      { name: 'اقترب من طول العمود ' + i, tap: ruler },
+      ...(!i ? [qaRead('عدّ الحجم طولاً للعمود', 'scale', 3.2, true)] : []),
+      qaRead('سجّل طول العمود ' + i, 'scale', () => (length * 1000).toFixed(1)),
+      { name: 'اقترب من المقياس ' + i, tap: face },
+      ...(!i ? [qaRead('قراءة خاطئة للضغط', 'dial', 150, true)] : []),
+      qaRead('سجّل الضغط ' + i, 'dial', () => Math.round(air.pressure / 1000)),
     ];
     return {
       group: new THREE.Group().add(group), card: false, toggles: ['steps'], reset,
@@ -313,16 +313,16 @@ export default {
         panel.el.append(mobileLayout);
         fitSteps.observe(stepBar);
         bar.attach({ need: () => panel.need(''), unlock: () => { panel.unlock(); panel.need(''); } });
-        panel.status('<b>' + goal + '</b><br>筒底对准零刻度。S = 1.00 cm²，V = Sl。');
+        panel.status('<b>' + goal + '</b><br>أسفل الأسطوانة يحاذي الصفر. \u2066S = 1.00 cm²\u2069، \u2066V = Sl\u2069.');
         panel.controls.append(form, calc);
         panel.data.append(plot.el, key, choices.el, flip.el, rows.el);
-        panel.notes.append(h('p', { class: 'note' }, '模型取室温 20 ℃，忽略接管容积。'),
-          buttons([{ text: '全部重做', onClick: reset }]).el);
+        panel.notes.append(h('p', { class: 'note' }, 'يفترض النموذج درجة حرارة الغرفة \u206620 ℃\u2069، ويهمل حجم الوصلات.'),
+          buttons([{ text: 'أعِد كل شيء', onClick: reset }]).el);
         panel.el.querySelector('.flap-front').addEventListener('click', () => {
           const flap = panel.el.querySelector('.flap.open');
           if (!flap) return;
           const guess = ui.prediction();
-          const prefix = guess == null ? '' : `你的预测：“${panel.el.querySelectorAll('.opt')[guess].textContent}”。`;
+          const prefix = guess == null ? '' : `توقّعك: «${panel.el.querySelectorAll('.opt')[guess].textContent}».`;
           flap.querySelector('.verdict').textContent = prefix + predictionEvidence(data);
           flap.style.minHeight = `${flap.querySelector('.answer').offsetHeight}px`;
         });
@@ -343,7 +343,7 @@ export default {
         const ready = stable();
         if (ready !== settled) {
           settled = ready;
-          guide(ready && sealed ? '表针已稳，可以按同一温度比较。' : '');
+          guide(ready && sealed ? 'استقر المؤشر، فيمكن المقارنة عند درجة الحرارة نفسها.' : '');
         }
         const end = inverse ? 1 : 0;
         if (fraction !== end) {
@@ -355,22 +355,22 @@ export default {
         }
       },
       debug: { bar, qa: qaFlow(pointer, [
-        { name: '橡胶套偏开七毫米', drag: capPick, to: SEAT.clone().add(new THREE.Vector3(0.007, 0, 0)) },
-        { name: '橡胶套插得太浅', drag: capPick, to: SEAT.clone().add(new THREE.Vector3(0, -0.004, 0)) },
-        { name: '错放后仍敞口', run() { if (sealed || cap.position.distanceTo(CAP_HOME) > 0.0001) throw Error('橡胶套未归位'); } },
-        { name: '封住筒口', drag: capPick, to: SEAT },
+        { name: 'الغطاء المطاطي منحرف سبعة مليمترات', drag: capPick, to: SEAT.clone().add(new THREE.Vector3(0.007, 0, 0)) },
+        { name: 'الغطاء المطاطي مُدخل بعمق قليل', drag: capPick, to: SEAT.clone().add(new THREE.Vector3(0, -0.004, 0)) },
+        { name: 'مفتوح رغم الوضع الخاطئ', run() { if (sealed || cap.position.distanceTo(CAP_HOME) > 0.0001) throw Error('الغطاء المطاطي لم يعُد إلى مكانه'); } },
+        { name: 'سدّ فتحة الأسطوانة', drag: capPick, to: SEAT },
         ...[initialLength, 0.024, 0.016, 0.04].flatMap((l, i) => measure(i, l)),
-        { name: '换横轴', run: () => flip.btns[0].click(), wait: 2 },
-        { name: '观察散点后作判断', run() {
-          if (bar.finished || choices.el.hidden || !key.hidden) throw Error('判断前已显示结果');
+        { name: 'بدّل المحور الأفقي', run: () => flip.btns[0].click(), wait: 2 },
+        { name: 'احكم بعد رصد النقاط', run() {
+          if (bar.finished || choices.el.hidden || !key.hidden) throw Error('ظهرت النتيجة قبل الحكم');
           choices.btns[1].click();
-          if (!reference || reference.count !== data.length || key.hidden) throw Error('未按读数检验');
+          if (!reference || reference.count !== data.length || key.hidden) throw Error('لم يُتحقّق بحسب القراءات');
         } },
-        { name: '掀开课本结论', run() {
-          if (!bar.finished || data.length !== 4 || fraction !== 1) throw Error('实测点或换轴未完成');
+        { name: 'اكشف استنتاج الكتاب', run() {
+          if (!bar.finished || data.length !== 4 || fraction !== 1) throw Error('نقاط القياس أو تبديل المحور لم يكتمل');
           ui.go(2);
           ui.el.querySelector('.flap-front').click();
-          if (!ui.el.querySelector('.flap.open')) throw Error('结论未打开');
+          if (!ui.el.querySelector('.flap.open')) throw Error('الاستنتاج لم يُفتح');
         } },
       ]) },
       dispose() {

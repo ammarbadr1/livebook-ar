@@ -13,26 +13,26 @@ const LEN = 1.0, LENS_X = 0.5, F = 0.1, H = 0.12;
 
 export default {
   id: 'convex',
-  fig: '图5.3-2',
-  title: '探究凸透镜成像的规律',
+  fig: '',
+  title: 'استقصاء قواعد تشكّل الخيالات بالعدسة المحدبة',
   predict: {
-    q: '发光物体从很远的地方慢慢移近凸透镜（焦距 10 cm），<br>当物距小于焦距时，光屏上还能接到像吗？',
-    hint: '课本第 122–124 页「实验」',
-    options: ['能，像越来越大', '不能，但透过透镜能看到正立、放大的虚像', '能，像变成正立的了'],
+    q: 'نقرّب جسماً مضيئاً ببطء من بعيد نحو عدسة محدبة (بعدها المحرقي \u206610 cm\u2069)،<br>فعندما يصبح بعد الجسم أصغر من البعد المحرقي، هل يبقى بالإمكان التقاط الخيال على الحاجز؟',
+    hint: 'البصريات · تشكّل الخيالات بالعدسات',
+    options: ['نعم، ويكبر الخيال أكثر فأكثر', 'لا، لكن عبر العدسة نرى خيالاً وهمياً معتدلاً مكبّراً', 'نعم، ويصبح الخيال معتدلاً'],
     answer: 1,
   },
   world: true,
   // 课本第 123 页印着的空表格（PDF 点）：表格外框、第一行数据的位置、行高、每列宽度
   worldTable: {
     rect: [68, 461, 475, 655], firstRow: 36, rowH: 25.3, pageCols: [62.6, 89.1, 88.3, 90, 77],
-    headers: ['物距/cm', '虚实', '大小', '正倒', '像距/cm'], cols: [0.16, 0.2, 0.22, 0.2, 0.22],
+    headers: ['بعد الجسم \u2066/cm\u2069', 'حقيقي/وهمي', 'الحجم', 'معتدل/مقلوب', 'بعد الخيال \u2066/cm\u2069'], cols: [0.16, 0.2, 0.22, 0.2, 0.22],
   },
-  stampText: '探究',
+  stampText: 'استقصاء',
   conclusion: {
     page: 130, rect: [160, 316, 462, 414],     // 课本第 124 页上那段“实验表明……”的原文
-    quote: '当物距大于2 倍焦距时，凸透镜成倒立、缩小的实像；当物距等于2倍焦距时，凸透镜成倒立、等大的实像；当物距小于2倍焦距、大于焦距时，凸透镜成倒立、放大的实像；当物距小于焦距时，凸透镜成正立、放大的虚像。',
-    why: '这就是<b>凸透镜成像的规律</b>。用焦距 <i>f</i> 作参照最清楚：<i>u</i> = 2<i>f</i> 是放大和缩小的分界点，<i>u</i> = <i>f</i> 是实像和虚像的分界点。成实像时，物距越小，像距越大，像也越大。',
-    src: '课本第 122–124 页 · 第五章 第3节 凸透镜成像的规律',
+    quote: 'عندما يكون بعد الجسم أكبر من ضعفي البعد المحرقي، تعطي العدسة المحدبة خيالاً حقيقياً مقلوباً مصغّراً؛ وعندما يساوي بعد الجسم ضعفي البعد المحرقي، تعطي خيالاً حقيقياً مقلوباً مساوياً للجسم؛ وعندما يكون بعد الجسم أصغر من ضعفي البعد المحرقي وأكبر منه، تعطي خيالاً حقيقياً مقلوباً مكبّراً؛ وعندما يكون بعد الجسم أصغر من البعد المحرقي، تعطي خيالاً وهمياً معتدلاً مكبّراً.',
+    why: 'هذه هي <b>قواعد تشكّل الخيالات بالعدسة المحدبة</b>. وأوضح ما يكون باتخاذ البعد المحرقي <i>f</i> مرجعاً: \u2066<i>u</i> = 2<i>f</i>\u2069 هي الحد الفاصل بين التكبير والتصغير، و\u2066<i>u</i> = <i>f</i>\u2069 هي الحد الفاصل بين الخيال الحقيقي والوهمي. وعند تشكّل خيال حقيقي، كلما صغر بعد الجسم ازداد بعد الخيال، وكبر الخيال أيضاً.',
+    src: 'البصريات · تشكّل الخيالات بالعدسات',
   },
 
   create({ tag, world, mode, look, back, camera }) {
@@ -94,19 +94,19 @@ export default {
     ghost.visible = false;
     group.add(ghost);
     // 世界内的操作：钉在器材旁边的纸签
-    const recTag = world ? tag('✎ 记下这一组', 'pill', () => recordNow()) : null;
-    const eyeTag = world ? tag('👁 取下光屏，透过透镜看', 'pill', () => lookThrough()) : null;
-    const backTag = world ? tag('↩ 看完了', 'pill', () => lookBack()) : null;
+    const recTag = world ? tag('✎ سجّل هذه المجموعة', 'pill', () => recordNow()) : null;
+    const eyeTag = world ? tag('👁 انزع الحاجز، وانظر عبر العدسة', 'pill', () => lookThrough()) : null;
+    const backTag = world ? tag('↩ انتهيت من النظر', 'pill', () => lookBack()) : null;
     backTag?.show(false);
     const recordNow = () => {
       const d = describeImage(S.u, F);
-      if (!S.sharp) return W.status('光屏上的像还不清楚。');
-      if (S.rows.some((r) => Math.abs(r - S.u) < 0.01)) return W.status('这个物距已经记过了，换一个物距再找像。');
+      if (!S.sharp) return W.status('الخيال على الحاجز ليس واضحاً بعد.');
+      if (S.rows.some((r) => Math.abs(r - S.u) < 0.01)) return W.status('سُجّل بعد الجسم هذا من قبل؛ غيّر بعد الجسم وابحث عن الخيال من جديد.');
       S.rows.push(S.u);
-      W.record([(S.u * 100).toFixed(1), '实', d.size, '倒立', (d.v * 100).toFixed(1)]);
+      W.record([(S.u * 100).toFixed(1), 'حقيقي', d.size, 'مقلوب', (d.v * 100).toFixed(1)]);
       const zone = S.u > 2 * F + 0.004 ? 'far' : S.u > 2 * F - 0.004 ? 'eq' : 'mid';
       W.done(zone);
-      W.status(`记下了：物距 ${(S.u * 100).toFixed(1)} cm 时，成${d.text}，像距 ${(d.v * 100).toFixed(1)} cm。`);
+      W.status(`سُجّل: عندما يكون بعد الجسم \u2066${(S.u * 100).toFixed(1)} cm\u2069 يتشكّل ${d.text}، وبعد الخيال \u2066${(d.v * 100).toFixed(1)} cm\u2069.`);
     };
     const lookThrough = () => {
       const d = describeImage(S.u, F);
@@ -115,7 +115,7 @@ export default {
       ghost.position.set(LENS_X, y0 + H, 0);
       look([LENS_X - LEN / 2, y0 + H, 0], [1, 0, 0], 0.3, () => lookBack());
       W.done('virtual');
-      W.status(`透过透镜看：看到一个<b>${d.text}</b>，和物体在透镜的同一侧。光屏上接不到它。（点空白处回去）`);
+      W.status(`بالنظر عبر العدسة: ترى <b>${d.text}</b>، في جهة الجسم نفسها من العدسة. ولا يمكن التقاطه على الحاجز. (انقر على مكان فارغ لتعود)`);
       layout();
     };
     const lookBack = () => { S.look = false; sp.visible = true; ghost.visible = false; back(); onBack?.(); layout(); };
@@ -158,9 +158,9 @@ export default {
         g.restore();
       });
       const L = (x, y) => [group, x, y0 + y, 0.04];
-      tU.loc(...L(LENS_X - S.u / 2, 0.02)).text('物距 <i>u</i>');
-      tV.loc(...L(LENS_X + S.s / 2, 0.02)).text('光屏到透镜');
-      tS.loc(group, LENS_X + S.s, y0 + H + 0.03, 0).text(real || S.sharp ? '' : '光屏上接不到像').show(!S.look);     // 清不清楚要学生自己看
+      tU.loc(...L(LENS_X - S.u / 2, 0.02)).text('بعد الجسم <i>u</i>');
+      tV.loc(...L(LENS_X + S.s / 2, 0.02)).text('من الحاجز إلى العدسة');
+      tS.loc(group, LENS_X + S.s, y0 + H + 0.03, 0).text(real || S.sharp ? '' : 'لا يُلتقط خيال على الحاجز').show(!S.look);     // 清不清楚要学生自己看
       if (world) {
         const recorded = S.rows.some((r) => Math.abs(r - S.u) < 0.01);
         recTag.loc(group, LENS_X + S.s + 0.075, y0 + H - 0.01, 0).show(S.sharp && !recorded && !S.look);
@@ -172,7 +172,7 @@ export default {
         G.out.set('u', S.u * 100, 1); G.out.set('s', S.s * 100, 1);
         // 位置一变，状态栏就说现在看到的，不再停在上一条记录上
         const key = `${S.u.toFixed(3)}|${S.s.toFixed(3)}`;
-        if (G.lastKey && G.lastKey !== key && !S.look) G.ui.status(real || S.sharp ? '前后移动光屏，找到光屏上的像<b>最清楚</b>的位置，然后记录。' : d.real === null ? '物体在焦点上：光屏上接不到像。' : '物体在焦点以内：光屏上接不到像。试试从光屏一侧透过透镜看。');
+        if (G.lastKey && G.lastKey !== key && !S.look) G.ui.status(real || S.sharp ? 'حرّك الحاجز إلى الأمام والخلف، حتى تجد الموضع الذي يكون فيه الخيال على الحاجز <b>أوضح ما يمكن</b>، ثم سجّل.' : d.real === null ? 'الجسم في المحرق: لا يُلتقط خيال على الحاجز.' : 'الجسم داخل البعد المحرقي: لا يُلتقط خيال على الحاجز. جرّب النظر عبر العدسة من جهة الحاجز.');
         G.lastKey = key;
       }
     };
@@ -181,7 +181,7 @@ export default {
       { obj: src, plane: 'xy', onDrag: (p) => { if (S.look) lookBack(); S.u = Math.round(clamp(LENS_X - p.x, 0.04, 0.45) * 100) / 100; layout(); G?.sync(); } },
       { obj: sp, plane: 'xy', onDrag: (p) => { S.s = clamp(p.x - LENS_X, 0.06, 0.48); layout(); G?.sync(); } },
       // 透镜固定在 50 cm 处，只能上下调高低
-      { obj: lens, anchor: lens, plane: 'xy', keepOffset: true, hint: '上下拖：调透镜的高低', onDrag: (p) => { S.lh = clamp(p.y - (y0 + H), -0.03, 0.03); layout(); G?.sync(); G?.heightSaid(); } },
+      { obj: lens, anchor: lens, plane: 'xy', keepOffset: true, hint: 'اسحب للأعلى وللأسفل: اضبط ارتفاع العدسة', onDrag: (p) => { S.lh = clamp(p.y - (y0 + H), -0.03, 0.03); layout(); G?.sync(); G?.heightSaid(); } },
     ]);
 
     return {
@@ -214,18 +214,18 @@ export default {
           const need = (ok, msg) => { if (!ok) throw new Error(msg); };
           const lensAt = () => new THREE.Vector3(LENS_X, y0 + H + S.ly * S.s / (S.u + S.s), 0);       // 透镜中心和光源、像在一条直线上时像居中
           return [
-            { name: '光屏放到像的位置', run: () => { S.u = 0.3; S.s = describeImage(0.3, F).v; layout(); G.sync(); } },
-            { name: '纸板遮住透镜上半边', run: () => G.cover.el.querySelectorAll('button')[1].click() },
-            { name: '核对：纸板挡着、像还清楚', run: () => need(card.visible && S.cover && S.sharp, '纸板没挡上，或像不清楚了') },
-            { name: '拿掉纸板', run: () => G.cover.el.querySelectorAll('button')[0].click() },
-            { name: '光源调低 2 cm', run: () => G.ly.set(-2, true) },
-            { name: '核对：像往上跑', run: () => need(S.off > 0.005, '光源低了像却没有往上') },
-            ...qaFlow(pointer, [{ name: '往下拖透镜，把像调回中央', drag: lens, to: lensAt }]),
-            { name: '核对：像回到中央', run: () => need(Math.abs(S.off) < 0.003, '像没有回到光屏中央') },
-            { name: '透镜调回原来的高度、光源调高 2 cm', run: () => { G.lh.set(0, true); G.ly.set(2, true); } },
-            { name: '核对：像往下跑', run: () => need(S.off < -0.005, '光源高了像却没有往下') },
-            { name: '光屏调低 1 cm', run: () => G.sh.set(-1, true) },
-            { name: '核对：像又回到中央', run: () => need(Math.abs(S.off) < 0.003, '调光屏后像没有回到中央') },
+            { name: 'ضع الحاجز في موضع الخيال', run: () => { S.u = 0.3; S.s = describeImage(0.3, F).v; layout(); G.sync(); } },
+            { name: 'غطِّ النصف العلوي من العدسة بالورق المقوّى', run: () => G.cover.el.querySelectorAll('button')[1].click() },
+            { name: 'تحقق: الورق المقوّى يغطي، والخيال ما زال واضحاً', run: () => need(card.visible && S.cover && S.sharp, 'الورق المقوّى لم يُوضع، أو صار الخيال غير واضح') },
+            { name: 'انزع الورق المقوّى', run: () => G.cover.el.querySelectorAll('button')[0].click() },
+            { name: 'اخفض المنبع الضوئي \u20662 cm\u2069', run: () => G.ly.set(-2, true) },
+            { name: 'تحقق: الخيال يتحرك نحو الأعلى', run: () => need(S.off > 0.005, 'انخفض المنبع لكن الخيال لم يرتفع') },
+            ...qaFlow(pointer, [{ name: 'اسحب العدسة نحو الأسفل، لتعيد الخيال إلى الوسط', drag: lens, to: lensAt }]),
+            { name: 'تحقق: عاد الخيال إلى الوسط', run: () => need(Math.abs(S.off) < 0.003, 'الخيال لم يعد إلى وسط الحاجز') },
+            { name: 'أعِد العدسة إلى ارتفاعها الأصلي، وارفع المنبع \u20662 cm\u2069', run: () => { G.lh.set(0, true); G.ly.set(2, true); } },
+            { name: 'تحقق: الخيال يتحرك نحو الأسفل', run: () => need(S.off < -0.005, 'ارتفع المنبع لكن الخيال لم ينخفض') },
+            { name: 'اخفض الحاجز \u20661 cm\u2069', run: () => G.sh.set(-1, true) },
+            { name: 'تحقق: عاد الخيال إلى الوسط مرة أخرى', run: () => need(Math.abs(S.off) < 0.003, 'بعد ضبط الحاجز لم يعد الخيال إلى الوسط') },
           ];
         })(),
       },
@@ -233,86 +233,86 @@ export default {
       worldView: { card: { elev: 16, azim: -26, lookY: 0.5, lookZ: 0.02, margin: 0.92 }, page: { elev: 40, azim: 0, margin: 0.94 }, desk: { elev: 42, azim: 0, margin: 1.0 } },
       mountWorld(ui) {
         W = ui;
-        ui.setGoals([['far', '物距大于 2 倍焦距时，找到清晰的像并记下来'], ['eq', '物距等于 2 倍焦距时，再记一次'], ['mid', '物距在 1 倍和 2 倍焦距之间，再记一次'], ['virtual', '物距小于焦距时，透过透镜看一看']]);
-        ui.status('先在记录上猜一猜。然后拖动光屏，找到最清晰的像。');
+        ui.setGoals([['far', 'عندما يكون بعد الجسم أكبر من ضعفي البعد المحرقي، جِد خيالاً واضحاً وسجّله'], ['eq', 'عندما يساوي بعد الجسم ضعفي البعد المحرقي، سجّل مرة أخرى'], ['mid', 'عندما يكون بعد الجسم بين البعد المحرقي وضعفيه، سجّل مرة أخرى'], ['virtual', 'عندما يكون بعد الجسم أصغر من البعد المحرقي، انظر عبر العدسة']]);
+        ui.status('خمّن أولاً في السجل. ثم اسحب الحاجز، وجِد أوضح خيال.');
         layout();
       },
       mount(ui) {
-        const out = readout([{ key: 'u', label: '物距', unit: 'cm', secret: '看光具座的刻度' }, { key: 's', label: '光屏到透镜', unit: 'cm', secret: '看光具座的刻度' }]);
-        const us = slider('移动发光物体（物距）', { min: 4, max: 45, step: 1, value: 30, fmt: () => '',  onInput: (v) => { if (S.look) lookBack(); S.u = v / 100; layout(); } });
-        const ss = slider('移动光屏', { min: 6, max: 48, step: 0.5, value: 15, fmt: () => '', onInput: (v) => { S.s = v / 100; layout(); } });
-        const auto = buttons([{ text: '提示：帮我找到最清晰的位置', ghost: true, onClick: () => {
+        const out = readout([{ key: 'u', label: 'بعد الجسم', unit: 'cm', secret: 'انظر إلى تدريج المقعد البصري' }, { key: 's', label: 'من الحاجز إلى العدسة', unit: 'cm', secret: 'انظر إلى تدريج المقعد البصري' }]);
+        const us = slider('حرّك الجسم المضيء (بعد الجسم)', { min: 4, max: 45, step: 1, value: 30, fmt: () => '',  onInput: (v) => { if (S.look) lookBack(); S.u = v / 100; layout(); } });
+        const ss = slider('حرّك الحاجز', { min: 6, max: 48, step: 0.5, value: 15, fmt: () => '', onInput: (v) => { S.s = v / 100; layout(); } });
+        const auto = buttons([{ text: 'تلميح: ساعدني في إيجاد أوضح موضع', ghost: true, onClick: () => {
           const d = describeImage(S.u, F);
-          if (!d.real || d.v > 0.48) { ui.status(d.real ? '像距太大，光具座不够长。把物体移远一点。' : '物体在焦点以内（或正在焦点上），光屏上接不到像。'); return; }
+          if (!d.real || d.v > 0.48) { ui.status(d.real ? 'بعد الخيال كبير جداً، والمقعد البصري لا يكفي. أبعِد الجسم قليلاً.' : 'الجسم داخل البعد المحرقي (أو في المحرق تماماً)، فلا يُلتقط خيال على الحاجز.'); return; }
           S.s = d.v; layout(); G.sync();
         } }]);
-        const look = buttons([{ text: '从光屏一侧透过透镜看', ghost: true, onClick: () => {
-          if (S.look) { lookBack(); look.btns[0].textContent = '从光屏一侧透过透镜看'; return; }
+        const look = buttons([{ text: 'انظر عبر العدسة من جهة الحاجز', ghost: true, onClick: () => {
+          if (S.look) { lookBack(); look.btns[0].textContent = 'انظر عبر العدسة من جهة الحاجز'; return; }
           const d = describeImage(S.u, F);
-          if (d.real) return ui.status('现在光屏上能接到实像。把物体移到焦点以内再透过透镜看。');
-          if (d.real === null) return ui.status('物体正在焦点上：不成像。');
+          if (d.real) return ui.status('الآن يمكن التقاط خيال حقيقي على الحاجز. انقل الجسم إلى داخل البعد المحرقي ثم انظر عبر العدسة.');
+          if (d.real === null) return ui.status('الجسم في المحرق تماماً: لا يتشكّل خيال.');
           lookThrough();
-          onBack = () => { look.btns[0].textContent = '从光屏一侧透过透镜看'; };
-          look.btns[0].textContent = '↩ 看完了，回到光具座';
+          onBack = () => { look.btns[0].textContent = 'انظر عبر العدسة من جهة الحاجز'; };
+          look.btns[0].textContent = '↩ انتهيت من النظر، عُد إلى المقعد البصري';
         } }]);
-        const tb = table(['物距/cm', '虚实', '大小', '正倒', '像距/cm'], { note: '表格和课本第 123 页的一样。焦距 <i>f</i> = 10 cm。' });
-        const rec = buttons([{ text: '记录这一组', onClick: () => {
+        const tb = table(['بعد الجسم \u2066/cm\u2069', 'حقيقي/وهمي', 'الحجم', 'معتدل/مقلوب', 'بعد الخيال \u2066/cm\u2069'], { note: 'جدول تسجيل الخيالات. البعد المحرقي \u2066<i>f</i> = 10 cm\u2069.' });
+        const rec = buttons([{ text: 'سجّل هذه المجموعة', onClick: () => {
           const d = describeImage(S.u, F);
-          if (!d.real) return ui.status('光屏上接不到像，没法记录。');
-          if (!S.sharp) return ui.status('光屏上的像还不够清楚。前后都移一移光屏，找到最清楚的那个位置。');
+          if (!d.real) return ui.status('لا يُلتقط خيال على الحاجز، فلا يمكن التسجيل.');
+          if (!S.sharp) return ui.status('الخيال على الحاجز ليس واضحاً بما يكفي. حرّك الحاجز إلى الأمام والخلف، وجِد أوضح موضع.');
           const zone = S.u > 2 * F + 0.004 ? 'far' : S.u > 2 * F - 0.004 ? 'eq' : 'mid';
-          if (S.rows.some((r) => Math.abs(r - S.u) < 0.01)) return ui.status('这个物距已经记过了。');
+          if (S.rows.some((r) => Math.abs(r - S.u) < 0.01)) return ui.status('سُجّل بعد الجسم هذا من قبل.');
           // 学生自己判断像的正倒、大小（凑近看光屏，和发光物体比一比）
           const ask = (q, opts, right, hint, ok) => { pick.btns.forEach((b, j) => { b.hidden = j >= opts.length; if (b.hidden) return; b.textContent = opts[j]; b.onclick = () => { if (opts[j] !== right) return ui.status(hint); pick.el.hidden = true; ok(); }; }); pick.el.hidden = false; ui.status(q); };
-          ask('凑近看光屏上的像，和发光物体 F 比一比：像是<b>正立</b>还是<b>倒立</b>的？', ['正立', '倒立'], '倒立', '看字母 F 的横杠朝哪边、竖杠在哪边——上下左右都颠倒了吗？', () =>
-            ask('像比物体（发光的 F）<b>大</b>还是<b>小</b>？', ['放大', '缩小', '等大'], d.size, '比一比光屏上的 F 和发光物体上的 F 哪个大。可以“凑近看光屏”。', () => {
+          ask('اقترب من الخيال على الحاجز، وقارنه بالجسم المضيء F: هل الخيال <b>معتدل</b> أم <b>مقلوب</b>؟', ['معتدل', 'مقلوب'], 'مقلوب', 'انظر إلى أي جهة يتجه الخط الأفقي في الحرف F، وفي أي جهة الخط العمودي؛ هل انقلب أعلاه وأسفله ويمينه ويساره؟', () =>
+            ask('هل الخيال <b>أكبر</b> من الجسم (F المضيء) أم <b>أصغر</b>؟', ['مكبّر', 'مصغّر', 'مساوٍ للجسم'], d.size, 'قارن F على الحاجز بـ F على الجسم المضيء: أيهما أكبر؟ ويمكنك «الاقتراب من الحاجز».', () => {
               // 物距、像距也由学生从光具座的刻度上读：透镜在 50 cm 刻度处
               const u = Math.round(S.u * 100), v = Math.round(S.s * 100);
               const three = (x) => [...new Set([x, x + 2, x - 2])].sort(() => Math.random() - 0.5).map((y) => `${y} cm`);
-              (S.readPh = 'u', ask)('读光具座上的刻度（透镜在 <b>50 cm</b> 处，可以点“凑近看刻度”）：物距 <i>u</i> = ?', three(u), `${u} cm`, `物距是物体到透镜的距离。看发光物体的底座指在哪个刻度（现在是 ${50 - u} cm），用 50 减去它。`, () =>
-                (S.readPh = 'v', ask)('再读光屏的位置：像距 <i>v</i>（光屏到透镜）= ?', three(v), `${v} cm`, `像距是光屏到透镜的距离。看光屏的底座指在哪个刻度（大约 ${50 + v} cm），减去 50。`, () => {
+              (S.readPh = 'u', ask)('اقرأ تدريج المقعد البصري (العدسة عند <b>\u206650 cm\u2069</b>، ويمكنك النقر على «اقترب من التدريج»): بعد الجسم \u2066<i>u</i> = ?\u2069', three(u), `${u} cm`, `بعد الجسم هو المسافة من الجسم إلى العدسة. انظر إلى أي تدريجة تشير قاعدة الجسم المضيء (الآن \u2066${50 - u} cm\u2069)، واطرحها من 50.`, () =>
+                (S.readPh = 'v', ask)('اقرأ الآن موضع الحاجز: بعد الخيال \u2066<i>v</i>\u2069 (من الحاجز إلى العدسة) = ?', three(v), `${v} cm`, `بعد الخيال هو المسافة من الحاجز إلى العدسة. انظر إلى أي تدريجة تشير قاعدة الحاجز (نحو \u2066${50 + v} cm\u2069)، واطرح منها 50.`, () => {
                   S.rows.push(S.u);
-                  tb.add([u, '实', d.size, '倒立', v]);
+                  tb.add([u, 'حقيقي', d.size, 'مقلوب', v]);
                   out.reveal('u'); out.reveal('s');
                   G.goal.done(zone);
-                  ui.status(`记下了：物距 ${u} cm，倒立、${d.size}的实像，像距约 ${v} cm。`);
+                  ui.status(`سُجّل: بعد الجسم \u2066${u} cm\u2069، خيال حقيقي مقلوب ${d.size}، وبعد الخيال نحو \u2066${v} cm\u2069.`);
                 }));
             }));
         } }]);
         let near = false;
-        const peek = buttons([{ text: '凑近看光屏', ghost: true, onClick: () => {
+        const peek = buttons([{ text: 'اقترب من الحاجز', ghost: true, onClick: () => {
           near = !near;
           if (near) {
-            ctxLook([LENS_X - LEN / 2 + S.s, y0 + H, 0], [-1, 0.12, 0.4], 0.28, () => { near = false; peek.btns[0].textContent = '凑近看光屏'; ctxBack(); });
-            peek.btns[0].textContent = '↩ 回到光具座';
-          } else { ctxBack(); peek.btns[0].textContent = '凑近看光屏'; }
+            ctxLook([LENS_X - LEN / 2 + S.s, y0 + H, 0], [-1, 0.12, 0.4], 0.28, () => { near = false; peek.btns[0].textContent = 'اقترب من الحاجز'; ctxBack(); });
+            peek.btns[0].textContent = '↩ عُد إلى المقعد البصري';
+          } else { ctxBack(); peek.btns[0].textContent = 'اقترب من الحاجز'; }
         } }]);
         let nearS = false;
-        const scale = buttons([{ text: '凑近看刻度', ghost: true, onClick: () => {
+        const scale = buttons([{ text: 'اقترب من التدريج', ghost: true, onClick: () => {
           nearS = !nearS;
-          if (!nearS) { ctxBack(); scale.btns[0].textContent = '凑近看刻度'; return; }
+          if (!nearS) { ctxBack(); scale.btns[0].textContent = 'اقترب من التدريج'; return; }
           const v = S.readPh === 'v';
           const x = v ? LENS_X + S.s / 2 : LENS_X - S.u / 2, span = v ? S.s : S.u;
-          ctxLook([x - LEN / 2, y0, 0.03], [0, 0.9, 1], Math.max(0.3, span * 2.4), () => { nearS = false; scale.btns[0].textContent = '凑近看刻度'; ctxBack(); });
-          scale.btns[0].textContent = '↩ 回到光具座';
+          ctxLook([x - LEN / 2, y0, 0.03], [0, 0.9, 1], Math.max(0.3, span * 2.4), () => { nearS = false; scale.btns[0].textContent = 'اقترب من التدريج'; ctxBack(); });
+          scale.btns[0].textContent = '↩ عُد إلى المقعد البصري';
         } }]);
         const pick = buttons([0, 1, 2].map(() => ({ text: '', ghost: true, onClick: () => {} })));
         pick.el.hidden = true;
         // 换个条件再试：课本第 123 页讨论的两件事——遮住透镜的一部分；光源变低了，像往哪儿跑、怎样调回光屏中央
-        const cover = seg('用纸板遮住透镜', ['不遮', '遮住上半边'], (_, k) => {
+        const cover = seg('غطِّ العدسة بالورق المقوّى', ['دون تغطية', 'غطِّ النصف العلوي'], (_, k) => {
           S.cover = !!k; layout();
-          ui.status(k ? '光屏上的像<b>还是完整的</b>，只是<b>变暗</b>了：物体上每一点发出的光，仍有一部分从透镜下半边穿过，会聚到像上同一点；穿过透镜的光少了一半，像就暗了。' : '拿掉纸板，像又亮了。');
+          ui.status(k ? 'الخيال على الحاجز <b>ما زال كاملاً</b>، لكنه <b>صار أخفت</b>: فالضوء الصادر عن كل نقطة من الجسم ما زال جزء منه يعبر النصف السفلي من العدسة، ويتجمع في النقطة نفسها من الخيال؛ وقلّ الضوء العابر للعدسة إلى النصف، فخفت الخيال.' : 'نُزع الورق المقوّى، فعاد الخيال ساطعاً.');
         });
         const cm = (v) => `${v > 0 ? '+' : ''}${v} cm`;
-        const ly = slider('光源的高低（像蜡烛烧短了）', { min: -3, max: 3, step: 0.5, value: 0, fmt: cm, onInput: (v) => { S.ly = v / 100; layout(); G.heightSaid(true); } });
-        const lh = slider('透镜的高低（也可以上下拖透镜）', { min: -3, max: 3, step: 0.5, value: 0, fmt: cm, onInput: (v) => { S.lh = v / 100; layout(); G.heightSaid(); } });
-        const sh = slider('光屏的高低', { min: -3, max: 3, step: 0.5, value: 0, fmt: cm, onInput: (v) => { S.sh = v / 100; layout(); G.heightSaid(); } });
-        const vary = varyBox('遮住透镜的一部分，光屏上的像会少一块吗？把光源调低，像往哪边跑？再调透镜或光屏的高低，把像移回光屏中央。', cover.el, ly.el, lh.el, sh.el);
-        ui.controls.append(us.el, ss.el, peek.el, out.el, rec.el, pick.el, scale.el, look.el, auto.el, vary, note('也可以直接拖动光源和光屏。'));
+        const ly = slider('ارتفاع المنبع الضوئي (كأن الشمعة احترقت وقصرت)', { min: -3, max: 3, step: 0.5, value: 0, fmt: cm, onInput: (v) => { S.ly = v / 100; layout(); G.heightSaid(true); } });
+        const lh = slider('ارتفاع العدسة (ويمكنك سحب العدسة للأعلى وللأسفل)', { min: -3, max: 3, step: 0.5, value: 0, fmt: cm, onInput: (v) => { S.lh = v / 100; layout(); G.heightSaid(); } });
+        const sh = slider('ارتفاع الحاجز', { min: -3, max: 3, step: 0.5, value: 0, fmt: cm, onInput: (v) => { S.sh = v / 100; layout(); G.heightSaid(); } });
+        const vary = varyBox('إذا غطّينا جزءاً من العدسة، هل ينقص جزء من الخيال على الحاجز؟ وإذا خفضنا المنبع، فإلى أين يتحرك الخيال؟ ثم اضبط ارتفاع العدسة أو الحاجز، لتعيد الخيال إلى وسط الحاجز.', cover.el, ly.el, lh.el, sh.el);
+        ui.controls.append(us.el, ss.el, peek.el, out.el, rec.el, pick.el, scale.el, look.el, auto.el, vary, note('ويمكنك أيضاً سحب المنبع والحاجز مباشرة.'));
         ui.data.append(tb.el);
         G = {
           out, rec, ui,
-          goal: goals(ui, [['far', '物距大于 2 倍焦距时记录一次'], ['eq', '物距等于 2 倍焦距时记录一次'], ['mid', '物距在 1 倍和 2 倍焦距之间记录一次'], ['virtual', '物距小于焦距时，透过透镜看']]),
+          goal: goals(ui, [['far', 'سجّل مرة عندما يكون بعد الجسم أكبر من ضعفي البعد المحرقي'], ['eq', 'سجّل مرة عندما يساوي بعد الجسم ضعفي البعد المحرقي'], ['mid', 'سجّل مرة عندما يكون بعد الجسم بين البعد المحرقي وضعفيه'], ['virtual', 'عندما يكون بعد الجسم أصغر من البعد المحرقي، انظر عبر العدسة']]),
           cover, ly, lh, sh,
           sync: () => { us.set(Math.round(S.u * 200) / 2); ss.set(Math.round(S.s * 200) / 2); lh.set(Math.round(S.lh * 200) / 2); },
           // 调了高低以后说一句现在像在哪儿
@@ -320,13 +320,13 @@ export default {
             const d = describeImage(S.u, F);
             if (!d.real) return;
             const off = S.off ?? 0;
-            if (Math.abs(off) < 0.003) return ui.status(source ? '像还在光屏中央。' : '像回到<b>光屏中央</b>了。');
-            ui.status(`${source ? (S.ly < 0 ? '光源低了，像反而<b>往上</b>跑：' : '光源高了，像反而<b>往下</b>跑：') + '光沿直线穿过透镜中心，物体在下，像就在上。' : ''}像${off > 0 ? '偏上' : '偏下'}了，${source ? '调透镜或光屏的高低，把它移回光屏中央。' : '接着调。'}`);
+            if (Math.abs(off) < 0.003) return ui.status(source ? 'الخيال ما زال في وسط الحاجز.' : 'عاد الخيال إلى <b>وسط الحاجز</b>.');
+            ui.status(`${source ? (S.ly < 0 ? 'انخفض المنبع، فتحرك الخيال على العكس <b>نحو الأعلى</b>: ' : 'ارتفع المنبع، فتحرك الخيال على العكس <b>نحو الأسفل</b>: ') + 'يعبر الضوء مركز العدسة على خط مستقيم، فإذا كان الجسم في الأسفل كان الخيال في الأعلى. ' : ''}انزاح الخيال ${off > 0 ? 'نحو الأعلى' : 'نحو الأسفل'}، ${source ? 'فاضبط ارتفاع العدسة أو الحاجز، لتعيده إلى وسط الحاجز.' : 'فتابع الضبط.'}`);
           },
         };
         // 透过透镜看、记录这些动作在两种界面下共用
         W = { status: (m) => ui.status(m), done: (id) => G.goal.done(id), record: (cells) => tb.add(cells) };
-        ui.status('移动光屏，直到光屏上出现最清晰的像。');
+        ui.status('حرّك الحاجز حتى يظهر عليه أوضح خيال.');
         layout();
       },
     };

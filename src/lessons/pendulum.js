@@ -9,20 +9,20 @@ const deg = Math.PI / 180;
 
 export default {
   id: 'pendulum',
-  fig: '图11.4-1 · 图11.4-3',
-  title: '动能和势能的转化',
+  fig: 'الصف التاسع · التجربة 8',
+  title: 'تحوّل الطاقة الحركية والطاقة الكامنة',
   predict: {
-    q: '把一个铁锁用绳子悬挂起来，将铁锁拉到自己的鼻子附近，稳定后松手（不要推）。<br>铁锁摆回来时，会打到你的鼻子吗？',
-    hint: '课本第 96 页「问题」，图11.4-1',
-    options: ['会打到鼻子', '不会打到鼻子', '摆回来时会比出发点更高'],
+    q: 'نعلّق قفلاً حديدياً بخيط، ونسحبه حتى يكاد يلامس أنفك، وعندما يستقر نتركه (دون دفع).<br>عندما يعود القفل، هل سيضرب أنفك؟',
+    hint: 'الميكانيك والطاقة · دراسة تحوّل الطاقة وحفظها',
+    options: ['سيضرب أنفي', 'لن يضرب أنفي', 'سيعود إلى ارتفاع أعلى من نقطة البداية'],
     answer: 1,
   },
-  need: '让小球摆一个来回；再打开“空气阻力”放一次',
+  need: 'دع الكرة تتأرجح ذهاباً وإياباً مرة؛ ثم فعّل «مع مقاومة الهواء» وأفلتها مرة أخرى',
   conclusion: {
-    quote: '如果只有动能和势能相互转化，尽管动能、势能的大小会变化，但动能和势能的总和不变，或者说，机械能是守恒的。',
-    formula: '动能 ⇄ 重力势能',
-    why: '小球从 <i>A</i> 点下落到 <i>B</i> 点，重力势能逐渐转化成动能，到最低点 <i>B</i> 时动能最大；之后从 <i>B</i> 点上升到 <i>C</i> 点，动能逐渐转化成重力势能。<br>松手时铁锁没有速度，所以它最多只能回到出发的高度——刚好停在鼻尖前，打不到鼻子。实际上还有空气阻力，一部分机械能转化为内能，铁锁回来时连出发点都到不了。',
-    src: '课本第 96–97 页 · 第十一章 第4节 机械能及其转化',
+    quote: 'إذا اقتصر الأمر على تحوّل الطاقة الحركية والطاقة الكامنة إحداهما إلى الأخرى، فإن مقدار كل منهما يتغير، لكن مجموعهما يبقى ثابتاً؛ أي أن الطاقة الميكانيكية محفوظة.',
+    formula: 'الطاقة الحركية ⇄ الطاقة الكامنة الثقالية',
+    why: 'عندما تهبط الكرة من النقطة <i>A</i> إلى <i>B</i> تتحوّل الطاقة الكامنة الثقالية تدريجياً إلى طاقة حركية، فتكون الطاقة الحركية أعظمية عند أخفض نقطة <i>B</i>؛ ثم عندما ترتفع من <i>B</i> إلى <i>C</i> تتحوّل الطاقة الحركية تدريجياً إلى طاقة كامنة ثقالية.<br>عند الإفلات لم تكن للقفل سرعة، لذا لا يمكنه أن يرتفع أكثر من ارتفاع البداية، فيتوقف أمام طرف الأنف تماماً ولا يضربه. وفي الواقع توجد مقاومة الهواء التي تحوّل جزءاً من الطاقة الميكانيكية إلى طاقة داخلية، فلا يصل القفل عند عودته حتى إلى نقطة البداية.',
+    src: 'المنهاج: الصف التاسع · الميكانيك والطاقة · التجربة 8 — نموذج مُعرَّب عن مشروع Livebook',
   },
 
   create({ THREE, ink, tag }) {
@@ -204,51 +204,51 @@ export default {
         const angleOut = h('output');
         const slider = h('input', { type: 'range', min: 15, max: 60, step: 1, value: 40 });
         slider.oninput = () => { reset(-Number(slider.value) * deg); };
-        const relBtn = h('button', { class: 'go', onclick: () => release() }, '▶ 松手');
-        const resetBtn = h('button', { class: 'go ghost', onclick: () => reset() }, '↺ 拉回 A 点');
-        const airBtns = [h('button', { onclick: () => setAir(false) }, '没有空气阻力'), h('button', { onclick: () => setAir(true) }, '有空气阻力')];
+        const relBtn = h('button', { class: 'go', onclick: () => release() }, '▶ أفلِت');
+        const resetBtn = h('button', { class: 'go ghost', onclick: () => reset() }, '↺ أعِدها إلى النقطة A');
+        const airBtns = [h('button', { onclick: () => setAir(false) }, 'دون مقاومة الهواء'), h('button', { onclick: () => setAir(true) }, 'مع مقاومة الهواء')];
         const setAir = (on) => { S.air = on; airBtns.forEach((b, i) => b.classList.toggle('on', i === (on ? 1 : 0))); reset(); };
         ui.controls.append(
-          h('div', { class: 'ctl' }, h('div', { class: 'ctl-label' }, '出发点 A 的摆角', angleOut), slider),
+          h('div', { class: 'ctl' }, h('div', { class: 'ctl-label' }, 'زاوية الانحراف عند نقطة البداية A', angleOut), slider),
           h('div', { class: 'ctl' }, h('div', { class: 'seg' }, airBtns)),
           h('div', { class: 'btn-row' }, relBtn, resetBtn),
-          h('p', { class: 'note' }, '也可以直接用鼠标拖动小球，松开就摆。'),
-          h('div', { style: 'margin-top:12px' }, bar('ek', '动能'), bar('ep', '重力势能'), bar('e', '机械能'), bar('q', '内能 ↑')));
+          h('p', { class: 'note' }, 'يمكنك أيضاً سحب الكرة بالفأرة مباشرة، وعند الإفلات تبدأ بالتأرجح.'),
+          h('div', { style: 'margin-top:12px' }, bar('ek', 'الطاقة الحركية'), bar('ep', 'الطاقة الكامنة الثقالية'), bar('e', 'الطاقة الميكانيكية'), bar('q', 'الطاقة الداخلية ↑')));
         const quiz = h('div', { class: 'btn-row', hidden: true, style: 'margin:8px 0 12px' });
         ui.controls.append(quiz);
         const chart = h('canvas', { class: 'chart', width: 680, height: 280 });
-        ui.data.append(chart, h('p', { class: 'note' }, '橙色：动能　蓝色：重力势能　黑色：两者之和（机械能）'));
+        ui.data.append(chart, h('p', { class: 'note' }, 'البرتقالي: الطاقة الحركية　الأزرق: الطاقة الكامنة الثقالية　الأسود: مجموعهما (الطاقة الميكانيكية)'));
         setAir(false);
 
         this._ui = { out, fill, chart, angleOut, relBtn };
         listeners.state = () => {
-          relBtn.textContent = S.phase === 'swing' ? '摆动中…（点这里重新开始）' : '▶ 松手';
+          relBtn.textContent = S.phase === 'swing' ? 'تتأرجح… (انقر هنا لإعادة البدء)' : '▶ أفلِت';
           angleOut.textContent = `${Math.round(Math.abs(S.th0) / deg)}°`;
           slider.value = Math.round(Math.abs(S.th0) / deg);
         };
         listeners.swing = () => {
           const cm = (S.gap * 100);
           if (!quiz.hidden) return;     // 正在答题：别用新的摆动说明盖掉题目
-          if (!S.air) ui.status(`摆回来了！离鼻尖还有 <b>${Math.max(0, cm).toFixed(1)} cm</b>——回到和 A 点同样的高度，速度变成零，碰不到鼻子。`);
-          else ui.status(`有空气阻力：这一次回到离出发点还差 <b>${cm.toFixed(1)} cm</b>，机械能在一点点减少。`);
+          if (!S.air) ui.status(`عادت! ما زال بينها وبين طرف الأنف <b>${Math.max(0, cm).toFixed(1)} سم</b>؛ رجعت إلى ارتفاع النقطة A نفسه وصارت سرعتها صفراً، فلم تلمس الأنف.`);
+          else ui.status(`مع مقاومة الهواء: عادت هذه المرة وما زالت دون نقطة البداية بمقدار <b>${cm.toFixed(1)} سم</b>؛ الطاقة الميكانيكية تتناقص شيئاً فشيئاً.`);
           const need = [];
-          if (S.ran.off !== true) need.push('没有空气阻力时摆一个来回');
-          if (S.ran.on !== true) need.push('打开“有空气阻力”再放一次');
-          if (need.length) return ui.need('还需要：' + need.join('；'));
+          if (S.ran.off !== true) need.push('تأرجُح ذهاباً وإياباً دون مقاومة الهواء');
+          if (S.ran.on !== true) need.push('فعّل «مع مقاومة الهواء» وأفلت الكرة مرة أخرى');
+          if (need.length) return ui.need('ما زال مطلوباً: ' + need.join('؛ '));
           if (S.reasoned || !quiz.hidden) return;
           // 两种情况都摆过了：学生看能量条说出转化关系
-          ui.need('还需要：说一说小球摆动时能量怎样转化');
+          ui.need('ما زال مطلوباً: صِف كيف تتحوّل الطاقة أثناء تأرجح الكرة');
           quiz.innerHTML = ''; quiz.hidden = false;
-          const opts = ['往下摆：重力势能转化为动能；往上摆：动能转化为重力势能', '往下摆：动能转化为重力势能；往上摆：重力势能转化为动能', '摆动时动能和重力势能都不变'];
+          const opts = ['عند النزول: تتحوّل الطاقة الكامنة الثقالية إلى حركية؛ وعند الصعود: تتحوّل الحركية إلى كامنة ثقالية', 'عند النزول: تتحوّل الحركية إلى كامنة ثقالية؛ وعند الصعود: تتحوّل الكامنة الثقالية إلى حركية', 'أثناء التأرجح لا تتغير الطاقة الحركية ولا الكامنة الثقالية'];
           [0, 1, 2].sort(() => Math.random() - 0.5).forEach((k) => quiz.append(h('button', { class: 'go ghost', html: opts[k], onclick: () => {
-            if (k) return ui.status('再看一次摆动时的能量条：小球往下摆时，橙色（动能）和蓝色（重力势能）谁变大、谁变小？');
+            if (k) return ui.status('راقب أشرطة الطاقة مرة أخرى أثناء التأرجح: عندما تنزل الكرة، أيّهما يكبر وأيّهما يصغر: البرتقالي (الحركية) أم الأزرق (الكامنة الثقالية)؟');
             quiz.hidden = true; S.reasoned = true; ui.unlock();
-            ui.status('对：<b>动能和重力势能可以相互转化</b>；没有空气阻力时机械能保持不变，所以小球回到原来的高度，碰不到鼻子。有空气阻力时，一部分机械能转化为内能，越摆越低。');
+            ui.status('صحيح: <b>الطاقة الحركية والطاقة الكامنة الثقالية تتحوّل إحداهما إلى الأخرى</b>؛ ودون مقاومة الهواء تبقى الطاقة الميكانيكية ثابتة، فتعود الكرة إلى ارتفاعها الأول ولا تلمس الأنف. ومع مقاومة الهواء يتحوّل جزء من الطاقة الميكانيكية إلى طاقة داخلية، فيقلّ ارتفاع التأرجح تدريجياً.');
           } })));
-          ui.status('两种情况都试过了。看能量条：小球从 A 点往下摆、再往上摆的过程中，能量怎样转化？');
+          ui.status('جرّبت الحالتين. انظر إلى أشرطة الطاقة: كيف تتحوّل الطاقة عندما تنزل الكرة من النقطة A ثم تصعد؟');
         };
         listeners.state();
-        ui.status('把小球拉到 A 点（鼻尖旁边），然后松手。');
+        ui.status('اسحب الكرة إلى النقطة A (بجانب طرف الأنف)، ثم أفلتها.');
       },
 
       update(dt) {
@@ -262,7 +262,7 @@ export default {
         }
         const U = this._ui;
         if (!U) return;
-        const set = (k, val) => { U.fill[k].style.width = `${Math.min(100, (val / E0) * 100)}%`; U.out[k].textContent = `${val.toFixed(2)} J`; };
+        const set = (k, val) => { U.fill[k].style.width = `${Math.min(100, (val / E0) * 100)}%`; U.out[k].textContent = `\u2066${val.toFixed(2)} J\u2069`; };
         set('ek', ek); set('ep', ep); set('e', ek + ep); set('q', S.phase === 'swing' ? S.Q : 0);
         // 能量随时间的曲线
         const g = U.chart.getContext('2d'), W = U.chart.width, H = U.chart.height;
@@ -270,7 +270,7 @@ export default {
         g.strokeStyle = '#e3dccd'; g.lineWidth = 2;
         g.beginPath(); g.moveTo(40, 14); g.lineTo(40, H - 30); g.lineTo(W - 10, H - 30); g.stroke();
         g.fillStyle = '#8b8170'; g.font = '20px PingFang SC, sans-serif';
-        g.fillText('能量', 2, 28); g.fillText('时间 →', W - 80, H - 6);
+        g.fillText('الطاقة', 2, 28); g.fillText('الزمن', W - 80, H - 6);
         const hist = S.history;
         if (hist.length > 1) {
           const t0 = S.t - 7, x = (t) => 40 + ((t - t0) / 7) * (W - 50), y = (e) => H - 30 - (e / (E0 * 1.12)) * (H - 54);

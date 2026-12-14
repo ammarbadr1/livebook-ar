@@ -92,8 +92,8 @@ export function tangentTrackRig() {
   const felt = new THREE.Mesh(new THREE.CylinderGeometry(0.022, 0.022, 0.003, 32), paint(0x9b3432));
   pad.add(felt);
   group.add(pad);
-  caption(group, '红印泥', INK_HOME[0], PAPER_Y + 0.001, INK_HOME[2] + 0.041, 0.05, 0.013);
-  caption(group, '拆下的末段放这里', SEGMENT_RACK[0], PAPER_Y + 0.001, -0.205, 0.115, 0.013);
+  caption(group, 'حبر أحمر', INK_HOME[0], PAPER_Y + 0.001, INK_HOME[2] + 0.041, 0.05, 0.013);
+  caption(group, 'ضع الجزء الأخير المنزوع هنا', SEGMENT_RACK[0], PAPER_Y + 0.001, -0.205, 0.115, 0.013);
   const ball = new THREE.Mesh(
     new THREE.SphereGeometry(BALL_R, 28, 18),
     new THREE.MeshStandardMaterial({ color: 0x9ca9af, metalness: 0.75, roughness: 0.22 }),
@@ -177,12 +177,12 @@ export function tangentTrackRig() {
         materials = new Set();
       group.traverse((o) => {
         if (o.geometry) geometries.add(o.geometry);
-        if (o.material) materials.add(o.material);
+        if (o.material) [].concat(o.material).forEach((m) => materials.add(m));
       });
-      geometries.forEach((g) => g.dispose());
+      geometries.forEach((g) => g.dispose?.());
       materials.forEach((m) => {
-        m.map?.dispose();
-        m.dispose();
+        m.map?.dispose?.();
+        m.dispose?.();
       });
     },
   };

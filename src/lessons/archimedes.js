@@ -15,24 +15,24 @@ const K_SPRING = 0.012;                        // 每牛伸长 (m/N)
 const TUBE = 0.16;
 const STR = 0.08;                              // 测力计挂钩到铝块之间的细线
 const ARM_HI = 0.645, ARM_LO = 0.405;
-const LIQUIDS = [{ id: 'water', name: '水', rho: 1.0e3, color: 0x8fd0ef }, { id: 'brine', name: '盐水', rho: 1.2e3, color: 0x9fd9d0 }];
+const LIQUIDS = [{ id: 'water', name: 'ماء', rho: 1.0e3, color: 0x8fd0ef }, { id: 'brine', name: 'ماء مالح', rho: 1.2e3, color: 0x9fd9d0 }];
 
 export default {
   id: 'archimedes',
-  fig: '图10.2-2',
-  title: '浮力的大小与排开液体所受重力的关系',
+  fig: '',
+  title: 'العلاقة بين الدافعة وثقل السائل المزاح',
   predict: {
-    q: '把铝块慢慢浸入装满水的溢水杯，溢出的水流进小桶。<br>铝块受到的浮力 <i>F</i><sub>浮</sub>，和它排开的水所受的重力 <i>G</i><sub>排</sub> 比，哪个大？',
-    hint: '课本第 68 页「问题」：浮力的大小跟它们有什么定量的关系呢？',
-    options: ['浮力 F浮 更大', '两者一样大', '排开的水 G排 更重'],
+    q: 'نغمر قطعة ألمنيوم ببطء في وعاء فيضان مملوء بالماء، فيسيل الماء الفائض إلى كأس صغيرة.<br>أيهما أكبر: دافعة أرخميدس \u2066<i>F</i><sub>A</sub>\u2069 المؤثرة في القطعة، أم ثقل الماء المزاح \u2066<i>G</i><sub>d</sub>\u2069؟',
+    hint: 'القوى والتوازن · تجربة دافعة أرخميدس',
+    options: ['الدافعة \u2066F<sub>A</sub>\u2069 أكبر', 'متساويتان', 'ثقل الماء المزاح \u2066G<sub>d</sub>\u2069 أكبر'],
     answer: 1,
   },
-  need: '记录 3 组数据（浸入深度不同，或换一种液体）',
+  need: 'سجّل 3 مجموعات من القياسات (بأعماق غمر مختلفة، أو بسائل آخر)',
   conclusion: {
-    quote: '浸在液体中的物体受到向上的浮力，浮力的大小等于它排开的液体所受的重力。',
-    formula: '<i>F</i><sub>浮</sub> = <i>G</i><sub>排</sub>',
-    why: '这就是著名的<b>阿基米德原理</b>。不管铝块浸入多深、浸在水里还是盐水里，测力计示数减小的量（<i>F</i><sub>浮</sub> = <i>G</i><sub>物</sub> − <i>F</i><sub>拉</sub>）总等于小桶里多出来的水重。<br>做这个实验时，溢水杯一定要先装满水；如果没装满，物体先要把水面“顶”到溢水口，排开的水有一部分留在杯里，测出的 <i>G</i><sub>排</sub> 就偏小了。',
-    src: '课本第 68–70 页 · 第十章 第2节 阿基米德原理',
+    quote: 'الجسم المغمور في سائل يخضع لدافعة نحو الأعلى، تساوي شدتها ثقل السائل الذي يزيحه.',
+    formula: '\u2066<i>F</i><sub>A</sub> = <i>G</i><sub>d</sub>\u2069',
+    why: 'هذا هو <b>مبدأ أرخميدس</b> المشهور. مهما كان عمق غمر القطعة، وسواء غُمرت في الماء أو في الماء المالح، يبقى مقدار نقص قراءة مقياس القوة (\u2066<i>F</i><sub>A</sub> = <i>G</i> − <i>F</i><sub>T</sub>\u2069) مساوياً دائماً لثقل الماء الذي زاد في الكأس الصغيرة.<br>عند إجراء هذه التجربة يجب أن يكون وعاء الفيضان مملوءاً بالماء أولاً؛ وإلا فعلى الجسم أن «يرفع» سطح الماء أولاً إلى فتحة الفيضان، فيبقى جزء من الماء المزاح في الوعاء، وتكون قيمة \u2066<i>G</i><sub>d</sub>\u2069 المقيسة أصغر من الحقيقة.',
+    src: 'نموذج مُعرَّب عن مشروع Livebook',
   },
 
   create({ THREE, ink, tag }) {
@@ -245,10 +245,10 @@ export default {
       const fb = S.Fb;
       upArrow.set(new THREE.Vector3(0.0, S.blockBottom - 0.005, BLK_R + 0.012), new THREE.Vector3(0, fb * 0.035, 0));
       upArrow.visible = fb > 0.02;
-      fTag.show(upArrow.visible).text(`<i>F</i><sub>浮</sub>`).at(group.localToWorld(new THREE.Vector3(0.028, S.blockBottom + fb * 0.035 + 0.01, BLK_R + 0.012)));
+      fTag.show(upArrow.visible).text(`\u2066<i>F</i><sub>A</sub>\u2069`).at(group.localToWorld(new THREE.Vector3(0.028, S.blockBottom + fb * 0.035 + 0.01, BLK_R + 0.012)));
       scaleTag.text(`${S.F.toFixed(2)} N`).at(group.localToWorld(new THREE.Vector3(0.062, S.armY - 0.06 - S.ext, 0)));
       const gex = S.liquid.rho * G * S.Vb;
-      bucketTag.text(`桶里的水 ${gex.toFixed(2)} N`).show(S.Vb > 1e-7).at(group.localToWorld(new THREE.Vector3(BUCKET_X, 0.1, 0)));
+      bucketTag.text(`الماء في الكأس \u2066${gex.toFixed(2)} N\u2069`).show(S.Vb > 1e-7).at(group.localToWorld(new THREE.Vector3(BUCKET_X, 0.1, 0)));
     };
 
     solve(); pose();
@@ -271,43 +271,43 @@ export default {
           refill(true);
         };
         const out = { gb: h('b'), f: h('b'), fb: h('b'), ge: h('b') };
-        const recBtn = h('button', { class: 'go', onclick: () => record() }, '记录这一组数据');
-        const refillBtn = h('button', { class: 'go ghost', onclick: () => { S.arm = 0; slider.value = 0; refill(true); ui.status('溢水杯重新装满了水，小桶也倒空了。'); } }, '↺ 重新装满');
-        const tryBtn = h('button', { class: 'go ghost', style: 'margin-top:8px', onclick: () => { S.arm = 0; slider.value = 0; refill(false); ui.status('现在溢水杯<b>没有装满</b>。把铝块浸进去，看看 <i>G</i><sub>排</sub> 和 <i>F</i><sub>浮</sub> 还相等吗？'); } }, '试试看：如果溢水杯没装满……');
+        const recBtn = h('button', { class: 'go', onclick: () => record() }, 'سجّل هذه المجموعة');
+        const refillBtn = h('button', { class: 'go ghost', onclick: () => { S.arm = 0; slider.value = 0; refill(true); ui.status('مُلئ وعاء الفيضان بالماء من جديد، وأُفرغت الكأس الصغيرة.'); } }, '↺ املأه من جديد');
+        const tryBtn = h('button', { class: 'go ghost', style: 'margin-top:8px', onclick: () => { S.arm = 0; slider.value = 0; refill(false); ui.status('وعاء الفيضان الآن <b>غير مملوء</b>. اغمر قطعة الألمنيوم فيه، وانظر: هل يبقى \u2066<i>G</i><sub>d</sub>\u2069 مساوياً لـ\u2066<i>F</i><sub>A</sub>\u2069؟'); } }, 'جرّب: ماذا لو لم يكن وعاء الفيضان مملوءاً…');
         ui.controls.append(
-          h('div', { class: 'ctl' }, h('div', { class: 'ctl-label' }, '液体'), h('div', { class: 'seg' }, liqBtns)),
-          h('div', { class: 'ctl' }, h('div', { class: 'ctl-label' }, '把铝块慢慢放下去（也可以直接拖铝块）'), slider),
+          h('div', { class: 'ctl' }, h('div', { class: 'ctl-label' }, 'السائل'), h('div', { class: 'seg' }, liqBtns)),
+          h('div', { class: 'ctl' }, h('div', { class: 'ctl-label' }, 'أنزِل قطعة الألمنيوم ببطء (ويمكنك سحبها مباشرة)'), slider),
           h('div', { class: 'readout' },
-            h('div', {}, h('span', {}, '铝块在空气中重 G物'), out.gb),
-            h('div', {}, h('span', {}, '测力计示数 F拉'), out.f),
-            h('div', {}, h('span', {}, '浮力 F浮 = G物 − F拉'), out.fb),
-            h('div', {}, h('span', {}, '排开的液体重 G排'), out.ge)),
+            h('div', {}, h('span', {}, 'ثقل القطعة في الهواء G'), out.gb),
+            h('div', {}, h('span', {}, 'قراءة مقياس القوة \u2066F<sub>T</sub>\u2069'), out.f),
+            h('div', {}, h('span', {}, 'الدافعة \u2066F<sub>A</sub> = G − F<sub>T</sub>\u2069'), out.fb),
+            h('div', {}, h('span', {}, 'ثقل السائل المزاح \u2066G<sub>d</sub>\u2069'), out.ge)),
           h('div', { class: 'btn-row' }, recBtn, refillBtn), tryBtn);
 
         const tbody = h('tbody');
         ui.data.append(h('table', { class: 'data' },
-          h('thead', {}, h('tr', {}, ...['序号', '小桶重<br><i>G</i><sub>桶</sub>/N', '物体重<br><i>G</i><sub>物</sub>/N', '水中示数<br><i>F</i><sub>拉</sub>/N', '桶+水<br><i>G</i><sub>总</sub>/N', '浮力<br><i>F</i><sub>浮</sub>/N', '排开液体重<br><i>G</i><sub>排</sub>/N'].map((t) => h('th', { html: t })))), tbody),
-          h('p', { class: 'note' }, '表格和课本第 70 页的一样：G排 = G总 − G桶。'));
+          h('thead', {}, h('tr', {}, ...['الرقم', 'ثقل الكأس<br>\u2066<i>G</i><sub>c</sub>/N\u2069', 'ثقل الجسم<br>\u2066<i>G</i>/N\u2069', 'القراءة في الماء<br>\u2066<i>F</i><sub>T</sub>/N\u2069', 'الكأس + الماء<br>\u2066<i>G</i><sub>t</sub>/N\u2069', 'الدافعة<br>\u2066<i>F</i><sub>A</sub>/N\u2069', 'ثقل السائل المزاح<br>\u2066<i>G</i><sub>d</sub>/N\u2069'].map((t) => h('th', { html: t })))), tbody),
+          h('p', { class: 'note' }, '\u2066G<sub>d</sub> = G<sub>t</sub> − G<sub>c</sub>\u2069.'));
         this._ui = { out };
 
         const record = () => {
-          if (S.dsub <= 0.001) return ui.status('先把铝块浸到液体里，再记录。');
-          if (S.lifted) return ui.status('铝块被往上提过：小桶里的水是刚才浸得更深时排开的，比现在排开的多，不能拿来比较。点“↺ 重新装满”（同时倒空小桶），再慢慢往下放。');
-          if (S.flow > 1e-7 || flying.length) return ui.status('等水流完、读数稳定了再记录。');
+          if (S.dsub <= 0.001) return ui.status('اغمر قطعة الألمنيوم في السائل أولاً، ثم سجّل.');
+          if (S.lifted) return ui.status('رُفعت القطعة للأعلى: الماء في الكأس هو ما أزاحته القطعة عندما كانت مغمورة أعمق، وهو أكثر مما تزيحه الآن، فلا يصح للمقارنة. انقر «↺ املأه من جديد» (فتُفرغ الكأس معه)، ثم أنزِل القطعة ببطء.');
+          if (S.flow > 1e-7 || flying.length) return ui.status('انتظر حتى يتوقف سيلان الماء وتستقر القراءة، ثم سجّل.');
           const gex = S.liquid.rho * G * S.Vb;
           const row = { gb: G_BUCKET, gw: G_BLK, f: S.F, gt: G_BUCKET + gex, fb: S.Fb, ge: gex, full: S.full, liq: S.liquid.name, d: S.dsub };
-          if (S.rows.some((r) => Math.abs(r.f - row.f) < 0.02 && r.liq === row.liq && r.full === row.full)) return ui.status('这组和已经记的一样。换个浸入深度，或换一种液体吧。');
+          if (S.rows.some((r) => Math.abs(r.f - row.f) < 0.02 && r.liq === row.liq && r.full === row.full)) return ui.status('هذه المجموعة مطابقة لمجموعة سجّلتها. غيّر عمق الغمر، أو بدّل السائل.');
           S.rows.push(row);
-          tbody.append(h('tr', { class: 'new' }, h('td', {}, String(S.rows.length) + (row.liq !== '水' ? `（${row.liq}）` : '')), ...[row.gb, row.gw, row.f, row.gt, row.fb, row.ge].map((x) => h('td', {}, x.toFixed(2)))));
+          tbody.append(h('tr', { class: 'new' }, h('td', {}, String(S.rows.length) + (row.liq !== 'ماء' ? ` (${row.liq})` : '')), ...[row.gb, row.gw, row.f, row.gt, row.fb, row.ge].map((x) => h('td', {}, x.toFixed(2)))));
           const diff = row.fb - row.ge;
-          if (!row.full) ui.status(`这次 <i>G</i><sub>排</sub> 比 <i>F</i><sub>浮</sub> 小了 ${diff.toFixed(2)} N——因为溢水杯没装满，有一部分被排开的水留在杯里了。`);
-          else ui.status(`<i>F</i><sub>浮</sub> = ${row.fb.toFixed(2)} N，<i>G</i><sub>排</sub> = ${row.ge.toFixed(2)} N。${Math.abs(diff) < 0.03 ? '两者相等！' : ''}`);
+          if (!row.full) ui.status(`هذه المرة \u2066<i>G</i><sub>d</sub>\u2069 أصغر من \u2066<i>F</i><sub>A</sub>\u2069 بـ\u2066${diff.toFixed(2)} N\u2069؛ لأن وعاء الفيضان لم يكن مملوءاً، فبقي جزء من الماء المزاح فيه.`);
+          else ui.status(`\u2066<i>F</i><sub>A</sub> = ${row.fb.toFixed(2)} N\u2069، \u2066<i>G</i><sub>d</sub> = ${row.ge.toFixed(2)} N\u2069. ${Math.abs(diff) < 0.03 ? 'القيمتان متساويتان!' : ''}`);
           const good = S.rows.filter((r) => r.full).length;
           if (good >= 3) ui.unlock();
-          else ui.need(`还需要再记录 ${3 - good} 组（溢水杯装满时）`);
+          else ui.need(`بقي تسجيل ${3 - good} مجموعة (والوعاء مملوء)`);
         };
         setLiquid(LIQUIDS[0]);
-        ui.status('拖动滑块（或直接拖铝块）把铝块放进水里，看测力计和小桶。');
+        ui.status('اسحب المنزلق (أو اسحب قطعة الألمنيوم مباشرة) لتنزل القطعة في الماء، وانظر إلى مقياس القوة والكأس الصغيرة.');
       },
 
       update(dt) {
@@ -320,7 +320,7 @@ export default {
           U.out.f.innerHTML = `${S.F.toFixed(2)}<i>N</i>`;
           U.out.fb.innerHTML = `${S.Fb.toFixed(2)}<i>N</i>`;
           // 提起过：桶里的水已经不等于现在排开的水，读数立刻标成无效
-          U.out.ge.innerHTML = S.lifted ? `<s>${(S.liquid.rho * G * S.Vb).toFixed(2)}</s><i>N 本组无效（提起过，请重新装满）</i>` : `${(S.liquid.rho * G * S.Vb).toFixed(2)}<i>N</i>`;
+          U.out.ge.innerHTML = S.lifted ? `<s>${(S.liquid.rho * G * S.Vb).toFixed(2)}</s><i>N هذه المجموعة غير صالحة (رُفعت القطعة؛ املأ الوعاء من جديد)</i>` : `${(S.liquid.rho * G * S.Vb).toFixed(2)}<i>N</i>`;
         }
       },
 

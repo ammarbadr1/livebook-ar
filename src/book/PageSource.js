@@ -102,7 +102,7 @@ class PlaceholderSource {
     const mx = 48 * k, top = 54 * k, bottom = PH * k - 50 * k;
     // 页眉：单元 / 课题（来自目录）
     g.fillStyle = '#7d8696'; g.font = `${10.5 * k}px "Songti SC", "STSong", serif`; g.textAlign = odd ? 'right' : 'left';
-    const head = [chap, sec].filter(Boolean).join('  ·  ');
+    const head = __LB_AR__ ? '' : [chap, sec].filter(Boolean).join('  ·  ');          // 阿拉伯语版：页眉是中文目录，不画
     if (head && printed > 0) g.fillText(head, odd ? W - mx : mx, 30 * k);
     g.strokeStyle = 'rgba(125,134,150,0.35)'; g.lineWidth = 0.8 * k; g.beginPath(); g.moveTo(mx, 36 * k); g.lineTo(W - mx, 36 * k); g.stroke();
     // 正文：一行行淡灰线（看着像书，读不出字）；活页的位置空出来

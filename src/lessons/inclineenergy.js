@@ -10,20 +10,20 @@ import { table, note, h, buttons } from './kit/ui.js';
 const MASS = 200;
 export default {
   id: 'inclineenergy',
-  fig: '图8.5-4',
-  title: '研究沿斜面下滑物体的机械能',
-  stampText: '验证',
+  fig: 'الصف التاسع · التجربة 1',
+  title: 'دراسة الطاقة الميكانيكية لجسم ينزلق على سطح مائل',
+  stampText: 'تحقق',
   predict: {
-    q: '滑块沿通气的斜导轨经过两道门。重力势能的减少量与哪一项比较？',
-    options: ['两门之间动能的增加量', '到第二道门时的全部动能', '两个门的遮光时间差'],
+    q: 'تنزلق زالقة على سكة هوائية مائلة وتمر عبر بوابتين ضوئيتين. بماذا نقارن نقص الطاقة الكامنة الثقالية؟',
+    options: ['بزيادة الطاقة الحركية بين البوابتين', 'بكل الطاقة الحركية عند البوابة الثانية', 'بالفرق بين زمني الحجب في البوابتين'],
     answer: 0,
-    hint: '滑块经过第一道门时已经有速度。',
+    hint: 'عند مرور الزالقة بالبوابة الأولى تكون لها سرعة من قبل.',
   },
   conclusion: {
     page: 99, rect: [63.77, 170.17, 378.83, 254.29],
-    quote: '机械能守恒定律告诉我们，在只有重力或弹力做功的系统内，动能与势能相互转化时总的机械能保持不变。',
-    why: '沿同一把竖尺读两门红线求高度差。用遮光片宽度除以各门的遮光时间，估计滑块分别经过两门的速率。比较 mgΔh 与 m(v₂²−v₁²)/2。',
-    src: '课本第 95 页 · 第八章 第5节 实验：验证机械能守恒定律',
+    quote: 'ينص قانون انحفاظ الطاقة الميكانيكية على أنه في جملة لا يبذل فيها شغلاً إلا الثقل أو قوة المرونة، تبقى الطاقة الميكانيكية الكلية ثابتة عندما تتحوّل الطاقة الحركية والطاقة الكامنة إحداهما إلى الأخرى.',
+    why: 'نقرأ الخطين الأحمرين للبوابتين على المسطرة الشاقولية نفسها لنحسب فرق الارتفاع. ونقسم عرض لوح الحجب على زمن الحجب في كل بوابة لنقدّر سرعة الزالقة عند مرورها بكل منهما. ثم نقارن \u2066mgΔh\u2069 مع \u2066m(v₂²−v₁²)/2\u2069.',
+    src: 'المنهاج: الصف التاسع · الميكانيك والطاقة · التجربة 1 — نموذج مُعرَّب عن مشروع Livebook',
   },
   create(ctx) {
     const rig = inclineRig(),
@@ -51,13 +51,13 @@ export default {
       group,
       back: leave,
       steps: [
-        { id: 'mass', title: '称滑块', todo: '把带遮光片的滑块放在天平上称量。', target: () => aim },
-        { id: 'height', title: '量落差', todo: '升高左端，用竖尺读两道门红线的高度。', target: () => aim },
-        { id: 'time', title: '测遮光时间', todo: '通气，从左门上方静止放开滑块。', target: () => aim },
+        { id: 'mass', title: 'وزن الزالقة', todo: 'ضع الزالقة التي تحمل لوح الحجب على الميزان لتقيس كتلتها.', target: () => aim },
+        { id: 'height', title: 'قياس فرق الارتفاع', todo: 'ارفع الطرف الأيسر، واقرأ بالمسطرة الشاقولية ارتفاع الخطين الأحمرين للبوابتين.', target: () => aim },
+        { id: 'time', title: 'قياس زمن الحجب', todo: 'شغّل الهواء، وأفلت الزالقة من السكون فوق البوابة اليسرى.', target: () => aim },
         {
           id: 'energy',
-          title: '比较机械能',
-          todo: '用本轮读数计算两门之间的势能减少量和动能增加量。',
+          title: 'مقارنة الطاقة الميكانيكية',
+          todo: 'احسب من قراءات هذه الجولة نقص الطاقة الكامنة وزيادة الطاقة الحركية بين البوابتين.',
           target: () => aim,
         },
       ],
@@ -84,25 +84,25 @@ export default {
       if (!form) return;
       form.hidden = !(weighed && heights.every(Number.isFinite) && passed.every(Boolean) && !saved);
       evidence.textContent =
-        (weighed ? '滑块连遮光片 ' + MASS + ' g。' : '') +
-        heights.map((mm, i) => (mm === null ? '' : (i ? '右' : '左') + '门红线 ' + mm + ' mm。')).join('');
+        (weighed ? 'الزالقة مع لوح الحجب ' + MASS + ' g.' : '') +
+        heights.map((mm, i) => (mm === null ? '' : (i ? 'البوابة اليمنى' : 'البوابة اليسرى') + ' — خطها الأحمر ' + mm + ' mm.')).join('');
     }
     function guide() {
-      if (near === 'height') return say('按红线与竖尺平齐的位置读到毫米，点它旁边的刻线。');
-      if (near === 'mass') return say('这是滑块连同遮光片的总质量。回全景后调整导轨。');
+      if (near === 'height') return say('اقرأ حتى المليمتر عند الموضع الذي يحاذي فيه الخط الأحمر المسطرة، وانقر على خط التدريج الذي بجانبه.');
+      if (near === 'mass') return say('هذه هي الكتلة الكلية للزالقة مع لوح الحجب. بعد العودة إلى المنظر العام عدّل السكة.');
       if (typeof near === 'number')
-        return say('数字是' + (near ? '右' : '左') + '门的遮光时间，单位毫秒。记下读数，回全景比较两道门。');
-      if (moving()) return say('观察遮光片扫过两道光束，各门在遮光结束时留下时间。');
-      if (saved) return say('这组实测已保存。可改变左端高度、移尺复测，再从左门上方放手。');
-      if (!weighed) return say('把装着黑色遮光片的滑块拖到右前方天平的金属秤盘上。', cart);
-      if (slope < 0.02) return say('托起左脚的金色调节轮，把导轨左端升高，使两门有可量的落差。', screw);
+        return say('الرقم هو زمن الحجب في ' + (near ? 'البوابة اليمنى' : 'البوابة اليسرى') + '، بالميلي ثانية. سجّل القراءة، وعد إلى المنظر العام لتقارن البوابتين.');
+      if (moving()) return say('راقب لوح الحجب وهو يقطع الحزمتين الضوئيتين؛ كل بوابة تُبقي الزمن عند انتهاء الحجب.');
+      if (saved) return say('حُفظت هذه القياسات. يمكنك تغيير ارتفاع الطرف الأيسر، وتحريك المسطرة وإعادة القياس، ثم الإفلات من فوق البوابة اليسرى مرة أخرى.');
+      if (!weighed) return say('اسحب الزالقة التي تحمل لوح الحجب الأسود إلى كفّة الميزان المعدنية في المقدمة يميناً.', cart);
+      if (slope < 0.02) return say('ارفع عجلة الضبط الذهبية في القدم اليسرى لترفع الطرف الأيسر للسكة، حتى يصبح بين البوابتين فرق ارتفاع يمكن قياسه.', screw);
       const i = heights.findIndex((v) => v === null);
-      if (i >= 0) return say('把竖尺沿台面拖到' + (i ? '右' : '左') + '门红线旁，点尺面近看，读同一高度基准。', ruler);
-      if (!air) return say('接通左前方的气源。未通气时，这个缓坡上的滑块从静止放手会停住。', power);
+      if (i >= 0) return say('اسحب المسطرة الشاقولية على الطاولة إلى جانب الخط الأحمر لـ' + (i ? 'البوابة اليمنى' : 'البوابة اليسرى') + '، وانقر على المسطرة لتقترب، واقرأ بالنسبة إلى مرجع الارتفاع نفسه.', ruler);
+      if (!air) return say('شغّل مصدر الهواء في المقدمة يساراً. دون هواء تتوقف الزالقة على هذا المنحدر الخفيف إذا أُفلتت من السكون.', power);
       if (finished && !passed.every(Boolean))
-        return say('这次没有完整遮住两道门。拖回左门的上坡一侧，再从静止放手。', cart);
-      if (!passed.every(Boolean)) return say('抓住滑块，放在左门的上坡一侧，松手让它自己下滑。', cart);
-      say('两门的计时已保留。点计时器可近看；展开笔记本，记录毫秒读数并比较两种能量。');
+        return say('هذه المرة لم تُحجب البوابتان حجباً كاملاً. أعِد الزالقة إلى جهة أعلى المنحدر من البوابة اليسرى، وأفلتها من السكون.', cart);
+      if (!passed.every(Boolean)) return say('أمسك الزالقة، وضعها في جهة أعلى المنحدر من البوابة اليسرى، ثم أفلتها لتنزلق وحدها.', cart);
+      say('حُفظ توقيت البوابتين. انقر على المؤقّت لتقترب؛ وافتح الدفتر لتسجّل القراءات بالميلي ثانية وتقارن الطاقتين.');
     }
     function emptyTimes() {
       run = null;
@@ -149,7 +149,7 @@ export default {
           plane: 'xz',
           offset: TRACK_Y,
           enabled: () => !moving() && near === null,
-          hint: '提起滑块，移到秤盘或导轨上再松手',
+          hint: 'ارفع الزالقة، وانقلها إلى الكفّة أو إلى السكة ثم أفلتها',
           onStart() {
             grab = at(cart);
             dragged = false;
@@ -197,7 +197,7 @@ export default {
           plane: 'xy',
           offset: 0.077,
           enabled: () => !moving() && near === null,
-          hint: '上下调节左端高度',
+          hint: 'عدّل ارتفاع الطرف الأيسر للأعلى أو للأسفل',
           onStart() {
             oldSlope = slope;
           },
@@ -221,7 +221,7 @@ export default {
           plane: 'xy',
           offset: SCALE_Z,
           enabled: () => !moving() && (near === null || near === 'height'),
-          hint: '平移竖尺，沿红线读高度',
+          hint: 'حرّك المسطرة الشاقولية، واقرأ الارتفاع عند الخط الأحمر',
           onStart(p) {
             grab = ruler.position.clone();
             point = p?.clone();
@@ -238,7 +238,7 @@ export default {
           },
           onTap() {
             const i = beside();
-            if (i < 0) return say('尺的刻线边要贴到一道门前方红线的右端。', ruler);
+            if (i < 0) return say('يجب أن يلامس حدّ التدريجات في المسطرة الطرفَ الأيمن للخط الأحمر أمام إحدى البوابتين.', ruler);
             if (near === null) {
               const pos = rig.refs()[i];
               pos.x += 0.021;
@@ -248,13 +248,13 @@ export default {
             }
             if (!point) return;
             const mm = Math.round(point.y * 1000);
-            if (Math.abs(mm - rig.refs()[i].y * 1000) > 1) return say('沿红线水平看向竖尺，点同高的毫米刻线。');
+            if (Math.abs(mm - rig.refs()[i].y * 1000) > 1) return say('انظر أفقياً على امتداد الخط الأحمر نحو المسطرة، وانقر على خط المليمتر الذي في مستواه.');
             heights[i] = mm;
             if (heights.every(Number.isFinite) && heights[0] - heights[1] >= 10) bar.done('height');
             else if (heights.every(Number.isFinite)) {
               heights = [null, null];
               leave();
-              return say('两门落差不足 10 mm。再升高左端，重新读两处高度。', screw);
+              return say('فرق الارتفاع بين البوابتين أقل من 10 مم. ارفع الطرف الأيسر أكثر، وأعِد قراءة الارتفاعين.', screw);
             }
             updateForm();
             leave();
@@ -267,7 +267,7 @@ export default {
           {
             obj: power,
             enabled: () => !moving() && near === null,
-            hint: '接通或关闭气源',
+            hint: 'تشغيل مصدر الهواء أو إيقافه',
             onTap() {
               air = !air;
               power.position.y = air ? 0.064 : 0.067;
@@ -278,7 +278,7 @@ export default {
           {
             obj: massScreen,
             enabled: () => near === null,
-            hint: '近看电子天平读数',
+            hint: 'الاقتراب من قراءة الميزان الإلكتروني',
             onTap() {
               look('mass', at(massScreen), [0, 1, 0.1], 0.26);
             },
@@ -286,7 +286,7 @@ export default {
           ...timers.map((tm, i) => ({
             obj: tm.screen,
             enabled: () => near === null,
-            hint: '近看本门的数字计时',
+            hint: 'الاقتراب من المؤقّت الرقمي لهذه البوابة',
             onTap() {
               look(i, at(tm.screen), [0, 1, 0.1], 0.38);
             },
@@ -298,7 +298,7 @@ export default {
       if (!weighed || !passed.every(Boolean) || !heights.every(Number.isFinite) || saved) return;
       const [ms1, ms2, loss, gain] = fields.map((f) => f.valueAsNumber);
       if (ms1 !== run.gates[0]?.milliseconds || ms2 !== run.gates[1]?.milliseconds)
-        return say('请对照两台计时器，左、右两栏都用毫秒。');
+        return say('قارن المؤقّتين، واستعمل الميلي ثانية في العمودين الأيسر والأيمن.');
       const data = {
         massGrams: MASS,
         heightMm: heights[0] - heights[1],
@@ -307,17 +307,17 @@ export default {
       };
       const values = measuredEnergy(data);
       if (!Number.isFinite(loss) || Math.abs(loss - values.loss) > 0.0006)
-        return say('把质量换成 kg、落差换成 m，再算 mgΔh，记到 0.001 J。');
+        return say('حوّل الكتلة إلى kg وفرق الارتفاع إلى m، ثم احسب \u2066mgΔh\u2069 وسجّله بدقة \u20660.001 J\u2069.');
       if (!Number.isFinite(gain) || Math.abs(gain - values.gain) > 0.0006)
-        return say('分别用 10 mm 除以两门的毫秒数得到 m/s；动能增加量要减去第一道门时的动能，记到 0.001 J。');
+        return say('اقسم 10 مم على عدد الميلي ثانية في كل بوابة لتحصل على السرعة بـ m/s؛ ويجب أن تطرح من زيادة الطاقة الحركية الطاقةَ الحركية عند البوابة الأولى، وسجّل بدقة \u20660.001 J\u2069.');
       const { potential, kinetic } = energyIntervals(data);
       const overlaps = potential[0] <= kinetic[1] && kinetic[0] <= potential[1];
       evidence.textContent +=
-        '按毫米尺与毫秒计时器的半格估计，势能减少范围 ' +
+        'بتقدير نصف قسم في المسطرة المليمترية وفي المؤقّت بالميلي ثانية، مجال نقص الطاقة الكامنة ' +
         potential.map((v) => v.toFixed(3)).join('–') +
-        ' J，动能增加范围 ' +
+        ' J، ومجال زيادة الطاقة الحركية ' +
         kinetic.map((v) => v.toFixed(3)).join('–') +
-        ' J。';
+        ' J.';
       rows.add([
         String(MASS),
         heights.join(' → '),
@@ -331,13 +331,13 @@ export default {
       if (overlaps) {
         bar.done('energy');
         say(
-          '本轮势能减少 ' +
+          'في هذه الجولة نقصت الطاقة الكامنة ' +
             loss.toFixed(3) +
-            ' J，动能增加 ' +
+            ' J، وزادت الطاقة الحركية ' +
             gain.toFixed(3) +
-            ' J，两者在尺与计时器的读数误差内相符。',
+            ' J؛ والقيمتان متوافقتان ضمن خطأ قراءة المسطرة والمؤقّت.',
         );
-      } else say('两量的误差范围没有重叠。这轮保留；请复查高度差或改变坡度重测。');
+      } else say('مجالا الخطأ للقيمتين لا يتداخلان. احتفظ بهذه الجولة؛ وتحقّق من فرق الارتفاع أو غيّر الميل وأعِد القياس.');
     }
     reset();
     return {
@@ -355,26 +355,26 @@ export default {
       mount(panel) {
         ui = panel;
         bar.attach(panel);
-        rows = table(['总质量 / g', '两门高度 / mm', '遮光 / ms', '速率 / (m/s)', '势能减少 / J', '动能增加 / J']);
-        const labels = ['左门遮光 / ms', '右门遮光 / ms', '势能减少 / J', '动能增加 / J'];
+        rows = table(['الكتلة الكلية / غ', 'ارتفاع البوابتين / مم', 'الحجب \u2066/ ms\u2069', 'السرعة \u2066/ (m/s)\u2069', 'نقص الطاقة الكامنة \u2066/ J\u2069', 'زيادة الطاقة الحركية \u2066/ J\u2069']);
+        const labels = ['حجب البوابة اليسرى \u2066/ ms\u2069', 'حجب البوابة اليمنى \u2066/ ms\u2069', 'نقص الطاقة الكامنة \u2066/ J\u2069', 'زيادة الطاقة الحركية \u2066/ J\u2069'];
         fields = labels.map((label, i) =>
           h('input', { type: 'number', step: i < 2 ? '1' : '0.001', 'aria-label': label }),
         );
         form = h(
           'div',
           { class: 'ctl' },
-          note('遮光片宽 10 mm。v ≈ 遮光片宽度 / 遮光时间，g 取 9.8 m/s²。把两种能量都记到 0.001 J。'),
+          note('عرض لوح الحجب 10 مم. \u2066v ≈\u2069 عرض لوح الحجب ÷ زمن الحجب، و\u2066g = 9.8 m/s²\u2069. سجّل الطاقتين كلتيهما بدقة \u20660.001 J\u2069.'),
           ...fields.map((f, i) => h('label', {}, labels[i] + ' ', f)),
-          buttons([{ text: '记录并比较', onClick: record }]).el,
+          buttons([{ text: 'سجّل وقارن', onClick: record }]).el,
         );
         evidence = note('');
         form.hidden = true;
         panel.data.append(evidence, rows.el, form);
         panel.notes.append(
           note(
-            '气源开启时忽略滑块摩擦。沿竖尺读取两个光束的高度；同一遮光片在两门之间下降的高度相同。遮光期间的平均速率近似作为经过门时的速率。',
+            'عند تشغيل مصدر الهواء يُهمل احتكاك الزالقة. نقرأ ارتفاع الحزمتين الضوئيتين بالمسطرة الشاقولية؛ ولوح الحجب نفسه يهبط بين البوابتين الارتفاعَ نفسه. ونعتبر السرعة المتوسطة أثناء الحجب سرعةَ المرور بالبوابة تقريباً.',
           ),
-          buttons([{ text: '全部重做', onClick: reset }]).el,
+          buttons([{ text: 'إعادة كل شيء', onClick: reset }]).el,
         );
         guide();
       },

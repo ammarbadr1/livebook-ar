@@ -111,7 +111,7 @@ export function momentumRig({ incline = false } = {}) {
   group.add(pump);
   box(pump, 0.13, 0.063, 0.086, 0, 0.0315, 0, 0x637d7b);
   const power = box(pump, 0.029, 0.009, 0.029, 0.038, 0.067, 0, 0xb0563a);
-  label(pump, '气源', -0.019, 0.0635, 0, 0.062, 0.022);
+  label(pump, 'مصدر الهواء', -0.019, 0.0635, 0, 0.062, 0.022);
   const hosePath = new THREE.CatmullRomCurve3([
     new THREE.Vector3(-0.53, 0.038, 0.18),
     new THREE.Vector3(-0.61, 0.022, 0.15),
@@ -142,7 +142,7 @@ export function momentumRig({ incline = false } = {}) {
     );
     box(cart, 0.023, 0.008, 0.019, 0.026, 0.016, 0.001, color);
     box(cart, FLAG_WIDTH, 0.034, 0.0025, 0, 0.031, -0.008, 0x433e39);
-    label(cart, incline ? '滑块' : (i ? '乙' : '甲') + ' 200 g', 0, 0.013, 0.002, 0.072, 0.019);
+    label(cart, incline ? 'الزالقة' : (i ? 'ب' : 'أ') + ' 200 g', 0, 0.013, 0.002, 0.072, 0.019);
     const spring = new THREE.Group();
     cart.add(spring);
     const sign = i ? -1 : 1;
@@ -179,7 +179,7 @@ export function momentumRig({ incline = false } = {}) {
       c.textBaseline = 'middle';
       c.fillStyle = '#e8dcbc';
       c.font = 'bold 66px sans-serif';
-      c.fillText((i ? '右门' : '左门') + '   Δt / ms', 34, 63);
+      c.fillText((i ? 'البوابة اليمنى' : 'البوابة اليسرى') + '   Δt / ms', 34, 63);
       c.fillStyle = '#f7a37d';
       if (incline) {
         const e = entries.at(-1);
@@ -211,7 +211,7 @@ export function momentumRig({ incline = false } = {}) {
     return { screen, draw };
   });
   box(rail, 0.19, 0.006, 0.024, 0, 0.063, 0.052, 0x778580);
-  label(rail, '10 mm 遮光片   +x →', 0, 0.067, 0.052, 0.18, 0.02);
+  label(rail, 'لوح حجب \u206610 mm\u2069   \u2066+x →\u2069', 0, 0.067, 0.052, 0.18, 0.02);
   const weight = incline ? null : box(group, 0.037, 0.015, 0.027, 0, 0, 0, 0x9c8060);
   if (weight) label(weight, '100 g', 0, 0.0077, 0, 0.034, 0.02);
   if (!incline) box(group, 0.16, 0.009, 0.074, 0.49, 0.0045, 0.16, 0x997c5a);
@@ -219,7 +219,7 @@ export function momentumRig({ incline = false } = {}) {
     ? []
     : colors.map((_, i) => {
         const o = box(group, 0.011, 0.02, 0.035, 0, 0, 0, i ? 0x839189 : 0x9b9684);
-        label(o, i ? '乙' : '甲', 0, 0.0102, 0, 0.009, 0.016);
+        label(o, i ? 'ب' : 'أ', 0, 0.0102, 0, 0.009, 0.016);
         return o;
       });
   function massAt(index) {

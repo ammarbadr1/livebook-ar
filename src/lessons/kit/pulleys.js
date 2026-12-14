@@ -8,11 +8,11 @@ import { hookWeight } from './props.js';
 import { forceMeter } from './forcemeter.js';
 
 export const RIG = {
-  direct: { n: 1, down: false, fixed: false, movable: false, label: '直接用测力计提' },
-  fixed: { n: 1, down: true, fixed: true, movable: false, label: '定滑轮' },
-  movable: { n: 2, down: false, fixed: false, movable: true, label: '动滑轮' },
-  g3: { n: 3, down: false, fixed: true, movable: true, label: '滑轮组（3 段绳子）' },
-  g2: { n: 2, down: true, fixed: true, movable: true, label: '滑轮组（2 段绳子）' },
+  direct: { n: 1, down: false, fixed: false, movable: false, label: 'الرفع بمقياس القوة مباشرة' },
+  fixed: { n: 1, down: true, fixed: true, movable: false, label: 'بكرة ثابتة' },
+  movable: { n: 2, down: false, fixed: false, movable: true, label: 'بكرة متحركة' },
+  g3: { n: 3, down: false, fixed: true, movable: true, label: 'جملة بكرات (3 أجزاء من الحبل)' },
+  g2: { n: 2, down: true, fixed: true, movable: true, label: 'جملة بكرات (جزءان من الحبل)' },
 };
 
 // 定滑轮、动滑轮半径。每段绳子都竖直（拉力竖直向上或向下，老师反馈 2026-12）：

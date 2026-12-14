@@ -5,15 +5,15 @@ export function readMeterTick(meter, hit) {
   const y = local.y + 0.4 * height;
   const angle = Math.atan2(local.x, y);
   if (Math.hypot(local.x, y) < 0.5 * height || Math.abs(angle) > 0.64)
-    return { error: '沿指针找到表盘上端的弧形刻度，点它所指的那一格。' };
+    return { error: 'تتبّع المؤشر حتى التدريجة القوسية في أعلى اللوحة، وانقر على القسم الذي يشير إليه.' };
   const tick = Math.max(0, Math.min(30, Math.round(((angle + 0.6) / 1.2) * 30)));
   const step = meter.range / 30;
   if (Math.abs(tick - meter.value / step) > 0.8)
     return {
       error:
-        '再看指针方向。这块表每小格 ' +
+        'انظر مرة أخرى إلى جهة المؤشر. كل قسم صغير في هذا المقياس ⁦' +
         step.toFixed(meter.type === 'A' ? 2 : 1) +
-        (meter.type === 'A' ? ' A。' : ' V。'),
+        (meter.type === 'A' ? ' A\u2069.' : ' V\u2069.'),
     };
   return { value: +(tick * step).toFixed(2) };
 }

@@ -130,7 +130,7 @@ export function gravityPendulumRig() {
     c.fillStyle = '#273e37'; c.textAlign = 'center'; c.textBaseline = 'middle';
     c.font = 'bold 108px monospace'; c.fillText(val + ' s', 320, 201);
     c.font = '54px sans-serif'; c.fillText(status, 320, 70);
-    key.position.y = status === '计时中' ? restY - 0.004 : restY;
+    key.position.y = status === 'التوقيت جارٍ' ? restY - 0.004 : restY;
     watchTex.needsUpdate = true;
   }
   function pose(length, angle) {

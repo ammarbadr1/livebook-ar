@@ -5,23 +5,23 @@ import { beaker, thermometer } from './kit/props.js';
 import { draggable, clamp } from './kit/interact.js';
 import { paint, polyline } from '../live/ink.js';
 
-const WATERS = [{ name: '冷水', T: 12 }, { name: '温水', T: 41 }, { name: '热水', T: 76 }];
+const WATERS = [{ name: 'ماء بارد', T: 12 }, { name: 'ماء فاتر', T: 41 }, { name: 'ماء ساخن', T: 76 }];
 const ROOM = 24;
 
 export default {
   id: 'thermometer',
-  fig: '图3.1-4',
-  title: '用温度计测量水的温度',
+  fig: '',
+  title: 'قياس درجة حرارة الماء بميزان الحرارة',
   predict: {
-    q: '把温度计插进热水里，马上读数。<br>读出的温度会怎样？',
-    hint: '课本第 60 页「实验」',
-    options: ['正好是热水的温度', '比热水的实际温度低', '比热水的实际温度高'],
+    q: 'نغمس ميزان الحرارة في ماء ساخن ونقرأ فوراً.<br>كيف تكون درجة الحرارة المقروءة؟',
+    hint: 'الحرارة والضوء والصوت · تمدد الأجسام بالحرارة',
+    options: ['تساوي درجة حرارة الماء الساخن تماماً', 'أقل من درجة الحرارة الفعلية للماء الساخن', 'أعلى من درجة الحرارة الفعلية للماء الساخن'],
     answer: 1,
   },
   conclusion: {
-    quote: '温度计的玻璃泡应该全部浸入被测的液体中，不要碰到容器底或容器壁。',
-    why: '玻璃泡浸入被测液体后要<b>稍微等一会儿</b>，待温度计的示数稳定后再读数；读数时玻璃泡要继续留在液体中，<b>视线要与温度计中的液面相平</b>——俯视读数偏大，仰视读数偏小。常用的液体温度计是根据液体热胀冷缩的规律制成的。',
-    src: '课本第 59–61 页 · 第三章 第1节 温度',
+    quote: 'يجب أن يُغمر مستودع ميزان الحرارة كله في السائل المقيس، دون أن يلمس قاع الإناء أو جداره.',
+    why: 'بعد غمر المستودع في السائل المقيس <b>ننتظر قليلاً</b> حتى تستقر القراءة ثم نقرأ؛ ويبقى المستودع في السائل أثناء القراءة، و<b>يكون النظر في مستوى سطح السائل في الأنبوب</b>؛ فالنظر من الأعلى يعطي قراءة أكبر، والنظر من الأسفل يعطي قراءة أصغر. وتعتمد موازين الحرارة السائلة الشائعة على <b>تمدد السائل بالحرارة وتقلّصه بالبرودة</b>.',
+    src: 'نموذج مُعرَّب عن مشروع Livebook',
   },
 
   create({ tag, look, back }) {
@@ -65,7 +65,7 @@ export default {
     const layout = () => {
       holder.position.set(S.x, S.y, 0);
       const pl = placement();
-      tState.loc(group, S.x + 0.03, S.y + 0.24, 0).text({ out: '在空气中', bottom: '玻璃泡碰到了杯底 ✗', wall: '玻璃泡碰到了杯壁 ✗', shallow: '玻璃泡没有全部浸入 ✗', ok: '玻璃泡全部浸入 ✓' }[pl]);
+      tState.loc(group, S.x + 0.03, S.y + 0.24, 0).text({ out: 'في الهواء', bottom: 'المستودع يلمس قاع الكأس ✗', wall: 'المستودع يلمس جدار الكأس ✗', shallow: 'المستودع غير مغمور كلياً ✗', ok: 'المستودع مغمور كلياً ✓' }[pl]);
       tState.el.style.color = pl === 'ok' ? '#2f8a4c' : pl === 'out' ? '' : '#c0392b';
       // 眼睛位置：在液柱顶端的高度，或高/低
       const top = S.y + th.yOf(S.T);
@@ -94,42 +94,42 @@ export default {
       view: { elev: 12, azim: -6, lookY: 0.5, margin: 1.22 },
       pointer,
       mount(ui) {
-        const out = readout([{ key: 't', label: '温度计示数', unit: '℃', secret: true }, { key: 'st', label: '示数' }]);
-        const eyeSel = seg('读数时，眼睛', ['仰视（偏低）', '与液面相平', '俯视（偏高）'], (_, k) => { S.eye = k - 1; layout(); if (S.eye) G.goal.done('eye'); }, { value: 1 });
-        const tb = table(['杯子', '温度/℃', '说明']);
-        const rec = buttons([{ text: '读数并记录', onClick: () => {
+        const out = readout([{ key: 't', label: 'قراءة ميزان الحرارة', unit: '℃', secret: true }, { key: 'st', label: 'القراءة' }]);
+        const eyeSel = seg('عند القراءة، العين', ['تنظر من الأسفل (قراءة أصغر)', 'في مستوى سطح السائل', 'تنظر من الأعلى (قراءة أكبر)'], (_, k) => { S.eye = k - 1; layout(); if (S.eye) G.goal.done('eye'); }, { value: 1 });
+        const tb = table(['الكأس', 'درجة الحرارة / °C', 'ملاحظة']);
+        const rec = buttons([{ text: 'اقرأ وسجّل', onClick: () => {
           const pl = placement();
-          if (pl === 'out') return ui.status('先把温度计放进一杯水里（拖动温度计）。');
-          if (pl !== 'ok') return ui.status(`不对：${{ bottom: '玻璃泡碰到了杯底，测到的不只是水温。', wall: '玻璃泡碰到了杯壁。', shallow: '玻璃泡要全部浸入被测的液体中。' }[pl]}`);
-          if (!S.stable) { G.goal.done('early'); return ui.status('示数还在变化，要等示数<b>稳定</b>后再读数。'); }
-          if (S.eye) return ui.status(`视线没有与液面相平：读出 ${reading().toFixed(0)} ℃，${S.eye > 0 ? '偏高' : '偏低'}了。`);
+          if (pl === 'out') return ui.status('ضع ميزان الحرارة أولاً في كأس ماء (اسحبه).');
+          if (pl !== 'ok') return ui.status(`غير صحيح: ${{ bottom: 'المستودع يلمس قاع الكأس، فلا يقيس حرارة الماء وحده.', wall: 'المستودع يلمس جدار الكأس.', shallow: 'يجب أن يُغمر المستودع كله في السائل المقيس.' }[pl]}`);
+          if (!S.stable) { G.goal.done('early'); return ui.status('القراءة ما زالت تتغير؛ يجب أن تنتظر حتى <b>تستقر</b> القراءة ثم تقرأ.'); }
+          if (S.eye) return ui.status(`النظر ليس في مستوى سطح السائل: قرأت \u2066${reading().toFixed(0)} °C\u2069، وهي ${S.eye > 0 ? 'أكبر' : 'أصغر'} من الصحيح.`);
           const w = WATERS[S.cup];
-          if (S.tried.has(S.cup)) return ui.status('这杯已经测过了，测另一杯。');
+          if (S.tried.has(S.cup)) return ui.status('قِست هذه الكأس من قبل؛ قِس كأساً أخرى.');
           const T = Math.round(S.T), opts = [...new Set([T, T + 2, T - 2])].sort(() => Math.random() - 0.5);
           pick.btns.forEach((b, j) => { b.hidden = j >= opts.length; b.textContent = `${opts[j]} ℃`; b.onclick = () => {
-            if (opts[j] !== T) return ui.status('再看看液柱的顶端对着哪条刻度（每小格 1 ℃）。凑近一点，视线和液柱顶端相平。');
+            if (opts[j] !== T) return ui.status('انظر مرة أخرى إلى أي خط تدريج يقابل رأس عمود السائل (كل قسم صغير درجة واحدة). اقترب قليلاً، واجعل نظرك في مستوى رأس العمود.');
             pick.el.hidden = true; back();
             S.tried.add(S.cup);
-            tb.add([w.name, T, '正确读数']);
+            tb.add([w.name, T, 'قراءة صحيحة']);
             out.reveal('t');
             if (S.tried.size >= 3) G.goal.done('three');
-            ui.status(`${w.name}的温度是 <b>${T} ℃</b>。${S.tried.size < 3 ? '再测另一杯。' : ''}`);
+            ui.status(`درجة حرارة ${w.name} <b>\u2066${T} °C\u2069</b>. ${S.tried.size < 3 ? 'قِس كأساً أخرى.' : ''}`);
           }; });
           pick.el.hidden = false; S.guard?.arm();
           if (innerWidth < 760) nearTh();
-          ui.status('视线与液柱顶端相平，读出温度计的示数（可以点“凑近看温度计”）：');
+          ui.status('اجعل نظرك في مستوى رأس عمود السائل، واقرأ ميزان الحرارة (يمكنك النقر على «اقترب من ميزان الحرارة»):');
         } }]);
         const pick = buttons([0, 1, 2].map(() => ({ text: '', ghost: true, onClick: () => {} })));
         pick.el.hidden = true;
-        S.guard = guard(pick.el, () => `${S.cup}|${S.eye}|${placement()}`, () => { back(); ui.status("温度计的位置或读数时的视线变了，刚才那道读数题作废。"); });     // 条件变了，待答的题作废
+        S.guard = guard(pick.el, () => `${S.cup}|${S.eye}|${placement()}`, () => { back(); ui.status('تغيّر موضع ميزان الحرارة أو اتجاه النظر عند القراءة، فأُلغي سؤال القراءة السابق.'); });     // 条件变了，待答的题作废
         // 凑近看液柱顶端：视线和液柱顶端相平（手机上画面小，答题时自动凑近）
         const nearTh = () => { const p = holder.position.clone().add(th.position); look([p.x, p.y + th.yOf(S.T), p.z], [0, 0, 1], 0.09, () => back()); };
-        const near = buttons([{ text: '凑近看温度计', ghost: true, onClick: nearTh }]);
-        ui.controls.append(note('拖动温度计，把它放进一杯水里。'), out.el, eyeSel.el, rec.el, pick.el, near.el);
+        const near = buttons([{ text: 'اقترب من ميزان الحرارة', ghost: true, onClick: nearTh }]);
+        ui.controls.append(note('اسحب ميزان الحرارة، وضعه في كأس ماء.'), out.el, eyeSel.el, rec.el, pick.el, near.el);
         ui.data.append(tb.el);
-        G = { out, goal: goals(ui, [['three', '正确测出冷水、温水、热水的温度'], ['early', '试试示数还没稳定时就读'], ['eye', '试试仰视或俯视读数']]) };
+        G = { out, goal: goals(ui, [['three', 'قِس درجات حرارة الماء البارد والفاتر والساخن بشكل صحيح'], ['early', 'جرّب القراءة قبل أن تستقر'], ['eye', 'جرّب القراءة بالنظر من الأسفل أو من الأعلى']]) };
         this._G = G;
-        ui.status('分度值是 1 ℃，量程是 −20 ℃ ~ 110 ℃。');
+        ui.status('أصغر تدريجة درجة واحدة، ومجال القياس من \u2066−20 °C\u2069 إلى \u2066110 °C\u2069.');
       },
       update(dt) { S.guard?.check();
         const pl = placement();
@@ -140,7 +140,7 @@ export default {
         th.setTemp(S.T);
         layout();
         const G = this._G;
-        if (G) { G.out.set('t', reading(), 1); G.out.set('st', S.stable ? '稳定了' : Math.abs(S.T - prev) > 1e-3 ? (S.T < env ? '正在上升…' : '正在下降…') : '—'); }
+        if (G) { G.out.set('t', reading(), 1); G.out.set('st', S.stable ? 'استقرت' : Math.abs(S.T - prev) > 1e-3 ? (S.T < env ? 'ترتفع…' : 'تنخفض…') : '—'); }
       },
     };
   },

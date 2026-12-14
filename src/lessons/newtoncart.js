@@ -48,14 +48,14 @@ const RACK = new THREE.Vector3(-0.3, 0, 0.21),
 const CARD_X = 0.1;
 
 const lightLoad = (m) => m <= 5 * DISC + 1e-9;
-const coastText = '槽码落地后，小车不再受拉力，匀速滑行。只取落地前的点。';
-const powerOffText = '打完点，立即断开电源。';
-const takeText = '取下纸带，读数。';
-const liveTapeText = '先断开电源，再取下纸带。';
-const heavyReason = '重槽码不比小车轻很多';
-const heavyEffect = '用 m₀g 代替拉力，这个点偏离直线。';
-const massStep = '<b>只改质量</b>：槽码固定，拉力近似不变。把一块 250 g 砝码拖到小车上。';
-const massConclusion = 'a–1/m 图上的点在过原点的拟合直线附近。数据支持加速度与小车质量近似成反比。掀开左边的<b>结论</b>看看。';
+const coastText = 'بعد أن يلامس الثقلُ الأرض لا تعود العربة مشدودة، فتتابع حركتها بسرعة ثابتة. خذ النقاط التي قبل ملامسة الأرض فقط.';
+const powerOffText = 'بعد انتهاء التنقيط افصل التيار فوراً.';
+const takeText = 'انزع الشريط الورقي واقرأه.';
+const liveTapeText = 'افصل التيار أولاً، ثم انزع الشريط.';
+const heavyReason = 'الثقل الكبير ليس أخف كثيراً من العربة';
+const heavyEffect = 'استُعمل \u2066m₀g\u2069 بدل قوة الشد، فابتعدت هذه النقطة عن المستقيم.';
+const massStep = '<b>غيّر الكتلة فقط</b>: الأثقال المعلّقة ثابتة، فقوة الشد ثابتة تقريباً. اسحب قطعة كتلة 250 غ إلى العربة.';
+const massConclusion = 'النقاط على الخط البياني \u2066a–1/m\u2069 قريبة من مستقيم يمر بالمبدأ. البيانات تؤيد أن التسارع يتناسب عكساً تقريباً مع كتلة العربة. اكشف <b>الاستنتاج</b> في اللوحة.';
 const fmt = (v, d = 1) => v.toFixed(d);
 const fmtA = (a) => (a >= 1 ? a.toFixed(2) : a.toFixed(3));
 
@@ -90,14 +90,14 @@ function posAt(p, t) {
 
 export default {
   id: 'newtoncart',
-  fig: '图4.2-2',
-  title: '探究加速度与力、质量的关系',
-  stampText: '探究',
+  fig: 'الصف التاسع · التجربة 2',
+  title: 'دراسة العلاقة بين التسارع والقوة والكتلة',
+  stampText: 'استقصاء',
   predict: {
-    q: '把木板右端垫高，不挂槽码，向左轻推带着纸带的小车。纸带上的点怎样，说明阻力刚好平衡？',
-    options: ['点距越来越小', '相邻计数点的间隔都相等', '点距越来越大'],
+    q: 'نرفع الطرف الأيمن للوح الخشبي، ولا نعلّق أي ثقل، وندفع العربة المربوطة بالشريط الورقي دفعة خفيفة نحو اليسار. كيف تكون النقاط على الشريط عندما يكون الاحتكاك موازَناً تماماً؟',
+    options: ['تتقارب النقاط أكثر فأكثر', 'المسافات بين نقاط العدّ المتتالية متساوية', 'تتباعد النقاط أكثر فأكثر'],
     answer: 1,
-    hint: '先平衡阻力，再一次只改一样：只改拉力，或只改小车质量。',
+    hint: 'وازِن الاحتكاك أولاً، ثم غيّر شيئاً واحداً في كل مرة: إما قوة الشد فقط، وإما كتلة العربة فقط.',
   },
   conclusion: {
     crops: [
@@ -105,9 +105,9 @@ export default {
       { page: 96, rect: [216.5, 53.73, 531.52, 149.76] },
     ],
     quote:
-      '如果这些点在一条过原点的直线附近，说明加速度a 与拉力F 成正比。如果不是这样，则需进一步分析。……如果检验的结果是过原点的直线，就可以判断加速度 a 与质量 m 是成反比的。',
-    why: '把木板右端垫高，调到不挂槽码时小车能拖着纸带匀速运动，阻力就平衡了；挂上槽码后，绳的拉力就是小车受的合力。槽码自己也在向下加速，绳的拉力 F = m₀(g − a) 比槽码的重力 m₀g 小（m₀ 为槽码的质量）；只有槽码的质量比小车小很多时，才能把槽码的重力当作拉力。轻槽码各组的数据支持 a 与 F 成正比。槽码固定时，数据支持 a 与小车质量近似成反比。',
-    src: '课本第 88–92 页 · 第四章 第2节 实验：探究加速度与力、质量的关系',
+      'إذا وقعت النقاط قرب مستقيم يمر بالمبدأ، فإن التسارع a يتناسب طرداً مع قوة الشد F، وإلا فيلزم تحليل إضافي. وإذا كان الخط البياني \u2066a–1/m\u2069 مستقيماً يمر بالمبدأ، أمكن الحكم بأن التسارع a يتناسب عكساً مع الكتلة m.',
+    why: 'نرفع الطرف الأيمن للوح حتى تتحرك العربة بسرعة ثابتة وهي تجرّ الشريط دون ثقل معلّق، فيكون الاحتكاك موازَناً؛ وعندما نعلّق الأثقال تكون قوة شد الخيط هي محصلة القوى المؤثرة في العربة. الثقل نفسه يتسارع نحو الأسفل، لذا فإن قوة الشد \u2066F = m₀(g − a)\u2069 أصغر من ثقله \u2066m₀g\u2069 (حيث m₀ كتلة الأثقال المعلّقة)؛ ولا يجوز اعتبار ثقل الأثقال المعلّقة قوة شد إلا إذا كانت كتلتها أصغر كثيراً من كتلة العربة. بيانات الأثقال الخفيفة تؤيد تناسب a طرداً مع F، وعند تثبيت الأثقال تؤيد البيانات تناسب a عكساً تقريباً مع كتلة العربة.',
+    src: 'المنهاج: الصف التاسع · الميكانيك والطاقة · التجربة 2 — نموذج مُعرَّب عن مشروع Livebook',
   },
   create(ctx) {
     const rig = apparatus({ low: true, powerSwitch: true });
@@ -156,12 +156,12 @@ export default {
       const mesh = new THREE.Mesh(ringGeo(0.016, DISC_H), paint(0xb58d4d));
       inked(mesh, { width: 0.7 });
       stamp(mesh, '10 g', 0.017, 0.0064, DISC_H / 2, 0.0085);
-      masses.push({ mesh, mass: DISC, h: DISC_H, label: '10 g 槽码' });
+      masses.push({ mesh, mass: DISC, h: DISC_H, label: 'ثقل 10 غ' });
     }
     const heavy = new THREE.Mesh(ringGeo(0.021, HEAVY_H), paint(0xa77b3c));
     inked(heavy, { width: 0.8 });
     stamp(heavy, '150 g', 0.022, 0.008, HEAVY_H / 2, 0.0122);
-    masses.push({ mesh: heavy, mass: HEAVY, h: HEAVY_H, label: '150 g 槽码', heavy: true });
+    masses.push({ mesh: heavy, mass: HEAVY, h: HEAVY_H, label: 'ثقل 150 غ', heavy: true });
     for (const it of masses) {
       base.add(it.mesh);
       // 槽码中间有孔：拾取用一个实心的、看不见的圆柱
@@ -308,7 +308,7 @@ export default {
       ink.fillRect(cx(-CARD_W / 2 + 0.01) + 6, mmY(26) + 8, W - 0.02 * PX_PER_M, mmY(24));
       ink.fillStyle = '#fffaf0';
       ink.fillRect(cx(-CARD_W / 2 + 0.01), mmY(26), W - 0.02 * PX_PER_M, mmY(24));
-      text('纸带（放大 4 倍）', W - 0.012 * PX_PER_M, mmY(124), 8, '#7a6c55', 'right');
+      text('الشريط الورقي (مكبَّر 4 مرات)', W - 0.012 * PX_PER_M, mmY(124), 8, '#7a6c55', 'right');
       if (tape) {
         const cps = tape.points; // 计数点在 marks 里的下标
         cps.forEach((i, k) => {
@@ -331,7 +331,7 @@ export default {
         if (tape.read && tape.a != null) {
           const n = tape.intervals.length,
             left = cx(-CARD_W / 2 + 0.014);
-          text(`T = 0.1 s　相邻间隔之差 Δx 取平均 = (${fmt(tape.intervals[n - 1])} − ${fmt(tape.intervals[0])}) ÷ ${n - 1} = ${tape.dx.toFixed(2)} mm`, left, mmY(107), 10, '#2f3a44', 'left');
+          text(`\u2066T = 0.1 s\u2069　متوسط الفرق بين المسافات المتتالية \u2066Δx = (${fmt(tape.intervals[n - 1])} − ${fmt(tape.intervals[0])}) ÷ ${n - 1} = ${tape.dx.toFixed(2)} mm\u2069`, left, mmY(107), 10, '#2f3a44', 'left');
           text(`a = Δx / T² = ${tape.dx.toFixed(2)} mm ÷ (0.1 s)² = ${fmtA(tape.a)} m/s²`, left, mmY(123), 10, '#2f3a44', 'left', 'bold');
         }
       }
@@ -439,7 +439,7 @@ export default {
       if (result === 'even' && !bar.has('balanced')) {
         bar.done('balanced');
         bar.say(
-          '点距均匀：小车匀速了，阻力平衡好了。这样挂上槽码后，槽码的拉力就是小车受的合力。<br><b>只改拉力</b>（小车质量不变）：先把一个 10 g 槽码拖到滑轮下的挂钩上。',
+          'المسافات متساوية: العربة تتحرك بسرعة ثابتة، والاحتكاك موازَن. عندما تعلّق الأثقال الآن تكون قوة شدّها هي محصلة القوى المؤثرة في العربة.<br><b>غيّر قوة الشد فقط</b> (كتلة العربة ثابتة): اسحب أولاً ثقلاً 10 غ إلى الخطاف تحت البكرة.',
           'force',
         );
       }
@@ -513,7 +513,7 @@ export default {
         plane: 'xy',
         offset: RACK.z,
         enabled: () => !loadLocked() && !it.busy && (onHook() || (it.heavy ? !heavyOnHook : rack.at(-1) === it)),
-        hint: () => (onHook() ? it.label + '：拖回台面' : it.label + '：拖到挂钩上'),
+        hint: () => (onHook() ? it.label + ': اسحبه إلى الطاولة' : it.label + ': اسحبه إلى الخطاف'),
         onStart() {
           from = onHook() ? 'hook' : 'rack';
           it.busy = true;
@@ -566,7 +566,7 @@ export default {
         plane: 'xy',
         offset: 0.21,
         enabled: () => bar.has('force') && !running && !zoomed && !weightHeld && (i === ballast || i === ballast - 1),
-        hint: () => (i < ballast ? '250 g 砝码：拖回台面' : '250 g 砝码：拖到小车上'),
+        hint: () => (i < ballast ? 'كتلة 250 غ: اسحبها إلى الطاولة' : 'كتلة 250 غ: اسحبها إلى العربة'),
         onStart() {
           weightHeld = { w, i, onCart: i < ballast, home: w.userData.home.clone(), target: cartTop() };
           if (weightHeld.onCart) {
@@ -630,9 +630,9 @@ export default {
       hint: () =>
         tied && load() > 0
           ? x < 0.01
-            ? '点一下：放车'
-            : '拖回右端，松手放车'
-          : '按住小车，向左轻推',
+            ? 'انقر: أطلِق العربة'
+            : 'اسحبها إلى الطرف الأيمن ثم أفلتها'
+          : 'اضغط على العربة وادفعها نحو اليسار',
       onStart() {
         grab = { x0: x, t0: performance.now(), t1: performance.now(), x1: x };
         held = true;
@@ -681,7 +681,7 @@ export default {
       offset: 0.036,
       keepOffset: true,
       enabled: () => !bar.has('balanced') && !running && !zoomed,
-      hint: '左右拖：调垫块高低',
+      hint: 'اسحب يميناً ويساراً: لرفع الإسفين أو خفضه',
       onStart() {
         wedgeLift = lift;
       },
@@ -715,7 +715,7 @@ export default {
           quiet({
             obj: rig.switchPick,
             enabled: () => !zoomed,
-            hint: () => (powered ? '点一下：断开电源' : '点一下：接通电源'),
+            hint: () => (powered ? 'انقر: افصل التيار' : 'انقر: شغّل التيار'),
             onTap: () => {
               powered = !powered;
               if (!powered) ranPowered = false;
@@ -726,7 +726,7 @@ export default {
           quiet({
             obj: card,
             enabled: () => !running && !zoomed && !!tape?.marks.length,
-            hint: () => powered ? liveTapeText : (tape?.run.pulled && !tape.read ? '点一下：凑近读纸带' : '点一下：凑近看纸带'),
+            hint: () => powered ? liveTapeText : (tape?.run.pulled && !tape.read ? 'انقر: اقترب لقراءة الشريط' : 'انقر: اقترب لرؤية الشريط'),
             onTap: readTape,
           }),
         ],
@@ -768,12 +768,12 @@ export default {
       steps: [
         {
           id: 'balanced',
-          title: '平衡阻力',
-          todo: '<b>平衡阻力</b>：不挂槽码。先接通电源，再按住小车向左轻推。纸带上相邻计数点的间隔都相等，小车就在匀速运动，阻力平衡好了。',
+          title: 'موازنة الاحتكاك',
+          todo: '<b>موازنة الاحتكاك</b>: دون أثقال معلّقة. شغّل التيار أولاً، ثم اضغط على العربة وادفعها نحو اليسار. إذا تساوت المسافات بين نقاط العدّ المتتالية فالعربة تتحرك بسرعة ثابتة، والاحتكاك موازَن.',
           target,
         },
-        { id: 'force', title: '只改拉力', todo: '<b>只改拉力</b>（小车质量不变）：把一个 10 g 槽码拖到滑轮下的挂钩上。', target },
-        { id: 'mass', title: '只改质量', todo: massStep, target },
+        { id: 'force', title: 'تغيير قوة الشد فقط', todo: '<b>غيّر قوة الشد فقط</b> (كتلة العربة ثابتة): اسحب ثقلاً 10 غ إلى الخطاف تحت البكرة.', target },
+        { id: 'mass', title: 'تغيير الكتلة فقط', todo: massStep, target },
       ],
     });
     // 当下这一件事（只在步骤栏里说）
@@ -783,45 +783,45 @@ export default {
       let say = null;
       if (running) {
         if (runState.t >= runState.tLand) say = coastText;
-        else if (runState.pulled) say = powered ? '小车在加速，纸带在打点。' : '小车在加速。';
-        else say = '看放大纸带：点一个个打出来。';
+        else if (runState.pulled) say = powered ? 'العربة تتسارع، والمؤقّت ينقّط على الشريط.' : 'العربة تتسارع.';
+        else say = 'انظر إلى الشريط المكبَّر: النقاط تُطبع واحدة تلو الأخرى.';
       } else if (zoomed && powered) say = liveTapeText;
       else if (!zoomed && ranPowered && powered) say = powerOffText;
       else if (!zoomed && tape?.marks.length && !tape.taken) say = powered ? liveTapeText : takeText;
       else if (pendingLoad != null) {
-        say = '基准组用的是 ' + Math.round(pendingLoad * 1000) + ' g 槽码。把挂钩上的槽码调回这个质量，再改小车质量。';
+        say = 'المجموعة المرجعية استُعمل فيها ثقل ' + Math.round(pendingLoad * 1000) + ' غ. أعِد الثقل المعلّق إلى هذه الكتلة، ثم غيّر كتلة العربة.';
       } else if (cur === 'balanced') {
-        if (result === 'nopower') say = x > 0.12 ? '先把小车拖回右端，再向左轻推。' : null;
-        else if (result === 'short') say = '点太少：小车离挡块太近。先把小车拖回右端，再向左轻推。';
+        if (result === 'nopower') say = x > 0.12 ? 'اسحب العربة أولاً إلى الطرف الأيمن، ثم ادفعها نحو اليسار.' : null;
+        else if (result === 'short') say = 'النقاط قليلة جداً: العربة قريبة جداً من المصدّ. اسحبها أولاً إلى الطرف الأيمن، ثم ادفعها نحو اليسار.';
         else if (result === 'dec')
           say = wedgeMoved
-            ? '垫高 ' + lift + ' mm。再向左轻推一次小车，看点距。'
-            : '点距越来越近：小车在减速。把垫块往里推，垫高一点，再推一次。';
+            ? 'ارتفاع الإسفين ' + lift + ' مم. ادفع العربة نحو اليسار مرة أخرى، وانظر إلى المسافات بين النقاط.'
+            : 'النقاط تتقارب: العربة تتباطأ. ادفع الإسفين إلى الداخل لترفع اللوح قليلاً، ثم ادفعها مرة أخرى.';
         else if (result === 'inc')
           say = wedgeMoved
-            ? '垫高 ' + lift + ' mm。再向左轻推一次小车，看点距。'
-            : '点距越来越远：小车在加速。把垫块往外拉，放低一点，再推一次。';
-        else if (x > 0.12) say = '先把小车拖回右端，再向左轻推。';
+            ? 'ارتفاع الإسفين ' + lift + ' مم. ادفع العربة نحو اليسار مرة أخرى، وانظر إلى المسافات بين النقاط.'
+            : 'النقاط تتباعد: العربة تتسارع. اسحب الإسفين إلى الخارج لتخفض اللوح قليلاً، ثم ادفعها مرة أخرى.';
+        else if (x > 0.12) say = 'اسحب العربة أولاً إلى الطرف الأيمن، ثم ادفعها نحو اليسار.';
       } else if (zoomed) {
-        say = tape?.read && tape.run.pulled ? recordSay || entrySay[cur] || '已记进表里。' : '看完点“回到全景”。';
-      } else if (tape?.run.pulled && !tape.read) say = '计数点太少，读不出加速度：把小车拖回右端，松手再跑一次。';
+        say = tape?.read && tape.run.pulled ? recordSay || entrySay[cur] || 'سُجّلت في الجدول.' : 'بعد أن تنتهي انقر «العودة إلى المنظر العام».';
+      } else if (tape?.run.pulled && !tape.read) say = 'نقاط العدّ قليلة جداً ولا يمكن حساب التسارع: اسحب العربة إلى الطرف الأيمن وأفلتها مرة أخرى.';
       else if (cur === 'force' || cur === 'mass') {
         const recorded = cur === 'force' ? forceData.has(load()) : massData.has(mass());
         if (!load())
-          say = cur === 'mass' ? '把槽码挂回挂钩。' : forceData.size ? '把一个 10 g 槽码拖到滑轮下的挂钩上。' : entrySay.force;
+          say = cur === 'mass' ? 'أعِد الثقل إلى الخطاف.' : forceData.size ? 'اسحب ثقلاً 10 غ إلى الخطاف تحت البكرة.' : entrySay.force;
         else if (recorded) say = recordSay || entrySay[cur];
-        else if (x > 0.01) say = '把小车拖回右端（靠近打点计时器），松手让它跑。';
-        else say = '点一下小车，放手让它跑。';
+        else if (x > 0.01) say = 'اسحب العربة إلى الطرف الأيمن (قرب المؤقّت)، ثم أفلتها لتنطلق.';
+        else say = 'انقر على العربة لتطلقها.';
       }
       if (!running && !zoomed && cur) {
-        if (result === 'nopower' && !powered) say = '没接通电源，打点计时器不打点，纸带上没有点：先接通电源，再释放小车。';
-        else if (target0() === rig.cart && !powered && (say || cur !== 'balanced')) say = '先接通电源，再释放小车。' + (say ? '<br>' + say : ''); // 刚打开时步骤栏的话里已经说了
+        if (result === 'nopower' && !powered) say = 'التيار غير موصول، فالمؤقّت لا ينقّط ولا توجد نقاط على الشريط: شغّل التيار أولاً ثم أطلق العربة.';
+        else if (target0() === rig.cart && !powered && (say || cur !== 'balanced')) say = 'شغّل التيار أولاً، ثم أطلق العربة.' + (say ? '<br>' + say : ''); // 刚打开时步骤栏的话里已经说了
       }
       bar.say(say || (cur ? null : massConclusion), cur || 'end');
     }
     const entrySay = {
       force:
-        '点距均匀：小车匀速了，阻力平衡好了。这样挂上槽码后，槽码的拉力就是小车受的合力。<br><b>只改拉力</b>（小车质量不变）：先把一个 10 g 槽码拖到滑轮下的挂钩上。',
+        'المسافات متساوية: العربة تتحرك بسرعة ثابتة، والاحتكاك موازَن. عندما تعلّق الأثقال الآن تكون قوة شدّها هي محصلة القوى المؤثرة في العربة.<br><b>غيّر قوة الشد فقط</b> (كتلة العربة ثابتة): اسحب أولاً ثقلاً 10 غ إلى الخطاف تحت البكرة.',
       mass: null,
     };
     let recordSay = null;
@@ -842,7 +842,7 @@ export default {
       massData.set(CART, forceData.get(massLoad));
       bar.done('force');
       recordSay = null;
-      entrySay.mass = '轻槽码各组的点在过原点的拟合直线附近，支持 a 与 F 成正比。表 2 先记下基准组（0.50 kg）。<br>' + massStep;
+      entrySay.mass = 'نقاط مجموعات الأثقال الخفيفة قريبة من مستقيم يمر بالمبدأ، وهذا يؤيد تناسب a طرداً مع F. يسجّل الجدول 2 أولاً المجموعة المرجعية (0.50 كغ).<br>' + massStep;
       fill();
     }
     function record(r, a) {
@@ -851,19 +851,19 @@ export default {
         heavyRun = !lightLoad(r.m);
       if (r.M === CART) {
         forceData.set(r.m, a);
-        lines.push((heavyRun ? '表 1 记下：m₀g = ' : '表 1 记下：F ≈ ') + F.toFixed(3) + ' N，a = ' + fmtA(a) + ' m/s²。');
+        lines.push((heavyRun ? 'سُجّل في الجدول 1: m₀g = ' : 'سُجّل في الجدول 1: F ≈ ') + F.toFixed(3) + ' N، a = ' + fmtA(a) + ' m/s².');
       }
       if (bar.has('force') && r.m === massLoad) {
         massData.set(r.M, a);
-        lines.push('表 2 记下：m = ' + r.M.toFixed(2) + ' kg，a = ' + fmtA(a) + ' m/s²。');
+        lines.push('سُجّل في الجدول 2: m = ' + r.M.toFixed(2) + ' kg، a = ' + fmtA(a) + ' m/s².');
       }
       if (heavyRun)
         lines.push(
-          '槽码不比小车轻很多：绳的拉力 F = m₀(g − a) ≈ ' +
+          'الثقل المعلّق ليس أخف كثيراً من العربة: قوة شد الخيط F = m₀(g − a) ≈ ' +
             (r.m * (G - a)).toFixed(2) +
-            ' N，比槽码的重力 ' +
+            ' N، وهي أصغر كثيراً من ثقله ' +
             F.toFixed(2) +
-            ' N 小得多，这个点会落在轻槽码连成的直线下方。',
+            ' N، لذا ستقع هذه النقطة تحت المستقيم الذي تشكّله نقاط الأثقال الخفيفة.',
         );
       if (!bar.has('force')) {
         const light = [...forceData.keys()].filter(lightLoad).length;
@@ -876,10 +876,10 @@ export default {
         }
         lines.push(
           heavyRun
-            ? '取下大槽码，接着用 10 g 的测。'
+            ? 'أزِل الثقل الكبير، وتابع القياس بأثقال 10 غ.'
             : light === 1
-              ? '再挂一个 10 g 槽码，测下一个拉力（至少测三个；也可以试试 150 g 的大槽码）。'
-              : '再挂一个 10 g 槽码，测第三个拉力。',
+              ? 'علّق ثقلاً آخر 10 غ وقِس عند قوة شد أخرى (ثلاث قوى على الأقل؛ ويمكنك أيضاً تجربة الثقل الكبير 150 غ).'
+              : 'علّق ثقلاً آخر 10 غ وقِس عند قوة الشد الثالثة.',
         );
       } else if (!bar.has('mass')) {
         if (massData.size >= 3) {
@@ -888,8 +888,8 @@ export default {
             finishMass();
             return;
           }
-          lines.push('a–m 图上的点连成一条弯线，很难看出是不是双曲线。点图下面的“换成 a–1/m 图”。');
-        } else if (ballast < 4) lines.push('再往小车上加一块砝码，测下一个质量（至少三种）。');
+          lines.push('النقاط على الخط البياني \u2066a–m\u2069 تشكّل منحنياً، ويصعب أن نعرف هل هو قطع زائد. انقر «التحويل إلى الخط البياني \u2066a–1/m\u2069» تحت الخط البياني.');
+        } else if (ballast < 4) lines.push('أضف قطعة كتلة أخرى إلى العربة، وقِس عند كتلة أخرى (ثلاث كتل على الأقل).');
       }
       recordSay = lines.join('<br>');
       fill();
@@ -908,7 +908,7 @@ export default {
       t1.clear();
       [...forceData.entries()]
         .sort((p, q) => p[0] - q[0])
-        .forEach(([m, a]) => t1.add([String(Math.round(m * 1000)) + (lightLoad(m) ? '' : '（重）'), (m * G).toFixed(3), fmtA(a)], { highlight: false }));
+        .forEach(([m, a]) => t1.add([String(Math.round(m * 1000)) + (lightLoad(m) ? '' : '(ثقيل)'), (m * G).toFixed(3), fmtA(a)], { highlight: false }));
       heavyTableNote.hidden = ![...forceData.keys()].some(m => !lightLoad(m));
       t2.clear();
       [...massData.entries()]
@@ -916,7 +916,7 @@ export default {
         .forEach(([M, a]) => t2.add([M.toFixed(2), (1 / M).toFixed(2), fmtA(a)], { highlight: false }));
       boxF.hidden = !forceData.size;
       boxM.hidden = !massData.size;
-      if (massLoad != null) boxM.querySelector('.cap').textContent = '表 2　槽码固定，拉力近似不变（' + Math.round(massLoad * 1000) + ' g）';
+      if (massLoad != null) boxM.querySelector('.cap').textContent = 'الجدول 2　الأثقال المعلّقة ثابتة، وقوة الشد ثابتة تقريباً (' + Math.round(massLoad * 1000) + ' g)';
       flip.btns[0].disabled = massData.size < 2;
       drawF();
       drawM();
@@ -984,7 +984,7 @@ export default {
       if (pts.length >= 3) {
         g.font = '22px sans-serif';
         g.fillStyle = '#365c80';
-        g.fillText('虚线：拟合', X(0.55), Y(chartM.y.max) + 24);
+        g.fillText('الخط المتقطع: المستقيم الأقرب للنقاط', X(0.55), Y(chartM.y.max) + 24);
       }
       g.fillStyle = '#1f6fb8';
       for (const [M, a] of pts) {
@@ -1023,7 +1023,7 @@ export default {
       flipK = flipTo = 0;
       recordSay = null;
       entrySay.mass = null;
-      if (flip) flip.btns[0].textContent = '换成 a–1/m 图';
+      if (flip) flip.btns[0].textContent = 'التحويل إلى الخط البياني \u2066a–1/m\u2069';
       bar.undo('balanced', 'force', 'mass');
       bar.say(null);
       if (ui) {
@@ -1052,9 +1052,9 @@ export default {
     const S = {};
     const switchStep = (name) => ({ name, tap: rig.switchPick });
     const takeSteps = (label) => [
-      switchStep('断开电源（' + label + '）'),
-      { name: '取下纸带，读数（' + label + '）', tap: card },
-      { name: '回到全景（' + label + '）', run: leave },
+      switchStep('افصل التيار (' + label + ')'),
+      { name: 'انزع الشريط واقرأه (' + label + ')', tap: card },
+      { name: 'العودة إلى المنظر العام (' + label + ')', run: leave },
     ];
     return {
       group: root,
@@ -1067,10 +1067,10 @@ export default {
         ui = panel;
         // 不要面板上的“还差……”：要做什么只在步骤栏里说
         bar.attach({ ...panel, need: () => {} });
-        panel.status('<b>加速度与力、质量之间有什么定量关系？</b><br>控制变量：一次只改一样。');
-        heavyTableNote = h('p', { class: 'note' }, heavyReason + '。' + heavyEffect);
-        t1 = table(['槽码 / g', '槽码重力 m₀g / N', 'a / (m·s⁻²)']);
-        t2 = table(['小车质量 m / kg', '1/m / kg⁻¹', 'a / (m·s⁻²)']);
+        panel.status('<b>ما العلاقة الكمية بين التسارع والقوة والكتلة؟</b><br>ضبط المتغيرات: نغيّر شيئاً واحداً في كل مرة.');
+        heavyTableNote = h('p', { class: 'note' }, heavyReason + '.' + heavyEffect);
+        t1 = table(['الثقل المعلّق / غ', 'ثقل الأثقال \u2066m₀g / N\u2069', 'a / (m·s⁻²)']);
+        t2 = table(['كتلة العربة \u2066m / kg\u2069', '1/m / kg⁻¹', 'a / (m·s⁻²)']);
         chartF = chart({
           x: { label: 'm₀g / N', min: 0, max: 0.5 },
           y: { label: 'a / (m·s⁻²)', min: 0, max: 0.8 },
@@ -1102,11 +1102,11 @@ export default {
         };
         flip = buttons([
           {
-            text: '换成 a–1/m 图',
+            text: 'التحويل إلى الخط البياني \u2066a–1/m\u2069',
             ghost: true,
             onClick: () => {
               flipTo = flipTo ? 0 : 1;
-              flip.btns[0].textContent = flipTo ? '换回 a–m 图' : '换成 a–1/m 图';
+              flip.btns[0].textContent = flipTo ? 'العودة إلى الخط البياني \u2066a–m\u2069' : 'التحويل إلى الخط البياني \u2066a–1/m\u2069';
               if (flipTo) {
                 toggled = true;
                 if (massData.size >= 3 && bar.has('force')) finishMass();
@@ -1116,18 +1116,18 @@ export default {
         ]);
         flip.el.dataset.keep = '1';
         const cap = (t) => h('p', { class: 'cap note' }, t);
-        boxF = h('div', { hidden: true }, cap('表 1　小车质量一定（m = 0.50 kg）'), t1.el, heavyTableNote, chartF.el);
-        boxM = h('div', { hidden: true }, cap('表 2　槽码固定，拉力近似不变'), t2.el, chartM.el, flip.el);
+        boxF = h('div', { hidden: true }, cap('الجدول 1　كتلة العربة ثابتة (\u2066m = 0.50 kg\u2069)'), t1.el, heavyTableNote, chartF.el);
+        boxM = h('div', { hidden: true }, cap('الجدول 2　الأثقال المعلّقة ثابتة، وقوة الشد ثابتة تقريباً'), t2.el, chartM.el, flip.el);
         const notes = h(
           'details',
           { class: 'more' },
-          h('summary', {}, '模型、近似和出处'),
+          h('summary', {}, 'النموذج والتقريبات والمصادر'),
           h('p', {
             class: 'fineprint',
-            html: '小车 0.50 kg，砝码每块 250 g；槽码每个 10 g，另有一个 150 g 的；挂钩质量不计，轻绳、理想滑轮。阻力按与正压力成正比算（示意值：木板右端垫高 15 mm 时恰好平衡，垫块每 5 mm 一档）。槽码落到软垫上以后绳子松了。' + coastText + '打点计时器每 0.02 s 打一个点，每 5 个点取一个计数点，T = 0.1 s；前排的纸带放大 4 倍画，间隔按 0.1 mm 读，从间隔够 10 mm 的那一段开始取。加速度由相邻间隔之差 Δx = aT² 求（取平均）。拉力 F = m₀(g − a) 比槽码的重力 m₀g 小，槽码的质量比小车小很多时才近似相等（课本第 88 页旁注）。',
+            html: 'كتلة العربة 0.50 كغ، وكل قطعة كتلة 250 غ؛ وكل ثقل معلّق 10 غ، ويوجد ثقل واحد 150 غ؛ كتلة الخطاف مهملة، والخيط خفيف والبكرة مثالية. يُحسب الاحتكاك متناسباً مع القوة الناظمية (قيمة توضيحية: يتوازن الاحتكاك تماماً عندما يُرفع الطرف الأيمن للوح 15 مم، والإسفين يتغيّر بخطوات 5 مم). بعد أن يسقط الثقل على الوسادة الطرية يرتخي الخيط.' + coastText + 'ينقّط المؤقّت نقطة كل \u20660.02 s\u2069، ونأخذ نقطة عدّ كل 5 نقاط، فيكون \u2066T = 0.1 s\u2069؛ والشريط في المقدمة مرسوم مكبَّراً 4 مرات، وتُقرأ المسافات بدقة 0.1 مم ابتداءً من المقطع الذي تبلغ فيه المسافة 10 مم. يُحسب التسارع من فرق المسافات المتتالية \u2066Δx = aT²\u2069 (بأخذ المتوسط). قوة الشد \u2066F = m₀(g − a)\u2069 أصغر من ثقل الأثقال المعلّقة \u2066m₀g\u2069، ولا يتساويان تقريباً إلا عندما تكون كتلة الأثقال أصغر كثيراً من كتلة العربة.',
           }),
         );
-        const redo = buttons([{ text: '全部重来', ghost: true, onClick: () => resetAll(true) }]);
+        const redo = buttons([{ text: 'البدء من جديد بالكامل', ghost: true, onClick: () => resetAll(true) }]);
         panel.data.append(boxF, boxM, notes, redo.el);
         fill();
         refresh();
@@ -1200,44 +1200,44 @@ export default {
           return { lift, x, tied, ballast, load: load(), result, tape, forceData, massData };
         },
         qa: qaFlow(pointer, [
-          { name: '没通电就推小车', drag: cartPick, to: flowTo.push, wait: 3 },
-          { name: '核对：没通电没有点', run: () => { if (result !== 'nopower' || runState.marks.length) throw new Error('没通电也打了点'); } },
-          { name: '拖回小车（没通电那次）', drag: cartPick, to: flowTo.back },
-          { name: '接通打点计时器', tap: rig.switchPick },
-          { name: '向左轻推小车（木板还是平的）', drag: cartPick, to: flowTo.push, wait: 3 },
-          ...takeSteps('平板试滑'),
-          { name: '垫块推进去，垫高 15 mm', drag: rig.wedge, to: flowTo.wedge15 },
-          { name: '拖回小车', drag: cartPick, to: flowTo.back },
-          switchStep('接通电源，再试滑'),
-          { name: '再推一次', drag: cartPick, to: flowTo.push, wait: 4 },
-          ...takeSteps('平衡阻力'),
-          { name: '挂一个 10 g 槽码', drag: masses[4].mesh, to: flowTo.rod },
-          switchStep('接通电源（10 g）'),
-          { name: '拖回小车并松手', drag: cartPick, to: flowTo.back, wait: 4 },
+          { name: 'دفع العربة دون تيار', drag: cartPick, to: flowTo.push, wait: 3 },
+          { name: 'تحقق: لا نقاط دون تيار', run: () => { if (result !== 'nopower' || runState.marks.length) throw new Error('ظهرت نقاط رغم عدم وجود تيار'); } },
+          { name: 'إعادة العربة (محاولة دون تيار)', drag: cartPick, to: flowTo.back },
+          { name: 'تشغيل المؤقّت', tap: rig.switchPick },
+          { name: 'دفع العربة نحو اليسار (اللوح ما زال أفقياً)', drag: cartPick, to: flowTo.push, wait: 3 },
+          ...takeSteps('تجربة الانزلاق على اللوح الأفقي'),
+          { name: 'دفع الإسفين إلى الداخل ورفع اللوح 15 مم', drag: rig.wedge, to: flowTo.wedge15 },
+          { name: 'إعادة العربة', drag: cartPick, to: flowTo.back },
+          switchStep('تشغيل التيار وإعادة تجربة الانزلاق'),
+          { name: 'الدفع مرة أخرى', drag: cartPick, to: flowTo.push, wait: 4 },
+          ...takeSteps('موازنة الاحتكاك'),
+          { name: 'تعليق ثقل 10 غ', drag: masses[4].mesh, to: flowTo.rod },
+          switchStep('تشغيل التيار (10 غ)'),
+          { name: 'إعادة العربة وإفلاتها', drag: cartPick, to: flowTo.back, wait: 4 },
           ...takeSteps('10 g'),
-          { name: '再挂一个槽码', drag: masses[3].mesh, to: flowTo.rod },
-          switchStep('接通电源（20 g）'),
-          { name: '拖回小车（20 g）', drag: cartPick, to: flowTo.back, wait: 4 },
+          { name: 'تعليق ثقل آخر', drag: masses[3].mesh, to: flowTo.rod },
+          switchStep('تشغيل التيار (20 غ)'),
+          { name: 'إعادة العربة (20 غ)', drag: cartPick, to: flowTo.back, wait: 4 },
           ...takeSteps('20 g'),
-          { name: '第三个槽码', drag: masses[2].mesh, to: flowTo.rod },
-          switchStep('接通电源（30 g）'),
-          { name: '拖回小车（30 g）', drag: cartPick, to: flowTo.back, wait: 4 },
-          { name: '读带前多挂一枚', drag: masses[1].mesh, to: flowTo.rod },
+          { name: 'الثقل الثالث', drag: masses[2].mesh, to: flowTo.rod },
+          switchStep('تشغيل التيار (30 غ)'),
+          { name: 'إعادة العربة (30 غ)', drag: cartPick, to: flowTo.back, wait: 4 },
+          { name: 'تعليق ثقل زائد قبل قراءة الشريط', drag: masses[1].mesh, to: flowTo.rod },
           ...takeSteps('30 g'),
-          { name: '核对基准组尚未锁定', run: () => {
-            if (pendingLoad !== 0.03 || massLoad != null || load() !== 0.04) throw new Error('未识别现场多挂的槽码');
+          { name: 'تحقق: المجموعة المرجعية لم تُثبَّت بعد', run: () => {
+            if (pendingLoad !== 0.03 || massLoad != null || load() !== 0.04) throw new Error('لم يُكتشف الثقل الزائد المعلّق');
           } },
-          { name: '取下多挂的槽码', drag: masses[1].mesh, to: () => new THREE.Vector3(RACK.x, 0.02, RACK.z) },
+          { name: 'إزالة الثقل الزائد', drag: masses[1].mesh, to: () => new THREE.Vector3(RACK.x, 0.02, RACK.z) },
           ...[0.75, 1, 1.25].flatMap((M, i) => [
-            { name: '加砝码到 ' + M + ' kg', drag: rig.ballast[i], to: flowTo.cart },
-            switchStep('接通电源（' + M + ' kg）'),
-            { name: '拖回小车（' + M + ' kg）', drag: cartPick, to: flowTo.back, wait: 5 },
+            { name: 'إضافة كتلة حتى ' + M + ' kg', drag: rig.ballast[i], to: flowTo.cart },
+            switchStep('تشغيل التيار (' + M + ' kg)'),
+            { name: 'إعادة العربة (' + M + ' kg)', drag: cartPick, to: flowTo.back, wait: 5 },
             ...takeSteps(M + ' kg'),
           ]),
-          { name: '核对表 2 的四组数据', run: () => {
-            if (massLoad !== 0.03 || massData.size !== 4) throw new Error('恢复基准组后未能记满四组');
+          { name: 'تحقق من المجموعات الأربع في الجدول 2', run: () => {
+            if (massLoad !== 0.03 || massData.size !== 4) throw new Error('لم تكتمل المجموعات الأربع بعد استعادة المجموعة المرجعية');
           } },
-          { name: '换成 a–1/m 图', run: () => flip.btns[0].click(), wait: 2 },
+          { name: 'التحويل إلى الخط البياني \u2066a–1/m\u2069', run: () => flip.btns[0].click(), wait: 2 },
         ]),
       },
     };

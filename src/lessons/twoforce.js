@@ -13,20 +13,20 @@ const D = 0.045, HOOKY = TY + 0.022, PR = 0.012;  // 小车挂钩离中心、挂
 
 export default {
   id: 'twoforce',
-  fig: '图8.2-3',
-  title: '探究二力平衡的条件',
-  stampText: '探究',
+  fig: '',
+  title: 'دراسة شرط توازن قوتين',
+  stampText: 'استقصاء',
   predict: {
-    q: '两个托盘里的钩码质量相等，小车静止。<br>把小车在桌面上<b>扭转一个角度</b>后释放，小车会——',
-    hint: '课本第 24 页「实验」',
-    options: ['停在扭转后的位置', '转回来', '一直转下去'],
+    q: 'كتلتا الأثقال في الكفتين متساويتان، والعربة ساكنة.<br>إذا <b>أدرنا العربة بزاوية</b> على الطاولة ثم أفلتناها، فإن العربة…',
+    hint: 'القوى والتوازن · دراسة توازن جسم تحت تأثير عدة قوى',
+    options: ['تبقى في الوضع الذي أُديرت إليه', 'تدور عائدة', 'تستمر في الدوران'],
     answer: 1,
   },
   conclusion: {
     page: 29, rect: [62, 302, 360, 368],        // 课本第 25 页
-    quote: '作用在同一物体上的两个力，如果大小相等、方向相反，并且在同一直线上，这两个力就彼此平衡。这就是二力平衡的条件。',
-    why: '两边钩码不相等时，两个拉力大小不等，小车向拉力大的一边加速运动；相等时，小车受到的两个拉力大小相等、方向相反，小车保持静止——推它一下，它就保持匀速直线运动，这也是平衡状态。把小车扭转一个角度，两个拉力虽然大小相等、方向相反，却不在同一直线上，它们使小车转动，直到两个力重新回到同一直线上。',
-    src: '课本第 24–25 页 · 第八章 第2节 二力平衡',
+    quote: 'إذا أثّرت في جسم واحد قوتان متساويتان شدةً ومتعاكستان جهةً ولهما حامل واحد، فإن القوتين متوازنتان. وهذا هو شرط توازن قوتين.',
+    why: 'عندما تكون الأثقال في الجهتين غير متساوية، تكون قوتا الشد غير متساويتين، فتتسارع العربة نحو جهة القوة الأكبر؛ وعندما تتساوى، تخضع العربة لقوتي شد متساويتين ومتعاكستين، فتبقى ساكنة؛ وإذا دفعناها تتابع حركتها مستقيمة منتظمة، وهذه أيضاً حالة توازن. وإذا أدرنا العربة بزاوية، فإن القوتين مع أنهما متساويتان ومتعاكستان، لا يكون لهما حامل واحد، فتديران العربة حتى تعود القوتان إلى حامل واحد.',
+    src: 'نموذج مُعرَّب عن مشروع Livebook',
   },
 
   create({ tag }) {
@@ -94,7 +94,7 @@ export default {
     // 按着小车的手（一开始按着，松手小车才开始动）
     const hand = hull(new THREE.Mesh(new THREE.SphereGeometry(0.011, 14, 10), paint(0xf1c7a2)), 0.0012);
     hand.scale.set(1.4, 0.7, 1); group.add(hand);
-    tag('钩码（50 g）', 'pill').loc(group, -0.13, TY + 0.005, 0.06);
+    tag('ثقل (50 غ)', 'pill').loc(group, -0.13, TY + 0.005, 0.06);
     let W = null;
     // 绳的拉力：静止或匀速时等于托盘和钩码的重力；加速时不等（下落的一边拉力小于 mg，被拉起的一边大于 mg）
     const tension = (k) => {
@@ -107,12 +107,12 @@ export default {
     const dropWeight = () => {
       fw.visible = false;
       const k = [0, 1].find((i) => fw.position.distanceTo(pans[i].g.position.clone().add(new THREE.Vector3(0, 0.03, 0))) < 0.065);
-      if (k != null && S.n[k] < 6) { S.n[k]++; S.still = 0; S.pushed = false; W?.status(`${k ? '右' : '左'}盘加了一个钩码：左盘 ${S.n[0]} 个，右盘 ${S.n[1]} 个。${S.held ? '点一下小车，松开它。' : ''}`); }
-      else if (fwFrom == null) W?.status('把钩码拖到左边或右边的<b>托盘</b>上松手。');
+      if (k != null && S.n[k] < 6) { S.n[k]++; S.still = 0; S.pushed = false; W?.status(`أُضيف ثقل إلى الكفة ${k ? 'اليمنى' : 'اليسرى'}: في الكفة اليسرى ${S.n[0]}، وفي اليمنى ${S.n[1]}. ${S.held ? 'انقر على العربة لتفلتها.' : ''}`); }
+      else if (fwFrom == null) W?.status('اسحب الثقل إلى <b>الكفة</b> اليسرى أو اليمنى وأفلته.');
     };
     const pointer = draggable(group, [
       // 小车：按住拖——左右拖是移动它，往前后拖是扭转它；松手时有速度就是“推了一下”
-      { obj: body, plane: 'xz', offset: TY + 0.02, hint: () => (S.held ? '点一下松手；按住拖可以移动、扭转小车' : '按住拖：移动、扭转小车；甩一下就是推'),
+      { obj: body, plane: 'xz', offset: TY + 0.02, hint: () => (S.held ? 'انقر لتفلتها؛ اضغط واسحب لتحريك العربة أو إدارتها' : 'اضغط واسحب: لتحريك العربة أو إدارتها؛ وحرّكها بسرعة لتدفعها'),
         onStart: (p) => { grab = p ? p.clone() : null; S.held = true; S.v = 0; S.w = 0; S.lastX = S.x; S.lastT = performance.now(); S.vx = 0; },
         onDrag: (p) => {
           if (!grab) return;
@@ -123,20 +123,20 @@ export default {
         },
         onEnd: (moved) => {
           S.dragX0 = undefined; grab = null; S.held = false; S.still = 0;
-          if (moved && Math.abs(S.vx) > 0.02) { S.v = clamp(S.vx * 0.6, -0.08, 0.08); S.pushed = true; S.pushT = 0; W?.status('你推了它一下——看它松手后怎样运动。'); }
-          if (Math.abs(S.th) > 0.15) { S.twisted = true; W?.status('扭转后松手了——看小车怎样动。'); }
-          else if (!moved) W?.status('松开了小车——看它怎样运动。');
+          if (moved && Math.abs(S.vx) > 0.02) { S.v = clamp(S.vx * 0.6, -0.08, 0.08); S.pushed = true; S.pushT = 0; W?.status('دفعتها قليلاً؛ انظر كيف تتحرك بعد الإفلات.'); }
+          if (Math.abs(S.th) > 0.15) { S.twisted = true; W?.status('أفلتّها بعد الإدارة؛ انظر كيف تتحرك العربة.'); }
+          else if (!moved) W?.status('أفلتّ العربة؛ انظر كيف تتحرك.');
         } },
       // 钩码：从盒子里拖一个到托盘上
-      { obj: boxW, plane: 'xy', offset: 0, hint: '拖一个钩码到托盘上',
+      { obj: boxW, plane: 'xy', offset: 0, hint: 'اسحب ثقلاً إلى الكفة',
         onStart: (p) => { fwFrom = null; fw.visible = true; if (p) fw.position.copy(p); },
         onDrag: (p) => fw.position.copy(p), onEnd: () => dropWeight() },
-      ...spare.map((m) => ({ obj: m, plane: 'xy', offset: 0, hint: '拖到托盘上', onStart: (p) => { fwFrom = null; fw.visible = true; if (p) fw.position.copy(p); }, onDrag: (p) => fw.position.copy(p), onEnd: () => dropWeight() })),
+      ...spare.map((m) => ({ obj: m, plane: 'xy', offset: 0, hint: 'اسحبه إلى الكفة', onStart: (p) => { fwFrom = null; fw.visible = true; if (p) fw.position.copy(p); }, onDrag: (p) => fw.position.copy(p), onEnd: () => dropWeight() })),
       // 托盘：拖走最上面的一个钩码
-      ...[0, 1].map((k) => ({ obj: pans[k].g, plane: 'xy', offset: 0, hint: () => (S.n[k] ? '拖走最上面的钩码' : '托盘（10 g）'),
+      ...[0, 1].map((k) => ({ obj: pans[k].g, plane: 'xy', offset: 0, hint: () => (S.n[k] ? 'اسحب الثقل العلوي بعيداً' : 'الكفة (10 غ)'),
         onStart: (p) => { if (!S.n[k]) { fwFrom = -1; return; } S.n[k]--; S.still = 0; S.pushed = false; fwFrom = k; fw.visible = true; if (p) fw.position.copy(p); },
         onDrag: (p) => { if (fw.visible) fw.position.copy(p); },
-        onEnd: () => { if (fwFrom === -1) return; const was = fwFrom; dropWeight(); fwFrom = null; if (was != null && !fw.visible) W?.status(`拿走了一个钩码：左盘 ${S.n[0]} 个，右盘 ${S.n[1]} 个。`); } })),
+        onEnd: () => { if (fwFrom === -1) return; const was = fwFrom; dropWeight(); fwFrom = null; if (was != null && !fw.visible) W?.status(`أُزيل ثقل: في الكفة اليسرى ${S.n[0]}، وفي اليمنى ${S.n[1]}.`); } })),
     ], { tip: tag('', 'pill') });
 
     const layout = () => {
@@ -172,30 +172,30 @@ export default {
       view: { elev: 22, azim: 0, lookY: 0.45, margin: 1.05 },
       pointer,
       mount(ui) {
-        const out = readout([{ key: 'm', label: '左盘 / 右盘钩码', span: true }, { key: 's', label: '小车', span: true }]);
-        const add = (k, d) => () => { S.n[k] = clamp(S.n[k] + d, 0, 6); S.still = 0; S.pushed = false; S.seen.delete('_'); ui.status(`左盘 ${S.n[0]} 个，右盘 ${S.n[1]} 个钩码。观察小车……`); };
-        const b1 = buttons([{ text: '左盘 +1 个', ghost: true, onClick: add(0, 1) }, { text: '左盘 −1 个', ghost: true, onClick: add(0, -1) }, { text: '右盘 +1 个', ghost: true, onClick: add(1, 1) }, { text: '右盘 −1 个', ghost: true, onClick: add(1, -1) }]);
+        const out = readout([{ key: 'm', label: 'أثقال الكفة اليسرى / اليمنى', span: true }, { key: 's', label: 'العربة', span: true }]);
+        const add = (k, d) => () => { S.n[k] = clamp(S.n[k] + d, 0, 6); S.still = 0; S.pushed = false; S.seen.delete('_'); ui.status(`في الكفة اليسرى ${S.n[0]} أثقال، وفي اليمنى ${S.n[1]}. راقب العربة…`); };
+        const b1 = buttons([{ text: 'الكفة اليسرى +1', ghost: true, onClick: add(0, 1) }, { text: 'الكفة اليسرى −1', ghost: true, onClick: add(0, -1) }, { text: 'الكفة اليمنى +1', ghost: true, onClick: add(1, 1) }, { text: 'الكفة اليمنى −1', ghost: true, onClick: add(1, -1) }]);
         const b3 = buttons([
-          { text: '松开 / 按住小车', ghost: true, onClick: () => { S.held = !S.held; S.v = 0; S.still = 0; } },
-          { text: '把小车放回中间', ghost: true, onClick: () => { S.x = 0; S.v = 0; S.th = 0; S.w = 0; S.still = 0; S.pushed = false; S.held = true; } },
-          { text: '推一下小车', ghost: true, onClick: () => { S.held = false; S.v = 0.04; S.pushed = true; S.pushT = 0; } },
-          { text: '扭转小车再释放', ghost: true, onClick: () => { S.held = false; S.th = 0.6; S.w = 0; S.twisted = true; } },
+          { text: 'أفلِت / أمسك العربة', ghost: true, onClick: () => { S.held = !S.held; S.v = 0; S.still = 0; } },
+          { text: 'أعِد العربة إلى الوسط', ghost: true, onClick: () => { S.x = 0; S.v = 0; S.th = 0; S.w = 0; S.still = 0; S.pushed = false; S.held = true; } },
+          { text: 'ادفع العربة قليلاً', ghost: true, onClick: () => { S.held = false; S.v = 0.04; S.pushed = true; S.pushT = 0; } },
+          { text: 'أدِر العربة ثم أفلتها', ghost: true, onClick: () => { S.held = false; S.th = 0.6; S.w = 0; S.twisted = true; } },
         ]);
         ui.controls.append(b1.el, b3.el);
-        ui.controls.append(note('每个钩码 50 g，托盘 10 g。也可以直接动手：<b>把桌上盒子里的钩码拖到托盘上</b>（从托盘上拖走就减少）。<b>按住小车</b>可以挪动它、往前后拖把它扭转，松手看它怎样动；按住往旁边一甩，就是推了它一下。'), out.el);
+        ui.controls.append(note('كل ثقل 50 غ، والكفة 10 غ. يمكنك أيضاً العمل باليد مباشرة: <b>اسحب الأثقال من العلبة على الطاولة إلى الكفة</b> (واسحبها من الكفة لتنقصها). و<b>اضغط على العربة</b> لتحريكها، واسحبها للأمام أو للخلف لتديرها، ثم أفلتها وانظر كيف تتحرك؛ واضغط عليها وحرّكها بسرعة إلى الجانب لتدفعها.'), out.el);
         // 每种情况的观察记进表里；四种都做过以后，学生自己说出二力平衡的条件
-        const tb = table(['两个拉力的大小', '是否在同一直线上', '小车怎样'], { note: '桌面光滑，小车受到的摩擦力可以不计。' });
+        const tb = table(['شدة القوتين', 'هل لهما حامل واحد', 'حال العربة'], { note: 'سطح الطاولة أملس، ويمكن إهمال قوة الاحتكاك المؤثرة في العربة.' });
         ui.data.append(tb.el);
         const law = buttons([0, 1, 2].map(() => ({ text: '', ghost: true, onClick: () => {} })));
         law.el.hidden = true;
         ui.controls.prepend(law.el);
-        const LAW = ['大小相等、方向相反、作用在同一直线上', '大小相等就行，方向、是否在同一直线上都没关系', '方向相反、在同一直线上，大小不一定相等'];
+        const LAW = ['متساويتان شدةً، ومتعاكستان جهةً، ولهما حامل واحد', 'يكفي أن تتساويا شدةً، ولا تهم الجهة ولا الحامل', 'متعاكستان جهةً ولهما حامل واحد، ولا يلزم أن تتساويا شدةً'];
         W = { row: (cells) => tb.add(cells), askLaw: () => {
           const sh = [0, 1, 2].sort(() => Math.random() - 0.5);
-          law.btns.forEach((b, j) => { b.textContent = LAW[sh[j]]; b.onclick = () => { if (sh[j]) return ui.status('对照表格：哪几行小车保持静止或匀速？那几行的两个拉力有什么共同点？'); law.el.hidden = true; W.goal.done('law'); ui.status('对：作用在同一物体上的两个力，如果<b>大小相等、方向相反，并且作用在同一条直线上</b>，这两个力就彼此平衡。'); }; });
-          law.el.hidden = false; ui.status('四种情况都看过了。对照表格：小车受到的两个拉力满足什么条件时，小车处于平衡状态？');
-        }, out, status: (m) => ui.status(m), goal: goals(ui, [['unequal', '两个托盘里的钩码质量不相等'], ['equal', '两个托盘里的钩码质量相等'], ['twist', '质量相等时，把小车扭转一个角度后释放'], ['push', '（平衡时）推一下小车，看它怎样运动'], ['law', '对照记录，说出二力平衡的条件']]) };
-        ui.status('桌面是光滑的。你正按着小车：左盘 2 个钩码、右盘 1 个。<b>点一下小车</b>松开它，看它怎样运动。');
+          law.btns.forEach((b, j) => { b.textContent = LAW[sh[j]]; b.onclick = () => { if (sh[j]) return ui.status('قارن الجدول: في أي الأسطر بقيت العربة ساكنة أو بسرعة ثابتة؟ وما المشترك بين القوتين في تلك الأسطر؟'); law.el.hidden = true; W.goal.done('law'); ui.status('صحيح: إذا أثّرت في جسم واحد قوتان <b>متساويتان شدةً ومتعاكستان جهةً ولهما حامل واحد</b>، فإن القوتين متوازنتان.'); }; });
+          law.el.hidden = false; ui.status('رأيت الحالات الأربع. قارن الجدول: متى تكون العربة في حالة توازن؟ وما الشرط الذي تحققه القوتان المؤثرتان فيها عندئذ؟');
+        }, out, status: (m) => ui.status(m), goal: goals(ui, [['unequal', 'كتلتا الأثقال في الكفتين غير متساويتين'], ['equal', 'كتلتا الأثقال في الكفتين متساويتان'], ['twist', 'عند تساوي الكتلتين، أدِر العربة بزاوية ثم أفلتها'], ['push', '(عند التوازن) ادفع العربة قليلاً وانظر كيف تتحرك'], ['law', 'اذكر شرط توازن قوتين بالاستناد إلى التسجيل']]) };
+        ui.status('سطح الطاولة أملس. أنت تمسك العربة الآن: في الكفة اليسرى ثقلان، وفي اليمنى ثقل واحد. <b>انقر على العربة</b> لتفلتها، وانظر كيف تتحرك.');
       },
       update(dt) {
         if (W && !S.askedLaw && ['unequal', 'equal', 'twist', 'push'].every((k) => S.seen.has(k))) { S.lawT = (S.lawT || 0) + dt; if (S.lawT > 2.5) { S.askedLaw = true; W.askLaw(); } }     // 最后一个现象看完 2.5 s 再问
@@ -218,13 +218,13 @@ export default {
         layout();
         const eq = S.n[0] === S.n[1];
         const moving = Math.abs(S.v) > 0.003;
-        W?.out.set('m', `${S.n[0]} 个（${(mL * 1000).toFixed(0)} g） / ${S.n[1]} 个（${(mR * 1000).toFixed(0)} g）`);
-        W?.out.set('s', S.held ? '被你扭着' : Math.abs(S.w) > 0.05 ? '在转动' : moving ? (eq ? '匀速直线运动' : `向${S.v > 0 ? '右' : '左'}加速运动`) : Math.abs(S.x) > 0.079 ? '撞到了桌边的挡板' : '静止');
+        W?.out.set('m', `${S.n[0]} (${(mL * 1000).toFixed(0)} غ) / ${S.n[1]} (${(mR * 1000).toFixed(0)} غ)`);
+        W?.out.set('s', S.held ? 'أنت تديرها' : Math.abs(S.w) > 0.05 ? 'تدور' : moving ? (eq ? 'حركة مستقيمة منتظمة' : `تتسارع نحو ${S.v > 0 ? 'اليمين' : 'اليسار'}`) : Math.abs(S.x) > 0.079 ? 'اصطدمت بالحاجز على حافة الطاولة' : 'ساكنة');
         if (!W) return;
-        if (!eq && moving && Math.abs(S.v) > 0.03 && !S.seen.has('unequal')) { S.seen.add('unequal'); W.goal.done('unequal'); W.row([`不相等（${T1 > T2 ? "左" : "右"}边的钩码多）`, '是', '向拉力大的一边加速，运动状态改变']); W.status(`两边钩码质量不相等：F₁ = ${T1.toFixed(2)} N，F₂ = ${T2.toFixed(2)} N。小车向拉力<b>大</b>的一边加速运动，运动状态改变了——不平衡。`); }
-        if (eq && !moving && !S.held && Math.abs(S.th) < 0.02 && Math.abs(S.x) < 0.075) { S.still += dt; if (S.still > 1.2 && !S.seen.has('equal')) { S.seen.add('equal'); W.goal.done('equal'); W.row([`相等（都是 ${T1.toFixed(2)} N）`, '是', '保持静止']); W.status(`两边相等：F₁ = F₂ = ${T1.toFixed(2)} N，方向相反，在同一直线上，小车保持<b>静止</b>。再试试推一下，或者扭转一下。`); } }
-        if (S.twisted && eq && Math.abs(S.th) < 0.05 && Math.abs(S.w) < 0.1 && !S.held) { S.twisted = false; if (!S.seen.has('twist')) { S.seen.add('twist'); W.goal.done('twist'); W.row(['相等', '扭转后<b>不在</b>同一直线上', '转回来，直到两个力在同一直线上']); W.status('扭转后，两个拉力大小相等、方向相反，但<b>不在同一直线上</b>——小车转了回来，直到两个力回到同一直线上才停住。'); } }
-        if (S.pushed && eq) { S.pushT += dt; if (S.pushT > 1.5 && moving && !S.seen.has('push')) { S.seen.add('push'); W.goal.done('push'); W.row(['相等', '是', '推一下后保持匀速直线运动']); W.status('两边平衡时推一下：小车（在碰到挡板之前）保持<b>匀速直线运动</b>——这也是平衡状态，运动状态没有改变。'); } }
+        if (!eq && moving && Math.abs(S.v) > 0.03 && !S.seen.has('unequal')) { S.seen.add('unequal'); W.goal.done('unequal'); W.row([`غير متساويتين (الأثقال في ${T1 > T2 ? 'اليسار' : 'اليمين'} أكثر)`, 'نعم', 'تتسارع نحو جهة القوة الأكبر، فتتغير حالتها الحركية']); W.status(`كتلتا الأثقال في الجهتين غير متساويتين: \u2066F₁ = ${T1.toFixed(2)} N\u2069، \u2066F₂ = ${T2.toFixed(2)} N\u2069. تتسارع العربة نحو جهة القوة <b>الأكبر</b>، فتتغير حالتها الحركية؛ أي أنها غير متوازنة.`); }
+        if (eq && !moving && !S.held && Math.abs(S.th) < 0.02 && Math.abs(S.x) < 0.075) { S.still += dt; if (S.still > 1.2 && !S.seen.has('equal')) { S.seen.add('equal'); W.goal.done('equal'); W.row([`متساويتان (كل منهما \u2066${T1.toFixed(2)} N\u2069)`, 'نعم', 'تبقى ساكنة']); W.status(`الجهتان متساويتان: \u2066F₁ = F₂ = ${T1.toFixed(2)} N\u2069، والقوتان متعاكستان ولهما حامل واحد، فتبقى العربة <b>ساكنة</b>. جرّب الآن أن تدفعها، أو تديرها.`); } }
+        if (S.twisted && eq && Math.abs(S.th) < 0.05 && Math.abs(S.w) < 0.1 && !S.held) { S.twisted = false; if (!S.seen.has('twist')) { S.seen.add('twist'); W.goal.done('twist'); W.row(['متساويتان', 'بعد الإدارة <b>ليس</b> لهما حامل واحد', 'تدور عائدة حتى يصبح للقوتين حامل واحد']); W.status('بعد الإدارة تكون القوتان متساويتين ومتعاكستين، لكن <b>ليس لهما حامل واحد</b>؛ فتدور العربة عائدة، ولا تتوقف حتى يعود للقوتين حامل واحد.'); } }
+        if (S.pushed && eq) { S.pushT += dt; if (S.pushT > 1.5 && moving && !S.seen.has('push')) { S.seen.add('push'); W.goal.done('push'); W.row(['متساويتان', 'نعم', 'بعد الدفع تتابع حركة مستقيمة منتظمة']); W.status('عند التوازن ندفعها قليلاً: تتابع العربة (قبل أن تصطدم بالحاجز) <b>حركة مستقيمة منتظمة</b>؛ وهذه أيضاً حالة توازن، فحالتها الحركية لم تتغير.'); } }
       },
       debug: { S, body, spare, pans, fw },
     };

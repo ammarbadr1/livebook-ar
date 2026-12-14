@@ -50,8 +50,8 @@ export function speedTape(base) {
     g.fillRect(0, 0, W, H);
     const color = seriesColors[index];
     const rightLabel = narrow ? LEFT + 67 * PX_MM : W - 65;
-    label('纸带 ' + (index + 1) + '　·　' + (index + 1) * 10 + ' g', 65, 83, 58, color);
-    label('放大 4 倍', rightLabel, 80, 48, '#635d50', 'right');
+    label('الشريط ' + (index + 1) + '　·　' + (index + 1) * 10 + ' g', 65, 83, 58, color);
+    label('مكبّر 4 مرات', rightLabel, 80, 48, '#635d50', 'right');
     g.fillStyle = '#fff9ea';
     g.fillRect(30, 132, W - 60, 142);
     for (const m of marks) {
@@ -76,9 +76,9 @@ export function speedTape(base) {
         g.fillRect(x - 2, Y_DOT + 10, 4, 40);
         label(String(count + k), x, 195, 50, color, 'center');
       }
-      label('第 ' + (count + 1) + ' 点　 t = ' + ((count + 1) / 10).toFixed(2) + ' s', 65, 480, 54, color);
-      label('两端相隔 0.20 s', rightLabel, 480, 48, '#4c493f', 'right');
-    } else label(reading ? '选计时起点' : '相邻打点相隔 0.02 s', 65, 480, 53, '#635d50');
+      label('النقطة ' + (count + 1) + '　 t = ' + ((count + 1) / 10).toFixed(2) + ' s', 65, 480, 54, color);
+      label('بين الطرفين \u20660.20 s\u2069', rightLabel, 480, 48, '#4c493f', 'right');
+    } else label(reading ? 'اختر نقطة بدء التوقيت' : 'بين كل نقطتين متتاليتين \u20660.02 s\u2069', 65, 480, 53, '#635d50');
     texture.needsUpdate = true;
   }
   function dotAt(x, y) {

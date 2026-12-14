@@ -134,7 +134,7 @@ export function springPhaseRig(model) {
   const releaseBoth = cylinder(carriage, 0.011, 0.009, 0, 0.022, 0.08, 0x527f88);
   releaseBoth.rotation.x = Math.PI / 2;
   block(carriage, 0.094, 0.02, 0.003, 0, 0.046, 0.08, 0xd5d3bb);
-  label(carriage, '同时放开', 0, 0.046, 0.082, 0.09, 0.018);
+  label(carriage, 'إفلات معاً', 0, 0.046, 0.082, 0.09, 0.018);
   for (const x of PHASE_BALL_X)
     wire(
       carriage,
@@ -147,7 +147,7 @@ export function springPhaseRig(model) {
       0x4a5551,
       0.001,
     );
-  const handleLabel = label(group, '共同握柄：上下拖动', 0, 0.013, 0.105, 0.16, 0.017);
+  const handleLabel = label(group, 'المقبض المشترك: اسحبه للأعلى أو للأسفل', 0, 0.013, 0.105, 0.16, 0.017);
   handleLabel.rotation.x = -Math.PI / 2;
   function pose() {
     carriage.position.y = equilibriumY - model.carriage;

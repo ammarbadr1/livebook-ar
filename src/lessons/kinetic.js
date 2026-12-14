@@ -8,26 +8,26 @@ import { woodBlock, rulerMesh } from './kit/props.js';
 import { paint, inked, hull, polyline } from '../live/ink.js';
 
 const ANG = (40 * Math.PI) / 180, HMAX = 0.32, BX = 0.1, MB = 0.1, MU = 0.4, E = 0.3, G = 9.8;
-const BALLS = [{ label: '小钢球（50 g）', m: 0.05, r: 0.0115 }, { label: '大钢球（100 g）', m: 0.1, r: 0.0145 }];
+const BALLS = [{ label: 'كرة فولاذية صغيرة (50 غ)', m: 0.05, r: 0.0115 }, { label: 'كرة فولاذية كبيرة (100 غ)', m: 0.1, r: 0.0145 }];
 const RL = HMAX / Math.sin(ANG);         // 斜槽长度
 const BS = 0.04;                          // 木块边长
 
 export default {
   id: 'kinetic',
-  fig: '图11.3-2',
-  title: '研究物体的动能跟哪些因素有关',
-  stampText: '探究',
+  fig: 'الصف التاسع · التجربة 6',
+  title: 'دراسة العوامل التي تتعلق بها الطاقة الحركية',
+  stampText: 'استقصاء',
   predict: {
-    q: '同一个钢球，分别从斜槽上 10 cm 和 30 cm 高处由静止滚下，撞击同一个木块。<br>哪一次木块被撞得远？',
-    hint: '课本第 92 页「演示」',
-    options: ['从 10 cm 高处滚下的', '从 30 cm 高处滚下的', '一样远'],
+    q: 'تتدحرج الكرة الفولاذية نفسها من السكون على مجرى مائل، مرة من ارتفاع 10 سم ومرة من 30 سم، وتصطدم بقطعة الخشب نفسها.<br>في أي مرة تُدفع قطعة الخشب أبعد؟',
+    hint: 'الميكانيك والطاقة · دراسة الطاقة الحركية',
+    options: ['عند التدحرج من ارتفاع 10 سم', 'عند التدحرج من ارتفاع 30 سم', 'المسافة نفسها'],
     answer: 1,
   },
   conclusion: {
     page: 96, rect: [160, 556, 462, 628],       // 课本第 92 页
-    quote: '大量实验表明：质量相同的物体，运动的速度越大，它的动能越大；运动速度相同的物体，质量越大，它的动能也越大。',
-    why: '木块被撞得越远，说明钢球对木块做的功越多，钢球的动能越大——这是用木块移动的距离来反映动能大小（转换法）。钢球从越高处滚下，到达水平面时速度越大；从同一高度滚下的钢球，到达水平面时的速度相同，这样就能单独比较质量的影响（控制变量法）。',
-    src: '课本第 92 页 · 第十一章 第3节 动能和势能',
+    quote: 'تبيّن تجارب كثيرة أن الأجسام المتساوية الكتلة تكون طاقتها الحركية أكبر كلما كانت سرعتها أكبر؛ والأجسام المتساوية السرعة تكون طاقتها الحركية أكبر كلما كانت كتلتها أكبر.',
+    why: 'كلما دُفعت قطعة الخشب أبعد، دلّ ذلك على أن الكرة بذلت عليها شغلاً أكبر، وأن طاقة الكرة الحركية أكبر؛ وهكذا نعبّر عن الطاقة الحركية بالمسافة التي تقطعها قطعة الخشب (طريقة التحويل). وكلما تدحرجت الكرة من ارتفاع أكبر كانت سرعتها عند الوصول إلى السطح الأفقي أكبر؛ والكرات التي تتدحرج من الارتفاع نفسه تصل إلى السطح الأفقي بالسرعة نفسها، فنستطيع أن نقارن أثر الكتلة وحده (ضبط المتغيرات).',
+    src: 'المنهاج: الصف التاسع · الميكانيك والطاقة · التجربة 6 — نموذج مُعرَّب عن مشروع Livebook',
   },
 
   create({ tag }) {
@@ -104,7 +104,7 @@ export default {
       onEnd: () => { if (S.h >= 0.03) release(); },
     }]);
     let choices = { el: {} };
-    const release = () => { S.mode = 'ramp'; S.v = 0; S.bx = BX; S.bv = 0; S.hit = false; W?.status(`钢球从 ${(S.h * 100).toFixed(0)} cm 高处由静止滚下……`); };
+    const release = () => { S.mode = 'ramp'; S.v = 0; S.bx = BX; S.bv = 0; S.hit = false; W?.status(`تتدحرج الكرة من السكون من ارتفاع ${(S.h * 100).toFixed(0)} سم…`); };
 
     return {
       group: outer,
@@ -112,37 +112,37 @@ export default {
       view: { elev: 16, azim: 0, lookY: 0.35, margin: 1.2 },
       pointer,
       mount(ui) {
-        const bsel = seg('钢球', BALLS.map((b) => b.label), (_, k) => { S.b = k; S.mode = 'hold'; S.bx = BX; place(); });
+        const bsel = seg('الكرة', BALLS.map((b) => b.label), (_, k) => { S.b = k; S.mode = 'hold'; S.bx = BX; place(); });
         choices = buttons([0, 1, 2].map((j) => ({ text: '', ghost: true, onClick: () => answer(j) })));
         choices.el.hidden = true;
-        S.guard = guard(choices.el, () => `${S.mode}|${S.bx}|${S.b}|${S.h}`, () => { cur = null; ui.status("钢球又放了一次（或换了条件），刚才那道读数题作废。"); });     // 条件变了，待答的题作废
-        const tb = table(['钢球', '高度 h/cm', '木块移动的距离 s/cm']);
+        S.guard = guard(choices.el, () => `${S.mode}|${S.bx}|${S.b}|${S.h}`, () => { cur = null; ui.status('أُطلقت الكرة مرة أخرى (أو تغيّرت الشروط)، فأُلغي سؤال القراءة السابق.'); });     // 条件变了，待答的题作废
+        const tb = table(['الكرة', 'الارتفاع h / سم', 'مسافة انتقال قطعة الخشب s / سم']);
         let cur = null;
         const ask = () => {
-          if (S.mode !== 'done') return ui.status('等木块停下来再读。');
+          if (S.mode !== 'done') return ui.status('انتظر حتى تتوقف قطعة الخشب ثم اقرأ.');
           const s = Math.round((S.bx - BX) * 200) / 2;
           const opts = [...new Set([s, +(s + 2).toFixed(1), +(Math.max(0.5, s - 2)).toFixed(1)])].sort(() => Math.random() - 0.5);
           cur = { s, opts };
           choices.btns.forEach((b, j) => { b.hidden = j >= opts.length; b.textContent = `${opts[j]} cm`; });
           choices.el.hidden = false; S.guard?.arm();
-          ui.status('看水平面上的刻度尺：木块从原来的位置（虚线框）移动了多少？读到 0.5 cm。');
+          ui.status('انظر إلى المسطرة على السطح الأفقي: كم انتقلت قطعة الخشب عن موضعها الأصلي (الإطار المتقطع)؟ اقرأ حتى 0.5 سم.');
         };
         const answer = (j) => {
           if (!cur) return;
-          if (cur.opts[j] !== cur.s) return ui.status('比较木块现在的左边和虚线框的左边，看刻度尺上差了多少。');
+          if (cur.opts[j] !== cur.s) return ui.status('قارن الحافة اليسرى لقطعة الخشب الآن بالحافة اليسرى للإطار المتقطع، وانظر كم الفرق على المسطرة.');
           choices.el.hidden = true;
           S.rows.push({ b: S.b, h: Math.round(S.h * 100), s: cur.s });
-          tb.add([BALLS[S.b].label.replace(/（.*/, ''), String(Math.round(S.h * 100)), cur.s.toFixed(1)]);
+          tb.add([BALLS[S.b].label.replace(/\s*\(.*/, ''), String(Math.round(S.h * 100)), cur.s.toFixed(1)]);
           const R = S.rows;
           if ([0, 1].some((b) => new Set(R.filter((x) => x.b === b).map((x) => x.h)).size >= 2)) W.goal.done('speed');
           if (R.some((x) => R.some((y) => y.b !== x.b && y.h === x.h))) W.goal.done('mass');
-          ui.status(`记下了：s = ${cur.s.toFixed(1)} cm。`);
+          ui.status(`سُجّل: s = ${cur.s.toFixed(1)} سم.`);
           cur = null;
         };
-        ui.controls.append(note('<b>拖着钢球沿斜槽往上放</b>，松手它就滚下来。左边的竖尺量高度 h。'), bsel.el, buttons([{ text: '读 s 并记录…', onClick: ask }, { text: '从刚才的高度再放一次', ghost: true, onClick: () => { S.u = S.h / Math.sin(ANG); release(); } }]).el, choices.el);
+        ui.controls.append(note('<b>اسحب الكرة إلى أعلى المجرى المائل</b>، وعندما تفلتها تتدحرج. المسطرة الشاقولية على اليسار تقيس الارتفاع h.'), bsel.el, buttons([{ text: 'اقرأ s وسجّلها…', onClick: ask }, { text: 'أطلِقها مرة أخرى من الارتفاع السابق', ghost: true, onClick: () => { S.u = S.h / Math.sin(ANG); release(); } }]).el, choices.el);
         ui.data.append(tb.el);
-        W = { status: (m) => ui.status(m), goal: goals(ui, [['speed', '同一个钢球，从不同的高度滚下'], ['mass', '质量不同的钢球，从同一高度滚下']]) };
-        ui.status('拖着钢球放到斜槽上某个高度，松手。');
+        W = { status: (m) => ui.status(m), goal: goals(ui, [['speed', 'الكرة نفسها تتدحرج من ارتفاعات مختلفة'], ['mass', 'كرتان مختلفتا الكتلة تتدحرجان من الارتفاع نفسه']]) };
+        ui.status('اسحب الكرة إلى ارتفاع ما على المجرى المائل، ثم أفلتها.');
       },
       update(dt) { S.guard?.check();
         const h = Math.min(dt, 1 / 30) * 0.6;    // 慢放
@@ -162,7 +162,7 @@ export default {
           if (S.hit) {
             S.bx += S.bv * h; S.bv = Math.max(0, S.bv - MU * G * h);
             if (S.x + R > S.bx - BS / 2) { S.x = S.bx - BS / 2 - R; S.v = Math.min(S.v, S.bv); }
-            if (S.bv === 0 && S.v < 0.02) { S.mode = 'done'; W?.status('木块停下了。看刻度尺，点“读 s 并记录…”。'); }
+            if (S.bv === 0 && S.v < 0.02) { S.mode = 'done'; W?.status('توقفت قطعة الخشب. انظر إلى المسطرة، وانقر «اقرأ s وسجّلها…».'); }
           }
         }
         place();

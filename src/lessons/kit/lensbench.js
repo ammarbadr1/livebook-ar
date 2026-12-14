@@ -41,8 +41,8 @@ export function lensRays({ u, h, f, lensH = 0.06, span = 0.6, left = 0.05 }) {
 
 /** 像的文字描述 */
 export function describeImage(u, f) {
-  if (Math.abs(u - f) < 0.002) return { text: '不成像（光线平行射出）', real: null };
+  if (Math.abs(u - f) < 0.002) return { text: 'لا يتشكل خيال (تخرج الأشعة متوازية)', real: null };
   const { v, m, real } = lensImage(u, f);
-  const size = Math.abs(Math.abs(m) - 1) < 0.04 ? '等大' : Math.abs(m) > 1 ? '放大' : '缩小';
-  return { text: `${m < 0 ? '倒立' : '正立'}、${size}的${real ? '实' : '虚'}像`, real, size, upright: m > 0, v, m };
+  const size = Math.abs(Math.abs(m) - 1) < 0.04 ? 'مساوٍ للجسم' : Math.abs(m) > 1 ? 'مكبّر' : 'مصغّر';
+  return { text: `خيال ${real ? 'حقيقي' : 'وهمي'} ${m < 0 ? 'مقلوب' : 'معتدل'} ${size}`, real, size, upright: m > 0, v, m };
 }

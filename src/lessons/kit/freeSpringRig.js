@@ -106,7 +106,7 @@ export function freeSpringRig(model) {
   screen.rotation.x = -Math.PI / 2;
   watch.add(screen);
   const key = block(watch, 0.026, 0.009, 0.016, 0, 0.045, 0.021, 0xa66c43);
-  const name = label(group, '停表', 0.08, 0.013, 0.107, 0.04, 0.014);
+  const name = label(group, 'ساعة الإيقاف', 0.08, 0.013, 0.107, 0.04, 0.014);
   name.rotation.x = -Math.PI / 2;
   let digits;
   function display(seconds) {

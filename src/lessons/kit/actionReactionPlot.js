@@ -36,10 +36,10 @@ export function forcePlot() {
     };
     const bg = '#f6f5e9', ink = '#263f3d', blue = '#18685f', copper = '#984820';
     g.fillStyle = bg; g.fillRect(0, 0, W, H);
-    label('拉力随时间的变化', 38, 53, 35, ink, 'left', true);
-    label('课本第 70 页 · 力传感器示意 · 向右为正', right, 53, 28, ink, 'right');
-    label('B 受 A 的拉力 F', left + 126, 94, 29, blue, 'left', true);
-    label('A 受 B 的拉力 F′', W * 0.54 + 35, 94, 29, copper, 'left', true);
+    label('تغيّر قوة الشد مع الزمن', 38, 53, 35, ink, 'left', true);
+    label('رسم توضيحي لمستشعر القوة · الاتجاه نحو اليمين موجب', right, 53, 28, ink, 'right');
+    label('قوة شد A في B: F', left + 126, 94, 29, blue, 'left', true);
+    label('قوة شد B في A: \u2066F′\u2069', W * 0.54 + 35, 94, 29, copper, 'left', true);
     g.lineWidth = 5; g.strokeStyle = blue; line(left + 91, 84, left + 117, 84);
     g.strokeStyle = copper; line(W * 0.54, 84, W * 0.54 + 26, 84);
     for (let n = -5; n <= 5; n++) {
@@ -53,8 +53,8 @@ export function forcePlot() {
       line(x, top, x, bottom);
       if (t % 2 === 0) label(String(t), x, bottom + 32, 27, ink, 'center');
     }
-    label('拉力 / N', 12, 95, 26, ink);
-    label('时间 / s', right, H - 10, 27, ink, 'right');
+    label('قوة الشد \u2066/ N\u2069', 12, 95, 26, ink);
+    label('الزمن \u2066/ s\u2069', right, H - 10, 27, ink, 'right');
     g.save(); g.beginPath(); g.rect(left - 3, top - 5, right - left + 6, bottom - top + 10); g.clip();
     for (const [key, color] of [['b', blue], ['a', copper]]) {
       g.strokeStyle = color; g.lineWidth = 5; g.lineJoin = g.lineCap = 'round'; g.beginPath();

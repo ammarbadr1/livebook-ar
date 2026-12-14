@@ -61,7 +61,7 @@ export function interferenceRig(tank) {
     g.textAlign = 'left';
     g.fillText(caption, 24, 48);
     g.font = '37px sans-serif';
-    g.fillText(recording ? '记录中 · 约 5 个周期' : '点水面选择 P，再点红环记录', 24, 92);
+    g.fillText(recording ? 'التسجيل جارٍ · نحو 5 أدوار' : 'انقر على سطح الماء لتختار P، ثم انقر على الحلقة الحمراء لتسجّل', 24, 92);
     const L = 45,
       R = 1060,
       T = 125,

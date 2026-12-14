@@ -24,19 +24,19 @@ function clack() {
 
 export default {
   id: 'avgspeed',
-  fig: '图1.4-2',
-  title: '测量小车运动的平均速度',
-  stampText: '测量',
+  fig: '',
+  title: 'قياس السرعة الوسطية لعربة',
+  stampText: 'قياس',
   predict: {
-    q: '小车从斜面顶端由静止滑下。<br>它在上半段路程和下半段路程的平均速度，哪个大？',
-    hint: '课本第 25–26 页「实验」',
-    options: ['上半段大', '下半段大', '一样大'],
+    q: 'تنزلق عربة من السكون من أعلى سطح مائل.<br>أي السرعتين الوسطيتين أكبر: في النصف الأول من المسافة أم في النصف الثاني؟',
+    hint: 'الحركة والميكانيك · قياس الزمن وحساب السرعة الوسطية',
+    options: ['في النصف الأول أكبر', 'في النصف الثاني أكبر', 'متساويتان'],
     answer: 1,
   },
   conclusion: {
-    quote: '在变速直线运动中，常用平均速度 v = s/t 来粗略地描述运动的快慢。',
-    why: '用刻度尺测路程 <i>s</i>、用停表测时间 <i>t</i>，由 <i>v</i> = <i>s</i>/<i>t</i> 算出平均速度。小车沿斜面下滑时越来越快：下半段的平均速度 <i>v</i><sub>3</sub> = (<i>s</i><sub>1</sub> − <i>s</i><sub>2</sub>)/(<i>t</i><sub>1</sub> − <i>t</i><sub>2</sub>) 大于上半段的 <i>v</i><sub>2</sub>。按停表总有反应时间，所以每次测得的时间略有不同，可以多测几次取平均；斜面坡度小一些，小车运动的时间长，时间测得更准。如果把小车从斜面中部释放，测出的就不是“下半段”的平均速度——那时小车在中点的速度是零。',
-    src: '课本第 25–26 页 · 第一章 第4节 速度的测量',
+    quote: 'في الحركة المستقيمة المتغيرة نستعمل عادة السرعة الوسطية \u2066v = s/t\u2069 لنصف سرعة الحركة تقريبياً.',
+    why: 'نقيس المسافة <i>s</i> بالمسطرة والزمن <i>t</i> بساعة الإيقاف، ونحسب السرعة الوسطية من \u2066<i>v</i> = <i>s</i>/<i>t</i>\u2069. تنزلق العربة على السطح المائل بسرعة متزايدة: السرعة الوسطية في النصف الثاني \u2066<i>v</i><sub>3</sub> = (<i>s</i><sub>1</sub> − <i>s</i><sub>2</sub>)/(<i>t</i><sub>1</sub> − <i>t</i><sub>2</sub>)\u2069 أكبر من سرعة النصف الأول \u2066<i>v</i><sub>2</sub>\u2069. وللضغط على ساعة الإيقاف زمن رد فعل دائماً، لذا يختلف الزمن المقيس قليلاً في كل مرة، ويمكن تكرار القياس وأخذ المتوسط؛ وإذا كان ميل السطح صغيراً طال زمن حركة العربة فقيس بدقة أكبر. وإذا أُفلتت العربة من منتصف السطح، فالقيمة المقيسة ليست السرعة الوسطية «للنصف الثاني»؛ لأن سرعة العربة عند المنتصف تكون عندئذ صفراً.',
+    src: 'نموذج مُعرَّب عن مشروع Livebook',
   },
 
   create({ tag, look, back }) {
@@ -92,11 +92,11 @@ export default {
       const a = ((t % 30) / 30) * Math.PI * 2;             // 秒针 30 s 一圈
       g.strokeStyle = '#d23b2b'; g.lineWidth = 5; g.beginPath(); g.moveTo(128, 128); g.lineTo(128 + Math.sin(a) * 100, 128 - Math.cos(a) * 100); g.stroke();
       g.fillStyle = '#1d2433'; g.font = 'bold 44px Menlo, monospace'; g.textAlign = 'center'; g.fillText(t.toFixed(1), 128, 190);
-      g.font = '22px sans-serif'; g.fillText(run ? '计时中…' : 's', 128, 222);
+      g.font = '22px sans-serif'; g.fillText(run ? 'التوقيت جارٍ…' : 's', 128, 222);
       face.needsUpdate = true;
     };
     drawWatch(0, false);
-    tag('停表（点它）', 'pill').loc(group, 0.02, 0.0, 0.11);
+    tag('ساعة الإيقاف (انقر عليها)', 'pill').loc(group, 0.02, 0.0, 0.11);
 
     const S = { plate: 'end', start: 0, s: 0, v: 0, t: 0, moving: false, timing: false, watch: 0, data: {}, hit: false, rows: [], n: 0, last: '' };
     // 停表旁的小卡片：这一次（第几次）测得的路程、时间、平均速度；不采用的写明原因
@@ -114,26 +114,26 @@ export default {
     const release = () => {
       if (S.moving || S.timing) return;
       S.s = S.start; S.v = 0; S.t = 0; S.watch = 0; S.moving = true; S.timing = true; S.hit = false; G?.ask?.hide();
-      status('小车下滑了，停表开始走……听到“啪”的一声（小车撞上金属片）就<b>点停表</b>。');
+      status('انزلقت العربة، وبدأت ساعة الإيقاف… عندما تسمع «طق» (اصطدام العربة بالصفيحة المعدنية) <b>انقر على ساعة الإيقاف</b>.');
     };
     const stopWatch = () => {
-      if (!S.timing) { if (!S.moving) { S.watch = 0; S.s = S.start; layout(); status('停表清零了，小车放回原处。'); } return; }
+      if (!S.timing) { if (!S.moving) { S.watch = 0; S.s = S.start; layout(); status('صُفّرت ساعة الإيقاف، وأُعيدت العربة إلى مكانها.'); } return; }
       S.timing = false;
       if (!S.hit) {
-        S.n++; S.last = `第 ${S.n} 次：不采用（车还没到金属片就按了停表）`;
-        G?.tb.add([`第 ${S.n} 次 · 不采用：车还没到金属片就按了停表`, '—', S.watch.toFixed(1), '—']);
-        status(`小车还没到金属片你就按了停表（${S.watch.toFixed(1)} s），这次<b>不采用</b>：测到的不是走完这段路程的时间。等它停下，点停表清零再来。`); return;
+        S.n++; S.last = `المرة ${S.n}: مرفوضة (ضغطت الساعة قبل أن تصل العربة إلى الصفيحة المعدنية)`;
+        G?.tb.add([`المرة ${S.n} · مرفوضة: ضغطت الساعة قبل أن تصل العربة إلى الصفيحة المعدنية`, '—', S.watch.toFixed(1), '—']);
+        status(`ضغطت ساعة الإيقاف قبل أن تصل العربة إلى الصفيحة المعدنية (\u2066${S.watch.toFixed(1)} s\u2069)، فهذه المرة <b>مرفوضة</b>: الزمن المقيس ليس زمن قطع هذه المسافة. انتظر حتى تتوقف العربة، وانقر على الساعة لتصفيرها ثم أعِد.`); return;
       }
       const late = S.watch - S.hitT;
       G?.record({ s: plateS() - S.start, t: +S.watch.toFixed(1), late });
     };
     const pointer = draggable(incline, [
-      { obj: cb, plane: 'xy', offset: 0, hint: () => (S.moving ? '' : '点一下：释放小车；左右拖：放到顶端或中点'), keepOffset: false,
+      { obj: cb, plane: 'xy', offset: 0, hint: () => (S.moving ? '' : 'انقر: أطلِق العربة؛ اسحب يميناً ويساراً: ضعها في الأعلى أو في المنتصف'), keepOffset: false,
         onStart: (p) => { S.dragFrom = p?.x; S.dragged = false; },
         onDrag: (p) => { if (S.moving || S.timing) return; S.dragged = true; const x = clamp(p.x / SCALE, 0, LEN * 0.6); S.start = x > LEN / 4 ? LEN / 2 : 0; S.s = S.start; layout(); },
-        onEnd: (moved) => { if (!moved || !S.dragged) release(); else status(S.start ? '小车放在了斜面<b>中点</b>（车头对着 40 cm）。' : '小车放在了斜面<b>顶端</b>（车头对着 0）。'); } },
-      { obj: plate, plane: 'xy', offset: 0, hint: '左右拖：放到斜面底端或中点', onDrag: (p) => { if (S.moving) return; S.plate = p.x / SCALE < LEN * 0.75 ? 'mid' : 'end'; layout(); } },
-    ], { tip: tag('', 'pill'), taps: [{ obj: ruler, hint: '点一下：凑近看刻度尺', onTap: () => { const x = plateS() * SCALE; const w = incline.localToWorld(new THREE.Vector3(x, 0, 0.03)); const l = group.worldToLocal(w); look([l.x - 0.03, l.y, l.z], [0, 0.6, 0.8], 0.16, () => back()); } }] });
+        onEnd: (moved) => { if (!moved || !S.dragged) release(); else status(S.start ? 'وُضعت العربة في <b>منتصف</b> السطح المائل (مقدمتها مقابل 40 سم).' : 'وُضعت العربة في <b>أعلى</b> السطح المائل (مقدمتها مقابل الصفر).'); } },
+      { obj: plate, plane: 'xy', offset: 0, hint: 'اسحب يميناً ويساراً: ضعها في أسفل السطح المائل أو في منتصفه', onDrag: (p) => { if (S.moving) return; S.plate = p.x / SCALE < LEN * 0.75 ? 'mid' : 'end'; layout(); } },
+    ], { tip: tag('', 'pill'), taps: [{ obj: ruler, hint: 'انقر: اقترب من المسطرة', onTap: () => { const x = plateS() * SCALE; const w = incline.localToWorld(new THREE.Vector3(x, 0, 0.03)); const l = group.worldToLocal(w); look([l.x - 0.03, l.y, l.z], [0, 0.6, 0.8], 0.16, () => back()); } }] });
     const watchPick = { down: (ray) => { if (ray.intersectObject(watch, true).length) { stopWatch(); return true; } return pointer.down(ray); }, move: (r) => pointer.move(r), up: (r) => pointer.up(r), items: pointer.items };
 
     return {
@@ -143,11 +143,11 @@ export default {
       pointer: watchPick,
       debug: { S },
       mount(ui) {
-        const out = readout([{ key: 's', label: '路程（刻度尺）', unit: 'm' }, { key: 't', label: '时间（停表）', unit: 's' }, { key: 'v', label: '平均速度 <i>v</i> = <i>s</i>/<i>t</i>', unit: 'm/s', span: true }]);
-        const pl = seg('金属片放在', ['斜面底端（测全程 s₁）', '斜面中点（测上半段 s₂）'], (_, k) => { S.plate = k ? 'mid' : 'end'; layout(); });
-        const st = seg('小车从哪里释放', ['斜面顶端', '斜面中点'], (_, k) => { S.start = k ? LEN / 2 : 0; S.s = S.start; layout(); });
-        const btn = buttons([{ text: '▶ 释放小车（停表开始走）', onClick: release }, { text: '⏱ 按停表', onClick: stopWatch }]);
-        const tb = table(['', '路程 s/m', '时间 t/s', '平均速度 v/(m·s⁻¹)'], { note: '时间是你自己按停表测的；多做几次，每次会略有不同。' });
+        const out = readout([{ key: 's', label: 'المسافة (المسطرة)', unit: 'm' }, { key: 't', label: 'الزمن (ساعة الإيقاف)', unit: 's' }, { key: 'v', label: 'السرعة الوسطية \u2066<i>v</i> = <i>s</i>/<i>t</i>\u2069', unit: 'm/s', span: true }]);
+        const pl = seg('موضع الصفيحة المعدنية', ['أسفل السطح المائل (لقياس المسافة كلها \u2066s₁\u2069)', 'منتصف السطح المائل (لقياس النصف الأول \u2066s₂\u2069)'], (_, k) => { S.plate = k ? 'mid' : 'end'; layout(); });
+        const st = seg('من أين تُطلَق العربة', ['أعلى السطح المائل', 'منتصف السطح المائل'], (_, k) => { S.start = k ? LEN / 2 : 0; S.s = S.start; layout(); });
+        const btn = buttons([{ text: '▶ أطلِق العربة (تبدأ ساعة الإيقاف)', onClick: release }, { text: '⏱ اضغط ساعة الإيقاف', onClick: stopWatch }]);
+        const tb = table(['', 'المسافة \u2066s/m\u2069', 'الزمن \u2066t/s\u2069', 'السرعة الوسطية \u2066v/(m·s⁻¹)\u2069'], { note: 'الزمن تقيسه أنت بالضغط على ساعة الإيقاف؛ كرّر عدة مرات، وستختلف القيمة قليلاً في كل مرة.' });
         const ask = buttons([0, 1, 2].map(() => ({ text: '', ghost: true, onClick: () => {} })));
         ask.el.hidden = true;
         const q = (text, right, wrongs, fmt, hint, ok) => {
@@ -157,57 +157,57 @@ export default {
         };
         G = {
           out, tb, ui, ask: { hide: () => (ask.el.hidden = true) },
-          goal: goals(ui, [['full', '测出全程的平均速度 v₁'], ['half', '测出上半段的平均速度 v₂'], ['v3', '算出下半段的平均速度 v₃'], ['mid', '试试从斜面中点释放小车']]),
+          goal: goals(ui, [['full', 'قِس السرعة الوسطية في المسافة كلها \u2066v₁\u2069'], ['half', 'قِس السرعة الوسطية في النصف الأول \u2066v₂\u2069'], ['v3', 'احسب السرعة الوسطية في النصف الثاني \u2066v₃\u2069'], ['mid', 'جرّب إطلاق العربة من منتصف السطح المائل']]),
           record: ({ s, t, late }) => {
-            const name = S.start > 0 ? '中点释放' : S.plate === 'end' ? '全程' : '上半段';
+            const name = S.start > 0 ? 'الإطلاق من المنتصف' : S.plate === 'end' ? 'المسافة كلها' : 'النصف الأول';
             const startCm = S.start * 100, endCm = plateS() * 100;
             // 先读路程：车头从哪个刻度出发、到金属片是哪个刻度
-            q(`停表：${t.toFixed(1)} s（你的反应慢了约 ${late.toFixed(2)} s）。看刻度尺：小车车头从 ${startCm.toFixed(0)} cm 出发，金属片在哪个刻度？<b>路程 s = ?</b>`, s, [endCm / 100, s + CAR], (x) => `${x.toFixed(2)} m`,
-              `路程是车头从出发到撞上金属片走过的距离：金属片的刻度减去出发时车头的刻度。`, () => {
+            q(`ساعة الإيقاف: \u2066${t.toFixed(1)} s\u2069 (تأخّر رد فعلك نحو \u2066${late.toFixed(2)} s\u2069). انظر إلى المسطرة: انطلقت مقدمة العربة من ${startCm.toFixed(0)} سم، فعند أي تدريجة الصفيحة المعدنية؟ <b>المسافة \u2066s = ?\u2069</b>`, s, [endCm / 100, s + CAR], (x) => `${x.toFixed(2)} m`,
+              `المسافة هي ما قطعته مقدمة العربة من الانطلاق حتى الاصطدام بالصفيحة: تدريجة الصفيحة ناقص تدريجة مقدمة العربة عند الانطلاق.`, () => {
                 out.set('s', s, 2); out.set('t', t, 1);
                 const v = s / t;
-                q(`s = ${s.toFixed(2)} m，t = ${t.toFixed(1)} s。<b>平均速度 v = ?</b>`, v, [t / s, s * t], (x) => `${x.toFixed(2)} m/s`, 'v = s ÷ t（路程除以时间）。', () => {
+                q(`\u2066s = ${s.toFixed(2)} m\u2069، \u2066t = ${t.toFixed(1)} s\u2069. <b>السرعة الوسطية \u2066v = ?\u2069</b>`, v, [t / s, s * t], (x) => `${x.toFixed(2)} m/s`, '\u2066v = s ÷ t\u2069 (المسافة مقسومة على الزمن).', () => {
                   out.set('v', v, 2);
                   // 停表按晚了很多：照样记下（这是真实的数据），但标出来，后面不能拿它证明规律
                   const bad = late > BAD_LATE;
                   S.n++;
-                  tb.add([`第 ${S.n} 次 · ${name}` + (bad ? `（不采用：停表晚按了约 ${late.toFixed(1)} s，时间偏大）` : ''), s.toFixed(2), t.toFixed(1), bad ? '—' : v.toFixed(2)]);
-                  S.last = bad ? `第 ${S.n} 次 ${name}：不采用（停表晚按约 ${late.toFixed(1)} s）` : `第 ${S.n} 次 ${name}　s ${s.toFixed(2)} m　t ${t.toFixed(1)} s　v ${v.toFixed(2)} m/s`;
-                  if (bad) { ui.status(`第 ${S.n} 次：你听到“啪”以后约 ${late.toFixed(1)} s 才按停表，测到的时间比小车实际用的时间长很多，<b>这组数据不采用</b>。重测一次${name}，听到撞击声马上按停表。`); return; }
+                  tb.add([`المرة ${S.n} · ${name}` + (bad ? `(مرفوضة: تأخّر الضغط على الساعة نحو \u2066${late.toFixed(1)} s\u2069، فالزمن أكبر من الحقيقة)` : ''), s.toFixed(2), t.toFixed(1), bad ? '—' : v.toFixed(2)]);
+                  S.last = bad ? `المرة ${S.n} ${name}: مرفوضة (تأخّر الضغط على الساعة نحو \u2066${late.toFixed(1)} s\u2069)` : `المرة ${S.n} ${name}　\u2066s ${s.toFixed(2)} m\u2069　\u2066t ${t.toFixed(1)} s\u2069　\u2066v ${v.toFixed(2)} m/s\u2069`;
+                  if (bad) { ui.status(`المرة ${S.n}: ضغطت ساعة الإيقاف بعد نحو \u2066${late.toFixed(1)} s\u2069 من سماع «طق»، فالزمن المقيس أطول كثيراً من الزمن الفعلي لحركة العربة، و<b>هذه القياسات مرفوضة</b>. أعِد قياس ${name}، واضغط الساعة فور سماع صوت الاصطدام.`); return; }
                   const warn = '';
                   if (S.start > 0) {
                     const v3 = S.data.v3;
                     G.goal.done('mid');
-                    ui.status(`从中点由静止释放：${v.toFixed(2)} m/s。${v3 != null ? `你算出的下半段 v₃ = ${v3.toFixed(2)} m/s。${v < v3 ? '比 v₃ 小：' : '没有比 v₃ 小，可能是计时误差——'}小车在中点是从<b>静止</b>开始的，而全程运动时它经过中点时已经有了速度，所以不能用这种方法测下半段的平均速度。` : '先算出下半段的 v₃，再比一比。'}${warn}`);
+                    ui.status(`الإطلاق من السكون من المنتصف: \u2066${v.toFixed(2)} m/s\u2069. ${v3 != null ? `سرعة النصف الثاني التي حسبتها ⁦v₃ = ${v3.toFixed(2)} m/s⁩. ${v < v3 ? 'أصغر من v₃: ' : 'ليست أصغر من v₃، وقد يكون هذا من خطأ التوقيت؛ '}العربة تبدأ من المنتصف من <b>السكون</b>، أما في الحركة على المسافة كلها فتكون لها سرعة عند مرورها بالمنتصف، لذا لا تصلح هذه الطريقة لقياس السرعة الوسطية في النصف الثاني.` : 'احسب أولاً v₃ للنصف الثاني، ثم قارن.'}${warn}`);
                   }
-                  else if (S.plate === 'end') { S.data.full = { s, t, bad }; S.data.v3 = null; G.goal.done('full'); ui.status(`全程 v₁ = ${v.toFixed(2)} m/s。再把金属片<b>拖到中点</b>，测上半段。${warn}`); }
-                  else { S.data.half = { s, t, bad }; S.data.v3 = null; G.goal.done('half'); ui.status(`上半段 v₂ = ${v.toFixed(2)} m/s。${S.data.full ? '现在可以算下半段了。' : '再测全程。'}${warn}`); }
+                  else if (S.plate === 'end') { S.data.full = { s, t, bad }; S.data.v3 = null; G.goal.done('full'); ui.status(`المسافة كلها \u2066v₁ = ${v.toFixed(2)} m/s\u2069. الآن <b>اسحب الصفيحة المعدنية إلى المنتصف</b>، وقِس النصف الأول. ${warn}`); }
+                  else { S.data.half = { s, t, bad }; S.data.v3 = null; G.goal.done('half'); ui.status(`النصف الأول \u2066v₂ = ${v.toFixed(2)} m/s\u2069. ${S.data.full ? 'يمكنك الآن حساب النصف الثاني.' : 'قِس الآن المسافة كلها.'}${warn}`); }
                 });
               });
           },
         };
-        const calc = buttons([{ text: '算下半段的平均速度 v₃…', ghost: true, onClick: () => {
+        const calc = buttons([{ text: 'احسب السرعة الوسطية في النصف الثاني \u2066v₃\u2069…', ghost: true, onClick: () => {
           const a = S.data.full, b = S.data.half;
-          if (!a || !b) return ui.status('先分别测出全程和上半段。');
+          if (!a || !b) return ui.status('قِس أولاً المسافة كلها والنصف الأول كلاً على حدة.');
           const v3 = (a.s - b.s) / (a.t - b.t);
-          if (!(a.t > b.t)) return ui.status('全程的时间应该比上半段长——重新测一次。');
-          q(`下半段：s₃ = s₁ − s₂，t₃ = t₁ − t₂。<b>v₃ = ?</b>`, v3, [a.s / a.t, (a.s - b.s) / a.t], (x) => `${x.toFixed(2)} m/s`, '下半段的路程是 s₁ − s₂，时间是 t₁ − t₂。', () => {
+          if (!(a.t > b.t)) return ui.status('يجب أن يكون زمن المسافة كلها أطول من زمن النصف الأول؛ أعِد القياس.');
+          q(`النصف الثاني: \u2066s₃ = s₁ − s₂\u2069، \u2066t₃ = t₁ − t₂\u2069. <b>\u2066v₃ = ?\u2069</b>`, v3, [a.s / a.t, (a.s - b.s) / a.t], (x) => `${x.toFixed(2)} m/s`, 'مسافة النصف الثاني \u2066s₁ − s₂\u2069، وزمنه \u2066t₁ − t₂\u2069.', () => {
             const v2 = b.s / b.t;
-            tb.add(['下半段（算出来的）', (a.s - b.s).toFixed(2), (a.t - b.t).toFixed(1), v3.toFixed(2)]);
+            tb.add(['النصف الثاني (محسوب)', (a.s - b.s).toFixed(2), (a.t - b.t).toFixed(1), v3.toFixed(2)]);
             S.data.v3 = v3;
             // 比较交给学生：按他自己的数据说话
             const right = v3 > v2 ? 0 : 1;
-            q(`v₂（上半段）= ${v2.toFixed(2)} m/s，v₃（下半段）= ${v3.toFixed(2)} m/s。按你的数据——`, right, [1 - right, 2], (x) => ['下半段比上半段快', '下半段不比上半段快', '没法比'][x], '看看两个数哪个大。', () => {
-              if (a.bad || b.bad) return ui.status(`可是你的${a.bad ? '全程' : '上半段'}那次停表晚了很多，时间不准，<b>这组数据不能用来下结论</b>。重新测一次${a.bad ? '全程' : '上半段'}（听到“啪”马上按停表），再算 v₃。`);
-              if (right) return ui.status('两次计时都不算太离谱，结果却是下半段不比上半段快——可能是按停表时快时慢造成的。多测几次取平均，或者重测一次再算。');
+            q(`\u2066v₂\u2069 (النصف الأول) = \u2066${v2.toFixed(2)} m/s\u2069، و\u2066v₃\u2069 (النصف الثاني) = \u2066${v3.toFixed(2)} m/s\u2069. حسب بياناتك…`, right, [1 - right, 2], (x) => ['النصف الثاني أسرع من الأول', 'النصف الثاني ليس أسرع من الأول', 'لا يمكن المقارنة'][x], 'انظر أي العددين أكبر.', () => {
+              if (a.bad || b.bad) return ui.status(`لكن ضغطك على الساعة في قياس ${a.bad ? 'المسافة كلها' : 'النصف الأول'} تأخّر كثيراً، فالزمن غير دقيق، و<b>لا تصلح هذه القياسات للاستنتاج</b>. أعِد قياس ${a.bad ? 'المسافة كلها' : 'النصف الأول'} (اضغط الساعة فور سماع «طق»)، ثم احسب v₃.`);
+              if (right) return ui.status('التوقيتان ليسا بعيدين جداً عن الصحيح، لكن النتيجة أن النصف الثاني ليس أسرع من الأول؛ وربما يعود ذلك إلى اختلاف سرعة ضغطك على الساعة. كرّر القياس وخذ المتوسط، أو أعِد القياس ثم احسب.');
               G.goal.done('v3');
-              ui.status(`下半段 v₃ ≈ ${v3.toFixed(2)} m/s 比上半段 v₂ ≈ ${v2.toFixed(2)} m/s 大：小车沿斜面<b>越滑越快</b>，做变速运动。`);
+              ui.status(`سرعة النصف الثاني \u2066v₃ ≈ ${v3.toFixed(2)} m/s\u2069 أكبر من سرعة النصف الأول \u2066v₂ ≈ ${v2.toFixed(2)} m/s\u2069: تنزلق العربة على السطح المائل <b>بسرعة متزايدة</b>، أي أن حركتها متغيرة.`);
             });
           });
         } }]);
-        ui.controls.append(note('<b>点小车</b>释放它（停表同时开始走），听到“啪”就<b>点停表</b>。<b>拖金属片</b>换到中点；<b>拖小车</b>换出发点。面板按钮也可以。'), pl.el, st.el, btn.el, ask.el, out.el, calc.el);
+        ui.controls.append(note('<b>انقر على العربة</b> لتطلقها (وتبدأ ساعة الإيقاف معها)، وعندما تسمع «طق» <b>انقر على ساعة الإيقاف</b>. <b>اسحب الصفيحة المعدنية</b> لتنقلها إلى المنتصف؛ و<b>اسحب العربة</b> لتغيّر نقطة الانطلاق. ويمكنك أيضاً استعمال أزرار اللوحة.'), pl.el, st.el, btn.el, ask.el, out.el, calc.el);
         ui.data.append(tb.el);
-        ui.status('金属片在斜面底端。<b>点小车</b>释放它，听到撞击声就<b>点停表</b>。');
+        ui.status('الصفيحة المعدنية في أسفل السطح المائل. <b>انقر على العربة</b> لتطلقها، وعندما تسمع صوت الاصطدام <b>انقر على ساعة الإيقاف</b>.');
       },
       update(dt) {
         if (S.moving) {
@@ -218,7 +218,7 @@ export default {
           }
         }
         if (S.timing) S.watch += dt;
-        if (S.timing && S.watch > 12) { S.timing = false; status('停表走了好久——听到撞击声要及时按停表。点停表清零再来。'); }
+        if (S.timing && S.watch > 12) { S.timing = false; status('ساعة الإيقاف تعمل منذ مدة طويلة؛ اضغطها فور سماع صوت الاصطدام. انقر على الساعة لتصفيرها ثم أعِد.'); }
         layout(); showCard();
       },
     };
