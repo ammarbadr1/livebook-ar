@@ -238,7 +238,7 @@ export default {
     };
     const placeAt = (key) => { const [x, y] = AT[key]; return new THREE.Vector3(x, y, ZD - 0.005); };          // 都在剖面前面一点点，看得见
     const aName = airLabel(block, '', { h: 0.0085, color: '#2c3245' }), aProc = airLabel(block, '', { h: 0.0078, color: '#a8341f', dim: 0 });
-    const shortName = (r) => r.name.replace(/^(侵入岩|喷出岩)（以(.+)为例）$/, '$2（$1）').replace(/（具体是哪种.*）$/, '');
+    const shortName = (r) => r.name.replace(/^(侵入岩|喷出岩)（以(.+)为例）$/, '$2（$1）').replace(/（具体是哪种.*）$/, '').replace(/^(صخر ناري (?:متداخل|طفحي)) \((.+) مثالًا\)$/, '$2 ($1)').replace(/ \(نوعه .*\)$/, '');          // ar
     const labels = [aName, aProc];
     // 这一步石头怎么走：一串路点（凝固就地；上抬到山顶；顺着河进海；往下埋；往深处；往岩浆房）
     const route = (from, to, proc) => {
