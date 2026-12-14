@@ -205,7 +205,7 @@ export default {
       const w = relWind(S.lat, hd, S.shift, S.rot), wd = f.east.clone().multiplyScalar(w.u).add(f.north.clone().multiplyScalar(w.v));
       vane.visible = w.known; if (vane.visible) { const local = wd.clone().applyQuaternion(boat.quaternion.clone().invert()).normalize(); vane.quaternion.setFromUnitVectors(new THREE.Vector3(0, 1, 0), local); }
       const bn = beltNear(S.lat, S.shift, 2);          // 气压带附近只说明辐合或辐散
-      tBoat.position.set(p.x + 0.05, p.y - 0.006, p.z); tBoat.setText(`${Math.abs(Math.round(S.lat))}°${S.lat >= 0 ? 'N' : 'S'} ${S.rot ? (bn ? bn.name.replace(/^(北半球|南半球)/, '') : w.belt.replace(/^(北半球|南半球)/, '')) : ''} · ${w.dir} · ${w.rel}`);          // 船名牌在船的右边，别压住船和帆，也别撞上左边环流圈的字
+      tBoat.position.set(p.x + 0.05, p.y - 0.006, p.z); tBoat.setText(`${Math.abs(Math.round(S.lat))}°${S.lat >= 0 ? 'N' : 'S'} ${S.rot ? (bn ? bn.name.replace(/^(北半球|南半球)|\s*في نصف الكرة (الشمالي|الجنوبي)$/, '') : w.belt.replace(/^(北半球|南半球)|\s*في نصف الكرة (الشمالي|الجنوبي)$/, '')) : ''} · ${w.dir} · ${w.rel}`);          // 船名牌在船的右边，别压住船和帆，也别撞上左边环流圈的字
       tHint.loc(group, p.x + 0.05, p.y - 0.022, p.z).show(!S.visited.size);
       const sv = sailing(S.lat, hd, S.shift, S.rot);
       sail.rotation.y = sv.k === 'tail' ? Math.PI / 2 : sv.k === 'head' ? S.tack * 0.35 : sv.k === 'unknown' ? 0 : 0.7;          // 顺风：帆横过来兜住风；逆风：帆收紧、贴着船身
@@ -224,7 +224,7 @@ export default {
       g.fillStyle = '#fbf8f0'; g.fillRect(0, 0, w, hh); g.font = '600 12px "PingFang SC", sans-serif'; g.textBaseline = 'middle';
       if (S.rot) {
         for (const b of BELTS) { const y = Y(beltLat(b, S.shift)); g.fillStyle = b.p === 'H' ? 'rgba(229,122,97,0.9)' : 'rgba(87,133,219,0.9)'; g.fillRect(8, y - 6, 118, 12); g.fillStyle = '#fff'; g.textAlign = 'left'; g.fillText(b.name.replace('北半球', '北').replace('南半球', '南'), 12, y); }
-        WINDS.forEach((z, i) => { const y = (Y(z.a + (Math.abs(z.a) === 90 ? 0 : S.shift)) + Y(z.b + (Math.abs(z.b) === 90 ? 0 : S.shift))) / 2; g.fillStyle = '#2a3140'; g.textAlign = 'left'; g.fillText(`${z.name.replace(/^(北半球|南半球)/, '')}：${z.dir}`, 136, y); });
+        WINDS.forEach((z, i) => { const y = (Y(z.a + (Math.abs(z.a) === 90 ? 0 : S.shift)) + Y(z.b + (Math.abs(z.b) === 90 ? 0 : S.shift))) / 2; g.fillStyle = '#2a3140'; g.textAlign = 'left'; g.fillText(`${z.name.replace(/^(北半球|南半球)|\s*في نصف الكرة (الشمالي|الجنوبي)$/, '')}：${z.dir}`, 136, y); });
       } else { g.fillStyle = '#2a3140'; g.textAlign = 'left'; g.fillText('理想化无地转偏转：', 12, Y(60)); g.fillText('赤道受热上升，两极冷却下沉，', 12, Y(40)); g.fillText('每个半球只有一个大环流圈，', 12, Y(20)); g.fillText('近地面北半球吹北风、南半球吹南风。', 12, Y(0)); }
       const y = Y(S.lat); g.fillStyle = '#c4462e'; g.beginPath(); g.moveTo(w - 8, y); g.lineTo(w - 18, y - 6); g.lineTo(w - 18, y + 6); g.fill(); g.textAlign = 'right'; g.fillText('船', w - 20, y);
       const spd = S.rot && cur.sv.k !== 'unknown' ? `<br>帆船走得动吗（示意）：<span class="sail-bar"><i style="width:${Math.round(cur.sv.rate * 100)}%"></i></span> ${SPEED[cur.sv.k]}` : '';

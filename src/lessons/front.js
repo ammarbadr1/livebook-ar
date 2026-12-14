@@ -345,7 +345,7 @@ export default {
       if (k === 'w3') { for (const [x, y] of [[60, 34], [150, 22]]) { blob(x, y, 12, 'rgba(255,255,255,0.85)'); blob(x + 14, y + 2, 10, 'rgba(255,255,255,0.85)'); } }
       g.fillStyle = '#7fa65c'; g.fillRect(0, hh - 16, w, 16);          // 地面和你家
       g.fillStyle = '#f3ede1'; g.fillRect(140, hh - 28, 14, 12); g.fillRect(158, hh - 25, 12, 9); g.fillStyle = '#c7503c'; g.beginPath(); g.moveTo(137, hh - 28); g.lineTo(147, hh - 36); g.lineTo(157, hh - 28); g.fill(); g.beginPath(); g.moveTo(156, hh - 25); g.lineTo(164, hh - 31); g.lineTo(172, hh - 25); g.fill();
-      const airT = /较暖/.test(wx.text) ? '较暖' : /较冷/.test(wx.text) ? '较冷' : null;          // 云雨还没形成时，冷暖只看你家在哪团空气里（天气文字里写着）
+      const airT = wx.text.includes('较暖') ? '较暖' : wx.text.includes('较冷') ? '较冷' : null;          // 云雨还没形成时，冷暖只看你家在哪团空气里（天气文字里写着）
       const temp = (k === 'p' || S.form < 1) && airT ? airT
         : kind === 'cold' ? ({ w0: '较暖', w1: '较暖', w2: '降温', w3: '较冷' })[k] : kind === 'warm' ? ({ w0: '较冷', w1: '较冷', w2: '较冷', w3: '变暖' })[k] : (k === 'w0' ? '较暖' : '较冷');
       g.font = 'bold 13px sans-serif'; g.textAlign = 'left'; g.fillStyle = 'rgba(255,255,255,0.88)'; g.fillRect(6, 6, g.measureText(wx.text).width + 12, 20); g.fillStyle = '#23293a'; g.fillText(wx.text, 12, 21);

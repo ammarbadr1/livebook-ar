@@ -170,7 +170,7 @@ export default {
     const callout = airLabel(block, '', { h: 0.0085, color: '#a8341f', dim: 0 }); callout.setOn(false); let calloutT = 0;
     callout.show = (on) => callout.setOn(on);          // 一段话亮几秒就收
     const say1 = (text, x, n) => { callout.position.set(x, G + 0.03, -n); callout.setText(text).setOn(true); calloutT = 4.5; };
-    const tGyre = GYRES.map((g2) => ({ g: g2, t: groundLabel(block, g2[3].replace(/海区的大洋环流/, '环流'), { x: 0, y: G + 0.0012, z: -nOf((g2[0] + g2[1]) / 2), h: 0.0095, color: '#12305a', opacity: 0.9 }) }));          // 环流的名字印在海面上
+    const tGyre = GYRES.map((g2) => ({ g: g2, t: groundLabel(block, g2[3].replace(/海区的大洋环流/, '环流').replace(/^الدوران المحيطي في المحيطات /, 'دوران '), { x: 0, y: G + 0.0012, z: -nOf((g2[0] + g2[1]) / 2), h: 0.0095, color: '#12305a', opacity: 0.9 }) }));          // 环流的名字印在海面上
     const labels = [...tWind, tTownW, tTownE, callout];
     const placeTags = () => {
       const on = S.w > 0.6;
