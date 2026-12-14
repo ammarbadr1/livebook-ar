@@ -24,7 +24,7 @@ export async function bootHomeAr() {
     if (b) { location.replace(`${bookHref(b.id)}${location.hash}`); return; }
   }
   document.title = 'التجارب التفاعلية';
-  document.body.classList.add('ar-home');
+  document.body.classList.add('ar-home'); document.documentElement.classList.add('ar-home-html');          // 手机上 html.phone 把 body 固定住，首页要能正常滚动
   document.querySelector('#loader')?.remove();
 
   const done = { has: (id) => stamps.has(id) };

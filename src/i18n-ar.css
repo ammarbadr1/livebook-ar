@@ -48,3 +48,6 @@ html[data-locale='ar'] .lesson-community { display: none !important; }
 html[data-locale='ar'] #panel .p-close { right: auto; left: 12px; }
 html[data-locale='ar'] #panel.board .p-close { position: static; display: inline-block; margin-bottom: 8px; }
 html[data-locale='ar'] #panel.board .p-acts { position: static; text-align: left; margin-top: 6px; }
+/* 手机（html.phone）把 body 设成 position: fixed，首页的列表会被压成 0 高：这里放开 */
+html.ar-home-html { overflow: auto !important; height: auto !important; background: #f4efe4 !important; touch-action: auto !important; overscroll-behavior: auto !important; }
+body.ar-home { contain: none !important; overflow: visible !important; position: static !important; inset: auto !important; height: auto !important; min-height: 100%; width: auto !important; transform: none !important; touch-action: auto !important; }
