@@ -42594,8 +42594,8 @@
   ],
   "risky": []
  },
- "板块": {
-  "kind": "str",
+ "${v}板块": {
+  "kind": "tpl",
   "files": [
    "src/lessons/kit/plates.js"
   ],

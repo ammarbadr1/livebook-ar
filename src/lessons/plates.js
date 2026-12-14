@@ -94,7 +94,7 @@ export default {
     let hiFor = null;
     const showHover = (nb, at) => {
       if (!nb) { hiLine.visible = false; aHover.userData.want = 0; hiFor = null; return; }
-      if (hiFor !== nb.l) { hiFor = nb.l; const P = []; for (let i = 0; i < nb.l.pts.length - 1; i++) { const a = nb.l.pts[i], b = nb.l.pts[i + 1]; P.push(...onR(a[1], a[0], 1.036), ...onR(b[1], b[0], 1.036)); } hiLine.geometry.dispose(); hiLine.geometry = new LineSegmentsGeometry(); hiLine.geometry.setPositions(P); aHover.setText(`${CLASS[nb.l.c].name} · ${pairName(nb.l.p)} · ${CLASS[nb.l.c].how.split(/[，；]/)[0].replace('两侧板块', '').replace('主要', '')}`); }
+      if (hiFor !== nb.l) { hiFor = nb.l; const P = []; for (let i = 0; i < nb.l.pts.length - 1; i++) { const a = nb.l.pts[i], b = nb.l.pts[i + 1]; P.push(...onR(a[1], a[0], 1.036), ...onR(b[1], b[0], 1.036)); } hiLine.geometry.dispose(); hiLine.geometry = new LineSegmentsGeometry(); hiLine.geometry.setPositions(P); aHover.setText(`${CLASS[nb.l.c].name} · ${pairName(nb.l.p)} · ${CLASS[nb.l.c].how.split(/[，；،؛]/)[0].replace('两侧板块', '').replace('主要', '')}`); }
       hiLine.visible = true; aHover.position.copy(at).multiplyScalar(1.09); aHover.center.x = WM ? 0 : 0.5; aHover.userData.want = 1;          // 地球主探索：字从边界往右写（左边是“看法”按钮）
     };
     // 切开之前先说清楚：沿哪条线切、两头各是哪个板块
