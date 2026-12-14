@@ -4,10 +4,12 @@ import path from 'path';
 export const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '../..');
 export function scopeLessons() {
   const books = JSON.parse(fs.readFileSync(path.join(ROOT, 'src/content/books.json'), 'utf8'));
-  return Object.values(books).filter((b) => /^(化学|数学) /.test(b.title)).flatMap((b) => Object.keys(b.lessons));
+  return Object.values(books).filter((b) => /^(化学|数学|地理) /.test(b.title)).flatMap((b) => Object.keys(b.lessons)).filter((l) => !SKIP_LESSONS.includes(l));
 }
+// 地理：Ammar 要求跳过专讲中国地理环境的活页（三级阶梯、束水攻沙、二十四节气、黄河调沙）
+const SKIP_LESSONS = ['jieti', 'shushui', 'jieqi', 'basin'];
 const EXTRA = ['src/ui/Panel.js', 'src/live/LiveLayer.js', 'src/live/ink.js', 'src/live/paper.js'];
-const inScope = (rel) => rel.startsWith('src/lessons/') || EXTRA.includes(rel);
+const inScope = (rel) => /\.m?js$/.test(rel) && rel.startsWith('src/lessons/') || EXTRA.includes(rel);
 export function scopeFiles() {
   const seen = new Set(), todo = [...scopeLessons().map((l) => `src/lessons/${l}.js`), 'src/live/LiveLayer.js'];
   while (todo.length) {
