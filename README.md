@@ -78,3 +78,15 @@ npm run dev        # http://127.0.0.1:5188
 | 人教版《英语 九年级上册》 | 根据 2022 年版课标修订 | 142 | 《义务教育英语课程标准（2022年版）》 | 刘道义、郑旺全（分册主编 张献臣） |
 
 </details>
+
+## النسخة العربية (Arabic build)
+
+ترجمة عربية لتجارب الكيمياء (كل الصفوف) والرياضيات. التطبيق الأصلي: [derekfuture/livebook](https://github.com/derekfuture/livebook) (CC BY-NC-SA 4.0)، والترجمة تحت الرخصة نفسها.
+
+```bash
+npm install
+npm run dev:ar     # تشغيل محلي بالعربية
+npm run build:ar   # بناء النسخة العربية في dist/
+```
+
+الترجمات في `tools/i18n/ar/*.json`، وتُستبدل النصوص الصينية وقت البناء عبر `tools/i18n/vite-plugin.mjs`. أداة المتابعة: `python3 tools/i18n/todo.py list`.

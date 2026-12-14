@@ -10,7 +10,9 @@
     "dev": "vite",
     "prebuild": "node tools/copy_pdfjs.mjs",
     "build": "vite build --configLoader native && node tools/build_feedback.mjs",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "dev:ar": "LB_LOCALE=ar vite",
+    "build:ar": "LB_LOCALE=ar vite build"
   },
   "dependencies": {
     "n8ao": "^2.0.1",
