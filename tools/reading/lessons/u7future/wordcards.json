@@ -1,0 +1,4584 @@
+{
+ "p1": {
+  "0": {
+   "w": "Host:",
+   "pos": "noun",
+   "posL": "Speaker label · 说话人标签",
+   "ipa": "/həʊst/",
+   "mean": "主持人",
+   "se": "说话人",
+   "lk": [],
+   "wb": "host 也可以指“东道主”；这里是节目主持人"
+  },
+  "1": {
+   "w": "Good",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/ɡʊd/",
+   "mean": "好的（问候语）",
+   "se": "定语",
+   "lk": [
+    [
+     2,
+     "greeting · 问候语",
+     "Good evening",
+     "问候语"
+    ]
+   ],
+   "ch": "Good evening. 晚上好（傍晚以后见面时的问候）"
+  },
+  "2": {
+   "w": "evening,",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/ˈiːvnɪŋ/",
+   "mean": "晚上",
+   "se": "问候语",
+   "lk": [
+    [
+     1,
+     "attribute · 定语"
+    ]
+   ],
+   "ch": "Good evening. 晚上好"
+  },
+  "3": {
+   "w": "everyone!",
+   "pos": "pron",
+   "posL": "Indefinite pronoun · 不定代词",
+   "ipa": "/ˈevriwʌn/",
+   "mean": "大家",
+   "se": "呼语",
+   "lk": [
+    [
+     1,
+     "greeting · 问候语",
+     "Good evening",
+     "问候语"
+    ]
+   ],
+   "wb": "every 每个 + one 人"
+  },
+  "4": {
+   "w": "Our",
+   "pos": "pron",
+   "posL": "Possessive determiner · 形容词性物主代词",
+   "ipa": "/ˈaʊə/",
+   "mean": "我们（节目）的",
+   "se": "限定词",
+   "lk": [
+    [
+     5,
+     "subject · 主语"
+    ]
+   ]
+  },
+  "5": {
+   "w": "guest",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/ɡest/",
+   "mean": "嘉宾",
+   "se": "主语",
+   "lk": [
+    [
+     7,
+     "linking verb · 系动词"
+    ],
+    [
+     8,
+     "predicative · 表语",
+     "Dr Lu Xingyuan",
+     "表语"
+    ]
+   ]
+  },
+  "6": {
+   "w": "today",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/təˈdeɪ/",
+   "mean": "今天（的）",
+   "se": "定语",
+   "lk": [
+    [
+     5,
+     "subject · 主语"
+    ]
+   ],
+   "ch": "our guest today 我们今天的嘉宾"
+  },
+  "7": {
+   "w": "is",
+   "pos": "verb",
+   "posL": "Linking verb · 系动词",
+   "ipa": "/ɪz/",
+   "mean": "是",
+   "se": "系动词",
+   "lk": [
+    [
+     5,
+     "subject · 主语"
+    ],
+    [
+     8,
+     "predicative · 表语",
+     "Dr Lu Xingyuan",
+     "表语"
+    ]
+   ]
+  },
+  "8": {
+   "w": "Dr",
+   "pos": "noun",
+   "posL": "Proper noun · 专有名词",
+   "ipa": "Dr /ˈdɒktə/ · Lu Xingyuan",
+   "mean": "陆博士（Lu Xingyuan）",
+   "se": "表语",
+   "lk": [
+    [
+     5,
+     "subject · 主语"
+    ],
+    [
+     12,
+     "appositive · 同位语",
+     "chief researcher",
+     "同位语"
+    ]
+   ],
+   "wb": "Dr = Doctor 博士，放在姓前作称呼；中文人名按拼音读",
+   "grp": [
+    8,
+    9,
+    10
+   ],
+   "head": "Dr Lu Xingyuan"
+  },
+  "9": {
+   "w": "Lu",
+   "pos": "noun",
+   "posL": "Proper noun · 专有名词",
+   "ipa": "Dr /ˈdɒktə/ · Lu Xingyuan",
+   "mean": "陆博士（Lu Xingyuan）",
+   "se": "表语",
+   "lk": [
+    [
+     5,
+     "subject · 主语"
+    ],
+    [
+     12,
+     "appositive · 同位语",
+     "chief researcher",
+     "同位语"
+    ]
+   ],
+   "wb": "Dr = Doctor 博士，放在姓前作称呼；中文人名按拼音读",
+   "grp": [
+    8,
+    9,
+    10
+   ],
+   "head": "Dr Lu Xingyuan"
+  },
+  "10": {
+   "w": "Xingyuan,",
+   "pos": "noun",
+   "posL": "Proper noun · 专有名词",
+   "ipa": "Dr /ˈdɒktə/ · Lu Xingyuan",
+   "mean": "陆博士（Lu Xingyuan）",
+   "se": "表语",
+   "lk": [
+    [
+     5,
+     "subject · 主语"
+    ],
+    [
+     12,
+     "appositive · 同位语",
+     "chief researcher",
+     "同位语"
+    ]
+   ],
+   "wb": "Dr = Doctor 博士，放在姓前作称呼；中文人名按拼音读",
+   "grp": [
+    8,
+    9,
+    10
+   ],
+   "head": "Dr Lu Xingyuan"
+  },
+  "11": {
+   "w": "chief",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/tʃiːf/",
+   "mean": "首席的",
+   "se": "定语",
+   "lk": [
+    [
+     12,
+     "appositive · 同位语"
+    ]
+   ],
+   "ch": "chief researcher 首席研究员"
+  },
+  "12": {
+   "w": "researcher",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/rɪˈsɜːtʃə/",
+   "mean": "研究员",
+   "se": "同位语",
+   "lk": [
+    [
+     8,
+     "predicative · 表语",
+     "Dr Lu Xingyuan",
+     "表语"
+    ],
+    [
+     13,
+     "preposition · 介词"
+    ]
+   ],
+   "wb": "research 研究 + -er（做……的人）"
+  },
+  "13": {
+   "w": "of",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/əv/",
+   "mean": "……的（所属）",
+   "se": "介词",
+   "lk": [
+    [
+     12,
+     "appositive · 同位语"
+    ],
+    [
+     14,
+     "object of a preposition · 介词宾语",
+     "the Future World Research Centre",
+     "介词宾语"
+    ]
+   ]
+  },
+  "14": {
+   "w": "the",
+   "pos": "noun",
+   "posL": "Proper noun · 专有名词",
+   "ipa": "/ðə ˈfjuːtʃə wɜːld rɪˈsɜːtʃ ˈsentə/",
+   "mean": "未来世界研究中心",
+   "se": "介词宾语",
+   "lk": [
+    [
+     13,
+     "preposition · 介词"
+    ]
+   ],
+   "wb": "Centre 是英式拼写（美式 center）",
+   "grp": [
+    14,
+    15,
+    16,
+    17,
+    18
+   ],
+   "head": "the Future World Research Centre"
+  },
+  "15": {
+   "w": "Future",
+   "pos": "noun",
+   "posL": "Proper noun · 专有名词",
+   "ipa": "/ðə ˈfjuːtʃə wɜːld rɪˈsɜːtʃ ˈsentə/",
+   "mean": "未来世界研究中心",
+   "se": "介词宾语",
+   "lk": [
+    [
+     13,
+     "preposition · 介词"
+    ]
+   ],
+   "wb": "Centre 是英式拼写（美式 center）",
+   "grp": [
+    14,
+    15,
+    16,
+    17,
+    18
+   ],
+   "head": "the Future World Research Centre"
+  },
+  "16": {
+   "w": "World",
+   "pos": "noun",
+   "posL": "Proper noun · 专有名词",
+   "ipa": "/ðə ˈfjuːtʃə wɜːld rɪˈsɜːtʃ ˈsentə/",
+   "mean": "未来世界研究中心",
+   "se": "介词宾语",
+   "lk": [
+    [
+     13,
+     "preposition · 介词"
+    ]
+   ],
+   "wb": "Centre 是英式拼写（美式 center）",
+   "grp": [
+    14,
+    15,
+    16,
+    17,
+    18
+   ],
+   "head": "the Future World Research Centre"
+  },
+  "17": {
+   "w": "Research",
+   "pos": "noun",
+   "posL": "Proper noun · 专有名词",
+   "ipa": "/ðə ˈfjuːtʃə wɜːld rɪˈsɜːtʃ ˈsentə/",
+   "mean": "未来世界研究中心",
+   "se": "介词宾语",
+   "lk": [
+    [
+     13,
+     "preposition · 介词"
+    ]
+   ],
+   "wb": "Centre 是英式拼写（美式 center）",
+   "grp": [
+    14,
+    15,
+    16,
+    17,
+    18
+   ],
+   "head": "the Future World Research Centre"
+  },
+  "18": {
+   "w": "Centre.",
+   "pos": "noun",
+   "posL": "Proper noun · 专有名词",
+   "ipa": "/ðə ˈfjuːtʃə wɜːld rɪˈsɜːtʃ ˈsentə/",
+   "mean": "未来世界研究中心",
+   "se": "介词宾语",
+   "lk": [
+    [
+     13,
+     "preposition · 介词"
+    ]
+   ],
+   "wb": "Centre 是英式拼写（美式 center）",
+   "grp": [
+    14,
+    15,
+    16,
+    17,
+    18
+   ],
+   "head": "the Future World Research Centre"
+  },
+  "19": {
+   "w": "So",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/səʊ/",
+   "mean": "那么（引出下面的话）",
+   "se": "状语",
+   "lk": [
+    [
+     20,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "20": {
+   "w": "welcome",
+   "pos": "verb",
+   "posL": "Verb · 动词",
+   "ipa": "/ˈwelkəm/",
+   "mean": "欢迎",
+   "se": "谓语",
+   "lk": [
+    [
+     21,
+     "preposition · 介词"
+    ],
+    [
+     24,
+     "vocative · 呼语",
+     "Dr Lu",
+     "呼语"
+    ]
+   ],
+   "ch": "welcome (sb.) to … 欢迎（某人）来到……"
+  },
+  "21": {
+   "w": "to",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/tə/",
+   "mean": "到",
+   "se": "介词",
+   "lk": [
+    [
+     20,
+     "predicate · 谓语"
+    ],
+    [
+     23,
+     "object of a preposition · 介词宾语",
+     "our show",
+     "介词宾语"
+    ]
+   ],
+   "ch": "welcome to … 欢迎来到……"
+  },
+  "22": {
+   "w": "our",
+   "pos": "pron",
+   "posL": "Possessive determiner · 形容词性物主代词",
+   "ipa": "/ˈaʊə/",
+   "mean": "我们的",
+   "se": "限定词",
+   "lk": [
+    [
+     23,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "23": {
+   "w": "show,",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/ʃəʊ/",
+   "mean": "（电视）节目",
+   "se": "介词宾语",
+   "lk": [
+    [
+     21,
+     "preposition · 介词"
+    ]
+   ]
+  },
+  "24": {
+   "w": "Dr",
+   "pos": "noun",
+   "posL": "Proper noun · 专有名词",
+   "ipa": "Dr /ˈdɒktə/ · Lu",
+   "mean": "陆博士",
+   "se": "呼语",
+   "lk": [
+    [
+     20,
+     "predicate · 谓语"
+    ]
+   ],
+   "grp": [
+    24,
+    25
+   ],
+   "head": "Dr Lu"
+  },
+  "25": {
+   "w": "Lu.",
+   "pos": "noun",
+   "posL": "Proper noun · 专有名词",
+   "ipa": "Dr /ˈdɒktə/ · Lu",
+   "mean": "陆博士",
+   "se": "呼语",
+   "lk": [
+    [
+     20,
+     "predicate · 谓语"
+    ]
+   ],
+   "grp": [
+    24,
+    25
+   ],
+   "head": "Dr Lu"
+  },
+  "26": {
+   "w": "Dr",
+   "pos": "noun",
+   "posL": "Speaker label · 说话人标签",
+   "ipa": "Dr /ˈdɒktə/ · Lu",
+   "mean": "陆博士",
+   "se": "说话人",
+   "lk": [],
+   "grp": [
+    26,
+    27
+   ],
+   "head": "Dr Lu"
+  },
+  "27": {
+   "w": "Lu:",
+   "pos": "noun",
+   "posL": "Speaker label · 说话人标签",
+   "ipa": "Dr /ˈdɒktə/ · Lu",
+   "mean": "陆博士",
+   "se": "说话人",
+   "lk": [],
+   "grp": [
+    26,
+    27
+   ],
+   "head": "Dr Lu"
+  },
+  "28": {
+   "w": "Good",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/ɡʊd/",
+   "mean": "好的（问候语）",
+   "se": "定语",
+   "lk": [
+    [
+     29,
+     "greeting · 问候语",
+     "Good evening",
+     "问候语"
+    ]
+   ],
+   "ch": "Good evening. 晚上好（回礼）"
+  },
+  "29": {
+   "w": "evening.",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/ˈiːvnɪŋ/",
+   "mean": "晚上",
+   "se": "问候语",
+   "lk": [
+    [
+     28,
+     "attribute · 定语"
+    ]
+   ],
+   "ch": "Good evening. 晚上好"
+  },
+  "30": {
+   "w": "Thank",
+   "pos": "verb",
+   "posL": "Verb · 动词",
+   "ipa": "/θæŋk/",
+   "mean": "感谢",
+   "se": "谓语",
+   "lk": [
+    [
+     31,
+     "object · 宾语"
+    ]
+   ],
+   "ch": "Thank you. 谢谢你。",
+   "wb": "省略了主语 I"
+  },
+  "31": {
+   "w": "you,",
+   "pos": "pron",
+   "posL": "Object pronoun · 宾格代词",
+   "ipa": "/juː/",
+   "mean": "你（主持人）",
+   "se": "宾语",
+   "lk": [
+    [
+     30,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "32": {
+   "w": "it’s",
+   "pos": "pron",
+   "posL": "Contraction · 缩写",
+   "ipa": "/ɪts/",
+   "mean": "这是（it is；it 是形式主语）",
+   "se": "形式主语＋系动词",
+   "lk": [
+    [
+     34,
+     "predicative · 表语",
+     "a pleasure",
+     "表语"
+    ],
+    [
+     35,
+     "real subject · 真正的主语",
+     "to be here",
+     "真正的主语"
+    ]
+   ],
+   "ch": "It’s a pleasure to do sth. 做某事很荣幸、很高兴"
+  },
+  "33": {
+   "w": "a",
+   "pos": "det",
+   "posL": "Article · 冠词",
+   "ipa": "/ə/",
+   "mean": "一（件）",
+   "se": "冠词",
+   "lk": [
+    [
+     34,
+     "predicative · 表语"
+    ]
+   ]
+  },
+  "34": {
+   "w": "pleasure",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/ˈpleʒə/",
+   "mean": "乐事、荣幸",
+   "se": "表语",
+   "lk": [
+    [
+     32,
+     "formal subject + linking verb · 形式主语＋系动词"
+    ],
+    [
+     35,
+     "real subject · 真正的主语",
+     "to be here",
+     "真正的主语"
+    ]
+   ],
+   "wb": "please 使高兴 → pleasure 名词"
+  },
+  "35": {
+   "w": "to",
+   "pos": "part",
+   "posL": "Infinitive marker · 不定式符号",
+   "ipa": "/tə/",
+   "mean": "（不定式符号）",
+   "se": "不定式",
+   "lk": [
+    [
+     36,
+     "real subject · 真正的主语"
+    ]
+   ]
+  },
+  "36": {
+   "w": "be",
+   "pos": "verb",
+   "posL": "Verb · 动词",
+   "ipa": "/biː/",
+   "mean": "在（某处）",
+   "se": "真正的主语",
+   "lk": [
+    [
+     37,
+     "place adverbial · 地点状语"
+    ]
+   ],
+   "ch": "be here 在这里"
+  },
+  "37": {
+   "w": "here.",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/hɪə/",
+   "mean": "在这里（演播室）",
+   "se": "地点状语",
+   "lk": [
+    [
+     36,
+     "real subject · 真正的主语"
+    ]
+   ]
+  }
+ },
+ "p2": {
+  "0": {
+   "w": "Host:",
+   "pos": "noun",
+   "posL": "Speaker label · 说话人标签",
+   "ipa": "/həʊst/",
+   "mean": "主持人",
+   "se": "说话人",
+   "lk": [],
+   "wb": "host 也可以指“东道主”；这里是节目主持人"
+  },
+  "1": {
+   "w": "Dr",
+   "pos": "noun",
+   "posL": "Proper noun · 专有名词",
+   "ipa": "Dr /ˈdɒktə/ · Lu",
+   "mean": "陆博士",
+   "se": "呼语",
+   "lk": [
+    [
+     3,
+     "predicate · 谓语"
+    ]
+   ],
+   "grp": [
+    1,
+    2
+   ],
+   "head": "Dr Lu"
+  },
+  "2": {
+   "w": "Lu,",
+   "pos": "noun",
+   "posL": "Proper noun · 专有名词",
+   "ipa": "Dr /ˈdɒktə/ · Lu",
+   "mean": "陆博士",
+   "se": "呼语",
+   "lk": [
+    [
+     3,
+     "predicate · 谓语"
+    ]
+   ],
+   "grp": [
+    1,
+    2
+   ],
+   "head": "Dr Lu"
+  },
+  "3": {
+   "w": "thank",
+   "pos": "verb",
+   "posL": "Verb · 动词",
+   "ipa": "/θæŋk/",
+   "mean": "感谢",
+   "se": "谓语",
+   "lk": [
+    [
+     4,
+     "object · 宾语"
+    ],
+    [
+     5,
+     "preposition · 介词"
+    ]
+   ],
+   "ch": "thank sb. for doing sth. 感谢某人做某事"
+  },
+  "4": {
+   "w": "you",
+   "pos": "pron",
+   "posL": "Object pronoun · 宾格代词",
+   "ipa": "/juː/",
+   "mean": "你（陆博士）",
+   "se": "宾语",
+   "lk": [
+    [
+     3,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "5": {
+   "w": "for",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/fə/",
+   "mean": "因为（感谢的原因）",
+   "se": "介词",
+   "lk": [
+    [
+     3,
+     "predicate · 谓语"
+    ],
+    [
+     6,
+     "object of a preposition · 介词宾语",
+     "joining us",
+     "介词宾语"
+    ]
+   ],
+   "ch": "thank sb. for … 因……感谢某人"
+  },
+  "6": {
+   "w": "joining",
+   "pos": "verb",
+   "posL": "Gerund · 动名词",
+   "ipa": "/ˈdʒɔɪnɪŋ/",
+   "mean": "加入、来参加",
+   "se": "介词宾语",
+   "lk": [
+    [
+     5,
+     "preposition · 介词"
+    ],
+    [
+     7,
+     "object · 宾语"
+    ]
+   ],
+   "ch": "join sb. 加入某人、和某人一起"
+  },
+  "7": {
+   "w": "us.",
+   "pos": "pron",
+   "posL": "Object pronoun · 宾格代词",
+   "ipa": "/ʌs/",
+   "mean": "我们（节目）",
+   "se": "宾语",
+   "lk": [
+    [
+     6,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "8": {
+   "w": "So,",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/səʊ/",
+   "mean": "那么（转入正题）",
+   "se": "状语",
+   "lk": [
+    [
+     14,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "9": {
+   "w": "as",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/æz/",
+   "mean": "作为",
+   "se": "介词",
+   "lk": [
+    [
+     11,
+     "object of a preposition · 介词宾语",
+     "a futurist",
+     "介词宾语"
+    ],
+    [
+     13,
+     "subject · 主语"
+    ]
+   ],
+   "ch": "as a … 作为一名……"
+  },
+  "10": {
+   "w": "a",
+   "pos": "det",
+   "posL": "Article · 冠词",
+   "ipa": "/ə/",
+   "mean": "一（位）",
+   "se": "冠词",
+   "lk": [
+    [
+     11,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "11": {
+   "w": "futurist,",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/ˈfjuːtʃərɪst/",
+   "mean": "未来学家",
+   "se": "介词宾语",
+   "lk": [
+    [
+     9,
+     "preposition · 介词"
+    ]
+   ],
+   "wb": "future 将来 + -ist（……家）"
+  },
+  "12": {
+   "w": "can",
+   "pos": "aux",
+   "posL": "Modal verb · 情态动词",
+   "ipa": "/kæn/",
+   "mean": "能（礼貌地请求）",
+   "se": "情态动词",
+   "lk": [
+    [
+     13,
+     "subject · 主语"
+    ],
+    [
+     14,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "Can you …? 你能……吗？"
+  },
+  "13": {
+   "w": "you",
+   "pos": "pron",
+   "posL": "Subject pronoun · 主格代词",
+   "ipa": "/juː/",
+   "mean": "你（陆博士）",
+   "se": "主语",
+   "lk": [
+    [
+     14,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "14": {
+   "w": "tell",
+   "pos": "verb",
+   "posL": "Verb · 动词",
+   "ipa": "/tel/",
+   "mean": "告诉",
+   "se": "谓语",
+   "lk": [
+    [
+     15,
+     "indirect object · 间接宾语"
+    ],
+    [
+     19,
+     "object clause · 宾语从句",
+     "how life will be different in 50 years",
+     "宾语从句"
+    ]
+   ],
+   "ch": "tell sb. sth. 告诉某人某事"
+  },
+  "15": {
+   "w": "us",
+   "pos": "pron",
+   "posL": "Object pronoun · 宾格代词",
+   "ipa": "/ʌs/",
+   "mean": "我们",
+   "se": "间接宾语",
+   "lk": [
+    [
+     14,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "16": {
+   "w": "how",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/haʊ/",
+   "mean": "怎样（引导宾语从句）",
+   "se": "方式状语",
+   "lk": [
+    [
+     17,
+     "subject · 主语"
+    ],
+    [
+     18,
+     "predicate · 谓语",
+     "will be",
+     "谓语"
+    ]
+   ]
+  },
+  "17": {
+   "w": "life",
+   "pos": "noun",
+   "posL": "Uncountable noun · 不可数名词",
+   "ipa": "/laɪf/",
+   "mean": "生活",
+   "se": "主语",
+   "lk": [
+    [
+     18,
+     "predicate · 谓语",
+     "will be",
+     "谓语"
+    ],
+    [
+     20,
+     "predicative · 表语"
+    ]
+   ]
+  },
+  "18": {
+   "w": "will",
+   "pos": "aux",
+   "posL": "Modal verb · 情态动词",
+   "ipa": "/wɪl/",
+   "mean": "将会",
+   "se": "情态动词",
+   "lk": [
+    [
+     17,
+     "subject · 主语"
+    ],
+    [
+     19,
+     "linking verb · 系动词"
+    ]
+   ],
+   "ch": "will + 动词原形：一般将来时，表示将来会发生的事"
+  },
+  "19": {
+   "w": "be",
+   "pos": "verb",
+   "posL": "Linking verb · 系动词",
+   "ipa": "/biː/",
+   "mean": "是，处于……状态",
+   "se": "系动词",
+   "lk": [
+    [
+     17,
+     "subject · 主语"
+    ],
+    [
+     20,
+     "predicative · 表语"
+    ]
+   ],
+   "ch": "be different 不一样"
+  },
+  "20": {
+   "w": "different",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/ˈdɪfrənt/",
+   "mean": "不同的",
+   "se": "表语",
+   "lk": [
+    [
+     17,
+     "subject · 主语"
+    ],
+    [
+     19,
+     "linking verb · 系动词"
+    ]
+   ],
+   "wb": "differ 不同 → different 形容词"
+  },
+  "21": {
+   "w": "in",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/ɪn/",
+   "mean": "在……之后（从现在算起）",
+   "se": "介词",
+   "lk": [
+    [
+     23,
+     "object of a preposition · 介词宾语",
+     "50 years",
+     "介词宾语"
+    ]
+   ],
+   "ch": "in + 一段时间：……之后（常和将来时连用）"
+  },
+  "22": {
+   "w": "50",
+   "pos": "num",
+   "posL": "Numeral · 数词",
+   "ipa": "fifty /ˈfɪfti/",
+   "mean": "五十",
+   "se": "定语",
+   "lk": [
+    [
+     23,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "23": {
+   "w": "years?",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 名词复数",
+   "ipa": "/jɪəz/",
+   "mean": "年",
+   "se": "介词宾语",
+   "lk": [
+    [
+     21,
+     "preposition · 介词"
+    ]
+   ]
+  },
+  "24": {
+   "w": "Dr",
+   "pos": "noun",
+   "posL": "Speaker label · 说话人标签",
+   "ipa": "Dr /ˈdɒktə/ · Lu",
+   "mean": "陆博士",
+   "se": "说话人",
+   "lk": [],
+   "grp": [
+    24,
+    25
+   ],
+   "head": "Dr Lu"
+  },
+  "25": {
+   "w": "Lu:",
+   "pos": "noun",
+   "posL": "Speaker label · 说话人标签",
+   "ipa": "Dr /ˈdɒktə/ · Lu",
+   "mean": "陆博士",
+   "se": "说话人",
+   "lk": [],
+   "grp": [
+    24,
+    25
+   ],
+   "head": "Dr Lu"
+  },
+  "26": {
+   "w": "Well,",
+   "pos": "adv",
+   "posL": "Interjection · 感叹词",
+   "ipa": "/wel/",
+   "mean": "嗯（开口前想一想）",
+   "se": "独立成分",
+   "lk": []
+  },
+  "27": {
+   "w": "you’ll",
+   "pos": "pron",
+   "posL": "Contraction · 缩写",
+   "ipa": "/juːl/",
+   "mean": "你们将会（you will；you 泛指人们）",
+   "se": "主语＋情态动词",
+   "lk": [
+    [
+     28,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "will + 动词原形：一般将来时，表示将来会发生的事"
+  },
+  "28": {
+   "w": "see",
+   "pos": "verb",
+   "posL": "Verb · 动词",
+   "ipa": "/siː/",
+   "mean": "看见",
+   "se": "谓语",
+   "lk": [
+    [
+     29,
+     "object · 宾语"
+    ],
+    [
+     30,
+     "object complement · 宾语补足语",
+     "working everywhere",
+     "宾语补足语"
+    ]
+   ],
+   "ch": "see sb./sth. doing sth. 看见……正在做某事"
+  },
+  "29": {
+   "w": "robots",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 名词复数",
+   "ipa": "/ˈrəʊbɒts/",
+   "mean": "机器人",
+   "se": "宾语",
+   "lk": [
+    [
+     28,
+     "predicate · 谓语"
+    ],
+    [
+     30,
+     "object complement · 宾语补足语"
+    ]
+   ]
+  },
+  "30": {
+   "w": "working",
+   "pos": "verb",
+   "posL": "Verb (-ing) · 现在分词",
+   "ipa": "/ˈwɜːkɪŋ/",
+   "mean": "在干活",
+   "se": "宾语补足语",
+   "lk": [
+    [
+     29,
+     "object · 宾语"
+    ],
+    [
+     31,
+     "place adverbial · 地点状语"
+    ]
+   ],
+   "ch": "see robots working 看见机器人在干活"
+  },
+  "31": {
+   "w": "everywhere.",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/ˈevriweə/",
+   "mean": "到处",
+   "se": "地点状语",
+   "lk": [
+    [
+     30,
+     "object complement · 宾语补足语"
+    ]
+   ],
+   "wb": "every 每个 + where 地方"
+  },
+  "32": {
+   "w": "Host:",
+   "pos": "noun",
+   "posL": "Speaker label · 说话人标签",
+   "ipa": "/həʊst/",
+   "mean": "主持人",
+   "se": "说话人",
+   "lk": [],
+   "wb": "host 也可以指“东道主”；这里是节目主持人"
+  },
+  "33": {
+   "w": "Can",
+   "pos": "aux",
+   "posL": "Modal verb · 情态动词",
+   "ipa": "/kæn/",
+   "mean": "能（请求）",
+   "se": "情态动词",
+   "lk": [
+    [
+     34,
+     "subject · 主语"
+    ],
+    [
+     35,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "Can you …? 你能……吗？"
+  },
+  "34": {
+   "w": "you",
+   "pos": "pron",
+   "posL": "Subject pronoun · 主格代词",
+   "ipa": "/juː/",
+   "mean": "你（陆博士）",
+   "se": "主语",
+   "lk": [
+    [
+     35,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "35": {
+   "w": "give",
+   "pos": "verb",
+   "posL": "Verb · 动词",
+   "ipa": "/ɡɪv/",
+   "mean": "给",
+   "se": "谓语",
+   "lk": [
+    [
+     36,
+     "indirect object · 间接宾语"
+    ],
+    [
+     38,
+     "direct object · 直接宾语",
+     "some examples",
+     "直接宾语"
+    ]
+   ],
+   "ch": "give sb. examples 给某人举例子"
+  },
+  "36": {
+   "w": "us",
+   "pos": "pron",
+   "posL": "Object pronoun · 宾格代词",
+   "ipa": "/ʌs/",
+   "mean": "我们",
+   "se": "间接宾语",
+   "lk": [
+    [
+     35,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "37": {
+   "w": "some",
+   "pos": "det",
+   "posL": "Determiner · 限定词",
+   "ipa": "/sʌm/",
+   "mean": "一些",
+   "se": "限定词",
+   "lk": [
+    [
+     38,
+     "direct object · 直接宾语"
+    ]
+   ]
+  },
+  "38": {
+   "w": "examples?",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 名词复数",
+   "ipa": "/ɪɡˈzɑːmplz/",
+   "mean": "例子",
+   "se": "直接宾语",
+   "lk": [
+    [
+     35,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "39": {
+   "w": "Dr",
+   "pos": "noun",
+   "posL": "Speaker label · 说话人标签",
+   "ipa": "Dr /ˈdɒktə/ · Lu",
+   "mean": "陆博士",
+   "se": "说话人",
+   "lk": [],
+   "grp": [
+    39,
+    40
+   ],
+   "head": "Dr Lu"
+  },
+  "40": {
+   "w": "Lu:",
+   "pos": "noun",
+   "posL": "Speaker label · 说话人标签",
+   "ipa": "Dr /ˈdɒktə/ · Lu",
+   "mean": "陆博士",
+   "se": "说话人",
+   "lk": [],
+   "grp": [
+    39,
+    40
+   ],
+   "head": "Dr Lu"
+  },
+  "41": {
+   "w": "Well,",
+   "pos": "adv",
+   "posL": "Interjection · 感叹词",
+   "ipa": "/wel/",
+   "mean": "嗯",
+   "se": "独立成分",
+   "lk": []
+  },
+  "42": {
+   "w": "as",
+   "pos": "conj",
+   "posL": "Conjunction · 连词",
+   "ipa": "/əz/",
+   "mean": "正如",
+   "se": "连词",
+   "lk": [
+    [
+     43,
+     "subject · 主语"
+    ],
+    [
+     45,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "as we all know 众所周知"
+  },
+  "43": {
+   "w": "we",
+   "pos": "pron",
+   "posL": "Subject pronoun · 主格代词",
+   "ipa": "/wiː/",
+   "mean": "我们（大家）",
+   "se": "主语",
+   "lk": [
+    [
+     45,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "44": {
+   "w": "all",
+   "pos": "pron",
+   "posL": "Pronoun · 代词",
+   "ipa": "/ɔːl/",
+   "mean": "都",
+   "se": "同位语",
+   "lk": [
+    [
+     43,
+     "subject · 主语"
+    ]
+   ],
+   "ch": "we all 我们大家"
+  },
+  "45": {
+   "w": "know,",
+   "pos": "verb",
+   "posL": "Verb · 动词",
+   "ipa": "/nəʊ/",
+   "mean": "知道",
+   "se": "谓语",
+   "lk": [
+    [
+     43,
+     "subject · 主语"
+    ]
+   ],
+   "ch": "as we all know 众所周知"
+  },
+  "46": {
+   "w": "China’s",
+   "pos": "noun",
+   "posL": "Noun (Possessive) · 名词所有格",
+   "ipa": "/ˈtʃaɪnəz/",
+   "mean": "中国的",
+   "se": "定语",
+   "lk": [
+    [
+     48,
+     "subject · 主语"
+    ]
+   ]
+  },
+  "47": {
+   "w": "robotics",
+   "pos": "noun",
+   "posL": "Uncountable noun · 不可数名词",
+   "ipa": "/rəʊˈbɒtɪks/",
+   "mean": "机器人技术（修饰 industry）",
+   "se": "定语",
+   "lk": [
+    [
+     48,
+     "subject · 主语"
+    ]
+   ],
+   "wb": "robot + -ics（……学、……技术）"
+  },
+  "48": {
+   "w": "industry",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/ˈɪndəstri/",
+   "mean": "产业、工业",
+   "se": "主语",
+   "lk": [
+    [
+     46,
+     "attribute · 定语"
+    ],
+    [
+     50,
+     "predicate · 谓语",
+     "is growing",
+     "谓语"
+    ]
+   ],
+   "ch": "robotics industry 机器人产业"
+  },
+  "49": {
+   "w": "is",
+   "pos": "aux",
+   "posL": "Auxiliary verb · 助动词",
+   "ipa": "/ɪz/",
+   "mean": "（和 growing 构成现在进行时）",
+   "se": "助动词",
+   "lk": [
+    [
+     50,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "50": {
+   "w": "growing",
+   "pos": "verb",
+   "posL": "Verb (-ing) · 现在分词",
+   "ipa": "/ˈɡrəʊɪŋ/",
+   "mean": "正在发展壮大",
+   "se": "谓语",
+   "lk": [
+    [
+     48,
+     "subject · 主语"
+    ],
+    [
+     51,
+     "manner adverbial · 方式状语"
+    ]
+   ],
+   "ch": "grow fast 快速发展"
+  },
+  "51": {
+   "w": "fast.",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/fɑːst/",
+   "mean": "快速地",
+   "se": "方式状语",
+   "lk": [
+    [
+     50,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "52": {
+   "w": "Robots",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 名词复数",
+   "ipa": "/ˈrəʊbɒts/",
+   "mean": "机器人",
+   "se": "主语",
+   "lk": [
+    [
+     54,
+     "predicate · 谓语",
+     "will make",
+     "谓语"
+    ]
+   ]
+  },
+  "53": {
+   "w": "will",
+   "pos": "aux",
+   "posL": "Modal verb · 情态动词",
+   "ipa": "/wɪl/",
+   "mean": "将会",
+   "se": "情态动词",
+   "lk": [
+    [
+     52,
+     "subject · 主语"
+    ],
+    [
+     54,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "will + 动词原形：一般将来时，表示将来会发生的事"
+  },
+  "54": {
+   "w": "make",
+   "pos": "verb",
+   "posL": "Verb · 动词",
+   "ipa": "/meɪk/",
+   "mean": "使、让",
+   "se": "谓语",
+   "lk": [
+    [
+     56,
+     "object · 宾语",
+     "our life",
+     "宾语"
+    ],
+    [
+     57,
+     "object complement · 宾语补足语"
+    ]
+   ],
+   "ch": "make sth. + 形容词 使某物变得……"
+  },
+  "55": {
+   "w": "our",
+   "pos": "pron",
+   "posL": "Possessive determiner · 形容词性物主代词",
+   "ipa": "/ˈaʊə/",
+   "mean": "我们的",
+   "se": "限定词",
+   "lk": [
+    [
+     56,
+     "object · 宾语"
+    ]
+   ]
+  },
+  "56": {
+   "w": "life",
+   "pos": "noun",
+   "posL": "Uncountable noun · 不可数名词",
+   "ipa": "/laɪf/",
+   "mean": "生活",
+   "se": "宾语",
+   "lk": [
+    [
+     54,
+     "predicate · 谓语"
+    ],
+    [
+     57,
+     "object complement · 宾语补足语"
+    ]
+   ]
+  },
+  "57": {
+   "w": "easier.",
+   "pos": "adj",
+   "posL": "Adjective (Comparative) · 形容词比较级",
+   "ipa": "/ˈiːziə/",
+   "mean": "更轻松（easy 的比较级）",
+   "se": "宾语补足语",
+   "lk": [
+    [
+     56,
+     "object · 宾语"
+    ]
+   ],
+   "wb": "easy → easier：y 变 i 加 -er"
+  },
+  "58": {
+   "w": "We’ll",
+   "pos": "pron",
+   "posL": "Contraction · 缩写",
+   "ipa": "/wiːl/",
+   "mean": "我们将会（we will）",
+   "se": "主语＋情态动词",
+   "lk": [
+    [
+     59,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "will + 动词原形：一般将来时，表示将来会发生的事"
+  },
+  "59": {
+   "w": "have",
+   "pos": "verb",
+   "posL": "Verb · 动词",
+   "ipa": "/hæv/",
+   "mean": "拥有",
+   "se": "谓语",
+   "lk": [
+    [
+     61,
+     "object · 宾语",
+     "service robots",
+     "宾语"
+    ]
+   ]
+  },
+  "60": {
+   "w": "service",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/ˈsɜːvɪs/",
+   "mean": "服务（修饰 robots）",
+   "se": "定语",
+   "lk": [
+    [
+     61,
+     "object · 宾语"
+    ]
+   ],
+   "ch": "service robot 服务机器人"
+  },
+  "61": {
+   "w": "robots.",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 名词复数",
+   "ipa": "/ˈrəʊbɒts/",
+   "mean": "机器人",
+   "se": "宾语",
+   "lk": [
+    [
+     59,
+     "predicate · 谓语"
+    ],
+    [
+     60,
+     "attribute · 定语"
+    ]
+   ],
+   "ch": "service robots 服务机器人"
+  },
+  "62": {
+   "w": "They",
+   "pos": "pron",
+   "posL": "Subject pronoun · 主格代词",
+   "ipa": "/ðeɪ/",
+   "mean": "它们（服务机器人）",
+   "se": "主语",
+   "lk": [
+    [
+     64,
+     "predicate · 谓语",
+     "will do",
+     "谓语"
+    ]
+   ]
+  },
+  "63": {
+   "w": "will",
+   "pos": "aux",
+   "posL": "Modal verb · 情态动词",
+   "ipa": "/wɪl/",
+   "mean": "将会",
+   "se": "情态动词",
+   "lk": [
+    [
+     62,
+     "subject · 主语"
+    ],
+    [
+     64,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "will + 动词原形：一般将来时，表示将来会发生的事"
+  },
+  "64": {
+   "w": "do",
+   "pos": "verb",
+   "posL": "Verb · 动词",
+   "ipa": "/duː/",
+   "mean": "做",
+   "se": "谓语",
+   "lk": [
+    [
+     62,
+     "subject · 主语"
+    ],
+    [
+     68,
+     "object · 宾语",
+     "almost all our housework",
+     "宾语"
+    ]
+   ],
+   "ch": "do housework 做家务"
+  },
+  "65": {
+   "w": "almost",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/ˈɔːlməʊst/",
+   "mean": "几乎",
+   "se": "状语",
+   "lk": [
+    [
+     66,
+     "determiner · 限定词"
+    ]
+   ],
+   "ch": "almost all … 几乎所有的……"
+  },
+  "66": {
+   "w": "all",
+   "pos": "det",
+   "posL": "Determiner · 限定词",
+   "ipa": "/ɔːl/",
+   "mean": "全部的",
+   "se": "限定词",
+   "lk": [
+    [
+     68,
+     "object · 宾语"
+    ]
+   ]
+  },
+  "67": {
+   "w": "our",
+   "pos": "pron",
+   "posL": "Possessive determiner · 形容词性物主代词",
+   "ipa": "/ˈaʊə/",
+   "mean": "我们的",
+   "se": "限定词",
+   "lk": [
+    [
+     68,
+     "object · 宾语"
+    ]
+   ]
+  },
+  "68": {
+   "w": "housework.",
+   "pos": "noun",
+   "posL": "Uncountable noun · 不可数名词",
+   "ipa": "/ˈhaʊswɜːk/",
+   "mean": "家务活",
+   "se": "宾语",
+   "lk": [
+    [
+     64,
+     "predicate · 谓语"
+    ]
+   ],
+   "wb": "house 家 + work 活儿"
+  },
+  "69": {
+   "w": "They",
+   "pos": "pron",
+   "posL": "Subject pronoun · 主格代词",
+   "ipa": "/ðeɪ/",
+   "mean": "它们（机器人）",
+   "se": "主语",
+   "lk": [
+    [
+     72,
+     "predicate · 谓语",
+     "will also help",
+     "谓语"
+    ]
+   ]
+  },
+  "70": {
+   "w": "will",
+   "pos": "aux",
+   "posL": "Modal verb · 情态动词",
+   "ipa": "/wɪl/",
+   "mean": "将会",
+   "se": "情态动词",
+   "lk": [
+    [
+     69,
+     "subject · 主语"
+    ],
+    [
+     72,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "will + 动词原形：一般将来时，表示将来会发生的事"
+  },
+  "71": {
+   "w": "also",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/ˈɔːlsəʊ/",
+   "mean": "也、还",
+   "se": "状语",
+   "lk": [
+    [
+     72,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "72": {
+   "w": "help",
+   "pos": "verb",
+   "posL": "Verb · 动词",
+   "ipa": "/help/",
+   "mean": "帮助",
+   "se": "谓语",
+   "lk": [
+    [
+     69,
+     "subject · 主语"
+    ],
+    [
+     73,
+     "object · 宾语",
+     "save lives",
+     "宾语"
+    ]
+   ],
+   "ch": "help (to) do sth. 帮助做某事"
+  },
+  "73": {
+   "w": "save",
+   "pos": "verb",
+   "posL": "Verb · 动词",
+   "ipa": "/seɪv/",
+   "mean": "挽救",
+   "se": "宾语",
+   "lk": [
+    [
+     72,
+     "predicate · 谓语"
+    ],
+    [
+     74,
+     "object · 宾语"
+    ]
+   ],
+   "ch": "save lives 救人性命"
+  },
+  "74": {
+   "w": "lives",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 名词复数",
+   "ipa": "/laɪvz/",
+   "mean": "生命（life 的复数）",
+   "se": "宾语",
+   "lk": [
+    [
+     73,
+     "object · 宾语"
+    ]
+   ],
+   "wb": "life → lives：去掉 -fe，加 -ves"
+  },
+  "75": {
+   "w": "when",
+   "pos": "conj",
+   "posL": "Conjunction · 连词",
+   "ipa": "/wen/",
+   "mean": "当……的时候",
+   "se": "连词",
+   "lk": [
+    [
+     76,
+     "subject · 主语",
+     "disasters and emergencies",
+     "主语"
+    ],
+    [
+     79,
+     "predicate · 谓语"
+    ],
+    [
+     72,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "主句用 will，when 从句用一般现在时"
+  },
+  "76": {
+   "w": "disasters",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 名词复数",
+   "ipa": "/dɪˈzɑːstəz/",
+   "mean": "灾难",
+   "se": "主语",
+   "lk": [
+    [
+     79,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "77": {
+   "w": "and",
+   "pos": "conj",
+   "posL": "Conjunction · 连词",
+   "ipa": "/ənd/",
+   "mean": "和",
+   "se": "连词",
+   "lk": [
+    [
+     76,
+     "subject · 主语"
+    ],
+    [
+     78,
+     "subject · 主语"
+    ]
+   ]
+  },
+  "78": {
+   "w": "emergencies",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 名词复数",
+   "ipa": "/ɪˈmɜːdʒənsiz/",
+   "mean": "紧急情况",
+   "se": "主语",
+   "lk": [
+    [
+     79,
+     "predicate · 谓语"
+    ]
+   ],
+   "wb": "emergency → emergencies：y 变 i 加 -es"
+  },
+  "79": {
+   "w": "happen.",
+   "pos": "verb",
+   "posL": "Verb · 动词",
+   "ipa": "/ˈhæpən/",
+   "mean": "发生",
+   "se": "谓语",
+   "lk": [
+    [
+     76,
+     "subject · 主语",
+     "disasters and emergencies",
+     "主语"
+    ]
+   ]
+  }
+ },
+ "p3": {
+  "0": {
+   "w": "Host:",
+   "pos": "noun",
+   "posL": "Speaker label · 说话人标签",
+   "ipa": "/həʊst/",
+   "mean": "主持人",
+   "se": "说话人",
+   "lk": [],
+   "wb": "host 也可以指“东道主”；这里是节目主持人"
+  },
+  "1": {
+   "w": "So,",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/səʊ/",
+   "mean": "那么",
+   "se": "状语",
+   "lk": [
+    [
+     7,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "2": {
+   "w": "what",
+   "pos": "det",
+   "posL": "Determiner · 限定词",
+   "ipa": "/wɒt/",
+   "mean": "什么（样的）",
+   "se": "定语",
+   "lk": [
+    [
+     3,
+     "object · 宾语"
+    ]
+   ],
+   "ch": "what jobs 什么工作"
+  },
+  "3": {
+   "w": "jobs",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 名词复数",
+   "ipa": "/dʒɒbz/",
+   "mean": "工作",
+   "se": "宾语",
+   "lk": [
+    [
+     4,
+     "modal verb · 情态动词"
+    ],
+    [
+     7,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "4": {
+   "w": "will",
+   "pos": "aux",
+   "posL": "Modal verb · 情态动词",
+   "ipa": "/wɪl/",
+   "mean": "将会",
+   "se": "情态动词",
+   "lk": [
+    [
+     5,
+     "subject · 主语"
+    ],
+    [
+     7,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "will + 动词原形：一般将来时，表示将来会发生的事"
+  },
+  "5": {
+   "w": "humans",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 名词复数",
+   "ipa": "/ˈhjuːmənz/",
+   "mean": "人类",
+   "se": "主语",
+   "lk": [
+    [
+     7,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "6": {
+   "w": "still",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/stɪl/",
+   "mean": "仍然",
+   "se": "状语",
+   "lk": [
+    [
+     7,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "7": {
+   "w": "do",
+   "pos": "verb",
+   "posL": "Verb · 动词",
+   "ipa": "/duː/",
+   "mean": "做",
+   "se": "谓语",
+   "lk": [
+    [
+     3,
+     "object · 宾语",
+     "what jobs",
+     "宾语"
+    ],
+    [
+     5,
+     "subject · 主语"
+    ]
+   ],
+   "ch": "do a job 做一份工作"
+  },
+  "8": {
+   "w": "in",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/ɪn/",
+   "mean": "在",
+   "se": "介词",
+   "lk": [
+    [
+     10,
+     "object of a preposition · 介词宾语",
+     "the future",
+     "介词宾语"
+    ]
+   ],
+   "ch": "in the future 在将来"
+  },
+  "9": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Article · 冠词",
+   "ipa": "/ðə/",
+   "mean": "（特指）",
+   "se": "冠词",
+   "lk": [
+    [
+     10,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "10": {
+   "w": "future?",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/ˈfjuːtʃə/",
+   "mean": "将来",
+   "se": "介词宾语",
+   "lk": [
+    [
+     8,
+     "preposition · 介词"
+    ]
+   ]
+  },
+  "11": {
+   "w": "Dr",
+   "pos": "noun",
+   "posL": "Speaker label · 说话人标签",
+   "ipa": "Dr /ˈdɒktə/ · Lu",
+   "mean": "陆博士",
+   "se": "说话人",
+   "lk": [],
+   "grp": [
+    11,
+    12
+   ],
+   "head": "Dr Lu"
+  },
+  "12": {
+   "w": "Lu:",
+   "pos": "noun",
+   "posL": "Speaker label · 说话人标签",
+   "ipa": "Dr /ˈdɒktə/ · Lu",
+   "mean": "陆博士",
+   "se": "说话人",
+   "lk": [],
+   "grp": [
+    11,
+    12
+   ],
+   "head": "Dr Lu"
+  },
+  "13": {
+   "w": "Good",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/ɡʊd/",
+   "mean": "好的",
+   "se": "定语",
+   "lk": [
+    [
+     14,
+     "independent element · 独立成分"
+    ]
+   ],
+   "ch": "Good question! 好问题！"
+  },
+  "14": {
+   "w": "question!",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/ˈkwestʃən/",
+   "mean": "问题",
+   "se": "独立成分",
+   "lk": [
+    [
+     13,
+     "attribute · 定语"
+    ]
+   ]
+  },
+  "15": {
+   "w": "Some",
+   "pos": "det",
+   "posL": "Determiner · 限定词",
+   "ipa": "/sʌm/",
+   "mean": "一些",
+   "se": "限定词",
+   "lk": [
+    [
+     16,
+     "subject · 主语"
+    ]
+   ]
+  },
+  "16": {
+   "w": "jobs",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 名词复数",
+   "ipa": "/dʒɒbz/",
+   "mean": "工作",
+   "se": "主语",
+   "lk": [
+    [
+     17,
+     "attribute · 定语"
+    ],
+    [
+     19,
+     "predicate · 谓语",
+     "will disappear",
+     "谓语"
+    ]
+   ]
+  },
+  "17": {
+   "w": "today",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/təˈdeɪ/",
+   "mean": "今天的（放在名词后）",
+   "se": "定语",
+   "lk": [
+    [
+     16,
+     "subject · 主语"
+    ]
+   ],
+   "ch": "jobs today 今天的工作"
+  },
+  "18": {
+   "w": "will",
+   "pos": "aux",
+   "posL": "Modal verb · 情态动词",
+   "ipa": "/wɪl/",
+   "mean": "将会",
+   "se": "情态动词",
+   "lk": [
+    [
+     16,
+     "subject · 主语"
+    ],
+    [
+     19,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "will + 动词原形：一般将来时，表示将来会发生的事"
+  },
+  "19": {
+   "w": "disappear",
+   "pos": "verb",
+   "posL": "Verb · 动词",
+   "ipa": "/ˌdɪsəˈpɪə/",
+   "mean": "消失",
+   "se": "谓语",
+   "lk": [
+    [
+     16,
+     "subject · 主语"
+    ]
+   ],
+   "wb": "dis-（相反）+ appear 出现"
+  },
+  "20": {
+   "w": "in",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/ɪn/",
+   "mean": "在……期间",
+   "se": "介词",
+   "lk": [
+    [
+     23,
+     "object of a preposition · 介词宾语",
+     "the coming years",
+     "介词宾语"
+    ]
+   ],
+   "ch": "in the coming years 在未来几年里"
+  },
+  "21": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Article · 冠词",
+   "ipa": "/ðə/",
+   "mean": "（特指）",
+   "se": "冠词",
+   "lk": [
+    [
+     23,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "22": {
+   "w": "coming",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/ˈkʌmɪŋ/",
+   "mean": "即将到来的",
+   "se": "定语",
+   "lk": [
+    [
+     23,
+     "object of a preposition · 介词宾语"
+    ]
+   ],
+   "wb": "come 来 + -ing → 形容词"
+  },
+  "23": {
+   "w": "years.",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 名词复数",
+   "ipa": "/jɪəz/",
+   "mean": "年",
+   "se": "介词宾语",
+   "lk": [
+    [
+     20,
+     "preposition · 介词"
+    ]
+   ]
+  },
+  "24": {
+   "w": "However,",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/haʊˈevə/",
+   "mean": "然而（表示转折）",
+   "se": "状语",
+   "lk": [
+    [
+     27,
+     "predicate · 谓语",
+     "will be",
+     "谓语"
+    ]
+   ],
+   "ch": "However, … 然而……（放句首，后面加逗号）"
+  },
+  "25": {
+   "w": "there",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/ðeə/",
+   "mean": "（there be 句型的引导词）",
+   "se": "引导词",
+   "lk": [
+    [
+     27,
+     "predicate · 谓语"
+    ],
+    [
+     30,
+     "subject · 主语",
+     "more challenging jobs",
+     "主语"
+    ]
+   ],
+   "ch": "there will be … 将会有……"
+  },
+  "26": {
+   "w": "will",
+   "pos": "aux",
+   "posL": "Modal verb · 情态动词",
+   "ipa": "/wɪl/",
+   "mean": "将会",
+   "se": "情态动词",
+   "lk": [
+    [
+     27,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "will + 动词原形：一般将来时，表示将来会发生的事"
+  },
+  "27": {
+   "w": "be",
+   "pos": "verb",
+   "posL": "Verb · 动词",
+   "ipa": "/biː/",
+   "mean": "有（there be）",
+   "se": "谓语",
+   "lk": [
+    [
+     30,
+     "subject · 主语",
+     "more challenging jobs",
+     "主语"
+    ]
+   ],
+   "ch": "there will be … 将会有……"
+  },
+  "28": {
+   "w": "more",
+   "pos": "det",
+   "posL": "Determiner · 限定词",
+   "ipa": "/mɔː/",
+   "mean": "更多的（many 的比较级）",
+   "se": "限定词",
+   "lk": [
+    [
+     30,
+     "subject · 主语"
+    ]
+   ]
+  },
+  "29": {
+   "w": "challenging",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/ˈtʃælɪndʒɪŋ/",
+   "mean": "有挑战性的",
+   "se": "定语",
+   "lk": [
+    [
+     30,
+     "subject · 主语"
+    ]
+   ],
+   "wb": "challenge 挑战 + -ing → 形容词"
+  },
+  "30": {
+   "w": "jobs",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 名词复数",
+   "ipa": "/dʒɒbz/",
+   "mean": "工作",
+   "se": "主语",
+   "lk": [
+    [
+     27,
+     "predicate · 谓语"
+    ],
+    [
+     34,
+     "prepositional phrase · 介词短语",
+     "such as",
+     "介词短语"
+    ]
+   ]
+  },
+  "31": {
+   "w": "in",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/ɪn/",
+   "mean": "在",
+   "se": "介词",
+   "lk": [
+    [
+     33,
+     "object of a preposition · 介词宾语",
+     "the future",
+     "介词宾语"
+    ]
+   ],
+   "ch": "in the future 在将来"
+  },
+  "32": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Article · 冠词",
+   "ipa": "/ðə/",
+   "mean": "（特指）",
+   "se": "冠词",
+   "lk": [
+    [
+     33,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "33": {
+   "w": "future,",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/ˈfjuːtʃə/",
+   "mean": "将来",
+   "se": "介词宾语",
+   "lk": [
+    [
+     31,
+     "preposition · 介词"
+    ]
+   ]
+  },
+  "34": {
+   "w": "such",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/sʌtʃ/",
+   "mean": "与 as 合用，表示例如",
+   "se": "介词",
+   "lk": [
+    [
+     35,
+     "preposition · 介词"
+    ],
+    [
+     37,
+     "object of a preposition · 介词宾语",
+     "space pilots",
+     "介词宾语"
+    ],
+    [
+     40,
+     "object of a preposition · 介词宾语",
+     "AI experts",
+     "介词宾语"
+    ]
+   ],
+   "ch": "such as 例如（列举）"
+  },
+  "35": {
+   "w": "as",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/æz/",
+   "mean": "与 such 合用，表示例如",
+   "se": "介词",
+   "lk": [
+    [
+     34,
+     "preposition · 介词"
+    ],
+    [
+     37,
+     "object of a preposition · 介词宾语",
+     "space pilots",
+     "介词宾语"
+    ],
+    [
+     40,
+     "object of a preposition · 介词宾语",
+     "AI experts",
+     "介词宾语"
+    ]
+   ],
+   "ch": "such as 例如（列举）"
+  },
+  "36": {
+   "w": "space",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/speɪs/",
+   "mean": "太空（修饰 pilots）",
+   "se": "定语",
+   "lk": [
+    [
+     37,
+     "object of a preposition · 介词宾语"
+    ]
+   ],
+   "ch": "space pilot 太空飞行员"
+  },
+  "37": {
+   "w": "pilots",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 名词复数",
+   "ipa": "/ˈpaɪləts/",
+   "mean": "飞行员",
+   "se": "介词宾语",
+   "lk": [
+    [
+     34,
+     "prepositional phrase · 介词短语",
+     "such as",
+     "介词短语"
+    ]
+   ]
+  },
+  "38": {
+   "w": "and",
+   "pos": "conj",
+   "posL": "Conjunction · 连词",
+   "ipa": "/ənd/",
+   "mean": "和",
+   "se": "连词",
+   "lk": [
+    [
+     37,
+     "object of a preposition · 介词宾语"
+    ],
+    [
+     40,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "39": {
+   "w": "AI",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/ˌeɪ ˈaɪ/",
+   "mean": "人工智能（修饰 experts）",
+   "se": "定语",
+   "lk": [
+    [
+     40,
+     "object of a preposition · 介词宾语"
+    ]
+   ],
+   "wb": "AI = artificial intelligence 人工智能"
+  },
+  "40": {
+   "w": "experts.",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 名词复数",
+   "ipa": "/ˈekspɜːts/",
+   "mean": "专家",
+   "se": "介词宾语",
+   "lk": [
+    [
+     34,
+     "prepositional phrase · 介词短语",
+     "such as",
+     "介词短语"
+    ]
+   ]
+  }
+ },
+ "p4": {
+  "0": {
+   "w": "Host:",
+   "pos": "noun",
+   "posL": "Speaker label · 说话人标签",
+   "ipa": "/həʊst/",
+   "mean": "主持人",
+   "se": "说话人",
+   "lk": [],
+   "wb": "host 也可以指“东道主”；这里是节目主持人"
+  },
+  "1": {
+   "w": "Do",
+   "pos": "aux",
+   "posL": "Auxiliary verb · 助动词",
+   "ipa": "/duː/",
+   "mean": "（助动词，构成一般疑问句）",
+   "se": "助动词",
+   "lk": [
+    [
+     2,
+     "subject · 主语"
+    ],
+    [
+     3,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "Do you think …? 你认为……吗？"
+  },
+  "2": {
+   "w": "you",
+   "pos": "pron",
+   "posL": "Subject pronoun · 主格代词",
+   "ipa": "/juː/",
+   "mean": "你（陆博士）",
+   "se": "主语",
+   "lk": [
+    [
+     3,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "3": {
+   "w": "think",
+   "pos": "verb",
+   "posL": "Verb · 动词",
+   "ipa": "/θɪŋk/",
+   "mean": "认为",
+   "se": "谓语",
+   "lk": [
+    [
+     2,
+     "subject · 主语"
+    ],
+    [
+     6,
+     "object clause · 宾语从句",
+     "robots will replace humans one day",
+     "宾语从句"
+    ]
+   ],
+   "ch": "think + 宾语从句：认为……"
+  },
+  "4": {
+   "w": "robots",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 名词复数",
+   "ipa": "/ˈrəʊbɒts/",
+   "mean": "机器人",
+   "se": "主语",
+   "lk": [
+    [
+     6,
+     "predicate · 谓语",
+     "will replace",
+     "谓语"
+    ]
+   ]
+  },
+  "5": {
+   "w": "will",
+   "pos": "aux",
+   "posL": "Modal verb · 情态动词",
+   "ipa": "/wɪl/",
+   "mean": "将会",
+   "se": "情态动词",
+   "lk": [
+    [
+     4,
+     "subject · 主语"
+    ],
+    [
+     6,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "will + 动词原形：一般将来时，表示将来会发生的事"
+  },
+  "6": {
+   "w": "replace",
+   "pos": "verb",
+   "posL": "Verb · 动词",
+   "ipa": "/rɪˈpleɪs/",
+   "mean": "取代",
+   "se": "谓语",
+   "lk": [
+    [
+     4,
+     "subject · 主语"
+    ],
+    [
+     7,
+     "object · 宾语"
+    ]
+   ],
+   "wb": "re-（再）+ place 放 → 放到别人的位置上"
+  },
+  "7": {
+   "w": "humans",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 名词复数",
+   "ipa": "/ˈhjuːmənz/",
+   "mean": "人类",
+   "se": "宾语",
+   "lk": [
+    [
+     6,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "8": {
+   "w": "one",
+   "pos": "num",
+   "posL": "Numeral · 数词",
+   "ipa": "/wʌn/",
+   "mean": "某一（天）",
+   "se": "定语",
+   "lk": [
+    [
+     9,
+     "time adverbial · 时间状语"
+    ]
+   ],
+   "ch": "one day （将来）有一天"
+  },
+  "9": {
+   "w": "day?",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/deɪ/",
+   "mean": "天",
+   "se": "时间状语",
+   "lk": [
+    [
+     8,
+     "attribute · 定语"
+    ]
+   ],
+   "ch": "one day 有一天"
+  },
+  "10": {
+   "w": "Dr",
+   "pos": "noun",
+   "posL": "Speaker label · 说话人标签",
+   "ipa": "Dr /ˈdɒktə/ · Lu",
+   "mean": "陆博士",
+   "se": "说话人",
+   "lk": [],
+   "grp": [
+    10,
+    11
+   ],
+   "head": "Dr Lu"
+  },
+  "11": {
+   "w": "Lu:",
+   "pos": "noun",
+   "posL": "Speaker label · 说话人标签",
+   "ipa": "Dr /ˈdɒktə/ · Lu",
+   "mean": "陆博士",
+   "se": "说话人",
+   "lk": [],
+   "grp": [
+    10,
+    11
+   ],
+   "head": "Dr Lu"
+  },
+  "12": {
+   "w": "No,",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/nəʊ/",
+   "mean": "不",
+   "se": "独立成分",
+   "lk": [
+    [
+     13,
+     "subject · 主语"
+    ]
+   ]
+  },
+  "13": {
+   "w": "I",
+   "pos": "pron",
+   "posL": "Subject pronoun · 主格代词",
+   "ipa": "/aɪ/",
+   "mean": "我（陆博士）",
+   "se": "主语",
+   "lk": [
+    [
+     14,
+     "auxiliary verb · 助动词"
+    ]
+   ]
+  },
+  "14": {
+   "w": "don’t.",
+   "pos": "aux",
+   "posL": "Auxiliary verb · 助动词",
+   "ipa": "/dəʊnt/",
+   "mean": "不（do not 的缩写）",
+   "se": "助动词",
+   "lk": [
+    [
+     13,
+     "subject · 主语"
+    ]
+   ],
+   "ch": "I don’t (think so). 我不这样认为。"
+  },
+  "15": {
+   "w": "Our",
+   "pos": "pron",
+   "posL": "Possessive determiner · 形容词性物主代词",
+   "ipa": "/ˈaʊə/",
+   "mean": "我们（人类）的",
+   "se": "限定词",
+   "lk": [
+    [
+     16,
+     "subject · 主语"
+    ]
+   ]
+  },
+  "16": {
+   "w": "creativity",
+   "pos": "noun",
+   "posL": "Uncountable noun · 不可数名词",
+   "ipa": "/ˌkriːeɪˈtɪvəti/",
+   "mean": "创造力",
+   "se": "主语",
+   "lk": [
+    [
+     20,
+     "linking verb · 系动词"
+    ],
+    [
+     19,
+     "subject · 主语"
+    ]
+   ],
+   "wb": "create 创造 → creative 有创造力的 → creativity 创造力"
+  },
+  "17": {
+   "w": "and",
+   "pos": "conj",
+   "posL": "Conjunction · 连词",
+   "ipa": "/ənd/",
+   "mean": "和",
+   "se": "连词",
+   "lk": [
+    [
+     16,
+     "subject · 主语"
+    ],
+    [
+     19,
+     "subject · 主语"
+    ]
+   ]
+  },
+  "18": {
+   "w": "emotional",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/ɪˈməʊʃənl/",
+   "mean": "情感的、情绪的",
+   "se": "定语",
+   "lk": [
+    [
+     19,
+     "subject · 主语"
+    ]
+   ],
+   "ch": "emotional intelligence 情商",
+   "wb": "emotion 情感 + -al"
+  },
+  "19": {
+   "w": "intelligence",
+   "pos": "noun",
+   "posL": "Uncountable noun · 不可数名词",
+   "ipa": "/ɪnˈtelɪdʒəns/",
+   "mean": "智力（emotional intelligence 情商）",
+   "se": "主语",
+   "lk": [
+    [
+     20,
+     "linking verb · 系动词"
+    ]
+   ],
+   "ch": "emotional intelligence 情商"
+  },
+  "20": {
+   "w": "are",
+   "pos": "verb",
+   "posL": "Linking verb · 系动词",
+   "ipa": "/ɑː/",
+   "mean": "是",
+   "se": "系动词",
+   "lk": [
+    [
+     16,
+     "subject · 主语",
+     "Our creativity and emotional intelligence",
+     "主语"
+    ],
+    [
+     21,
+     "predicative · 表语"
+    ]
+   ]
+  },
+  "21": {
+   "w": "important",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/ɪmˈpɔːtnt/",
+   "mean": "重要的",
+   "se": "表语",
+   "lk": [
+    [
+     20,
+     "linking verb · 系动词"
+    ],
+    [
+     22,
+     "preposition · 介词"
+    ]
+   ],
+   "ch": "be important for … 对……很重要"
+  },
+  "22": {
+   "w": "for",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/fə/",
+   "mean": "对……来说",
+   "se": "介词",
+   "lk": [
+    [
+     21,
+     "predicative · 表语"
+    ],
+    [
+     23,
+     "object of a preposition · 介词宾语"
+    ]
+   ],
+   "ch": "be important for … 对……很重要"
+  },
+  "23": {
+   "w": "relationships.",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 名词复数",
+   "ipa": "/rɪˈleɪʃnʃɪps/",
+   "mean": "（人和人之间的）关系",
+   "se": "介词宾语",
+   "lk": [
+    [
+     22,
+     "preposition · 介词"
+    ]
+   ],
+   "wb": "relation 关系 + -ship"
+  },
+  "24": {
+   "w": "AI",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/ˌeɪ ˈaɪ/",
+   "mean": "人工智能",
+   "se": "主语",
+   "lk": [
+    [
+     27,
+     "predicate · 谓语",
+     "will not replace",
+     "谓语"
+    ]
+   ],
+   "wb": "AI = artificial intelligence"
+  },
+  "25": {
+   "w": "will",
+   "pos": "aux",
+   "posL": "Modal verb · 情态动词",
+   "ipa": "/wɪl/",
+   "mean": "将",
+   "se": "情态动词",
+   "lk": [
+    [
+     24,
+     "subject · 主语"
+    ],
+    [
+     27,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "will not（= won’t）将不会"
+  },
+  "26": {
+   "w": "not",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/nɒt/",
+   "mean": "不",
+   "se": "状语",
+   "lk": [
+    [
+     25,
+     "modal verb · 情态动词"
+    ],
+    [
+     27,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "will not（= won’t）将不会"
+  },
+  "27": {
+   "w": "replace",
+   "pos": "verb",
+   "posL": "Verb · 动词",
+   "ipa": "/rɪˈpleɪs/",
+   "mean": "取代",
+   "se": "谓语",
+   "lk": [
+    [
+     24,
+     "subject · 主语"
+    ],
+    [
+     28,
+     "object · 宾语"
+    ]
+   ]
+  },
+  "28": {
+   "w": "humans",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 名词复数",
+   "ipa": "/ˈhjuːmənz/",
+   "mean": "人类",
+   "se": "宾语",
+   "lk": [
+    [
+     27,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "29": {
+   "w": "for",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/fə/",
+   "mean": "在……方面",
+   "se": "介词",
+   "lk": [
+    [
+     31,
+     "object of a preposition · 介词宾语",
+     "these things",
+     "介词宾语"
+    ]
+   ]
+  },
+  "30": {
+   "w": "these",
+   "pos": "det",
+   "posL": "Determiner · 限定词",
+   "ipa": "/ðiːz/",
+   "mean": "这些",
+   "se": "限定词",
+   "lk": [
+    [
+     31,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "31": {
+   "w": "things.",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 名词复数",
+   "ipa": "/θɪŋz/",
+   "mean": "事情（指创造力和情商）",
+   "se": "介词宾语",
+   "lk": [
+    [
+     29,
+     "preposition · 介词"
+    ]
+   ]
+  }
+ },
+ "p5": {
+  "0": {
+   "w": "Host:",
+   "pos": "noun",
+   "posL": "Speaker label · 说话人标签",
+   "ipa": "/həʊst/",
+   "mean": "主持人",
+   "se": "说话人",
+   "lk": [],
+   "wb": "host 也可以指“东道主”；这里是节目主持人"
+  },
+  "1": {
+   "w": "You",
+   "pos": "pron",
+   "posL": "Subject pronoun · 主格代词",
+   "ipa": "/juː/",
+   "mean": "你（陆博士）",
+   "se": "主语",
+   "lk": [
+    [
+     2,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "2": {
+   "w": "mentioned",
+   "pos": "verb",
+   "posL": "Verb (Past) · 动词过去式",
+   "ipa": "/ˈmenʃnd/",
+   "mean": "提到（mention 的过去式）",
+   "se": "谓语",
+   "lk": [
+    [
+     1,
+     "subject · 主语"
+    ],
+    [
+     3,
+     "object · 宾语"
+    ]
+   ]
+  },
+  "3": {
+   "w": "AI.",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/ˌeɪ ˈaɪ/",
+   "mean": "人工智能",
+   "se": "宾语",
+   "lk": [
+    [
+     2,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "4": {
+   "w": "How",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/haʊ/",
+   "mean": "怎样",
+   "se": "方式状语",
+   "lk": [
+    [
+     5,
+     "modal verb · 情态动词"
+    ],
+    [
+     7,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "5": {
+   "w": "will",
+   "pos": "aux",
+   "posL": "Modal verb · 情态动词",
+   "ipa": "/wɪl/",
+   "mean": "将会",
+   "se": "情态动词",
+   "lk": [
+    [
+     6,
+     "subject · 主语"
+    ],
+    [
+     7,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "will + 动词原形：一般将来时，表示将来会发生的事"
+  },
+  "6": {
+   "w": "AI",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/ˌeɪ ˈaɪ/",
+   "mean": "人工智能",
+   "se": "主语",
+   "lk": [
+    [
+     7,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "7": {
+   "w": "change",
+   "pos": "verb",
+   "posL": "Verb · 动词",
+   "ipa": "/tʃeɪndʒ/",
+   "mean": "改变",
+   "se": "谓语",
+   "lk": [
+    [
+     6,
+     "subject · 主语"
+    ],
+    [
+     9,
+     "object · 宾语",
+     "our world",
+     "宾语"
+    ]
+   ]
+  },
+  "8": {
+   "w": "our",
+   "pos": "pron",
+   "posL": "Possessive determiner · 形容词性物主代词",
+   "ipa": "/ˈaʊə/",
+   "mean": "我们的",
+   "se": "限定词",
+   "lk": [
+    [
+     9,
+     "object · 宾语"
+    ]
+   ]
+  },
+  "9": {
+   "w": "world?",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/wɜːld/",
+   "mean": "世界",
+   "se": "宾语",
+   "lk": [
+    [
+     7,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "10": {
+   "w": "Dr",
+   "pos": "noun",
+   "posL": "Speaker label · 说话人标签",
+   "ipa": "Dr /ˈdɒktə/ · Lu",
+   "mean": "陆博士",
+   "se": "说话人",
+   "lk": [],
+   "grp": [
+    10,
+    11
+   ],
+   "head": "Dr Lu"
+  },
+  "11": {
+   "w": "Lu:",
+   "pos": "noun",
+   "posL": "Speaker label · 说话人标签",
+   "ipa": "Dr /ˈdɒktə/ · Lu",
+   "mean": "陆博士",
+   "se": "说话人",
+   "lk": [],
+   "grp": [
+    10,
+    11
+   ],
+   "head": "Dr Lu"
+  },
+  "12": {
+   "w": "Well,",
+   "pos": "adv",
+   "posL": "Interjection · 感叹词",
+   "ipa": "/wel/",
+   "mean": "嗯",
+   "se": "独立成分",
+   "lk": []
+  },
+  "13": {
+   "w": "it",
+   "pos": "pron",
+   "posL": "Subject pronoun · 主格代词",
+   "ipa": "/ɪt/",
+   "mean": "它（人工智能）",
+   "se": "主语",
+   "lk": [
+    [
+     16,
+     "predicate · 谓语",
+     "will certainly change",
+     "谓语"
+    ]
+   ]
+  },
+  "14": {
+   "w": "will",
+   "pos": "aux",
+   "posL": "Modal verb · 情态动词",
+   "ipa": "/wɪl/",
+   "mean": "将会",
+   "se": "情态动词",
+   "lk": [
+    [
+     13,
+     "subject · 主语"
+    ],
+    [
+     16,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "will + 动词原形：一般将来时，表示将来会发生的事"
+  },
+  "15": {
+   "w": "certainly",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/ˈsɜːtnli/",
+   "mean": "一定、无疑",
+   "se": "状语",
+   "lk": [
+    [
+     16,
+     "predicate · 谓语"
+    ]
+   ],
+   "wb": "certain 确定的 + -ly"
+  },
+  "16": {
+   "w": "change",
+   "pos": "verb",
+   "posL": "Verb · 动词",
+   "ipa": "/tʃeɪndʒ/",
+   "mean": "改变",
+   "se": "谓语",
+   "lk": [
+    [
+     13,
+     "subject · 主语"
+    ],
+    [
+     17,
+     "object clause · 宾语从句",
+     "how we work study and live",
+     "宾语从句"
+    ]
+   ]
+  },
+  "17": {
+   "w": "how",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/haʊ/",
+   "mean": "怎样（引导宾语从句）",
+   "se": "方式状语",
+   "lk": [
+    [
+     18,
+     "subject · 主语"
+    ],
+    [
+     19,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "18": {
+   "w": "we",
+   "pos": "pron",
+   "posL": "Subject pronoun · 主格代词",
+   "ipa": "/wiː/",
+   "mean": "我们",
+   "se": "主语",
+   "lk": [
+    [
+     19,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "19": {
+   "w": "work,",
+   "pos": "verb",
+   "posL": "Verb · 动词",
+   "ipa": "/wɜːk/",
+   "mean": "工作",
+   "se": "谓语",
+   "lk": [
+    [
+     18,
+     "subject · 主语"
+    ]
+   ]
+  },
+  "20": {
+   "w": "study,",
+   "pos": "verb",
+   "posL": "Verb · 动词",
+   "ipa": "/ˈstʌdi/",
+   "mean": "学习",
+   "se": "谓语",
+   "lk": [
+    [
+     18,
+     "subject · 主语"
+    ]
+   ]
+  },
+  "21": {
+   "w": "and",
+   "pos": "conj",
+   "posL": "Conjunction · 连词",
+   "ipa": "/ənd/",
+   "mean": "和",
+   "se": "连词",
+   "lk": [
+    [
+     20,
+     "predicate · 谓语"
+    ],
+    [
+     22,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "22": {
+   "w": "live.",
+   "pos": "verb",
+   "posL": "Verb · 动词",
+   "ipa": "/lɪv/",
+   "mean": "生活",
+   "se": "谓语",
+   "lk": [
+    [
+     18,
+     "subject · 主语"
+    ]
+   ]
+  },
+  "23": {
+   "w": "For",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/fə/",
+   "mean": "（for example 例如）",
+   "se": "介词",
+   "lk": [
+    [
+     24,
+     "object of a preposition · 介词宾语"
+    ]
+   ],
+   "ch": "for example 例如"
+  },
+  "24": {
+   "w": "example,",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/ɪɡˈzɑːmpl/",
+   "mean": "例子",
+   "se": "介词宾语",
+   "lk": [
+    [
+     23,
+     "preposition · 介词"
+    ]
+   ],
+   "ch": "for example 例如"
+  },
+  "25": {
+   "w": "a",
+   "pos": "det",
+   "posL": "Article · 冠词",
+   "ipa": "/ə/",
+   "mean": "一（台）",
+   "se": "冠词",
+   "lk": [
+    [
+     27,
+     "subject · 主语"
+    ]
+   ]
+  },
+  "26": {
+   "w": "smart",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/smɑːt/",
+   "mean": "智能的",
+   "se": "定语",
+   "lk": [
+    [
+     27,
+     "subject · 主语"
+    ]
+   ]
+  },
+  "27": {
+   "w": "refrigerator",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/rɪˈfrɪdʒəreɪtə/",
+   "mean": "冰箱",
+   "se": "主语",
+   "lk": [
+    [
+     29,
+     "predicate · 谓语",
+     "will know",
+     "谓语"
+    ],
+    [
+     34,
+     "predicate · 谓语"
+    ]
+   ],
+   "wb": "口语里常说 fridge"
+  },
+  "28": {
+   "w": "will",
+   "pos": "aux",
+   "posL": "Modal verb · 情态动词",
+   "ipa": "/wɪl/",
+   "mean": "将会",
+   "se": "情态动词",
+   "lk": [
+    [
+     27,
+     "subject · 主语"
+    ],
+    [
+     29,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "will + 动词原形：一般将来时，表示将来会发生的事"
+  },
+  "29": {
+   "w": "know",
+   "pos": "verb",
+   "posL": "Verb · 动词",
+   "ipa": "/nəʊ/",
+   "mean": "知道",
+   "se": "谓语",
+   "lk": [
+    [
+     27,
+     "subject · 主语"
+    ],
+    [
+     30,
+     "object clause · 宾语从句",
+     "what you need",
+     "宾语从句"
+    ]
+   ]
+  },
+  "30": {
+   "w": "what",
+   "pos": "pron",
+   "posL": "Pronoun · 代词",
+   "ipa": "/wɒt/",
+   "mean": "……的东西（引导宾语从句）",
+   "se": "宾语",
+   "lk": [
+    [
+     31,
+     "subject · 主语"
+    ],
+    [
+     32,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "31": {
+   "w": "you",
+   "pos": "pron",
+   "posL": "Subject pronoun · 主格代词",
+   "ipa": "/juː/",
+   "mean": "你（泛指用冰箱的人）",
+   "se": "主语",
+   "lk": [
+    [
+     32,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "32": {
+   "w": "need",
+   "pos": "verb",
+   "posL": "Verb · 动词",
+   "ipa": "/niːd/",
+   "mean": "需要",
+   "se": "谓语",
+   "lk": [
+    [
+     31,
+     "subject · 主语"
+    ],
+    [
+     30,
+     "object · 宾语"
+    ]
+   ]
+  },
+  "33": {
+   "w": "and",
+   "pos": "conj",
+   "posL": "Conjunction · 连词",
+   "ipa": "/ənd/",
+   "mean": "并且",
+   "se": "连词",
+   "lk": [
+    [
+     29,
+     "predicate · 谓语"
+    ],
+    [
+     34,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "34": {
+   "w": "order",
+   "pos": "verb",
+   "posL": "Verb · 动词",
+   "ipa": "/ˈɔːdə/",
+   "mean": "订购",
+   "se": "谓语",
+   "lk": [
+    [
+     27,
+     "subject · 主语"
+    ],
+    [
+     35,
+     "object · 宾语"
+    ]
+   ],
+   "ch": "order food 订购食物"
+  },
+  "35": {
+   "w": "food",
+   "pos": "noun",
+   "posL": "Uncountable noun · 不可数名词",
+   "ipa": "/fuːd/",
+   "mean": "食物",
+   "se": "宾语",
+   "lk": [
+    [
+     34,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "36": {
+   "w": "for",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/fə/",
+   "mean": "为",
+   "se": "介词",
+   "lk": [
+    [
+     37,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "37": {
+   "w": "you",
+   "pos": "pron",
+   "posL": "Object pronoun · 宾格代词",
+   "ipa": "/juː/",
+   "mean": "你",
+   "se": "介词宾语",
+   "lk": [
+    [
+     36,
+     "preposition · 介词"
+    ]
+   ]
+  },
+  "38": {
+   "w": "when",
+   "pos": "conj",
+   "posL": "Conjunction · 连词",
+   "ipa": "/wen/",
+   "mean": "当……的时候",
+   "se": "连词",
+   "lk": [
+    [
+     39,
+     "subject + auxiliary verb · 主语＋助动词"
+    ],
+    [
+     40,
+     "linking verb · 系动词"
+    ],
+    [
+     34,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "主句用 will，when 从句用现在进行时 you’re running low"
+  },
+  "39": {
+   "w": "you’re",
+   "pos": "pron",
+   "posL": "Contraction · 缩写",
+   "ipa": "/jɔː/",
+   "mean": "你（的东西）正……（you are）",
+   "se": "主语＋助动词",
+   "lk": [
+    [
+     40,
+     "linking verb · 系动词"
+    ]
+   ]
+  },
+  "40": {
+   "w": "running",
+   "pos": "verb",
+   "posL": "Verb (-ing) · 现在分词",
+   "ipa": "/ˈrʌnɪŋ/",
+   "mean": "变得（run low 快用完）",
+   "se": "系动词",
+   "lk": [
+    [
+     39,
+     "subject + auxiliary verb · 主语＋助动词"
+    ],
+    [
+     41,
+     "predicative · 表语"
+    ]
+   ],
+   "ch": "run low (on sth.) （某物）快用完了"
+  },
+  "41": {
+   "w": "low.",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/ləʊ/",
+   "mean": "少的、不够的",
+   "se": "表语",
+   "lk": [
+    [
+     40,
+     "linking verb · 系动词"
+    ]
+   ],
+   "ch": "run low 快用完了"
+  }
+ },
+ "p6": {
+  "0": {
+   "w": "Host:",
+   "pos": "noun",
+   "posL": "Speaker label · 说话人标签",
+   "ipa": "/həʊst/",
+   "mean": "主持人",
+   "se": "说话人",
+   "lk": [],
+   "wb": "host 也可以指“东道主”；这里是节目主持人"
+  },
+  "1": {
+   "w": "Wow,",
+   "pos": "adv",
+   "posL": "Interjection · 感叹词",
+   "ipa": "/waʊ/",
+   "mean": "哇（惊叹）",
+   "se": "独立成分",
+   "lk": []
+  },
+  "2": {
+   "w": "that’ll",
+   "pos": "pron",
+   "posL": "Contraction · 缩写",
+   "ipa": "/ˈðætl/",
+   "mean": "那将会（that will）",
+   "se": "主语＋情态动词",
+   "lk": [
+    [
+     3,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "will + 动词原形：一般将来时，表示将来会发生的事"
+  },
+  "3": {
+   "w": "save",
+   "pos": "verb",
+   "posL": "Verb · 动词",
+   "ipa": "/seɪv/",
+   "mean": "节省",
+   "se": "谓语",
+   "lk": [
+    [
+     4,
+     "indirect object · 间接宾语"
+    ],
+    [
+     8,
+     "direct object · 直接宾语",
+     "a lot of time",
+     "直接宾语"
+    ]
+   ],
+   "ch": "save sb. time 为某人节省时间"
+  },
+  "4": {
+   "w": "us",
+   "pos": "pron",
+   "posL": "Object pronoun · 宾格代词",
+   "ipa": "/ʌs/",
+   "mean": "我们",
+   "se": "间接宾语",
+   "lk": [
+    [
+     3,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "5": {
+   "w": "a",
+   "pos": "det",
+   "posL": "Article · 冠词",
+   "ipa": "/ə/",
+   "mean": "（a lot of）",
+   "se": "冠词",
+   "lk": [
+    [
+     6,
+     "attribute · 定语"
+    ]
+   ],
+   "ch": "a lot of 许多"
+  },
+  "6": {
+   "w": "lot",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/lɒt/",
+   "mean": "许多（a lot of）",
+   "se": "定语",
+   "lk": [
+    [
+     8,
+     "direct object · 直接宾语"
+    ]
+   ],
+   "ch": "a lot of 许多"
+  },
+  "7": {
+   "w": "of",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/əv/",
+   "mean": "（a lot of）",
+   "se": "介词",
+   "lk": [
+    [
+     8,
+     "direct object · 直接宾语"
+    ]
+   ],
+   "ch": "a lot of 许多"
+  },
+  "8": {
+   "w": "time!",
+   "pos": "noun",
+   "posL": "Uncountable noun · 不可数名词",
+   "ipa": "/taɪm/",
+   "mean": "时间",
+   "se": "直接宾语",
+   "lk": [
+    [
+     3,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "9": {
+   "w": "Now,",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/naʊ/",
+   "mean": "好了（转入下一个话题）",
+   "se": "时间状语",
+   "lk": [
+    [
+     12,
+     "independent element · 独立成分"
+    ]
+   ]
+  },
+  "10": {
+   "w": "my",
+   "pos": "pron",
+   "posL": "Possessive determiner · 形容词性物主代词",
+   "ipa": "/maɪ/",
+   "mean": "我的",
+   "se": "限定词",
+   "lk": [
+    [
+     12,
+     "independent element · 独立成分"
+    ]
+   ]
+  },
+  "11": {
+   "w": "last",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/lɑːst/",
+   "mean": "最后的",
+   "se": "定语",
+   "lk": [
+    [
+     12,
+     "independent element · 独立成分"
+    ]
+   ]
+  },
+  "12": {
+   "w": "question:",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/ˈkwestʃən/",
+   "mean": "问题",
+   "se": "独立成分",
+   "lk": [
+    [
+     11,
+     "attribute · 定语"
+    ]
+   ]
+  },
+  "13": {
+   "w": "How",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/haʊ/",
+   "mean": "怎样",
+   "se": "状语",
+   "lk": [
+    [
+     16,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "14": {
+   "w": "can",
+   "pos": "aux",
+   "posL": "Modal verb · 情态动词",
+   "ipa": "/kæn/",
+   "mean": "能",
+   "se": "情态动词",
+   "lk": [
+    [
+     15,
+     "subject · 主语"
+    ],
+    [
+     16,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "15": {
+   "w": "we",
+   "pos": "pron",
+   "posL": "Subject pronoun · 主格代词",
+   "ipa": "/wiː/",
+   "mean": "我们",
+   "se": "主语",
+   "lk": [
+    [
+     16,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "16": {
+   "w": "prepare",
+   "pos": "verb",
+   "posL": "Verb · 动词",
+   "ipa": "/prɪˈpeə/",
+   "mean": "准备",
+   "se": "谓语",
+   "lk": [
+    [
+     15,
+     "subject · 主语"
+    ],
+    [
+     17,
+     "preposition · 介词"
+    ]
+   ],
+   "ch": "prepare for … 为……做准备"
+  },
+  "17": {
+   "w": "for",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/fə/",
+   "mean": "为",
+   "se": "介词",
+   "lk": [
+    [
+     16,
+     "predicate · 谓语"
+    ],
+    [
+     19,
+     "object of a preposition · 介词宾语",
+     "the future",
+     "介词宾语"
+    ]
+   ],
+   "ch": "prepare for … 为……做准备"
+  },
+  "18": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Article · 冠词",
+   "ipa": "/ðə/",
+   "mean": "（特指）",
+   "se": "冠词",
+   "lk": [
+    [
+     19,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "19": {
+   "w": "future?",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/ˈfjuːtʃə/",
+   "mean": "将来",
+   "se": "介词宾语",
+   "lk": [
+    [
+     17,
+     "preposition · 介词"
+    ]
+   ]
+  },
+  "20": {
+   "w": "Dr",
+   "pos": "noun",
+   "posL": "Speaker label · 说话人标签",
+   "ipa": "Dr /ˈdɒktə/ · Lu",
+   "mean": "陆博士",
+   "se": "说话人",
+   "lk": [],
+   "grp": [
+    20,
+    21
+   ],
+   "head": "Dr Lu"
+  },
+  "21": {
+   "w": "Lu:",
+   "pos": "noun",
+   "posL": "Speaker label · 说话人标签",
+   "ipa": "Dr /ˈdɒktə/ · Lu",
+   "mean": "陆博士",
+   "se": "说话人",
+   "lk": [],
+   "grp": [
+    20,
+    21
+   ],
+   "head": "Dr Lu"
+  },
+  "22": {
+   "w": "It’s",
+   "pos": "pron",
+   "posL": "Contraction · 缩写",
+   "ipa": "/ɪts/",
+   "mean": "这是（it is）",
+   "se": "主语＋系动词",
+   "lk": [
+    [
+     23,
+     "predicative · 表语"
+    ]
+   ]
+  },
+  "23": {
+   "w": "simple.",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/ˈsɪmpl/",
+   "mean": "简单的",
+   "se": "表语",
+   "lk": [
+    [
+     22,
+     "subject + linking verb · 主语＋系动词"
+    ]
+   ]
+  },
+  "24": {
+   "w": "Just",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/dʒʌst/",
+   "mean": "只要",
+   "se": "状语",
+   "lk": [
+    [
+     25,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "25": {
+   "w": "accept",
+   "pos": "verb",
+   "posL": "Verb · 动词",
+   "ipa": "/əkˈsept/",
+   "mean": "接受",
+   "se": "谓语",
+   "lk": [
+    [
+     26,
+     "object · 宾语"
+    ]
+   ],
+   "ch": "accept change 接受变化"
+  },
+  "26": {
+   "w": "change.",
+   "pos": "noun",
+   "posL": "Uncountable noun · 不可数名词",
+   "ipa": "/tʃeɪndʒ/",
+   "mean": "变化",
+   "se": "宾语",
+   "lk": [
+    [
+     25,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "27": {
+   "w": "Keep",
+   "pos": "verb",
+   "posL": "Verb · 动词",
+   "ipa": "/kiːp/",
+   "mean": "坚持（一直做）",
+   "se": "谓语",
+   "lk": [
+    [
+     28,
+     "object · 宾语",
+     "learning and working hard",
+     "宾语"
+    ]
+   ],
+   "ch": "keep doing sth. 坚持做某事"
+  },
+  "28": {
+   "w": "learning",
+   "pos": "verb",
+   "posL": "Gerund · 动名词",
+   "ipa": "/ˈlɜːnɪŋ/",
+   "mean": "学习",
+   "se": "宾语",
+   "lk": [
+    [
+     27,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "29": {
+   "w": "and",
+   "pos": "conj",
+   "posL": "Conjunction · 连词",
+   "ipa": "/ənd/",
+   "mean": "和",
+   "se": "连词",
+   "lk": [
+    [
+     28,
+     "object · 宾语"
+    ],
+    [
+     30,
+     "object · 宾语"
+    ]
+   ]
+  },
+  "30": {
+   "w": "working",
+   "pos": "verb",
+   "posL": "Gerund · 动名词",
+   "ipa": "/ˈwɜːkɪŋ/",
+   "mean": "努力做事",
+   "se": "宾语",
+   "lk": [
+    [
+     27,
+     "predicate · 谓语"
+    ],
+    [
+     31,
+     "adverbial · 状语"
+    ]
+   ],
+   "ch": "work hard 努力工作"
+  },
+  "31": {
+   "w": "hard.",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/hɑːd/",
+   "mean": "努力地",
+   "se": "状语",
+   "lk": [
+    [
+     30,
+     "object · 宾语"
+    ]
+   ]
+  },
+  "32": {
+   "w": "Today’s",
+   "pos": "noun",
+   "posL": "Noun (Possessive) · 名词所有格",
+   "ipa": "/təˈdeɪz/",
+   "mean": "今天的",
+   "se": "定语",
+   "lk": [
+    [
+     33,
+     "subject · 主语"
+    ]
+   ]
+  },
+  "33": {
+   "w": "choices",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 名词复数",
+   "ipa": "/ˈtʃɔɪsɪz/",
+   "mean": "选择",
+   "se": "主语",
+   "lk": [
+    [
+     35,
+     "predicate · 谓语",
+     "will influence",
+     "谓语"
+    ]
+   ],
+   "wb": "choose 选择 → choice 名词"
+  },
+  "34": {
+   "w": "will",
+   "pos": "aux",
+   "posL": "Modal verb · 情态动词",
+   "ipa": "/wɪl/",
+   "mean": "将会",
+   "se": "情态动词",
+   "lk": [
+    [
+     33,
+     "subject · 主语"
+    ],
+    [
+     35,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "will + 动词原形：一般将来时，表示将来会发生的事"
+  },
+  "35": {
+   "w": "influence",
+   "pos": "verb",
+   "posL": "Verb · 动词",
+   "ipa": "/ˈɪnfluəns/",
+   "mean": "影响",
+   "se": "谓语",
+   "lk": [
+    [
+     33,
+     "subject · 主语"
+    ],
+    [
+     37,
+     "object · 宾语",
+     "your future",
+     "宾语"
+    ]
+   ]
+  },
+  "36": {
+   "w": "your",
+   "pos": "pron",
+   "posL": "Possessive determiner · 形容词性物主代词",
+   "ipa": "/jɔː/",
+   "mean": "你的（泛指每个人）",
+   "se": "限定词",
+   "lk": [
+    [
+     37,
+     "object · 宾语"
+    ]
+   ]
+  },
+  "37": {
+   "w": "future.",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/ˈfjuːtʃə/",
+   "mean": "将来",
+   "se": "宾语",
+   "lk": [
+    [
+     35,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "38": {
+   "w": "Host:",
+   "pos": "noun",
+   "posL": "Speaker label · 说话人标签",
+   "ipa": "/həʊst/",
+   "mean": "主持人",
+   "se": "说话人",
+   "lk": [],
+   "wb": "host 也可以指“东道主”；这里是节目主持人"
+  },
+  "39": {
+   "w": "Thank",
+   "pos": "verb",
+   "posL": "Verb · 动词",
+   "ipa": "/θæŋk/",
+   "mean": "感谢",
+   "se": "谓语",
+   "lk": [
+    [
+     40,
+     "object · 宾语"
+    ],
+    [
+     41,
+     "preposition · 介词"
+    ]
+   ],
+   "ch": "Thank you for … 谢谢你的……"
+  },
+  "40": {
+   "w": "you",
+   "pos": "pron",
+   "posL": "Object pronoun · 宾格代词",
+   "ipa": "/juː/",
+   "mean": "你（陆博士）",
+   "se": "宾语",
+   "lk": [
+    [
+     39,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "41": {
+   "w": "for",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/fə/",
+   "mean": "因为（引出感谢的原因）",
+   "se": "介词",
+   "lk": [
+    [
+     39,
+     "predicate · 谓语"
+    ],
+    [
+     43,
+     "object of a preposition · 介词宾语",
+     "your time",
+     "介词宾语"
+    ]
+   ],
+   "ch": "Thank you for your time. 谢谢你抽出时间。"
+  },
+  "42": {
+   "w": "your",
+   "pos": "pron",
+   "posL": "Possessive determiner · 形容词性物主代词",
+   "ipa": "/jɔː/",
+   "mean": "你的",
+   "se": "限定词",
+   "lk": [
+    [
+     43,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "43": {
+   "w": "time,",
+   "pos": "noun",
+   "posL": "Uncountable noun · 不可数名词",
+   "ipa": "/taɪm/",
+   "mean": "时间",
+   "se": "介词宾语",
+   "lk": [
+    [
+     41,
+     "preposition · 介词"
+    ]
+   ]
+  },
+  "44": {
+   "w": "Dr",
+   "pos": "noun",
+   "posL": "Proper noun · 专有名词",
+   "ipa": "Dr /ˈdɒktə/ · Lu",
+   "mean": "陆博士",
+   "se": "呼语",
+   "lk": [
+    [
+     39,
+     "predicate · 谓语"
+    ]
+   ],
+   "grp": [
+    44,
+    45
+   ],
+   "head": "Dr Lu"
+  },
+  "45": {
+   "w": "Lu.",
+   "pos": "noun",
+   "posL": "Proper noun · 专有名词",
+   "ipa": "Dr /ˈdɒktə/ · Lu",
+   "mean": "陆博士",
+   "se": "呼语",
+   "lk": [
+    [
+     39,
+     "predicate · 谓语"
+    ]
+   ],
+   "grp": [
+    44,
+    45
+   ],
+   "head": "Dr Lu"
+  }
+ }
+}

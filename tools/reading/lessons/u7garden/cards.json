@@ -1,0 +1,1020 @@
+{
+ "p1": {
+  "inthis": {
+   "pos": "phr",
+   "role": "在这个故事里",
+   "scene": "",
+   "links": []
+  },
+  "mary": {
+   "pos": "noun",
+   "role": "玛丽·伦诺克斯",
+   "scene": "",
+   "links": []
+  },
+  "a1": {
+   "pos": "det",
+   "role": "一个",
+   "scene": "",
+   "links": []
+  },
+  "spoiled": {
+   "pos": "adj",
+   "role": "被宠坏的",
+   "scene": "",
+   "links": []
+  },
+  "and1": {
+   "pos": "conj",
+   "role": "和；又",
+   "scene": "",
+   "links": []
+  },
+  "selfish": {
+   "pos": "adj",
+   "role": "自私的",
+   "scene": "",
+   "links": []
+  },
+  "tenyo": {
+   "pos": "adj",
+   "role": "十岁的",
+   "scene": "",
+   "links": []
+  },
+  "girl": {
+   "pos": "noun",
+   "role": "女孩",
+   "scene": "",
+   "links": []
+  },
+  "goes": {
+   "pos": "phr",
+   "role": "去生活",
+   "scene": "",
+   "links": []
+  },
+  "with": {
+   "pos": "prep",
+   "role": "和……一起",
+   "scene": "",
+   "links": []
+  },
+  "uncle": {
+   "pos": "noun",
+   "role": "她的姑父",
+   "scene": "",
+   "links": []
+  },
+  "craven": {
+   "pos": "noun",
+   "role": "克雷文先生",
+   "scene": "",
+   "links": []
+  },
+  "after": {
+   "pos": "conj",
+   "role": "在……之后",
+   "scene": "",
+   "links": []
+  },
+  "parents": {
+   "pos": "noun",
+   "role": "她的父母",
+   "scene": "",
+   "links": []
+  },
+  "passaway": {
+   "pos": "phr",
+   "role": "去世",
+   "scene": "",
+   "links": []
+  },
+  "uncle2": {
+   "pos": "noun",
+   "role": "她的姑父",
+   "scene": "",
+   "links": []
+  },
+  "has": {
+   "pos": "verb",
+   "role": "有",
+   "scene": "",
+   "links": []
+  },
+  "house": {
+   "pos": "noun",
+   "role": "一座很大的房子",
+   "scene": "",
+   "links": []
+  },
+  "but": {
+   "pos": "conj",
+   "role": "但是",
+   "scene": "",
+   "links": []
+  },
+  "he": {
+   "pos": "pron",
+   "role": "他（姑父）",
+   "scene": "",
+   "links": []
+  },
+  "is": {
+   "pos": "verb",
+   "role": "在",
+   "scene": "",
+   "links": []
+  },
+  "seldom": {
+   "pos": "adv",
+   "role": "很少",
+   "scene": "",
+   "links": []
+  },
+  "there": {
+   "pos": "adv",
+   "role": "在那里",
+   "scene": "",
+   "links": []
+  },
+  "mary2": {
+   "pos": "noun",
+   "role": "玛丽",
+   "scene": "",
+   "links": []
+  },
+  "spends": {
+   "pos": "phr",
+   "role": "花很多时间",
+   "scene": "",
+   "links": []
+  },
+  "alone": {
+   "pos": "adv",
+   "role": "独自",
+   "scene": "",
+   "links": []
+  },
+  "and2": {
+   "pos": "conj",
+   "role": "而且",
+   "scene": "",
+   "links": []
+  },
+  "bored": {
+   "pos": "phr",
+   "role": "感到无聊",
+   "scene": "",
+   "links": []
+  },
+  "atnight": {
+   "pos": "phr",
+   "role": "在夜里",
+   "scene": "",
+   "links": []
+  },
+  "she": {
+   "pos": "pron",
+   "role": "她（玛丽）",
+   "scene": "",
+   "links": []
+  },
+  "often": {
+   "pos": "adv",
+   "role": "常常",
+   "scene": "",
+   "links": []
+  },
+  "hears": {
+   "pos": "verb",
+   "role": "听到",
+   "scene": "",
+   "links": []
+  },
+  "crying": {
+   "pos": "noun",
+   "role": "哭声",
+   "scene": "",
+   "links": []
+  },
+  "coming": {
+   "pos": "phr",
+   "role": "从某个地方传来",
+   "scene": "",
+   "links": []
+  }
+ },
+ "p2": {
+  "oneday": {
+   "pos": "phr",
+   "role": "有一天",
+   "scene": "",
+   "links": []
+  },
+  "mary": {
+   "pos": "noun",
+   "role": "玛丽",
+   "scene": "",
+   "links": []
+  },
+  "hearsabout": {
+   "pos": "phr",
+   "role": "听说",
+   "scene": "",
+   "links": []
+  },
+  "garden": {
+   "pos": "noun",
+   "role": "一座美丽的花园",
+   "scene": "",
+   "links": []
+  },
+  "it1": {
+   "pos": "pron",
+   "role": "它（那座花园）",
+   "scene": "",
+   "links": []
+  },
+  "belonged": {
+   "pos": "phr",
+   "role": "属于（过去式）",
+   "scene": "",
+   "links": []
+  },
+  "wife": {
+   "pos": "noun",
+   "role": "她姑父的妻子（她的姑妈）",
+   "scene": "",
+   "links": []
+  },
+  "after": {
+   "pos": "conj",
+   "role": "在……之后",
+   "scene": "",
+   "links": []
+  },
+  "she": {
+   "pos": "pron",
+   "role": "她（姑妈）",
+   "scene": "",
+   "links": []
+  },
+  "died": {
+   "pos": "verb",
+   "role": "去世（die 的过去式）",
+   "scene": "",
+   "links": []
+  },
+  "thegarden": {
+   "pos": "noun",
+   "role": "那座花园",
+   "scene": "",
+   "links": []
+  },
+  "became": {
+   "pos": "verb",
+   "role": "变成（become 的过去式）",
+   "scene": "",
+   "links": []
+  },
+  "memory": {
+   "pos": "noun",
+   "role": "一段痛苦的回忆",
+   "scene": "",
+   "links": []
+  },
+  "forhim": {
+   "pos": "phr",
+   "role": "对他来说",
+   "scene": "",
+   "links": []
+  },
+  "so": {
+   "pos": "conj",
+   "role": "所以",
+   "scene": "",
+   "links": []
+  },
+  "he": {
+   "pos": "pron",
+   "role": "他（姑父）",
+   "scene": "",
+   "links": []
+  },
+  "locked": {
+   "pos": "phr",
+   "role": "把它锁起来",
+   "scene": "",
+   "links": []
+  },
+  "noone": {
+   "pos": "pron",
+   "role": "没有人",
+   "scene": "",
+   "links": []
+  },
+  "hasseen": {
+   "pos": "phr",
+   "role": "见过（现在完成时）",
+   "scene": "",
+   "links": []
+  },
+  "it2": {
+   "pos": "pron",
+   "role": "它（花园）",
+   "scene": "",
+   "links": []
+  },
+  "ten": {
+   "pos": "phr",
+   "role": "十年了",
+   "scene": "",
+   "links": []
+  },
+  "onemorning": {
+   "pos": "phr",
+   "role": "一天早上",
+   "scene": "",
+   "links": []
+  },
+  "finds": {
+   "pos": "verb",
+   "role": "找到",
+   "scene": "",
+   "links": []
+  },
+  "key": {
+   "pos": "noun",
+   "role": "一把旧钥匙",
+   "scene": "",
+   "links": []
+  },
+  "when": {
+   "pos": "conj",
+   "role": "当……时",
+   "scene": "",
+   "links": []
+  },
+  "it3": {
+   "pos": "pron",
+   "role": "它（钥匙）",
+   "scene": "",
+   "links": []
+  },
+  "unlocks": {
+   "pos": "verb",
+   "role": "打开（锁）",
+   "scene": "",
+   "links": []
+  },
+  "door": {
+   "pos": "noun",
+   "role": "一扇被遮住一半的门",
+   "scene": "",
+   "links": []
+  },
+  "she2": {
+   "pos": "pron",
+   "role": "她（玛丽）",
+   "scene": "",
+   "links": []
+  },
+  "discovers": {
+   "pos": "verb",
+   "role": "发现",
+   "scene": "",
+   "links": []
+  },
+  "secret": {
+   "pos": "noun",
+   "role": "秘密花园",
+   "scene": "",
+   "links": []
+  },
+  "inside": {
+   "pos": "adv",
+   "role": "在里面",
+   "scene": "",
+   "links": []
+  },
+  "unfortunately": {
+   "pos": "adv",
+   "role": "不幸的是",
+   "scene": "",
+   "links": []
+  },
+  "nobody": {
+   "pos": "pron",
+   "role": "没有人",
+   "scene": "",
+   "links": []
+  },
+  "hastaken": {
+   "pos": "phr",
+   "role": "照料过（现在完成时）",
+   "scene": "",
+   "links": []
+  },
+  "plants": {
+   "pos": "noun",
+   "role": "那些植物",
+   "scene": "",
+   "links": []
+  },
+  "and1": {
+   "pos": "conj",
+   "role": "而且",
+   "scene": "",
+   "links": []
+  },
+  "therefore": {
+   "pos": "adv",
+   "role": "因此",
+   "scene": "",
+   "links": []
+  },
+  "muchof": {
+   "pos": "phr",
+   "role": "它的大部分",
+   "scene": "",
+   "links": []
+  },
+  "is": {
+   "pos": "verb",
+   "role": "处于",
+   "scene": "",
+   "links": []
+  },
+  "badstate": {
+   "pos": "phr",
+   "role": "状况很糟",
+   "scene": "",
+   "links": []
+  },
+  "mary2": {
+   "pos": "noun",
+   "role": "玛丽",
+   "scene": "",
+   "links": []
+  }
+ },
+ "p3": {
+  "later": {
+   "pos": "adv",
+   "role": "后来",
+   "scene": "",
+   "links": []
+  },
+  "mary": {
+   "pos": "noun",
+   "role": "玛丽",
+   "scene": "",
+   "links": []
+  },
+  "tells": {
+   "pos": "verb",
+   "role": "告诉",
+   "scene": "",
+   "links": []
+  },
+  "secret": {
+   "pos": "noun",
+   "role": "她的秘密",
+   "scene": "",
+   "links": []
+  },
+  "tofriend": {
+   "pos": "phr",
+   "role": "给一个新朋友",
+   "scene": "",
+   "links": []
+  },
+  "dickon": {
+   "pos": "noun",
+   "role": "迪肯",
+   "scene": "",
+   "links": []
+  },
+  "boy": {
+   "pos": "noun",
+   "role": "那个小男孩",
+   "scene": "",
+   "links": []
+  },
+  "knows": {
+   "pos": "phr",
+   "role": "很懂",
+   "scene": "",
+   "links": []
+  },
+  "gardening": {
+   "pos": "noun",
+   "role": "园艺；种花种草",
+   "scene": "",
+   "links": []
+  },
+  "and1": {
+   "pos": "conj",
+   "role": "并且",
+   "scene": "",
+   "links": []
+  },
+  "they": {
+   "pos": "pron",
+   "role": "他们（玛丽和迪肯）",
+   "scene": "",
+   "links": []
+  },
+  "work": {
+   "pos": "phr",
+   "role": "一起干活",
+   "scene": "",
+   "links": []
+  },
+  "tomake": {
+   "pos": "phr",
+   "role": "为了使",
+   "scene": "",
+   "links": []
+  },
+  "thegarden": {
+   "pos": "noun",
+   "role": "花园",
+   "scene": "",
+   "links": []
+  },
+  "beautiful": {
+   "pos": "adj",
+   "role": "美丽的",
+   "scene": "",
+   "links": []
+  },
+  "again": {
+   "pos": "adv",
+   "role": "再一次；重新",
+   "scene": "",
+   "links": []
+  },
+  "onenight": {
+   "pos": "phr",
+   "role": "一天夜里",
+   "scene": "",
+   "links": []
+  },
+  "hears": {
+   "pos": "verb",
+   "role": "听到",
+   "scene": "",
+   "links": []
+  },
+  "someone": {
+   "pos": "pron",
+   "role": "某个人",
+   "scene": "",
+   "links": []
+  },
+  "crying": {
+   "pos": "verb",
+   "role": "在哭",
+   "scene": "",
+   "links": []
+  },
+  "and2": {
+   "pos": "conj",
+   "role": "然后",
+   "scene": "",
+   "links": []
+  },
+  "discovers": {
+   "pos": "verb",
+   "role": "发现",
+   "scene": "",
+   "links": []
+  },
+  "colin": {
+   "pos": "noun",
+   "role": "科林",
+   "scene": "",
+   "links": []
+  },
+  "cousin": {
+   "pos": "noun",
+   "role": "她的表兄弟（姑妈的儿子）",
+   "scene": "",
+   "links": []
+  },
+  "he": {
+   "pos": "pron",
+   "role": "他（科林）",
+   "scene": "",
+   "links": []
+  },
+  "is": {
+   "pos": "verb",
+   "role": "是",
+   "scene": "",
+   "links": []
+  },
+  "unhappy": {
+   "pos": "adj",
+   "role": "不快乐的",
+   "scene": "",
+   "links": []
+  },
+  "weak": {
+   "pos": "adj",
+   "role": "虚弱的",
+   "scene": "",
+   "links": []
+  },
+  "because": {
+   "pos": "conj",
+   "role": "因为",
+   "scene": "",
+   "links": []
+  },
+  "haslived": {
+   "pos": "phr",
+   "role": "一直住（现在完成时）",
+   "scene": "",
+   "links": []
+  },
+  "alone": {
+   "pos": "adv",
+   "role": "独自",
+   "scene": "",
+   "links": []
+  },
+  "room": {
+   "pos": "phr",
+   "role": "在一间隐蔽的房间里",
+   "scene": "",
+   "links": []
+  },
+  "since": {
+   "pos": "prep",
+   "role": "自从",
+   "scene": "",
+   "links": []
+  },
+  "death": {
+   "pos": "noun",
+   "role": "他母亲的去世",
+   "scene": "",
+   "links": []
+  },
+  "hasnot": {
+   "pos": "phr",
+   "role": "没有走过路（现在完成时）",
+   "scene": "",
+   "links": []
+  },
+  "years": {
+   "pos": "phr",
+   "role": "好几年",
+   "scene": "",
+   "links": []
+  },
+  "thinks": {
+   "pos": "verb",
+   "role": "认为",
+   "scene": "",
+   "links": []
+  },
+  "has": {
+   "pos": "verb",
+   "role": "有；患有",
+   "scene": "",
+   "links": []
+  },
+  "illness": {
+   "pos": "noun",
+   "role": "一种病",
+   "scene": "",
+   "links": []
+  },
+  "md": {
+   "pos": "noun",
+   "role": "玛丽和迪肯",
+   "scene": "",
+   "links": []
+  },
+  "tell": {
+   "pos": "verb",
+   "role": "讲",
+   "scene": "",
+   "links": []
+  },
+  "him": {
+   "pos": "pron",
+   "role": "他（科林）",
+   "scene": "",
+   "links": []
+  },
+  "stories": {
+   "pos": "noun",
+   "role": "关于花园的故事",
+   "scene": "",
+   "links": []
+  },
+  "take": {
+   "pos": "phr",
+   "role": "带他",
+   "scene": "",
+   "links": []
+  },
+  "secretly": {
+   "pos": "adv",
+   "role": "偷偷地",
+   "scene": "",
+   "links": []
+  },
+  "tosee": {
+   "pos": "phr",
+   "role": "去看它（花园）",
+   "scene": "",
+   "links": []
+  },
+  "mary2": {
+   "pos": "noun",
+   "role": "玛丽",
+   "scene": "",
+   "links": []
+  },
+  "again2": {
+   "pos": "adv",
+   "role": "又；再一次",
+   "scene": "",
+   "links": []
+  },
+  "and3": {
+   "pos": "conj",
+   "role": "而且",
+   "scene": "",
+   "links": []
+  },
+  "he2": {
+   "pos": "pron",
+   "role": "他（科林）",
+   "scene": "",
+   "links": []
+  },
+  "he3": {
+   "pos": "pron",
+   "role": "他（科林）",
+   "scene": "",
+   "links": []
+  },
+  "because2": {
+   "pos": "conj",
+   "role": "因为",
+   "scene": "",
+   "links": []
+  },
+  "he4": {
+   "pos": "pron",
+   "role": "他（科林）",
+   "scene": "",
+   "links": []
+  },
+  "he5": {
+   "pos": "pron",
+   "role": "他（科林）",
+   "scene": "",
+   "links": []
+  },
+  "and4": {
+   "pos": "conj",
+   "role": "并且",
+   "scene": "",
+   "links": []
+  }
+ },
+ "p4": {
+  "overtime": {
+   "pos": "phr",
+   "role": "随着时间推移",
+   "scene": "",
+   "links": []
+  },
+  "colin": {
+   "pos": "noun",
+   "role": "科林",
+   "scene": "",
+   "links": []
+  },
+  "grows": {
+   "pos": "phr",
+   "role": "变得更强壮",
+   "scene": "",
+   "links": []
+  },
+  "air": {
+   "pos": "noun",
+   "role": "新鲜的空气",
+   "scene": "",
+   "links": []
+  },
+  "and1": {
+   "pos": "conj",
+   "role": "和",
+   "scene": "",
+   "links": []
+  },
+  "garden": {
+   "pos": "noun",
+   "role": "美丽的花园",
+   "scene": "",
+   "links": []
+  },
+  "good": {
+   "pos": "phr",
+   "role": "对他有好处",
+   "scene": "",
+   "links": []
+  },
+  "and2": {
+   "pos": "conj",
+   "role": "而且",
+   "scene": "",
+   "links": []
+  },
+  "he": {
+   "pos": "pron",
+   "role": "他（科林）",
+   "scene": "",
+   "links": []
+  },
+  "proves": {
+   "pos": "verb",
+   "role": "证明",
+   "scene": "",
+   "links": []
+  },
+  "that": {
+   "pos": "conj",
+   "role": "（引导宾语从句）",
+   "scene": "",
+   "links": []
+  },
+  "notill": {
+   "pos": "phr",
+   "role": "他没有病",
+   "scene": "",
+   "links": []
+  },
+  "when": {
+   "pos": "conj",
+   "role": "当……时",
+   "scene": "",
+   "links": []
+  },
+  "feet": {
+   "pos": "phr",
+   "role": "站起来",
+   "scene": "",
+   "links": []
+  },
+  "firsttime": {
+   "pos": "phr",
+   "role": "这么多年来第一次",
+   "scene": "",
+   "links": []
+  },
+  "three": {
+   "pos": "noun",
+   "role": "三个朋友",
+   "scene": "",
+   "links": []
+  },
+  "spend": {
+   "pos": "phr",
+   "role": "一起度过时光",
+   "scene": "",
+   "links": []
+  },
+  "ingarden": {
+   "pos": "phr",
+   "role": "在花园里",
+   "scene": "",
+   "links": []
+  },
+  "and3": {
+   "pos": "conj",
+   "role": "并且",
+   "scene": "",
+   "links": []
+  },
+  "happier": {
+   "pos": "phr",
+   "role": "变得更快乐",
+   "scene": "",
+   "links": []
+  },
+  "daybyday": {
+   "pos": "phr",
+   "role": "一天天地",
+   "scene": "",
+   "links": []
+  }
+ },
+ "p5": {
+  "intheend": {
+   "pos": "phr",
+   "role": "最后",
+   "scene": "",
+   "links": []
+  },
+  "uncle": {
+   "pos": "noun",
+   "role": "玛丽的姑父",
+   "scene": "",
+   "links": []
+  },
+  "returns": {
+   "pos": "phr",
+   "role": "回到家",
+   "scene": "",
+   "links": []
+  },
+  "surprise": {
+   "pos": "phr",
+   "role": "让他非常吃惊的是",
+   "scene": "",
+   "links": []
+  },
+  "he": {
+   "pos": "pron",
+   "role": "他（姑父）",
+   "scene": "",
+   "links": []
+  },
+  "sees": {
+   "pos": "verb",
+   "role": "看见",
+   "scene": "",
+   "links": []
+  },
+  "colin": {
+   "pos": "noun",
+   "role": "科林",
+   "scene": "",
+   "links": []
+  },
+  "walking": {
+   "pos": "phr",
+   "role": "在走，在跑",
+   "scene": "",
+   "links": []
+  },
+  "and": {
+   "pos": "conj",
+   "role": "并且",
+   "scene": "",
+   "links": []
+  },
+  "he2": {
+   "pos": "pron",
+   "role": "他（姑父）",
+   "scene": "",
+   "links": []
+  },
+  "discovers": {
+   "pos": "verb",
+   "role": "发现",
+   "scene": "",
+   "links": []
+  },
+  "that": {
+   "pos": "conj",
+   "role": "（引导宾语从句）",
+   "scene": "",
+   "links": []
+  },
+  "secret": {
+   "pos": "noun",
+   "role": "秘密花园",
+   "scene": "",
+   "links": []
+  },
+  "hasbecome": {
+   "pos": "phr",
+   "role": "已经变得（现在完成时）",
+   "scene": "",
+   "links": []
+  },
+  "asalive": {
+   "pos": "phr",
+   "role": "一样生机勃勃、一样美",
+   "scene": "",
+   "links": []
+  },
+  "asever": {
+   "pos": "phr",
+   "role": "和它从前任何时候一样",
+   "scene": "",
+   "links": []
+  }
+ }
+}

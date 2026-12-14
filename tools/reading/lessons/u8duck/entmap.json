@@ -1,0 +1,1291 @@
+{
+ "p1": {
+  "words": {
+   "0": {
+    "ent": "",
+    "focus": 3,
+    "scene": "",
+    "play": false,
+    "card": "once upon a time 是故事开头的时间表达。"
+   },
+   "1": {
+    "ent": "",
+    "focus": 3,
+    "scene": "",
+    "play": false
+   },
+   "2": {
+    "ent": "",
+    "focus": 3,
+    "scene": "",
+    "play": false
+   },
+   "3": {
+    "ent": "",
+    "focus": 3,
+    "scene": "",
+    "play": false,
+    "card": "once upon a time 是故事开头的时间表达。"
+   },
+   "4": {
+    "ent": "",
+    "focus": 8,
+    "scene": "",
+    "play": false
+   },
+   "5": {
+    "ent": "mother",
+    "focus": 8,
+    "scene": "",
+    "play": false
+   },
+   "6": {
+    "ent": "mother",
+    "focus": 8,
+    "scene": ""
+   },
+   "7": {
+    "ent": "mother",
+    "focus": 8,
+    "scene": ""
+   },
+   "8": {
+    "ent": "mother",
+    "focus": 8,
+    "scene": ""
+   },
+   "9": {
+    "ent": "mother",
+    "focus": 13,
+    "scene": ""
+   },
+   "10": {
+    "ent": "six",
+    "focus": 13,
+    "scene": "",
+    "play": false
+   },
+   "11": {
+    "ent": "six",
+    "focus": 13,
+    "scene": ""
+   },
+   "12": {
+    "ent": "six",
+    "focus": 13,
+    "scene": ""
+   },
+   "13": {
+    "ent": "brood",
+    "focus": 13,
+    "scene": ""
+   },
+   "14": {
+    "ent": "five",
+    "focus": 17,
+    "scene": ""
+   },
+   "15": {
+    "ent": "five",
+    "focus": 17,
+    "scene": "",
+    "ground": "six"
+   },
+   "16": {
+    "ent": "six",
+    "focus": 17,
+    "scene": ""
+   },
+   "17": {
+    "ent": "six",
+    "focus": 17,
+    "scene": ""
+   },
+   "18": {
+    "ent": "five",
+    "focus": 21,
+    "scene": "",
+    "play": false
+   },
+   "19": {
+    "ent": "five",
+    "focus": 21,
+    "scene": ""
+   },
+   "20": {
+    "ent": "five",
+    "focus": 21,
+    "scene": ""
+   },
+   "21": {
+    "ent": "five",
+    "focus": 21,
+    "scene": ""
+   },
+   "22": {
+    "ent": "ugFive",
+    "focus": 25,
+    "scene": "",
+    "play": false
+   },
+   "23": {
+    "ent": "ugly",
+    "focus": 25,
+    "scene": ""
+   },
+   "24": {
+    "ent": "ugly",
+    "focus": 25,
+    "scene": ""
+   },
+   "25": {
+    "ent": "ugly",
+    "focus": 25,
+    "scene": ""
+   },
+   "26": {
+    "ent": "ugly",
+    "focus": 29,
+    "scene": "",
+    "play": false
+   },
+   "27": {
+    "ent": "ugly",
+    "focus": 29,
+    "scene": ""
+   },
+   "28": {
+    "ent": "ugly",
+    "focus": 29,
+    "scene": ""
+   },
+   "29": {
+    "ent": "ugly",
+    "focus": 29,
+    "scene": ""
+   },
+   "30": {
+    "ent": "ugly",
+    "focus": 34,
+    "scene": ""
+   },
+   "31": {
+    "ent": "",
+    "focus": 34,
+    "scene": "",
+    "play": false
+   },
+   "32": {
+    "ent": "ugly",
+    "focus": 34,
+    "scene": "",
+    "play": false
+   },
+   "33": {
+    "ent": "ugly",
+    "focus": 34,
+    "scene": "",
+    "ground": "five"
+   },
+   "34": {
+    "ent": "five",
+    "focus": 34,
+    "scene": ""
+   },
+   "35": {
+    "ent": "",
+    "focus": 38,
+    "scene": ""
+   },
+   "36": {
+    "ent": "ugly",
+    "focus": 38,
+    "scene": ""
+   },
+   "37": {
+    "ent": "ugly",
+    "focus": 38,
+    "scene": ""
+   },
+   "38": {
+    "ent": "ugly",
+    "focus": 38,
+    "scene": ""
+   },
+   "39": {
+    "ent": "five",
+    "focus": 41,
+    "scene": ""
+   },
+   "40": {
+    "ent": "five",
+    "focus": 41,
+    "scene": ""
+   },
+   "41": {
+    "ent": "namedFive",
+    "focus": 41,
+    "scene": ""
+   },
+   "42": {
+    "ent": "five",
+    "focus": 42,
+    "scene": "",
+    "play": 35
+   },
+   "43": {
+    "ent": "",
+    "focus": 45,
+    "scene": ""
+   },
+   "44": {
+    "ent": "",
+    "focus": 45,
+    "scene": "",
+    "card": "not 否定 nice。"
+   },
+   "45": {
+    "ent": "",
+    "focus": 45,
+    "scene": "",
+    "card": "nice 评价小鸭们说的话。"
+   },
+   "46": {
+    "ent": "mother",
+    "focus": 48,
+    "scene": "",
+    "play": 43
+   },
+   "47": {
+    "ent": "mother",
+    "focus": 48,
+    "scene": ""
+   },
+   "48": {
+    "ent": "mother",
+    "focus": 48,
+    "scene": ""
+   },
+   "49": {
+    "ent": "ugly",
+    "focus": 54,
+    "scene": ""
+   },
+   "50": {
+    "ent": "",
+    "focus": 54,
+    "scene": "",
+    "card": "still 表示鸭妈妈坚持原来的判断。"
+   },
+   "51": {
+    "ent": "ugly",
+    "focus": 54,
+    "scene": ""
+   },
+   "52": {
+    "ent": "ugly",
+    "focus": 54,
+    "scene": ""
+   },
+   "53": {
+    "ent": "ugly",
+    "focus": 54,
+    "scene": "",
+    "ground": "motherFive"
+   },
+   "54": {
+    "ent": "motherFive",
+    "focus": 54,
+    "scene": ""
+   }
+  },
+  "pins": {
+   "ugly": "duckling",
+   "mother": "Mother Duck",
+   "namedFive": "ducklings",
+   "brood": "ducklings"
+  },
+  "pick": [
+   "ugly",
+   "mother",
+   "namedFive",
+   "brood"
+  ]
+ },
+ "p2": {
+  "words": {
+   "0": {
+    "ent": "ugly",
+    "focus": 2,
+    "scene": "",
+    "ground": "water"
+   },
+   "1": {
+    "ent": "water",
+    "focus": 2,
+    "scene": ""
+   },
+   "2": {
+    "ent": "water",
+    "focus": 2,
+    "scene": ""
+   },
+   "3": {
+    "ent": "ugly",
+    "focus": 5,
+    "scene": ""
+   },
+   "4": {
+    "ent": "ugly",
+    "focus": 5,
+    "scene": ""
+   },
+   "5": {
+    "ent": "ugly",
+    "focus": 5,
+    "scene": ""
+   },
+   "6": {
+    "ent": "ugly",
+    "focus": 7,
+    "scene": ""
+   },
+   "7": {
+    "ent": "ugly",
+    "focus": 7,
+    "scene": ""
+   },
+   "8": {
+    "ent": "six",
+    "focus": 13,
+    "scene": "",
+    "play": false
+   },
+   "9": {
+    "ent": "ugly",
+    "focus": 13,
+    "scene": "",
+    "ground": "five"
+   },
+   "10": {
+    "ent": "five",
+    "focus": 13,
+    "scene": ""
+   },
+   "11": {
+    "ent": "five",
+    "focus": 13,
+    "scene": ""
+   },
+   "12": {
+    "ent": "five",
+    "focus": 13,
+    "scene": ""
+   },
+   "13": {
+    "ent": "five",
+    "focus": 13,
+    "scene": ""
+   },
+   "14": {
+    "ent": "ugFive",
+    "focus": 17,
+    "scene": "",
+    "play": false
+   },
+   "15": {
+    "ent": "five",
+    "focus": 17,
+    "scene": ""
+   },
+   "16": {
+    "ent": "five",
+    "focus": 17,
+    "scene": ""
+   },
+   "17": {
+    "ent": "five",
+    "focus": 17,
+    "scene": ""
+   },
+   "18": {
+    "ent": "",
+    "focus": 19,
+    "scene": "",
+    "play": false,
+    "card": "still 表示尽管游得好，仍受到嘲笑。"
+   },
+   "19": {
+    "ent": "five",
+    "focus": 19,
+    "scene": "",
+    "play": 19
+   },
+   "20": {
+    "ent": "five",
+    "focus": 20,
+    "scene": "",
+    "ground": "ugly"
+   },
+   "21": {
+    "ent": "ugly",
+    "focus": 21,
+    "scene": ""
+   },
+   "22": {
+    "ent": "",
+    "focus": 27,
+    "scene": "",
+    "play": false
+   },
+   "23": {
+    "ent": "five",
+    "focus": 27,
+    "scene": "",
+    "play": 23
+   },
+   "24": {
+    "ent": "ugly",
+    "focus": 27,
+    "scene": ""
+   },
+   "25": {
+    "ent": "ugly",
+    "focus": 27,
+    "scene": "",
+    "play": false
+   },
+   "26": {
+    "ent": "ugly",
+    "focus": 27,
+    "scene": "",
+    "play": 23
+   },
+   "27": {
+    "ent": "ugly",
+    "focus": 27,
+    "scene": ""
+   },
+   "28": {
+    "ent": "",
+    "focus": 34,
+    "scene": "",
+    "play": false
+   },
+   "29": {
+    "ent": "ugly",
+    "focus": 32,
+    "scene": "",
+    "play": 28
+   },
+   "30": {
+    "ent": "ugly",
+    "focus": 32,
+    "scene": ""
+   },
+   "31": {
+    "ent": "ugly",
+    "focus": 32,
+    "scene": ""
+   },
+   "32": {
+    "ent": "ugly",
+    "focus": 32,
+    "scene": ""
+   },
+   "33": {
+    "ent": "ugly",
+    "focus": 32,
+    "scene": ""
+   },
+   "34": {
+    "ent": "ugly",
+    "focus": 32,
+    "scene": ""
+   },
+   "35": {
+    "ent": "ugly",
+    "focus": 43,
+    "scene": "",
+    "play": 35
+   },
+   "36": {
+    "ent": "ugly",
+    "focus": 37,
+    "scene": ""
+   },
+   "37": {
+    "ent": "ugly",
+    "focus": 37,
+    "scene": "",
+    "play": false
+   },
+   "38": {
+    "ent": "ugly",
+    "focus": 43,
+    "scene": "",
+    "play": false
+   },
+   "39": {
+    "ent": "ugly",
+    "focus": 43,
+    "scene": "",
+    "play": 39
+   },
+   "40": {
+    "ent": "ugly",
+    "focus": 43,
+    "scene": "",
+    "play": false
+   },
+   "41": {
+    "ent": "",
+    "focus": 43,
+    "scene": ""
+   },
+   "42": {
+    "ent": "",
+    "focus": 43,
+    "scene": "",
+    "card": "新家是寻找的目标，此时还没有找到。"
+   },
+   "43": {
+    "ent": "",
+    "focus": 43,
+    "scene": "",
+    "card": "新家是寻找的目标，此时还没有找到。"
+   },
+   "44": {
+    "ent": "ugly",
+    "focus": 45,
+    "scene": ""
+   },
+   "45": {
+    "ent": "birds",
+    "focus": 48,
+    "scene": "",
+    "play": 45
+   },
+   "46": {
+    "ent": "birds",
+    "focus": 48,
+    "scene": ""
+   },
+   "47": {
+    "ent": "birds",
+    "focus": 48,
+    "scene": ""
+   },
+   "48": {
+    "ent": "birds",
+    "focus": 48,
+    "scene": ""
+   },
+   "49": {
+    "ent": "birds",
+    "focus": 53,
+    "scene": "",
+    "play": false
+   },
+   "50": {
+    "ent": "birds",
+    "focus": 53,
+    "scene": "",
+    "play": 50
+   },
+   "52": {
+    "ent": "birds",
+    "focus": 53,
+    "scene": ""
+   },
+   "51": {
+    "ent": "birds",
+    "focus": 53,
+    "scene": "",
+    "play": false
+   },
+   "53": {
+    "ent": "birds",
+    "focus": 53,
+    "scene": "",
+    "play": false
+   },
+   "54": {
+    "ent": "",
+    "focus": 58,
+    "scene": "",
+    "play": false
+   },
+   "55": {
+    "ent": "ugly",
+    "focus": 58,
+    "scene": ""
+   },
+   "56": {
+    "ent": "ugly",
+    "focus": 58,
+    "scene": "",
+    "play": false
+   },
+   "57": {
+    "ent": "ugly",
+    "focus": 58,
+    "scene": ""
+   },
+   "58": {
+    "ent": "ugly",
+    "focus": 58,
+    "scene": ""
+   },
+   "59": {
+    "ent": "birds",
+    "focus": 59,
+    "scene": ""
+   },
+   "60": {
+    "ent": "",
+    "focus": 62,
+    "scene": "",
+    "play": false
+   },
+   "61": {
+    "ent": "",
+    "focus": 62,
+    "scene": "",
+    "play": false,
+    "card": "not 否定 want。"
+   },
+   "62": {
+    "ent": "birds",
+    "focus": 67,
+    "scene": "",
+    "play": false
+   },
+   "63": {
+    "ent": "ugly",
+    "focus": 67,
+    "scene": ""
+   },
+   "64": {
+    "ent": "ugly",
+    "focus": 67,
+    "scene": "",
+    "play": false
+   },
+   "65": {
+    "ent": "ugly",
+    "focus": 67,
+    "scene": "",
+    "play": false
+   },
+   "66": {
+    "ent": "ugly",
+    "focus": 67,
+    "scene": "",
+    "ground": "birds"
+   },
+   "67": {
+    "ent": "birds",
+    "focus": 67,
+    "scene": ""
+   }
+  },
+  "pins": {
+   "ugly": "duckling",
+   "five": "ducklings",
+   "birds": "birds",
+   "water": "river"
+  },
+  "pick": [
+   "ugly",
+   "five",
+   "birds",
+   "water"
+  ]
+ },
+ "p3": {
+  "words": {
+   "0": {
+    "ent": "",
+    "focus": 1,
+    "scene": "",
+    "play": false,
+    "card": "one day 引出相遇的时间。"
+   },
+   "1": {
+    "ent": "",
+    "focus": 1,
+    "scene": "",
+    "play": false,
+    "card": "one day 引出相遇的时间。"
+   },
+   "2": {
+    "ent": "ugly",
+    "focus": 3,
+    "scene": ""
+   },
+   "3": {
+    "ent": "ugly",
+    "focus": 3,
+    "scene": ""
+   },
+   "4": {
+    "ent": "ugCatHen",
+    "focus": 9,
+    "scene": "",
+    "play": 2
+   },
+   "5": {
+    "ent": "cat",
+    "focus": 6,
+    "scene": ""
+   },
+   "6": {
+    "ent": "cat",
+    "focus": 6,
+    "scene": ""
+   },
+   "7": {
+    "ent": "two",
+    "focus": 9,
+    "scene": ""
+   },
+   "8": {
+    "ent": "hen",
+    "focus": 9,
+    "scene": ""
+   },
+   "9": {
+    "ent": "hen",
+    "focus": 9,
+    "scene": ""
+   },
+   "10": {
+    "ent": "ugly",
+    "focus": 14,
+    "scene": "",
+    "play": false
+   },
+   "11": {
+    "ent": "ugly",
+    "focus": 14,
+    "scene": ""
+   },
+   "12": {
+    "ent": "ugly",
+    "focus": 14,
+    "scene": "",
+    "play": false
+   },
+   "13": {
+    "ent": "ugly",
+    "focus": 14,
+    "scene": "",
+    "ground": "two"
+   },
+   "14": {
+    "ent": "two",
+    "focus": 14,
+    "scene": ""
+   },
+   "15": {
+    "ent": "ugly",
+    "focus": 17,
+    "scene": ""
+   },
+   "16": {
+    "ent": "ugly",
+    "focus": 17,
+    "scene": "",
+    "play": 10
+   },
+   "17": {
+    "ent": "ugly",
+    "focus": 17,
+    "scene": ""
+   },
+   "18": {
+    "ent": "two",
+    "focus": 23,
+    "scene": "",
+    "play": false
+   },
+   "19": {
+    "ent": "two",
+    "focus": 23,
+    "scene": ""
+   },
+   "20": {
+    "ent": "two",
+    "focus": 23,
+    "scene": ""
+   },
+   "21": {
+    "ent": "two",
+    "focus": 23,
+    "scene": ""
+   },
+   "22": {
+    "ent": "two",
+    "focus": 23,
+    "scene": "",
+    "play": 18
+   },
+   "23": {
+    "ent": "two",
+    "focus": 23,
+    "scene": ""
+   },
+   "24": {
+    "ent": "two",
+    "focus": 28,
+    "scene": ""
+   },
+   "25": {
+    "ent": "",
+    "focus": 28,
+    "scene": "",
+    "play": false
+   },
+   "26": {
+    "ent": "",
+    "focus": 28,
+    "scene": "",
+    "play": false,
+    "card": "not 否定喜好或能力。"
+   },
+   "27": {
+    "ent": "two",
+    "focus": 28,
+    "scene": "",
+    "play": false
+   },
+   "28": {
+    "ent": "ugly",
+    "focus": 28,
+    "scene": ""
+   },
+   "29": {
+    "ent": "ugCatHen",
+    "focus": 36,
+    "scene": "",
+    "play": false
+   },
+   "30": {
+    "ent": "ugly",
+    "focus": 36,
+    "scene": ""
+   },
+   "31": {
+    "ent": "",
+    "focus": 36,
+    "scene": "",
+    "play": false
+   },
+   "32": {
+    "ent": "",
+    "focus": 36,
+    "scene": "",
+    "play": false,
+    "card": "not 否定喜好或能力。"
+   },
+   "33": {
+    "ent": "cat",
+    "focus": 33,
+    "scene": "",
+    "play": 33
+   },
+   "34": {
+    "ent": "",
+    "focus": 36,
+    "scene": "",
+    "play": false
+   },
+   "35": {
+    "ent": "hen_egg",
+    "focus": 36,
+    "scene": "",
+    "play": 35
+   },
+   "36": {
+    "ent": "egg",
+    "focus": 36,
+    "scene": ""
+   }
+  },
+  "pins": {
+   "ugly": "duckling",
+   "cat": "cat",
+   "hen": "hen",
+   "egg": "eggs"
+  },
+  "pick": [
+   "ugly",
+   "cat",
+   "hen",
+   "egg"
+  ]
+ },
+ "p4": {
+  "words": {
+   "0": {
+    "ent": "",
+    "focus": 2,
+    "scene": "",
+    "play": false
+   },
+   "1": {
+    "ent": "",
+    "focus": 2,
+    "scene": "",
+    "play": false,
+    "card": "some days later 交代两次相遇之间过了几天。"
+   },
+   "2": {
+    "ent": "",
+    "focus": 2,
+    "scene": "",
+    "play": false,
+    "card": "some days later 交代两次相遇之间过了几天。"
+   },
+   "3": {
+    "ent": "ugly",
+    "focus": 5,
+    "scene": ""
+   },
+   "4": {
+    "ent": "ugly",
+    "focus": 5,
+    "scene": ""
+   },
+   "5": {
+    "ent": "duckling",
+    "focus": 5,
+    "scene": ""
+   },
+   "6": {
+    "ent": "ugly",
+    "focus": 9,
+    "scene": "",
+    "play": 0
+   },
+   "7": {
+    "ent": "ugly",
+    "focus": 9,
+    "scene": "",
+    "ground": "water"
+   },
+   "8": {
+    "ent": "water",
+    "focus": 9,
+    "scene": ""
+   },
+   "9": {
+    "ent": "lake",
+    "focus": 9,
+    "scene": ""
+   },
+   "10": {
+    "ent": "water",
+    "focus": 10,
+    "scene": ""
+   },
+   "11": {
+    "ent": "ugly",
+    "focus": 12,
+    "scene": ""
+   },
+   "12": {
+    "ent": "swans",
+    "focus": 15,
+    "scene": "",
+    "play": 12
+   },
+   "13": {
+    "ent": "swans",
+    "focus": 15,
+    "scene": ""
+   },
+   "14": {
+    "ent": "swans",
+    "focus": 15,
+    "scene": ""
+   },
+   "15": {
+    "ent": "swans",
+    "focus": 15,
+    "scene": ""
+   },
+   "16": {
+    "ent": "with4",
+    "focus": 21,
+    "scene": ""
+   },
+   "17": {
+    "ent": "necks",
+    "focus": 18,
+    "scene": ""
+   },
+   "18": {
+    "ent": "necks",
+    "focus": 18,
+    "scene": ""
+   },
+   "19": {
+    "ent": "with4",
+    "focus": 21,
+    "scene": ""
+   },
+   "20": {
+    "ent": "feathers",
+    "focus": 21,
+    "scene": ""
+   },
+   "21": {
+    "ent": "feathers",
+    "focus": 21,
+    "scene": ""
+   },
+   "22": {
+    "ent": "ugly",
+    "focus": 27,
+    "scene": ""
+   },
+   "23": {
+    "ent": "ugly",
+    "focus": 27,
+    "scene": "",
+    "play": false
+   },
+   "24": {
+    "ent": "ugly",
+    "focus": 27,
+    "scene": ""
+   },
+   "25": {
+    "ent": "ugly",
+    "focus": 27,
+    "scene": "",
+    "play": false
+   },
+   "26": {
+    "ent": "ugly",
+    "focus": 27,
+    "scene": "",
+    "ground": "swans"
+   },
+   "27": {
+    "ent": "swans",
+    "focus": 27,
+    "scene": ""
+   },
+   "28": {
+    "ent": "ugly",
+    "focus": 29,
+    "scene": ""
+   },
+   "29": {
+    "ent": "ugly",
+    "focus": 29,
+    "scene": "",
+    "play": 28
+   },
+   "30": {
+    "ent": "ugly",
+    "focus": 31,
+    "scene": ""
+   },
+   "31": {
+    "ent": "ugly",
+    "focus": 31,
+    "scene": ""
+   },
+   "32": {
+    "ent": "ugly",
+    "focus": 36,
+    "scene": ""
+   },
+   "33": {
+    "ent": "",
+    "focus": 36,
+    "scene": "",
+    "play": false
+   },
+   "34": {
+    "ent": "ugly",
+    "focus": 36,
+    "scene": "",
+    "play": false
+   },
+   "35": {
+    "ent": "ugly",
+    "focus": 36,
+    "scene": "",
+    "ground": "swans"
+   },
+   "36": {
+    "ent": "swans",
+    "focus": 36,
+    "scene": ""
+   },
+   "37": {
+    "ent": "swan1",
+    "focus": 40,
+    "scene": "",
+    "play": 37
+   },
+   "38": {
+    "ent": "ugly",
+    "focus": 40,
+    "scene": "",
+    "ground": "water"
+   },
+   "39": {
+    "ent": "water",
+    "focus": 40,
+    "scene": ""
+   },
+   "40": {
+    "ent": "lakeWater",
+    "focus": 40,
+    "scene": ""
+   },
+   "41": {
+    "ent": "swan1",
+    "focus": 45,
+    "scene": ""
+   },
+   "42": {
+    "ent": "swan1",
+    "focus": 45,
+    "scene": "",
+    "ground": "swans"
+   },
+   "43": {
+    "ent": "swans",
+    "focus": 45,
+    "scene": ""
+   },
+   "44": {
+    "ent": "swans",
+    "focus": 45,
+    "scene": ""
+   },
+   "45": {
+    "ent": "swan1",
+    "focus": 45,
+    "scene": "",
+    "play": 37
+   },
+   "46": {
+    "ent": "ugly",
+    "focus": 47,
+    "scene": ""
+   },
+   "47": {
+    "ent": "duckling",
+    "focus": 47,
+    "scene": ""
+   },
+   "48": {
+    "ent": "ugly",
+    "focus": 49,
+    "scene": "",
+    "play": 48
+   },
+   "49": {
+    "ent": "ugly",
+    "focus": 49,
+    "scene": ""
+   },
+   "50": {
+    "ent": "",
+    "focus": 53,
+    "scene": "",
+    "play": false
+   },
+   "51": {
+    "ent": "ugly",
+    "focus": 53,
+    "scene": ""
+   },
+   "52": {
+    "ent": "ugly",
+    "focus": 53,
+    "scene": ""
+   },
+   "53": {
+    "ent": "ugly",
+    "focus": 53,
+    "scene": ""
+   },
+   "54": {
+    "ent": "ugly",
+    "focus": 55,
+    "scene": ""
+   },
+   "55": {
+    "ent": "ugly",
+    "focus": 63,
+    "scene": "",
+    "play": 54
+   },
+   "56": {
+    "ent": "",
+    "focus": 63,
+    "scene": "",
+    "play": false
+   },
+   "57": {
+    "ent": "ugly",
+    "focus": 63,
+    "scene": ""
+   },
+   "58": {
+    "ent": "ugly",
+    "focus": 63,
+    "scene": "",
+    "play": false
+   },
+   "59": {
+    "ent": "ugly",
+    "focus": 63,
+    "scene": ""
+   },
+   "60": {
+    "ent": "ugly",
+    "focus": 63,
+    "scene": ""
+   },
+   "61": {
+    "ent": "ugFeathers",
+    "focus": 63,
+    "scene": ""
+   },
+   "62": {
+    "ent": "swan",
+    "focus": 63,
+    "scene": ""
+   },
+   "63": {
+    "ent": "ugSwans",
+    "focus": 63,
+    "scene": ""
+   }
+  },
+  "pins": {
+   "duckling": "duckling",
+   "swan": "swan",
+   "swans": "swans",
+   "lake": "lake",
+   "lakeWater": "water"
+  },
+  "pick": [
+   "duckling",
+   "swan",
+   "swans",
+   "lake",
+   "lakeWater"
+  ]
+ }
+}

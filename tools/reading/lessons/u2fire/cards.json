@@ -1,0 +1,1844 @@
+{
+ "p1": {
+  "w0": {
+   "pos": "noun",
+   "role": "詹姆斯",
+   "scene": "",
+   "links": []
+  },
+  "w1": {
+   "pos": "verb",
+   "role": "居住；生活",
+   "scene": "",
+   "links": []
+  },
+  "w2": {
+   "pos": "prep",
+   "role": "在……里",
+   "scene": "",
+   "links": []
+  },
+  "w3": {
+   "pos": "det",
+   "role": "这（座）",
+   "scene": "",
+   "links": []
+  },
+  "w4": {
+   "pos": "noun",
+   "role": "城市",
+   "scene": "",
+   "links": []
+  },
+  "w5": {
+   "pos": "prep",
+   "role": "和……一起",
+   "scene": "",
+   "links": []
+  },
+  "w6": {
+   "pos": "det",
+   "role": "他的（詹姆斯的）",
+   "scene": "",
+   "links": []
+  },
+  "w7": {
+   "pos": "noun",
+   "role": "朋友",
+   "scene": "",
+   "links": []
+  },
+  "w8": {
+   "pos": "noun",
+   "role": "艾伦",
+   "scene": "",
+   "links": []
+  },
+  "w9": {
+   "pos": "pron",
+   "role": "这（指当时的情况）",
+   "scene": "",
+   "links": []
+  },
+  "w10": {
+   "pos": "verb",
+   "role": "是",
+   "scene": "",
+   "links": []
+  },
+  "w11": {
+   "pos": "det",
+   "role": "他们的",
+   "scene": "",
+   "links": []
+  },
+  "w12": {
+   "pos": "adj",
+   "role": "第一（次）的",
+   "scene": "",
+   "links": []
+  },
+  "w13": {
+   "pos": "noun",
+   "role": "次；回",
+   "scene": "",
+   "links": []
+  },
+  "w14": {
+   "pos": "verb",
+   "role": "生活；居住",
+   "scene": "",
+   "links": []
+  },
+  "w15": {
+   "pos": "adv",
+   "role": "离开；不在一起",
+   "scene": "",
+   "links": []
+  },
+  "w16": {
+   "pos": "prep",
+   "role": "从；离",
+   "scene": "",
+   "links": []
+  },
+  "w17": {
+   "pos": "det",
+   "role": "他们的",
+   "scene": "",
+   "links": []
+  },
+  "w18": {
+   "pos": "noun",
+   "role": "家人",
+   "scene": "",
+   "links": []
+  },
+  "w19": {
+   "pos": "conj",
+   "role": "而且",
+   "scene": "",
+   "links": []
+  },
+  "w20": {
+   "pos": "pron",
+   "role": "他们（詹姆斯和艾伦）",
+   "scene": "",
+   "links": []
+  },
+  "w21": {
+   "pos": "verb",
+   "role": "喜欢；乐于",
+   "scene": "",
+   "links": []
+  },
+  "w22": {
+   "pos": "verb",
+   "role": "学习",
+   "scene": "",
+   "links": []
+  },
+  "w23": {
+   "pos": "adv",
+   "role": "怎样；如何",
+   "scene": "",
+   "links": []
+  },
+  "w24": {
+   "pos": "part",
+   "role": "（不定式符号）",
+   "scene": "",
+   "links": []
+  },
+  "w25": {
+   "pos": "verb",
+   "role": "做",
+   "scene": "",
+   "links": []
+  },
+  "w26": {
+   "pos": "det",
+   "role": "许多",
+   "scene": "",
+   "links": []
+  },
+  "w27": {
+   "pos": "noun",
+   "role": "事情",
+   "scene": "",
+   "links": []
+  },
+  "w28": {
+   "pos": "pron",
+   "role": "他们自己",
+   "scene": "",
+   "links": []
+  }
+ },
+ "p2": {
+  "w0": {
+   "pos": "det",
+   "role": "某一（个）",
+   "scene": "",
+   "links": []
+  },
+  "w1": {
+   "pos": "noun",
+   "role": "星期六",
+   "scene": "",
+   "links": []
+  },
+  "w2": {
+   "pos": "noun",
+   "role": "詹姆斯",
+   "scene": "",
+   "links": []
+  },
+  "w3": {
+   "pos": "verb",
+   "role": "决定",
+   "scene": "",
+   "links": []
+  },
+  "w4": {
+   "pos": "part",
+   "role": "（不定式符号）",
+   "scene": "",
+   "links": []
+  },
+  "w5": {
+   "pos": "verb",
+   "role": "做（饭菜）",
+   "scene": "",
+   "links": []
+  },
+  "w6": {
+   "pos": "adj",
+   "role": "油炸的",
+   "scene": "",
+   "links": []
+  },
+  "w7": {
+   "pos": "noun",
+   "role": "鸡肉",
+   "scene": "",
+   "links": []
+  },
+  "w8": {
+   "pos": "adv",
+   "role": "首先；先",
+   "scene": "",
+   "links": []
+  },
+  "w9": {
+   "pos": "pron",
+   "role": "他（詹姆斯）",
+   "scene": "",
+   "links": []
+  },
+  "w10": {
+   "pos": "verb",
+   "role": "倒",
+   "scene": "",
+   "links": []
+  },
+  "w11": {
+   "pos": "noun",
+   "role": "油",
+   "scene": "",
+   "links": []
+  },
+  "w12": {
+   "pos": "prep",
+   "role": "进入……里",
+   "scene": "",
+   "links": []
+  },
+  "w13": {
+   "pos": "det",
+   "role": "一（口）",
+   "scene": "",
+   "links": []
+  },
+  "w14": {
+   "pos": "noun",
+   "role": "平底锅",
+   "scene": "",
+   "links": []
+  },
+  "w15": {
+   "pos": "adv",
+   "role": "然后",
+   "scene": "",
+   "links": []
+  },
+  "w16": {
+   "pos": "pron",
+   "role": "他（詹姆斯）",
+   "scene": "",
+   "links": []
+  },
+  "w17": {
+   "pos": "verb",
+   "role": "打开（炉灶）",
+   "scene": "",
+   "links": []
+  },
+  "w18": {
+   "pos": "adv",
+   "role": "（turn on 打开）",
+   "scene": "",
+   "links": []
+  },
+  "w19": {
+   "pos": "det",
+   "role": "那个",
+   "scene": "",
+   "links": []
+  },
+  "w20": {
+   "pos": "noun",
+   "role": "炉灶",
+   "scene": "",
+   "links": []
+  },
+  "w21": {
+   "pos": "conj",
+   "role": "并且",
+   "scene": "",
+   "links": []
+  },
+  "w22": {
+   "pos": "verb",
+   "role": "让（某物）保持；留下",
+   "scene": "",
+   "links": []
+  },
+  "w23": {
+   "pos": "det",
+   "role": "（特指刚倒入锅里的油）",
+   "scene": "",
+   "links": []
+  },
+  "w24": {
+   "pos": "noun",
+   "role": "油",
+   "scene": "",
+   "links": []
+  },
+  "w25": {
+   "pos": "part",
+   "role": "（不定式符号）",
+   "scene": "",
+   "links": []
+  },
+  "w26": {
+   "pos": "verb",
+   "role": "变热",
+   "scene": "",
+   "links": []
+  },
+  "w27": {
+   "pos": "conj",
+   "role": "在……的同时",
+   "scene": "",
+   "links": []
+  },
+  "w28": {
+   "pos": "pron",
+   "role": "他（詹姆斯）",
+   "scene": "",
+   "links": []
+  },
+  "w29": {
+   "pos": "verb",
+   "role": "准备；处理（食材）",
+   "scene": "",
+   "links": []
+  },
+  "w30": {
+   "pos": "det",
+   "role": "（特指他要处理的鸡肉）",
+   "scene": "",
+   "links": []
+  },
+  "w31": {
+   "pos": "noun",
+   "role": "鸡肉",
+   "scene": "",
+   "links": []
+  },
+  "w32": {
+   "pos": "adv",
+   "role": "正好",
+   "scene": "",
+   "links": []
+  },
+  "w33": {
+   "pos": "adv",
+   "role": "那时",
+   "scene": "",
+   "links": []
+  },
+  "w34": {
+   "pos": "pron",
+   "role": "他（詹姆斯）",
+   "scene": "",
+   "links": []
+  },
+  "w35": {
+   "pos": "verb",
+   "role": "听到",
+   "scene": "",
+   "links": []
+  },
+  "w36": {
+   "pos": "det",
+   "role": "那扇",
+   "scene": "",
+   "links": []
+  },
+  "w37": {
+   "pos": "adj",
+   "role": "前面的",
+   "scene": "",
+   "links": []
+  },
+  "w38": {
+   "pos": "noun",
+   "role": "门",
+   "scene": "",
+   "links": []
+  },
+  "w39": {
+   "pos": "verb",
+   "role": "打开",
+   "scene": "",
+   "links": []
+  },
+  "w40": {
+   "pos": "verb",
+   "role": "紧接着（后面跟着）",
+   "scene": "",
+   "links": []
+  },
+  "w41": {
+   "pos": "prep",
+   "role": "被；由",
+   "scene": "",
+   "links": []
+  },
+  "w42": {
+   "pos": "det",
+   "role": "那个",
+   "scene": "",
+   "links": []
+  },
+  "w43": {
+   "pos": "noun",
+   "role": "声音",
+   "scene": "",
+   "links": []
+  },
+  "w44": {
+   "pos": "prep",
+   "role": "……的",
+   "scene": "",
+   "links": []
+  },
+  "w45": {
+   "pos": "noun",
+   "role": "艾伦",
+   "scene": "",
+   "links": []
+  },
+  "w46": {
+   "pos": "verb",
+   "role": "唱歌",
+   "scene": "",
+   "links": []
+  }
+ },
+ "p3": {
+  "w0": {
+   "pos": "verb",
+   "role": "猜",
+   "scene": "",
+   "links": []
+  },
+  "w1": {
+   "pos": "pron",
+   "role": "什么",
+   "scene": "",
+   "links": []
+  },
+  "w2": {
+   "pos": "noun",
+   "role": "艾伦",
+   "scene": "",
+   "links": []
+  },
+  "w3": {
+   "pos": "verb",
+   "role": "喊",
+   "scene": "",
+   "links": []
+  },
+  "w4": {
+   "pos": "adv",
+   "role": "（call out 大声喊）",
+   "scene": "",
+   "links": []
+  },
+  "w5": {
+   "pos": "adv",
+   "role": "高兴地",
+   "scene": "",
+   "links": []
+  },
+  "w6": {
+   "pos": "pron",
+   "role": "我们（艾伦这一方）",
+   "scene": "",
+   "links": []
+  },
+  "w7": {
+   "pos": "verb",
+   "role": "赢了",
+   "scene": "",
+   "links": []
+  },
+  "w8": {
+   "pos": "det",
+   "role": "（No way! 不会吧！）",
+   "scene": "",
+   "links": []
+  },
+  "w9": {
+   "pos": "noun",
+   "role": "（No way! 不会吧！）",
+   "scene": "",
+   "links": []
+  },
+  "w10": {
+   "pos": "noun",
+   "role": "詹姆斯",
+   "scene": "",
+   "links": []
+  },
+  "w11": {
+   "pos": "verb",
+   "role": "跟着；跟随",
+   "scene": "",
+   "links": []
+  },
+  "w12": {
+   "pos": "pron",
+   "role": "他（艾伦）",
+   "scene": "",
+   "links": []
+  },
+  "w13": {
+   "pos": "prep",
+   "role": "进入",
+   "scene": "",
+   "links": []
+  },
+  "w14": {
+   "pos": "det",
+   "role": "那个",
+   "scene": "",
+   "links": []
+  },
+  "w15": {
+   "pos": "noun",
+   "role": "起居",
+   "scene": "",
+   "links": []
+  },
+  "w16": {
+   "pos": "noun",
+   "role": "房间",
+   "scene": "",
+   "links": []
+  },
+  "w17": {
+   "pos": "pron",
+   "role": "他（詹姆斯）",
+   "scene": "",
+   "links": []
+  },
+  "w18": {
+   "pos": "verb",
+   "role": "想要",
+   "scene": "",
+   "links": []
+  },
+  "w19": {
+   "pos": "part",
+   "role": "（不定式符号）",
+   "scene": "",
+   "links": []
+  },
+  "w20": {
+   "pos": "verb",
+   "role": "听（说）",
+   "scene": "",
+   "links": []
+  },
+  "w21": {
+   "pos": "pron",
+   "role": "全部（情况）",
+   "scene": "",
+   "links": []
+  },
+  "w22": {
+   "pos": "prep",
+   "role": "关于",
+   "scene": "",
+   "links": []
+  },
+  "w23": {
+   "pos": "det",
+   "role": "那场",
+   "scene": "",
+   "links": []
+  },
+  "w24": {
+   "pos": "noun",
+   "role": "足球",
+   "scene": "",
+   "links": []
+  },
+  "w25": {
+   "pos": "noun",
+   "role": "比赛",
+   "scene": "",
+   "links": []
+  },
+  "w26": {
+   "pos": "adv",
+   "role": "突然",
+   "scene": "",
+   "links": []
+  },
+  "w27": {
+   "pos": "noun",
+   "role": "艾伦",
+   "scene": "",
+   "links": []
+  },
+  "w28": {
+   "pos": "verb",
+   "role": "停止",
+   "scene": "",
+   "links": []
+  },
+  "w29": {
+   "pos": "verb",
+   "role": "说话",
+   "scene": "",
+   "links": []
+  },
+  "w30": {
+   "pos": "conj",
+   "role": "并且",
+   "scene": "",
+   "links": []
+  },
+  "w31": {
+   "pos": "verb",
+   "role": "看",
+   "scene": "",
+   "links": []
+  },
+  "w32": {
+   "pos": "adv",
+   "role": "向上",
+   "scene": "",
+   "links": []
+  }
+ },
+ "p4": {
+  "w0": {
+   "pos": "phr",
+   "role": "嘿",
+   "scene": "",
+   "links": []
+  },
+  "w1": {
+   "pos": "verb",
+   "role": "（一般现在时问句的助动词，本身不译）",
+   "scene": "",
+   "links": []
+  },
+  "w2": {
+   "pos": "pron",
+   "role": "你（詹姆斯）",
+   "scene": "",
+   "links": []
+  },
+  "w3": {
+   "pos": "verb",
+   "role": "闻到",
+   "scene": "",
+   "links": []
+  },
+  "w4": {
+   "pos": "pron",
+   "role": "某个东西",
+   "scene": "",
+   "links": []
+  },
+  "w5": {
+   "pos": "verb",
+   "role": "正在烧（糊）",
+   "scene": "",
+   "links": []
+  },
+  "w6": {
+   "pos": "phr",
+   "role": "哦",
+   "scene": "",
+   "links": []
+  },
+  "w7": {
+   "pos": "phr",
+   "role": "不（Oh no! 糟了）",
+   "scene": "",
+   "links": []
+  },
+  "w8": {
+   "pos": "pron",
+   "role": "他们（两个人）",
+   "scene": "",
+   "links": []
+  },
+  "w9": {
+   "pos": "pron",
+   "role": "两个都",
+   "scene": "",
+   "links": []
+  },
+  "w10": {
+   "pos": "verb",
+   "role": "冲；赶紧去",
+   "scene": "",
+   "links": []
+  },
+  "w11": {
+   "pos": "adv",
+   "role": "回",
+   "scene": "",
+   "links": []
+  },
+  "w12": {
+   "pos": "prep",
+   "role": "进入",
+   "scene": "",
+   "links": []
+  },
+  "w13": {
+   "pos": "det",
+   "role": "那个",
+   "scene": "",
+   "links": []
+  },
+  "w14": {
+   "pos": "noun",
+   "role": "厨房",
+   "scene": "",
+   "links": []
+  },
+  "w15": {
+   "pos": "det",
+   "role": "那口",
+   "scene": "",
+   "links": []
+  },
+  "w16": {
+   "pos": "noun",
+   "role": "平底锅",
+   "scene": "",
+   "links": []
+  },
+  "w17": {
+   "pos": "verb",
+   "role": "处于（着火状态）",
+   "scene": "",
+   "links": []
+  },
+  "w18": {
+   "pos": "prep",
+   "role": "（on fire 着火）",
+   "scene": "",
+   "links": []
+  },
+  "w19": {
+   "pos": "noun",
+   "role": "火",
+   "scene": "",
+   "links": []
+  },
+  "w20": {
+   "pos": "adj",
+   "role": "大的",
+   "scene": "",
+   "links": []
+  },
+  "w21": {
+   "pos": "noun",
+   "role": "火苗；火焰",
+   "scene": "",
+   "links": []
+  },
+  "w22": {
+   "pos": "verb",
+   "role": "（过去进行时的助动词，本身不译）",
+   "scene": "",
+   "links": []
+  },
+  "w23": {
+   "pos": "verb",
+   "role": "跳；往上蹿",
+   "scene": "",
+   "links": []
+  },
+  "w24": {
+   "pos": "prep",
+   "role": "进入",
+   "scene": "",
+   "links": []
+  },
+  "w25": {
+   "pos": "det",
+   "role": "（特指）",
+   "scene": "",
+   "links": []
+  },
+  "w26": {
+   "pos": "noun",
+   "role": "空中",
+   "scene": "",
+   "links": []
+  },
+  "w27": {
+   "pos": "prep",
+   "role": "处在（某种状态中）",
+   "scene": "",
+   "links": []
+  },
+  "w28": {
+   "pos": "det",
+   "role": "一（阵）",
+   "scene": "",
+   "links": []
+  },
+  "w29": {
+   "pos": "noun",
+   "role": "惊慌",
+   "scene": "",
+   "links": []
+  },
+  "w30": {
+   "pos": "noun",
+   "role": "詹姆斯",
+   "scene": "",
+   "links": []
+  },
+  "w31": {
+   "pos": "verb",
+   "role": "关掉（炉灶）",
+   "scene": "",
+   "links": []
+  },
+  "w32": {
+   "pos": "adv",
+   "role": "（turn off 关掉）",
+   "scene": "",
+   "links": []
+  },
+  "w33": {
+   "pos": "det",
+   "role": "那个",
+   "scene": "",
+   "links": []
+  },
+  "w34": {
+   "pos": "noun",
+   "role": "炉灶",
+   "scene": "",
+   "links": []
+  },
+  "w35": {
+   "pos": "prep",
+   "role": "（at once 立刻）",
+   "scene": "",
+   "links": []
+  },
+  "w36": {
+   "pos": "noun",
+   "role": "（at once 立刻）",
+   "scene": "",
+   "links": []
+  },
+  "w37": {
+   "pos": "conj",
+   "role": "但是",
+   "scene": "",
+   "links": []
+  },
+  "w38": {
+   "pos": "pron",
+   "role": "他（詹姆斯）",
+   "scene": "",
+   "links": []
+  },
+  "w39": {
+   "pos": "verb",
+   "role": "是",
+   "scene": "",
+   "links": []
+  },
+  "w40": {
+   "pos": "adv",
+   "role": "那么；如此",
+   "scene": "",
+   "links": []
+  },
+  "w41": {
+   "pos": "adj",
+   "role": "近的",
+   "scene": "",
+   "links": []
+  },
+  "w42": {
+   "pos": "prep",
+   "role": "离；到",
+   "scene": "",
+   "links": []
+  },
+  "w43": {
+   "pos": "det",
+   "role": "那口",
+   "scene": "",
+   "links": []
+  },
+  "w44": {
+   "pos": "noun",
+   "role": "平底锅",
+   "scene": "",
+   "links": []
+  },
+  "w45": {
+   "pos": "conj",
+   "role": "（引出结果，本身不译）",
+   "scene": "",
+   "links": []
+  },
+  "w46": {
+   "pos": "det",
+   "role": "一（朵）",
+   "scene": "",
+   "links": []
+  },
+  "w47": {
+   "pos": "noun",
+   "role": "火苗",
+   "scene": "",
+   "links": []
+  },
+  "w48": {
+   "pos": "verb",
+   "role": "跳",
+   "scene": "",
+   "links": []
+  },
+  "w49": {
+   "pos": "prep",
+   "role": "到……上",
+   "scene": "",
+   "links": []
+  },
+  "w50": {
+   "pos": "det",
+   "role": "他的（詹姆斯的）",
+   "scene": "",
+   "links": []
+  },
+  "w51": {
+   "pos": "noun",
+   "role": "衬衫",
+   "scene": "",
+   "links": []
+  },
+  "w52": {
+   "pos": "noun",
+   "role": "詹姆斯",
+   "scene": "",
+   "links": []
+  },
+  "w53": {
+   "pos": "verb",
+   "role": "大叫",
+   "scene": "",
+   "links": []
+  },
+  "w54": {
+   "pos": "adv",
+   "role": "（cry out 大叫）",
+   "scene": "",
+   "links": []
+  },
+  "w55": {
+   "pos": "conj",
+   "role": "然后",
+   "scene": "",
+   "links": []
+  },
+  "w56": {
+   "pos": "verb",
+   "role": "猛地扑（threw himself to the floor 扑倒在地）",
+   "scene": "",
+   "links": []
+  },
+  "w57": {
+   "pos": "pron",
+   "role": "他自己",
+   "scene": "",
+   "links": []
+  },
+  "w58": {
+   "pos": "prep",
+   "role": "到",
+   "scene": "",
+   "links": []
+  },
+  "w59": {
+   "pos": "det",
+   "role": "（特指）",
+   "scene": "",
+   "links": []
+  },
+  "w60": {
+   "pos": "noun",
+   "role": "地板",
+   "scene": "",
+   "links": []
+  },
+  "w61": {
+   "pos": "pron",
+   "role": "他（詹姆斯）",
+   "scene": "",
+   "links": []
+  },
+  "w62": {
+   "pos": "verb",
+   "role": "扑灭",
+   "scene": "",
+   "links": []
+  },
+  "w63": {
+   "pos": "adv",
+   "role": "（put out 扑灭）",
+   "scene": "",
+   "links": []
+  },
+  "w64": {
+   "pos": "det",
+   "role": "那（团）",
+   "scene": "",
+   "links": []
+  },
+  "w65": {
+   "pos": "noun",
+   "role": "火（衬衫上的火）",
+   "scene": "",
+   "links": []
+  },
+  "w66": {
+   "pos": "prep",
+   "role": "通过；靠",
+   "scene": "",
+   "links": []
+  },
+  "w67": {
+   "pos": "verb",
+   "role": "打滚",
+   "scene": "",
+   "links": []
+  },
+  "w68": {
+   "pos": "prep",
+   "role": "在……上",
+   "scene": "",
+   "links": []
+  },
+  "w69": {
+   "pos": "det",
+   "role": "（特指）",
+   "scene": "",
+   "links": []
+  },
+  "w70": {
+   "pos": "noun",
+   "role": "地面",
+   "scene": "",
+   "links": []
+  },
+  "w71": {
+   "pos": "conj",
+   "role": "但是",
+   "scene": "",
+   "links": []
+  },
+  "w72": {
+   "pos": "det",
+   "role": "那口",
+   "scene": "",
+   "links": []
+  },
+  "w73": {
+   "pos": "noun",
+   "role": "平底锅",
+   "scene": "",
+   "links": []
+  },
+  "w74": {
+   "pos": "verb",
+   "role": "（过去进行时的助动词，本身不译）",
+   "scene": "",
+   "links": []
+  },
+  "w75": {
+   "pos": "adv",
+   "role": "仍然；还",
+   "scene": "",
+   "links": []
+  },
+  "w76": {
+   "pos": "verb",
+   "role": "燃烧",
+   "scene": "",
+   "links": []
+  }
+ },
+ "p5": {
+  "w0": {
+   "pos": "verb",
+   "role": "去拿；取",
+   "scene": "",
+   "links": []
+  },
+  "w1": {
+   "pos": "noun",
+   "role": "水",
+   "scene": "",
+   "links": []
+  },
+  "w2": {
+   "pos": "adv",
+   "role": "快",
+   "scene": "",
+   "links": []
+  },
+  "w3": {
+   "pos": "pron",
+   "role": "他（詹姆斯）",
+   "scene": "",
+   "links": []
+  },
+  "w4": {
+   "pos": "verb",
+   "role": "喊",
+   "scene": "",
+   "links": []
+  },
+  "w5": {
+   "pos": "noun",
+   "role": "艾伦",
+   "scene": "",
+   "links": []
+  },
+  "w6": {
+   "pos": "verb",
+   "role": "（be about to 正要）",
+   "scene": "",
+   "links": []
+  },
+  "w7": {
+   "pos": "adj",
+   "role": "即将（be about to 正要）",
+   "scene": "",
+   "links": []
+  },
+  "w8": {
+   "pos": "part",
+   "role": "（不定式符号）",
+   "scene": "",
+   "links": []
+  },
+  "w9": {
+   "pos": "verb",
+   "role": "做（指去取水）",
+   "scene": "",
+   "links": []
+  },
+  "w10": {
+   "pos": "adv",
+   "role": "这样（指去取水）",
+   "scene": "",
+   "links": []
+  },
+  "w11": {
+   "pos": "conj",
+   "role": "这时（突然）",
+   "scene": "",
+   "links": []
+  },
+  "w12": {
+   "pos": "pron",
+   "role": "他（艾伦）",
+   "scene": "",
+   "links": []
+  },
+  "w13": {
+   "pos": "verb",
+   "role": "停住",
+   "scene": "",
+   "links": []
+  },
+  "w14": {
+   "pos": "adv",
+   "role": "突然地（stop short 猛地停住）",
+   "scene": "",
+   "links": []
+  },
+  "w15": {
+   "pos": "prep",
+   "role": "多亏（thanks to）",
+   "scene": "",
+   "links": []
+  },
+  "w16": {
+   "pos": "prep",
+   "role": "（thanks to 多亏）",
+   "scene": "",
+   "links": []
+  },
+  "w17": {
+   "pos": "det",
+   "role": "那些",
+   "scene": "",
+   "links": []
+  },
+  "w18": {
+   "pos": "adj",
+   "role": "（first aid 急救）",
+   "scene": "",
+   "links": []
+  },
+  "w19": {
+   "pos": "noun",
+   "role": "救助（first aid 急救）",
+   "scene": "",
+   "links": []
+  },
+  "w20": {
+   "pos": "conj",
+   "role": "和",
+   "scene": "",
+   "links": []
+  },
+  "w21": {
+   "pos": "noun",
+   "role": "安全",
+   "scene": "",
+   "links": []
+  },
+  "w22": {
+   "pos": "noun",
+   "role": "课",
+   "scene": "",
+   "links": []
+  },
+  "w23": {
+   "pos": "pron",
+   "role": "他（艾伦）",
+   "scene": "",
+   "links": []
+  },
+  "w24": {
+   "pos": "verb",
+   "role": "上（课）",
+   "scene": "",
+   "links": []
+  },
+  "w25": {
+   "pos": "prep",
+   "role": "在",
+   "scene": "",
+   "links": []
+  },
+  "w26": {
+   "pos": "noun",
+   "role": "学校",
+   "scene": "",
+   "links": []
+  },
+  "w27": {
+   "pos": "pron",
+   "role": "他（艾伦）",
+   "scene": "",
+   "links": []
+  },
+  "w28": {
+   "pos": "verb",
+   "role": "知道",
+   "scene": "",
+   "links": []
+  },
+  "w29": {
+   "pos": "conj",
+   "role": "（引出宾语从句，本身不译）",
+   "scene": "",
+   "links": []
+  },
+  "w30": {
+   "pos": "noun",
+   "role": "水",
+   "scene": "",
+   "links": []
+  },
+  "w31": {
+   "pos": "verb",
+   "role": "会；可能",
+   "scene": "",
+   "links": []
+  },
+  "w32": {
+   "pos": "verb",
+   "role": "使",
+   "scene": "",
+   "links": []
+  },
+  "w33": {
+   "pos": "noun",
+   "role": "油",
+   "scene": "",
+   "links": []
+  },
+  "w34": {
+   "pos": "noun",
+   "role": "火；火灾",
+   "scene": "",
+   "links": []
+  },
+  "w35": {
+   "pos": "adv",
+   "role": "……得多",
+   "scene": "",
+   "links": []
+  },
+  "w36": {
+   "pos": "adj",
+   "role": "更糟的",
+   "scene": "",
+   "links": []
+  },
+  "w37": {
+   "pos": "adv",
+   "role": "改为（去拿灭火器）",
+   "scene": "",
+   "links": []
+  },
+  "w38": {
+   "pos": "pron",
+   "role": "他（艾伦）",
+   "scene": "",
+   "links": []
+  },
+  "w39": {
+   "pos": "verb",
+   "role": "冲；赶紧去",
+   "scene": "",
+   "links": []
+  },
+  "w40": {
+   "pos": "part",
+   "role": "（不定式符号）",
+   "scene": "",
+   "links": []
+  },
+  "w41": {
+   "pos": "verb",
+   "role": "拿；取",
+   "scene": "",
+   "links": []
+  },
+  "w42": {
+   "pos": "det",
+   "role": "那个",
+   "scene": "",
+   "links": []
+  },
+  "w43": {
+   "pos": "noun",
+   "role": "火",
+   "scene": "",
+   "links": []
+  },
+  "w44": {
+   "pos": "noun",
+   "role": "灭火器",
+   "scene": "",
+   "links": []
+  },
+  "w45": {
+   "pos": "prep",
+   "role": "在……之内",
+   "scene": "",
+   "links": []
+  },
+  "w46": {
+   "pos": "noun",
+   "role": "秒",
+   "scene": "",
+   "links": []
+  },
+  "w47": {
+   "pos": "det",
+   "role": "那（团）",
+   "scene": "",
+   "links": []
+  },
+  "w48": {
+   "pos": "noun",
+   "role": "火",
+   "scene": "",
+   "links": []
+  },
+  "w49": {
+   "pos": "prep",
+   "role": "在……里",
+   "scene": "",
+   "links": []
+  },
+  "w50": {
+   "pos": "det",
+   "role": "那口",
+   "scene": "",
+   "links": []
+  },
+  "w51": {
+   "pos": "verb",
+   "role": "正在燃烧的",
+   "scene": "",
+   "links": []
+  },
+  "w52": {
+   "pos": "noun",
+   "role": "平底锅",
+   "scene": "",
+   "links": []
+  },
+  "w53": {
+   "pos": "verb",
+   "role": "（被动语态的助动词，本身不译）",
+   "scene": "",
+   "links": []
+  },
+  "w54": {
+   "pos": "verb",
+   "role": "扑灭（put out 的过去分词）",
+   "scene": "",
+   "links": []
+  },
+  "w55": {
+   "pos": "adv",
+   "role": "（put out 扑灭）",
+   "scene": "",
+   "links": []
+  }
+ },
+ "p6": {
+  "w0": {
+   "pos": "verb",
+   "role": "是",
+   "scene": "",
+   "links": []
+  },
+  "w1": {
+   "pos": "pron",
+   "role": "你（詹姆斯）",
+   "scene": "",
+   "links": []
+  },
+  "w2": {
+   "pos": "adj",
+   "role": "没事的；好的",
+   "scene": "",
+   "links": []
+  },
+  "w3": {
+   "pos": "noun",
+   "role": "艾伦",
+   "scene": "",
+   "links": []
+  },
+  "w4": {
+   "pos": "verb",
+   "role": "问",
+   "scene": "",
+   "links": []
+  },
+  "w5": {
+   "pos": "det",
+   "role": "他的（艾伦的）",
+   "scene": "",
+   "links": []
+  },
+  "w6": {
+   "pos": "noun",
+   "role": "朋友（詹姆斯）",
+   "scene": "",
+   "links": []
+  },
+  "w7": {
+   "pos": "pron",
+   "role": "我（詹姆斯）",
+   "scene": "",
+   "links": []
+  },
+  "w8": {
+   "pos": "verb",
+   "role": "认为；觉得",
+   "scene": "",
+   "links": []
+  },
+  "w9": {
+   "pos": "adv",
+   "role": "这样（指“没事”）",
+   "scene": "",
+   "links": []
+  },
+  "w10": {
+   "pos": "noun",
+   "role": "詹姆斯",
+   "scene": "",
+   "links": []
+  },
+  "w11": {
+   "pos": "verb",
+   "role": "说",
+   "scene": "",
+   "links": []
+  },
+  "w12": {
+   "pos": "pron",
+   "role": "（形式主语，本身不译）",
+   "scene": "",
+   "links": []
+  },
+  "w13": {
+   "pos": "verb",
+   "role": "是",
+   "scene": "",
+   "links": []
+  },
+  "w14": {
+   "pos": "adj",
+   "role": "幸运的",
+   "scene": "",
+   "links": []
+  },
+  "w15": {
+   "pos": "conj",
+   "role": "（引出真正的主语，本身不译）",
+   "scene": "",
+   "links": []
+  },
+  "w16": {
+   "pos": "det",
+   "role": "他的（詹姆斯的）",
+   "scene": "",
+   "links": []
+  },
+  "w17": {
+   "pos": "noun",
+   "role": "衬衫",
+   "scene": "",
+   "links": []
+  },
+  "w18": {
+   "pos": "verb",
+   "role": "不是",
+   "scene": "",
+   "links": []
+  },
+  "w19": {
+   "pos": "adv",
+   "role": "太",
+   "scene": "",
+   "links": []
+  },
+  "w20": {
+   "pos": "adj",
+   "role": "薄的",
+   "scene": "",
+   "links": []
+  },
+  "w21": {
+   "pos": "det",
+   "role": "他的（詹姆斯的）",
+   "scene": "",
+   "links": []
+  },
+  "w22": {
+   "pos": "noun",
+   "role": "手臂",
+   "scene": "",
+   "links": []
+  },
+  "w23": {
+   "pos": "verb",
+   "role": "是",
+   "scene": "",
+   "links": []
+  },
+  "w24": {
+   "pos": "adj",
+   "role": "红的",
+   "scene": "",
+   "links": []
+  },
+  "w25": {
+   "pos": "conj",
+   "role": "但是",
+   "scene": "",
+   "links": []
+  },
+  "w26": {
+   "pos": "pron",
+   "role": "它（手臂）",
+   "scene": "",
+   "links": []
+  },
+  "w27": {
+   "pos": "verb",
+   "role": "（一般过去时的否定，本身不译）",
+   "scene": "",
+   "links": []
+  },
+  "w28": {
+   "pos": "verb",
+   "role": "疼",
+   "scene": "",
+   "links": []
+  },
+  "w29": {
+   "pos": "adv",
+   "role": "非常",
+   "scene": "",
+   "links": []
+  },
+  "w30": {
+   "pos": "adv",
+   "role": "很；非常",
+   "scene": "",
+   "links": []
+  },
+  "w31": {
+   "pos": "adv",
+   "role": "也许",
+   "scene": "",
+   "links": []
+  },
+  "w32": {
+   "pos": "pron",
+   "role": "我们（詹姆斯和艾伦）",
+   "scene": "",
+   "links": []
+  },
+  "w33": {
+   "pos": "verb",
+   "role": "应该（提建议）",
+   "scene": "",
+   "links": []
+  },
+  "w34": {
+   "pos": "verb",
+   "role": "吃",
+   "scene": "",
+   "links": []
+  },
+  "w35": {
+   "pos": "adv",
+   "role": "（eat out 出去吃饭）",
+   "scene": "",
+   "links": []
+  },
+  "w36": {
+   "pos": "adv",
+   "role": "今晚",
+   "scene": "",
+   "links": []
+  },
+  "w37": {
+   "pos": "noun",
+   "role": "詹姆斯",
+   "scene": "",
+   "links": []
+  },
+  "w38": {
+   "pos": "verb",
+   "role": "说",
+   "scene": "",
+   "links": []
+  },
+  "w39": {
+   "pos": "conj",
+   "role": "一边……（同时）",
+   "scene": "",
+   "links": []
+  },
+  "w40": {
+   "pos": "pron",
+   "role": "他（詹姆斯）",
+   "scene": "",
+   "links": []
+  },
+  "w41": {
+   "pos": "verb",
+   "role": "让（水）流",
+   "scene": "",
+   "links": []
+  },
+  "w42": {
+   "pos": "adj",
+   "role": "凉的",
+   "scene": "",
+   "links": []
+  },
+  "w43": {
+   "pos": "noun",
+   "role": "水",
+   "scene": "",
+   "links": []
+  },
+  "w44": {
+   "pos": "prep",
+   "role": "在……上（流过）",
+   "scene": "",
+   "links": []
+  },
+  "w45": {
+   "pos": "det",
+   "role": "他的（詹姆斯的）",
+   "scene": "",
+   "links": []
+  },
+  "w46": {
+   "pos": "noun",
+   "role": "手臂",
+   "scene": "",
+   "links": []
+  },
+  "w47": {
+   "pos": "adv",
+   "role": "当然；好啊",
+   "scene": "",
+   "links": []
+  },
+  "w48": {
+   "pos": "pron",
+   "role": "我们（詹姆斯和艾伦）",
+   "scene": "",
+   "links": []
+  },
+  "w49": {
+   "pos": "verb",
+   "role": "可以（委婉）",
+   "scene": "",
+   "links": []
+  },
+  "w50": {
+   "pos": "verb",
+   "role": "做",
+   "scene": "",
+   "links": []
+  },
+  "w51": {
+   "pos": "pron",
+   "role": "那（指出去吃饭）",
+   "scene": "",
+   "links": []
+  },
+  "w52": {
+   "pos": "pron",
+   "role": "什么",
+   "scene": "",
+   "links": []
+  },
+  "w53": {
+   "pos": "verb",
+   "role": "（一般现在时问句的助动词，本身不译）",
+   "scene": "",
+   "links": []
+  },
+  "w54": {
+   "pos": "pron",
+   "role": "你（詹姆斯）",
+   "scene": "",
+   "links": []
+  },
+  "w55": {
+   "pos": "verb",
+   "role": "想要",
+   "scene": "",
+   "links": []
+  },
+  "w56": {
+   "pos": "pron",
+   "role": "什么吃的都行",
+   "scene": "",
+   "links": []
+  },
+  "w57": {
+   "pos": "prep",
+   "role": "除了",
+   "scene": "",
+   "links": []
+  },
+  "w58": {
+   "pos": "adj",
+   "role": "油炸的",
+   "scene": "",
+   "links": []
+  },
+  "w59": {
+   "pos": "noun",
+   "role": "鸡肉",
+   "scene": "",
+   "links": []
+  },
+  "w60": {
+   "pos": "pron",
+   "role": "他（詹姆斯）",
+   "scene": "",
+   "links": []
+  },
+  "w61": {
+   "pos": "verb",
+   "role": "说",
+   "scene": "",
+   "links": []
+  },
+  "w62": {
+   "pos": "adv",
+   "role": "难过地",
+   "scene": "",
+   "links": []
+  }
+ }
+}

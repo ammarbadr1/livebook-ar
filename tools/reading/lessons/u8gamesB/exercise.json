@@ -1,0 +1,52 @@
+{
+ "ideas": [
+  [
+   "p1",
+   "Two favourite events: Beijing Olympics"
+  ],
+  [
+   "p2",
+   "Exciting 2022 Winter Olympics moments"
+  ],
+  [
+   "p3",
+   "Amazing achievements of 2008 Summer Olympics"
+  ],
+  [
+   "p4",
+   "Challenges, opportunities, and proud volunteers"
+  ],
+  [
+   "p5",
+   "Olympic mottos build friendship and touch hearts"
+  ]
+ ],
+ "tf": [
+  [
+   "The speaker’s favourite sports event is only the 2022 Winter Olympics.",
+   false,
+   "p1"
+  ],
+  [
+   "Nearly 2,900 athletes took part in the 2022 Winter Olympics.",
+   true,
+   "p2"
+  ],
+  [
+   "Usain Bolt set a new world record in the 100 metres.",
+   true,
+   "p3"
+  ],
+  [
+   "Du Li’s first Olympic gold medal came in 2008.",
+   false,
+   "p3"
+  ],
+  [
+   "The volunteers and citizens helped out with pride.",
+   true,
+   "p4"
+  ]
+ ],
+ "ex": "读后练习"
+}

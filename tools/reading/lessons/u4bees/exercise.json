@@ -1,0 +1,87 @@
+{
+ "ideas": [],
+ "tf": [],
+ "notes": [
+  "People, plants, and animals are all connected",
+  "Bees help plants grow",
+  "Interesting facts about bees",
+  "Bees need our help"
+ ],
+ "more": [
+  {
+   "type": "cloze",
+   "no": "1b",
+   "q": "Choose the adjectives the writer uses to describe bees and complete the sentences.",
+   "zh": "课文用哪些形容词描写蜜蜂？从下面的词里选出来，填回原句。",
+   "items": [
+    [
+     "Bees are very ___ animals, and their greatest work is pollination.",
+     "hard-working",
+     "p2"
+    ],
+    [
+     "For this reason, many scientists believe that bees are the most ___ animals on this planet.",
+     "important",
+     "p2"
+    ],
+    [
+     "Bees are also one of the most ___ animals in the world.",
+     "interesting",
+     "p3"
+    ],
+    [
+     "Think about what you can do to protect one of the most ___ animals on earth.",
+     "amazing",
+     "p4"
+    ]
+   ],
+   "extra": [
+    "disappointed",
+    "worried"
+   ]
+  },
+  {
+   "type": "cloze",
+   "no": "1c",
+   "q": "Read again and complete the mind map with the information from the text.",
+   "zh": "再读一遍，用课文里的信息把思维导图补完整（重要性、有趣的事实、问题）。",
+   "items": [
+    [
+     "Importance — their greatest work: ___",
+     "pollination",
+     "p2"
+    ],
+    [
+     "Importance — visit 50 to 100 ___ on one trip",
+     "flowers",
+     "p2"
+    ],
+    [
+     "Importance — help plants ___",
+     "grow",
+     "p2"
+    ],
+    [
+     "Interesting facts — work hard together to make their homes: create ___ to store honey",
+     "honeycombs",
+     "p3"
+    ],
+    [
+     "Interesting facts — use a ___ to tell the others where and how far away the food is",
+     "dance",
+     "p3"
+    ],
+    [
+     "Problem — their number is ___",
+     "dropping",
+     "p4"
+    ]
+   ],
+   "extra": [
+    "pollen"
+   ]
+  }
+ ],
+ "no": {},
+ "ex": "课本 1b、1c · 读后练习"
+}

@@ -1,0 +1,50 @@
+{
+ "ideas": [],
+ "notes": [
+  "Worries about conversations",
+  "Listen and show interest",
+  "Choose the right topic",
+  "Be honest and sincere",
+  "Body language"
+ ],
+ "tf": [],
+ "more": [
+  {
+   "type": "cloze",
+   "no": "1c",
+   "q": "Complete the table with the information from the text.",
+   "zh": "按课文补全四条建议和对应的例子。",
+   "items": [
+    ["Tip 1: ___", "Listen carefully and show interest in others", "p2"],
+    ["listen and find ___ to ask about,", "good points", "p2"],
+    ["such as his / her ___", "hobby", "p2"],
+    ["Tip 2: ___", "Choose the right topic", "p3"],
+    ["talk about ___", "the weather, sports, music, films, food, or travel", "p3"],
+    ["but do not ask ___", "someone’s age, weight, or other personal information", "p3"],
+    ["Tip 3: ___", "Be honest and sincere", "p4"],
+    ["just say ___ if you have no idea of a subject", "“I don’t know much about it.”", "p4"],
+    ["mention the ___ of the other person", "strong points", "p4"],
+    ["Tip 4: ___", "Pay attention to your body language", "p5"],
+    ["stand up ___,", "straight", "p5"],
+    ["___, and be yourself", "smile", "p5"]
+   ],
+   "extra": []
+  },
+  {
+   "type": "match",
+   "no": "1d",
+   "q": "Find out what the pronouns in bold refer to.",
+   "zh": "这些代词指的是什么？连一连。",
+   "pairs": [
+    ["it — you can ask questions about it", "their hobby", "p2"],
+    ["them — don’t argue with them", "others", "p3"],
+    ["it — I don’t know much about it", "a subject", "p4"],
+    ["his or her — mention his or her strong points", "the other person", "p4"],
+    ["it — Sometimes it is just as important as your words.", "your body language", "p5"],
+    ["it — If you really work at it, you will find having conversations much easier.", "making better conversations", "p5"]
+   ]
+  }
+ ],
+ "no": {},
+ "ex": "课本 1c、1d · 读后练习"
+}

@@ -1,0 +1,157 @@
+{
+  "id": "yingyu-7x",
+  "title": "英语 七年级下册",
+  "publisher": "人民教育出版社",
+  "pageCount": 130,
+  "pageSize": [
+    521.575,
+    737.008
+  ],
+  "pageOffset": 8,
+  "chapters": [
+    {
+      "title": "Unit 1 Animal Friends",
+      "page": 9,
+      "sections": [
+        {
+          "title": "Section A",
+          "page": 10
+        },
+        {
+          "title": "Section B",
+          "page": 14
+        },
+        {
+          "title": "Project",
+          "page": 18
+        }
+      ]
+    },
+    {
+      "title": "Unit 2 No Rules, No Order",
+      "page": 17,
+      "sections": [
+        {
+          "title": "Section A",
+          "page": 18
+        },
+        {
+          "title": "Section B",
+          "page": 22
+        },
+        {
+          "title": "Project",
+          "page": 26
+        }
+      ]
+    },
+    {
+      "title": "Unit 3 Keep Fit",
+      "page": 25,
+      "sections": [
+        {
+          "title": "Section A",
+          "page": 26
+        },
+        {
+          "title": "Section B",
+          "page": 30
+        },
+        {
+          "title": "Project",
+          "page": 34
+        }
+      ]
+    },
+    {
+      "title": "Unit 4 Eat Well",
+      "page": 33,
+      "sections": [
+        {
+          "title": "Section A",
+          "page": 34
+        },
+        {
+          "title": "Section B",
+          "page": 38
+        },
+        {
+          "title": "Project",
+          "page": 42
+        }
+      ]
+    },
+    {
+      "title": "Unit 5 Here and Now",
+      "page": 41,
+      "sections": [
+        {
+          "title": "Section A",
+          "page": 42
+        },
+        {
+          "title": "Section B",
+          "page": 46
+        },
+        {
+          "title": "Project",
+          "page": 50
+        }
+      ]
+    },
+    {
+      "title": "Unit 6 Rain or Shine",
+      "page": 49,
+      "sections": [
+        {
+          "title": "Section A",
+          "page": 50
+        },
+        {
+          "title": "Section B",
+          "page": 54
+        },
+        {
+          "title": "Project",
+          "page": 58
+        }
+      ]
+    },
+    {
+      "title": "Unit 7 A Day to Remember",
+      "page": 57,
+      "sections": [
+        {
+          "title": "Section A",
+          "page": 58
+        },
+        {
+          "title": "Section B",
+          "page": 62
+        },
+        {
+          "title": "Project",
+          "page": 66
+        }
+      ]
+    },
+    {
+      "title": "Unit 8 Once upon a Time",
+      "page": 65,
+      "sections": [
+        {
+          "title": "Section A",
+          "page": 66
+        },
+        {
+          "title": "Section B",
+          "page": 70
+        },
+        {
+          "title": "Project",
+          "page": 74
+        }
+      ]
+    }
+  ]
+}

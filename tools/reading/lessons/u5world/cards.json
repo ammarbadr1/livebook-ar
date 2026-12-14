@@ -1,0 +1,710 @@
+{
+ "p1": {
+  "what": {
+   "pos": "pron",
+   "role": "什么",
+   "scene": "",
+   "links": []
+  },
+  "happening": {
+   "pos": "verb",
+   "role": "正在发生（现在进行时）",
+   "scene": "",
+   "links": []
+  },
+  "in1": {
+   "pos": "prep",
+   "role": "在……里",
+   "scene": "",
+   "links": []
+  },
+  "zones": {
+   "pos": "noun",
+   "role": "不同的时区",
+   "scene": "",
+   "links": []
+  },
+  "world": {
+   "pos": "phr",
+   "role": "在世界各地",
+   "scene": "",
+   "links": []
+  },
+  "rightnow": {
+   "pos": "phr",
+   "role": "此刻，就在现在",
+   "scene": "",
+   "links": []
+  },
+  "what2": {
+   "pos": "pron",
+   "role": "什么",
+   "scene": "",
+   "links": []
+  },
+  "doing": {
+   "pos": "verb",
+   "role": "正在做（现在进行时）",
+   "scene": "",
+   "links": []
+  },
+  "people1": {
+   "pos": "noun",
+   "role": "人们",
+   "scene": "",
+   "links": []
+  },
+  "in2": {
+   "pos": "prep",
+   "role": "在……里",
+   "scene": "",
+   "links": []
+  },
+  "places": {
+   "pos": "noun",
+   "role": "不同的地方",
+   "scene": "",
+   "links": []
+  },
+  "its": {
+   "pos": "phr",
+   "role": "现在是（it is；后面空着的是钟点：晚上 8 点）",
+   "scene": "",
+   "links": []
+  },
+  "in3": {
+   "pos": "prep",
+   "role": "在（城市里）",
+   "scene": "",
+   "links": []
+  },
+  "cq": {
+   "pos": "noun",
+   "role": "中国重庆",
+   "scene": "",
+   "links": []
+  },
+  "some": {
+   "pos": "noun",
+   "role": "一些人",
+   "scene": "",
+   "links": []
+  },
+  "rushing": {
+   "pos": "verb",
+   "role": "正急匆匆地赶（现在进行时）",
+   "scene": "",
+   "links": []
+  },
+  "gethome": {
+   "pos": "phr",
+   "role": "回到家",
+   "scene": "",
+   "links": []
+  },
+  "fromwork": {
+   "pos": "phr",
+   "role": "下班（从工作的地方）",
+   "scene": "",
+   "links": []
+  },
+  "but": {
+   "pos": "conj",
+   "role": "但是",
+   "scene": "",
+   "links": []
+  },
+  "others": {
+   "pos": "pron",
+   "role": "另一些人",
+   "scene": "",
+   "links": []
+  },
+  "hurry": {
+   "pos": "phr",
+   "role": "不着急",
+   "scene": "",
+   "links": []
+  },
+  "they": {
+   "pos": "pron",
+   "role": "他们（不着急的那些人）",
+   "scene": "",
+   "links": []
+  },
+  "enjoying": {
+   "pos": "verb",
+   "role": "正在享受（现在进行时）",
+   "scene": "",
+   "links": []
+  },
+  "city": {
+   "pos": "noun",
+   "role": "这座城市",
+   "scene": "",
+   "links": []
+  },
+  "night": {
+   "pos": "phr",
+   "role": "在夜里",
+   "scene": "",
+   "links": []
+  },
+  "lights": {
+   "pos": "noun",
+   "role": "灯光",
+   "scene": "",
+   "links": []
+  },
+  "shining": {
+   "pos": "verb",
+   "role": "正照耀着（现在进行时）",
+   "scene": "",
+   "links": []
+  },
+  "brightly": {
+   "pos": "adv",
+   "role": "明亮地",
+   "scene": "",
+   "links": []
+  },
+  "across": {
+   "pos": "prep",
+   "role": "遍布（从这头到那头）",
+   "scene": "",
+   "links": []
+  },
+  "city2": {
+   "pos": "noun",
+   "role": "这座城市",
+   "scene": "",
+   "links": []
+  },
+  "and1": {
+   "pos": "conj",
+   "role": "并且",
+   "scene": "",
+   "links": []
+  },
+  "boats": {
+   "pos": "noun",
+   "role": "五颜六色的船",
+   "scene": "",
+   "links": []
+  },
+  "moving": {
+   "pos": "verb",
+   "role": "正在行驶（现在进行时）",
+   "scene": "",
+   "links": []
+  },
+  "slowly": {
+   "pos": "adv",
+   "role": "慢慢地",
+   "scene": "",
+   "links": []
+  },
+  "down": {
+   "pos": "prep",
+   "role": "沿着（顺流而下）",
+   "scene": "",
+   "links": []
+  },
+  "river": {
+   "pos": "noun",
+   "role": "江",
+   "scene": "",
+   "links": []
+  },
+  "people2": {
+   "pos": "noun",
+   "role": "人们",
+   "scene": "",
+   "links": []
+  },
+  "eating": {
+   "pos": "verb",
+   "role": "正在吃（现在进行时）",
+   "scene": "",
+   "links": []
+  },
+  "food": {
+   "pos": "noun",
+   "role": "美味的食物",
+   "scene": "",
+   "links": []
+  },
+  "suchas": {
+   "pos": "phr",
+   "role": "比如",
+   "scene": "",
+   "links": []
+  },
+  "hotpot": {
+   "pos": "noun",
+   "role": "重庆火锅",
+   "scene": "",
+   "links": []
+  },
+  "and2": {
+   "pos": "conj",
+   "role": "和",
+   "scene": "",
+   "links": []
+  },
+  "noodles": {
+   "pos": "noun",
+   "role": "面条",
+   "scene": "",
+   "links": []
+  },
+  "hotpotAudio": {
+   "pos": "noun",
+   "role": "火锅",
+   "scene": "",
+   "links": []
+  }
+ },
+ "p2": {
+  "in1": {
+   "pos": "prep",
+   "role": "在（城市里）",
+   "scene": "",
+   "links": []
+  },
+  "nairobi": {
+   "pos": "noun",
+   "role": "肯尼亚内罗毕",
+   "scene": "",
+   "links": []
+  },
+  "stop": {
+   "pos": "punct",
+   "role": "句号",
+   "scene": "",
+   "links": []
+  },
+  "its": {
+   "pos": "phr",
+   "role": "现在是（it is；后面空着的是钟点：下午 3 点）",
+   "scene": "",
+   "links": []
+  },
+  "many": {
+   "pos": "noun",
+   "role": "许多人",
+   "scene": "",
+   "links": []
+  },
+  "working": {
+   "pos": "verb",
+   "role": "正在工作（现在进行时）",
+   "scene": "",
+   "links": []
+  },
+  "hard": {
+   "pos": "adv",
+   "role": "努力地",
+   "scene": "",
+   "links": []
+  },
+  "in2": {
+   "pos": "prep",
+   "role": "在……里",
+   "scene": "",
+   "links": []
+  },
+  "offices": {
+   "pos": "noun",
+   "role": "他们的办公室",
+   "scene": "",
+   "links": []
+  },
+  "some": {
+   "pos": "noun",
+   "role": "一些人",
+   "scene": "",
+   "links": []
+  },
+  "shopping": {
+   "pos": "verb",
+   "role": "正在购物（现在进行时）",
+   "scene": "",
+   "links": []
+  },
+  "for": {
+   "pos": "prep",
+   "role": "为了（买）",
+   "scene": "",
+   "links": []
+  },
+  "gifts": {
+   "pos": "noun",
+   "role": "礼物",
+   "scene": "",
+   "links": []
+  },
+  "suchas": {
+   "pos": "phr",
+   "role": "比如",
+   "scene": "",
+   "links": []
+  },
+  "paintings": {
+   "pos": "noun",
+   "role": "画",
+   "scene": "",
+   "links": []
+  },
+  "and1": {
+   "pos": "conj",
+   "role": "和",
+   "scene": "",
+   "links": []
+  },
+  "bags": {
+   "pos": "noun",
+   "role": "包",
+   "scene": "",
+   "links": []
+  },
+  "in3": {
+   "pos": "prep",
+   "role": "在……里",
+   "scene": "",
+   "links": []
+  },
+  "markets": {
+   "pos": "noun",
+   "role": "集市",
+   "scene": "",
+   "links": []
+  },
+  "others": {
+   "pos": "pron",
+   "role": "另外许多人",
+   "scene": "",
+   "links": []
+  },
+  "walking": {
+   "pos": "verb",
+   "role": "正在散步（现在进行时）",
+   "scene": "",
+   "links": []
+  },
+  "in4": {
+   "pos": "prep",
+   "role": "在……里",
+   "scene": "",
+   "links": []
+  },
+  "parks": {
+   "pos": "noun",
+   "role": "公园",
+   "scene": "",
+   "links": []
+  },
+  "and2": {
+   "pos": "conj",
+   "role": "并且",
+   "scene": "",
+   "links": []
+  },
+  "looking": {
+   "pos": "verb",
+   "role": "（正在）看",
+   "scene": "",
+   "links": []
+  },
+  "elephants": {
+   "pos": "noun",
+   "role": "大象",
+   "scene": "",
+   "links": []
+  },
+  "and3": {
+   "pos": "conj",
+   "role": "和",
+   "scene": "",
+   "links": []
+  },
+  "giraffes": {
+   "pos": "noun",
+   "role": "长颈鹿",
+   "scene": "",
+   "links": []
+  },
+  "in5": {
+   "pos": "prep",
+   "role": "在（城市里）",
+   "scene": "",
+   "links": []
+  },
+  "city": {
+   "pos": "noun",
+   "role": "这座城市",
+   "scene": "",
+   "links": []
+  },
+  "people": {
+   "pos": "noun",
+   "role": "人们",
+   "scene": "",
+   "links": []
+  },
+  "live": {
+   "pos": "verb",
+   "role": "生活（一般现在时：一直如此）",
+   "scene": "",
+   "links": []
+  },
+  "sbs": {
+   "pos": "phr",
+   "role": "并肩，共处",
+   "scene": "",
+   "links": []
+  },
+  "with": {
+   "pos": "prep",
+   "role": "和……一起",
+   "scene": "",
+   "links": []
+  },
+  "animals": {
+   "pos": "noun",
+   "role": "许多奇妙的动物",
+   "scene": "",
+   "links": []
+  }
+ },
+ "p3": {
+  "its": {
+   "pos": "phr",
+   "role": "现在是（it is；后面空着的是钟点：早上 8 点）",
+   "scene": "",
+   "links": []
+  },
+  "in1": {
+   "pos": "prep",
+   "role": "在（城市里）",
+   "scene": "",
+   "links": []
+  },
+  "ny": {
+   "pos": "noun",
+   "role": "美国纽约",
+   "scene": "",
+   "links": []
+  },
+  "its2": {
+   "pos": "phr",
+   "role": "现在是（it is）",
+   "scene": "",
+   "links": []
+  },
+  "rushhour": {
+   "pos": "noun",
+   "role": "（上下班的）高峰时间",
+   "scene": "",
+   "links": []
+  },
+  "and1": {
+   "pos": "conj",
+   "role": "而且",
+   "scene": "",
+   "links": []
+  },
+  "city": {
+   "pos": "noun",
+   "role": "这座城市",
+   "scene": "",
+   "links": []
+  },
+  "is": {
+   "pos": "verb",
+   "role": "是",
+   "scene": "",
+   "links": []
+  },
+  "busy": {
+   "pos": "adj",
+   "role": "繁忙的，热闹的",
+   "scene": "",
+   "links": []
+  },
+  "many": {
+   "pos": "noun",
+   "role": "许多人",
+   "scene": "",
+   "links": []
+  },
+  "rushing": {
+   "pos": "verb",
+   "role": "正急匆匆地赶（现在进行时）",
+   "scene": "",
+   "links": []
+  },
+  "to1": {
+   "pos": "prep",
+   "role": "到，往",
+   "scene": "",
+   "links": []
+  },
+  "subway": {
+   "pos": "noun",
+   "role": "地铁",
+   "scene": "",
+   "links": []
+  },
+  "they": {
+   "pos": "pron",
+   "role": "他们（赶地铁的人）",
+   "scene": "",
+   "links": []
+  },
+  "going": {
+   "pos": "verb",
+   "role": "正在去（现在进行时）",
+   "scene": "",
+   "links": []
+  },
+  "towork": {
+   "pos": "phr",
+   "role": "去上班",
+   "scene": "",
+   "links": []
+  },
+  "taxis": {
+   "pos": "noun",
+   "role": "亮黄色的出租车",
+   "scene": "",
+   "links": []
+  },
+  "picking": {
+   "pos": "verb",
+   "role": "正在接（乘客上车）",
+   "scene": "",
+   "links": []
+  },
+  "and2": {
+   "pos": "conj",
+   "role": "和",
+   "scene": "",
+   "links": []
+  },
+  "dropping": {
+   "pos": "verb",
+   "role": "（正在）让……下车",
+   "scene": "",
+   "links": []
+  },
+  "passengers": {
+   "pos": "noun",
+   "role": "乘客",
+   "scene": "",
+   "links": []
+  },
+  "some": {
+   "pos": "noun",
+   "role": "一些人",
+   "scene": "",
+   "links": []
+  },
+  "jogging": {
+   "pos": "verb",
+   "role": "正在慢跑（现在进行时）",
+   "scene": "",
+   "links": []
+  },
+  "walking": {
+   "pos": "verb",
+   "role": "（正在）散步",
+   "scene": "",
+   "links": []
+  },
+  "and3": {
+   "pos": "conj",
+   "role": "和",
+   "scene": "",
+   "links": []
+  },
+  "riding": {
+   "pos": "verb",
+   "role": "（正在）骑",
+   "scene": "",
+   "links": []
+  },
+  "bikes": {
+   "pos": "noun",
+   "role": "自行车",
+   "scene": "",
+   "links": []
+  },
+  "in2": {
+   "pos": "prep",
+   "role": "在……里",
+   "scene": "",
+   "links": []
+  },
+  "cp": {
+   "pos": "noun",
+   "role": "中央公园（纽约的大公园）",
+   "scene": "",
+   "links": []
+  },
+  "others": {
+   "pos": "pron",
+   "role": "另一些人",
+   "scene": "",
+   "links": []
+  },
+  "drinking": {
+   "pos": "verb",
+   "role": "正在喝（现在进行时）",
+   "scene": "",
+   "links": []
+  },
+  "coffee": {
+   "pos": "noun",
+   "role": "咖啡",
+   "scene": "",
+   "links": []
+  },
+  "and4": {
+   "pos": "conj",
+   "role": "和",
+   "scene": "",
+   "links": []
+  },
+  "eating": {
+   "pos": "verb",
+   "role": "（正在）吃",
+   "scene": "",
+   "links": []
+  },
+  "breakfast": {
+   "pos": "noun",
+   "role": "早饭",
+   "scene": "",
+   "links": []
+  },
+  "in3": {
+   "pos": "prep",
+   "role": "在……里",
+   "scene": "",
+   "links": []
+  },
+  "shops": {
+   "pos": "noun",
+   "role": "咖啡店",
+   "scene": "",
+   "links": []
+  },
+  "nyAudio": {
+   "pos": "noun",
+   "role": "纽约",
+   "scene": "",
+   "links": []
+  }
+ }
+}

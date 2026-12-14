@@ -1,0 +1,2004 @@
+{
+ "p1": {
+  "words": {
+   "0": {
+    "ent": "",
+    "focus": 3,
+    "scene": "",
+    "play": false,
+    "card": "日期：报纸上那一天的消息。"
+   },
+   "1": {
+    "ent": "",
+    "focus": 3,
+    "scene": "",
+    "play": false,
+    "card": "日期：报纸上那一天的消息。"
+   },
+   "2": {
+    "ent": "",
+    "focus": 3,
+    "scene": "",
+    "play": false,
+    "card": "日期：报纸上那一天的消息。"
+   },
+   "3": {
+    "ent": "",
+    "focus": 3,
+    "scene": "",
+    "play": false,
+    "card": "日期：报纸上那一天的消息。"
+   },
+   "4": {
+    "ent": "",
+    "focus": 8,
+    "scene": "",
+    "card": "科学界指人们；种子库的灯光表现震惊的气氛。"
+   },
+   "5": {
+    "ent": "",
+    "focus": 8,
+    "scene": "",
+    "card": "科学界指人们；种子库的灯光表现震惊的气氛。"
+   },
+   "6": {
+    "ent": "",
+    "focus": 8,
+    "scene": "",
+    "card": "科学界指人们；种子库的灯光表现震惊的气氛。"
+   },
+   "7": {
+    "ent": "",
+    "focus": 8,
+    "scene": "",
+    "play": false
+   },
+   "8": {
+    "ent": "bankContext",
+    "focus": 8,
+    "scene": "",
+    "play": 8
+   },
+   "9": {
+    "ent": "paper",
+    "focus": 11,
+    "scene": ""
+   },
+   "10": {
+    "ent": "paper",
+    "focus": 11,
+    "scene": ""
+   },
+   "11": {
+    "ent": "paper",
+    "focus": 11,
+    "scene": ""
+   },
+   "12": {
+    "ent": "",
+    "focus": 12,
+    "scene": "",
+    "play": false
+   },
+   "13": {
+    "ent": "photoContext",
+    "focus": 16,
+    "scene": ""
+   },
+   "14": {
+    "ent": "photoContext",
+    "focus": 16,
+    "scene": ""
+   },
+   "15": {
+    "ent": "photo",
+    "focus": 16,
+    "scene": ""
+   },
+   "16": {
+    "ent": "photo",
+    "focus": 16,
+    "scene": ""
+   },
+   "17": {
+    "ent": "",
+    "focus": 18,
+    "scene": "",
+    "play": false,
+    "card": "课文只说消息里讲他去世了；画面只演消息传来，不演事故。"
+   },
+   "18": {
+    "ent": "",
+    "focus": 18,
+    "scene": "",
+    "play": false,
+    "card": "课文只说消息里讲他去世了；画面只演消息传来，不演事故。"
+   },
+   "19": {
+    "ent": "",
+    "focus": 22,
+    "scene": "",
+    "play": false,
+    "card": "车祸只用消息交代，画面不演。"
+   },
+   "20": {
+    "ent": "",
+    "focus": 22,
+    "scene": "",
+    "play": false,
+    "card": "车祸只用消息交代，画面不演。"
+   },
+   "21": {
+    "ent": "",
+    "focus": 22,
+    "scene": "",
+    "play": false,
+    "card": "车祸只用消息交代，画面不演。"
+   },
+   "22": {
+    "ent": "",
+    "focus": 22,
+    "scene": "",
+    "play": false,
+    "card": "车祸只用消息交代，画面不演。"
+   },
+   "23": {
+    "ent": "photoContext",
+    "focus": 25,
+    "scene": ""
+   },
+   "24": {
+    "ent": "photoContext",
+    "focus": 25,
+    "scene": ""
+   },
+   "25": {
+    "ent": "photoContext",
+    "focus": 25,
+    "scene": ""
+   },
+   "26": {
+    "ent": "",
+    "focus": 30,
+    "scene": "",
+    "play": false
+   },
+   "27": {
+    "ent": "zyMem",
+    "focus": 30,
+    "scene": "",
+    "play": false
+   },
+   "28": {
+    "ent": "zyMem",
+    "focus": 30,
+    "scene": ""
+   },
+   "29": {
+    "ent": "zyMem",
+    "focus": 30,
+    "scene": ""
+   },
+   "30": {
+    "ent": "zyMem",
+    "focus": 30,
+    "scene": ""
+   },
+   "31": {
+    "ent": "zyMem",
+    "focus": 32,
+    "scene": "",
+    "play": false
+   },
+   "32": {
+    "ent": "wild",
+    "focus": 32,
+    "scene": ""
+   },
+   "33": {
+    "ent": "",
+    "focus": 34,
+    "scene": "",
+    "play": false
+   },
+   "34": {
+    "ent": "bankContext",
+    "focus": 34,
+    "scene": "",
+    "viz": "lit"
+   },
+   "35": {
+    "ent": "",
+    "focus": 37,
+    "scene": "",
+    "play": false,
+    "card": "over the years 说的是很多年里一直在做。"
+   },
+   "36": {
+    "ent": "",
+    "focus": 37,
+    "scene": "",
+    "play": false,
+    "card": "over the years 说的是很多年里一直在做。"
+   },
+   "37": {
+    "ent": "",
+    "focus": 37,
+    "scene": "",
+    "play": false,
+    "card": "over the years 说的是很多年里一直在做。"
+   },
+   "38": {
+    "ent": "photoContext",
+    "focus": 38,
+    "scene": ""
+   },
+   "39": {
+    "ent": "bankContext",
+    "focus": 42,
+    "scene": "",
+    "play": 38,
+    "viz": "team"
+   },
+   "40": {
+    "ent": "bankContext",
+    "focus": 42,
+    "scene": "",
+    "viz": "team"
+   },
+   "41": {
+    "ent": "bankContext",
+    "focus": 42,
+    "scene": "",
+    "viz": "team"
+   },
+   "42": {
+    "ent": "bankContext",
+    "focus": 42,
+    "scene": "",
+    "viz": "team"
+   },
+   "43": {
+    "ent": "bankContext",
+    "focus": 46,
+    "scene": ""
+   },
+   "44": {
+    "ent": "bankContext",
+    "focus": 46,
+    "scene": ""
+   },
+   "45": {
+    "ent": "bankContext",
+    "focus": 46,
+    "scene": ""
+   },
+   "46": {
+    "ent": "bank",
+    "focus": 46,
+    "scene": ""
+   },
+   "47": {
+    "ent": "bankContext",
+    "focus": 49,
+    "scene": "",
+    "viz": "lit"
+   },
+   "48": {
+    "ent": "bankContext",
+    "focus": 49,
+    "scene": "",
+    "viz": "lit"
+   },
+   "49": {
+    "ent": "bank",
+    "focus": 49,
+    "scene": "",
+    "viz": "lit"
+   },
+   "50": {
+    "ent": "bankContext",
+    "focus": 55,
+    "scene": "",
+    "viz": "lit",
+    "play": false
+   },
+   "51": {
+    "ent": "bankContext",
+    "focus": 55,
+    "scene": "",
+    "viz": "lit"
+   },
+   "52": {
+    "ent": "bankContext",
+    "focus": 55,
+    "scene": "",
+    "viz": "lit"
+   },
+   "53": {
+    "ent": "bankContext",
+    "focus": 55,
+    "scene": "",
+    "viz": "lit"
+   },
+   "54": {
+    "ent": "bankContext",
+    "focus": 55,
+    "scene": "",
+    "viz": "lit"
+   },
+   "55": {
+    "ent": "bankContext",
+    "focus": 55,
+    "scene": "",
+    "viz": "lit"
+   },
+   "56": {
+    "ent": "cropsContext",
+    "focus": 62,
+    "scene": "",
+    "ground": "bank",
+    "viz": "food"
+   },
+   "57": {
+    "ent": "cropsContext",
+    "focus": 62,
+    "scene": "",
+    "viz": "food"
+   },
+   "58": {
+    "ent": "cropsContext",
+    "focus": 62,
+    "scene": "",
+    "viz": "food"
+   },
+   "59": {
+    "ent": "",
+    "focus": 62,
+    "scene": "",
+    "play": false,
+    "card": "we 泛指人们，画面不另画人。"
+   },
+   "60": {
+    "ent": "cropsContext",
+    "focus": 62,
+    "scene": "",
+    "viz": "food",
+    "play": false
+   },
+   "61": {
+    "ent": "",
+    "focus": 62,
+    "scene": "",
+    "play": false
+   },
+   "62": {
+    "ent": "crops",
+    "focus": 62,
+    "scene": "",
+    "viz": "food"
+   },
+   "63": {
+    "ent": "",
+    "focus": 64,
+    "scene": "",
+    "play": false
+   },
+   "64": {
+    "ent": "bankContext",
+    "focus": 64,
+    "scene": "",
+    "viz": "lit"
+   },
+   "65": {
+    "ent": "",
+    "focus": 66,
+    "scene": "",
+    "play": false,
+    "card": "make sure 引出种子库保护植物要达到的结果。"
+   },
+   "66": {
+    "ent": "",
+    "focus": 66,
+    "scene": "",
+    "play": false,
+    "card": "make sure 引出种子库保护植物要达到的结果。"
+   },
+   "67": {
+    "ent": "",
+    "focus": 67,
+    "scene": "",
+    "play": false
+   },
+   "68": {
+    "ent": "wild",
+    "focus": 69,
+    "scene": ""
+   },
+   "69": {
+    "ent": "wild",
+    "focus": 69,
+    "scene": ""
+   },
+   "70": {
+    "ent": "",
+    "focus": 71,
+    "scene": "",
+    "play": false,
+    "card": "do not disappear … forever：库中保存的种子可让植物再次长出。"
+   },
+   "71": {
+    "ent": "",
+    "focus": 71,
+    "scene": "",
+    "play": false,
+    "card": "do not disappear … forever：库中保存的种子可让植物再次长出。"
+   },
+   "72": {
+    "ent": "wild",
+    "focus": 76,
+    "scene": "",
+    "play": 72,
+    "card": "do not disappear … forever：库中保存的种子可让植物再次长出。"
+   },
+   "73": {
+    "ent": "",
+    "focus": 75,
+    "scene": "",
+    "play": false,
+    "card": "from the world：从这个世界上。"
+   },
+   "74": {
+    "ent": "",
+    "focus": 75,
+    "scene": "",
+    "play": false,
+    "card": "from the world：从这个世界上。"
+   },
+   "75": {
+    "ent": "",
+    "focus": 75,
+    "scene": "",
+    "play": false,
+    "card": "from the world：从这个世界上。"
+   },
+   "76": {
+    "ent": "wild",
+    "focus": 76,
+    "scene": ""
+   }
+  },
+  "pins": {
+   "photo": "Zhong Yang",
+   "bank": "banks",
+   "crops": "food",
+   "wild": "plants",
+   "paper": "news"
+  },
+  "pick": [
+   "photo",
+   "paper",
+   "bank",
+   "crops",
+   "wild"
+  ]
+ },
+ "p2": {
+  "words": {
+   "0": {
+    "ent": "boy",
+    "focus": 5,
+    "scene": ""
+   },
+   "1": {
+    "ent": "boy",
+    "focus": 5,
+    "scene": ""
+   },
+   "2": {
+    "ent": "",
+    "focus": 5,
+    "scene": "",
+    "play": false
+   },
+   "3": {
+    "ent": "boy",
+    "focus": 5,
+    "scene": "",
+    "play": false
+   },
+   "4": {
+    "ent": "boy",
+    "focus": 5,
+    "scene": "",
+    "ground": "s64"
+   },
+   "5": {
+    "ent": "s64",
+    "focus": 5,
+    "scene": ""
+   },
+   "6": {
+    "ent": "boy",
+    "focus": 9,
+    "scene": ""
+   },
+   "7": {
+    "ent": "boy",
+    "focus": 9,
+    "scene": ""
+   },
+   "8": {
+    "ent": "",
+    "focus": 9,
+    "scene": "",
+    "play": false
+   },
+   "9": {
+    "ent": "boy",
+    "focus": 9,
+    "scene": ""
+   },
+   "10": {
+    "ent": "boy",
+    "focus": 18,
+    "scene": ""
+   },
+   "11": {
+    "ent": "boy",
+    "focus": 18,
+    "scene": "",
+    "play": false
+   },
+   "12": {
+    "ent": "",
+    "focus": 14,
+    "scene": "",
+    "play": false,
+    "card": "a deep love for and a curiosity about：for 和 about 后面共用 the things he studied。"
+   },
+   "13": {
+    "ent": "boy",
+    "focus": 14,
+    "scene": ""
+   },
+   "14": {
+    "ent": "boy",
+    "focus": 14,
+    "scene": ""
+   },
+   "15": {
+    "ent": "",
+    "focus": 18,
+    "scene": "",
+    "play": false,
+    "card": "a deep love for and a curiosity about：for 和 about 后面共用 the things he studied。"
+   },
+   "16": {
+    "ent": "",
+    "focus": 18,
+    "scene": "",
+    "play": false,
+    "card": "a deep love for and a curiosity about：for 和 about 后面共用 the things he studied。"
+   },
+   "17": {
+    "ent": "",
+    "focus": 18,
+    "scene": "",
+    "play": false,
+    "card": "a deep love for and a curiosity about：for 和 about 后面共用 the things he studied。"
+   },
+   "18": {
+    "ent": "boy",
+    "focus": 18,
+    "scene": ""
+   },
+   "19": {
+    "ent": "book",
+    "focus": 21,
+    "scene": "",
+    "ground": "boy"
+   },
+   "20": {
+    "ent": "book",
+    "focus": 21,
+    "scene": ""
+   },
+   "21": {
+    "ent": "book",
+    "focus": 21,
+    "scene": ""
+   },
+   "22": {
+    "ent": "boy",
+    "focus": 23,
+    "scene": ""
+   },
+   "23": {
+    "ent": "book",
+    "focus": 23,
+    "scene": "",
+    "play": false
+   },
+   "24": {
+    "ent": "boy",
+    "focus": 28,
+    "scene": ""
+   },
+   "25": {
+    "ent": "",
+    "focus": 28,
+    "scene": "",
+    "play": false
+   },
+   "26": {
+    "ent": "",
+    "focus": 28,
+    "scene": "",
+    "play": false
+   },
+   "27": {
+    "ent": "boy",
+    "focus": 28,
+    "scene": ""
+   },
+   "28": {
+    "ent": "boy",
+    "focus": 28,
+    "scene": ""
+   },
+   "29": {
+    "ent": "boy",
+    "focus": 30,
+    "scene": "",
+    "play": 29
+   },
+   "30": {
+    "ent": "uni",
+    "focus": 30,
+    "scene": ""
+   },
+   "31": {
+    "ent": "boy",
+    "focus": 36,
+    "scene": ""
+   },
+   "32": {
+    "ent": "",
+    "focus": 36,
+    "scene": "",
+    "play": false
+   },
+   "33": {
+    "ent": "boy",
+    "focus": 36,
+    "scene": ""
+   },
+   "34": {
+    "ent": "boy",
+    "focus": 36,
+    "scene": ""
+   },
+   "35": {
+    "ent": "boy",
+    "focus": 36,
+    "scene": ""
+   },
+   "36": {
+    "ent": "boy",
+    "focus": 36,
+    "scene": ""
+   },
+   "37": {
+    "ent": "uni",
+    "focus": 37,
+    "scene": ""
+   },
+   "38": {
+    "ent": "boy",
+    "focus": 41,
+    "scene": ""
+   },
+   "39": {
+    "ent": "radio",
+    "focus": 41,
+    "scene": "",
+    "play": false
+   },
+   "40": {
+    "ent": "radio",
+    "focus": 41,
+    "scene": ""
+   },
+   "41": {
+    "ent": "radio",
+    "focus": 41,
+    "scene": ""
+   },
+   "42": {
+    "ent": "",
+    "focus": 47,
+    "scene": "",
+    "play": false,
+    "card": "and 连接两件先后发生的事。"
+   },
+   "43": {
+    "ent": "pot",
+    "focus": 47,
+    "scene": ""
+   },
+   "44": {
+    "ent": "boy",
+    "focus": 47,
+    "scene": "",
+    "play": false
+   },
+   "45": {
+    "ent": "boy",
+    "focus": 47,
+    "scene": ""
+   },
+   "46": {
+    "ent": "pot",
+    "focus": 47,
+    "scene": "",
+    "ground": "boy"
+   },
+   "47": {
+    "ent": "pot",
+    "focus": 47,
+    "scene": ""
+   },
+   "48": {
+    "ent": "",
+    "focus": 53,
+    "scene": "",
+    "play": false,
+    "card": "“对植物的研究”是抽象的说法，画面交给手心里的种子。"
+   },
+   "49": {
+    "ent": "",
+    "focus": 53,
+    "scene": "",
+    "play": false,
+    "card": "“对植物的研究”是抽象的说法，画面交给手心里的种子。"
+   },
+   "50": {
+    "ent": "",
+    "focus": 53,
+    "scene": "",
+    "play": false,
+    "card": "“对植物的研究”是抽象的说法，画面交给手心里的种子。"
+   },
+   "51": {
+    "ent": "",
+    "focus": 53,
+    "scene": "",
+    "play": false,
+    "card": "“对植物的研究”是抽象的说法，画面交给手心里的种子。"
+   },
+   "52": {
+    "ent": "",
+    "focus": 53,
+    "scene": "",
+    "play": false,
+    "card": "“对植物的研究”是抽象的说法，画面交给手心里的种子。"
+   },
+   "53": {
+    "ent": "pot",
+    "focus": 53,
+    "scene": ""
+   },
+   "54": {
+    "ent": "palm",
+    "focus": 56,
+    "scene": ""
+   },
+   "55": {
+    "ent": "palm",
+    "focus": 56,
+    "scene": ""
+   },
+   "56": {
+    "ent": "palm",
+    "focus": 56,
+    "scene": ""
+   },
+   "57": {
+    "ent": "zyContext",
+    "focus": 62,
+    "scene": "",
+    "play": false
+   },
+   "58": {
+    "ent": "",
+    "focus": 59,
+    "scene": "",
+    "play": false
+   },
+   "59": {
+    "ent": "palm",
+    "focus": 59,
+    "scene": ""
+   },
+   "60": {
+    "ent": "",
+    "focus": 62,
+    "scene": "",
+    "play": false
+   },
+   "61": {
+    "ent": "zyContext",
+    "focus": 62,
+    "scene": ""
+   },
+   "62": {
+    "ent": "zyContext",
+    "focus": 62,
+    "scene": ""
+   },
+   "63": {
+    "ent": "palm",
+    "focus": 70,
+    "scene": ""
+   },
+   "64": {
+    "ent": "zyContext",
+    "focus": 67,
+    "scene": ""
+   },
+   "65": {
+    "ent": "zyContext",
+    "focus": 67,
+    "scene": "",
+    "play": false
+   },
+   "66": {
+    "ent": "",
+    "focus": 67,
+    "scene": "",
+    "play": false
+   },
+   "67": {
+    "ent": "zy",
+    "focus": 67,
+    "scene": ""
+   },
+   "68": {
+    "ent": "zyContext",
+    "focus": 70,
+    "scene": "",
+    "ground": "fudan"
+   },
+   "69": {
+    "ent": "fudan",
+    "focus": 70,
+    "scene": ""
+   },
+   "70": {
+    "ent": "fudan",
+    "focus": 70,
+    "scene": ""
+   }
+  },
+  "pins": {
+   "boy": "Zhong Yang",
+   "zy": "professor",
+   "uni": "university",
+   "radio": "radio",
+   "fudan": "Fudan University",
+   "pot": "plants",
+   "s64": "1964",
+   "palm": "seeds"
+  },
+  "pick": [
+   "boy",
+   "zy",
+   "uni",
+   "radio",
+   "pot",
+   "fudan",
+   "s64",
+   "palm"
+  ]
+ },
+ "p3": {
+  "words": {
+   "0": {
+    "ent": "",
+    "focus": 12,
+    "scene": "",
+    "play": false
+   },
+   "1": {
+    "ent": "",
+    "focus": 12,
+    "scene": "",
+    "play": false,
+    "card": "形式主语句：It is important for … to …"
+   },
+   "2": {
+    "ent": "",
+    "focus": 12,
+    "scene": "",
+    "card": "这里说种子库保存多种种子的重要性；高原上展示的是野外采集箱。"
+   },
+   "3": {
+    "ent": "",
+    "focus": 5,
+    "scene": "",
+    "card": "这里说种子库保存多种种子的重要性；高原上展示的是野外采集箱。"
+   },
+   "4": {
+    "ent": "",
+    "focus": 5,
+    "scene": "",
+    "card": "这里说种子库保存多种种子的重要性；高原上展示的是野外采集箱。"
+   },
+   "5": {
+    "ent": "",
+    "focus": 5,
+    "scene": "",
+    "card": "这里说种子库保存多种种子的重要性；高原上展示的是野外采集箱。"
+   },
+   "6": {
+    "ent": "",
+    "focus": 12,
+    "scene": "",
+    "play": false,
+    "card": "形式主语句：It is important for … to …"
+   },
+   "7": {
+    "ent": "kinds",
+    "focus": 12,
+    "scene": "",
+    "play": false
+   },
+   "8": {
+    "ent": "kinds",
+    "focus": 12,
+    "scene": ""
+   },
+   "9": {
+    "ent": "kinds",
+    "focus": 12,
+    "scene": ""
+   },
+   "10": {
+    "ent": "kinds",
+    "focus": 12,
+    "scene": ""
+   },
+   "11": {
+    "ent": "kinds",
+    "focus": 12,
+    "scene": ""
+   },
+   "12": {
+    "ent": "kinds",
+    "focus": 12,
+    "scene": ""
+   },
+   "13": {
+    "ent": "zy",
+    "focus": 16,
+    "scene": ""
+   },
+   "14": {
+    "ent": "zy",
+    "focus": 16,
+    "scene": ""
+   },
+   "15": {
+    "ent": "zy",
+    "focus": 16,
+    "scene": ""
+   },
+   "16": {
+    "ent": "zy",
+    "focus": 22,
+    "scene": "",
+    "play": 16
+   },
+   "17": {
+    "ent": "",
+    "focus": 22,
+    "scene": "",
+    "play": false,
+    "card": "that 引出他发现的事；there was 是存在句。"
+   },
+   "18": {
+    "ent": "",
+    "focus": 22,
+    "scene": "",
+    "play": false,
+    "card": "that 引出他发现的事；there was 是存在句。"
+   },
+   "19": {
+    "ent": "",
+    "focus": 22,
+    "scene": "",
+    "play": false,
+    "card": "that 引出他发现的事；there was 是存在句。"
+   },
+   "20": {
+    "ent": "rowContext",
+    "focus": 22,
+    "scene": ""
+   },
+   "21": {
+    "ent": "rowContext",
+    "focus": 22,
+    "scene": ""
+   },
+   "22": {
+    "ent": "rowContext",
+    "focus": 22,
+    "scene": ""
+   },
+   "23": {
+    "ent": "rowContext",
+    "focus": 25,
+    "scene": ""
+   },
+   "24": {
+    "ent": "rowContext",
+    "focus": 27,
+    "scene": ""
+   },
+   "25": {
+    "ent": "row",
+    "focus": 27,
+    "scene": ""
+   },
+   "26": {
+    "ent": "rowContext",
+    "focus": 27,
+    "scene": "",
+    "ground": "xizang"
+   },
+   "27": {
+    "ent": "xizang",
+    "focus": 27,
+    "scene": ""
+   },
+   "28": {
+    "ent": "zy",
+    "focus": 34,
+    "scene": ""
+   },
+   "29": {
+    "ent": "zy",
+    "focus": 34,
+    "scene": "",
+    "play": 28
+   },
+   "30": {
+    "ent": "xizang",
+    "focus": 30,
+    "scene": ""
+   },
+   "31": {
+    "ent": "",
+    "focus": 34,
+    "scene": "",
+    "play": false,
+    "card": "to collect seeds 说他去西藏的目的。"
+   },
+   "32": {
+    "ent": "zy",
+    "focus": 34,
+    "scene": "",
+    "play": false
+   },
+   "33": {
+    "ent": "",
+    "focus": 34,
+    "scene": "",
+    "play": false,
+    "card": "to collect seeds 说他去西藏的目的。"
+   },
+   "34": {
+    "ent": "zy",
+    "focus": 34,
+    "scene": ""
+   },
+   "35": {
+    "ent": "zy",
+    "focus": 36,
+    "scene": "",
+    "ground": "s01"
+   },
+   "36": {
+    "ent": "s01",
+    "focus": 36,
+    "scene": ""
+   },
+   "37": {
+    "ent": "zy",
+    "focus": 42,
+    "scene": ""
+   },
+   "38": {
+    "ent": "zy",
+    "focus": 42,
+    "scene": "",
+    "play": 38
+   },
+   "39": {
+    "ent": "zy",
+    "focus": 42,
+    "scene": ""
+   },
+   "40": {
+    "ent": "zy",
+    "focus": 42,
+    "scene": "",
+    "play": 38
+   },
+   "41": {
+    "ent": "zy",
+    "focus": 42,
+    "scene": "",
+    "ground": "xizang",
+    "play": 38
+   },
+   "42": {
+    "ent": "xizang",
+    "focus": 42,
+    "scene": ""
+   },
+   "43": {
+    "ent": "",
+    "focus": 56,
+    "scene": "",
+    "play": false
+   },
+   "44": {
+    "ent": "",
+    "focus": 56,
+    "scene": "",
+    "play": false,
+    "card": "形式主语句：It was very difficult for him to …"
+   },
+   "45": {
+    "ent": "zy",
+    "focus": 56,
+    "scene": ""
+   },
+   "46": {
+    "ent": "zy",
+    "focus": 56,
+    "scene": ""
+   },
+   "47": {
+    "ent": "zy",
+    "focus": 48,
+    "scene": ""
+   },
+   "48": {
+    "ent": "zy",
+    "focus": 48,
+    "scene": ""
+   },
+   "49": {
+    "ent": "",
+    "focus": 56,
+    "scene": "",
+    "play": false,
+    "card": "形式主语句：It was very difficult for him to …"
+   },
+   "50": {
+    "ent": "zy",
+    "focus": 56,
+    "scene": "",
+    "play": 43
+   },
+   "51": {
+    "ent": "snow",
+    "focus": 53,
+    "scene": ""
+   },
+   "52": {
+    "ent": "snow",
+    "focus": 53,
+    "scene": ""
+   },
+   "53": {
+    "ent": "snow",
+    "focus": 53,
+    "scene": ""
+   },
+   "54": {
+    "ent": "",
+    "focus": 56,
+    "scene": "",
+    "play": false
+   },
+   "55": {
+    "ent": "xizang",
+    "focus": 56,
+    "scene": ""
+   },
+   "56": {
+    "ent": "xizang",
+    "focus": 56,
+    "scene": ""
+   },
+   "57": {
+    "ent": "zy",
+    "focus": 60,
+    "scene": ""
+   },
+   "58": {
+    "ent": "",
+    "focus": 60,
+    "scene": "",
+    "play": false,
+    "card": "sometimes 有时。"
+   },
+   "59": {
+    "ent": "zy",
+    "focus": 59,
+    "scene": "",
+    "play": 59
+   },
+   "60": {
+    "ent": "zy",
+    "focus": 60,
+    "scene": ""
+   },
+   "61": {
+    "ent": "zy",
+    "focus": 63,
+    "scene": ""
+   },
+   "62": {
+    "ent": "zy",
+    "focus": 64,
+    "scene": ""
+   },
+   "63": {
+    "ent": "zy",
+    "focus": 64,
+    "scene": ""
+   },
+   "64": {
+    "ent": "zy",
+    "focus": 67,
+    "scene": "",
+    "play": 61
+   },
+   "65": {
+    "ent": "",
+    "focus": 67,
+    "scene": "",
+    "play": false
+   },
+   "66": {
+    "ent": "zy",
+    "focus": 67,
+    "scene": ""
+   },
+   "67": {
+    "ent": "zy",
+    "focus": 67,
+    "scene": ""
+   }
+  },
+  "pins": {
+   "zy": "Zhong Yang",
+   "row": "seeds",
+   "xizang": "Xizang",
+   "s01": "2001",
+   "kinds": "seeds"
+  },
+  "pick": [
+   "zy",
+   "row",
+   "xizang",
+   "s01",
+   "kinds"
+  ]
+ },
+ "p4": {
+  "words": {
+   "0": {
+    "ent": "zy",
+    "focus": 1,
+    "scene": ""
+   },
+   "1": {
+    "ent": "zy",
+    "focus": 1,
+    "scene": ""
+   },
+   "2": {
+    "ent": "zy",
+    "focus": 2,
+    "scene": "",
+    "play": false
+   },
+   "3": {
+    "ent": "",
+    "focus": 9,
+    "scene": "",
+    "play": false
+   },
+   "4": {
+    "ent": "",
+    "focus": 9,
+    "scene": "",
+    "play": false,
+    "card": "形式主语句：it was better to …"
+   },
+   "5": {
+    "ent": "zyTeam",
+    "focus": 9,
+    "scene": ""
+   },
+   "6": {
+    "ent": "",
+    "focus": 9,
+    "scene": "",
+    "play": false,
+    "card": "形式主语句：it was better to …"
+   },
+   "7": {
+    "ent": "zyTeam",
+    "focus": 9,
+    "scene": "",
+    "play": 6
+   },
+   "8": {
+    "ent": "teamContext",
+    "focus": 9,
+    "scene": ""
+   },
+   "9": {
+    "ent": "teamContext",
+    "focus": 9,
+    "scene": ""
+   },
+   "10": {
+    "ent": "",
+    "focus": 13,
+    "scene": "",
+    "play": false,
+    "card": "when doing important work 做重要的工作时。"
+   },
+   "11": {
+    "ent": "zy",
+    "focus": 13,
+    "scene": "",
+    "play": false,
+    "card": "when doing important work 做重要的工作时。"
+   },
+   "12": {
+    "ent": "",
+    "focus": 13,
+    "scene": "",
+    "play": false,
+    "card": "when doing important work 做重要的工作时。"
+   },
+   "13": {
+    "ent": "",
+    "focus": 13,
+    "scene": "",
+    "play": false,
+    "card": "when doing important work 做重要的工作时。"
+   },
+   "14": {
+    "ent": "zy",
+    "focus": 17,
+    "scene": ""
+   },
+   "15": {
+    "ent": "zy",
+    "focus": 17,
+    "scene": "",
+    "play": false
+   },
+   "16": {
+    "ent": "",
+    "focus": 17,
+    "scene": "",
+    "play": false,
+    "card": "a programme：一个培养当地学生的项目，抽象的说法。"
+   },
+   "17": {
+    "ent": "",
+    "focus": 17,
+    "scene": "",
+    "play": false,
+    "card": "a programme：一个培养当地学生的项目，抽象的说法。"
+   },
+   "18": {
+    "ent": "",
+    "focus": 23,
+    "scene": "",
+    "play": false,
+    "card": "a programme：一个培养当地学生的项目，抽象的说法。"
+   },
+   "19": {
+    "ent": "teamContext",
+    "focus": 19,
+    "scene": "",
+    "play": 19
+   },
+   "20": {
+    "ent": "",
+    "focus": 23,
+    "scene": "",
+    "play": false
+   },
+   "21": {
+    "ent": "zy",
+    "focus": 23,
+    "scene": "",
+    "play": 21
+   },
+   "22": {
+    "ent": "teamContext",
+    "focus": 23,
+    "scene": ""
+   },
+   "23": {
+    "ent": "team",
+    "focus": 23,
+    "scene": ""
+   },
+   "24": {
+    "ent": "teamContext",
+    "focus": 26,
+    "scene": ""
+   },
+   "25": {
+    "ent": "teamContext",
+    "focus": 26,
+    "scene": ""
+   },
+   "26": {
+    "ent": "teamContext",
+    "focus": 26,
+    "scene": ""
+   },
+   "27": {
+    "ent": "",
+    "focus": 29,
+    "scene": "",
+    "play": false
+   },
+   "28": {
+    "ent": "teamContext",
+    "focus": 29,
+    "scene": "",
+    "play": 28
+   },
+   "29": {
+    "ent": "teamContext",
+    "focus": 29,
+    "scene": ""
+   },
+   "30": {
+    "ent": "zyTeam",
+    "focus": 30,
+    "scene": ""
+   },
+   "31": {
+    "ent": "zy",
+    "focus": 34,
+    "scene": ""
+   },
+   "32": {
+    "ent": "",
+    "focus": 34,
+    "scene": "",
+    "play": false
+   },
+   "33": {
+    "ent": "zy",
+    "focus": 34,
+    "scene": ""
+   },
+   "34": {
+    "ent": "teamContext",
+    "focus": 34,
+    "scene": ""
+   },
+   "35": {
+    "ent": "bank",
+    "focus": 46,
+    "scene": "",
+    "play": 35,
+    "viz": "team"
+   },
+   "36": {
+    "ent": "bank",
+    "focus": 46,
+    "scene": "",
+    "viz": "team"
+   },
+   "37": {
+    "ent": "bank",
+    "focus": 46,
+    "scene": "",
+    "viz": "team"
+   },
+   "38": {
+    "ent": "bank",
+    "focus": 46,
+    "scene": "",
+    "viz": "team"
+   },
+   "39": {
+    "ent": "bank",
+    "focus": 46,
+    "scene": "",
+    "viz": "team"
+   },
+   "40": {
+    "ent": "bank",
+    "focus": 46,
+    "scene": "",
+    "viz": "team"
+   },
+   "41": {
+    "ent": "bank",
+    "focus": 46,
+    "scene": "",
+    "viz": "team"
+   },
+   "42": {
+    "ent": "bank",
+    "focus": 46,
+    "scene": "",
+    "viz": "team"
+   },
+   "43": {
+    "ent": "bank",
+    "focus": 46,
+    "scene": "",
+    "viz": "team"
+   },
+   "44": {
+    "ent": "bank",
+    "focus": 46,
+    "scene": "",
+    "viz": "team"
+   },
+   "45": {
+    "ent": "bank",
+    "focus": 46,
+    "scene": "",
+    "viz": "team"
+   },
+   "46": {
+    "ent": "bank",
+    "focus": 46,
+    "scene": "",
+    "viz": "team"
+   },
+   "47": {
+    "ent": "teamContext",
+    "focus": 49,
+    "scene": ""
+   },
+   "48": {
+    "ent": "teamContext",
+    "focus": 49,
+    "scene": ""
+   },
+   "49": {
+    "ent": "teamContext",
+    "focus": 49,
+    "scene": ""
+   },
+   "50": {
+    "ent": "notes",
+    "focus": 57,
+    "scene": "",
+    "play": false
+   },
+   "51": {
+    "ent": "",
+    "focus": 57,
+    "scene": "",
+    "play": false,
+    "card": "the world 指世界上的人，画面不另画。"
+   },
+   "52": {
+    "ent": "",
+    "focus": 57,
+    "scene": "",
+    "play": false,
+    "card": "the world 指世界上的人，画面不另画。"
+   },
+   "53": {
+    "ent": "",
+    "focus": 57,
+    "scene": "",
+    "play": false,
+    "card": "the world 指世界上的人，画面不另画。"
+   },
+   "54": {
+    "ent": "notes",
+    "focus": 57,
+    "scene": ""
+   },
+   "55": {
+    "ent": "notes",
+    "focus": 57,
+    "scene": ""
+   },
+   "56": {
+    "ent": "notes",
+    "focus": 57,
+    "scene": ""
+   },
+   "57": {
+    "ent": "notes",
+    "focus": 57,
+    "scene": ""
+   },
+   "58": {
+    "ent": "",
+    "focus": 60,
+    "scene": "",
+    "play": false
+   },
+   "59": {
+    "ent": "",
+    "focus": 60,
+    "scene": "",
+    "card": "这里泛指中国的植物，记录本呈现调查所得的信息。"
+   },
+   "60": {
+    "ent": "",
+    "focus": 60,
+    "scene": "",
+    "card": "这里泛指中国的植物，记录本呈现调查所得的信息。"
+   },
+   "61": {
+    "ent": "",
+    "focus": 62,
+    "scene": "",
+    "play": false,
+    "card": "in China 在中国。"
+   },
+   "62": {
+    "ent": "",
+    "focus": 62,
+    "scene": "",
+    "play": false,
+    "card": "in China 在中国。"
+   }
+  },
+  "pins": {
+   "zy": "Zhong Yang",
+   "team": "students",
+   "bank": "seeds"
+  },
+  "pick": [
+   "zy",
+   "team",
+   "bank"
+  ]
+ },
+ "p5": {
+  "words": {
+   "0": {
+    "ent": "zy",
+    "focus": 1,
+    "scene": ""
+   },
+   "1": {
+    "ent": "zy",
+    "focus": 1,
+    "scene": ""
+   },
+   "2": {
+    "ent": "bank",
+    "focus": 3,
+    "scene": "",
+    "play": 2,
+    "viz": "lit"
+   },
+   "3": {
+    "ent": "bank",
+    "focus": 3,
+    "scene": "",
+    "viz": "lit"
+   },
+   "4": {
+    "ent": "",
+    "focus": 6,
+    "scene": "",
+    "play": false,
+    "card": "more than 表示他还留下了种子以外的影响。"
+   },
+   "5": {
+    "ent": "",
+    "focus": 6,
+    "scene": "",
+    "play": false,
+    "card": "more than 表示他还留下了种子以外的影响。"
+   },
+   "6": {
+    "ent": "",
+    "focus": 11,
+    "scene": "",
+    "play": false,
+    "card": "just 仅仅。"
+   },
+   "7": {
+    "ent": "bank",
+    "focus": 11,
+    "scene": "",
+    "viz": "lit"
+   },
+   "8": {
+    "ent": "bank",
+    "focus": 11,
+    "scene": "",
+    "viz": "lit"
+   },
+   "9": {
+    "ent": "bank",
+    "focus": 11,
+    "scene": "",
+    "viz": "lit"
+   },
+   "10": {
+    "ent": "bank",
+    "focus": 11,
+    "scene": "",
+    "viz": "lit"
+   },
+   "11": {
+    "ent": "bank",
+    "focus": 11,
+    "scene": "",
+    "viz": "lit"
+   },
+   "12": {
+    "ent": "",
+    "focus": 13,
+    "scene": "",
+    "play": false,
+    "card": "his love for his job and research：抽象的说法，画面交给学生。"
+   },
+   "13": {
+    "ent": "",
+    "focus": 13,
+    "scene": "",
+    "play": false,
+    "card": "热爱在下一处 lives on 通过学生的行动表现。"
+   },
+   "14": {
+    "ent": "",
+    "focus": 18,
+    "scene": "",
+    "play": false,
+    "card": "his love for his job and research：抽象的说法，画面交给学生。"
+   },
+   "15": {
+    "ent": "",
+    "focus": 18,
+    "scene": "",
+    "play": false,
+    "card": "his love for his job and research：抽象的说法，画面交给学生。"
+   },
+   "16": {
+    "ent": "",
+    "focus": 18,
+    "scene": "",
+    "play": false,
+    "card": "his love for his job and research：抽象的说法，画面交给学生。"
+   },
+   "17": {
+    "ent": "",
+    "focus": 18,
+    "scene": "",
+    "play": false,
+    "card": "his love for his job and research：抽象的说法，画面交给学生。"
+   },
+   "18": {
+    "ent": "",
+    "focus": 18,
+    "scene": "",
+    "play": false,
+    "card": "his love for his job and research：抽象的说法，画面交给学生。"
+   },
+   "19": {
+    "ent": "team",
+    "focus": 23,
+    "scene": "",
+    "play": 19
+   },
+   "20": {
+    "ent": "team",
+    "focus": 23,
+    "scene": ""
+   },
+   "21": {
+    "ent": "team",
+    "focus": 23,
+    "scene": ""
+   },
+   "22": {
+    "ent": "team",
+    "focus": 23,
+    "scene": ""
+   },
+   "23": {
+    "ent": "team",
+    "focus": 23,
+    "scene": ""
+   },
+   "24": {
+    "ent": "",
+    "focus": 26,
+    "scene": "",
+    "play": false,
+    "card": "他已经不在了，这句是他曾经说过的话。"
+   },
+   "25": {
+    "ent": "",
+    "focus": 26,
+    "scene": "",
+    "play": false,
+    "card": "他已经不在了，这句是他曾经说过的话。"
+   },
+   "26": {
+    "ent": "",
+    "focus": 26,
+    "scene": "",
+    "play": false,
+    "card": "他已经不在了，这句是他曾经说过的话。"
+   },
+   "27": {
+    "ent": "",
+    "focus": 28,
+    "scene": "",
+    "play": false
+   },
+   "28": {
+    "ent": "team",
+    "focus": 28,
+    "scene": ""
+   },
+   "29": {
+    "ent": "",
+    "focus": 30,
+    "scene": "",
+    "play": false
+   },
+   "30": {
+    "ent": "team",
+    "focus": 33,
+    "scene": "",
+    "play": 30
+   },
+   "31": {
+    "ent": "team",
+    "focus": 33,
+    "scene": "",
+    "ground": "road"
+   },
+   "32": {
+    "ent": "road",
+    "focus": 33,
+    "scene": ""
+   },
+   "33": {
+    "ent": "road",
+    "focus": 33,
+    "scene": ""
+   },
+   "34": {
+    "ent": "road",
+    "focus": 36,
+    "scene": ""
+   },
+   "35": {
+    "ent": "road",
+    "focus": 36,
+    "scene": ""
+   },
+   "36": {
+    "ent": "road",
+    "focus": 36,
+    "scene": ""
+   },
+   "37": {
+    "ent": "",
+    "focus": 39,
+    "scene": "",
+    "play": false
+   },
+   "38": {
+    "ent": "case",
+    "focus": 39,
+    "scene": ""
+   },
+   "39": {
+    "ent": "case",
+    "focus": 39,
+    "scene": ""
+   },
+   "40": {
+    "ent": "",
+    "focus": 42,
+    "scene": "",
+    "play": false,
+    "card": "we have collected：我们（他和团队）收集的。"
+   },
+   "41": {
+    "ent": "",
+    "focus": 42,
+    "scene": "",
+    "play": false,
+    "card": "we have collected：我们（他和团队）收集的。"
+   },
+   "42": {
+    "ent": "case",
+    "focus": 42,
+    "scene": "",
+    "play": false
+   },
+   "43": {
+    "ent": "",
+    "focus": 44,
+    "scene": "",
+    "play": false,
+    "card": "may 可能。"
+   },
+   "44": {
+    "ent": "tree",
+    "focus": 49,
+    "scene": "",
+    "play": 44
+   },
+   "45": {
+    "ent": "tree",
+    "focus": 49,
+    "scene": ""
+   },
+   "46": {
+    "ent": "tree",
+    "focus": 49,
+    "scene": ""
+   },
+   "47": {
+    "ent": "tree",
+    "focus": 49,
+    "scene": ""
+   },
+   "48": {
+    "ent": "tree",
+    "focus": 49,
+    "scene": ""
+   },
+   "49": {
+    "ent": "tree",
+    "focus": 49,
+    "scene": ""
+   }
+  },
+  "pins": {
+   "team": "students",
+   "bank": "collection",
+   "zy": "Zhong Yang",
+   "road": "road",
+   "case": "seeds"
+  },
+  "pick": [
+   "team",
+   "bank",
+   "zy",
+   "road",
+   "case"
+  ]
+ }
+}

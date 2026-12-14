@@ -1,0 +1,3418 @@
+{
+ "p1": {
+  "0": {
+   "w": "What",
+   "pos": "pron",
+   "posL": "Interrogative Pronoun · 疑问代词",
+   "ipa": "/wɒt/",
+   "mean": "什么",
+   "se": "主语",
+   "lk": [
+    [
+     2,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "What is happening? 正在发生什么？"
+  },
+  "1": {
+   "w": "is",
+   "pos": "aux",
+   "posL": "Auxiliary Verb · 助动词（现在进行时）",
+   "ipa": "/ɪz/",
+   "mean": "（正在，构成进行时）",
+   "se": "助动词",
+   "lk": [
+    [
+     2,
+     "predicate · 谓语"
+    ],
+    [
+     0,
+     "subject · 主语"
+    ]
+   ],
+   "ch": "be + doing：现在进行时（此刻正在做、还没做完）"
+  },
+  "2": {
+   "w": "happening",
+   "pos": "verb",
+   "posL": "Verb (-ing) · 现在分词（进行时）",
+   "ipa": "/ˈhæpənɪŋ/",
+   "mean": "发生",
+   "se": "谓语",
+   "lk": [
+    [
+     0,
+     "subject · 主语"
+    ],
+    [
+     1,
+     "auxiliary verb · 助动词"
+    ],
+    [
+     11,
+     "time adverbial · 时间状语",
+     "right now",
+     "时间状语"
+    ]
+   ],
+   "ch": "What is happening? 正在发生什么？",
+   "wb": "happen + -ing"
+  },
+  "3": {
+   "w": "in",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/ɪn/",
+   "mean": "在……里",
+   "se": "介词",
+   "lk": [
+    [
+     6,
+     "object of a preposition · 介词宾语",
+     "different time zones",
+     "介词宾语"
+    ]
+   ]
+  },
+  "4": {
+   "w": "different",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/ˈdɪfrənt/",
+   "mean": "不同的",
+   "se": "定语",
+   "lk": [
+    [
+     6,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "5": {
+   "w": "time",
+   "pos": "noun",
+   "posL": "Noun as Modifier · 名词作定语",
+   "ipa": "/taɪm/",
+   "mean": "时间",
+   "se": "定语",
+   "lk": [
+    [
+     6,
+     "object of a preposition · 介词宾语"
+    ]
+   ],
+   "ch": "time zone 时区"
+  },
+  "6": {
+   "w": "zones",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 可数名词复数",
+   "ipa": "/zəʊnz/",
+   "mean": "区域（time zones：时区）",
+   "se": "介词宾语",
+   "lk": [
+    [
+     3,
+     "preposition · 介词"
+    ],
+    [
+     4,
+     "attribute · 定语"
+    ],
+    [
+     5,
+     "attribute · 定语"
+    ]
+   ],
+   "ch": "time zone 时区",
+   "wb": "zone 的复数"
+  },
+  "7": {
+   "w": "around",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/əˈraʊnd/",
+   "mean": "遍及，在……各处",
+   "se": "介词",
+   "lk": [
+    [
+     9,
+     "object of a preposition · 介词宾语",
+     "the world",
+     "介词宾语"
+    ]
+   ],
+   "ch": "around the world 在世界各地"
+  },
+  "8": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Definite Article · 定冠词",
+   "ipa": "/ðə/",
+   "mean": "（特指）这个",
+   "se": "冠词",
+   "lk": [
+    [
+     9,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "9": {
+   "w": "world",
+   "pos": "noun",
+   "posL": "Noun · 可数名词",
+   "ipa": "/wɜːld/",
+   "mean": "世界",
+   "se": "介词宾语",
+   "lk": [
+    [
+     7,
+     "preposition · 介词"
+    ]
+   ],
+   "ch": "around the world 在世界各地"
+  },
+  "10": {
+   "w": "right",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/raɪt/",
+   "mean": "正好，就（加强语气）",
+   "se": "时间状语",
+   "lk": [
+    [
+     11,
+     "time adverbial · 时间状语"
+    ],
+    [
+     2,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "right now 此刻，就在现在"
+  },
+  "11": {
+   "w": "now?",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/naʊ/",
+   "mean": "现在",
+   "se": "时间状语",
+   "lk": [
+    [
+     10,
+     "time adverbial · 时间状语"
+    ],
+    [
+     2,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "right now 此刻，就在现在"
+  },
+  "12": {
+   "w": "What",
+   "pos": "pron",
+   "posL": "Interrogative Pronoun · 疑问代词",
+   "ipa": "/wɒt/",
+   "mean": "什么",
+   "se": "宾语",
+   "lk": [
+    [
+     15,
+     "predicate · 谓语"
+    ],
+    [
+     14,
+     "subject · 主语"
+    ]
+   ],
+   "ch": "What are … doing? ……正在做什么？"
+  },
+  "13": {
+   "w": "are",
+   "pos": "aux",
+   "posL": "Auxiliary Verb · 助动词（现在进行时）",
+   "ipa": "/ɑː/",
+   "mean": "（正在，构成进行时；问句里提到主语前面）",
+   "se": "助动词",
+   "lk": [
+    [
+     15,
+     "predicate · 谓语"
+    ],
+    [
+     14,
+     "subject · 主语"
+    ]
+   ],
+   "ch": "be + doing：现在进行时（此刻正在做、还没做完）"
+  },
+  "14": {
+   "w": "people",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 集合名词（复数意义）",
+   "ipa": "/ˈpiːpl/",
+   "mean": "人们",
+   "se": "主语",
+   "lk": [
+    [
+     13,
+     "auxiliary verb · 助动词"
+    ],
+    [
+     15,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "15": {
+   "w": "doing",
+   "pos": "verb",
+   "posL": "Verb (-ing) · 现在分词（进行时）",
+   "ipa": "/ˈduːɪŋ/",
+   "mean": "做",
+   "se": "谓语",
+   "lk": [
+    [
+     14,
+     "subject · 主语"
+    ],
+    [
+     12,
+     "object · 宾语"
+    ],
+    [
+     17,
+     "place adverbial · 地点状语",
+     "in different places",
+     "地点状语"
+    ]
+   ],
+   "ch": "What are … doing? ……正在做什么？",
+   "wb": "do + -ing"
+  },
+  "16": {
+   "w": "in",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/ɪn/",
+   "mean": "在……里",
+   "se": "介词",
+   "lk": [
+    [
+     18,
+     "object of a preposition · 介词宾语",
+     "different places",
+     "介词宾语"
+    ]
+   ]
+  },
+  "17": {
+   "w": "different",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/ˈdɪfrənt/",
+   "mean": "不同的",
+   "se": "定语",
+   "lk": [
+    [
+     18,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "18": {
+   "w": "places?",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 可数名词复数",
+   "ipa": "/ˈpleɪsɪz/",
+   "mean": "地方",
+   "se": "介词宾语",
+   "lk": [
+    [
+     16,
+     "preposition · 介词"
+    ]
+   ],
+   "wb": "place 的复数"
+  },
+  "19": {
+   "w": "It’s ____",
+   "pos": "pron",
+   "posL": "Pronoun + be · It is 的缩写",
+   "ipa": "/ɪts/",
+   "mean": "现在是（后面空着的是钟点：晚上 8 点）",
+   "se": "主语＋系动词",
+   "lk": [
+    [
+     21,
+     "place adverbial · 地点状语",
+     "in Chongqing China",
+     "地点状语"
+    ]
+   ],
+   "ch": "It’s + 钟点 现在是……点（it 指时间）",
+   "wb": "it is → it’s",
+   "head": "It’s"
+  },
+  "20": {
+   "w": "in",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/ɪn/",
+   "mean": "在（城市里）",
+   "se": "介词",
+   "lk": [
+    [
+     21,
+     "object of a preposition · 介词宾语",
+     "Chongqing China",
+     "介词宾语"
+    ]
+   ]
+  },
+  "21": {
+   "w": "Chongqing,",
+   "pos": "noun",
+   "posL": "Proper Noun (Place) · 专有名词（地名）",
+   "ipa": "/ˌtʃʊŋˈtʃɪŋ/",
+   "mean": "重庆",
+   "se": "介词宾语",
+   "lk": [
+    [
+     20,
+     "preposition · 介词"
+    ],
+    [
+     22,
+     "appositive · 同位语"
+    ]
+   ],
+   "ch": "Chongqing, China 中国重庆（小地方在前，大地方在后）"
+  },
+  "22": {
+   "w": "China.",
+   "pos": "noun",
+   "posL": "Proper Noun (Place) · 专有名词（国名）",
+   "ipa": "/ˈtʃaɪnə/",
+   "mean": "中国（重庆所在的国家）",
+   "se": "同位语",
+   "lk": [
+    [
+     21,
+     "object of a preposition · 介词宾语"
+    ]
+   ],
+   "ch": "Chongqing, China 中国重庆（小地方在前，大地方在后）"
+  },
+  "23": {
+   "w": "Some",
+   "pos": "det",
+   "posL": "Quantifier · 数量限定词",
+   "ipa": "/sʌm/",
+   "mean": "一些",
+   "se": "限定词",
+   "lk": [
+    [
+     24,
+     "subject · 主语"
+    ]
+   ],
+   "ch": "Some … But others … 有的……另一些……"
+  },
+  "24": {
+   "w": "people",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 集合名词（复数意义）",
+   "ipa": "/ˈpiːpl/",
+   "mean": "人",
+   "se": "主语",
+   "lk": [
+    [
+     25,
+     "auxiliary verb · 助动词"
+    ],
+    [
+     26,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "Some … But others … 有的……另一些……"
+  },
+  "25": {
+   "w": "are",
+   "pos": "aux",
+   "posL": "Auxiliary Verb · 助动词（现在进行时）",
+   "ipa": "/ɑː/",
+   "mean": "（正在，构成进行时）",
+   "se": "助动词",
+   "lk": [
+    [
+     26,
+     "predicate · 谓语"
+    ],
+    [
+     24,
+     "subject · 主语"
+    ]
+   ],
+   "ch": "be + doing：现在进行时（此刻正在做、还没做完）"
+  },
+  "26": {
+   "w": "rushing",
+   "pos": "verb",
+   "posL": "Verb (-ing) · 现在分词（进行时）",
+   "ipa": "/ˈrʌʃɪŋ/",
+   "mean": "急急忙忙地赶",
+   "se": "谓语",
+   "lk": [
+    [
+     24,
+     "subject · 主语"
+    ],
+    [
+     28,
+     "purpose adverbial · 目的状语",
+     "to get home",
+     "目的状语"
+    ],
+    [
+     31,
+     "adverbial · 状语",
+     "from work",
+     "状语"
+    ]
+   ],
+   "ch": "rush to do sth. 急着去做某事",
+   "wb": "rush + -ing"
+  },
+  "27": {
+   "w": "to",
+   "pos": "part",
+   "posL": "Infinitive Marker · 不定式符号",
+   "ipa": "/tə/",
+   "mean": "引出表示目的的不定式 to get home",
+   "se": "不定式符号",
+   "lk": [
+    [
+     28,
+     "infinitive · 不定式",
+     "to get home",
+     "目的状语"
+    ],
+    [
+     26,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "28": {
+   "w": "get",
+   "pos": "verb",
+   "posL": "Verb · 动词",
+   "ipa": "/ɡet/",
+   "mean": "到达（get home：到家）",
+   "se": "目的状语",
+   "lk": [
+    [
+     26,
+     "predicate · 谓语"
+    ],
+    [
+     29,
+     "adverbial · 状语"
+    ]
+   ],
+   "ch": "get home 到家"
+  },
+  "29": {
+   "w": "home",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/həʊm/",
+   "mean": "到家，回家",
+   "se": "状语",
+   "lk": [
+    [
+     28,
+     "purpose adverbial · 目的状语"
+    ]
+   ],
+   "ch": "get home 到家（home 前不加 to）"
+  },
+  "30": {
+   "w": "from",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/frəm/",
+   "mean": "从",
+   "se": "介词",
+   "lk": [
+    [
+     31,
+     "object of a preposition · 介词宾语"
+    ]
+   ],
+   "ch": "get home from work 下班回家"
+  },
+  "31": {
+   "w": "work.",
+   "pos": "noun",
+   "posL": "Noun (Uncountable) · 不可数名词",
+   "ipa": "/wɜːk/",
+   "mean": "工作（的地方）",
+   "se": "介词宾语",
+   "lk": [
+    [
+     30,
+     "preposition · 介词"
+    ]
+   ],
+   "ch": "get home from work 下班回家"
+  },
+  "32": {
+   "w": "But",
+   "pos": "conj",
+   "posL": "Coordinating Conjunction · 并列连词（表转折）",
+   "ipa": "/bʌt/",
+   "mean": "但是",
+   "se": "连词",
+   "lk": [
+    [
+     33,
+     "subject · 主语"
+    ]
+   ],
+   "ch": "Some … But others … 有的……另一些……"
+  },
+  "33": {
+   "w": "others",
+   "pos": "pron",
+   "posL": "Indefinite Pronoun · 不定代词",
+   "ipa": "/ˈʌðəz/",
+   "mean": "另一些人",
+   "se": "主语",
+   "lk": [
+    [
+     34,
+     "linking verb · 系动词"
+    ],
+    [
+     37,
+     "predicative · 表语",
+     "in a hurry",
+     "表语"
+    ],
+    [
+     24,
+     "subject · 主语",
+     "Some people",
+     "主语"
+    ]
+   ],
+   "ch": "Some … But others … 有的……另一些……",
+   "wb": "others = other people，泛指另外一些人"
+  },
+  "34": {
+   "w": "are",
+   "pos": "verb",
+   "posL": "Linking Verb · 系动词（be）",
+   "ipa": "/ɑː/",
+   "mean": "是（处在……状态）",
+   "se": "系动词",
+   "lk": [
+    [
+     33,
+     "subject · 主语"
+    ],
+    [
+     37,
+     "predicative · 表语",
+     "in a hurry",
+     "表语"
+    ]
+   ]
+  },
+  "35": {
+   "w": "not",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/nɒt/",
+   "mean": "不",
+   "se": "状语",
+   "lk": [
+    [
+     34,
+     "linking verb · 系动词"
+    ]
+   ]
+  },
+  "36": {
+   "w": "in",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/ɪn/",
+   "mean": "处在（某种状态）",
+   "se": "介词",
+   "lk": [
+    [
+     38,
+     "object of a preposition · 介词宾语",
+     "a hurry",
+     "介词宾语"
+    ]
+   ],
+   "ch": "be in a hurry 赶时间；not in a hurry 不着急"
+  },
+  "37": {
+   "w": "a",
+   "pos": "det",
+   "posL": "Indefinite Article · 不定冠词",
+   "ipa": "/ə/",
+   "mean": "（不译）",
+   "se": "冠词",
+   "lk": [
+    [
+     38,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "38": {
+   "w": "hurry!",
+   "pos": "noun",
+   "posL": "Noun · 可数名词",
+   "ipa": "/ˈhʌri/",
+   "mean": "匆忙",
+   "se": "介词宾语",
+   "lk": [
+    [
+     36,
+     "preposition · 介词"
+    ]
+   ],
+   "ch": "be in a hurry 赶时间；not in a hurry 不着急"
+  },
+  "39": {
+   "w": "They",
+   "pos": "pron",
+   "posL": "Subject Pronoun · 主格代词",
+   "ipa": "/ðeɪ/",
+   "mean": "他们（不着急的那些人）",
+   "se": "主语",
+   "lk": [
+    [
+     33,
+     "referent · 指代对象"
+    ],
+    [
+     41,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "40": {
+   "w": "are",
+   "pos": "aux",
+   "posL": "Auxiliary Verb · 助动词（现在进行时）",
+   "ipa": "/ɑː/",
+   "mean": "（正在，构成进行时）",
+   "se": "助动词",
+   "lk": [
+    [
+     41,
+     "predicate · 谓语"
+    ],
+    [
+     39,
+     "subject · 主语"
+    ]
+   ],
+   "ch": "be + doing：现在进行时（此刻正在做、还没做完）"
+  },
+  "41": {
+   "w": "enjoying",
+   "pos": "verb",
+   "posL": "Verb (-ing) · 现在分词（进行时）",
+   "ipa": "/ɪnˈdʒɔɪɪŋ/",
+   "mean": "欣赏，享受",
+   "se": "谓语",
+   "lk": [
+    [
+     39,
+     "subject · 主语"
+    ],
+    [
+     43,
+     "object · 宾语",
+     "the city",
+     "宾语"
+    ],
+    [
+     45,
+     "time adverbial · 时间状语",
+     "at night",
+     "时间状语"
+    ]
+   ],
+   "ch": "enjoy sth. 欣赏、享受某物",
+   "wb": "enjoy + -ing"
+  },
+  "42": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Definite Article · 定冠词",
+   "ipa": "/ðə/",
+   "mean": "（特指）这座",
+   "se": "冠词",
+   "lk": [
+    [
+     43,
+     "object · 宾语"
+    ]
+   ]
+  },
+  "43": {
+   "w": "city",
+   "pos": "noun",
+   "posL": "Noun · 可数名词",
+   "ipa": "/ˈsɪti/",
+   "mean": "城市",
+   "se": "宾语",
+   "lk": [
+    [
+     41,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "44": {
+   "w": "at",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/æt/",
+   "mean": "在（某个时候）",
+   "se": "介词",
+   "lk": [
+    [
+     45,
+     "object of a preposition · 介词宾语"
+    ]
+   ],
+   "ch": "at night 在夜里"
+  },
+  "45": {
+   "w": "night.",
+   "pos": "noun",
+   "posL": "Noun (Uncountable) · 不可数名词",
+   "ipa": "/naɪt/",
+   "mean": "夜里",
+   "se": "介词宾语",
+   "lk": [
+    [
+     44,
+     "preposition · 介词"
+    ]
+   ],
+   "ch": "at night 在夜里"
+  },
+  "46": {
+   "w": "Lights",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 可数名词复数",
+   "ipa": "/laɪts/",
+   "mean": "灯，灯光",
+   "se": "主语",
+   "lk": [
+    [
+     47,
+     "auxiliary verb · 助动词"
+    ],
+    [
+     48,
+     "predicate · 谓语"
+    ]
+   ],
+   "wb": "light 的复数"
+  },
+  "47": {
+   "w": "are",
+   "pos": "aux",
+   "posL": "Auxiliary Verb · 助动词（现在进行时）",
+   "ipa": "/ɑː/",
+   "mean": "（正在，构成进行时）",
+   "se": "助动词",
+   "lk": [
+    [
+     48,
+     "predicate · 谓语"
+    ],
+    [
+     46,
+     "subject · 主语"
+    ]
+   ],
+   "ch": "be + doing：现在进行时（此刻正在做、还没做完）"
+  },
+  "48": {
+   "w": "shining",
+   "pos": "verb",
+   "posL": "Verb (-ing) · 现在分词（进行时）",
+   "ipa": "/ˈʃaɪnɪŋ/",
+   "mean": "照耀，发光",
+   "se": "谓语",
+   "lk": [
+    [
+     46,
+     "subject · 主语"
+    ],
+    [
+     49,
+     "manner adverbial · 方式状语"
+    ],
+    [
+     52,
+     "place adverbial · 地点状语",
+     "across the city",
+     "地点状语"
+    ]
+   ],
+   "wb": "shine 去 e 加 -ing"
+  },
+  "49": {
+   "w": "brightly",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/ˈbraɪtli/",
+   "mean": "明亮地",
+   "se": "方式状语",
+   "lk": [
+    [
+     48,
+     "predicate · 谓语"
+    ]
+   ],
+   "wb": "bright + -ly → 副词"
+  },
+  "50": {
+   "w": "across",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/əˈkrɒs/",
+   "mean": "遍布（从这头到那头）",
+   "se": "介词",
+   "lk": [
+    [
+     52,
+     "object of a preposition · 介词宾语",
+     "the city",
+     "介词宾语"
+    ],
+    [
+     48,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "across the city 遍布全城"
+  },
+  "51": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Definite Article · 定冠词",
+   "ipa": "/ðə/",
+   "mean": "（特指）这座",
+   "se": "冠词",
+   "lk": [
+    [
+     52,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "52": {
+   "w": "city,",
+   "pos": "noun",
+   "posL": "Noun · 可数名词",
+   "ipa": "/ˈsɪti/",
+   "mean": "城市",
+   "se": "介词宾语",
+   "lk": [
+    [
+     50,
+     "preposition · 介词"
+    ]
+   ],
+   "ch": "across the city 遍布全城"
+  },
+  "53": {
+   "w": "and",
+   "pos": "conj",
+   "posL": "Coordinating Conjunction · 并列连词",
+   "ipa": "/ænd/",
+   "mean": "并且（同一时刻还有另一件事）",
+   "se": "连词",
+   "lk": [
+    [
+     48,
+     "predicate · 谓语"
+    ],
+    [
+     57,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "54": {
+   "w": "colourful",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/ˈkʌləfl/",
+   "mean": "五颜六色的",
+   "se": "定语",
+   "lk": [
+    [
+     55,
+     "subject · 主语"
+    ]
+   ],
+   "wb": "colour + -ful；美式拼写 colorful"
+  },
+  "55": {
+   "w": "boats",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 可数名词复数",
+   "ipa": "/bəʊts/",
+   "mean": "船",
+   "se": "主语",
+   "lk": [
+    [
+     56,
+     "auxiliary verb · 助动词"
+    ],
+    [
+     57,
+     "predicate · 谓语"
+    ]
+   ],
+   "wb": "boat 的复数"
+  },
+  "56": {
+   "w": "are",
+   "pos": "aux",
+   "posL": "Auxiliary Verb · 助动词（现在进行时）",
+   "ipa": "/ɑː/",
+   "mean": "（正在，构成进行时）",
+   "se": "助动词",
+   "lk": [
+    [
+     57,
+     "predicate · 谓语"
+    ],
+    [
+     55,
+     "subject · 主语"
+    ]
+   ],
+   "ch": "be + doing：现在进行时（此刻正在做、还没做完）"
+  },
+  "57": {
+   "w": "moving",
+   "pos": "verb",
+   "posL": "Verb (-ing) · 现在分词（进行时）",
+   "ipa": "/ˈmuːvɪŋ/",
+   "mean": "移动，行驶",
+   "se": "谓语",
+   "lk": [
+    [
+     55,
+     "subject · 主语"
+    ],
+    [
+     58,
+     "manner adverbial · 方式状语"
+    ],
+    [
+     61,
+     "place adverbial · 地点状语",
+     "down the river",
+     "地点状语"
+    ]
+   ],
+   "wb": "move 去 e 加 -ing"
+  },
+  "58": {
+   "w": "slowly",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/ˈsləʊli/",
+   "mean": "慢慢地",
+   "se": "方式状语",
+   "lk": [
+    [
+     57,
+     "predicate · 谓语"
+    ]
+   ],
+   "wb": "slow + -ly → 副词"
+  },
+  "59": {
+   "w": "down",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/daʊn/",
+   "mean": "沿着（顺流而下）",
+   "se": "介词",
+   "lk": [
+    [
+     61,
+     "object of a preposition · 介词宾语",
+     "the river",
+     "介词宾语"
+    ],
+    [
+     57,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "down the river 顺江而下"
+  },
+  "60": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Definite Article · 定冠词",
+   "ipa": "/ðə/",
+   "mean": "（特指）这条",
+   "se": "冠词",
+   "lk": [
+    [
+     61,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "61": {
+   "w": "river.",
+   "pos": "noun",
+   "posL": "Noun · 可数名词",
+   "ipa": "/ˈrɪvə/",
+   "mean": "江，河",
+   "se": "介词宾语",
+   "lk": [
+    [
+     59,
+     "preposition · 介词"
+    ]
+   ],
+   "ch": "down the river 顺江而下"
+  },
+  "62": {
+   "w": "People",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 集合名词（复数意义）",
+   "ipa": "/ˈpiːpl/",
+   "mean": "人们",
+   "se": "主语",
+   "lk": [
+    [
+     63,
+     "auxiliary verb · 助动词"
+    ],
+    [
+     64,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "63": {
+   "w": "are",
+   "pos": "aux",
+   "posL": "Auxiliary Verb · 助动词（现在进行时）",
+   "ipa": "/ɑː/",
+   "mean": "（正在，构成进行时）",
+   "se": "助动词",
+   "lk": [
+    [
+     64,
+     "predicate · 谓语"
+    ],
+    [
+     62,
+     "subject · 主语"
+    ]
+   ],
+   "ch": "be + doing：现在进行时（此刻正在做、还没做完）"
+  },
+  "64": {
+   "w": "eating",
+   "pos": "verb",
+   "posL": "Verb (-ing) · 现在分词（进行时）",
+   "ipa": "/ˈiːtɪŋ/",
+   "mean": "吃",
+   "se": "谓语",
+   "lk": [
+    [
+     62,
+     "subject · 主语"
+    ],
+    [
+     66,
+     "object · 宾语",
+     "delicious food",
+     "宾语"
+    ]
+   ],
+   "wb": "eat + -ing"
+  },
+  "65": {
+   "w": "delicious",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/dɪˈlɪʃəs/",
+   "mean": "美味的",
+   "se": "定语",
+   "lk": [
+    [
+     66,
+     "object · 宾语"
+    ]
+   ]
+  },
+  "66": {
+   "w": "food,",
+   "pos": "noun",
+   "posL": "Noun (Uncountable) · 不可数名词",
+   "ipa": "/fuːd/",
+   "mean": "食物",
+   "se": "宾语",
+   "lk": [
+    [
+     64,
+     "predicate · 谓语"
+    ],
+    [
+     69,
+     "attribute · 定语",
+     "such as Chongqing hot pot and noodles",
+     "定语"
+    ]
+   ]
+  },
+  "67": {
+   "w": "such",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/sʌtʃ/",
+   "mean": "与 as 合用，表示“比如”",
+   "se": "介词",
+   "lk": [
+    [
+     68,
+     "preposition · 介词"
+    ],
+    [
+     70,
+     "object of a preposition · 介词宾语",
+     "Chongqing hot pot",
+     "介词宾语"
+    ],
+    [
+     73,
+     "object of a preposition · 介词宾语"
+    ]
+   ],
+   "ch": "such as 比如（举例）"
+  },
+  "68": {
+   "w": "as",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/æz/",
+   "mean": "与 such 合用，表示“比如”",
+   "se": "介词",
+   "lk": [
+    [
+     67,
+     "preposition · 介词"
+    ],
+    [
+     70,
+     "object of a preposition · 介词宾语",
+     "Chongqing hot pot",
+     "介词宾语"
+    ],
+    [
+     73,
+     "object of a preposition · 介词宾语"
+    ]
+   ],
+   "ch": "such as 比如（举例）"
+  },
+  "69": {
+   "w": "Chongqing",
+   "pos": "noun",
+   "posL": "Proper Noun as Modifier · 专有名词作定语",
+   "ipa": "/ˌtʃʊŋˈtʃɪŋ/",
+   "mean": "重庆（的）",
+   "se": "定语",
+   "lk": [
+    [
+     70,
+     "object of a preposition · 介词宾语",
+     "hot pot",
+     "介词宾语"
+    ]
+   ],
+   "ch": "Chongqing hot pot 重庆火锅"
+  },
+  "70": {
+   "w": "hot",
+   "pos": "noun",
+   "posL": "Compound Noun · 复合名词",
+   "ipa": "/ˈhɒt pɒt/",
+   "mean": "火锅",
+   "se": "介词宾语",
+   "lk": [
+    [
+     67,
+     "preposition · 介词",
+     "such as",
+     "介词"
+    ],
+    [
+     69,
+     "attribute · 定语"
+    ]
+   ],
+   "ch": "Chongqing hot pot 重庆火锅",
+   "wb": "hot（热的）+ pot（锅）",
+   "grp": [
+    70,
+    71
+   ],
+   "head": "hot pot"
+  },
+  "71": {
+   "w": "pot",
+   "pos": "noun",
+   "posL": "Compound Noun · 复合名词",
+   "ipa": "/ˈhɒt pɒt/",
+   "mean": "火锅",
+   "se": "介词宾语",
+   "lk": [
+    [
+     67,
+     "preposition · 介词",
+     "such as",
+     "介词"
+    ],
+    [
+     69,
+     "attribute · 定语"
+    ]
+   ],
+   "ch": "Chongqing hot pot 重庆火锅",
+   "wb": "hot（热的）+ pot（锅）",
+   "grp": [
+    70,
+    71
+   ],
+   "head": "hot pot"
+  },
+  "72": {
+   "w": "and",
+   "pos": "conj",
+   "posL": "Coordinating Conjunction · 并列连词",
+   "ipa": "/ænd/",
+   "mean": "和",
+   "se": "连词",
+   "lk": [
+    [
+     70,
+     "object of a preposition · 介词宾语",
+     "Chongqing hot pot",
+     "介词宾语"
+    ],
+    [
+     73,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "73": {
+   "w": "noodles.",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 可数名词复数",
+   "ipa": "/ˈnuːdlz/",
+   "mean": "面条",
+   "se": "介词宾语",
+   "lk": [
+    [
+     67,
+     "preposition · 介词",
+     "such as",
+     "介词"
+    ],
+    [
+     72,
+     "conjunction · 连词"
+    ]
+   ],
+   "wb": "noodle 的复数（面条一般用复数）"
+  }
+ },
+ "p2": {
+  "0": {
+   "w": "In",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/ɪn/",
+   "mean": "在（城市里）",
+   "se": "介词",
+   "lk": [
+    [
+     1,
+     "object of a preposition · 介词宾语",
+     "Nairobi Kenya",
+     "介词宾语"
+    ]
+   ]
+  },
+  "1": {
+   "w": "Nairobi,",
+   "pos": "noun",
+   "posL": "Proper Noun (Place) · 专有名词（地名）",
+   "ipa": "/naɪˈrəʊbi/",
+   "mean": "内罗毕（肯尼亚首都）",
+   "se": "介词宾语",
+   "lk": [
+    [
+     0,
+     "preposition · 介词"
+    ],
+    [
+     2,
+     "appositive · 同位语"
+    ]
+   ],
+   "ch": "Nairobi, Kenya 肯尼亚内罗毕（小地方在前，大地方在后）"
+  },
+  "2": {
+   "w": "Kenya,",
+   "pos": "noun",
+   "posL": "Proper Noun (Place) · 专有名词（国名）",
+   "ipa": "/ˈkenjə/",
+   "mean": "肯尼亚（非洲东部的国家）",
+   "se": "同位语",
+   "lk": [
+    [
+     1,
+     "object of a preposition · 介词宾语"
+    ]
+   ],
+   "ch": "Nairobi, Kenya 肯尼亚内罗毕（小地方在前，大地方在后）"
+  },
+  "3": {
+   "w": "it’s ____",
+   "pos": "pron",
+   "posL": "Pronoun + be · It is 的缩写",
+   "ipa": "/ɪts/",
+   "mean": "现在是（后面空着的是钟点：下午 3 点）",
+   "se": "主语＋系动词",
+   "lk": [
+    [
+     0,
+     "place adverbial · 地点状语",
+     "In Nairobi Kenya",
+     "地点状语"
+    ]
+   ],
+   "ch": "it’s + 钟点 现在是……点（it 指时间）",
+   "wb": "it is → it’s",
+   "head": "it’s"
+  },
+  "4": {
+   "w": ".",
+   "pos": "punct",
+   "posL": "Punctuation · 标点符号",
+   "ipa": "",
+   "mean": "句号。朗读到这里停顿。",
+   "se": "",
+   "lk": [],
+   "head": "full stop"
+  },
+  "5": {
+   "w": "Many",
+   "pos": "det",
+   "posL": "Quantifier · 数量限定词",
+   "ipa": "/ˈmeni/",
+   "mean": "许多",
+   "se": "限定词",
+   "lk": [
+    [
+     6,
+     "subject · 主语"
+    ]
+   ],
+   "ch": "many + 可数名词复数 许多……"
+  },
+  "6": {
+   "w": "people",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 集合名词（复数意义）",
+   "ipa": "/ˈpiːpl/",
+   "mean": "人",
+   "se": "主语",
+   "lk": [
+    [
+     7,
+     "auxiliary verb · 助动词"
+    ],
+    [
+     8,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "7": {
+   "w": "are",
+   "pos": "aux",
+   "posL": "Auxiliary Verb · 助动词（现在进行时）",
+   "ipa": "/ɑː/",
+   "mean": "（正在，构成进行时）",
+   "se": "助动词",
+   "lk": [
+    [
+     8,
+     "predicate · 谓语"
+    ],
+    [
+     6,
+     "subject · 主语"
+    ]
+   ],
+   "ch": "be + doing：现在进行时（此刻正在做、还没做完）"
+  },
+  "8": {
+   "w": "working",
+   "pos": "verb",
+   "posL": "Verb (-ing) · 现在分词（进行时）",
+   "ipa": "/ˈwɜːkɪŋ/",
+   "mean": "工作",
+   "se": "谓语",
+   "lk": [
+    [
+     6,
+     "subject · 主语"
+    ],
+    [
+     9,
+     "manner adverbial · 方式状语"
+    ],
+    [
+     12,
+     "place adverbial · 地点状语",
+     "in their offices",
+     "地点状语"
+    ]
+   ],
+   "ch": "work hard 努力工作",
+   "wb": "work + -ing"
+  },
+  "9": {
+   "w": "hard",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/hɑːd/",
+   "mean": "努力地",
+   "se": "方式状语",
+   "lk": [
+    [
+     8,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "work hard 努力工作",
+   "wb": "hard 作副词时不加 -ly"
+  },
+  "10": {
+   "w": "in",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/ɪn/",
+   "mean": "在……里",
+   "se": "介词",
+   "lk": [
+    [
+     12,
+     "object of a preposition · 介词宾语",
+     "their offices",
+     "介词宾语"
+    ]
+   ]
+  },
+  "11": {
+   "w": "their",
+   "pos": "det",
+   "posL": "Possessive Determiner · 形容词性物主代词",
+   "ipa": "/ðeə/",
+   "mean": "他们的",
+   "se": "限定词",
+   "lk": [
+    [
+     12,
+     "object of a preposition · 介词宾语"
+    ],
+    [
+     6,
+     "subject · 主语"
+    ]
+   ]
+  },
+  "12": {
+   "w": "offices.",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 可数名词复数",
+   "ipa": "/ˈɒfɪsɪz/",
+   "mean": "办公室",
+   "se": "介词宾语",
+   "lk": [
+    [
+     10,
+     "preposition · 介词"
+    ]
+   ],
+   "wb": "office 的复数"
+  },
+  "13": {
+   "w": "Some",
+   "pos": "det",
+   "posL": "Quantifier · 数量限定词",
+   "ipa": "/sʌm/",
+   "mean": "一些",
+   "se": "限定词",
+   "lk": [
+    [
+     14,
+     "subject · 主语"
+    ]
+   ]
+  },
+  "14": {
+   "w": "people",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 集合名词（复数意义）",
+   "ipa": "/ˈpiːpl/",
+   "mean": "人",
+   "se": "主语",
+   "lk": [
+    [
+     15,
+     "auxiliary verb · 助动词"
+    ],
+    [
+     16,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "15": {
+   "w": "are",
+   "pos": "aux",
+   "posL": "Auxiliary Verb · 助动词（现在进行时）",
+   "ipa": "/ɑː/",
+   "mean": "（正在，构成进行时）",
+   "se": "助动词",
+   "lk": [
+    [
+     16,
+     "predicate · 谓语"
+    ],
+    [
+     14,
+     "subject · 主语"
+    ]
+   ],
+   "ch": "be + doing：现在进行时（此刻正在做、还没做完）"
+  },
+  "16": {
+   "w": "shopping",
+   "pos": "verb",
+   "posL": "Verb (-ing) · 现在分词（进行时）",
+   "ipa": "/ˈʃɒpɪŋ/",
+   "mean": "购物，买东西",
+   "se": "谓语",
+   "lk": [
+    [
+     14,
+     "subject · 主语"
+    ],
+    [
+     18,
+     "purpose adverbial · 目的状语",
+     "for gifts",
+     "目的状语"
+    ],
+    [
+     26,
+     "place adverbial · 地点状语",
+     "in the markets",
+     "地点状语"
+    ]
+   ],
+   "ch": "shop for sth. 为买某物而购物",
+   "wb": "shop 双写 p 加 -ing"
+  },
+  "17": {
+   "w": "for",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/fɔː/",
+   "mean": "为了（买）",
+   "se": "介词",
+   "lk": [
+    [
+     18,
+     "object of a preposition · 介词宾语"
+    ],
+    [
+     16,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "shop for sth. 为买某物而购物"
+  },
+  "18": {
+   "w": "gifts,",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 可数名词复数",
+   "ipa": "/ɡɪfts/",
+   "mean": "礼物",
+   "se": "介词宾语",
+   "lk": [
+    [
+     17,
+     "preposition · 介词"
+    ],
+    [
+     21,
+     "attribute · 定语",
+     "such as paintings and bags",
+     "定语"
+    ]
+   ],
+   "ch": "shop for gifts 买礼物",
+   "wb": "gift 的复数"
+  },
+  "19": {
+   "w": "such",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/sʌtʃ/",
+   "mean": "与 as 合用，表示“比如”",
+   "se": "介词",
+   "lk": [
+    [
+     20,
+     "preposition · 介词"
+    ],
+    [
+     21,
+     "object of a preposition · 介词宾语"
+    ],
+    [
+     23,
+     "object of a preposition · 介词宾语"
+    ]
+   ],
+   "ch": "such as 比如（举例）"
+  },
+  "20": {
+   "w": "as",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/æz/",
+   "mean": "与 such 合用，表示“比如”",
+   "se": "介词",
+   "lk": [
+    [
+     19,
+     "preposition · 介词"
+    ],
+    [
+     21,
+     "object of a preposition · 介词宾语"
+    ],
+    [
+     23,
+     "object of a preposition · 介词宾语"
+    ]
+   ],
+   "ch": "such as 比如（举例）"
+  },
+  "21": {
+   "w": "paintings",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 可数名词复数",
+   "ipa": "/ˈpeɪntɪŋz/",
+   "mean": "画",
+   "se": "介词宾语",
+   "lk": [
+    [
+     19,
+     "preposition · 介词",
+     "such as",
+     "介词"
+    ],
+    [
+     22,
+     "conjunction · 连词"
+    ]
+   ],
+   "wb": "paint（画）+ -ing → 画作；复数"
+  },
+  "22": {
+   "w": "and",
+   "pos": "conj",
+   "posL": "Coordinating Conjunction · 并列连词",
+   "ipa": "/ænd/",
+   "mean": "和",
+   "se": "连词",
+   "lk": [
+    [
+     21,
+     "object of a preposition · 介词宾语"
+    ],
+    [
+     23,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "23": {
+   "w": "bags,",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 可数名词复数",
+   "ipa": "/bæɡz/",
+   "mean": "包",
+   "se": "介词宾语",
+   "lk": [
+    [
+     19,
+     "preposition · 介词",
+     "such as",
+     "介词"
+    ],
+    [
+     22,
+     "conjunction · 连词"
+    ]
+   ],
+   "wb": "bag 的复数"
+  },
+  "24": {
+   "w": "in",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/ɪn/",
+   "mean": "在……里",
+   "se": "介词",
+   "lk": [
+    [
+     26,
+     "object of a preposition · 介词宾语",
+     "the markets",
+     "介词宾语"
+    ],
+    [
+     16,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "25": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Definite Article · 定冠词",
+   "ipa": "/ðə/",
+   "mean": "（特指）这里的",
+   "se": "冠词",
+   "lk": [
+    [
+     26,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "26": {
+   "w": "markets.",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 可数名词复数",
+   "ipa": "/ˈmɑːkɪts/",
+   "mean": "集市，市场",
+   "se": "介词宾语",
+   "lk": [
+    [
+     24,
+     "preposition · 介词"
+    ]
+   ],
+   "wb": "market 的复数"
+  },
+  "27": {
+   "w": "Many",
+   "pos": "det",
+   "posL": "Quantifier · 数量限定词",
+   "ipa": "/ˈmeni/",
+   "mean": "许多",
+   "se": "限定词",
+   "lk": [
+    [
+     28,
+     "subject · 主语"
+    ]
+   ],
+   "ch": "many others 另外许多人"
+  },
+  "28": {
+   "w": "others",
+   "pos": "pron",
+   "posL": "Indefinite Pronoun · 不定代词",
+   "ipa": "/ˈʌðəz/",
+   "mean": "另外的人",
+   "se": "主语",
+   "lk": [
+    [
+     29,
+     "auxiliary verb · 助动词"
+    ],
+    [
+     30,
+     "predicate · 谓语"
+    ],
+    [
+     35,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "many others 另外许多人",
+   "wb": "others = other people，泛指另外一些人"
+  },
+  "29": {
+   "w": "are",
+   "pos": "aux",
+   "posL": "Auxiliary Verb · 助动词（现在进行时）",
+   "ipa": "/ɑː/",
+   "mean": "（正在，构成进行时；也管着后面的 looking）",
+   "se": "助动词",
+   "lk": [
+    [
+     30,
+     "predicate · 谓语"
+    ],
+    [
+     35,
+     "predicate · 谓语"
+    ],
+    [
+     28,
+     "subject · 主语"
+    ]
+   ],
+   "ch": "be + doing：现在进行时（此刻正在做、还没做完）"
+  },
+  "30": {
+   "w": "walking",
+   "pos": "verb",
+   "posL": "Verb (-ing) · 现在分词（进行时）",
+   "ipa": "/ˈwɔːkɪŋ/",
+   "mean": "散步，走",
+   "se": "谓语",
+   "lk": [
+    [
+     28,
+     "subject · 主语"
+    ],
+    [
+     33,
+     "place adverbial · 地点状语",
+     "in the parks",
+     "地点状语"
+    ],
+    [
+     34,
+     "conjunction · 连词"
+    ]
+   ],
+   "wb": "walk 里的 l 不发音"
+  },
+  "31": {
+   "w": "in",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/ɪn/",
+   "mean": "在……里",
+   "se": "介词",
+   "lk": [
+    [
+     33,
+     "object of a preposition · 介词宾语",
+     "the parks",
+     "介词宾语"
+    ],
+    [
+     30,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "32": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Definite Article · 定冠词",
+   "ipa": "/ðə/",
+   "mean": "（特指）这里的",
+   "se": "冠词",
+   "lk": [
+    [
+     33,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "33": {
+   "w": "parks",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 可数名词复数",
+   "ipa": "/pɑːks/",
+   "mean": "公园",
+   "se": "介词宾语",
+   "lk": [
+    [
+     31,
+     "preposition · 介词"
+    ]
+   ],
+   "wb": "park 的复数"
+  },
+  "34": {
+   "w": "and",
+   "pos": "conj",
+   "posL": "Coordinating Conjunction · 并列连词",
+   "ipa": "/ænd/",
+   "mean": "并且（连接两个正在做的事）",
+   "se": "连词",
+   "lk": [
+    [
+     30,
+     "predicate · 谓语"
+    ],
+    [
+     35,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "35": {
+   "w": "looking",
+   "pos": "verb",
+   "posL": "Verb (-ing) · 现在分词（进行时）",
+   "ipa": "/ˈlʊkɪŋ/",
+   "mean": "看（和 at 连用）",
+   "se": "谓语",
+   "lk": [
+    [
+     28,
+     "subject · 主语"
+    ],
+    [
+     29,
+     "auxiliary verb · 助动词"
+    ],
+    [
+     36,
+     "preposition · 介词"
+    ],
+    [
+     39,
+     "object of a preposition · 介词宾语",
+     "elephants and giraffes",
+     "介词宾语"
+    ]
+   ],
+   "ch": "look at sth. 看某物",
+   "wb": "walking 和 looking 共用 are"
+  },
+  "36": {
+   "w": "at",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/æt/",
+   "mean": "（look at 里的 at）",
+   "se": "介词",
+   "lk": [
+    [
+     35,
+     "predicate · 谓语"
+    ],
+    [
+     37,
+     "object of a preposition · 介词宾语"
+    ],
+    [
+     39,
+     "object of a preposition · 介词宾语"
+    ]
+   ],
+   "ch": "look at sth. 看某物"
+  },
+  "37": {
+   "w": "elephants",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 可数名词复数",
+   "ipa": "/ˈelɪfənts/",
+   "mean": "大象",
+   "se": "介词宾语",
+   "lk": [
+    [
+     36,
+     "preposition · 介词"
+    ],
+    [
+     38,
+     "conjunction · 连词"
+    ]
+   ],
+   "wb": "elephant 的复数"
+  },
+  "38": {
+   "w": "and",
+   "pos": "conj",
+   "posL": "Coordinating Conjunction · 并列连词",
+   "ipa": "/ænd/",
+   "mean": "和",
+   "se": "连词",
+   "lk": [
+    [
+     37,
+     "object of a preposition · 介词宾语"
+    ],
+    [
+     39,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "39": {
+   "w": "giraffes.",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 可数名词复数",
+   "ipa": "/dʒəˈrɑːfs/",
+   "mean": "长颈鹿",
+   "se": "介词宾语",
+   "lk": [
+    [
+     36,
+     "preposition · 介词"
+    ],
+    [
+     38,
+     "conjunction · 连词"
+    ]
+   ],
+   "wb": "giraffe 的复数"
+  },
+  "40": {
+   "w": "In",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/ɪn/",
+   "mean": "在（城市里）",
+   "se": "介词",
+   "lk": [
+    [
+     42,
+     "object of a preposition · 介词宾语",
+     "this city",
+     "介词宾语"
+    ]
+   ]
+  },
+  "41": {
+   "w": "this",
+   "pos": "det",
+   "posL": "Determiner · 指示代词",
+   "ipa": "/ðɪs/",
+   "mean": "这（座）",
+   "se": "限定词",
+   "lk": [
+    [
+     42,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "42": {
+   "w": "city,",
+   "pos": "noun",
+   "posL": "Noun · 可数名词",
+   "ipa": "/ˈsɪti/",
+   "mean": "城市（指内罗毕）",
+   "se": "介词宾语",
+   "lk": [
+    [
+     40,
+     "preposition · 介词"
+    ]
+   ]
+  },
+  "43": {
+   "w": "people",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 集合名词（复数意义）",
+   "ipa": "/ˈpiːpl/",
+   "mean": "人们",
+   "se": "主语",
+   "lk": [
+    [
+     44,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "44": {
+   "w": "live",
+   "pos": "verb",
+   "posL": "Verb · 动词（一般现在时）",
+   "ipa": "/lɪv/",
+   "mean": "生活，居住",
+   "se": "谓语",
+   "lk": [
+    [
+     43,
+     "subject · 主语"
+    ],
+    [
+     45,
+     "manner adverbial · 方式状语",
+     "side by side",
+     "方式状语"
+    ],
+    [
+     49,
+     "adverbial · 状语",
+     "with many wonderful animals",
+     "状语"
+    ],
+    [
+     40,
+     "place adverbial · 地点状语",
+     "In this city",
+     "地点状语"
+    ]
+   ],
+   "ch": "live side by side with … 和……共同生活",
+   "wb": "一般现在时：一直是这样，不是此刻正在做的动作"
+  },
+  "45": {
+   "w": "side",
+   "pos": "noun",
+   "posL": "Noun · 可数名词",
+   "ipa": "/saɪd/",
+   "mean": "边，旁边（side by side：并肩，共处）",
+   "se": "方式状语",
+   "lk": [
+    [
+     44,
+     "predicate · 谓语"
+    ],
+    [
+     46,
+     "preposition · 介词"
+    ]
+   ],
+   "ch": "side by side 并肩，挨在一起"
+  },
+  "46": {
+   "w": "by",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/baɪ/",
+   "mean": "挨着（side by side 里的 by）",
+   "se": "介词",
+   "lk": [
+    [
+     45,
+     "manner adverbial · 方式状语"
+    ],
+    [
+     47,
+     "manner adverbial · 方式状语"
+    ]
+   ],
+   "ch": "side by side 并肩，挨在一起"
+  },
+  "47": {
+   "w": "side",
+   "pos": "noun",
+   "posL": "Noun · 可数名词",
+   "ipa": "/saɪd/",
+   "mean": "边，旁边（side by side：并肩，共处）",
+   "se": "方式状语",
+   "lk": [
+    [
+     44,
+     "predicate · 谓语"
+    ],
+    [
+     46,
+     "preposition · 介词"
+    ]
+   ],
+   "ch": "side by side 并肩，挨在一起"
+  },
+  "48": {
+   "w": "with",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/wɪð/",
+   "mean": "和……一起",
+   "se": "介词",
+   "lk": [
+    [
+     51,
+     "object of a preposition · 介词宾语",
+     "many wonderful animals",
+     "介词宾语"
+    ],
+    [
+     44,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "live with … 和……一起生活"
+  },
+  "49": {
+   "w": "many",
+   "pos": "det",
+   "posL": "Quantifier · 数量限定词",
+   "ipa": "/ˈmeni/",
+   "mean": "许多",
+   "se": "限定词",
+   "lk": [
+    [
+     51,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "50": {
+   "w": "wonderful",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/ˈwʌndəfl/",
+   "mean": "奇妙的，极好的",
+   "se": "定语",
+   "lk": [
+    [
+     51,
+     "object of a preposition · 介词宾语"
+    ]
+   ],
+   "wb": "wonder（奇迹）+ -ful"
+  },
+  "51": {
+   "w": "animals!",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 可数名词复数",
+   "ipa": "/ˈænɪmlz/",
+   "mean": "动物",
+   "se": "介词宾语",
+   "lk": [
+    [
+     48,
+     "preposition · 介词"
+    ]
+   ],
+   "wb": "animal 的复数"
+  }
+ },
+ "p3": {
+  "0": {
+   "w": "It’s ____",
+   "pos": "pron",
+   "posL": "Pronoun + be · It is 的缩写",
+   "ipa": "/ɪts/",
+   "mean": "现在是（后面空着的是钟点：早上 8 点）",
+   "se": "主语＋系动词",
+   "lk": [
+    [
+     3,
+     "place adverbial · 地点状语",
+     "in New York USA",
+     "地点状语"
+    ]
+   ],
+   "ch": "It’s + 钟点 现在是……点（it 指时间）",
+   "wb": "it is → it’s",
+   "head": "It’s"
+  },
+  "1": {
+   "w": "in",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/ɪn/",
+   "mean": "在（城市里）",
+   "se": "介词",
+   "lk": [
+    [
+     3,
+     "object of a preposition · 介词宾语",
+     "New York USA",
+     "介词宾语"
+    ]
+   ]
+  },
+  "2": {
+   "w": "New",
+   "pos": "noun",
+   "posL": "Proper Noun (Place) · 专有名词（地名）",
+   "ipa": "/njuː ˈjɔːk/",
+   "mean": "纽约（美国最大的城市）",
+   "se": "介词宾语",
+   "lk": [
+    [
+     1,
+     "preposition · 介词"
+    ],
+    [
+     4,
+     "appositive · 同位语"
+    ]
+   ],
+   "ch": "New York, USA 美国纽约（小地方在前，大地方在后）",
+   "grp": [
+    2,
+    3
+   ],
+   "head": "New York"
+  },
+  "3": {
+   "w": "York,",
+   "pos": "noun",
+   "posL": "Proper Noun (Place) · 专有名词（地名）",
+   "ipa": "/njuː ˈjɔːk/",
+   "mean": "纽约（美国最大的城市）",
+   "se": "介词宾语",
+   "lk": [
+    [
+     1,
+     "preposition · 介词"
+    ],
+    [
+     4,
+     "appositive · 同位语"
+    ]
+   ],
+   "ch": "New York, USA 美国纽约（小地方在前，大地方在后）",
+   "grp": [
+    2,
+    3
+   ],
+   "head": "New York"
+  },
+  "4": {
+   "w": "USA.",
+   "pos": "noun",
+   "posL": "Proper Noun (Place) · 专有名词（国名）",
+   "ipa": "/ˌjuː es ˈeɪ/",
+   "mean": "美国（the United States of America 的缩写）",
+   "se": "同位语",
+   "lk": [
+    [
+     3,
+     "object of a preposition · 介词宾语",
+     "New York",
+     "介词宾语"
+    ]
+   ],
+   "ch": "New York, USA 美国纽约（小地方在前，大地方在后）"
+  },
+  "5": {
+   "w": "It’s",
+   "pos": "pron",
+   "posL": "Pronoun + be · It is 的缩写",
+   "ipa": "/ɪts/",
+   "mean": "现在是",
+   "se": "主语＋系动词",
+   "lk": [
+    [
+     7,
+     "predicative · 表语",
+     "rush hour",
+     "表语"
+    ]
+   ],
+   "ch": "It’s rush hour. 现在是高峰时间。",
+   "wb": "it is → it’s"
+  },
+  "6": {
+   "w": "rush",
+   "pos": "noun",
+   "posL": "Noun as Modifier · 名词作定语",
+   "ipa": "/rʌʃ/",
+   "mean": "匆忙，繁忙（rush hour：高峰时间）",
+   "se": "定语",
+   "lk": [
+    [
+     7,
+     "predicative · 表语"
+    ]
+   ],
+   "ch": "rush hour （上下班的）高峰时间"
+  },
+  "7": {
+   "w": "hour,",
+   "pos": "noun",
+   "posL": "Noun · 可数名词",
+   "ipa": "/ˈaʊə/",
+   "mean": "时段，小时（rush hour：高峰时间）",
+   "se": "表语",
+   "lk": [
+    [
+     5,
+     "subject · 主语"
+    ],
+    [
+     6,
+     "attribute · 定语"
+    ]
+   ],
+   "ch": "rush hour （上下班的）高峰时间",
+   "wb": "h 不发音"
+  },
+  "8": {
+   "w": "and",
+   "pos": "conj",
+   "posL": "Coordinating Conjunction · 并列连词",
+   "ipa": "/ænd/",
+   "mean": "而且",
+   "se": "连词",
+   "lk": [
+    [
+     5,
+     "subject · 主语"
+    ],
+    [
+     11,
+     "linking verb · 系动词"
+    ]
+   ]
+  },
+  "9": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Definite Article · 定冠词",
+   "ipa": "/ðə/",
+   "mean": "（特指）这座",
+   "se": "冠词",
+   "lk": [
+    [
+     10,
+     "subject · 主语"
+    ]
+   ]
+  },
+  "10": {
+   "w": "city",
+   "pos": "noun",
+   "posL": "Noun · 可数名词",
+   "ipa": "/ˈsɪti/",
+   "mean": "城市（指纽约）",
+   "se": "主语",
+   "lk": [
+    [
+     11,
+     "linking verb · 系动词"
+    ],
+    [
+     12,
+     "predicative · 表语"
+    ]
+   ]
+  },
+  "11": {
+   "w": "is",
+   "pos": "verb",
+   "posL": "Linking Verb · 系动词（be）",
+   "ipa": "/ɪz/",
+   "mean": "是",
+   "se": "系动词",
+   "lk": [
+    [
+     10,
+     "subject · 主语"
+    ],
+    [
+     12,
+     "predicative · 表语"
+    ]
+   ]
+  },
+  "12": {
+   "w": "busy!",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/ˈbɪzi/",
+   "mean": "繁忙的，热闹的",
+   "se": "表语",
+   "lk": [
+    [
+     10,
+     "subject · 主语"
+    ],
+    [
+     11,
+     "linking verb · 系动词"
+    ]
+   ],
+   "wb": "u 读 /ɪ/"
+  },
+  "13": {
+   "w": "Many",
+   "pos": "det",
+   "posL": "Quantifier · 数量限定词",
+   "ipa": "/ˈmeni/",
+   "mean": "许多",
+   "se": "限定词",
+   "lk": [
+    [
+     14,
+     "subject · 主语"
+    ]
+   ]
+  },
+  "14": {
+   "w": "people",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 集合名词（复数意义）",
+   "ipa": "/ˈpiːpl/",
+   "mean": "人",
+   "se": "主语",
+   "lk": [
+    [
+     15,
+     "auxiliary verb · 助动词"
+    ],
+    [
+     16,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "15": {
+   "w": "are",
+   "pos": "aux",
+   "posL": "Auxiliary Verb · 助动词（现在进行时）",
+   "ipa": "/ɑː/",
+   "mean": "（正在，构成进行时）",
+   "se": "助动词",
+   "lk": [
+    [
+     16,
+     "predicate · 谓语"
+    ],
+    [
+     14,
+     "subject · 主语"
+    ]
+   ],
+   "ch": "be + doing：现在进行时（此刻正在做、还没做完）"
+  },
+  "16": {
+   "w": "rushing",
+   "pos": "verb",
+   "posL": "Verb (-ing) · 现在分词（进行时）",
+   "ipa": "/ˈrʌʃɪŋ/",
+   "mean": "急急忙忙地赶",
+   "se": "谓语",
+   "lk": [
+    [
+     14,
+     "subject · 主语"
+    ],
+    [
+     19,
+     "place adverbial · 地点状语",
+     "to the subway",
+     "地点状语"
+    ]
+   ],
+   "ch": "rush to … 急忙赶往……",
+   "wb": "rush + -ing"
+  },
+  "17": {
+   "w": "to",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/tə/",
+   "mean": "到，往",
+   "se": "介词",
+   "lk": [
+    [
+     19,
+     "object of a preposition · 介词宾语",
+     "the subway",
+     "介词宾语"
+    ],
+    [
+     16,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "rush to … 急忙赶往……"
+  },
+  "18": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Definite Article · 定冠词",
+   "ipa": "/ðə/",
+   "mean": "（特指）这里的",
+   "se": "冠词",
+   "lk": [
+    [
+     19,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "19": {
+   "w": "subway.",
+   "pos": "noun",
+   "posL": "Noun · 可数名词",
+   "ipa": "/ˈsʌbweɪ/",
+   "mean": "地铁",
+   "se": "介词宾语",
+   "lk": [
+    [
+     17,
+     "preposition · 介词"
+    ]
+   ],
+   "wb": "sub（下面）+ way（路）；英式英语叫 underground"
+  },
+  "20": {
+   "w": "They",
+   "pos": "pron",
+   "posL": "Subject Pronoun · 主格代词",
+   "ipa": "/ðeɪ/",
+   "mean": "他们（赶地铁的人）",
+   "se": "主语",
+   "lk": [
+    [
+     14,
+     "referent · 指代对象"
+    ],
+    [
+     22,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "21": {
+   "w": "are",
+   "pos": "aux",
+   "posL": "Auxiliary Verb · 助动词（现在进行时）",
+   "ipa": "/ɑː/",
+   "mean": "（正在，构成进行时）",
+   "se": "助动词",
+   "lk": [
+    [
+     22,
+     "predicate · 谓语"
+    ],
+    [
+     20,
+     "subject · 主语"
+    ]
+   ],
+   "ch": "be + doing：现在进行时（此刻正在做、还没做完）"
+  },
+  "22": {
+   "w": "going",
+   "pos": "verb",
+   "posL": "Verb (-ing) · 现在分词（进行时）",
+   "ipa": "/ˈɡəʊɪŋ/",
+   "mean": "去",
+   "se": "谓语",
+   "lk": [
+    [
+     20,
+     "subject · 主语"
+    ],
+    [
+     24,
+     "place adverbial · 地点状语",
+     "to work",
+     "地点状语"
+    ]
+   ],
+   "ch": "go to work 去上班",
+   "wb": "go + -ing"
+  },
+  "23": {
+   "w": "to",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/tə/",
+   "mean": "去，往",
+   "se": "介词",
+   "lk": [
+    [
+     24,
+     "object of a preposition · 介词宾语"
+    ],
+    [
+     22,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "go to work 去上班"
+  },
+  "24": {
+   "w": "work.",
+   "pos": "noun",
+   "posL": "Noun (Uncountable) · 不可数名词",
+   "ipa": "/wɜːk/",
+   "mean": "工作（的地方）",
+   "se": "介词宾语",
+   "lk": [
+    [
+     23,
+     "preposition · 介词"
+    ]
+   ],
+   "ch": "go to work 去上班"
+  },
+  "25": {
+   "w": "Bright",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/braɪt/",
+   "mean": "鲜亮的（bright yellow 合起来指亮黄色）",
+   "se": "定语",
+   "lk": [
+    [
+     26,
+     "attribute · 定语"
+    ],
+    [
+     27,
+     "subject · 主语"
+    ]
+   ],
+   "ch": "bright yellow 亮黄色"
+  },
+  "26": {
+   "w": "yellow",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/ˈjeləʊ/",
+   "mean": "黄色的",
+   "se": "定语",
+   "lk": [
+    [
+     25,
+     "attribute · 定语"
+    ],
+    [
+     27,
+     "subject · 主语"
+    ]
+   ],
+   "ch": "bright yellow 亮黄色"
+  },
+  "27": {
+   "w": "taxis",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 可数名词复数",
+   "ipa": "/ˈtæksiz/",
+   "mean": "出租车",
+   "se": "主语",
+   "lk": [
+    [
+     28,
+     "auxiliary verb · 助动词"
+    ],
+    [
+     29,
+     "predicate · 谓语"
+    ],
+    [
+     32,
+     "predicate · 谓语"
+    ]
+   ],
+   "wb": "taxi 的复数"
+  },
+  "28": {
+   "w": "are",
+   "pos": "aux",
+   "posL": "Auxiliary Verb · 助动词（现在进行时）",
+   "ipa": "/ɑː/",
+   "mean": "（正在，构成进行时；也管着后面的 dropping）",
+   "se": "助动词",
+   "lk": [
+    [
+     29,
+     "predicate · 谓语"
+    ],
+    [
+     32,
+     "predicate · 谓语"
+    ],
+    [
+     27,
+     "subject · 主语"
+    ]
+   ],
+   "ch": "be + doing：现在进行时（此刻正在做、还没做完）"
+  },
+  "29": {
+   "w": "picking",
+   "pos": "verb",
+   "posL": "Verb (-ing) · 现在分词（进行时）",
+   "ipa": "/ˈpɪkɪŋ/",
+   "mean": "和 up 连用：接（人上车）",
+   "se": "谓语",
+   "lk": [
+    [
+     27,
+     "subject · 主语"
+    ],
+    [
+     30,
+     "particle · 小品词"
+    ],
+    [
+     34,
+     "object · 宾语"
+    ]
+   ],
+   "ch": "pick up sb. 接某人",
+   "wb": "pick + -ing"
+  },
+  "30": {
+   "w": "up",
+   "pos": "adv",
+   "posL": "Adverbial Particle · 副词小品词",
+   "ipa": "/ʌp/",
+   "mean": "（pick up 里的 up）",
+   "se": "小品词",
+   "lk": [
+    [
+     29,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "pick up sb. 接某人"
+  },
+  "31": {
+   "w": "and",
+   "pos": "conj",
+   "posL": "Coordinating Conjunction · 并列连词",
+   "ipa": "/ænd/",
+   "mean": "和（连接两个正在做的事）",
+   "se": "连词",
+   "lk": [
+    [
+     29,
+     "predicate · 谓语"
+    ],
+    [
+     32,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "32": {
+   "w": "dropping",
+   "pos": "verb",
+   "posL": "Verb (-ing) · 现在分词（进行时）",
+   "ipa": "/ˈdrɒpɪŋ/",
+   "mean": "和 off 连用：让（人）下车",
+   "se": "谓语",
+   "lk": [
+    [
+     27,
+     "subject · 主语"
+    ],
+    [
+     28,
+     "auxiliary verb · 助动词"
+    ],
+    [
+     33,
+     "particle · 小品词"
+    ],
+    [
+     34,
+     "object · 宾语"
+    ]
+   ],
+   "ch": "drop off sb. 让某人下车",
+   "wb": "picking 和 dropping 共用 are；drop 双写 p 加 -ing"
+  },
+  "33": {
+   "w": "off",
+   "pos": "adv",
+   "posL": "Adverbial Particle · 副词小品词",
+   "ipa": "/ɒf/",
+   "mean": "（drop off 里的 off）",
+   "se": "小品词",
+   "lk": [
+    [
+     32,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "drop off sb. 让某人下车"
+  },
+  "34": {
+   "w": "passengers.",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 可数名词复数",
+   "ipa": "/ˈpæsɪndʒəz/",
+   "mean": "乘客",
+   "se": "宾语",
+   "lk": [
+    [
+     29,
+     "predicate · 谓语"
+    ],
+    [
+     32,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "pick up and drop off passengers 接送乘客",
+   "wb": "passenger 的复数"
+  },
+  "35": {
+   "w": "Some",
+   "pos": "det",
+   "posL": "Quantifier · 数量限定词",
+   "ipa": "/sʌm/",
+   "mean": "一些",
+   "se": "限定词",
+   "lk": [
+    [
+     36,
+     "subject · 主语"
+    ]
+   ],
+   "ch": "Some … Others … 有的……另一些……"
+  },
+  "36": {
+   "w": "people",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 集合名词（复数意义）",
+   "ipa": "/ˈpiːpl/",
+   "mean": "人",
+   "se": "主语",
+   "lk": [
+    [
+     37,
+     "auxiliary verb · 助动词"
+    ],
+    [
+     38,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "Some … Others … 有的……另一些……"
+  },
+  "37": {
+   "w": "are",
+   "pos": "aux",
+   "posL": "Auxiliary Verb · 助动词（现在进行时）",
+   "ipa": "/ɑː/",
+   "mean": "（正在，构成进行时；管着后面三个 -ing）",
+   "se": "助动词",
+   "lk": [
+    [
+     38,
+     "predicate · 谓语"
+    ],
+    [
+     39,
+     "predicate · 谓语"
+    ],
+    [
+     41,
+     "predicate · 谓语"
+    ],
+    [
+     36,
+     "subject · 主语"
+    ]
+   ],
+   "ch": "be + doing：现在进行时（此刻正在做、还没做完）"
+  },
+  "38": {
+   "w": "jogging,",
+   "pos": "verb",
+   "posL": "Verb (-ing) · 现在分词（进行时）",
+   "ipa": "/ˈdʒɒɡɪŋ/",
+   "mean": "慢跑",
+   "se": "谓语",
+   "lk": [
+    [
+     36,
+     "subject · 主语"
+    ],
+    [
+     37,
+     "auxiliary verb · 助动词"
+    ],
+    [
+     45,
+     "place adverbial · 地点状语",
+     "in Central Park",
+     "地点状语"
+    ]
+   ],
+   "wb": "jog 双写 g 加 -ing"
+  },
+  "39": {
+   "w": "walking,",
+   "pos": "verb",
+   "posL": "Verb (-ing) · 现在分词（进行时）",
+   "ipa": "/ˈwɔːkɪŋ/",
+   "mean": "散步",
+   "se": "谓语",
+   "lk": [
+    [
+     36,
+     "subject · 主语"
+    ],
+    [
+     37,
+     "auxiliary verb · 助动词"
+    ]
+   ],
+   "wb": "walk 里的 l 不发音"
+  },
+  "40": {
+   "w": "and",
+   "pos": "conj",
+   "posL": "Coordinating Conjunction · 并列连词",
+   "ipa": "/ænd/",
+   "mean": "和",
+   "se": "连词",
+   "lk": [
+    [
+     39,
+     "predicate · 谓语"
+    ],
+    [
+     41,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "41": {
+   "w": "riding",
+   "pos": "verb",
+   "posL": "Verb (-ing) · 现在分词（进行时）",
+   "ipa": "/ˈraɪdɪŋ/",
+   "mean": "骑",
+   "se": "谓语",
+   "lk": [
+    [
+     36,
+     "subject · 主语"
+    ],
+    [
+     37,
+     "auxiliary verb · 助动词"
+    ],
+    [
+     42,
+     "object · 宾语"
+    ]
+   ],
+   "ch": "ride a bike 骑自行车",
+   "wb": "ride 去 e 加 -ing"
+  },
+  "42": {
+   "w": "bikes",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 可数名词复数",
+   "ipa": "/baɪks/",
+   "mean": "自行车",
+   "se": "宾语",
+   "lk": [
+    [
+     41,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "ride a bike 骑自行车",
+   "wb": "bike 的复数"
+  },
+  "43": {
+   "w": "in",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/ɪn/",
+   "mean": "在……里",
+   "se": "介词",
+   "lk": [
+    [
+     45,
+     "object of a preposition · 介词宾语",
+     "Central Park",
+     "介词宾语"
+    ]
+   ]
+  },
+  "44": {
+   "w": "Central",
+   "pos": "noun",
+   "posL": "Proper Noun (Place) · 专有名词（地名）",
+   "ipa": "/ˈsentrəl pɑːk/",
+   "mean": "中央公园（纽约市中心的大公园）",
+   "se": "介词宾语",
+   "lk": [
+    [
+     43,
+     "preposition · 介词"
+    ]
+   ],
+   "grp": [
+    44,
+    45
+   ],
+   "head": "Central Park"
+  },
+  "45": {
+   "w": "Park.",
+   "pos": "noun",
+   "posL": "Proper Noun (Place) · 专有名词（地名）",
+   "ipa": "/ˈsentrəl pɑːk/",
+   "mean": "中央公园（纽约市中心的大公园）",
+   "se": "介词宾语",
+   "lk": [
+    [
+     43,
+     "preposition · 介词"
+    ]
+   ],
+   "grp": [
+    44,
+    45
+   ],
+   "head": "Central Park"
+  },
+  "46": {
+   "w": "Others",
+   "pos": "pron",
+   "posL": "Indefinite Pronoun · 不定代词",
+   "ipa": "/ˈʌðəz/",
+   "mean": "另一些人",
+   "se": "主语",
+   "lk": [
+    [
+     47,
+     "auxiliary verb · 助动词"
+    ],
+    [
+     48,
+     "predicate · 谓语"
+    ],
+    [
+     36,
+     "subject · 主语",
+     "Some people",
+     "主语"
+    ]
+   ],
+   "ch": "Some … Others … 有的……另一些……",
+   "wb": "others = other people，泛指另外一些人"
+  },
+  "47": {
+   "w": "are",
+   "pos": "aux",
+   "posL": "Auxiliary Verb · 助动词（现在进行时）",
+   "ipa": "/ɑː/",
+   "mean": "（与 drinking、eating 一起构成现在进行时）",
+   "se": "助动词",
+   "lk": [
+    [
+     48,
+     "predicate · 谓语"
+    ],
+    [
+     51,
+     "predicate · 谓语"
+    ],
+    [
+     46,
+     "subject · 主语"
+    ]
+   ],
+   "ch": "be + doing：现在进行时（此刻正在做、还没做完）"
+  },
+  "48": {
+   "w": "drinking",
+   "pos": "verb",
+   "posL": "Verb (-ing) · 现在分词（进行时）",
+   "ipa": "/ˈdrɪŋkɪŋ/",
+   "mean": "喝",
+   "se": "谓语",
+   "lk": [
+    [
+     46,
+     "subject · 主语"
+    ],
+    [
+     49,
+     "object · 宾语"
+    ],
+    [
+     54,
+     "place adverbial · 地点状语",
+     "in coffee shops",
+     "地点状语"
+    ]
+   ],
+   "wb": "drink + -ing"
+  },
+  "49": {
+   "w": "coffee",
+   "pos": "noun",
+   "posL": "Noun (Uncountable) · 不可数名词",
+   "ipa": "/ˈkɒfi/",
+   "mean": "咖啡",
+   "se": "宾语",
+   "lk": [
+    [
+     48,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "50": {
+   "w": "and",
+   "pos": "conj",
+   "posL": "Coordinating Conjunction · 并列连词",
+   "ipa": "/ænd/",
+   "mean": "和（连接两个正在做的事）",
+   "se": "连词",
+   "lk": [
+    [
+     48,
+     "predicate · 谓语"
+    ],
+    [
+     51,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "51": {
+   "w": "eating",
+   "pos": "verb",
+   "posL": "Verb (-ing) · 现在分词（进行时）",
+   "ipa": "/ˈiːtɪŋ/",
+   "mean": "吃",
+   "se": "谓语",
+   "lk": [
+    [
+     46,
+     "subject · 主语"
+    ],
+    [
+     47,
+     "auxiliary verb · 助动词"
+    ],
+    [
+     52,
+     "object · 宾语"
+    ]
+   ],
+   "ch": "eat breakfast 吃早饭",
+   "wb": "drinking 和 eating 共用 are"
+  },
+  "52": {
+   "w": "breakfast",
+   "pos": "noun",
+   "posL": "Noun (Uncountable) · 不可数名词",
+   "ipa": "/ˈbrekfəst/",
+   "mean": "早饭",
+   "se": "宾语",
+   "lk": [
+    [
+     51,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "eat breakfast 吃早饭（三餐前不加 a / the）"
+  },
+  "53": {
+   "w": "in",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/ɪn/",
+   "mean": "在……里",
+   "se": "介词",
+   "lk": [
+    [
+     55,
+     "object of a preposition · 介词宾语",
+     "coffee shops",
+     "介词宾语"
+    ]
+   ]
+  },
+  "54": {
+   "w": "coffee",
+   "pos": "noun",
+   "posL": "Noun as Modifier · 名词作定语",
+   "ipa": "/ˈkɒfi/",
+   "mean": "咖啡（coffee shop：咖啡店）",
+   "se": "定语",
+   "lk": [
+    [
+     55,
+     "object of a preposition · 介词宾语"
+    ]
+   ],
+   "ch": "coffee shop 咖啡店"
+  },
+  "55": {
+   "w": "shops.",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 可数名词复数",
+   "ipa": "/ʃɒps/",
+   "mean": "店（coffee shops：咖啡店）",
+   "se": "介词宾语",
+   "lk": [
+    [
+     53,
+     "preposition · 介词"
+    ],
+    [
+     54,
+     "attribute · 定语"
+    ]
+   ],
+   "ch": "coffee shop 咖啡店",
+   "wb": "shop 的复数"
+  }
+ }
+}

@@ -1,0 +1,4172 @@
+{
+ "p1": {
+  "0": {
+   "w": "Once",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/wʌns/",
+   "mean": "从前",
+   "se": "时间状语",
+   "lk": [
+    [
+     4,
+     "introductory word · 引导词"
+    ],
+    [
+     5,
+     "predicate · 谓语"
+    ],
+    [
+     8,
+     "subject · 主语",
+     "a mother duck",
+     "主语"
+    ]
+   ],
+   "ch": "once upon a time 从前（讲故事的开头）"
+  },
+  "1": {
+   "w": "upon",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/əˈpɒn/",
+   "mean": "在……（和 once、a time 连成“从前”）",
+   "se": "介词",
+   "lk": [
+    [
+     3,
+     "object of a preposition · 介词宾语"
+    ],
+    [
+     0,
+     "time adverbial · 时间状语",
+     "Once upon a time",
+     "时间状语"
+    ]
+   ],
+   "ch": "once upon a time 从前（讲故事的开头）"
+  },
+  "2": {
+   "w": "a",
+   "pos": "det",
+   "posL": "Indefinite Article · 不定冠词",
+   "ipa": "/ə/",
+   "mean": "一（个）",
+   "se": "冠词",
+   "lk": [
+    [
+     3,
+     "object of a preposition · 介词宾语"
+    ]
+   ],
+   "ch": "once upon a time 从前（讲故事的开头）"
+  },
+  "3": {
+   "w": "time,",
+   "pos": "noun",
+   "posL": "Noun · 可数名词",
+   "ipa": "/taɪm/",
+   "mean": "时候",
+   "se": "介词宾语",
+   "lk": [
+    [
+     1,
+     "preposition · 介词"
+    ],
+    [
+     0,
+     "time adverbial · 时间状语",
+     "Once upon a time",
+     "时间状语"
+    ]
+   ],
+   "ch": "once upon a time 从前（讲故事的开头）"
+  },
+  "4": {
+   "w": "there",
+   "pos": "adv",
+   "posL": "There be · 引导词",
+   "ipa": "/ðeə/",
+   "mean": "（引出“有……”的存在句，本身不译）",
+   "se": "引导词",
+   "lk": [
+    [
+     5,
+     "predicate · 谓语"
+    ],
+    [
+     8,
+     "subject · 主语",
+     "a mother duck",
+     "主语"
+    ]
+   ],
+   "ch": "there was … 从前有……（there be 的一般过去时）"
+  },
+  "5": {
+   "w": "was",
+   "pos": "verb",
+   "posL": "Verb (Past Tense) · be 的过去式（一般过去时）",
+   "ipa": "/wəz/",
+   "mean": "有",
+   "se": "谓语",
+   "lk": [
+    [
+     4,
+     "introductory word · 引导词"
+    ],
+    [
+     8,
+     "subject · 主语",
+     "a mother duck",
+     "主语"
+    ]
+   ],
+   "ch": "there was … 从前有……（there be 的一般过去时）",
+   "wb": "is → was"
+  },
+  "6": {
+   "w": "a",
+   "pos": "det",
+   "posL": "Indefinite Article · 不定冠词",
+   "ipa": "/ə/",
+   "mean": "一（只）",
+   "se": "冠词",
+   "lk": [
+    [
+     8,
+     "subject · 主语"
+    ]
+   ]
+  },
+  "7": {
+   "w": "mother",
+   "pos": "noun",
+   "posL": "Noun as Modifier · 名词作定语",
+   "ipa": "/ˈmʌðə/",
+   "mean": "母亲（mother duck：鸭妈妈）",
+   "se": "定语",
+   "lk": [
+    [
+     8,
+     "subject · 主语"
+    ]
+   ],
+   "ch": "mother duck 鸭妈妈"
+  },
+  "8": {
+   "w": "duck.",
+   "pos": "noun",
+   "posL": "Noun · 可数名词",
+   "ipa": "/dʌk/",
+   "mean": "鸭子",
+   "se": "主语",
+   "lk": [
+    [
+     4,
+     "introductory word · 引导词"
+    ],
+    [
+     5,
+     "predicate · 谓语"
+    ],
+    [
+     7,
+     "attribute · 定语"
+    ]
+   ],
+   "ch": "mother duck 鸭妈妈"
+  },
+  "9": {
+   "w": "She",
+   "pos": "pron",
+   "posL": "Subject Pronoun · 主格代词",
+   "ipa": "/ʃiː/",
+   "mean": "她（鸭妈妈）",
+   "se": "主语",
+   "lk": [
+    [
+     10,
+     "predicate · 谓语"
+    ],
+    [
+     8,
+     "referent · 指代对象",
+     "a mother duck"
+    ]
+   ]
+  },
+  "10": {
+   "w": "had",
+   "pos": "verb",
+   "posL": "Verb (Past Tense) · 动词过去式（一般过去时）",
+   "ipa": "/hæd/",
+   "mean": "有",
+   "se": "谓语",
+   "lk": [
+    [
+     9,
+     "subject · 主语"
+    ],
+    [
+     13,
+     "object · 宾语",
+     "six little ducklings",
+     "宾语"
+    ]
+   ],
+   "wb": "have → had"
+  },
+  "11": {
+   "w": "six",
+   "pos": "num",
+   "posL": "Numeral · 数词",
+   "ipa": "/sɪks/",
+   "mean": "六（只）",
+   "se": "定语",
+   "lk": [
+    [
+     13,
+     "object · 宾语"
+    ]
+   ]
+  },
+  "12": {
+   "w": "little",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/ˈlɪtl/",
+   "mean": "小小的",
+   "se": "定语",
+   "lk": [
+    [
+     13,
+     "object · 宾语"
+    ]
+   ]
+  },
+  "13": {
+   "w": "ducklings.",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 可数名词复数",
+   "ipa": "/ˈdʌklɪŋz/",
+   "mean": "小鸭子",
+   "se": "宾语",
+   "lk": [
+    [
+     10,
+     "predicate · 谓语"
+    ],
+    [
+     11,
+     "attribute · 定语"
+    ],
+    [
+     12,
+     "attribute · 定语"
+    ]
+   ],
+   "wb": "duck + -ling（小的）→ duckling，复数加 -s"
+  },
+  "14": {
+   "w": "Five",
+   "pos": "num",
+   "posL": "Numeral · 数词",
+   "ipa": "/faɪv/",
+   "mean": "五只（小鸭）",
+   "se": "主语",
+   "lk": [
+    [
+     17,
+     "attribute · 定语",
+     "of the ducklings",
+     "定语"
+    ],
+    [
+     18,
+     "linking verb · 系动词"
+    ],
+    [
+     21,
+     "predicative · 表语",
+     "small and yellow",
+     "表语"
+    ]
+   ],
+   "ch": "five of … ……当中的五个"
+  },
+  "15": {
+   "w": "of",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/əv/",
+   "mean": "……当中的",
+   "se": "介词",
+   "lk": [
+    [
+     17,
+     "object of a preposition · 介词宾语"
+    ],
+    [
+     14,
+     "subject · 主语"
+    ]
+   ],
+   "ch": "five of … ……当中的五个"
+  },
+  "16": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Definite Article · 定冠词",
+   "ipa": "/ðə/",
+   "mean": "这些（特指那六只小鸭）",
+   "se": "冠词",
+   "lk": [
+    [
+     17,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "17": {
+   "w": "ducklings",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 可数名词复数",
+   "ipa": "/ˈdʌklɪŋz/",
+   "mean": "小鸭子",
+   "se": "介词宾语",
+   "lk": [
+    [
+     15,
+     "preposition · 介词"
+    ],
+    [
+     14,
+     "subject · 主语"
+    ]
+   ]
+  },
+  "18": {
+   "w": "were",
+   "pos": "verb",
+   "posL": "Linking Verb (Past Tense) · 系动词过去式（一般过去时）",
+   "ipa": "/wə/",
+   "mean": "是",
+   "se": "系动词",
+   "lk": [
+    [
+     14,
+     "subject · 主语"
+    ],
+    [
+     21,
+     "predicative · 表语",
+     "small and yellow",
+     "表语"
+    ]
+   ],
+   "wb": "are → were"
+  },
+  "19": {
+   "w": "small",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/smɔːl/",
+   "mean": "小的",
+   "se": "表语",
+   "lk": [
+    [
+     18,
+     "linking verb · 系动词"
+    ],
+    [
+     14,
+     "subject · 主语"
+    ]
+   ],
+   "ch": "small and yellow 又小又黄"
+  },
+  "20": {
+   "w": "and",
+   "pos": "conj",
+   "posL": "Coordinating Conjunction · 并列连词",
+   "ipa": "/ənd/",
+   "mean": "又；和",
+   "se": "连词",
+   "lk": [
+    [
+     19,
+     "predicative · 表语"
+    ],
+    [
+     21,
+     "predicative · 表语"
+    ]
+   ],
+   "ch": "small and yellow 又小又黄"
+  },
+  "21": {
+   "w": "yellow,",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/ˈjeləʊ/",
+   "mean": "黄色的",
+   "se": "表语",
+   "lk": [
+    [
+     18,
+     "linking verb · 系动词"
+    ],
+    [
+     14,
+     "subject · 主语"
+    ]
+   ],
+   "ch": "small and yellow 又小又黄"
+  },
+  "22": {
+   "w": "but",
+   "pos": "conj",
+   "posL": "Coordinating Conjunction · 并列连词（表转折）",
+   "ipa": "/bʌt/",
+   "mean": "但是（前后两半句对照：五只小鸭 ↔ 最后那只）",
+   "se": "连词",
+   "lk": [
+    [
+     21,
+     "predicative · 表语",
+     "small and yellow",
+     "表语"
+    ],
+    [
+     29,
+     "predicative · 表语",
+     "big and grey",
+     "表语"
+    ]
+   ]
+  },
+  "23": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Definite Article · 定冠词",
+   "ipa": "/ðə/",
+   "mean": "那（只）",
+   "se": "冠词",
+   "lk": [
+    [
+     25,
+     "subject · 主语"
+    ]
+   ]
+  },
+  "24": {
+   "w": "last",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/lɑːst/",
+   "mean": "最后的",
+   "se": "定语",
+   "lk": [
+    [
+     25,
+     "subject · 主语"
+    ]
+   ]
+  },
+  "25": {
+   "w": "duckling",
+   "pos": "noun",
+   "posL": "Noun · 可数名词",
+   "ipa": "/ˈdʌklɪŋ/",
+   "mean": "小鸭子",
+   "se": "主语",
+   "lk": [
+    [
+     24,
+     "attribute · 定语"
+    ],
+    [
+     26,
+     "linking verb · 系动词"
+    ],
+    [
+     29,
+     "predicative · 表语",
+     "big and grey",
+     "表语"
+    ]
+   ],
+   "wb": "duck + -ling（小的）→ duckling"
+  },
+  "26": {
+   "w": "was",
+   "pos": "verb",
+   "posL": "Linking Verb (Past Tense) · 系动词过去式（一般过去时）",
+   "ipa": "/wəz/",
+   "mean": "是",
+   "se": "系动词",
+   "lk": [
+    [
+     25,
+     "subject · 主语",
+     "the last duckling",
+     "主语"
+    ],
+    [
+     29,
+     "predicative · 表语",
+     "big and grey",
+     "表语"
+    ]
+   ],
+   "wb": "is → was"
+  },
+  "27": {
+   "w": "big",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/bɪɡ/",
+   "mean": "大的",
+   "se": "表语",
+   "lk": [
+    [
+     26,
+     "linking verb · 系动词"
+    ],
+    [
+     25,
+     "subject · 主语"
+    ]
+   ],
+   "ch": "big and grey 又大又灰"
+  },
+  "28": {
+   "w": "and",
+   "pos": "conj",
+   "posL": "Coordinating Conjunction · 并列连词",
+   "ipa": "/ənd/",
+   "mean": "又；和",
+   "se": "连词",
+   "lk": [
+    [
+     27,
+     "predicative · 表语"
+    ],
+    [
+     29,
+     "predicative · 表语"
+    ]
+   ],
+   "ch": "big and grey 又大又灰"
+  },
+  "29": {
+   "w": "grey.",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/ɡreɪ/",
+   "mean": "灰色的",
+   "se": "表语",
+   "lk": [
+    [
+     26,
+     "linking verb · 系动词"
+    ],
+    [
+     25,
+     "subject · 主语"
+    ]
+   ],
+   "ch": "big and grey 又大又灰",
+   "wb": "英式拼写 grey，美式拼写 gray"
+  },
+  "30": {
+   "w": "“He",
+   "pos": "pron",
+   "posL": "Subject Pronoun · 主格代词",
+   "ipa": "/hiː/",
+   "mean": "他（最后那只灰小鸭）",
+   "se": "主语",
+   "lk": [
+    [
+     31,
+     "auxiliary verb · 助动词"
+    ],
+    [
+     32,
+     "linking verb · 系动词"
+    ],
+    [
+     25,
+     "referent · 指代对象",
+     "the last duckling"
+    ]
+   ]
+  },
+  "31": {
+   "w": "doesn’t",
+   "pos": "aux",
+   "posL": "Auxiliary Verb · 助动词（一般现在时）",
+   "ipa": "/ˈdʌznt/",
+   "mean": "不",
+   "se": "助动词",
+   "lk": [
+    [
+     30,
+     "subject · 主语"
+    ],
+    [
+     32,
+     "linking verb · 系动词"
+    ]
+   ],
+   "ch": "doesn’t + 动词原形：一般现在时的否定（引号里是说话时的现在）",
+   "wb": "does not → doesn’t"
+  },
+  "32": {
+   "w": "look",
+   "pos": "verb",
+   "posL": "Linking Verb · 系动词原形（跟在 doesn’t 后面）",
+   "ipa": "/lʊk/",
+   "mean": "看起来",
+   "se": "系动词",
+   "lk": [
+    [
+     30,
+     "subject · 主语"
+    ],
+    [
+     31,
+     "auxiliary verb · 助动词"
+    ],
+    [
+     34,
+     "predicative · 表语",
+     "like us",
+     "表语"
+    ]
+   ],
+   "ch": "look like … 看起来像……"
+  },
+  "33": {
+   "w": "like",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/laɪk/",
+   "mean": "像",
+   "se": "介词",
+   "lk": [
+    [
+     34,
+     "object of a preposition · 介词宾语"
+    ],
+    [
+     32,
+     "linking verb · 系动词"
+    ]
+   ],
+   "ch": "look like … 看起来像……"
+  },
+  "34": {
+   "w": "us!",
+   "pos": "pron",
+   "posL": "Object Pronoun · 宾格代词",
+   "ipa": "/ʌs/",
+   "mean": "我们（说话的那五只小鸭）",
+   "se": "介词宾语",
+   "lk": [
+    [
+     33,
+     "preposition · 介词"
+    ],
+    [
+     41,
+     "referent · 指代对象",
+     "the other ducklings"
+    ]
+   ],
+   "ch": "look like … 看起来像……"
+  },
+  "35": {
+   "w": "What",
+   "pos": "det",
+   "posL": "Determiner · 限定词（感叹句）",
+   "ipa": "/wɒt/",
+   "mean": "多么",
+   "se": "限定词",
+   "lk": [
+    [
+     38,
+     "exclamation · 感叹语",
+     "What an ugly duckling",
+     "感叹语"
+    ]
+   ],
+   "ch": "What + a/an + 形容词 + 名词！多么……的……啊！"
+  },
+  "36": {
+   "w": "an",
+   "pos": "det",
+   "posL": "Indefinite Article · 不定冠词",
+   "ipa": "/ən/",
+   "mean": "一（只）",
+   "se": "冠词",
+   "lk": [
+    [
+     38,
+     "exclamation · 感叹语"
+    ]
+   ],
+   "wb": "ugly 以元音开头，前面用 an"
+  },
+  "37": {
+   "w": "ugly",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/ˈʌɡli/",
+   "mean": "丑的",
+   "se": "定语",
+   "lk": [
+    [
+     38,
+     "exclamation · 感叹语"
+    ]
+   ]
+  },
+  "38": {
+   "w": "duckling!”",
+   "pos": "noun",
+   "posL": "Noun · 可数名词",
+   "ipa": "/ˈdʌklɪŋ/",
+   "mean": "小鸭子",
+   "se": "感叹语",
+   "lk": [
+    [
+     35,
+     "determiner · 限定词"
+    ],
+    [
+     37,
+     "attribute · 定语"
+    ]
+   ],
+   "ch": "What + a/an + 形容词 + 名词！多么……的……啊！",
+   "wb": "感叹句，省略了 he is"
+  },
+  "39": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Definite Article · 定冠词",
+   "ipa": "/ði/",
+   "mean": "那些",
+   "se": "冠词",
+   "lk": [
+    [
+     41,
+     "subject · 主语"
+    ]
+   ]
+  },
+  "40": {
+   "w": "other",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/ˈʌðə/",
+   "mean": "其他的",
+   "se": "定语",
+   "lk": [
+    [
+     41,
+     "subject · 主语"
+    ]
+   ],
+   "ch": "the other + 复数名词 其余的那些"
+  },
+  "41": {
+   "w": "ducklings",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 可数名词复数",
+   "ipa": "/ˈdʌklɪŋz/",
+   "mean": "小鸭子",
+   "se": "主语",
+   "lk": [
+    [
+     40,
+     "attribute · 定语"
+    ],
+    [
+     42,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "42": {
+   "w": "said.",
+   "pos": "verb",
+   "posL": "Verb (Past Tense) · 动词过去式（一般过去时）",
+   "ipa": "/sed/",
+   "mean": "说",
+   "se": "谓语",
+   "lk": [
+    [
+     41,
+     "subject · 主语",
+     "the other ducklings",
+     "主语"
+    ],
+    [
+     32,
+     "direct speech · 直接引语",
+     "He doesn’t look like us",
+     "直接引语"
+    ],
+    [
+     38,
+     "direct speech · 直接引语",
+     "What an ugly duckling",
+     "直接引语"
+    ]
+   ],
+   "ch": "said 是 say 的过去式，引出说话人当时的原话",
+   "wb": "say → said"
+  },
+  "43": {
+   "w": "“That’s",
+   "pos": "pron",
+   "posL": "Pronoun + be · That is 的缩写（一般现在时）",
+   "ipa": "/ðæts/",
+   "mean": "那（样说）是",
+   "se": "主语＋系动词",
+   "lk": [
+    [
+     45,
+     "predicative · 表语"
+    ],
+    [
+     44,
+     "adverbial · 状语"
+    ]
+   ],
+   "wb": "that is → that’s"
+  },
+  "44": {
+   "w": "not",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/nɒt/",
+   "mean": "不",
+   "se": "状语",
+   "lk": [
+    [
+     43,
+     "subject + linking verb · 主语＋系动词"
+    ],
+    [
+     45,
+     "predicative · 表语"
+    ]
+   ]
+  },
+  "45": {
+   "w": "nice!”",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/naɪs/",
+   "mean": "友善的",
+   "se": "表语",
+   "lk": [
+    [
+     43,
+     "subject + linking verb · 主语＋系动词"
+    ],
+    [
+     44,
+     "adverbial · 状语"
+    ]
+   ]
+  },
+  "46": {
+   "w": "said",
+   "pos": "verb",
+   "posL": "Verb (Past Tense) · 动词过去式（一般过去时）",
+   "ipa": "/sed/",
+   "mean": "说",
+   "se": "谓语",
+   "lk": [
+    [
+     48,
+     "subject · 主语",
+     "Mother Duck",
+     "主语"
+    ],
+    [
+     45,
+     "direct speech · 直接引语",
+     "That’s not nice",
+     "直接引语"
+    ]
+   ],
+   "ch": "said Mother Duck：说话人放在 said 后面，意思和 Mother Duck said 一样",
+   "wb": "say → said"
+  },
+  "47": {
+   "w": "Mother",
+   "pos": "noun",
+   "posL": "Proper Noun (Name) · 专有名词（称呼）",
+   "ipa": "/ˈmʌðə dʌk/",
+   "mean": "鸭妈妈",
+   "se": "主语",
+   "lk": [
+    [
+     46,
+     "predicate · 谓语"
+    ]
+   ],
+   "wb": "当名字用，Mother 和 Duck 都大写",
+   "grp": [
+    47,
+    48
+   ],
+   "head": "Mother Duck"
+  },
+  "48": {
+   "w": "Duck.",
+   "pos": "noun",
+   "posL": "Proper Noun (Name) · 专有名词（称呼）",
+   "ipa": "/ˈmʌðə dʌk/",
+   "mean": "鸭妈妈",
+   "se": "主语",
+   "lk": [
+    [
+     46,
+     "predicate · 谓语"
+    ]
+   ],
+   "wb": "当名字用，Mother 和 Duck 都大写",
+   "grp": [
+    47,
+    48
+   ],
+   "head": "Mother Duck"
+  },
+  "49": {
+   "w": "“He’s",
+   "pos": "pron",
+   "posL": "Pronoun + be · He is 的缩写（一般现在时）",
+   "ipa": "/hiːz/",
+   "mean": "他是（他：那只灰小鸭）",
+   "se": "主语＋系动词",
+   "lk": [
+    [
+     52,
+     "predicative · 表语",
+     "a duck",
+     "表语"
+    ],
+    [
+     50,
+     "adverbial · 状语"
+    ]
+   ],
+   "wb": "he is → he’s"
+  },
+  "50": {
+   "w": "still",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/stɪl/",
+   "mean": "还是；仍然",
+   "se": "状语",
+   "lk": [
+    [
+     49,
+     "subject + linking verb · 主语＋系动词"
+    ],
+    [
+     52,
+     "predicative · 表语"
+    ]
+   ]
+  },
+  "51": {
+   "w": "a",
+   "pos": "det",
+   "posL": "Indefinite Article · 不定冠词",
+   "ipa": "/ə/",
+   "mean": "一（只）",
+   "se": "冠词",
+   "lk": [
+    [
+     52,
+     "predicative · 表语"
+    ]
+   ]
+  },
+  "52": {
+   "w": "duck",
+   "pos": "noun",
+   "posL": "Noun · 可数名词",
+   "ipa": "/dʌk/",
+   "mean": "鸭子",
+   "se": "表语",
+   "lk": [
+    [
+     49,
+     "subject + linking verb · 主语＋系动词"
+    ],
+    [
+     54,
+     "attribute · 定语",
+     "like us",
+     "定语"
+    ]
+   ],
+   "ch": "a duck like us 和我们一样的鸭子"
+  },
+  "53": {
+   "w": "like",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/laɪk/",
+   "mean": "像……一样的",
+   "se": "介词",
+   "lk": [
+    [
+     54,
+     "object of a preposition · 介词宾语"
+    ],
+    [
+     52,
+     "predicative · 表语"
+    ]
+   ],
+   "ch": "a duck like us 和我们一样的鸭子"
+  },
+  "54": {
+   "w": "us!”",
+   "pos": "pron",
+   "posL": "Object Pronoun · 宾格代词",
+   "ipa": "/ʌs/",
+   "mean": "我们（鸭妈妈和小鸭们）",
+   "se": "介词宾语",
+   "lk": [
+    [
+     53,
+     "preposition · 介词"
+    ]
+   ],
+   "ch": "a duck like us 和我们一样的鸭子"
+  }
+ },
+ "p2": {
+  "0": {
+   "w": "At",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/ət/",
+   "mean": "在",
+   "se": "介词",
+   "lk": [
+    [
+     2,
+     "object of a preposition · 介词宾语"
+    ],
+    [
+     6,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "at the river 在河边（交代游泳的地点）"
+  },
+  "1": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Definite Article · 定冠词",
+   "ipa": "/ðə/",
+   "mean": "那条",
+   "se": "冠词",
+   "lk": [
+    [
+     2,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "2": {
+   "w": "river,",
+   "pos": "noun",
+   "posL": "Noun · 可数名词",
+   "ipa": "/ˈrɪvə/",
+   "mean": "河",
+   "se": "介词宾语",
+   "lk": [
+    [
+     0,
+     "preposition · 介词"
+    ],
+    [
+     6,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "at the river 在河边（交代游泳的地点）"
+  },
+  "3": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Definite Article · 定冠词",
+   "ipa": "/ði/",
+   "mean": "那（只）",
+   "se": "冠词",
+   "lk": [
+    [
+     5,
+     "subject · 主语"
+    ]
+   ]
+  },
+  "4": {
+   "w": "ugly",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/ˈʌɡli/",
+   "mean": "丑的",
+   "se": "定语",
+   "lk": [
+    [
+     5,
+     "subject · 主语"
+    ]
+   ],
+   "ch": "the ugly duckling 丑小鸭"
+  },
+  "5": {
+   "w": "duckling",
+   "pos": "noun",
+   "posL": "Noun · 可数名词",
+   "ipa": "/ˈdʌklɪŋ/",
+   "mean": "小鸭子",
+   "se": "主语",
+   "lk": [
+    [
+     4,
+     "attribute · 定语"
+    ],
+    [
+     6,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "the ugly duckling 丑小鸭"
+  },
+  "6": {
+   "w": "swam",
+   "pos": "verb",
+   "posL": "Verb (Past Tense) · 动词过去式（一般过去时）",
+   "ipa": "/swæm/",
+   "mean": "游泳",
+   "se": "谓语",
+   "lk": [
+    [
+     5,
+     "subject · 主语",
+     "the ugly duckling",
+     "主语"
+    ],
+    [
+     7,
+     "manner adverbial · 方式状语"
+    ]
+   ],
+   "wb": "swim → swam"
+  },
+  "7": {
+   "w": "well,",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/wel/",
+   "mean": "好",
+   "se": "方式状语",
+   "lk": [
+    [
+     6,
+     "predicate · 谓语"
+    ]
+   ],
+   "wb": "good 的副词是 well"
+  },
+  "8": {
+   "w": "just",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/dʒʌst/",
+   "mean": "正好；完全",
+   "se": "状语",
+   "lk": [
+    [
+     9,
+     "preposition · 介词"
+    ],
+    [
+     6,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "just like … 正像……一样"
+  },
+  "9": {
+   "w": "like",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/laɪk/",
+   "mean": "像……一样",
+   "se": "介词",
+   "lk": [
+    [
+     13,
+     "object of a preposition · 介词宾语",
+     "all the other ducklings",
+     "介词宾语"
+    ],
+    [
+     6,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "just like … 正像……一样"
+  },
+  "10": {
+   "w": "all",
+   "pos": "det",
+   "posL": "Quantifier · 数量限定词",
+   "ipa": "/ɔːl/",
+   "mean": "所有的",
+   "se": "限定词",
+   "lk": [
+    [
+     13,
+     "object of a preposition · 介词宾语"
+    ]
+   ],
+   "ch": "all the + 复数名词 所有的……"
+  },
+  "11": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Definite Article · 定冠词",
+   "ipa": "/ði/",
+   "mean": "那些",
+   "se": "冠词",
+   "lk": [
+    [
+     13,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "12": {
+   "w": "other",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/ˈʌðə/",
+   "mean": "其他的",
+   "se": "定语",
+   "lk": [
+    [
+     13,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "13": {
+   "w": "ducklings.",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 可数名词复数",
+   "ipa": "/ˈdʌklɪŋz/",
+   "mean": "小鸭子",
+   "se": "介词宾语",
+   "lk": [
+    [
+     9,
+     "preposition · 介词"
+    ],
+    [
+     10,
+     "determiner · 限定词"
+    ],
+    [
+     12,
+     "attribute · 定语"
+    ]
+   ]
+  },
+  "14": {
+   "w": "But",
+   "pos": "conj",
+   "posL": "Coordinating Conjunction · 并列连词（表转折）",
+   "ipa": "/bʌt/",
+   "mean": "但是（游得一样好，还是被笑）",
+   "se": "连词",
+   "lk": [
+    [
+     6,
+     "predicate · 谓语"
+    ],
+    [
+     19,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "15": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Definite Article · 定冠词",
+   "ipa": "/ði/",
+   "mean": "那些",
+   "se": "冠词",
+   "lk": [
+    [
+     17,
+     "subject · 主语"
+    ]
+   ]
+  },
+  "16": {
+   "w": "other",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/ˈʌðə/",
+   "mean": "其他的",
+   "se": "定语",
+   "lk": [
+    [
+     17,
+     "subject · 主语"
+    ]
+   ]
+  },
+  "17": {
+   "w": "ducklings",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 可数名词复数",
+   "ipa": "/ˈdʌklɪŋz/",
+   "mean": "小鸭子",
+   "se": "主语",
+   "lk": [
+    [
+     16,
+     "attribute · 定语"
+    ],
+    [
+     19,
+     "predicate · 谓语"
+    ],
+    [
+     23,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "18": {
+   "w": "still",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/stɪl/",
+   "mean": "还是；仍然",
+   "se": "状语",
+   "lk": [
+    [
+     19,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "19": {
+   "w": "laughed",
+   "pos": "verb",
+   "posL": "Verb (Past Tense) · 动词过去式（一般过去时）",
+   "ipa": "/lɑːft/",
+   "mean": "嘲笑（和 at 连用）",
+   "se": "谓语",
+   "lk": [
+    [
+     17,
+     "subject · 主语",
+     "the other ducklings",
+     "主语"
+    ],
+    [
+     20,
+     "preposition · 介词"
+    ],
+    [
+     21,
+     "object of a preposition · 介词宾语"
+    ]
+   ],
+   "ch": "laugh at sb. 嘲笑某人",
+   "wb": "laugh + -ed"
+  },
+  "20": {
+   "w": "at",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/ət/",
+   "mean": "（laugh at：嘲笑）",
+   "se": "介词",
+   "lk": [
+    [
+     19,
+     "predicate · 谓语"
+    ],
+    [
+     21,
+     "object of a preposition · 介词宾语"
+    ]
+   ],
+   "ch": "laugh at sb. 嘲笑某人"
+  },
+  "21": {
+   "w": "him",
+   "pos": "pron",
+   "posL": "Object Pronoun · 宾格代词",
+   "ipa": "/hɪm/",
+   "mean": "他（丑小鸭）",
+   "se": "介词宾语",
+   "lk": [
+    [
+     20,
+     "preposition · 介词"
+    ]
+   ],
+   "ch": "laugh at sb. 嘲笑某人"
+  },
+  "22": {
+   "w": "and",
+   "pos": "conj",
+   "posL": "Coordinating Conjunction · 并列连词",
+   "ipa": "/ənd/",
+   "mean": "并且",
+   "se": "连词",
+   "lk": [
+    [
+     19,
+     "predicate · 谓语"
+    ],
+    [
+     23,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "23": {
+   "w": "told",
+   "pos": "verb",
+   "posL": "Verb (Past Tense) · 动词过去式（一般过去时）",
+   "ipa": "/təʊld/",
+   "mean": "叫",
+   "se": "谓语",
+   "lk": [
+    [
+     17,
+     "subject · 主语"
+    ],
+    [
+     24,
+     "object · 宾语"
+    ],
+    [
+     26,
+     "object complement · 宾语补足语",
+     "to go away",
+     "宾语补足语"
+    ]
+   ],
+   "ch": "tell sb. to do sth. 叫某人做某事",
+   "wb": "tell → told"
+  },
+  "24": {
+   "w": "him",
+   "pos": "pron",
+   "posL": "Object Pronoun · 宾格代词",
+   "ipa": "/hɪm/",
+   "mean": "他（丑小鸭）",
+   "se": "宾语",
+   "lk": [
+    [
+     23,
+     "predicate · 谓语"
+    ],
+    [
+     26,
+     "object complement · 宾语补足语",
+     "to go away",
+     "宾语补足语"
+    ]
+   ],
+   "ch": "tell sb. to do sth. 叫某人做某事"
+  },
+  "25": {
+   "w": "to",
+   "pos": "part",
+   "posL": "Infinitive Marker · 不定式符号",
+   "ipa": "/tə/",
+   "mean": "（不定式符号）",
+   "se": "不定式",
+   "lk": [
+    [
+     26,
+     "infinitive · 不定式",
+     "to go away",
+     "宾语补足语"
+    ]
+   ]
+  },
+  "26": {
+   "w": "go",
+   "pos": "verb",
+   "posL": "Verb · 动词原形",
+   "ipa": "/ɡəʊ/",
+   "mean": "走",
+   "se": "宾语补足语",
+   "lk": [
+    [
+     24,
+     "object · 宾语"
+    ],
+    [
+     27,
+     "adverbial · 状语"
+    ]
+   ],
+   "ch": "go away 走开"
+  },
+  "27": {
+   "w": "away.",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/əˈweɪ/",
+   "mean": "离开；走开",
+   "se": "状语",
+   "lk": [
+    [
+     26,
+     "object complement · 宾语补足语"
+    ]
+   ],
+   "ch": "go away 走开"
+  },
+  "28": {
+   "w": "It",
+   "pos": "pron",
+   "posL": "Subject Pronoun · 主格代词",
+   "ipa": "/ɪt/",
+   "mean": "这（被嘲笑、被赶走这件事）",
+   "se": "主语",
+   "lk": [
+    [
+     29,
+     "predicate · 谓语"
+    ],
+    [
+     27,
+     "referent · 指代对象",
+     "laughed at him and told him to go away"
+    ]
+   ]
+  },
+  "29": {
+   "w": "made",
+   "pos": "verb",
+   "posL": "Verb (Past Tense) · 动词过去式（一般过去时）",
+   "ipa": "/meɪd/",
+   "mean": "使",
+   "se": "谓语",
+   "lk": [
+    [
+     28,
+     "subject · 主语"
+    ],
+    [
+     32,
+     "object · 宾语",
+     "the poor duckling",
+     "宾语"
+    ],
+    [
+     34,
+     "object complement · 宾语补足语",
+     "very sad",
+     "宾语补足语"
+    ]
+   ],
+   "ch": "make sb. + 形容词 使某人……",
+   "wb": "make → made"
+  },
+  "30": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Definite Article · 定冠词",
+   "ipa": "/ðə/",
+   "mean": "这（只）",
+   "se": "冠词",
+   "lk": [
+    [
+     32,
+     "object · 宾语"
+    ]
+   ]
+  },
+  "31": {
+   "w": "poor",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/pɔː/",
+   "mean": "可怜的",
+   "se": "定语",
+   "lk": [
+    [
+     32,
+     "object · 宾语"
+    ]
+   ]
+  },
+  "32": {
+   "w": "duckling",
+   "pos": "noun",
+   "posL": "Noun · 可数名词",
+   "ipa": "/ˈdʌklɪŋ/",
+   "mean": "小鸭子",
+   "se": "宾语",
+   "lk": [
+    [
+     29,
+     "predicate · 谓语"
+    ],
+    [
+     34,
+     "object complement · 宾语补足语",
+     "very sad",
+     "宾语补足语"
+    ]
+   ],
+   "ch": "make sb. + 形容词 使某人……"
+  },
+  "33": {
+   "w": "very",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/ˈveri/",
+   "mean": "非常",
+   "se": "状语",
+   "lk": [
+    [
+     34,
+     "object complement · 宾语补足语"
+    ]
+   ]
+  },
+  "34": {
+   "w": "sad,",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/sæd/",
+   "mean": "难过的",
+   "se": "宾语补足语",
+   "lk": [
+    [
+     32,
+     "object · 宾语",
+     "the poor duckling",
+     "宾语"
+    ],
+    [
+     29,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "make sb. + 形容词 使某人……"
+  },
+  "35": {
+   "w": "so",
+   "pos": "conj",
+   "posL": "Coordinating Conjunction · 并列连词（表结果）",
+   "ipa": "/səʊ/",
+   "mean": "所以（前面是原因，后面是结果）",
+   "se": "连词",
+   "lk": [
+    [
+     34,
+     "object complement · 宾语补足语",
+     "very sad",
+     "宾语补足语"
+    ],
+    [
+     37,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "36": {
+   "w": "he",
+   "pos": "pron",
+   "posL": "Subject Pronoun · 主格代词",
+   "ipa": "/hiː/",
+   "mean": "他（丑小鸭）",
+   "se": "主语",
+   "lk": [
+    [
+     37,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "37": {
+   "w": "decided",
+   "pos": "verb",
+   "posL": "Verb (Past Tense) · 动词过去式（一般过去时）",
+   "ipa": "/dɪˈsaɪdɪd/",
+   "mean": "决定",
+   "se": "谓语",
+   "lk": [
+    [
+     36,
+     "subject · 主语"
+    ],
+    [
+     39,
+     "object · 宾语",
+     "to search for a new home",
+     "宾语"
+    ]
+   ],
+   "ch": "decide to do sth. 决定做某事",
+   "wb": "decide + -d"
+  },
+  "38": {
+   "w": "to",
+   "pos": "part",
+   "posL": "Infinitive Marker · 不定式符号",
+   "ipa": "/tə/",
+   "mean": "（不定式符号）",
+   "se": "不定式",
+   "lk": [
+    [
+     39,
+     "infinitive · 不定式",
+     "to search for a new home",
+     "宾语"
+    ]
+   ],
+   "ch": "decide to do sth. 决定做某事"
+  },
+  "39": {
+   "w": "search",
+   "pos": "verb",
+   "posL": "Verb · 动词原形",
+   "ipa": "/sɜːtʃ/",
+   "mean": "寻找",
+   "se": "宾语",
+   "lk": [
+    [
+     37,
+     "predicate · 谓语"
+    ],
+    [
+     40,
+     "preposition · 介词"
+    ],
+    [
+     43,
+     "object of a preposition · 介词宾语",
+     "a new home",
+     "介词宾语"
+    ]
+   ],
+   "ch": "search for … 寻找……"
+  },
+  "40": {
+   "w": "for",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/fə/",
+   "mean": "（search for：寻找）",
+   "se": "介词",
+   "lk": [
+    [
+     39,
+     "object · 宾语"
+    ],
+    [
+     43,
+     "object of a preposition · 介词宾语"
+    ]
+   ],
+   "ch": "search for … 寻找……"
+  },
+  "41": {
+   "w": "a",
+   "pos": "det",
+   "posL": "Indefinite Article · 不定冠词",
+   "ipa": "/ə/",
+   "mean": "一个",
+   "se": "冠词",
+   "lk": [
+    [
+     43,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "42": {
+   "w": "new",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/njuː/",
+   "mean": "新的",
+   "se": "定语",
+   "lk": [
+    [
+     43,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "43": {
+   "w": "home.",
+   "pos": "noun",
+   "posL": "Noun · 可数名词",
+   "ipa": "/həʊm/",
+   "mean": "家",
+   "se": "介词宾语",
+   "lk": [
+    [
+     40,
+     "preposition · 介词"
+    ],
+    [
+     42,
+     "attribute · 定语"
+    ]
+   ],
+   "ch": "search for … 寻找……"
+  },
+  "44": {
+   "w": "He",
+   "pos": "pron",
+   "posL": "Subject Pronoun · 主格代词",
+   "ipa": "/hiː/",
+   "mean": "他（丑小鸭）",
+   "se": "主语",
+   "lk": [
+    [
+     45,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "45": {
+   "w": "met",
+   "pos": "verb",
+   "posL": "Verb (Past Tense) · 动词过去式（一般过去时）",
+   "ipa": "/met/",
+   "mean": "遇见",
+   "se": "谓语",
+   "lk": [
+    [
+     44,
+     "subject · 主语"
+    ],
+    [
+     48,
+     "object · 宾语",
+     "many other birds",
+     "宾语"
+    ]
+   ],
+   "wb": "meet → met"
+  },
+  "46": {
+   "w": "many",
+   "pos": "det",
+   "posL": "Quantifier · 数量限定词",
+   "ipa": "/ˈmeni/",
+   "mean": "许多",
+   "se": "限定词",
+   "lk": [
+    [
+     48,
+     "object · 宾语"
+    ]
+   ]
+  },
+  "47": {
+   "w": "other",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/ˈʌðə/",
+   "mean": "别的",
+   "se": "定语",
+   "lk": [
+    [
+     48,
+     "object · 宾语"
+    ]
+   ]
+  },
+  "48": {
+   "w": "birds,",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 可数名词复数",
+   "ipa": "/bɜːdz/",
+   "mean": "鸟",
+   "se": "宾语",
+   "lk": [
+    [
+     45,
+     "predicate · 谓语"
+    ],
+    [
+     46,
+     "determiner · 限定词"
+    ],
+    [
+     47,
+     "attribute · 定语"
+    ]
+   ]
+  },
+  "49": {
+   "w": "but",
+   "pos": "conj",
+   "posL": "Coordinating Conjunction · 并列连词（表转折）",
+   "ipa": "/bʌt/",
+   "mean": "但是",
+   "se": "连词",
+   "lk": [
+    [
+     45,
+     "predicate · 谓语"
+    ],
+    [
+     53,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "50": {
+   "w": "all",
+   "pos": "pron",
+   "posL": "Indefinite Pronoun · 不定代词",
+   "ipa": "/ɔːl/",
+   "mean": "全部；都",
+   "se": "主语",
+   "lk": [
+    [
+     52,
+     "attribute · 定语",
+     "of them",
+     "定语"
+    ],
+    [
+     53,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "all of them 他们全都"
+  },
+  "51": {
+   "w": "of",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/əv/",
+   "mean": "……当中的",
+   "se": "介词",
+   "lk": [
+    [
+     52,
+     "object of a preposition · 介词宾语"
+    ],
+    [
+     50,
+     "subject · 主语"
+    ]
+   ],
+   "ch": "all of them 他们全都"
+  },
+  "52": {
+   "w": "them",
+   "pos": "pron",
+   "posL": "Object Pronoun · 宾格代词",
+   "ipa": "/ðəm/",
+   "mean": "他们（那些鸟）",
+   "se": "介词宾语",
+   "lk": [
+    [
+     51,
+     "preposition · 介词"
+    ],
+    [
+     48,
+     "referent · 指代对象",
+     "many other birds"
+    ]
+   ],
+   "ch": "all of them 他们全都"
+  },
+  "53": {
+   "w": "thought",
+   "pos": "verb",
+   "posL": "Verb (Past Tense) · 动词过去式（一般过去时）",
+   "ipa": "/θɔːt/",
+   "mean": "认为",
+   "se": "谓语",
+   "lk": [
+    [
+     50,
+     "subject · 主语",
+     "all of them",
+     "主语"
+    ],
+    [
+     58,
+     "object clause · 宾语从句",
+     "that he was ugly too",
+     "宾语从句"
+    ]
+   ],
+   "ch": "think that … 认为……",
+   "wb": "think → thought"
+  },
+  "54": {
+   "w": "that",
+   "pos": "conj",
+   "posL": "Subordinating Conjunction · 从属连词",
+   "ipa": "/ðət/",
+   "mean": "（引出宾语从句，本身不译）",
+   "se": "连词",
+   "lk": [
+    [
+     58,
+     "object clause · 宾语从句",
+     "that he was ugly too",
+     "宾语从句"
+    ],
+    [
+     53,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "think that … 认为……"
+  },
+  "55": {
+   "w": "he",
+   "pos": "pron",
+   "posL": "Subject Pronoun · 主格代词",
+   "ipa": "/hiː/",
+   "mean": "他（丑小鸭）",
+   "se": "主语",
+   "lk": [
+    [
+     56,
+     "linking verb · 系动词"
+    ],
+    [
+     57,
+     "predicative · 表语"
+    ]
+   ]
+  },
+  "56": {
+   "w": "was",
+   "pos": "verb",
+   "posL": "Linking Verb (Past Tense) · 系动词过去式（一般过去时）",
+   "ipa": "/wəz/",
+   "mean": "是",
+   "se": "系动词",
+   "lk": [
+    [
+     55,
+     "subject · 主语"
+    ],
+    [
+     57,
+     "predicative · 表语"
+    ]
+   ],
+   "wb": "is → was"
+  },
+  "57": {
+   "w": "ugly",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/ˈʌɡli/",
+   "mean": "丑的",
+   "se": "表语",
+   "lk": [
+    [
+     56,
+     "linking verb · 系动词"
+    ],
+    [
+     55,
+     "subject · 主语"
+    ]
+   ]
+  },
+  "58": {
+   "w": "too.",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/tuː/",
+   "mean": "也（和那些小鸭想的一样）",
+   "se": "状语",
+   "lk": [
+    [
+     57,
+     "predicative · 表语"
+    ]
+   ],
+   "ch": "too 放在句末，意思是“也”"
+  },
+  "59": {
+   "w": "They",
+   "pos": "pron",
+   "posL": "Subject Pronoun · 主格代词",
+   "ipa": "/ðeɪ/",
+   "mean": "他们（那些鸟）",
+   "se": "主语",
+   "lk": [
+    [
+     60,
+     "auxiliary verb · 助动词"
+    ],
+    [
+     62,
+     "predicate · 谓语"
+    ],
+    [
+     48,
+     "referent · 指代对象",
+     "many other birds"
+    ]
+   ]
+  },
+  "60": {
+   "w": "did",
+   "pos": "aux",
+   "posL": "Auxiliary Verb · 助动词（一般过去时）",
+   "ipa": "/dɪd/",
+   "mean": "（和 not 一起表示过去“不”）",
+   "se": "助动词",
+   "lk": [
+    [
+     61,
+     "adverbial · 状语"
+    ],
+    [
+     62,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "did not + 动词原形：一般过去时的否定"
+  },
+  "61": {
+   "w": "not",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/nɒt/",
+   "mean": "不",
+   "se": "状语",
+   "lk": [
+    [
+     60,
+     "auxiliary verb · 助动词"
+    ],
+    [
+     62,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "did not + 动词原形：一般过去时的否定"
+  },
+  "62": {
+   "w": "want",
+   "pos": "verb",
+   "posL": "Verb · 动词原形",
+   "ipa": "/wɒnt/",
+   "mean": "想要",
+   "se": "谓语",
+   "lk": [
+    [
+     59,
+     "subject · 主语"
+    ],
+    [
+     60,
+     "auxiliary verb · 助动词"
+    ],
+    [
+     63,
+     "object · 宾语"
+    ],
+    [
+     65,
+     "object complement · 宾语补足语",
+     "to live with them",
+     "宾语补足语"
+    ]
+   ],
+   "ch": "want sb. to do sth. 想要某人做某事"
+  },
+  "63": {
+   "w": "him",
+   "pos": "pron",
+   "posL": "Object Pronoun · 宾格代词",
+   "ipa": "/hɪm/",
+   "mean": "他（丑小鸭）",
+   "se": "宾语",
+   "lk": [
+    [
+     62,
+     "predicate · 谓语"
+    ],
+    [
+     65,
+     "object complement · 宾语补足语",
+     "to live with them",
+     "宾语补足语"
+    ]
+   ],
+   "ch": "want sb. to do sth. 想要某人做某事"
+  },
+  "64": {
+   "w": "to",
+   "pos": "part",
+   "posL": "Infinitive Marker · 不定式符号",
+   "ipa": "/tə/",
+   "mean": "（不定式符号）",
+   "se": "不定式",
+   "lk": [
+    [
+     65,
+     "infinitive · 不定式",
+     "to live with them",
+     "宾语补足语"
+    ]
+   ]
+  },
+  "65": {
+   "w": "live",
+   "pos": "verb",
+   "posL": "Verb · 动词原形",
+   "ipa": "/lɪv/",
+   "mean": "居住",
+   "se": "宾语补足语",
+   "lk": [
+    [
+     63,
+     "object · 宾语"
+    ],
+    [
+     66,
+     "preposition · 介词"
+    ],
+    [
+     67,
+     "object of a preposition · 介词宾语"
+    ]
+   ],
+   "ch": "live with sb. 和某人一起生活"
+  },
+  "66": {
+   "w": "with",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/wɪð/",
+   "mean": "和……一起",
+   "se": "介词",
+   "lk": [
+    [
+     67,
+     "object of a preposition · 介词宾语"
+    ],
+    [
+     65,
+     "object complement · 宾语补足语"
+    ]
+   ],
+   "ch": "live with sb. 和某人一起生活"
+  },
+  "67": {
+   "w": "them.",
+   "pos": "pron",
+   "posL": "Object Pronoun · 宾格代词",
+   "ipa": "/ðəm/",
+   "mean": "他们（那些鸟自己）",
+   "se": "介词宾语",
+   "lk": [
+    [
+     66,
+     "preposition · 介词"
+    ],
+    [
+     59,
+     "referent · 指代对象"
+    ]
+   ]
+  }
+ },
+ "p3": {
+  "0": {
+   "w": "One",
+   "pos": "num",
+   "posL": "Numeral · 数词",
+   "ipa": "/wʌn/",
+   "mean": "某一（天）",
+   "se": "定语",
+   "lk": [
+    [
+     1,
+     "time adverbial · 时间状语"
+    ]
+   ],
+   "ch": "one day 有一天（讲故事常用）"
+  },
+  "1": {
+   "w": "day,",
+   "pos": "noun",
+   "posL": "Noun · 可数名词",
+   "ipa": "/deɪ/",
+   "mean": "天",
+   "se": "时间状语",
+   "lk": [
+    [
+     0,
+     "attribute · 定语"
+    ],
+    [
+     4,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "one day 有一天（讲故事常用）"
+  },
+  "2": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Definite Article · 定冠词",
+   "ipa": "/ðə/",
+   "mean": "那（只）",
+   "se": "冠词",
+   "lk": [
+    [
+     3,
+     "subject · 主语"
+    ]
+   ]
+  },
+  "3": {
+   "w": "duckling",
+   "pos": "noun",
+   "posL": "Noun · 可数名词",
+   "ipa": "/ˈdʌklɪŋ/",
+   "mean": "小鸭子（丑小鸭）",
+   "se": "主语",
+   "lk": [
+    [
+     4,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "4": {
+   "w": "met",
+   "pos": "verb",
+   "posL": "Verb (Past Tense) · 动词过去式（一般过去时）",
+   "ipa": "/met/",
+   "mean": "遇见",
+   "se": "谓语",
+   "lk": [
+    [
+     3,
+     "subject · 主语",
+     "the duckling",
+     "主语"
+    ],
+    [
+     9,
+     "object · 宾语",
+     "a cat and a hen",
+     "宾语"
+    ]
+   ],
+   "wb": "meet → met"
+  },
+  "5": {
+   "w": "a",
+   "pos": "det",
+   "posL": "Indefinite Article · 不定冠词",
+   "ipa": "/ə/",
+   "mean": "一（只）",
+   "se": "冠词",
+   "lk": [
+    [
+     6,
+     "object · 宾语"
+    ]
+   ]
+  },
+  "6": {
+   "w": "cat",
+   "pos": "noun",
+   "posL": "Noun · 可数名词",
+   "ipa": "/kæt/",
+   "mean": "猫",
+   "se": "宾语",
+   "lk": [
+    [
+     4,
+     "predicate · 谓语"
+    ],
+    [
+     7,
+     "conjunction · 连词"
+    ],
+    [
+     9,
+     "object · 宾语"
+    ]
+   ]
+  },
+  "7": {
+   "w": "and",
+   "pos": "conj",
+   "posL": "Coordinating Conjunction · 并列连词",
+   "ipa": "/ənd/",
+   "mean": "和",
+   "se": "连词",
+   "lk": [
+    [
+     6,
+     "object · 宾语"
+    ],
+    [
+     9,
+     "object · 宾语"
+    ]
+   ]
+  },
+  "8": {
+   "w": "a",
+   "pos": "det",
+   "posL": "Indefinite Article · 不定冠词",
+   "ipa": "/ə/",
+   "mean": "一（只）",
+   "se": "冠词",
+   "lk": [
+    [
+     9,
+     "object · 宾语"
+    ]
+   ]
+  },
+  "9": {
+   "w": "hen.",
+   "pos": "noun",
+   "posL": "Noun · 可数名词",
+   "ipa": "/hen/",
+   "mean": "母鸡",
+   "se": "宾语",
+   "lk": [
+    [
+     4,
+     "predicate · 谓语"
+    ],
+    [
+     7,
+     "conjunction · 连词"
+    ],
+    [
+     6,
+     "object · 宾语"
+    ]
+   ]
+  },
+  "10": {
+   "w": "“May",
+   "pos": "aux",
+   "posL": "Modal Verb · 情态动词（请求许可）",
+   "ipa": "/meɪ/",
+   "mean": "可以（礼貌地请求）",
+   "se": "情态动词",
+   "lk": [
+    [
+     11,
+     "subject · 主语"
+    ],
+    [
+     12,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "May I …? 我可以……吗？（比 Can I …? 客气）"
+  },
+  "11": {
+   "w": "I",
+   "pos": "pron",
+   "posL": "Subject Pronoun · 主格代词",
+   "ipa": "/aɪ/",
+   "mean": "我（丑小鸭）",
+   "se": "主语",
+   "lk": [
+    [
+     10,
+     "modal verb · 情态动词"
+    ],
+    [
+     12,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "12": {
+   "w": "stay",
+   "pos": "verb",
+   "posL": "Verb · 动词原形",
+   "ipa": "/steɪ/",
+   "mean": "留下来",
+   "se": "谓语",
+   "lk": [
+    [
+     11,
+     "subject · 主语"
+    ],
+    [
+     10,
+     "modal verb · 情态动词"
+    ],
+    [
+     14,
+     "object of a preposition · 介词宾语"
+    ]
+   ],
+   "ch": "stay with sb. 和某人待在一起"
+  },
+  "13": {
+   "w": "with",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/wɪð/",
+   "mean": "和……一起",
+   "se": "介词",
+   "lk": [
+    [
+     14,
+     "object of a preposition · 介词宾语"
+    ],
+    [
+     12,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "stay with sb. 和某人待在一起"
+  },
+  "14": {
+   "w": "you?”",
+   "pos": "pron",
+   "posL": "Object Pronoun · 宾格代词",
+   "ipa": "/juː/",
+   "mean": "你们（猫和母鸡）",
+   "se": "介词宾语",
+   "lk": [
+    [
+     13,
+     "preposition · 介词"
+    ]
+   ],
+   "ch": "stay with sb. 和某人待在一起"
+  },
+  "15": {
+   "w": "he",
+   "pos": "pron",
+   "posL": "Subject Pronoun · 主格代词",
+   "ipa": "/hiː/",
+   "mean": "他（丑小鸭）",
+   "se": "主语",
+   "lk": [
+    [
+     16,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "16": {
+   "w": "asked",
+   "pos": "verb",
+   "posL": "Verb (Past Tense) · 动词过去式（一般过去时）",
+   "ipa": "/ɑːskt/",
+   "mean": "问",
+   "se": "谓语",
+   "lk": [
+    [
+     15,
+     "subject · 主语"
+    ],
+    [
+     17,
+     "manner adverbial · 方式状语"
+    ],
+    [
+     14,
+     "direct speech · 直接引语",
+     "May I stay with you",
+     "直接引语"
+    ]
+   ],
+   "ch": "asked 是 ask 的过去式；May I …? 用来礼貌地请求许可",
+   "wb": "ask + -ed"
+  },
+  "17": {
+   "w": "hopefully.",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/ˈhəʊpfəli/",
+   "mean": "满怀希望地",
+   "se": "方式状语",
+   "lk": [
+    [
+     16,
+     "predicate · 谓语"
+    ]
+   ],
+   "wb": "hope + -ful（充满……的）+ -ly（……地）"
+  },
+  "18": {
+   "w": "But",
+   "pos": "conj",
+   "posL": "Coordinating Conjunction · 并列连词（表转折）",
+   "ipa": "/bʌt/",
+   "mean": "但是",
+   "se": "连词",
+   "lk": [
+    [
+     16,
+     "predicate · 谓语"
+    ],
+    [
+     22,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "19": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Definite Article · 定冠词",
+   "ipa": "/ðə/",
+   "mean": "这",
+   "se": "冠词",
+   "lk": [
+    [
+     21,
+     "subject · 主语"
+    ]
+   ]
+  },
+  "20": {
+   "w": "two",
+   "pos": "num",
+   "posL": "Numeral · 数词",
+   "ipa": "/tuː/",
+   "mean": "两（只）",
+   "se": "定语",
+   "lk": [
+    [
+     21,
+     "subject · 主语"
+    ]
+   ]
+  },
+  "21": {
+   "w": "animals",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 可数名词复数",
+   "ipa": "/ˈænɪmlz/",
+   "mean": "动物（指猫和母鸡）",
+   "se": "主语",
+   "lk": [
+    [
+     20,
+     "attribute · 定语"
+    ],
+    [
+     22,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "22": {
+   "w": "said",
+   "pos": "verb",
+   "posL": "Verb (Past Tense) · 动词过去式（一般过去时）",
+   "ipa": "/sed/",
+   "mean": "说",
+   "se": "谓语",
+   "lk": [
+    [
+     21,
+     "subject · 主语",
+     "the two animals",
+     "主语"
+    ],
+    [
+     23,
+     "object · 宾语"
+    ]
+   ],
+   "ch": "say no 说不；拒绝",
+   "wb": "say → said"
+  },
+  "23": {
+   "w": "no.",
+   "pos": "noun",
+   "posL": "Noun · 可数名词",
+   "ipa": "/nəʊ/",
+   "mean": "不（拒绝）",
+   "se": "宾语",
+   "lk": [
+    [
+     22,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "say no 说不；拒绝"
+  },
+  "24": {
+   "w": "They",
+   "pos": "pron",
+   "posL": "Subject Pronoun · 主格代词",
+   "ipa": "/ðeɪ/",
+   "mean": "它们（猫和母鸡）",
+   "se": "主语",
+   "lk": [
+    [
+     25,
+     "auxiliary verb · 助动词"
+    ],
+    [
+     27,
+     "predicate · 谓语"
+    ],
+    [
+     21,
+     "referent · 指代对象",
+     "the two animals"
+    ]
+   ]
+  },
+  "25": {
+   "w": "did",
+   "pos": "aux",
+   "posL": "Auxiliary Verb · 助动词（一般过去时）",
+   "ipa": "/dɪd/",
+   "mean": "（和 not 一起表示过去“不”）",
+   "se": "助动词",
+   "lk": [
+    [
+     26,
+     "adverbial · 状语"
+    ],
+    [
+     27,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "did not + 动词原形：一般过去时的否定"
+  },
+  "26": {
+   "w": "not",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/nɒt/",
+   "mean": "不",
+   "se": "状语",
+   "lk": [
+    [
+     25,
+     "auxiliary verb · 助动词"
+    ],
+    [
+     27,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "did not + 动词原形：一般过去时的否定"
+  },
+  "27": {
+   "w": "like",
+   "pos": "verb",
+   "posL": "Verb · 动词原形",
+   "ipa": "/laɪk/",
+   "mean": "喜欢",
+   "se": "谓语",
+   "lk": [
+    [
+     24,
+     "subject · 主语"
+    ],
+    [
+     25,
+     "auxiliary verb · 助动词"
+    ],
+    [
+     28,
+     "object · 宾语"
+    ]
+   ]
+  },
+  "28": {
+   "w": "him",
+   "pos": "pron",
+   "posL": "Object Pronoun · 宾格代词",
+   "ipa": "/hɪm/",
+   "mean": "他（丑小鸭）",
+   "se": "宾语",
+   "lk": [
+    [
+     27,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "29": {
+   "w": "because",
+   "pos": "conj",
+   "posL": "Subordinating Conjunction · 从属连词",
+   "ipa": "/bɪˈkɒz/",
+   "mean": "因为（引出原因）",
+   "se": "连词",
+   "lk": [
+    [
+     27,
+     "predicate · 谓语"
+    ],
+    [
+     33,
+     "reason adverbial · 原因状语",
+     "because he could not purr or lay eggs",
+     "原因状语"
+    ]
+   ],
+   "ch": "because + 句子 因为……"
+  },
+  "30": {
+   "w": "he",
+   "pos": "pron",
+   "posL": "Subject Pronoun · 主格代词",
+   "ipa": "/hiː/",
+   "mean": "他（丑小鸭）",
+   "se": "主语",
+   "lk": [
+    [
+     31,
+     "modal verb · 情态动词"
+    ],
+    [
+     33,
+     "predicate · 谓语"
+    ],
+    [
+     35,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "31": {
+   "w": "could",
+   "pos": "aux",
+   "posL": "Modal Verb (Past) · 情态动词（can 的过去式）",
+   "ipa": "/kʊd/",
+   "mean": "能",
+   "se": "情态动词",
+   "lk": [
+    [
+     30,
+     "subject · 主语"
+    ],
+    [
+     32,
+     "adverbial · 状语"
+    ],
+    [
+     33,
+     "predicate · 谓语"
+    ],
+    [
+     35,
+     "predicate · 谓语"
+    ]
+   ],
+   "wb": "can → could"
+  },
+  "32": {
+   "w": "not",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/nɒt/",
+   "mean": "不",
+   "se": "状语",
+   "lk": [
+    [
+     31,
+     "modal verb · 情态动词"
+    ],
+    [
+     33,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "not … or … 既不……也不……"
+  },
+  "33": {
+   "w": "purr",
+   "pos": "verb",
+   "posL": "Verb · 动词原形",
+   "ipa": "/pɜː/",
+   "mean": "（猫）打呼噜",
+   "se": "谓语",
+   "lk": [
+    [
+     30,
+     "subject · 主语"
+    ],
+    [
+     31,
+     "modal verb · 情态动词"
+    ],
+    [
+     34,
+     "conjunction · 连词"
+    ],
+    [
+     35,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "34": {
+   "w": "or",
+   "pos": "conj",
+   "posL": "Coordinating Conjunction · 并列连词",
+   "ipa": "/ɔː/",
+   "mean": "也不（not … or …）",
+   "se": "连词",
+   "lk": [
+    [
+     33,
+     "predicate · 谓语"
+    ],
+    [
+     35,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "not … or … 既不……也不……"
+  },
+  "35": {
+   "w": "lay",
+   "pos": "verb",
+   "posL": "Verb · 动词原形",
+   "ipa": "/leɪ/",
+   "mean": "下（蛋）",
+   "se": "谓语",
+   "lk": [
+    [
+     30,
+     "subject · 主语"
+    ],
+    [
+     31,
+     "modal verb · 情态动词"
+    ],
+    [
+     36,
+     "object · 宾语"
+    ]
+   ],
+   "ch": "lay eggs 下蛋"
+  },
+  "36": {
+   "w": "eggs!",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 可数名词复数",
+   "ipa": "/eɡz/",
+   "mean": "蛋",
+   "se": "宾语",
+   "lk": [
+    [
+     35,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "lay eggs 下蛋"
+  }
+ },
+ "p4": {
+  "0": {
+   "w": "Some",
+   "pos": "det",
+   "posL": "Quantifier · 数量限定词",
+   "ipa": "/sʌm/",
+   "mean": "几（天）",
+   "se": "限定词",
+   "lk": [
+    [
+     1,
+     "time adverbial · 时间状语"
+    ]
+   ],
+   "ch": "some days later 几天以后"
+  },
+  "1": {
+   "w": "days",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 可数名词复数",
+   "ipa": "/deɪz/",
+   "mean": "天",
+   "se": "时间状语",
+   "lk": [
+    [
+     0,
+     "determiner · 限定词"
+    ],
+    [
+     2,
+     "time adverbial · 时间状语"
+    ],
+    [
+     6,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "some days later 几天以后"
+  },
+  "2": {
+   "w": "later,",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/ˈleɪtə/",
+   "mean": "……以后",
+   "se": "时间状语",
+   "lk": [
+    [
+     1,
+     "time adverbial · 时间状语"
+    ],
+    [
+     6,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "some days later 几天以后"
+  },
+  "3": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Definite Article · 定冠词",
+   "ipa": "/ði/",
+   "mean": "那（只）",
+   "se": "冠词",
+   "lk": [
+    [
+     5,
+     "subject · 主语"
+    ]
+   ]
+  },
+  "4": {
+   "w": "ugly",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/ˈʌɡli/",
+   "mean": "丑的",
+   "se": "定语",
+   "lk": [
+    [
+     5,
+     "subject · 主语"
+    ]
+   ],
+   "ch": "the ugly duckling 丑小鸭"
+  },
+  "5": {
+   "w": "duckling",
+   "pos": "noun",
+   "posL": "Noun · 可数名词",
+   "ipa": "/ˈdʌklɪŋ/",
+   "mean": "小鸭子",
+   "se": "主语",
+   "lk": [
+    [
+     4,
+     "attribute · 定语"
+    ],
+    [
+     6,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "the ugly duckling 丑小鸭"
+  },
+  "6": {
+   "w": "came",
+   "pos": "verb",
+   "posL": "Verb (Past Tense) · 动词过去式（一般过去时）",
+   "ipa": "/keɪm/",
+   "mean": "来",
+   "se": "谓语",
+   "lk": [
+    [
+     5,
+     "subject · 主语",
+     "the ugly duckling",
+     "主语"
+    ],
+    [
+     9,
+     "place adverbial · 地点状语",
+     "to a lake",
+     "地点状语"
+    ]
+   ],
+   "ch": "come to … 来到……",
+   "wb": "come → came"
+  },
+  "7": {
+   "w": "to",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/tə/",
+   "mean": "到",
+   "se": "介词",
+   "lk": [
+    [
+     9,
+     "object of a preposition · 介词宾语"
+    ],
+    [
+     6,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "come to … 来到……"
+  },
+  "8": {
+   "w": "a",
+   "pos": "det",
+   "posL": "Indefinite Article · 不定冠词",
+   "ipa": "/ə/",
+   "mean": "一（个）",
+   "se": "冠词",
+   "lk": [
+    [
+     9,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "9": {
+   "w": "lake.",
+   "pos": "noun",
+   "posL": "Noun · 可数名词",
+   "ipa": "/leɪk/",
+   "mean": "湖",
+   "se": "介词宾语",
+   "lk": [
+    [
+     7,
+     "preposition · 介词"
+    ]
+   ],
+   "ch": "come to … 来到……"
+  },
+  "10": {
+   "w": "There,",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/ðeə/",
+   "mean": "在那里（湖边）",
+   "se": "地点状语",
+   "lk": [
+    [
+     12,
+     "predicate · 谓语"
+    ],
+    [
+     9,
+     "referent · 指代对象",
+     "a lake"
+    ]
+   ]
+  },
+  "11": {
+   "w": "he",
+   "pos": "pron",
+   "posL": "Subject Pronoun · 主格代词",
+   "ipa": "/hiː/",
+   "mean": "他（丑小鸭）",
+   "se": "主语",
+   "lk": [
+    [
+     12,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "12": {
+   "w": "saw",
+   "pos": "verb",
+   "posL": "Verb (Past Tense) · 动词过去式（一般过去时）",
+   "ipa": "/sɔː/",
+   "mean": "看见",
+   "se": "谓语",
+   "lk": [
+    [
+     11,
+     "subject · 主语"
+    ],
+    [
+     15,
+     "object · 宾语",
+     "three beautiful swans",
+     "宾语"
+    ]
+   ],
+   "wb": "see → saw"
+  },
+  "13": {
+   "w": "three",
+   "pos": "num",
+   "posL": "Numeral · 数词",
+   "ipa": "/θriː/",
+   "mean": "三（只）",
+   "se": "定语",
+   "lk": [
+    [
+     15,
+     "object · 宾语"
+    ]
+   ]
+  },
+  "14": {
+   "w": "beautiful",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/ˈbjuːtɪfl/",
+   "mean": "美丽的",
+   "se": "定语",
+   "lk": [
+    [
+     15,
+     "object · 宾语"
+    ]
+   ],
+   "wb": "beauty + -ful → beautiful"
+  },
+  "15": {
+   "w": "swans",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 可数名词复数",
+   "ipa": "/swɒnz/",
+   "mean": "天鹅",
+   "se": "宾语",
+   "lk": [
+    [
+     12,
+     "predicate · 谓语"
+    ],
+    [
+     13,
+     "attribute · 定语"
+    ],
+    [
+     14,
+     "attribute · 定语"
+    ],
+    [
+     21,
+     "attribute · 定语",
+     "with long necks and white feathers",
+     "定语"
+    ]
+   ]
+  },
+  "16": {
+   "w": "with",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/wɪð/",
+   "mean": "有；带着",
+   "se": "介词",
+   "lk": [
+    [
+     15,
+     "object · 宾语"
+    ],
+    [
+     18,
+     "object of a preposition · 介词宾语"
+    ],
+    [
+     21,
+     "object of a preposition · 介词宾语"
+    ]
+   ],
+   "ch": "with … 有……的（说明长什么样）"
+  },
+  "17": {
+   "w": "long",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/lɒŋ/",
+   "mean": "长的",
+   "se": "定语",
+   "lk": [
+    [
+     18,
+     "object of a preposition · 介词宾语"
+    ]
+   ],
+   "ch": "long necks 长脖子"
+  },
+  "18": {
+   "w": "necks",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 可数名词复数",
+   "ipa": "/neks/",
+   "mean": "脖子",
+   "se": "介词宾语",
+   "lk": [
+    [
+     16,
+     "preposition · 介词"
+    ],
+    [
+     17,
+     "attribute · 定语"
+    ]
+   ],
+   "ch": "long necks 长脖子"
+  },
+  "19": {
+   "w": "and",
+   "pos": "conj",
+   "posL": "Coordinating Conjunction · 并列连词",
+   "ipa": "/ənd/",
+   "mean": "和",
+   "se": "连词",
+   "lk": [
+    [
+     18,
+     "object of a preposition · 介词宾语"
+    ],
+    [
+     21,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "20": {
+   "w": "white",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/waɪt/",
+   "mean": "白色的",
+   "se": "定语",
+   "lk": [
+    [
+     21,
+     "object of a preposition · 介词宾语"
+    ]
+   ],
+   "ch": "white feathers 白羽毛"
+  },
+  "21": {
+   "w": "feathers.",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 可数名词复数",
+   "ipa": "/ˈfeðəz/",
+   "mean": "羽毛",
+   "se": "介词宾语",
+   "lk": [
+    [
+     16,
+     "preposition · 介词"
+    ],
+    [
+     20,
+     "attribute · 定语"
+    ]
+   ],
+   "ch": "white feathers 白羽毛"
+  },
+  "22": {
+   "w": "“I",
+   "pos": "pron",
+   "posL": "Subject Pronoun · 主格代词",
+   "ipa": "/aɪ/",
+   "mean": "我（丑小鸭）",
+   "se": "主语",
+   "lk": [
+    [
+     23,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "wish 后用过去式，表达他当时觉得难以实现的愿望"
+  },
+  "23": {
+   "w": "wish",
+   "pos": "verb",
+   "posL": "Verb (Present Tense) · 动词（一般现在时）",
+   "ipa": "/wɪʃ/",
+   "mean": "但愿",
+   "se": "谓语",
+   "lk": [
+    [
+     22,
+     "subject · 主语"
+    ],
+    [
+     27,
+     "object clause · 宾语从句",
+     "I looked like you",
+     "宾语从句"
+    ]
+   ],
+   "ch": "wish 后用过去式，表达他当时觉得难以实现的愿望"
+  },
+  "24": {
+   "w": "I",
+   "pos": "pron",
+   "posL": "Subject Pronoun · 主格代词",
+   "ipa": "/aɪ/",
+   "mean": "我（丑小鸭）",
+   "se": "主语",
+   "lk": [
+    [
+     25,
+     "linking verb · 系动词"
+    ],
+    [
+     27,
+     "predicative · 表语",
+     "like you",
+     "表语"
+    ]
+   ]
+  },
+  "25": {
+   "w": "looked",
+   "pos": "verb",
+   "posL": "Linking Verb (Past Form) · 系动词过去式（用在 wish 后面）",
+   "ipa": "/lʊkt/",
+   "mean": "看起来（他希望自己长得像天鹅）",
+   "se": "系动词",
+   "lk": [
+    [
+     24,
+     "subject · 主语"
+    ],
+    [
+     27,
+     "predicative · 表语",
+     "like you",
+     "表语"
+    ]
+   ],
+   "ch": "look like … 看起来像……"
+  },
+  "26": {
+   "w": "like",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/laɪk/",
+   "mean": "像",
+   "se": "介词",
+   "lk": [
+    [
+     27,
+     "object of a preposition · 介词宾语"
+    ],
+    [
+     25,
+     "linking verb · 系动词"
+    ]
+   ],
+   "ch": "look like … 看起来像……"
+  },
+  "27": {
+   "w": "you!”",
+   "pos": "pron",
+   "posL": "Object Pronoun · 宾格代词",
+   "ipa": "/juː/",
+   "mean": "你们（三只天鹅）",
+   "se": "介词宾语",
+   "lk": [
+    [
+     26,
+     "preposition · 介词"
+    ],
+    [
+     15,
+     "referent · 指代对象",
+     "three beautiful swans"
+    ]
+   ],
+   "ch": "look like … 看起来像……"
+  },
+  "28": {
+   "w": "he",
+   "pos": "pron",
+   "posL": "Subject Pronoun · 主格代词",
+   "ipa": "/hiː/",
+   "mean": "他（丑小鸭）",
+   "se": "主语",
+   "lk": [
+    [
+     29,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "29": {
+   "w": "cried.",
+   "pos": "verb",
+   "posL": "Verb (Past Tense) · 动词过去式（一般过去时）",
+   "ipa": "/kraɪd/",
+   "mean": "喊",
+   "se": "谓语",
+   "lk": [
+    [
+     28,
+     "subject · 主语"
+    ],
+    [
+     27,
+     "direct speech · 直接引语",
+     "I wish I looked like you",
+     "直接引语"
+    ]
+   ],
+   "ch": "cried 是 cry 的过去式，这里指大声说出愿望",
+   "wb": "cry → cried（y 变 i 加 -ed）"
+  },
+  "30": {
+   "w": "“My",
+   "pos": "det",
+   "posL": "Possessive Determiner · 形容词性物主代词",
+   "ipa": "/maɪ/",
+   "mean": "我的",
+   "se": "限定词",
+   "lk": [
+    [
+     31,
+     "vocative · 呼语"
+    ]
+   ],
+   "ch": "my friend 我的朋友（称呼对方）"
+  },
+  "31": {
+   "w": "friend,",
+   "pos": "noun",
+   "posL": "Noun · 可数名词",
+   "ipa": "/frend/",
+   "mean": "朋友（天鹅这样称呼丑小鸭）",
+   "se": "呼语",
+   "lk": [
+    [
+     30,
+     "determiner · 限定词"
+    ],
+    [
+     32,
+     "subject · 主语"
+    ]
+   ],
+   "ch": "my friend 我的朋友（称呼对方）"
+  },
+  "32": {
+   "w": "you",
+   "pos": "pron",
+   "posL": "Subject Pronoun · 主格代词",
+   "ipa": "/juː/",
+   "mean": "你（丑小鸭）",
+   "se": "主语",
+   "lk": [
+    [
+     33,
+     "auxiliary verb · 助动词"
+    ],
+    [
+     34,
+     "linking verb · 系动词"
+    ]
+   ]
+  },
+  "33": {
+   "w": "do",
+   "pos": "aux",
+   "posL": "Auxiliary Verb · 助动词（一般现在时）",
+   "ipa": "/duː/",
+   "mean": "确实（加强语气）",
+   "se": "助动词",
+   "lk": [
+    [
+     32,
+     "subject · 主语"
+    ],
+    [
+     34,
+     "linking verb · 系动词"
+    ]
+   ],
+   "ch": "do + 动词原形：强调“确实、真的”"
+  },
+  "34": {
+   "w": "look",
+   "pos": "verb",
+   "posL": "Linking Verb · 系动词原形（跟在强调用的 do 后面）",
+   "ipa": "/lʊk/",
+   "mean": "看起来",
+   "se": "系动词",
+   "lk": [
+    [
+     32,
+     "subject · 主语"
+    ],
+    [
+     33,
+     "auxiliary verb · 助动词"
+    ],
+    [
+     36,
+     "predicative · 表语",
+     "like us",
+     "表语"
+    ]
+   ],
+   "ch": "look like … 看起来像……"
+  },
+  "35": {
+   "w": "like",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/laɪk/",
+   "mean": "像",
+   "se": "介词",
+   "lk": [
+    [
+     36,
+     "object of a preposition · 介词宾语"
+    ],
+    [
+     34,
+     "linking verb · 系动词"
+    ]
+   ],
+   "ch": "look like … 看起来像……"
+  },
+  "36": {
+   "w": "us!",
+   "pos": "pron",
+   "posL": "Object Pronoun · 宾格代词",
+   "ipa": "/ʌs/",
+   "mean": "我们（天鹅）",
+   "se": "介词宾语",
+   "lk": [
+    [
+     35,
+     "preposition · 介词"
+    ]
+   ],
+   "ch": "look like … 看起来像……"
+  },
+  "37": {
+   "w": "Look",
+   "pos": "verb",
+   "posL": "Verb (Imperative) · 动词原形（祈使句）",
+   "ipa": "/lʊk/",
+   "mean": "看",
+   "se": "谓语",
+   "lk": [
+    [
+     40,
+     "place adverbial · 地点状语",
+     "in the water",
+     "地点状语"
+    ]
+   ],
+   "ch": "look in … 往……里看"
+  },
+  "38": {
+   "w": "in",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/ɪn/",
+   "mean": "在……里",
+   "se": "介词",
+   "lk": [
+    [
+     40,
+     "object of a preposition · 介词宾语"
+    ],
+    [
+     37,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "look in … 往……里看"
+  },
+  "39": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Definite Article · 定冠词",
+   "ipa": "/ðə/",
+   "mean": "这（湖里的）",
+   "se": "冠词",
+   "lk": [
+    [
+     40,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "40": {
+   "w": "water!”",
+   "pos": "noun",
+   "posL": "Noun (Uncountable) · 不可数名词",
+   "ipa": "/ˈwɔːtə/",
+   "mean": "水",
+   "se": "介词宾语",
+   "lk": [
+    [
+     38,
+     "preposition · 介词"
+    ]
+   ],
+   "ch": "look in … 往……里看"
+  },
+  "41": {
+   "w": "one",
+   "pos": "pron",
+   "posL": "Indefinite Pronoun · 不定代词",
+   "ipa": "/wʌn/",
+   "mean": "一只",
+   "se": "主语",
+   "lk": [
+    [
+     44,
+     "attribute · 定语",
+     "of the swans",
+     "定语"
+    ],
+    [
+     45,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "one of … ……当中的一个"
+  },
+  "42": {
+   "w": "of",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/əv/",
+   "mean": "……当中的",
+   "se": "介词",
+   "lk": [
+    [
+     44,
+     "object of a preposition · 介词宾语"
+    ],
+    [
+     41,
+     "subject · 主语"
+    ]
+   ],
+   "ch": "one of … ……当中的一个"
+  },
+  "43": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Definite Article · 定冠词",
+   "ipa": "/ðə/",
+   "mean": "那些",
+   "se": "冠词",
+   "lk": [
+    [
+     44,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "44": {
+   "w": "swans",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 可数名词复数",
+   "ipa": "/swɒnz/",
+   "mean": "天鹅",
+   "se": "介词宾语",
+   "lk": [
+    [
+     42,
+     "preposition · 介词"
+    ]
+   ],
+   "ch": "one of … ……当中的一个"
+  },
+  "45": {
+   "w": "said.",
+   "pos": "verb",
+   "posL": "Verb (Past Tense) · 动词过去式（一般过去时）",
+   "ipa": "/sed/",
+   "mean": "说",
+   "se": "谓语",
+   "lk": [
+    [
+     41,
+     "subject · 主语",
+     "one of the swans",
+     "主语"
+    ],
+    [
+     34,
+     "direct speech · 直接引语",
+     "My friend you do look like us",
+     "直接引语"
+    ],
+    [
+     40,
+     "direct speech · 直接引语",
+     "Look in the water",
+     "直接引语"
+    ]
+   ],
+   "ch": "said 是 say 的过去式，引出说话人当时的原话",
+   "wb": "say → said"
+  },
+  "46": {
+   "w": "The",
+   "pos": "det",
+   "posL": "Definite Article · 定冠词",
+   "ipa": "/ðə/",
+   "mean": "那（只）",
+   "se": "冠词",
+   "lk": [
+    [
+     47,
+     "subject · 主语"
+    ]
+   ]
+  },
+  "47": {
+   "w": "duckling",
+   "pos": "noun",
+   "posL": "Noun · 可数名词",
+   "ipa": "/ˈdʌklɪŋ/",
+   "mean": "小鸭子（丑小鸭）",
+   "se": "主语",
+   "lk": [
+    [
+     48,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "48": {
+   "w": "looked",
+   "pos": "verb",
+   "posL": "Verb (Past Tense) · 动词过去式（一般过去时）",
+   "ipa": "/lʊkt/",
+   "mean": "看",
+   "se": "谓语",
+   "lk": [
+    [
+     47,
+     "subject · 主语",
+     "The duckling",
+     "主语"
+    ],
+    [
+     49,
+     "adverbial · 状语"
+    ]
+   ],
+   "ch": "look down 往下看",
+   "wb": "look + -ed"
+  },
+  "49": {
+   "w": "down,",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/daʊn/",
+   "mean": "向下",
+   "se": "状语",
+   "lk": [
+    [
+     48,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "look down 往下看"
+  },
+  "50": {
+   "w": "and",
+   "pos": "conj",
+   "posL": "Coordinating Conjunction · 并列连词",
+   "ipa": "/ənd/",
+   "mean": "然后",
+   "se": "连词",
+   "lk": [
+    [
+     48,
+     "predicate · 谓语"
+    ],
+    [
+     55,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "51": {
+   "w": "to",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/tə/",
+   "mean": "（to one’s surprise：让某人吃惊的是）",
+   "se": "介词",
+   "lk": [
+    [
+     53,
+     "independent element · 独立成分",
+     "to his surprise",
+     "独立成分"
+    ]
+   ],
+   "ch": "to one’s surprise 让某人吃惊的是"
+  },
+  "52": {
+   "w": "his",
+   "pos": "det",
+   "posL": "Possessive Determiner · 形容词性物主代词",
+   "ipa": "/hɪz/",
+   "mean": "他的",
+   "se": "限定词",
+   "lk": [
+    [
+     53,
+     "object of a preposition · 介词宾语"
+    ]
+   ],
+   "ch": "to one’s surprise 让某人吃惊的是"
+  },
+  "53": {
+   "w": "surprise,",
+   "pos": "noun",
+   "posL": "Noun (Uncountable) · 不可数名词",
+   "ipa": "/səˈpraɪz/",
+   "mean": "惊讶",
+   "se": "介词宾语",
+   "lk": [
+    [
+     51,
+     "preposition · 介词"
+    ],
+    [
+     52,
+     "determiner · 限定词"
+    ]
+   ],
+   "ch": "to one’s surprise 让某人吃惊的是"
+  },
+  "54": {
+   "w": "he",
+   "pos": "pron",
+   "posL": "Subject Pronoun · 主格代词",
+   "ipa": "/hiː/",
+   "mean": "他（丑小鸭）",
+   "se": "主语",
+   "lk": [
+    [
+     55,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "55": {
+   "w": "saw",
+   "pos": "verb",
+   "posL": "Verb (Past Tense) · 动词过去式（一般过去时）",
+   "ipa": "/sɔː/",
+   "mean": "看见",
+   "se": "谓语",
+   "lk": [
+    [
+     54,
+     "subject · 主语"
+    ],
+    [
+     59,
+     "object clause · 宾语从句",
+     "that he was a beautiful white swan too",
+     "宾语从句"
+    ]
+   ],
+   "wb": "see → saw"
+  },
+  "56": {
+   "w": "that",
+   "pos": "conj",
+   "posL": "Subordinating Conjunction · 从属连词",
+   "ipa": "/ðət/",
+   "mean": "（引出宾语从句，本身不译）",
+   "se": "连词",
+   "lk": [
+    [
+     55,
+     "predicate · 谓语"
+    ],
+    [
+     59,
+     "object clause · 宾语从句",
+     "that he was a beautiful white swan too",
+     "宾语从句"
+    ]
+   ]
+  },
+  "57": {
+   "w": "he",
+   "pos": "pron",
+   "posL": "Subject Pronoun · 主格代词",
+   "ipa": "/hiː/",
+   "mean": "他（丑小鸭自己）",
+   "se": "主语",
+   "lk": [
+    [
+     58,
+     "linking verb · 系动词"
+    ],
+    [
+     62,
+     "predicative · 表语",
+     "a beautiful white swan",
+     "表语"
+    ]
+   ]
+  },
+  "58": {
+   "w": "was",
+   "pos": "verb",
+   "posL": "Linking Verb (Past Tense) · 系动词过去式（一般过去时）",
+   "ipa": "/wəz/",
+   "mean": "是",
+   "se": "系动词",
+   "lk": [
+    [
+     57,
+     "subject · 主语"
+    ],
+    [
+     62,
+     "predicative · 表语",
+     "a beautiful white swan",
+     "表语"
+    ]
+   ],
+   "wb": "is → was"
+  },
+  "59": {
+   "w": "a",
+   "pos": "det",
+   "posL": "Indefinite Article · 不定冠词",
+   "ipa": "/ə/",
+   "mean": "一（只）",
+   "se": "冠词",
+   "lk": [
+    [
+     62,
+     "predicative · 表语"
+    ]
+   ]
+  },
+  "60": {
+   "w": "beautiful",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/ˈbjuːtɪfl/",
+   "mean": "美丽的",
+   "se": "定语",
+   "lk": [
+    [
+     62,
+     "predicative · 表语"
+    ]
+   ],
+   "wb": "beauty + -ful → beautiful"
+  },
+  "61": {
+   "w": "white",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/waɪt/",
+   "mean": "白色的",
+   "se": "定语",
+   "lk": [
+    [
+     62,
+     "predicative · 表语"
+    ]
+   ]
+  },
+  "62": {
+   "w": "swan",
+   "pos": "noun",
+   "posL": "Noun · 可数名词",
+   "ipa": "/swɒn/",
+   "mean": "天鹅",
+   "se": "表语",
+   "lk": [
+    [
+     58,
+     "linking verb · 系动词"
+    ],
+    [
+     60,
+     "attribute · 定语"
+    ],
+    [
+     61,
+     "attribute · 定语"
+    ]
+   ]
+  },
+  "63": {
+   "w": "too!",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/tuː/",
+   "mean": "也（和那三只天鹅一样）",
+   "se": "状语",
+   "lk": [
+    [
+     62,
+     "predicative · 表语"
+    ]
+   ],
+   "ch": "too 放在句末，意思是“也”"
+  }
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "ideas": [
+  ["p1", "Beginning: Mary goes to live with her uncle after her parents’ death."],
+  ["p2", "Problem / Surprising event: Mary finds the key to a secret garden. The garden is in a bad state."],
+  ["p3", "Build-up: she works with Dickon on the garden and meets Colin."],
+  ["p4", "Climax: Colin grows stronger and can walk again."],
+  ["p5", "Ending: her uncle returns home, and everyone lives together happily."]
+ ],
+ "tf": [
+  ["Mary goes to live in her uncle’s house because her parents pass away.", true, "p1"],
+  ["Mary’s uncle locks up the garden because it reminds him of his dead wife.", true, "p2"],
+  ["The garden is in bad condition because Colin thinks he is sick.", false, "p2", "The garden is in bad condition because no one takes care of it."],
+  ["Colin is unhappy and often cries at night because he has lived alone since his mother’s death.", true, "p3"],
+  ["Colin never tries to walk because no one takes care of the garden.", false, "p3", "Colin never tries to walk because he thinks he is sick."],
+  ["Colin grows stronger and happier because he spends time in the garden.", true, "p4"]
+ ],
+ "ex": "课本 1c、1d · 读后练习"
+}

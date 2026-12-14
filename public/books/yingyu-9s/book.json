@@ -1,0 +1,157 @@
+{
+  "id": "yingyu-9s",
+  "title": "英语 九年级上册",
+  "publisher": "人民教育出版社",
+  "pageCount": 142,
+  "pageSize": [
+    521.575,
+    737.008
+  ],
+  "pageOffset": 8,
+  "chapters": [
+    {
+      "title": "Unit 1 The Changing World",
+      "page": 9,
+      "sections": [
+        {
+          "title": "Section A",
+          "page": 10
+        },
+        {
+          "title": "Section B",
+          "page": 14
+        },
+        {
+          "title": "Project",
+          "page": 18
+        }
+      ]
+    },
+    {
+      "title": "Unit 2 Inspiring People",
+      "page": 19,
+      "sections": [
+        {
+          "title": "Section A",
+          "page": 20
+        },
+        {
+          "title": "Section B",
+          "page": 24
+        },
+        {
+          "title": "Project",
+          "page": 28
+        }
+      ]
+    },
+    {
+      "title": "Unit 3 Smart Learning",
+      "page": 29,
+      "sections": [
+        {
+          "title": "Section A",
+          "page": 30
+        },
+        {
+          "title": "Section B",
+          "page": 34
+        },
+        {
+          "title": "Project",
+          "page": 38
+        }
+      ]
+    },
+    {
+      "title": "Unit 4 Our Memory",
+      "page": 39,
+      "sections": [
+        {
+          "title": "Section A",
+          "page": 40
+        },
+        {
+          "title": "Section B",
+          "page": 44
+        },
+        {
+          "title": "Project",
+          "page": 48
+        }
+      ]
+    },
+    {
+      "title": "Unit 5 Power of Ideas",
+      "page": 49,
+      "sections": [
+        {
+          "title": "Section A",
+          "page": 50
+        },
+        {
+          "title": "Section B",
+          "page": 54
+        },
+        {
+          "title": "Project",
+          "page": 58
+        }
+      ]
+    },
+    {
+      "title": "Unit 6 Beyond Earth",
+      "page": 59,
+      "sections": [
+        {
+          "title": "Section A",
+          "page": 60
+        },
+        {
+          "title": "Section B",
+          "page": 64
+        },
+        {
+          "title": "Project",
+          "page": 68
+        }
+      ]
+    },
+    {
+      "title": "Unit 7 Feel the Rhythm",
+      "page": 69,
+      "sections": [
+        {
+          "title": "Section A",
+          "page": 70
+        },
+        {
+          "title": "Section B",
+          "page": 74
+        },
+        {
+          "title": "Project",
+          "page": 78
+        }
+      ]
+    },
+    {
+      "title": "Unit 8 More than a Game",
+      "page": 79,
+      "sections": [
+        {
+          "title": "Section A",
+          "page": 80
+        },
+        {
+          "title": "Section B",
+          "page": 84
+        },
+        {
+          "title": "Project",
+          "page": 88
+        }
+      ]
+    }
+  ]
+}

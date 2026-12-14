@@ -1,0 +1,1028 @@
+{
+ "p1": {
+  "hostL": {
+   "pos": "noun",
+   "role": "主持人",
+   "scene": "",
+   "links": []
+  },
+  "goodevening": {
+   "pos": "phr",
+   "role": "晚上好",
+   "scene": "",
+   "links": []
+  },
+  "everyone": {
+   "pos": "pron",
+   "role": "大家",
+   "scene": "",
+   "links": []
+  },
+  "guest": {
+   "pos": "noun",
+   "role": "我们的嘉宾",
+   "scene": "",
+   "links": []
+  },
+  "today": {
+   "pos": "adv",
+   "role": "今天",
+   "scene": "",
+   "links": []
+  },
+  "is": {
+   "pos": "verb",
+   "role": "是",
+   "scene": "",
+   "links": []
+  },
+  "drlu": {
+   "pos": "noun",
+   "role": "陆博士（Lu Xingyuan）",
+   "scene": "",
+   "links": []
+  },
+  "chief": {
+   "pos": "noun",
+   "role": "首席研究员",
+   "scene": "",
+   "links": []
+  },
+  "centre": {
+   "pos": "phr",
+   "role": "未来世界研究中心的",
+   "scene": "",
+   "links": []
+  },
+  "so": {
+   "pos": "adv",
+   "role": "那么",
+   "scene": "",
+   "links": []
+  },
+  "welcome": {
+   "pos": "verb",
+   "role": "欢迎来到",
+   "scene": "",
+   "links": []
+  },
+  "show": {
+   "pos": "noun",
+   "role": "我们的节目",
+   "scene": "",
+   "links": []
+  },
+  "drlu2": {
+   "pos": "noun",
+   "role": "陆博士",
+   "scene": "",
+   "links": []
+  },
+  "luL": {
+   "pos": "noun",
+   "role": "陆博士",
+   "scene": "",
+   "links": []
+  },
+  "goodevening2": {
+   "pos": "phr",
+   "role": "晚上好",
+   "scene": "",
+   "links": []
+  },
+  "thank": {
+   "pos": "phr",
+   "role": "谢谢你",
+   "scene": "",
+   "links": []
+  },
+  "its": {
+   "pos": "phr",
+   "role": "这是（it is）",
+   "scene": "",
+   "links": []
+  },
+  "pleasure": {
+   "pos": "noun",
+   "role": "一件乐事",
+   "scene": "",
+   "links": []
+  },
+  "tobe": {
+   "pos": "phr",
+   "role": "来到这里",
+   "scene": "",
+   "links": []
+  }
+ },
+ "p2": {
+  "hostL": {
+   "pos": "noun",
+   "role": "主持人",
+   "scene": "",
+   "links": []
+  },
+  "drlu": {
+   "pos": "noun",
+   "role": "陆博士",
+   "scene": "",
+   "links": []
+  },
+  "thank": {
+   "pos": "phr",
+   "role": "谢谢你",
+   "scene": "",
+   "links": []
+  },
+  "for": {
+   "pos": "prep",
+   "role": "因为（感谢的原因）",
+   "scene": "",
+   "links": []
+  },
+  "joining": {
+   "pos": "verb",
+   "role": "加入（join 的 -ing 形式）",
+   "scene": "",
+   "links": []
+  },
+  "us": {
+   "pos": "pron",
+   "role": "我们",
+   "scene": "",
+   "links": []
+  },
+  "so": {
+   "pos": "adv",
+   "role": "那么（引出话题）",
+   "scene": "",
+   "links": []
+  },
+  "as": {
+   "pos": "prep",
+   "role": "作为",
+   "scene": "",
+   "links": []
+  },
+  "futurist": {
+   "pos": "noun",
+   "role": "一位未来学家",
+   "scene": "",
+   "links": []
+  },
+  "can": {
+   "pos": "aux",
+   "role": "能",
+   "scene": "",
+   "links": []
+  },
+  "you": {
+   "pos": "pron",
+   "role": "你（陆博士）",
+   "scene": "",
+   "links": []
+  },
+  "tell": {
+   "pos": "verb",
+   "role": "告诉",
+   "scene": "",
+   "links": []
+  },
+  "us2": {
+   "pos": "pron",
+   "role": "我们",
+   "scene": "",
+   "links": []
+  },
+  "how": {
+   "pos": "adv",
+   "role": "怎样",
+   "scene": "",
+   "links": []
+  },
+  "life": {
+   "pos": "noun",
+   "role": "生活",
+   "scene": "",
+   "links": []
+  },
+  "willbe": {
+   "pos": "verb",
+   "role": "将会是",
+   "scene": "",
+   "links": []
+  },
+  "different": {
+   "pos": "adj",
+   "role": "不同的",
+   "scene": "",
+   "links": []
+  },
+  "in50": {
+   "pos": "phr",
+   "role": "（从现在起）五十年后",
+   "scene": "",
+   "links": []
+  },
+  "luL": {
+   "pos": "noun",
+   "role": "陆博士",
+   "scene": "",
+   "links": []
+  },
+  "well": {
+   "pos": "adv",
+   "role": "嗯（开口前的停顿）",
+   "scene": "",
+   "links": []
+  },
+  "youll": {
+   "pos": "phr",
+   "role": "你将会（you will）",
+   "scene": "",
+   "links": []
+  },
+  "see": {
+   "pos": "verb",
+   "role": "看见",
+   "scene": "",
+   "links": []
+  },
+  "robots": {
+   "pos": "noun",
+   "role": "机器人",
+   "scene": "",
+   "links": []
+  },
+  "working": {
+   "pos": "verb",
+   "role": "在工作（-ing 形式）",
+   "scene": "",
+   "links": []
+  },
+  "everywhere": {
+   "pos": "adv",
+   "role": "到处",
+   "scene": "",
+   "links": []
+  },
+  "hostL2": {
+   "pos": "noun",
+   "role": "主持人",
+   "scene": "",
+   "links": []
+  },
+  "can2": {
+   "pos": "aux",
+   "role": "能",
+   "scene": "",
+   "links": []
+  },
+  "you2": {
+   "pos": "pron",
+   "role": "你（陆博士）",
+   "scene": "",
+   "links": []
+  },
+  "give": {
+   "pos": "verb",
+   "role": "给",
+   "scene": "",
+   "links": []
+  },
+  "us3": {
+   "pos": "pron",
+   "role": "我们",
+   "scene": "",
+   "links": []
+  },
+  "examples": {
+   "pos": "noun",
+   "role": "一些例子",
+   "scene": "",
+   "links": []
+  },
+  "luL2": {
+   "pos": "noun",
+   "role": "陆博士",
+   "scene": "",
+   "links": []
+  },
+  "well2": {
+   "pos": "adv",
+   "role": "嗯",
+   "scene": "",
+   "links": []
+  },
+  "asknow": {
+   "pos": "phr",
+   "role": "众所周知",
+   "scene": "",
+   "links": []
+  },
+  "industry": {
+   "pos": "noun",
+   "role": "中国的机器人产业",
+   "scene": "",
+   "links": []
+  },
+  "growing": {
+   "pos": "verb",
+   "role": "正在发展壮大（现在进行时）",
+   "scene": "",
+   "links": []
+  },
+  "fast": {
+   "pos": "adv",
+   "role": "快速地",
+   "scene": "",
+   "links": []
+  },
+  "robots2": {
+   "pos": "noun",
+   "role": "机器人",
+   "scene": "",
+   "links": []
+  },
+  "willmake": {
+   "pos": "verb",
+   "role": "将会使",
+   "scene": "",
+   "links": []
+  },
+  "ourlife": {
+   "pos": "noun",
+   "role": "我们的生活",
+   "scene": "",
+   "links": []
+  },
+  "easier": {
+   "pos": "adj",
+   "role": "更轻松（easy 的比较级）",
+   "scene": "",
+   "links": []
+  },
+  "well3": {
+   "pos": "phr",
+   "role": "我们将会（we will）",
+   "scene": "",
+   "links": []
+  },
+  "have": {
+   "pos": "verb",
+   "role": "拥有",
+   "scene": "",
+   "links": []
+  },
+  "service": {
+   "pos": "noun",
+   "role": "服务机器人",
+   "scene": "",
+   "links": []
+  },
+  "they": {
+   "pos": "pron",
+   "role": "它们（服务机器人）",
+   "scene": "",
+   "links": []
+  },
+  "willdo": {
+   "pos": "verb",
+   "role": "将会做",
+   "scene": "",
+   "links": []
+  },
+  "almost": {
+   "pos": "phr",
+   "role": "几乎全部",
+   "scene": "",
+   "links": []
+  },
+  "housework": {
+   "pos": "noun",
+   "role": "我们的家务",
+   "scene": "",
+   "links": []
+  },
+  "they2": {
+   "pos": "pron",
+   "role": "它们（机器人）",
+   "scene": "",
+   "links": []
+  },
+  "will": {
+   "pos": "aux",
+   "role": "将会",
+   "scene": "",
+   "links": []
+  },
+  "also": {
+   "pos": "adv",
+   "role": "也",
+   "scene": "",
+   "links": []
+  },
+  "help": {
+   "pos": "verb",
+   "role": "帮助",
+   "scene": "",
+   "links": []
+  },
+  "save": {
+   "pos": "verb",
+   "role": "挽救",
+   "scene": "",
+   "links": []
+  },
+  "lives": {
+   "pos": "noun",
+   "role": "生命（life 的复数）",
+   "scene": "",
+   "links": []
+  },
+  "when": {
+   "pos": "conj",
+   "role": "当……的时候",
+   "scene": "",
+   "links": []
+  },
+  "disasters": {
+   "pos": "noun",
+   "role": "灾难",
+   "scene": "",
+   "links": []
+  },
+  "and": {
+   "pos": "conj",
+   "role": "和",
+   "scene": "",
+   "links": []
+  },
+  "emergencies": {
+   "pos": "noun",
+   "role": "紧急情况",
+   "scene": "",
+   "links": []
+  },
+  "happen": {
+   "pos": "verb",
+   "role": "发生",
+   "scene": "",
+   "links": []
+  }
+ },
+ "p3": {
+  "hostL": {
+   "pos": "noun",
+   "role": "主持人",
+   "scene": "",
+   "links": []
+  },
+  "so": {
+   "pos": "adv",
+   "role": "那么",
+   "scene": "",
+   "links": []
+  },
+  "whatjobs": {
+   "pos": "phr",
+   "role": "什么工作",
+   "scene": "",
+   "links": []
+  },
+  "will": {
+   "pos": "aux",
+   "role": "将会",
+   "scene": "",
+   "links": []
+  },
+  "humans": {
+   "pos": "noun",
+   "role": "人类",
+   "scene": "",
+   "links": []
+  },
+  "still": {
+   "pos": "adv",
+   "role": "仍然",
+   "scene": "",
+   "links": []
+  },
+  "do": {
+   "pos": "verb",
+   "role": "做",
+   "scene": "",
+   "links": []
+  },
+  "infuture": {
+   "pos": "phr",
+   "role": "在将来",
+   "scene": "",
+   "links": []
+  },
+  "luL": {
+   "pos": "noun",
+   "role": "陆博士",
+   "scene": "",
+   "links": []
+  },
+  "goodq": {
+   "pos": "phr",
+   "role": "好问题",
+   "scene": "",
+   "links": []
+  },
+  "somejobs": {
+   "pos": "noun",
+   "role": "一些工作",
+   "scene": "",
+   "links": []
+  },
+  "today": {
+   "pos": "adv",
+   "role": "今天的（放在名词后作定语）",
+   "scene": "",
+   "links": []
+  },
+  "disappear": {
+   "pos": "verb",
+   "role": "将会消失",
+   "scene": "",
+   "links": []
+  },
+  "coming": {
+   "pos": "phr",
+   "role": "在未来几年里",
+   "scene": "",
+   "links": []
+  },
+  "however": {
+   "pos": "adv",
+   "role": "然而",
+   "scene": "",
+   "links": []
+  },
+  "therewillbe": {
+   "pos": "phr",
+   "role": "将会有（there be 的将来时）",
+   "scene": "",
+   "links": []
+  },
+  "more": {
+   "pos": "noun",
+   "role": "更多有挑战性的工作",
+   "scene": "",
+   "links": []
+  },
+  "infuture2": {
+   "pos": "phr",
+   "role": "在将来",
+   "scene": "",
+   "links": []
+  },
+  "suchas": {
+   "pos": "phr",
+   "role": "例如",
+   "scene": "",
+   "links": []
+  },
+  "pilots": {
+   "pos": "noun",
+   "role": "太空飞行员",
+   "scene": "",
+   "links": []
+  },
+  "and": {
+   "pos": "conj",
+   "role": "和",
+   "scene": "",
+   "links": []
+  },
+  "experts": {
+   "pos": "noun",
+   "role": "人工智能专家",
+   "scene": "",
+   "links": []
+  }
+ },
+ "p4": {
+  "hostL": {
+   "pos": "noun",
+   "role": "主持人",
+   "scene": "",
+   "links": []
+  },
+  "do": {
+   "pos": "aux",
+   "role": "（助动词，构成一般疑问句）",
+   "scene": "",
+   "links": []
+  },
+  "you": {
+   "pos": "pron",
+   "role": "你（陆博士）",
+   "scene": "",
+   "links": []
+  },
+  "think": {
+   "pos": "verb",
+   "role": "认为",
+   "scene": "",
+   "links": []
+  },
+  "robots": {
+   "pos": "noun",
+   "role": "机器人",
+   "scene": "",
+   "links": []
+  },
+  "replace": {
+   "pos": "verb",
+   "role": "将会取代",
+   "scene": "",
+   "links": []
+  },
+  "humans": {
+   "pos": "noun",
+   "role": "人类",
+   "scene": "",
+   "links": []
+  },
+  "oneday": {
+   "pos": "phr",
+   "role": "（将来）有一天",
+   "scene": "",
+   "links": []
+  },
+  "luL": {
+   "pos": "noun",
+   "role": "陆博士",
+   "scene": "",
+   "links": []
+  },
+  "no": {
+   "pos": "adv",
+   "role": "不",
+   "scene": "",
+   "links": []
+  },
+  "idont": {
+   "pos": "phr",
+   "role": "我不（这么认为）",
+   "scene": "",
+   "links": []
+  },
+  "creativity": {
+   "pos": "noun",
+   "role": "我们的创造力",
+   "scene": "",
+   "links": []
+  },
+  "and": {
+   "pos": "conj",
+   "role": "和",
+   "scene": "",
+   "links": []
+  },
+  "emotional": {
+   "pos": "noun",
+   "role": "情商（情绪智力）",
+   "scene": "",
+   "links": []
+  },
+  "important": {
+   "pos": "phr",
+   "role": "是重要的",
+   "scene": "",
+   "links": []
+  },
+  "relationships": {
+   "pos": "phr",
+   "role": "对人际关系来说",
+   "scene": "",
+   "links": []
+  },
+  "ai": {
+   "pos": "noun",
+   "role": "人工智能",
+   "scene": "",
+   "links": []
+  },
+  "willnot": {
+   "pos": "verb",
+   "role": "将不会取代",
+   "scene": "",
+   "links": []
+  },
+  "humans2": {
+   "pos": "noun",
+   "role": "人类",
+   "scene": "",
+   "links": []
+  },
+  "forthese": {
+   "pos": "phr",
+   "role": "在这些方面",
+   "scene": "",
+   "links": []
+  }
+ },
+ "p5": {
+  "hostL": {
+   "pos": "noun",
+   "role": "主持人",
+   "scene": "",
+   "links": []
+  },
+  "you": {
+   "pos": "pron",
+   "role": "你（陆博士）",
+   "scene": "",
+   "links": []
+  },
+  "mentioned": {
+   "pos": "verb",
+   "role": "提到（mention 的过去式）",
+   "scene": "",
+   "links": []
+  },
+  "ai": {
+   "pos": "noun",
+   "role": "人工智能",
+   "scene": "",
+   "links": []
+  },
+  "how": {
+   "pos": "adv",
+   "role": "怎样",
+   "scene": "",
+   "links": []
+  },
+  "will": {
+   "pos": "aux",
+   "role": "将会",
+   "scene": "",
+   "links": []
+  },
+  "ai2": {
+   "pos": "noun",
+   "role": "人工智能",
+   "scene": "",
+   "links": []
+  },
+  "change": {
+   "pos": "verb",
+   "role": "改变",
+   "scene": "",
+   "links": []
+  },
+  "world": {
+   "pos": "noun",
+   "role": "我们的世界",
+   "scene": "",
+   "links": []
+  },
+  "luL": {
+   "pos": "noun",
+   "role": "陆博士",
+   "scene": "",
+   "links": []
+  },
+  "well": {
+   "pos": "adv",
+   "role": "嗯",
+   "scene": "",
+   "links": []
+  },
+  "it": {
+   "pos": "pron",
+   "role": "它（人工智能）",
+   "scene": "",
+   "links": []
+  },
+  "willc": {
+   "pos": "verb",
+   "role": "一定会改变",
+   "scene": "",
+   "links": []
+  },
+  "howwe": {
+   "pos": "phr",
+   "role": "我们怎样（宾语从句）",
+   "scene": "",
+   "links": []
+  },
+  "wsl": {
+   "pos": "phr",
+   "role": "工作、学习和生活",
+   "scene": "",
+   "links": []
+  },
+  "forex": {
+   "pos": "phr",
+   "role": "例如",
+   "scene": "",
+   "links": []
+  },
+  "fridge": {
+   "pos": "noun",
+   "role": "一台智能冰箱",
+   "scene": "",
+   "links": []
+  },
+  "know": {
+   "pos": "verb",
+   "role": "将会知道",
+   "scene": "",
+   "links": []
+  },
+  "whatneed": {
+   "pos": "phr",
+   "role": "你需要什么（宾语从句）",
+   "scene": "",
+   "links": []
+  },
+  "and": {
+   "pos": "conj",
+   "role": "并且",
+   "scene": "",
+   "links": []
+  },
+  "order": {
+   "pos": "phr",
+   "role": "订购食物",
+   "scene": "",
+   "links": []
+  },
+  "foryou": {
+   "pos": "phr",
+   "role": "为你",
+   "scene": "",
+   "links": []
+  },
+  "when": {
+   "pos": "conj",
+   "role": "当……的时候",
+   "scene": "",
+   "links": []
+  },
+  "low": {
+   "pos": "phr",
+   "role": "你的东西快用完了",
+   "scene": "",
+   "links": []
+  }
+ },
+ "p6": {
+  "hostL": {
+   "pos": "noun",
+   "role": "主持人",
+   "scene": "",
+   "links": []
+  },
+  "wow": {
+   "pos": "adv",
+   "role": "哇",
+   "scene": "",
+   "links": []
+  },
+  "thatll": {
+   "pos": "phr",
+   "role": "那将会（that will）",
+   "scene": "",
+   "links": []
+  },
+  "save": {
+   "pos": "verb",
+   "role": "节省",
+   "scene": "",
+   "links": []
+  },
+  "us": {
+   "pos": "pron",
+   "role": "我们",
+   "scene": "",
+   "links": []
+  },
+  "alot": {
+   "pos": "phr",
+   "role": "很多时间",
+   "scene": "",
+   "links": []
+  },
+  "now": {
+   "pos": "adv",
+   "role": "好，现在（转入下一个话题）",
+   "scene": "",
+   "links": []
+  },
+  "lastq": {
+   "pos": "noun",
+   "role": "我的最后一个问题",
+   "scene": "",
+   "links": []
+  },
+  "howcan": {
+   "pos": "phr",
+   "role": "我们怎样才能",
+   "scene": "",
+   "links": []
+  },
+  "prepare": {
+   "pos": "verb",
+   "role": "为……做准备",
+   "scene": "",
+   "links": []
+  },
+  "future": {
+   "pos": "noun",
+   "role": "将来",
+   "scene": "",
+   "links": []
+  },
+  "luL": {
+   "pos": "noun",
+   "role": "陆博士",
+   "scene": "",
+   "links": []
+  },
+  "its": {
+   "pos": "phr",
+   "role": "这很简单",
+   "scene": "",
+   "links": []
+  },
+  "just": {
+   "pos": "adv",
+   "role": "只要",
+   "scene": "",
+   "links": []
+  },
+  "accept": {
+   "pos": "phr",
+   "role": "接受变化",
+   "scene": "",
+   "links": []
+  },
+  "keep": {
+   "pos": "phr",
+   "role": "坚持学习",
+   "scene": "",
+   "links": []
+  },
+  "and": {
+   "pos": "conj",
+   "role": "和",
+   "scene": "",
+   "links": []
+  },
+  "working": {
+   "pos": "phr",
+   "role": "努力工作",
+   "scene": "",
+   "links": []
+  },
+  "choices": {
+   "pos": "noun",
+   "role": "今天的选择",
+   "scene": "",
+   "links": []
+  },
+  "influence": {
+   "pos": "verb",
+   "role": "将会影响",
+   "scene": "",
+   "links": []
+  },
+  "yourfuture": {
+   "pos": "noun",
+   "role": "你的将来",
+   "scene": "",
+   "links": []
+  },
+  "hostL2": {
+   "pos": "noun",
+   "role": "主持人",
+   "scene": "",
+   "links": []
+  },
+  "thank": {
+   "pos": "phr",
+   "role": "谢谢你的……",
+   "scene": "",
+   "links": []
+  },
+  "time": {
+   "pos": "noun",
+   "role": "你的时间",
+   "scene": "",
+   "links": []
+  },
+  "drlu": {
+   "pos": "noun",
+   "role": "陆博士",
+   "scene": "",
+   "links": []
+  }
+ }
+}

@@ -1,0 +1,6150 @@
+{
+ "p1": {
+  "0": {
+   "w": "When",
+   "pos": "conj",
+   "posL": "Conjunction · 连词",
+   "ipa": "/wen/",
+   "mean": "当……的时候",
+   "se": "连词",
+   "lk": [
+    [
+     7,
+     "predicate · 谓语"
+    ],
+    [
+     17,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "1": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Article · 冠词",
+   "ipa": "/ðə/",
+   "mean": "特指舒曼这位作曲家",
+   "se": "冠词",
+   "lk": [
+    [
+     2,
+     "attribute · 定语"
+    ],
+    [
+     3,
+     "subject · 主语"
+    ]
+   ]
+  },
+  "2": {
+   "w": "great",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/ɡreɪt/",
+   "mean": "伟大的",
+   "se": "定语",
+   "lk": [
+    [
+     3,
+     "subject · 主语"
+    ]
+   ]
+  },
+  "3": {
+   "w": "composer",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/kəmˈpəʊzə/",
+   "mean": "作曲家",
+   "wb": "compose 创作 + -er 表示做这件事的人",
+   "se": "主语",
+   "lk": [
+    [
+     4,
+     "appositive · 同位语",
+     "Robert Schumann",
+     "同位语"
+    ],
+    [
+     7,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "4": {
+   "w": "Robert",
+   "pos": "noun",
+   "posL": "Proper noun · 专有名词",
+   "ipa": "/ˈrɒbət ˈʃuːmən/",
+   "mean": "罗伯特·舒曼",
+   "se": "同位语",
+   "lk": [
+    [
+     3,
+     "subject · 主语"
+    ],
+    [
+     7,
+     "predicate · 谓语"
+    ]
+   ],
+   "grp": [
+    4,
+    5
+   ],
+   "head": "Robert Schumann"
+  },
+  "5": {
+   "w": "Schumann",
+   "pos": "noun",
+   "posL": "Proper noun · 专有名词",
+   "ipa": "/ˈrɒbət ˈʃuːmən/",
+   "mean": "罗伯特·舒曼",
+   "se": "同位语",
+   "lk": [
+    [
+     3,
+     "subject · 主语"
+    ],
+    [
+     7,
+     "predicate · 谓语"
+    ]
+   ],
+   "grp": [
+    4,
+    5
+   ],
+   "head": "Robert Schumann"
+  },
+  "6": {
+   "w": "first",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/fɜːst/",
+   "mean": "第一次",
+   "se": "时间状语",
+   "lk": [
+    [
+     7,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "7": {
+   "w": "heard",
+   "pos": "verb",
+   "posL": "Verb · 动词",
+   "ipa": "/hɜːd/",
+   "mean": "听到",
+   "wb": "hear 的过去式",
+   "se": "谓语",
+   "lk": [
+    [
+     5,
+     "appositive · 同位语",
+     "Robert Schumann",
+     "同位语"
+    ],
+    [
+     6,
+     "time adverbial · 时间状语"
+    ],
+    [
+     9,
+     "object · 宾语"
+    ]
+   ]
+  },
+  "8": {
+   "w": "a",
+   "pos": "det",
+   "posL": "Article · 冠词",
+   "ipa": "/ə/",
+   "mean": "一（首）",
+   "se": "冠词",
+   "lk": [
+    [
+     9,
+     "object · 宾语"
+    ]
+   ]
+  },
+  "9": {
+   "w": "work",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/wɜːk/",
+   "mean": "一部乐曲",
+   "se": "宾语",
+   "lk": [
+    [
+     7,
+     "predicate · 谓语"
+    ],
+    [
+     10,
+     "subject · 主语"
+    ]
+   ]
+  },
+  "10": {
+   "w": "which",
+   "pos": "pron",
+   "posL": "Relative pronoun · 关系代词",
+   "ipa": "/wɪtʃ/",
+   "mean": "指前面的那部作品",
+   "se": "主语",
+   "lk": [
+    [
+     9,
+     "object · 宾语"
+    ],
+    [
+     12,
+     "predicate · 谓语"
+    ],
+    [
+     11,
+     "auxiliary verb · 助动词"
+    ]
+   ]
+  },
+  "11": {
+   "w": "was",
+   "pos": "aux",
+   "posL": "Auxiliary verb · 助动词",
+   "ipa": "/wɒz/",
+   "mean": "被",
+   "ch": "be written by sb 由某人创作",
+   "wb": "was 是 be 的过去式，构成被动",
+   "se": "助动词",
+   "lk": [
+    [
+     12,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "12": {
+   "w": "written",
+   "pos": "verb",
+   "posL": "Verb · 动词",
+   "ipa": "/ˈrɪtən/",
+   "mean": "创作",
+   "ch": "be written by sb 由某人创作",
+   "wb": "write 的过去分词（被动）",
+   "se": "谓语",
+   "lk": [
+    [
+     10,
+     "subject · 主语"
+    ],
+    [
+     11,
+     "auxiliary verb · 助动词"
+    ],
+    [
+     13,
+     "preposition · 介词"
+    ]
+   ]
+  },
+  "13": {
+   "w": "by",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/baɪ/",
+   "mean": "由……",
+   "ch": "be written by sb 由某人创作",
+   "se": "介词",
+   "lk": [
+    [
+     12,
+     "predicate · 谓语"
+    ],
+    [
+     15,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "14": {
+   "w": "young",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/jʌŋ/",
+   "mean": "年轻的",
+   "ch": "be written by sb 由某人创作",
+   "se": "定语",
+   "lk": [
+    [
+     15,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "15": {
+   "w": "Chopin",
+   "pos": "noun",
+   "posL": "Proper noun · 专有名词",
+   "ipa": "/ˈʃəʊpæn/",
+   "mean": "肖邦",
+   "ch": "be written by sb 由某人创作",
+   "se": "介词宾语",
+   "lk": [
+    [
+     13,
+     "preposition · 介词"
+    ]
+   ]
+  },
+  "16": {
+   "w": "he",
+   "pos": "pron",
+   "posL": "Pronoun · 代词",
+   "ipa": "/hiː/",
+   "mean": "他（指舒曼）",
+   "se": "主语",
+   "lk": [
+    [
+     17,
+     "predicate · 谓语"
+    ],
+    [
+     4,
+     "appositive · 同位语",
+     "Robert Schumann",
+     "同位语"
+    ]
+   ]
+  },
+  "17": {
+   "w": "said",
+   "pos": "verb",
+   "posL": "Verb · 动词",
+   "ipa": "/sed/",
+   "mean": "说",
+   "wb": "say 的过去式",
+   "se": "谓语",
+   "lk": [
+    [
+     16,
+     "subject · 主语"
+    ],
+    [
+     18,
+     "direct speech · 直接引语",
+     "Hats off",
+     "直接引语"
+    ],
+    [
+     22,
+     "direct speech · 直接引语",
+     "A genius",
+     "直接引语"
+    ]
+   ]
+  },
+  "18": {
+   "w": "Hats",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/hæts/",
+   "mean": "帽子",
+   "ch": "Hats off 脱帽致敬",
+   "se": "感叹语",
+   "lk": [
+    [
+     19,
+     "particle · 小品词"
+    ]
+   ]
+  },
+  "19": {
+   "w": "off",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/ɒf/",
+   "mean": "脱下（Hats off 表示脱帽致敬）",
+   "ch": "Hats off 脱帽致敬",
+   "se": "小品词",
+   "lk": [
+    [
+     18,
+     "exclamation · 感叹语"
+    ]
+   ]
+  },
+  "20": {
+   "w": "gentlemen",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/ˈdʒentlmən/",
+   "mean": "先生们",
+   "wb": "gentleman 的复数",
+   "se": "呼语",
+   "lk": [
+    [
+     17,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "21": {
+   "w": "A",
+   "pos": "det",
+   "posL": "Article · 冠词",
+   "ipa": "/ə/",
+   "mean": "一个",
+   "se": "冠词",
+   "lk": [
+    [
+     22,
+     "exclamation · 感叹语"
+    ]
+   ]
+  },
+  "22": {
+   "w": "genius",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/ˈdʒiːniəs/",
+   "mean": "天才（指肖邦）",
+   "se": "感叹语",
+   "lk": [
+    [
+     21,
+     "article · 冠词"
+    ],
+    [
+     15,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  }
+ },
+ "p2": {
+  "0": {
+   "w": "Frédéric",
+   "pos": "noun",
+   "posL": "Proper noun · 专有名词",
+   "ipa": "/ˈfredərɪk ˈʃəʊpæn/",
+   "mean": "弗雷德里克·肖邦",
+   "se": "主语",
+   "lk": [
+    [
+     3,
+     "auxiliary verb · 助动词"
+    ],
+    [
+     4,
+     "predicate · 谓语"
+    ]
+   ],
+   "grp": [
+    0,
+    1
+   ],
+   "head": "Frédéric Chopin"
+  },
+  "1": {
+   "w": "Chopin",
+   "pos": "noun",
+   "posL": "Proper noun · 专有名词",
+   "ipa": "/ˈfredərɪk ˈʃəʊpæn/",
+   "mean": "弗雷德里克·肖邦",
+   "se": "主语",
+   "lk": [
+    [
+     3,
+     "auxiliary verb · 助动词"
+    ],
+    [
+     4,
+     "predicate · 谓语"
+    ]
+   ],
+   "grp": [
+    0,
+    1
+   ],
+   "head": "Frédéric Chopin"
+  },
+  "2": {
+   "w": "1810–1849",
+   "pos": "num",
+   "posL": "Numeral · 数词",
+   "ipa": "eighteen ten to eighteen forty-nine",
+   "mean": "1810至1849年",
+   "se": "同位语",
+   "lk": [
+    [
+     1,
+     "subject · 主语"
+    ]
+   ]
+  },
+  "3": {
+   "w": "is",
+   "pos": "aux",
+   "posL": "Auxiliary verb · 助动词",
+   "ipa": "/ɪz/",
+   "mean": "被",
+   "ch": "be considered … 被认为是……",
+   "se": "助动词",
+   "lk": [
+    [
+     4,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "4": {
+   "w": "considered",
+   "pos": "verb",
+   "posL": "Verb · 动词",
+   "ipa": "/kənˈsɪdəd/",
+   "mean": "被认为是",
+   "ch": "be considered … 被认为是……",
+   "wb": "consider 的过去分词，is considered 意为“被认为是”",
+   "se": "谓语",
+   "lk": [
+    [
+     1,
+     "subject · 主语"
+    ],
+    [
+     3,
+     "auxiliary verb · 助动词"
+    ],
+    [
+     5,
+     "predicative · 表语"
+    ]
+   ]
+  },
+  "5": {
+   "w": "one",
+   "pos": "num",
+   "posL": "Numeral · 数词",
+   "ipa": "/wʌn/",
+   "mean": "其中一位",
+   "ch": "one of the + 最高级 + 复数名词 最……的……之一",
+   "se": "表语",
+   "lk": [
+    [
+     4,
+     "predicate · 谓语"
+    ],
+    [
+     6,
+     "preposition · 介词"
+    ]
+   ]
+  },
+  "6": {
+   "w": "of",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/ɒv/",
+   "mean": "……当中",
+   "ch": "one of the + 最高级 + 复数名词 最……的……之一",
+   "se": "介词",
+   "lk": [
+    [
+     5,
+     "predicative · 表语"
+    ],
+    [
+     9,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "7": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Article · 冠词",
+   "ipa": "/ðə/",
+   "mean": "用在最高级 greatest 前，限定 musicians",
+   "ch": "one of the + 最高级 + 复数名词 最……的……之一",
+   "se": "冠词",
+   "lk": [
+    [
+     8,
+     "attribute · 定语"
+    ],
+    [
+     9,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "8": {
+   "w": "greatest",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/ˈɡreɪtɪst/",
+   "mean": "最伟大的",
+   "ch": "one of the + 最高级 + 复数名词 最……的……之一",
+   "wb": "great → greatest（最高级）",
+   "se": "定语",
+   "lk": [
+    [
+     9,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "9": {
+   "w": "musicians",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/mjuˈzɪʃənz/",
+   "mean": "音乐家",
+   "ch": "one of the + 最高级 + 复数名词 最……的……之一",
+   "wb": "music 音乐 → musician 音乐家，复数加 -s",
+   "se": "介词宾语",
+   "lk": [
+    [
+     6,
+     "preposition · 介词"
+    ],
+    [
+     8,
+     "attribute · 定语"
+    ],
+    [
+     11,
+     "attribute · 定语",
+     "in history",
+     "定语"
+    ]
+   ]
+  },
+  "10": {
+   "w": "in",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/ɪn/",
+   "mean": "在……中",
+   "ch": "in history 在历史上",
+   "se": "介词",
+   "lk": [
+    [
+     9,
+     "object of a preposition · 介词宾语"
+    ],
+    [
+     11,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "11": {
+   "w": "history",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/ˈhɪstəri/",
+   "mean": "历史",
+   "ch": "in history 在历史上",
+   "se": "介词宾语",
+   "lk": [
+    [
+     10,
+     "preposition · 介词"
+    ]
+   ]
+  },
+  "12": {
+   "w": "During",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/ˈdjʊərɪŋ/",
+   "mean": "在……期间",
+   "ch": "during his lifetime 在他有生之年",
+   "se": "介词",
+   "lk": [
+    [
+     15,
+     "object of a preposition · 介词宾语"
+    ],
+    [
+     18,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "13": {
+   "w": "his",
+   "pos": "det",
+   "posL": "Possessive determiner · 物主限定词",
+   "ipa": "/hɪz/",
+   "mean": "他的（肖邦的）",
+   "ch": "during his lifetime 在他有生之年",
+   "wb": "所有格",
+   "se": "限定词",
+   "lk": [
+    [
+     15,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "14": {
+   "w": "short",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/ʃɔːt/",
+   "mean": "短暂的",
+   "ch": "during his lifetime 在他有生之年",
+   "se": "定语",
+   "lk": [
+    [
+     15,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "15": {
+   "w": "lifetime",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/ˈlaɪftaɪm/",
+   "mean": "一生",
+   "ch": "during his lifetime 在他有生之年",
+   "wb": "life 生命 + time 时间 → lifetime 一生",
+   "se": "介词宾语",
+   "lk": [
+    [
+     12,
+     "preposition · 介词"
+    ],
+    [
+     14,
+     "attribute · 定语"
+    ]
+   ]
+  },
+  "16": {
+   "w": "he",
+   "pos": "pron",
+   "posL": "Pronoun · 代词",
+   "ipa": "/hiː/",
+   "mean": "他（指肖邦）",
+   "se": "主语",
+   "lk": [
+    [
+     18,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "17": {
+   "w": "was",
+   "pos": "aux",
+   "posL": "Auxiliary verb · 助动词",
+   "ipa": "/wɒz/",
+   "mean": "被",
+   "ch": "be celebrated as … 被誉为……",
+   "wb": "was 是 be 的过去式，构成被动",
+   "se": "助动词",
+   "lk": [
+    [
+     18,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "18": {
+   "w": "celebrated",
+   "pos": "verb",
+   "posL": "Verb · 动词",
+   "ipa": "/ˈselɪbreɪtɪd/",
+   "mean": "受到赞誉",
+   "ch": "be celebrated as … 被誉为……",
+   "wb": "celebrate 的过去分词，was celebrated as 意为“被誉为”",
+   "se": "谓语",
+   "lk": [
+    [
+     16,
+     "subject · 主语"
+    ],
+    [
+     17,
+     "auxiliary verb · 助动词"
+    ],
+    [
+     19,
+     "preposition · 介词"
+    ]
+   ]
+  },
+  "19": {
+   "w": "as",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/æz/",
+   "mean": "为（被誉为）",
+   "ch": "be celebrated as … 被誉为……",
+   "se": "介词",
+   "lk": [
+    [
+     18,
+     "predicate · 谓语"
+    ],
+    [
+     20,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "20": {
+   "w": "one",
+   "pos": "num",
+   "posL": "Numeral · 数词",
+   "ipa": "/wʌn/",
+   "mean": "其中一位",
+   "ch": "one of the + 最高级 + 复数名词 最……的……之一",
+   "se": "介词宾语",
+   "lk": [
+    [
+     19,
+     "preposition · 介词"
+    ],
+    [
+     21,
+     "preposition · 介词"
+    ]
+   ]
+  },
+  "21": {
+   "w": "of",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/ɒv/",
+   "mean": "……当中",
+   "ch": "one of the + 最高级 + 复数名词 最……的……之一",
+   "se": "介词",
+   "lk": [
+    [
+     20,
+     "object of a preposition · 介词宾语"
+    ],
+    [
+     25,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "22": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Article · 冠词",
+   "ipa": "/ðə/",
+   "mean": "特指整个世界",
+   "se": "冠词",
+   "lk": [
+    [
+     23,
+     "attribute · 定语"
+    ]
+   ]
+  },
+  "23": {
+   "w": "world’s",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/wɜːldz/",
+   "mean": "世界的",
+   "wb": "world’s 为所有格",
+   "se": "定语",
+   "lk": [
+    [
+     25,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "24": {
+   "w": "greatest",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/ˈɡreɪtɪst/",
+   "mean": "最伟大的",
+   "ch": "one of the + 最高级 + 复数名词 最……的……之一",
+   "wb": "great → greatest（最高级）",
+   "se": "定语",
+   "lk": [
+    [
+     25,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "25": {
+   "w": "pianists",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/ˈpɪənɪsts/",
+   "mean": "钢琴家（复数）",
+   "ch": "one of the + 最高级 + 复数名词 最……的……之一",
+   "wb": "pianist 钢琴家，复数加 -s",
+   "se": "介词宾语",
+   "lk": [
+    [
+     21,
+     "preposition · 介词"
+    ],
+    [
+     23,
+     "attribute · 定语",
+     "the world’s",
+     "定语"
+    ],
+    [
+     24,
+     "attribute · 定语"
+    ]
+   ]
+  },
+  "26": {
+   "w": "even",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/ˈiːvn/",
+   "mean": "加强“尽管”的语气",
+   "ch": "even though 尽管",
+   "se": "状语",
+   "lk": [
+    [
+     27,
+     "conjunction · 连词"
+    ]
+   ]
+  },
+  "27": {
+   "w": "though",
+   "pos": "conj",
+   "posL": "Conjunction · 连词",
+   "ipa": "/ðəʊ/",
+   "mean": "尽管",
+   "ch": "even though 尽管",
+   "se": "连词",
+   "lk": [
+    [
+     30,
+     "predicate · 谓语"
+    ],
+    [
+     18,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "28": {
+   "w": "he",
+   "pos": "pron",
+   "posL": "Pronoun · 代词",
+   "ipa": "/hiː/",
+   "mean": "他（指肖邦）",
+   "se": "主语",
+   "lk": [
+    [
+     30,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "29": {
+   "w": "only",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/ˈəʊnli/",
+   "mean": "只",
+   "se": "状语",
+   "lk": [
+    [
+     30,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "30": {
+   "w": "gave",
+   "pos": "verb",
+   "posL": "Verb · 动词",
+   "ipa": "/ɡeɪv/",
+   "mean": "举办（音乐会）",
+   "ch": "give a concert 举办音乐会",
+   "wb": "give 的过去式",
+   "se": "谓语",
+   "lk": [
+    [
+     28,
+     "subject · 主语"
+    ],
+    [
+     33,
+     "object · 宾语"
+    ],
+    [
+     29,
+     "adverbial · 状语"
+    ]
+   ]
+  },
+  "31": {
+   "w": "around",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/əˈraʊnd/",
+   "mean": "大约",
+   "se": "状语",
+   "lk": [
+    [
+     32,
+     "attribute · 定语"
+    ]
+   ]
+  },
+  "32": {
+   "w": "30",
+   "pos": "num",
+   "posL": "Numeral · 数词",
+   "ipa": "thirty",
+   "mean": "三十",
+   "se": "定语",
+   "lk": [
+    [
+     33,
+     "object · 宾语"
+    ]
+   ]
+  },
+  "33": {
+   "w": "concerts",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/ˈkɒnsəts/",
+   "mean": "音乐会",
+   "ch": "give a concert 举办音乐会",
+   "se": "宾语",
+   "lk": [
+    [
+     30,
+     "predicate · 谓语"
+    ],
+    [
+     32,
+     "attribute · 定语"
+    ]
+   ]
+  },
+  "34": {
+   "w": "He",
+   "pos": "pron",
+   "posL": "Pronoun · 代词",
+   "ipa": "/hiː/",
+   "mean": "他（指肖邦）",
+   "se": "主语",
+   "lk": [
+    [
+     35,
+     "linking verb · 系动词"
+    ]
+   ]
+  },
+  "35": {
+   "w": "was",
+   "pos": "verb",
+   "posL": "Verb · 动词",
+   "ipa": "/wɒz/",
+   "mean": "是",
+   "wb": "was 是 be 的过去式，作系动词",
+   "se": "系动词",
+   "lk": [
+    [
+     34,
+     "subject · 主语"
+    ],
+    [
+     39,
+     "predicative · 表语"
+    ]
+   ]
+  },
+  "36": {
+   "w": "also",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/ˈɔːlsəʊ/",
+   "mean": "也",
+   "se": "状语",
+   "lk": [
+    [
+     35,
+     "linking verb · 系动词"
+    ]
+   ]
+  },
+  "37": {
+   "w": "a",
+   "pos": "det",
+   "posL": "Article · 冠词",
+   "ipa": "/ə/",
+   "mean": "一位",
+   "se": "冠词",
+   "lk": [
+    [
+     39,
+     "predicative · 表语"
+    ]
+   ]
+  },
+  "38": {
+   "w": "gifted",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/ˈɡɪftɪd/",
+   "mean": "有天赋的",
+   "wb": "gift 天赋 + -ed → gifted 有天赋的",
+   "se": "定语",
+   "lk": [
+    [
+     39,
+     "predicative · 表语"
+    ]
+   ]
+  },
+  "39": {
+   "w": "composer",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/kəmˈpəʊzə/",
+   "mean": "作曲家",
+   "wb": "compose 创作 + -er 表示做这件事的人",
+   "se": "表语",
+   "lk": [
+    [
+     35,
+     "linking verb · 系动词"
+    ],
+    [
+     40,
+     "subject · 主语"
+    ]
+   ]
+  },
+  "40": {
+   "w": "who",
+   "pos": "pron",
+   "posL": "Relative pronoun · 关系代词",
+   "ipa": "/huː/",
+   "mean": "指那位作曲家肖邦",
+   "se": "主语",
+   "lk": [
+    [
+     39,
+     "predicative · 表语"
+    ],
+    [
+     41,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "41": {
+   "w": "left",
+   "pos": "verb",
+   "posL": "Verb · 动词",
+   "ipa": "/left/",
+   "mean": "留下",
+   "ch": "leave behind 留下",
+   "wb": "left 是 leave 的过去式",
+   "se": "谓语",
+   "lk": [
+    [
+     40,
+     "subject · 主语"
+    ],
+    [
+     42,
+     "particle · 小品词"
+    ],
+    [
+     47,
+     "object · 宾语"
+    ]
+   ]
+  },
+  "42": {
+   "w": "behind",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/bɪˈhaɪnd/",
+   "mean": "留在身后",
+   "ch": "leave behind 留下",
+   "se": "小品词",
+   "lk": [
+    [
+     41,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "43": {
+   "w": "more",
+   "pos": "det",
+   "posL": "Determiner · 限定词",
+   "ipa": "/mɔː/",
+   "mean": "多于",
+   "ch": "more than 超过",
+   "se": "定语",
+   "lk": [
+    [
+     45,
+     "attribute · 定语"
+    ]
+   ]
+  },
+  "44": {
+   "w": "than",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/ðæn/",
+   "mean": "比（more than 表示超过）",
+   "ch": "more than 超过",
+   "se": "介词",
+   "lk": [
+    [
+     43,
+     "attribute · 定语"
+    ],
+    [
+     45,
+     "attribute · 定语"
+    ]
+   ]
+  },
+  "45": {
+   "w": "200",
+   "pos": "num",
+   "posL": "Numeral · 数词",
+   "ipa": "two hundred",
+   "mean": "两百",
+   "ch": "more than 超过",
+   "se": "定语",
+   "lk": [
+    [
+     47,
+     "object · 宾语"
+    ],
+    [
+     43,
+     "attribute · 定语",
+     "more than",
+     "定语"
+    ]
+   ]
+  },
+  "46": {
+   "w": "musical",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/ˈmjuːzɪkəl/",
+   "mean": "音乐的",
+   "ch": "musical works 音乐作品",
+   "wb": "music 音乐 + -al → musical 音乐的",
+   "se": "定语",
+   "lk": [
+    [
+     47,
+     "object · 宾语"
+    ]
+   ]
+  },
+  "47": {
+   "w": "works",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/wɜːks/",
+   "mean": "作品",
+   "ch": "musical works 音乐作品",
+   "se": "宾语",
+   "lk": [
+    [
+     41,
+     "predicate · 谓语"
+    ],
+    [
+     46,
+     "attribute · 定语"
+    ],
+    [
+     45,
+     "attribute · 定语",
+     "more than 200",
+     "定语"
+    ]
+   ]
+  }
+ },
+ "p3": {
+  "0": {
+   "w": "Chopin",
+   "pos": "noun",
+   "posL": "Proper noun · 专有名词",
+   "ipa": "/ˈʃəʊpæn/",
+   "mean": "肖邦",
+   "se": "主语",
+   "lk": [
+    [
+     2,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "1": {
+   "w": "was",
+   "pos": "aux",
+   "posL": "Auxiliary verb · 助动词",
+   "ipa": "/wɒz/",
+   "mean": "与 born 连用，表示出生",
+   "ch": "be born in … 出生在……",
+   "wb": "be 的过去式，与 born 构成被动形式",
+   "se": "助动词",
+   "lk": [
+    [
+     2,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "2": {
+   "w": "born",
+   "pos": "verb",
+   "posL": "Verb · 动词",
+   "ipa": "/bɔːn/",
+   "mean": "出生",
+   "ch": "be born in … 出生在……",
+   "wb": "bear 的过去分词，was born 意为“出生”",
+   "se": "谓语",
+   "lk": [
+    [
+     0,
+     "subject · 主语"
+    ],
+    [
+     1,
+     "auxiliary verb · 助动词"
+    ],
+    [
+     3,
+     "preposition · 介词"
+    ]
+   ]
+  },
+  "3": {
+   "w": "in",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/ɪn/",
+   "mean": "在……地方",
+   "ch": "be born in … 出生在……",
+   "se": "介词",
+   "lk": [
+    [
+     2,
+     "predicate · 谓语"
+    ],
+    [
+     5,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "4": {
+   "w": "a",
+   "pos": "det",
+   "posL": "Article · 冠词",
+   "ipa": "/ə/",
+   "mean": "一个",
+   "se": "冠词",
+   "lk": [
+    [
+     5,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "5": {
+   "w": "village",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/ˈvɪlɪdʒ/",
+   "mean": "村庄",
+   "se": "介词宾语",
+   "lk": [
+    [
+     3,
+     "preposition · 介词"
+    ],
+    [
+     6,
+     "preposition · 介词"
+    ]
+   ]
+  },
+  "6": {
+   "w": "in",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/ɪn/",
+   "mean": "在……（国家）",
+   "se": "介词",
+   "lk": [
+    [
+     5,
+     "object of a preposition · 介词宾语"
+    ],
+    [
+     7,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "7": {
+   "w": "Poland",
+   "pos": "noun",
+   "posL": "Proper noun · 专有名词",
+   "ipa": "/ˈpəʊlənd/",
+   "mean": "波兰",
+   "se": "介词宾语",
+   "lk": [
+    [
+     6,
+     "preposition · 介词"
+    ]
+   ]
+  },
+  "8": {
+   "w": "He",
+   "pos": "pron",
+   "posL": "Pronoun · 代词",
+   "ipa": "/hiː/",
+   "mean": "他（指肖邦）",
+   "se": "主语",
+   "lk": [
+    [
+     10,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "9": {
+   "w": "didn’t",
+   "pos": "aux",
+   "posL": "Auxiliary verb · 助动词",
+   "ipa": "/ˈdɪdnt/",
+   "mean": "没有",
+   "ch": "not … until … 直到……才……",
+   "wb": "didn’t = did not，后接动词原形",
+   "se": "助动词",
+   "lk": [
+    [
+     10,
+     "predicate · 谓语"
+    ],
+    [
+     13,
+     "conjunction · 连词"
+    ]
+   ]
+  },
+  "10": {
+   "w": "attend",
+   "pos": "verb",
+   "posL": "Verb · 动词",
+   "ipa": "/əˈtend/",
+   "mean": "就读",
+   "ch": "not … until … 直到……才……",
+   "se": "谓语",
+   "lk": [
+    [
+     8,
+     "subject · 主语"
+    ],
+    [
+     9,
+     "auxiliary verb · 助动词"
+    ],
+    [
+     12,
+     "object · 宾语"
+    ]
+   ]
+  },
+  "11": {
+   "w": "music",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/ˈmjuːzɪk/",
+   "mean": "音乐",
+   "ch": "music school 音乐学校",
+   "se": "定语",
+   "lk": [
+    [
+     12,
+     "object · 宾语"
+    ]
+   ]
+  },
+  "12": {
+   "w": "school",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/skuːl/",
+   "mean": "学校",
+   "ch": "music school 音乐学校",
+   "se": "宾语",
+   "lk": [
+    [
+     10,
+     "predicate · 谓语"
+    ],
+    [
+     11,
+     "attribute · 定语"
+    ]
+   ]
+  },
+  "13": {
+   "w": "until",
+   "pos": "conj",
+   "posL": "Conjunction · 连词",
+   "ipa": "/ənˈtɪl/",
+   "mean": "直到……时（与 didn’t 连用，合译为“直到……才”）",
+   "ch": "not … until … 直到……才……",
+   "se": "连词",
+   "lk": [
+    [
+     10,
+     "predicate · 谓语"
+    ],
+    [
+     15,
+     "linking verb · 系动词"
+    ]
+   ]
+  },
+  "14": {
+   "w": "he",
+   "pos": "pron",
+   "posL": "Pronoun · 代词",
+   "ipa": "/hiː/",
+   "mean": "他（指肖邦）",
+   "se": "主语",
+   "lk": [
+    [
+     15,
+     "linking verb · 系动词"
+    ]
+   ]
+  },
+  "15": {
+   "w": "was",
+   "pos": "verb",
+   "posL": "Verb · 动词",
+   "ipa": "/wɒz/",
+   "mean": "是（……岁）",
+   "wb": "was 是 be 的过去式，作系动词",
+   "se": "系动词",
+   "lk": [
+    [
+     14,
+     "subject · 主语"
+    ],
+    [
+     16,
+     "predicative · 表语"
+    ]
+   ]
+  },
+  "16": {
+   "w": "16",
+   "pos": "num",
+   "posL": "Numeral · 数词",
+   "ipa": "sixteen",
+   "mean": "十六岁",
+   "se": "表语",
+   "lk": [
+    [
+     15,
+     "linking verb · 系动词"
+    ]
+   ]
+  },
+  "17": {
+   "w": "but",
+   "pos": "conj",
+   "posL": "Conjunction · 连词",
+   "ipa": "/bʌt/",
+   "mean": "但是",
+   "se": "连词",
+   "lk": [
+    [
+     10,
+     "predicate · 谓语"
+    ],
+    [
+     19,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "18": {
+   "w": "soon",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/suːn/",
+   "mean": "很快",
+   "se": "状语",
+   "lk": [
+    [
+     19,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "19": {
+   "w": "outdid",
+   "pos": "verb",
+   "posL": "Verb · 动词",
+   "ipa": "/ˌaʊtˈdɪd/",
+   "mean": "超过",
+   "wb": "outdid 是 outdo 的过去式",
+   "se": "谓语",
+   "lk": [
+    [
+     8,
+     "subject · 主语"
+    ],
+    [
+     21,
+     "object · 宾语"
+    ],
+    [
+     18,
+     "adverbial · 状语"
+    ]
+   ]
+  },
+  "20": {
+   "w": "his",
+   "pos": "det",
+   "posL": "Possessive determiner · 物主限定词",
+   "ipa": "/hɪz/",
+   "mean": "他的（肖邦的）",
+   "wb": "所有格",
+   "se": "限定词",
+   "lk": [
+    [
+     21,
+     "object · 宾语"
+    ]
+   ]
+  },
+  "21": {
+   "w": "teachers",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/ˈtiːtʃəz/",
+   "mean": "老师",
+   "se": "宾语",
+   "lk": [
+    [
+     19,
+     "predicate · 谓语"
+    ],
+    [
+     20,
+     "determiner · 限定词"
+    ]
+   ]
+  },
+  "22": {
+   "w": "His",
+   "pos": "det",
+   "posL": "Possessive determiner · 物主限定词",
+   "ipa": "/hɪz/",
+   "mean": "他的（肖邦的）",
+   "wb": "所有格",
+   "se": "限定词",
+   "lk": [
+    [
+     23,
+     "subject · 主语"
+    ]
+   ]
+  },
+  "23": {
+   "w": "parents",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/ˈpeərənts/",
+   "mean": "父母",
+   "se": "主语",
+   "lk": [
+    [
+     24,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "24": {
+   "w": "sent",
+   "pos": "verb",
+   "posL": "Verb · 动词",
+   "ipa": "/sent/",
+   "mean": "送……去",
+   "ch": "send sb to … 送某人去……",
+   "wb": "sent 是 send 的过去式",
+   "se": "谓语",
+   "lk": [
+    [
+     23,
+     "subject · 主语"
+    ],
+    [
+     25,
+     "object · 宾语"
+    ],
+    [
+     26,
+     "preposition · 介词"
+    ],
+    [
+     29,
+     "time adverbial · 时间状语",
+     "in 1829",
+     "时间状语"
+    ],
+    [
+     31,
+     "purpose adverbial · 目的状语",
+     "to widen his musical experience",
+     "目的状语"
+    ]
+   ]
+  },
+  "25": {
+   "w": "him",
+   "pos": "pron",
+   "posL": "Pronoun · 代词",
+   "ipa": "/hɪm/",
+   "mean": "他（指肖邦）",
+   "ch": "send sb to … 送某人去……",
+   "se": "宾语",
+   "lk": [
+    [
+     24,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "26": {
+   "w": "to",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/tə/",
+   "mean": "到……去",
+   "ch": "send sb to … 送某人去……",
+   "se": "介词",
+   "lk": [
+    [
+     24,
+     "predicate · 谓语"
+    ],
+    [
+     27,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "27": {
+   "w": "Vienna",
+   "pos": "noun",
+   "posL": "Proper noun · 专有名词",
+   "ipa": "/viˈenə/",
+   "mean": "维也纳",
+   "ch": "send sb to … 送某人去……",
+   "se": "介词宾语",
+   "lk": [
+    [
+     26,
+     "preposition · 介词"
+    ]
+   ]
+  },
+  "28": {
+   "w": "in",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/ɪn/",
+   "mean": "在……年",
+   "se": "介词",
+   "lk": [
+    [
+     24,
+     "predicate · 谓语"
+    ],
+    [
+     29,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "29": {
+   "w": "1829",
+   "pos": "num",
+   "posL": "Numeral · 数词",
+   "ipa": "eighteen twenty-nine",
+   "mean": "1829年",
+   "se": "介词宾语",
+   "lk": [
+    [
+     28,
+     "preposition · 介词"
+    ]
+   ]
+  },
+  "30": {
+   "w": "to",
+   "pos": "part",
+   "posL": "Infinitive marker · 不定式标记",
+   "ipa": "/tə/",
+   "mean": "为了",
+   "ch": "widen one’s experience 拓宽阅历",
+   "se": "不定式",
+   "lk": [
+    [
+     31,
+     "purpose adverbial · 目的状语"
+    ]
+   ]
+  },
+  "31": {
+   "w": "widen",
+   "pos": "verb",
+   "posL": "Verb · 动词",
+   "ipa": "/ˈwaɪdən/",
+   "mean": "拓宽",
+   "ch": "widen one’s experience 拓宽阅历",
+   "wb": "wide 宽的 → widen 拓宽（去 e 加 -en）",
+   "se": "目的状语",
+   "lk": [
+    [
+     24,
+     "predicate · 谓语"
+    ],
+    [
+     34,
+     "object · 宾语"
+    ]
+   ]
+  },
+  "32": {
+   "w": "his",
+   "pos": "det",
+   "posL": "Possessive determiner · 物主限定词",
+   "ipa": "/hɪz/",
+   "mean": "他的（肖邦的）",
+   "ch": "widen one’s experience 拓宽阅历",
+   "wb": "所有格",
+   "se": "限定词",
+   "lk": [
+    [
+     34,
+     "object · 宾语"
+    ]
+   ]
+  },
+  "33": {
+   "w": "musical",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/ˈmjuːzɪkəl/",
+   "mean": "音乐的",
+   "ch": "widen one’s experience 拓宽阅历",
+   "wb": "music 音乐 + -al → musical 音乐的",
+   "se": "定语",
+   "lk": [
+    [
+     34,
+     "object · 宾语"
+    ]
+   ]
+  },
+  "34": {
+   "w": "experience",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/ɪkˈspɪəriəns/",
+   "mean": "阅历（这里指音乐方面的经历和见识）",
+   "ch": "widen one’s experience 拓宽阅历",
+   "se": "宾语",
+   "lk": [
+    [
+     31,
+     "purpose adverbial · 目的状语"
+    ],
+    [
+     33,
+     "attribute · 定语"
+    ]
+   ]
+  },
+  "35": {
+   "w": "By",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/baɪ/",
+   "mean": "到……时（已经）",
+   "ch": "by 1832 到 1832 年时",
+   "se": "介词",
+   "lk": [
+    [
+     36,
+     "object of a preposition · 介词宾语"
+    ],
+    [
+     39,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "36": {
+   "w": "1832",
+   "pos": "num",
+   "posL": "Numeral · 数词",
+   "ipa": "eighteen thirty-two",
+   "mean": "1832年",
+   "ch": "by 1832 到 1832 年时",
+   "se": "介词宾语",
+   "lk": [
+    [
+     35,
+     "preposition · 介词"
+    ]
+   ]
+  },
+  "37": {
+   "w": "he",
+   "pos": "pron",
+   "posL": "Pronoun · 代词",
+   "ipa": "/hiː/",
+   "mean": "他（指肖邦）",
+   "se": "主语",
+   "lk": [
+    [
+     39,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "38": {
+   "w": "had",
+   "pos": "aux",
+   "posL": "Auxiliary verb · 助动词",
+   "ipa": "/hæd/",
+   "mean": "已经",
+   "wb": "have 的过去式，与 made 构成过去完成时",
+   "se": "助动词",
+   "lk": [
+    [
+     39,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "39": {
+   "w": "made",
+   "pos": "verb",
+   "posL": "Verb · 动词",
+   "ipa": "/meɪd/",
+   "mean": "前往（与后几词连用）",
+   "ch": "make one’s way to … 前往……",
+   "wb": "make 的过去分词",
+   "se": "谓语",
+   "lk": [
+    [
+     37,
+     "subject · 主语"
+    ],
+    [
+     38,
+     "auxiliary verb · 助动词"
+    ],
+    [
+     41,
+     "object · 宾语"
+    ]
+   ]
+  },
+  "40": {
+   "w": "his",
+   "pos": "det",
+   "posL": "Possessive determiner · 物主限定词",
+   "ipa": "/hɪz/",
+   "mean": "他的（指肖邦）",
+   "ch": "make one’s way to … 前往……",
+   "se": "限定词",
+   "lk": [
+    [
+     41,
+     "object · 宾语"
+    ]
+   ]
+  },
+  "41": {
+   "w": "way",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/weɪ/",
+   "mean": "路，路途",
+   "ch": "make one’s way to … 前往……",
+   "se": "宾语",
+   "lk": [
+    [
+     39,
+     "predicate · 谓语"
+    ],
+    [
+     42,
+     "preposition · 介词"
+    ]
+   ]
+  },
+  "42": {
+   "w": "to",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/tə/",
+   "mean": "到……去",
+   "ch": "make one’s way to … 前往……",
+   "se": "介词",
+   "lk": [
+    [
+     39,
+     "predicate · 谓语"
+    ],
+    [
+     43,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "43": {
+   "w": "Paris",
+   "pos": "noun",
+   "posL": "Proper noun · 专有名词",
+   "ipa": "/ˈpærɪs/",
+   "mean": "巴黎",
+   "ch": "make one’s way to … 前往……",
+   "se": "介词宾语",
+   "lk": [
+    [
+     42,
+     "preposition · 介词"
+    ],
+    [
+     45,
+     "appositive · 同位语"
+    ]
+   ]
+  },
+  "44": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Article · 冠词",
+   "ipa": "/ðə/",
+   "mean": "这（特指）",
+   "se": "冠词",
+   "lk": [
+    [
+     45,
+     "appositive · 同位语"
+    ]
+   ]
+  },
+  "45": {
+   "w": "city",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/ˈsɪti/",
+   "mean": "城市",
+   "se": "同位语",
+   "lk": [
+    [
+     43,
+     "object of a preposition · 介词宾语"
+    ],
+    [
+     48,
+     "relative clause · 定语从句",
+     "that he would call home",
+     "定语从句"
+    ]
+   ]
+  },
+  "46": {
+   "w": "that",
+   "pos": "pron",
+   "posL": "Relative pronoun · 关系代词",
+   "ipa": "/ðæt/",
+   "mean": "指巴黎，在从句中作 call 的宾语",
+   "ch": "call a place home 把某地当作家",
+   "se": "宾语",
+   "lk": [
+    [
+     45,
+     "appositive · 同位语"
+    ],
+    [
+     49,
+     "predicate · 谓语"
+    ],
+    [
+     50,
+     "object complement · 宾语补足语"
+    ]
+   ]
+  },
+  "47": {
+   "w": "he",
+   "pos": "pron",
+   "posL": "Pronoun · 代词",
+   "ipa": "/hiː/",
+   "mean": "他（指肖邦）",
+   "se": "主语",
+   "lk": [
+    [
+     49,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "48": {
+   "w": "would",
+   "pos": "aux",
+   "posL": "Modal verb · 情态动词",
+   "ipa": "/wʊd/",
+   "mean": "将会",
+   "wb": "will 的过去式，表过去将来",
+   "se": "情态动词",
+   "lk": [
+    [
+     49,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "49": {
+   "w": "call",
+   "pos": "verb",
+   "posL": "Verb · 动词",
+   "ipa": "/kɔːl/",
+   "mean": "把……当作（家）",
+   "ch": "call a place home 把某地当作家",
+   "se": "谓语",
+   "lk": [
+    [
+     47,
+     "subject · 主语"
+    ],
+    [
+     46,
+     "object · 宾语"
+    ],
+    [
+     50,
+     "object complement · 宾语补足语"
+    ],
+    [
+     51,
+     "time adverbial · 时间状语",
+     "for the rest of his life",
+     "时间状语"
+    ]
+   ]
+  },
+  "50": {
+   "w": "home",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/həʊm/",
+   "mean": "家，定居之处",
+   "ch": "call a place home 把某地当作家",
+   "se": "宾语补足语",
+   "lk": [
+    [
+     49,
+     "predicate · 谓语"
+    ],
+    [
+     46,
+     "object · 宾语"
+    ]
+   ]
+  },
+  "51": {
+   "w": "for",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/fə/",
+   "mean": "持续（一段时间）",
+   "ch": "for the rest of his life 在他的余生中",
+   "se": "介词",
+   "lk": [
+    [
+     49,
+     "predicate · 谓语"
+    ],
+    [
+     53,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "52": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Article · 冠词",
+   "ipa": "/ðə/",
+   "mean": "特指余下的部分",
+   "ch": "for the rest of his life 在他的余生中",
+   "se": "冠词",
+   "lk": [
+    [
+     53,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "53": {
+   "w": "rest",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/rest/",
+   "mean": "剩余部分",
+   "ch": "for the rest of his life 在他的余生中",
+   "se": "介词宾语",
+   "lk": [
+    [
+     51,
+     "preposition · 介词"
+    ],
+    [
+     54,
+     "preposition · 介词"
+    ]
+   ]
+  },
+  "54": {
+   "w": "of",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/ɒv/",
+   "mean": "……的",
+   "ch": "for the rest of his life 在他的余生中",
+   "se": "介词",
+   "lk": [
+    [
+     53,
+     "object of a preposition · 介词宾语"
+    ],
+    [
+     56,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "55": {
+   "w": "his",
+   "pos": "det",
+   "posL": "Possessive determiner · 物主限定词",
+   "ipa": "/hɪz/",
+   "mean": "他的（肖邦的）",
+   "ch": "for the rest of his life 在他的余生中",
+   "wb": "所有格",
+   "se": "限定词",
+   "lk": [
+    [
+     56,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "56": {
+   "w": "life",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/laɪf/",
+   "mean": "一生",
+   "ch": "for the rest of his life 在他的余生中",
+   "se": "介词宾语",
+   "lk": [
+    [
+     54,
+     "preposition · 介词"
+    ]
+   ]
+  }
+ },
+ "p4": {
+  "0": {
+   "w": "Chopin",
+   "pos": "noun",
+   "posL": "Proper noun · 专有名词",
+   "ipa": "/ˈʃəʊpæn/",
+   "mean": "肖邦",
+   "se": "主语",
+   "lk": [
+    [
+     1,
+     "linking verb · 系动词"
+    ]
+   ]
+  },
+  "1": {
+   "w": "was",
+   "pos": "verb",
+   "posL": "Verb · 动词",
+   "ipa": "/wɒz/",
+   "mean": "是",
+   "wb": "was 是 be 的过去式，作系动词",
+   "se": "系动词",
+   "lk": [
+    [
+     0,
+     "subject · 主语"
+    ],
+    [
+     6,
+     "predicative · 表语"
+    ],
+    [
+     12,
+     "predicative · 表语"
+    ]
+   ]
+  },
+  "2": {
+   "w": "not",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/nɒt/",
+   "mean": "与后词合译为不仅",
+   "ch": "not only … but also … 不仅……而且……",
+   "se": "状语",
+   "lk": [
+    [
+     3,
+     "adverbial · 状语"
+    ],
+    [
+     7,
+     "conjunction · 连词"
+    ]
+   ]
+  },
+  "3": {
+   "w": "only",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/ˈəʊnli/",
+   "mean": "与前词合译为不仅",
+   "ch": "not only … but also … 不仅……而且……",
+   "se": "状语",
+   "lk": [
+    [
+     2,
+     "adverbial · 状语"
+    ],
+    [
+     8,
+     "adverbial · 状语"
+    ]
+   ]
+  },
+  "4": {
+   "w": "a",
+   "pos": "det",
+   "posL": "Article · 冠词",
+   "ipa": "/ə/",
+   "mean": "一位",
+   "se": "冠词",
+   "lk": [
+    [
+     6,
+     "predicative · 表语"
+    ]
+   ]
+  },
+  "5": {
+   "w": "great",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/ɡreɪt/",
+   "mean": "伟大的",
+   "se": "定语",
+   "lk": [
+    [
+     6,
+     "predicative · 表语"
+    ]
+   ]
+  },
+  "6": {
+   "w": "pianist",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/ˈpɪənɪst/",
+   "mean": "钢琴家",
+   "wb": "piano 钢琴 → pianist 钢琴家",
+   "se": "表语",
+   "lk": [
+    [
+     1,
+     "linking verb · 系动词"
+    ],
+    [
+     12,
+     "predicative · 表语"
+    ]
+   ]
+  },
+  "7": {
+   "w": "but",
+   "pos": "conj",
+   "posL": "Conjunction · 连词",
+   "ipa": "/bʌt/",
+   "mean": "与后词合译为而且",
+   "ch": "not only … but also … 不仅……而且……",
+   "se": "连词",
+   "lk": [
+    [
+     3,
+     "adverbial · 状语"
+    ],
+    [
+     8,
+     "adverbial · 状语"
+    ]
+   ]
+  },
+  "8": {
+   "w": "also",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/ˈɔːlsəʊ/",
+   "mean": "与前词合译为而且",
+   "ch": "not only … but also … 不仅……而且……",
+   "se": "状语",
+   "lk": [
+    [
+     7,
+     "conjunction · 连词"
+    ],
+    [
+     12,
+     "predicative · 表语"
+    ]
+   ]
+  },
+  "9": {
+   "w": "a",
+   "pos": "det",
+   "posL": "Article · 冠词",
+   "ipa": "/ə/",
+   "mean": "一位",
+   "se": "冠词",
+   "lk": [
+    [
+     12,
+     "predicative · 表语"
+    ]
+   ]
+  },
+  "10": {
+   "w": "respected",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/rɪˈspektɪd/",
+   "mean": "受人尊敬的",
+   "wb": "过去分词作形容词",
+   "se": "定语",
+   "lk": [
+    [
+     12,
+     "predicative · 表语"
+    ]
+   ]
+  },
+  "11": {
+   "w": "piano",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/piˈænəʊ/",
+   "mean": "钢琴",
+   "ch": "piano teacher 钢琴教师",
+   "se": "定语",
+   "lk": [
+    [
+     12,
+     "predicative · 表语"
+    ]
+   ],
+   "wb": "名词修饰 teacher，说明所教的乐器"
+  },
+  "12": {
+   "w": "teacher",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/ˈtiːtʃə/",
+   "mean": "老师",
+   "ch": "piano teacher 钢琴教师",
+   "se": "表语",
+   "lk": [
+    [
+     1,
+     "linking verb · 系动词"
+    ],
+    [
+     6,
+     "predicative · 表语"
+    ]
+   ]
+  },
+  "13": {
+   "w": "He",
+   "pos": "pron",
+   "posL": "Pronoun · 代词",
+   "ipa": "/hiː/",
+   "mean": "他（指肖邦）",
+   "se": "主语",
+   "lk": [
+    [
+     15,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "14": {
+   "w": "often",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/ˈɒfn/",
+   "mean": "经常",
+   "se": "状语",
+   "lk": [
+    [
+     15,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "15": {
+   "w": "told",
+   "pos": "verb",
+   "posL": "Verb · 动词",
+   "ipa": "/təʊld/",
+   "mean": "告诉",
+   "wb": "told 是 tell 的过去式",
+   "se": "谓语",
+   "lk": [
+    [
+     13,
+     "subject · 主语"
+    ],
+    [
+     17,
+     "indirect object · 间接宾语"
+    ],
+    [
+     22,
+     "direct speech · 直接引语",
+     "Put all your soul into it",
+     "直接引语"
+    ],
+    [
+     26,
+     "direct speech · 直接引语",
+     "Play the way you feel",
+     "直接引语"
+    ]
+   ]
+  },
+  "16": {
+   "w": "his",
+   "pos": "det",
+   "posL": "Possessive determiner · 物主限定词",
+   "ipa": "/hɪz/",
+   "mean": "他的（肖邦的）",
+   "wb": "所有格",
+   "se": "限定词",
+   "lk": [
+    [
+     17,
+     "indirect object · 间接宾语"
+    ]
+   ]
+  },
+  "17": {
+   "w": "students",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/ˈstjuːdnts/",
+   "mean": "学生们",
+   "se": "间接宾语",
+   "lk": [
+    [
+     15,
+     "predicate · 谓语"
+    ],
+    [
+     22,
+     "direct speech · 直接引语",
+     "Put all your soul into it",
+     "直接引语"
+    ]
+   ]
+  },
+  "18": {
+   "w": "Put",
+   "pos": "verb",
+   "posL": "Verb · 动词",
+   "ipa": "/pʊt/",
+   "mean": "投入",
+   "ch": "put one’s soul into sth 全身心投入某事",
+   "se": "谓语",
+   "lk": [
+    [
+     21,
+     "object · 宾语"
+    ],
+    [
+     22,
+     "preposition · 介词"
+    ]
+   ]
+  },
+  "19": {
+   "w": "all",
+   "pos": "det",
+   "posL": "Determiner · 限定词",
+   "ipa": "/ɔːl/",
+   "mean": "全部的",
+   "ch": "put one’s soul into sth 全身心投入某事",
+   "se": "限定词",
+   "lk": [
+    [
+     21,
+     "object · 宾语"
+    ]
+   ]
+  },
+  "20": {
+   "w": "your",
+   "pos": "det",
+   "posL": "Possessive determiner · 物主限定词",
+   "ipa": "/jɔː(r)/",
+   "mean": "你们的（指肖邦的学生）",
+   "ch": "put one’s soul into sth 全身心投入某事",
+   "wb": "所有格",
+   "se": "限定词",
+   "lk": [
+    [
+     21,
+     "object · 宾语"
+    ]
+   ]
+  },
+  "21": {
+   "w": "soul",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/səʊl/",
+   "mean": "心力和感情",
+   "ch": "put one’s soul into sth 全身心投入某事",
+   "se": "宾语",
+   "lk": [
+    [
+     18,
+     "predicate · 谓语"
+    ],
+    [
+     22,
+     "preposition · 介词"
+    ]
+   ]
+  },
+  "22": {
+   "w": "into",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/ˈɪntuː/",
+   "mean": "到……里",
+   "ch": "put one’s soul into sth 全身心投入某事",
+   "se": "介词",
+   "lk": [
+    [
+     18,
+     "predicate · 谓语"
+    ],
+    [
+     21,
+     "object · 宾语"
+    ],
+    [
+     23,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "23": {
+   "w": "it",
+   "pos": "pron",
+   "posL": "Pronoun · 代词",
+   "ipa": "/ɪt/",
+   "mean": "指演奏这件事（下句用 Play 说清楚）",
+   "ch": "put one’s soul into sth 全身心投入某事",
+   "se": "介词宾语",
+   "lk": [
+    [
+     22,
+     "preposition · 介词"
+    ],
+    [
+     24,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "24": {
+   "w": "Play",
+   "pos": "verb",
+   "posL": "Verb · 动词",
+   "ipa": "/pleɪ/",
+   "mean": "演奏",
+   "ch": "play the way you feel 按自己的感受来演奏",
+   "se": "谓语",
+   "lk": [
+    [
+     26,
+     "manner adverbial · 方式状语",
+     "the way you feel",
+     "方式状语"
+    ]
+   ]
+  },
+  "25": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Article · 冠词",
+   "ipa": "/ðə/",
+   "mean": "特指后面说的方式",
+   "ch": "play the way you feel 按自己的感受来演奏",
+   "se": "冠词",
+   "lk": [
+    [
+     26,
+     "manner adverbial · 方式状语"
+    ]
+   ]
+  },
+  "26": {
+   "w": "way",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/weɪ/",
+   "mean": "方式，指演奏的方式",
+   "ch": "play the way you feel 按自己的感受来演奏",
+   "se": "方式状语",
+   "lk": [
+    [
+     24,
+     "predicate · 谓语"
+    ],
+    [
+     28,
+     "relative clause · 定语从句",
+     "you feel",
+     "定语从句"
+    ]
+   ]
+  },
+  "27": {
+   "w": "you",
+   "pos": "pron",
+   "posL": "Pronoun · 代词",
+   "ipa": "/juː/",
+   "mean": "你们（指肖邦的学生）",
+   "ch": "play the way you feel 按自己的感受来演奏",
+   "se": "主语",
+   "lk": [
+    [
+     28,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "28": {
+   "w": "feel",
+   "pos": "verb",
+   "posL": "Verb · 动词",
+   "ipa": "/fiːl/",
+   "mean": "感受，体会",
+   "ch": "play the way you feel 按自己的感受来演奏",
+   "se": "谓语",
+   "lk": [
+    [
+     27,
+     "subject · 主语"
+    ],
+    [
+     26,
+     "manner adverbial · 方式状语"
+    ]
+   ]
+  },
+  "29": {
+   "w": "This",
+   "pos": "pron",
+   "posL": "Pronoun · 代词",
+   "ipa": "/ðɪs/",
+   "mean": "刚才那两句叮嘱",
+   "se": "主语",
+   "lk": [
+    [
+     30,
+     "linking verb · 系动词"
+    ],
+    [
+     18,
+     "direct speech · 直接引语",
+     "Put all your soul into it"
+    ],
+    [
+     24,
+     "direct speech · 直接引语",
+     "Play the way you feel"
+    ]
+   ]
+  },
+  "30": {
+   "w": "is",
+   "pos": "verb",
+   "posL": "Verb · 动词",
+   "ipa": "/ɪz/",
+   "mean": "是",
+   "se": "系动词",
+   "lk": [
+    [
+     29,
+     "subject · 主语"
+    ],
+    [
+     31,
+     "predicative · 表语"
+    ]
+   ]
+  },
+  "31": {
+   "w": "advice",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/ədˈvaɪs/",
+   "mean": "建议",
+   "se": "表语",
+   "lk": [
+    [
+     30,
+     "linking verb · 系动词"
+    ],
+    [
+     35,
+     "relative clause · 定语从句",
+     "that is still followed by musicians today",
+     "定语从句"
+    ]
+   ]
+  },
+  "32": {
+   "w": "that",
+   "pos": "pron",
+   "posL": "Relative pronoun · 关系代词",
+   "ipa": "/ðæt/",
+   "mean": "指前面说的建议",
+   "se": "主语",
+   "lk": [
+    [
+     31,
+     "predicative · 表语"
+    ],
+    [
+     35,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "33": {
+   "w": "is",
+   "pos": "aux",
+   "posL": "Auxiliary verb · 助动词",
+   "ipa": "/ɪz/",
+   "mean": "被",
+   "ch": "be followed by sb 得到某人的遵循",
+   "se": "助动词",
+   "lk": [
+    [
+     35,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "34": {
+   "w": "still",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/stɪl/",
+   "mean": "仍然",
+   "se": "状语",
+   "lk": [
+    [
+     35,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "35": {
+   "w": "followed",
+   "pos": "verb",
+   "posL": "Verb · 动词",
+   "ipa": "/ˈfɒləʊd/",
+   "mean": "遵循，照着做",
+   "ch": "be followed by sb 得到某人的遵循",
+   "wb": "follow 的过去分词（被动）",
+   "se": "谓语",
+   "lk": [
+    [
+     32,
+     "subject · 主语"
+    ],
+    [
+     33,
+     "auxiliary verb · 助动词"
+    ],
+    [
+     36,
+     "preposition · 介词"
+    ],
+    [
+     34,
+     "adverbial · 状语"
+    ]
+   ]
+  },
+  "36": {
+   "w": "by",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/baɪ/",
+   "mean": "由……",
+   "ch": "be followed by sb 得到某人的遵循",
+   "se": "介词",
+   "lk": [
+    [
+     35,
+     "predicate · 谓语"
+    ],
+    [
+     37,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "37": {
+   "w": "musicians",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/mjuˈzɪʃənz/",
+   "mean": "音乐家",
+   "ch": "be followed by sb 得到某人的遵循",
+   "wb": "music 音乐 → musician 音乐家，复数加 -s",
+   "se": "介词宾语",
+   "lk": [
+    [
+     36,
+     "preposition · 介词"
+    ]
+   ]
+  },
+  "38": {
+   "w": "today",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/təˈdeɪ/",
+   "mean": "如今",
+   "se": "时间状语",
+   "lk": [
+    [
+     35,
+     "predicate · 谓语"
+    ]
+   ]
+  }
+ },
+ "p5": {
+  "0": {
+   "w": "Polish",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/ˈpəʊlɪʃ/",
+   "mean": "波兰的",
+   "ch": "Polish folk music 波兰民间音乐",
+   "se": "定语",
+   "lk": [
+    [
+     2,
+     "subject · 主语"
+    ]
+   ]
+  },
+  "1": {
+   "w": "folk",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/fəʊk/",
+   "mean": "民间的",
+   "ch": "Polish folk music 波兰民间音乐",
+   "se": "定语",
+   "lk": [
+    [
+     2,
+     "subject · 主语"
+    ]
+   ]
+  },
+  "2": {
+   "w": "music",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/ˈmjuːzɪk/",
+   "mean": "音乐",
+   "ch": "Polish folk music 波兰民间音乐",
+   "se": "主语",
+   "lk": [
+    [
+     3,
+     "linking verb · 系动词"
+    ],
+    [
+     5,
+     "predicative · 表语"
+    ]
+   ]
+  },
+  "3": {
+   "w": "was",
+   "pos": "verb",
+   "posL": "Verb · 动词",
+   "ipa": "/wɒz/",
+   "mean": "是",
+   "wb": "was 是 be 的过去式，作系动词",
+   "se": "系动词",
+   "lk": [
+    [
+     2,
+     "subject · 主语"
+    ],
+    [
+     5,
+     "predicative · 表语"
+    ]
+   ]
+  },
+  "4": {
+   "w": "a",
+   "pos": "det",
+   "posL": "Article · 冠词",
+   "ipa": "/ə/",
+   "mean": "一种",
+   "ch": "a kind of … 一种……",
+   "se": "冠词",
+   "lk": [
+    [
+     5,
+     "predicative · 表语"
+    ]
+   ]
+  },
+  "5": {
+   "w": "kind",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/kaɪnd/",
+   "mean": "种类",
+   "ch": "a kind of … 一种……",
+   "se": "表语",
+   "lk": [
+    [
+     3,
+     "linking verb · 系动词"
+    ],
+    [
+     6,
+     "preposition · 介词"
+    ]
+   ]
+  },
+  "6": {
+   "w": "of",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/ɒv/",
+   "mean": "与前两词合译为一种",
+   "ch": "a kind of … 一种……",
+   "se": "介词",
+   "lk": [
+    [
+     5,
+     "predicative · 表语"
+    ],
+    [
+     7,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "7": {
+   "w": "music",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/ˈmjuːzɪk/",
+   "mean": "音乐（指民间音乐所属的大类）",
+   "ch": "a kind of … 一种……",
+   "se": "介词宾语",
+   "lk": [
+    [
+     6,
+     "preposition · 介词"
+    ],
+    [
+     8,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "8": {
+   "w": "that",
+   "pos": "pron",
+   "posL": "Relative pronoun · 关系代词",
+   "ipa": "/ðæt/",
+   "mean": "指那种音乐，在从句中作 on 的宾语",
+   "ch": "look down on … 看不起……",
+   "se": "介词宾语",
+   "lk": [
+    [
+     7,
+     "object of a preposition · 介词宾语"
+    ],
+    [
+     11,
+     "predicate · 谓语"
+    ],
+    [
+     13,
+     "preposition · 介词"
+    ]
+   ]
+  },
+  "9": {
+   "w": "some",
+   "pos": "det",
+   "posL": "Determiner · 限定词",
+   "ipa": "/sʌm/",
+   "mean": "一些",
+   "se": "限定词",
+   "lk": [
+    [
+     10,
+     "subject · 主语"
+    ]
+   ]
+  },
+  "10": {
+   "w": "people",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/ˈpiːpl/",
+   "mean": "人们",
+   "se": "主语",
+   "lk": [
+    [
+     11,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "11": {
+   "w": "looked",
+   "pos": "verb",
+   "posL": "Verb · 动词",
+   "ipa": "/lʊkt/",
+   "mean": "轻视（looked down on 合起来表达）",
+   "ch": "look down on … 看不起……",
+   "wb": "look 的过去式",
+   "se": "谓语",
+   "lk": [
+    [
+     10,
+     "subject · 主语"
+    ],
+    [
+     12,
+     "particle · 小品词"
+    ],
+    [
+     13,
+     "preposition · 介词"
+    ]
+   ]
+  },
+  "12": {
+   "w": "down",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/daʊn/",
+   "mean": "与 looked、on 一起表示“轻视”",
+   "ch": "look down on … 看不起……",
+   "se": "小品词",
+   "lk": [
+    [
+     11,
+     "predicate · 谓语"
+    ],
+    [
+     13,
+     "preposition · 介词"
+    ]
+   ]
+  },
+  "13": {
+   "w": "on",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/ɒn/",
+   "mean": "引出被轻视的对象",
+   "ch": "look down on … 看不起……",
+   "se": "介词",
+   "lk": [
+    [
+     11,
+     "predicate · 谓语"
+    ],
+    [
+     8,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "14": {
+   "w": "at",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/ət/",
+   "mean": "在……",
+   "ch": "at the time 在当时",
+   "se": "介词",
+   "lk": [
+    [
+     11,
+     "predicate · 谓语"
+    ],
+    [
+     16,
+     "object of a preposition · 介词宾语",
+     "time—it",
+     "介词宾语"
+    ]
+   ]
+  },
+  "15": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Article · 冠词",
+   "ipa": "/ðə/",
+   "mean": "特指当时",
+   "ch": "at the time 在当时",
+   "se": "冠词",
+   "lk": [
+    [
+     16,
+     "object of a preposition · 介词宾语",
+     "time—it",
+     "介词宾语"
+    ]
+   ]
+  },
+  "16": {
+   "w": "time—it",
+   "pos": "noun",
+   "posL": "Noun / pronoun · 名词／代词",
+   "ipa": "/taɪm/ — /ɪt/",
+   "mean": "time 指当时，即有些人轻视波兰民间音乐的年代。it 指波兰民间音乐。",
+   "ch": "at the time 在当时",
+   "se": "介词宾语＋主语",
+   "lk": [
+    [
+     14,
+     "preposition · 介词"
+    ],
+    [
+     15,
+     "article · 冠词"
+    ],
+    [
+     17,
+     "auxiliary verb · 助动词"
+    ],
+    [
+     18,
+     "predicate · 谓语"
+    ],
+    [
+     2,
+     "subject · 主语",
+     "Polish folk music",
+     "主语"
+    ]
+   ]
+  },
+  "17": {
+   "w": "was",
+   "pos": "aux",
+   "posL": "Auxiliary verb · 助动词",
+   "ipa": "/wɒz/",
+   "mean": "被",
+   "ch": "be seen as … 被看作……",
+   "wb": "be 的过去式，与 seen 构成被动语态",
+   "se": "助动词",
+   "lk": [
+    [
+     18,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "18": {
+   "w": "seen",
+   "pos": "verb",
+   "posL": "Verb · 动词",
+   "ipa": "/siːn/",
+   "mean": "看待",
+   "ch": "be seen as … 被看作……",
+   "wb": "see 的过去分词，was seen as 意为“被看作”",
+   "se": "谓语",
+   "lk": [
+    [
+     16,
+     "subject · 主语",
+     "time—it",
+     "主语"
+    ],
+    [
+     17,
+     "auxiliary verb · 助动词"
+    ],
+    [
+     21,
+     "predicative · 表语",
+     "as too simple and common",
+     "表语"
+    ]
+   ]
+  },
+  "19": {
+   "w": "as",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/æz/",
+   "mean": "引出人们当时的评价",
+   "ch": "be seen as … 被看作……",
+   "se": "介词",
+   "lk": [
+    [
+     18,
+     "predicate · 谓语"
+    ],
+    [
+     21,
+     "predicative · 表语",
+     "too simple and common",
+     "表语"
+    ]
+   ]
+  },
+  "20": {
+   "w": "too",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/tuː/",
+   "mean": "太",
+   "se": "状语",
+   "lk": [
+    [
+     21,
+     "predicative · 表语"
+    ],
+    [
+     23,
+     "predicative · 表语"
+    ]
+   ]
+  },
+  "21": {
+   "w": "simple",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/ˈsɪmpəl/",
+   "mean": "简单的",
+   "se": "表语",
+   "lk": [
+    [
+     18,
+     "predicate · 谓语"
+    ],
+    [
+     20,
+     "adverbial · 状语"
+    ],
+    [
+     19,
+     "preposition · 介词"
+    ],
+    [
+     23,
+     "predicative · 表语"
+    ]
+   ]
+  },
+  "22": {
+   "w": "and",
+   "pos": "conj",
+   "posL": "Conjunction · 连词",
+   "ipa": "/ænd/",
+   "mean": "和",
+   "se": "连词",
+   "lk": [
+    [
+     21,
+     "predicative · 表语"
+    ],
+    [
+     23,
+     "predicative · 表语"
+    ]
+   ]
+  },
+  "23": {
+   "w": "common",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/ˈkɒmən/",
+   "mean": "平常的（在当时的人看来不够特别）",
+   "se": "表语",
+   "lk": [
+    [
+     18,
+     "predicate · 谓语"
+    ],
+    [
+     20,
+     "adverbial · 状语"
+    ],
+    [
+     19,
+     "preposition · 介词"
+    ],
+    [
+     21,
+     "predicative · 表语"
+    ]
+   ]
+  },
+  "24": {
+   "w": "But",
+   "pos": "conj",
+   "posL": "Conjunction · 连词",
+   "ipa": "/bʌt/",
+   "mean": "但是",
+   "se": "连词",
+   "lk": [
+    [
+     26,
+     "linking verb · 系动词"
+    ]
+   ]
+  },
+  "25": {
+   "w": "it",
+   "pos": "pron",
+   "posL": "Pronoun · 代词",
+   "ipa": "/ɪt/",
+   "mean": "它，指波兰民间音乐",
+   "se": "主语",
+   "lk": [
+    [
+     26,
+     "linking verb · 系动词"
+    ],
+    [
+     2,
+     "referent · 指代对象",
+     "Polish folk music"
+    ]
+   ]
+  },
+  "26": {
+   "w": "became",
+   "pos": "verb",
+   "posL": "Verb · 动词",
+   "ipa": "/bɪˈkeɪm/",
+   "mean": "成为",
+   "wb": "became 是 become 的过去式",
+   "se": "系动词",
+   "lk": [
+    [
+     25,
+     "subject · 主语"
+    ],
+    [
+     29,
+     "predicative · 表语"
+    ]
+   ]
+  },
+  "27": {
+   "w": "an",
+   "pos": "det",
+   "posL": "Article · 冠词",
+   "ipa": "/ən/",
+   "mean": "一个",
+   "se": "冠词",
+   "lk": [
+    [
+     29,
+     "predicative · 表语"
+    ]
+   ]
+  },
+  "28": {
+   "w": "important",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/ɪmˈpɔːtənt/",
+   "mean": "重要的",
+   "ch": "a characteristic of … ……的一个特征",
+   "se": "定语",
+   "lk": [
+    [
+     29,
+     "predicative · 表语"
+    ]
+   ]
+  },
+  "29": {
+   "w": "characteristic",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/ˌkærəktəˈrɪstɪk/",
+   "mean": "特色",
+   "ch": "a characteristic of … ……的一个特征",
+   "se": "表语",
+   "lk": [
+    [
+     26,
+     "linking verb · 系动词"
+    ],
+    [
+     30,
+     "preposition · 介词"
+    ]
+   ]
+  },
+  "30": {
+   "w": "of",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/ɒv/",
+   "mean": "……的",
+   "ch": "a characteristic of … ……的一个特征",
+   "se": "介词",
+   "lk": [
+    [
+     29,
+     "predicative · 表语"
+    ],
+    [
+     32,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "31": {
+   "w": "Chopin’s",
+   "pos": "noun",
+   "posL": "Proper noun · 专有名词",
+   "ipa": "/ˈʃəʊpænz/",
+   "mean": "肖邦的",
+   "wb": "Chopin + ’s 表示所属",
+   "se": "定语",
+   "lk": [
+    [
+     32,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "32": {
+   "w": "music",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/ˈmjuːzɪk/",
+   "mean": "音乐",
+   "se": "介词宾语",
+   "lk": [
+    [
+     30,
+     "preposition · 介词"
+    ]
+   ]
+  },
+  "33": {
+   "w": "His",
+   "pos": "det",
+   "posL": "Possessive determiner · 物主限定词",
+   "ipa": "/hɪz/",
+   "mean": "他的（肖邦的）",
+   "ch": "the use of … 对……的运用",
+   "wb": "所有格",
+   "se": "限定词",
+   "lk": [
+    [
+     34,
+     "subject · 主语"
+    ]
+   ]
+  },
+  "34": {
+   "w": "use",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/juːs/",
+   "mean": "运用",
+   "ch": "the use of … 对……的运用",
+   "se": "主语",
+   "lk": [
+    [
+     39,
+     "predicate · 谓语"
+    ],
+    [
+     35,
+     "preposition · 介词"
+    ]
+   ]
+  },
+  "35": {
+   "w": "of",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/ɒv/",
+   "mean": "引出所运用的音乐",
+   "ch": "the use of … 对……的运用",
+   "se": "介词",
+   "lk": [
+    [
+     34,
+     "subject · 主语"
+    ],
+    [
+     38,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "36": {
+   "w": "Polish",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/ˈpəʊlɪʃ/",
+   "mean": "波兰的",
+   "ch": "Polish folk music 波兰民间音乐",
+   "se": "定语",
+   "lk": [
+    [
+     38,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "37": {
+   "w": "folk",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/fəʊk/",
+   "mean": "民间的",
+   "ch": "Polish folk music 波兰民间音乐",
+   "se": "定语",
+   "lk": [
+    [
+     38,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "38": {
+   "w": "music",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/ˈmjuːzɪk/",
+   "mean": "音乐",
+   "ch": "Polish folk music 波兰民间音乐",
+   "se": "介词宾语",
+   "lk": [
+    [
+     35,
+     "preposition · 介词"
+    ]
+   ]
+  },
+  "39": {
+   "w": "caused",
+   "pos": "verb",
+   "posL": "Verb · 动词",
+   "ipa": "/kɔːzd/",
+   "mean": "使得",
+   "ch": "cause sb to do sth 使某人做某事",
+   "wb": "caused 是过去式",
+   "se": "谓语",
+   "lk": [
+    [
+     34,
+     "subject · 主语",
+     "His use of Polish folk music",
+     "主语"
+    ],
+    [
+     40,
+     "object · 宾语"
+    ],
+    [
+     43,
+     "object complement · 宾语补足语",
+     "to see it as a valuable art form",
+     "宾语补足语"
+    ]
+   ]
+  },
+  "40": {
+   "w": "people",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/ˈpiːpl/",
+   "mean": "人们",
+   "ch": "cause sb to do sth 使某人做某事",
+   "se": "宾语",
+   "lk": [
+    [
+     39,
+     "predicate · 谓语"
+    ],
+    [
+     42,
+     "object complement · 宾语补足语"
+    ]
+   ]
+  },
+  "41": {
+   "w": "to",
+   "pos": "part",
+   "posL": "Infinitive marker · 不定式标记",
+   "ipa": "/tə/",
+   "mean": "不定式符号",
+   "ch": "cause sb to do sth 使某人做某事",
+   "se": "不定式",
+   "lk": [
+    [
+     42,
+     "object complement · 宾语补足语"
+    ]
+   ]
+  },
+  "42": {
+   "w": "see",
+   "pos": "verb",
+   "posL": "Verb · 动词",
+   "ipa": "/siː/",
+   "mean": "看待",
+   "ch": "cause sb to do sth 使某人做某事",
+   "se": "宾语补足语",
+   "lk": [
+    [
+     39,
+     "predicate · 谓语"
+    ],
+    [
+     43,
+     "object · 宾语"
+    ],
+    [
+     44,
+     "preposition · 介词"
+    ]
+   ]
+  },
+  "43": {
+   "w": "it",
+   "pos": "pron",
+   "posL": "Pronoun · 代词",
+   "ipa": "/ɪt/",
+   "mean": "它，指波兰民间音乐",
+   "ch": "see sth as … 把某物看作……",
+   "se": "宾语",
+   "lk": [
+    [
+     42,
+     "object complement · 宾语补足语"
+    ],
+    [
+     38,
+     "referent · 指代对象",
+     "Polish folk music",
+     "指代对象"
+    ]
+   ]
+  },
+  "44": {
+   "w": "as",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/æz/",
+   "mean": "引出把它看作什么",
+   "ch": "see sth as … 把某物看作……",
+   "se": "介词",
+   "lk": [
+    [
+     42,
+     "object complement · 宾语补足语"
+    ],
+    [
+     43,
+     "object · 宾语"
+    ],
+    [
+     48,
+     "object of a preposition · 介词宾语",
+     "a valuable art form",
+     "介词宾语"
+    ]
+   ]
+  },
+  "45": {
+   "w": "a",
+   "pos": "det",
+   "posL": "Article · 冠词",
+   "ipa": "/ə/",
+   "mean": "一种",
+   "se": "冠词",
+   "lk": [
+    [
+     48,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "46": {
+   "w": "valuable",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/ˈvæljuəbl/",
+   "mean": "有价值的",
+   "wb": "value 价值 → valuable 有价值的",
+   "se": "定语",
+   "lk": [
+    [
+     48,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "47": {
+   "w": "art",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/ɑːt/",
+   "mean": "艺术",
+   "ch": "art form 艺术形式",
+   "se": "定语",
+   "lk": [
+    [
+     48,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "48": {
+   "w": "form",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/fɔːm/",
+   "mean": "形式",
+   "ch": "art form 艺术形式",
+   "se": "介词宾语",
+   "lk": [
+    [
+     44,
+     "preposition · 介词"
+    ],
+    [
+     46,
+     "attribute · 定语"
+    ]
+   ]
+  }
+ },
+ "p6": {
+  "0": {
+   "w": "His",
+   "pos": "det",
+   "posL": "Possessive determiner · 物主限定词",
+   "ipa": "/hɪz/",
+   "mean": "他的（肖邦的）",
+   "wb": "所有格",
+   "se": "限定词",
+   "lk": [
+    [
+     1,
+     "subject · 主语"
+    ]
+   ]
+  },
+  "1": {
+   "w": "music",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/ˈmjuːzɪk/",
+   "mean": "音乐",
+   "se": "主语",
+   "lk": [
+    [
+     3,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "2": {
+   "w": "also",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/ˈɔːlsəʊ/",
+   "mean": "也",
+   "se": "状语",
+   "lk": [
+    [
+     3,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "3": {
+   "w": "helped",
+   "pos": "verb",
+   "posL": "Verb · 动词",
+   "ipa": "/helpt/",
+   "mean": "有助于",
+   "ch": "help (to) do sth 帮助做某事",
+   "wb": "helped 是过去式",
+   "se": "谓语",
+   "lk": [
+    [
+     1,
+     "subject · 主语"
+    ],
+    [
+     4,
+     "object · 宾语"
+    ]
+   ]
+  },
+  "4": {
+   "w": "build",
+   "pos": "verb",
+   "posL": "Verb · 动词",
+   "ipa": "/bɪld/",
+   "mean": "建设，凝聚",
+   "ch": "help (to) do sth 帮助做某事",
+   "se": "宾语",
+   "lk": [
+    [
+     3,
+     "predicate · 谓语"
+    ],
+    [
+     6,
+     "object · 宾语"
+    ]
+   ]
+  },
+  "5": {
+   "w": "a",
+   "pos": "det",
+   "posL": "Article · 冠词",
+   "ipa": "/ə/",
+   "mean": "一个",
+   "se": "冠词",
+   "lk": [
+    [
+     6,
+     "object · 宾语"
+    ]
+   ]
+  },
+  "6": {
+   "w": "nation",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/ˈneɪʃən/",
+   "mean": "国家（指波兰）",
+   "se": "宾语",
+   "lk": [
+    [
+     4,
+     "object · 宾语"
+    ],
+    [
+     7,
+     "subject · 主语"
+    ]
+   ]
+  },
+  "7": {
+   "w": "which",
+   "pos": "pron",
+   "posL": "Relative pronoun · 关系代词",
+   "ipa": "/wɪtʃ/",
+   "mean": "指前面说的国家",
+   "se": "主语",
+   "lk": [
+    [
+     6,
+     "object · 宾语"
+    ],
+    [
+     9,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "8": {
+   "w": "was",
+   "pos": "aux",
+   "posL": "Auxiliary verb · 助动词",
+   "ipa": "/wɒz/",
+   "mean": "被",
+   "ch": "be divided up by … 被……瓜分",
+   "wb": "be 的过去式，与 divided 构成被动语态",
+   "se": "助动词",
+   "lk": [
+    [
+     9,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "9": {
+   "w": "divided",
+   "pos": "verb",
+   "posL": "Verb · 动词",
+   "ipa": "/dɪˈvaɪdɪd/",
+   "mean": "瓜分",
+   "ch": "be divided up by … 被……瓜分",
+   "wb": "divide 的过去分词，was divided up 意为“被瓜分”",
+   "se": "谓语",
+   "lk": [
+    [
+     7,
+     "subject · 主语"
+    ],
+    [
+     8,
+     "auxiliary verb · 助动词"
+    ],
+    [
+     10,
+     "particle · 小品词"
+    ]
+   ]
+  },
+  "10": {
+   "w": "up",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/ʌp/",
+   "mean": "分开（divide up 表示瓜分）",
+   "ch": "be divided up by … 被……瓜分",
+   "se": "小品词",
+   "lk": [
+    [
+     9,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "11": {
+   "w": "by",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/baɪ/",
+   "mean": "由……",
+   "ch": "be divided up by … 被……瓜分",
+   "se": "介词",
+   "lk": [
+    [
+     9,
+     "predicate · 谓语"
+    ],
+    [
+     13,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "12": {
+   "w": "other",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/ˈʌðə/",
+   "mean": "其他的",
+   "se": "定语",
+   "lk": [
+    [
+     13,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "13": {
+   "w": "countries",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/ˈkʌntriz/",
+   "mean": "国家",
+   "se": "介词宾语",
+   "lk": [
+    [
+     11,
+     "preposition · 介词"
+    ]
+   ]
+  },
+  "14": {
+   "w": "By",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/baɪ/",
+   "mean": "通过",
+   "ch": "by doing sth 通过做某事",
+   "se": "介词",
+   "lk": [
+    [
+     15,
+     "object of a preposition · 介词宾语",
+     "using Polish folk music",
+     "介词宾语"
+    ],
+    [
+     20,
+     "linking verb · 系动词"
+    ]
+   ]
+  },
+  "15": {
+   "w": "using",
+   "pos": "verb",
+   "posL": "Verb · 动词",
+   "ipa": "/ˈjuːzɪŋ/",
+   "mean": "运用",
+   "ch": "by doing sth 通过做某事",
+   "wb": "using 是动名词",
+   "se": "介词宾语",
+   "lk": [
+    [
+     14,
+     "preposition · 介词"
+    ],
+    [
+     18,
+     "object · 宾语"
+    ]
+   ]
+  },
+  "16": {
+   "w": "Polish",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/ˈpəʊlɪʃ/",
+   "mean": "波兰的",
+   "ch": "Polish folk music 波兰民间音乐",
+   "se": "定语",
+   "lk": [
+    [
+     18,
+     "object · 宾语"
+    ]
+   ]
+  },
+  "17": {
+   "w": "folk",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/fəʊk/",
+   "mean": "民间的",
+   "ch": "Polish folk music 波兰民间音乐",
+   "se": "定语",
+   "lk": [
+    [
+     18,
+     "object · 宾语"
+    ]
+   ]
+  },
+  "18": {
+   "w": "music",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/ˈmjuːzɪk/",
+   "mean": "音乐",
+   "ch": "Polish folk music 波兰民间音乐",
+   "se": "宾语",
+   "lk": [
+    [
+     15,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "19": {
+   "w": "Chopin",
+   "pos": "noun",
+   "posL": "Proper noun · 专有名词",
+   "ipa": "/ˈʃəʊpæn/",
+   "mean": "肖邦",
+   "se": "主语",
+   "lk": [
+    [
+     20,
+     "linking verb · 系动词"
+    ]
+   ]
+  },
+  "20": {
+   "w": "seemed",
+   "pos": "verb",
+   "posL": "Verb · 动词",
+   "ipa": "/siːmd/",
+   "mean": "似乎",
+   "ch": "seem to be doing sth 似乎正在做某事",
+   "wb": "seemed 是过去式",
+   "se": "系动词",
+   "lk": [
+    [
+     19,
+     "subject · 主语"
+    ],
+    [
+     23,
+     "predicative · 表语"
+    ]
+   ]
+  },
+  "21": {
+   "w": "to",
+   "pos": "part",
+   "posL": "Infinitive marker · 不定式标记",
+   "ipa": "/tə/",
+   "mean": "不定式符号",
+   "ch": "seem to be doing sth 似乎正在做某事",
+   "se": "不定式",
+   "lk": [
+    [
+     22,
+     "auxiliary verb · 助动词"
+    ]
+   ]
+  },
+  "22": {
+   "w": "be",
+   "pos": "aux",
+   "posL": "Auxiliary verb · 助动词",
+   "ipa": "/bi/",
+   "mean": "正在",
+   "ch": "seem to be doing sth 似乎正在做某事",
+   "se": "助动词",
+   "lk": [
+    [
+     23,
+     "predicative · 表语"
+    ]
+   ]
+  },
+  "23": {
+   "w": "saying",
+   "pos": "verb",
+   "posL": "Verb · 动词",
+   "ipa": "/ˈseɪɪŋ/",
+   "mean": "说，表达",
+   "ch": "seem to be doing sth 似乎正在做某事",
+   "wb": "saying 是现在分词",
+   "se": "表语",
+   "lk": [
+    [
+     20,
+     "linking verb · 系动词"
+    ],
+    [
+     22,
+     "auxiliary verb · 助动词"
+    ],
+    [
+     24,
+     "preposition · 介词"
+    ],
+    [
+     26,
+     "object of a preposition · 介词宾语"
+    ],
+    [
+     31,
+     "direct speech · 直接引语",
+     "We are our own country with our own culture",
+     "直接引语"
+    ],
+    [
+     40,
+     "direct speech · 直接引语",
+     "We are our own people",
+     "直接引语"
+    ]
+   ]
+  },
+  "24": {
+   "w": "to",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/tə/",
+   "mean": "对……",
+   "ch": "say sth to sb 对某人说某事",
+   "se": "介词",
+   "lk": [
+    [
+     23,
+     "predicative · 表语"
+    ],
+    [
+     26,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "25": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Article · 冠词",
+   "ipa": "/ðə/",
+   "mean": "特指整个世界",
+   "ch": "say sth to sb 对某人说某事",
+   "se": "冠词",
+   "lk": [
+    [
+     26,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "26": {
+   "w": "world",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/wɜːld/",
+   "mean": "世界",
+   "ch": "say sth to sb 对某人说某事",
+   "se": "介词宾语",
+   "lk": [
+    [
+     24,
+     "preposition · 介词"
+    ]
+   ]
+  },
+  "27": {
+   "w": "We",
+   "pos": "pron",
+   "posL": "Pronoun · 代词",
+   "ipa": "/wiː/",
+   "mean": "我们（指波兰人）",
+   "se": "主语",
+   "lk": [
+    [
+     28,
+     "linking verb · 系动词"
+    ]
+   ]
+  },
+  "28": {
+   "w": "are",
+   "pos": "verb",
+   "posL": "Verb · 动词",
+   "ipa": "/ɑː/",
+   "mean": "是",
+   "se": "系动词",
+   "lk": [
+    [
+     27,
+     "subject · 主语"
+    ],
+    [
+     31,
+     "predicative · 表语"
+    ]
+   ]
+  },
+  "29": {
+   "w": "our",
+   "pos": "det",
+   "posL": "Possessive determiner · 物主限定词",
+   "ipa": "/ˈaʊə/",
+   "mean": "我们的（波兰人的）",
+   "ch": "our own … 我们自己的……",
+   "wb": "所有格",
+   "se": "限定词",
+   "lk": [
+    [
+     31,
+     "predicative · 表语"
+    ]
+   ]
+  },
+  "30": {
+   "w": "own",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/əʊn/",
+   "mean": "自己的",
+   "ch": "our own … 我们自己的……",
+   "se": "定语",
+   "lk": [
+    [
+     31,
+     "predicative · 表语"
+    ]
+   ]
+  },
+  "31": {
+   "w": "country",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/ˈkʌntri/",
+   "mean": "国家",
+   "ch": "our own … 我们自己的……",
+   "se": "表语",
+   "lk": [
+    [
+     28,
+     "linking verb · 系动词"
+    ],
+    [
+     32,
+     "preposition · 介词"
+    ]
+   ]
+  },
+  "32": {
+   "w": "with",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/wɪð/",
+   "mean": "有，拥有（自己的文化）",
+   "se": "介词",
+   "lk": [
+    [
+     31,
+     "predicative · 表语"
+    ],
+    [
+     35,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "33": {
+   "w": "our",
+   "pos": "det",
+   "posL": "Possessive determiner · 物主限定词",
+   "ipa": "/ˈaʊə/",
+   "mean": "我们的（波兰人的）",
+   "ch": "our own … 我们自己的……",
+   "wb": "所有格",
+   "se": "限定词",
+   "lk": [
+    [
+     35,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "34": {
+   "w": "own",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/əʊn/",
+   "mean": "自己的",
+   "ch": "our own … 我们自己的……",
+   "se": "定语",
+   "lk": [
+    [
+     35,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "35": {
+   "w": "culture",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/ˈkʌltʃə/",
+   "mean": "文化（指波兰人自己的文化传统）",
+   "ch": "our own … 我们自己的……",
+   "se": "介词宾语",
+   "lk": [
+    [
+     32,
+     "preposition · 介词"
+    ]
+   ]
+  },
+  "36": {
+   "w": "We",
+   "pos": "pron",
+   "posL": "Pronoun · 代词",
+   "ipa": "/wiː/",
+   "mean": "我们（指波兰人）",
+   "se": "主语",
+   "lk": [
+    [
+     37,
+     "linking verb · 系动词"
+    ]
+   ]
+  },
+  "37": {
+   "w": "are",
+   "pos": "verb",
+   "posL": "Verb · 动词",
+   "ipa": "/ɑː/",
+   "mean": "是",
+   "se": "系动词",
+   "lk": [
+    [
+     36,
+     "subject · 主语"
+    ],
+    [
+     40,
+     "predicative · 表语"
+    ]
+   ]
+  },
+  "38": {
+   "w": "our",
+   "pos": "det",
+   "posL": "Possessive determiner · 物主限定词",
+   "ipa": "/ˈaʊə/",
+   "mean": "我们的（波兰人的）",
+   "ch": "our own … 我们自己的……",
+   "wb": "所有格",
+   "se": "限定词",
+   "lk": [
+    [
+     40,
+     "predicative · 表语"
+    ]
+   ]
+  },
+  "39": {
+   "w": "own",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/əʊn/",
+   "mean": "自己的",
+   "ch": "our own … 我们自己的……",
+   "se": "定语",
+   "lk": [
+    [
+     40,
+     "predicative · 表语"
+    ]
+   ]
+  },
+  "40": {
+   "w": "people",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/ˈpiːpl/",
+   "mean": "民族",
+   "ch": "our own … 我们自己的……",
+   "se": "表语",
+   "lk": [
+    [
+     37,
+     "linking verb · 系动词"
+    ]
+   ]
+  },
+  "41": {
+   "w": "Chopin’s",
+   "pos": "noun",
+   "posL": "Proper noun · 专有名词",
+   "ipa": "/ˈʃəʊpænz/",
+   "mean": "肖邦的",
+   "wb": "Chopin + ’s 表示所属",
+   "se": "定语",
+   "lk": [
+    [
+     42,
+     "subject · 主语"
+    ]
+   ]
+  },
+  "42": {
+   "w": "music",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/ˈmjuːzɪk/",
+   "mean": "音乐",
+   "se": "主语",
+   "lk": [
+    [
+     43,
+     "predicate · 谓语"
+    ],
+    [
+     47,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "43": {
+   "w": "encouraged",
+   "pos": "verb",
+   "posL": "Verb · 动词",
+   "ipa": "/ɪnˈkʌrɪdʒd/",
+   "mean": "鼓舞",
+   "wb": "encouraged 是过去式",
+   "se": "谓语",
+   "lk": [
+    [
+     42,
+     "subject · 主语"
+    ],
+    [
+     45,
+     "object · 宾语"
+    ]
+   ]
+  },
+  "44": {
+   "w": "his",
+   "pos": "det",
+   "posL": "Possessive determiner · 物主限定词",
+   "ipa": "/hɪz/",
+   "mean": "他的（肖邦的）",
+   "wb": "所有格",
+   "se": "限定词",
+   "lk": [
+    [
+     45,
+     "object · 宾语"
+    ]
+   ]
+  },
+  "45": {
+   "w": "people",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/ˈpiːpl/",
+   "mean": "同胞",
+   "se": "宾语",
+   "lk": [
+    [
+     43,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "46": {
+   "w": "and",
+   "pos": "conj",
+   "posL": "Conjunction · 连词",
+   "ipa": "/ænd/",
+   "mean": "并且",
+   "se": "连词",
+   "lk": [
+    [
+     43,
+     "predicate · 谓语"
+    ],
+    [
+     47,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "47": {
+   "w": "helped",
+   "pos": "verb",
+   "posL": "Verb · 动词",
+   "ipa": "/helpt/",
+   "mean": "帮助",
+   "ch": "help sb (to) do sth 帮助某人做某事",
+   "wb": "helped 是过去式",
+   "se": "谓语",
+   "lk": [
+    [
+     42,
+     "subject · 主语"
+    ],
+    [
+     48,
+     "object · 宾语"
+    ],
+    [
+     49,
+     "object complement · 宾语补足语"
+    ]
+   ]
+  },
+  "48": {
+   "w": "them",
+   "pos": "pron",
+   "posL": "Pronoun · 代词",
+   "ipa": "/ðəm/",
+   "mean": "他们（指肖邦的同胞）",
+   "ch": "help sb (to) do sth 帮助某人做某事",
+   "se": "宾语",
+   "lk": [
+    [
+     47,
+     "predicate · 谓语"
+    ],
+    [
+     45,
+     "object · 宾语",
+     "his people",
+     "宾语"
+    ],
+    [
+     49,
+     "object complement · 宾语补足语"
+    ]
+   ]
+  },
+  "49": {
+   "w": "keep",
+   "pos": "verb",
+   "posL": "Verb · 动词",
+   "ipa": "/kiːp/",
+   "mean": "继续，坚持",
+   "ch": "keep going 坚持下去",
+   "se": "宾语补足语",
+   "lk": [
+    [
+     47,
+     "predicate · 谓语"
+    ],
+    [
+     48,
+     "object · 宾语"
+    ],
+    [
+     50,
+     "object · 宾语"
+    ],
+    [
+     51,
+     "preposition · 介词"
+    ]
+   ]
+  },
+  "50": {
+   "w": "going",
+   "pos": "verb",
+   "posL": "Verb · 动词",
+   "ipa": "/ˈɡəʊɪŋ/",
+   "mean": "继续下去（指艰难中仍维持生活）",
+   "ch": "keep going 坚持下去",
+   "se": "宾语",
+   "lk": [
+    [
+     49,
+     "object complement · 宾语补足语"
+    ],
+    [
+     51,
+     "preposition · 介词"
+    ]
+   ]
+  },
+  "51": {
+   "w": "through",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/θruː/",
+   "mean": "贯穿（指在多年的困境中一直坚持）",
+   "ch": "through years of difficulty 度过多年的困境",
+   "se": "介词",
+   "lk": [
+    [
+     49,
+     "object complement · 宾语补足语",
+     "keep going",
+     "宾语补足语"
+    ],
+    [
+     52,
+     "object of a preposition · 介词宾语",
+     "years of difficulty",
+     "介词宾语"
+    ]
+   ]
+  },
+  "52": {
+   "w": "years",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/jɪəz/",
+   "mean": "年",
+   "ch": "through years of difficulty 度过多年的困境",
+   "se": "介词宾语",
+   "lk": [
+    [
+     51,
+     "preposition · 介词"
+    ],
+    [
+     53,
+     "preposition · 介词"
+    ]
+   ]
+  },
+  "53": {
+   "w": "of",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/ɒv/",
+   "mean": "说明那些年很艰难",
+   "ch": "through years of difficulty 度过多年的困境",
+   "se": "介词",
+   "lk": [
+    [
+     52,
+     "object of a preposition · 介词宾语"
+    ],
+    [
+     54,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "54": {
+   "w": "difficulty",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/ˈdɪfɪkəlti/",
+   "mean": "困难",
+   "ch": "through years of difficulty 度过多年的困境",
+   "se": "介词宾语",
+   "lk": [
+    [
+     53,
+     "preposition · 介词"
+    ]
+   ]
+  },
+  "55": {
+   "w": "Today",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/təˈdeɪ/",
+   "mean": "如今",
+   "se": "时间状语",
+   "lk": [
+    [
+     60,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "56": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Article · 冠词",
+   "ipa": "/ðə/",
+   "mean": "特指波兰人民",
+   "se": "冠词",
+   "lk": [
+    [
+     58,
+     "subject · 主语"
+    ]
+   ]
+  },
+  "57": {
+   "w": "Polish",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/ˈpəʊlɪʃ/",
+   "mean": "波兰的",
+   "se": "定语",
+   "lk": [
+    [
+     58,
+     "subject · 主语"
+    ]
+   ]
+  },
+  "58": {
+   "w": "people",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/ˈpiːpl/",
+   "mean": "人民",
+   "se": "主语",
+   "lk": [
+    [
+     60,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "59": {
+   "w": "proudly",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/ˈpraʊdli/",
+   "mean": "自豪地",
+   "wb": "proud 自豪的 + -ly → proudly 自豪地",
+   "se": "状语",
+   "lk": [
+    [
+     60,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "60": {
+   "w": "think",
+   "pos": "verb",
+   "posL": "Verb · 动词",
+   "ipa": "/θɪŋk/",
+   "mean": "认为",
+   "ch": "think of … as … 把……看作……",
+   "se": "谓语",
+   "lk": [
+    [
+     58,
+     "subject · 主语"
+    ],
+    [
+     61,
+     "preposition · 介词"
+    ],
+    [
+     63,
+     "preposition · 介词"
+    ]
+   ]
+  },
+  "61": {
+   "w": "of",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/ɒv/",
+   "mean": "引出人们看待的对象",
+   "ch": "think of … as … 把……看作……",
+   "se": "介词",
+   "lk": [
+    [
+     60,
+     "predicate · 谓语"
+    ],
+    [
+     62,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "62": {
+   "w": "Poland",
+   "pos": "noun",
+   "posL": "Proper noun · 专有名词",
+   "ipa": "/ˈpəʊlənd/",
+   "mean": "波兰",
+   "ch": "think of … as … 把……看作……",
+   "se": "介词宾语",
+   "lk": [
+    [
+     61,
+     "preposition · 介词"
+    ]
+   ]
+  },
+  "63": {
+   "w": "as",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/æz/",
+   "mean": "引出把波兰看作什么",
+   "ch": "think of … as … 把……看作……",
+   "se": "介词",
+   "lk": [
+    [
+     60,
+     "predicate · 谓语"
+    ],
+    [
+     65,
+     "object of a preposition · 介词宾语"
+    ],
+    [
+     62,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "64": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Article · 冠词",
+   "ipa": "/ðə/",
+   "mean": "特指肖邦的国度",
+   "se": "冠词",
+   "lk": [
+    [
+     65,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "65": {
+   "w": "country",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/ˈkʌntri/",
+   "mean": "国家",
+   "se": "介词宾语",
+   "lk": [
+    [
+     63,
+     "preposition · 介词"
+    ],
+    [
+     66,
+     "preposition · 介词"
+    ]
+   ]
+  },
+  "66": {
+   "w": "of",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/ɒv/",
+   "mean": "……的",
+   "se": "介词",
+   "lk": [
+    [
+     65,
+     "object of a preposition · 介词宾语"
+    ],
+    [
+     67,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "67": {
+   "w": "Chopin",
+   "pos": "noun",
+   "posL": "Proper noun · 专有名词",
+   "ipa": "/ˈʃəʊpæn/",
+   "mean": "肖邦",
+   "se": "介词宾语",
+   "lk": [
+    [
+     66,
+     "preposition · 介词"
+    ]
+   ]
+  }
+ },
+ "p7": {
+  "0": {
+   "w": "When",
+   "pos": "conj",
+   "posL": "Conjunction · 连词",
+   "ipa": "/wen/",
+   "mean": "当……的时候",
+   "se": "连词",
+   "lk": [
+    [
+     2,
+     "predicate · 谓语"
+    ],
+    [
+     11,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "1": {
+   "w": "Chopin",
+   "pos": "noun",
+   "posL": "Proper noun · 专有名词",
+   "ipa": "/ˈʃəʊpæn/",
+   "mean": "肖邦",
+   "se": "主语",
+   "lk": [
+    [
+     2,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "2": {
+   "w": "died",
+   "pos": "verb",
+   "posL": "Verb · 动词",
+   "ipa": "/daɪd/",
+   "mean": "去世",
+   "ch": "die from … 死于……",
+   "wb": "died 是过去式",
+   "se": "谓语",
+   "lk": [
+    [
+     1,
+     "subject · 主语"
+    ],
+    [
+     3,
+     "preposition · 介词"
+    ]
+   ]
+  },
+  "3": {
+   "w": "from",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/frəm/",
+   "mean": "因为",
+   "ch": "die from … 死于……",
+   "se": "介词",
+   "lk": [
+    [
+     2,
+     "predicate · 谓语"
+    ],
+    [
+     5,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "4": {
+   "w": "ill",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/ɪl/",
+   "mean": "不佳的",
+   "ch": "ill health 健康状况不佳",
+   "se": "定语",
+   "lk": [
+    [
+     5,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "5": {
+   "w": "health",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/helθ/",
+   "mean": "健康状况",
+   "ch": "ill health 健康状况不佳",
+   "se": "介词宾语",
+   "lk": [
+    [
+     3,
+     "preposition · 介词"
+    ]
+   ]
+  },
+  "6": {
+   "w": "at",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/ət/",
+   "mean": "在……（岁）",
+   "ch": "at 39 在 39 岁时",
+   "se": "介词",
+   "lk": [
+    [
+     2,
+     "predicate · 谓语"
+    ],
+    [
+     7,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "7": {
+   "w": "39",
+   "pos": "num",
+   "posL": "Numeral · 数词",
+   "ipa": "thirty-nine",
+   "mean": "三十九（岁）",
+   "ch": "at 39 在 39 岁时",
+   "se": "介词宾语",
+   "lk": [
+    [
+     6,
+     "preposition · 介词"
+    ]
+   ]
+  },
+  "8": {
+   "w": "thousands",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/ˈθaʊzəndz/",
+   "mean": "数以千计（与 of 连用）",
+   "ch": "thousands of … 数以千计的……",
+   "se": "主语",
+   "lk": [
+    [
+     10,
+     "object of a preposition · 介词宾语"
+    ],
+    [
+     11,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "9": {
+   "w": "of",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/ɒv/",
+   "mean": "与前词合译为成千上万的",
+   "ch": "thousands of … 数以千计的……",
+   "se": "介词",
+   "lk": [
+    [
+     8,
+     "subject · 主语"
+    ],
+    [
+     10,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "10": {
+   "w": "people",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/ˈpiːpl/",
+   "mean": "人们",
+   "ch": "thousands of … 数以千计的……",
+   "se": "介词宾语",
+   "lk": [
+    [
+     9,
+     "preposition · 介词"
+    ],
+    [
+     11,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "11": {
+   "w": "travelled",
+   "pos": "verb",
+   "posL": "Verb · 动词",
+   "ipa": "/ˈtrævəld/",
+   "mean": "前往",
+   "ch": "travel from … 从……远道而来",
+   "wb": "travelled 是过去式（英式拼写）",
+   "se": "谓语",
+   "lk": [
+    [
+     8,
+     "subject · 主语",
+     "thousands of people",
+     "主语"
+    ],
+    [
+     12,
+     "preposition · 介词"
+    ],
+    [
+     16,
+     "purpose adverbial · 目的状语",
+     "to attend his funeral",
+     "目的状语"
+    ]
+   ]
+  },
+  "12": {
+   "w": "from",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/frəm/",
+   "mean": "从……",
+   "ch": "travel from … 从……远道而来",
+   "se": "介词",
+   "lk": [
+    [
+     11,
+     "predicate · 谓语"
+    ],
+    [
+     14,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "13": {
+   "w": "faraway",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/ˈfɑːrəweɪ/",
+   "mean": "遥远的",
+   "ch": "travel from … 从……远道而来",
+   "wb": "far + away → faraway 遥远的",
+   "se": "定语",
+   "lk": [
+    [
+     14,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "14": {
+   "w": "countries",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/ˈkʌntriz/",
+   "mean": "国家",
+   "ch": "travel from … 从……远道而来",
+   "se": "介词宾语",
+   "lk": [
+    [
+     12,
+     "preposition · 介词"
+    ]
+   ]
+  },
+  "15": {
+   "w": "to",
+   "pos": "part",
+   "posL": "Infinitive marker · 不定式标记",
+   "ipa": "/tə/",
+   "mean": "为了",
+   "se": "不定式",
+   "lk": [
+    [
+     16,
+     "purpose adverbial · 目的状语"
+    ]
+   ]
+  },
+  "16": {
+   "w": "attend",
+   "pos": "verb",
+   "posL": "Verb · 动词",
+   "ipa": "/əˈtend/",
+   "mean": "参加",
+   "ch": "attend a funeral 参加葬礼",
+   "se": "目的状语",
+   "lk": [
+    [
+     11,
+     "predicate · 谓语"
+    ],
+    [
+     18,
+     "object · 宾语"
+    ],
+    [
+     15,
+     "infinitive · 不定式"
+    ]
+   ]
+  },
+  "17": {
+   "w": "his",
+   "pos": "det",
+   "posL": "Possessive determiner · 物主限定词",
+   "ipa": "/hɪz/",
+   "mean": "他的（肖邦的）",
+   "ch": "attend a funeral 参加葬礼",
+   "wb": "所有格",
+   "se": "限定词",
+   "lk": [
+    [
+     18,
+     "object · 宾语"
+    ]
+   ]
+  },
+  "18": {
+   "w": "funeral",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/ˈfjuːnərəl/",
+   "mean": "葬礼",
+   "ch": "attend a funeral 参加葬礼",
+   "se": "宾语",
+   "lk": [
+    [
+     16,
+     "purpose adverbial · 目的状语"
+    ]
+   ]
+  },
+  "19": {
+   "w": "Today",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/təˈdeɪ/",
+   "mean": "如今",
+   "se": "时间状语",
+   "lk": [
+    [
+     25,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "20": {
+   "w": "people",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/ˈpiːpl/",
+   "mean": "人们",
+   "se": "主语",
+   "lk": [
+    [
+     25,
+     "predicate · 谓语"
+    ],
+    [
+     23,
+     "attribute · 定语",
+     "around the world",
+     "定语"
+    ]
+   ]
+  },
+  "21": {
+   "w": "around",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/əˈraʊnd/",
+   "mean": "在……各地",
+   "ch": "around the world 世界各地",
+   "se": "介词",
+   "lk": [
+    [
+     20,
+     "subject · 主语"
+    ],
+    [
+     23,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "22": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Article · 冠词",
+   "ipa": "/ðə/",
+   "mean": "特指整个世界",
+   "ch": "around the world 世界各地",
+   "se": "冠词",
+   "lk": [
+    [
+     23,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "23": {
+   "w": "world",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/wɜːld/",
+   "mean": "世界",
+   "ch": "around the world 世界各地",
+   "se": "介词宾语",
+   "lk": [
+    [
+     21,
+     "preposition · 介词"
+    ]
+   ]
+  },
+  "24": {
+   "w": "still",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/stɪl/",
+   "mean": "仍然",
+   "se": "状语",
+   "lk": [
+    [
+     25,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "25": {
+   "w": "listen",
+   "pos": "verb",
+   "posL": "Verb · 动词",
+   "ipa": "/ˈlɪsən/",
+   "mean": "听",
+   "ch": "listen to … 听……",
+   "se": "谓语",
+   "lk": [
+    [
+     20,
+     "subject · 主语"
+    ],
+    [
+     26,
+     "preposition · 介词"
+    ]
+   ]
+  },
+  "26": {
+   "w": "to",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/tə/",
+   "mean": "引出所听的内容",
+   "ch": "listen to … 听……",
+   "se": "介词",
+   "lk": [
+    [
+     25,
+     "predicate · 谓语"
+    ],
+    [
+     32,
+     "object of a preposition · 介词宾语"
+    ],
+    [
+     20,
+     "subject · 主语"
+    ]
+   ]
+  },
+  "27": {
+   "w": "his",
+   "pos": "det",
+   "posL": "Possessive determiner · 物主限定词",
+   "ipa": "/hɪz/",
+   "mean": "他的（肖邦的）",
+   "wb": "所有格",
+   "se": "限定词",
+   "lk": [
+    [
+     32,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "28": {
+   "w": "moving",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/ˈmuːvɪŋ/",
+   "mean": "感人的",
+   "wb": "现在分词作形容词",
+   "se": "定语",
+   "lk": [
+    [
+     32,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "29": {
+   "w": "and",
+   "pos": "conj",
+   "posL": "Conjunction · 连词",
+   "ipa": "/ænd/",
+   "mean": "和",
+   "se": "连词",
+   "lk": [
+    [
+     28,
+     "attribute · 定语"
+    ],
+    [
+     31,
+     "attribute · 定语"
+    ]
+   ]
+  },
+  "30": {
+   "w": "often",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/ˈɒfn/",
+   "mean": "常常",
+   "se": "状语",
+   "lk": [
+    [
+     31,
+     "attribute · 定语"
+    ]
+   ]
+  },
+  "31": {
+   "w": "sad",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/sæd/",
+   "mean": "忧伤的",
+   "se": "定语",
+   "lk": [
+    [
+     32,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "32": {
+   "w": "music",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/ˈmjuːzɪk/",
+   "mean": "音乐",
+   "se": "介词宾语",
+   "lk": [
+    [
+     26,
+     "preposition · 介词"
+    ],
+    [
+     28,
+     "attribute · 定语"
+    ],
+    [
+     31,
+     "attribute · 定语"
+    ]
+   ]
+  },
+  "33": {
+   "w": "It",
+   "pos": "pron",
+   "posL": "Pronoun · 代词",
+   "ipa": "/ɪt/",
+   "mean": "它，指肖邦的音乐",
+   "se": "主语",
+   "lk": [
+    [
+     35,
+     "predicate · 谓语"
+    ],
+    [
+     32,
+     "referent · 指代对象",
+     "his moving and often sad music"
+    ],
+    [
+     39,
+     "predicate · 谓语"
+    ],
+    [
+     42,
+     "predicate · 谓语"
+    ],
+    [
+     49,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "34": {
+   "w": "is",
+   "pos": "aux",
+   "posL": "Auxiliary verb · 助动词",
+   "ipa": "/ɪz/",
+   "mean": "被",
+   "wb": "studied、played、heard、loved 共用助动词 is",
+   "se": "助动词",
+   "lk": [
+    [
+     35,
+     "predicate · 谓语"
+    ],
+    [
+     39,
+     "predicate · 谓语"
+    ],
+    [
+     42,
+     "predicate · 谓语"
+    ],
+    [
+     49,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "35": {
+   "w": "studied",
+   "pos": "verb",
+   "posL": "Verb · 动词",
+   "ipa": "/ˈstʌdid/",
+   "mean": "被研习",
+   "wb": "study 的过去分词，与 is 构成被动语态",
+   "se": "谓语",
+   "lk": [
+    [
+     33,
+     "subject · 主语"
+    ],
+    [
+     34,
+     "auxiliary verb · 助动词"
+    ],
+    [
+     36,
+     "preposition · 介词"
+    ]
+   ]
+  },
+  "36": {
+   "w": "in",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/ɪn/",
+   "mean": "在……里",
+   "se": "介词",
+   "lk": [
+    [
+     35,
+     "predicate · 谓语"
+    ],
+    [
+     38,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "37": {
+   "w": "music",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/ˈmjuːzɪk/",
+   "mean": "音乐",
+   "ch": "music schools 音乐学校",
+   "se": "定语",
+   "lk": [
+    [
+     38,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "38": {
+   "w": "schools",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/skuːlz/",
+   "mean": "学校",
+   "ch": "music schools 音乐学校",
+   "se": "介词宾语",
+   "lk": [
+    [
+     36,
+     "preposition · 介词"
+    ]
+   ]
+  },
+  "39": {
+   "w": "played",
+   "pos": "verb",
+   "posL": "Verb · 动词",
+   "ipa": "/pleɪd/",
+   "mean": "被演奏",
+   "ch": "be played by … 由……演奏",
+   "wb": "play 的过去分词，与前面的 is 构成被动语态",
+   "se": "谓语",
+   "lk": [
+    [
+     34,
+     "auxiliary verb · 助动词"
+    ],
+    [
+     40,
+     "preposition · 介词"
+    ],
+    [
+     33,
+     "subject · 主语"
+    ]
+   ]
+  },
+  "40": {
+   "w": "by",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/baɪ/",
+   "mean": "由……",
+   "ch": "be played by … 由……演奏",
+   "se": "介词",
+   "lk": [
+    [
+     39,
+     "predicate · 谓语"
+    ],
+    [
+     41,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "41": {
+   "w": "pianists",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/ˈpɪənɪsts/",
+   "mean": "钢琴家",
+   "ch": "be played by … 由……演奏",
+   "wb": "pianist 钢琴家，复数加 -s",
+   "se": "介词宾语",
+   "lk": [
+    [
+     40,
+     "preposition · 介词"
+    ]
+   ]
+  },
+  "42": {
+   "w": "heard",
+   "pos": "verb",
+   "posL": "Verb · 动词",
+   "ipa": "/hɜːd/",
+   "mean": "被听到",
+   "wb": "hear 的过去分词，与前面的 is 构成被动语态",
+   "se": "谓语",
+   "lk": [
+    [
+     33,
+     "subject · 主语"
+    ],
+    [
+     34,
+     "auxiliary verb · 助动词"
+    ],
+    [
+     43,
+     "place adverbial · 地点状语",
+     "in films",
+     "地点状语"
+    ],
+    [
+     46,
+     "adverbial · 状语",
+     "on TV",
+     "状语"
+    ]
+   ]
+  },
+  "43": {
+   "w": "in",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/ɪn/",
+   "mean": "在……中",
+   "ch": "in films 在电影里",
+   "se": "介词",
+   "lk": [
+    [
+     42,
+     "predicate · 谓语"
+    ],
+    [
+     44,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "44": {
+   "w": "films",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/fɪlmz/",
+   "mean": "电影",
+   "ch": "in films 在电影里",
+   "se": "介词宾语",
+   "lk": [
+    [
+     43,
+     "preposition · 介词"
+    ]
+   ]
+  },
+  "45": {
+   "w": "and",
+   "pos": "conj",
+   "posL": "Conjunction · 连词",
+   "ipa": "/ænd/",
+   "mean": "和",
+   "se": "连词",
+   "lk": [
+    [
+     43,
+     "place adverbial · 地点状语",
+     "in films",
+     "地点状语"
+    ],
+    [
+     46,
+     "adverbial · 状语",
+     "on TV",
+     "状语"
+    ]
+   ]
+  },
+  "46": {
+   "w": "on",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/ɒn/",
+   "mean": "在……上",
+   "ch": "on TV 在电视上",
+   "se": "介词",
+   "lk": [
+    [
+     42,
+     "predicate · 谓语"
+    ],
+    [
+     47,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "47": {
+   "w": "TV",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/ˌtiːˈviː/",
+   "mean": "电视",
+   "ch": "on TV 在电视上",
+   "se": "介词宾语",
+   "lk": [
+    [
+     46,
+     "preposition · 介词"
+    ]
+   ]
+  },
+  "48": {
+   "w": "and",
+   "pos": "conj",
+   "posL": "Conjunction · 连词",
+   "ipa": "/ænd/",
+   "mean": "和",
+   "se": "连词",
+   "lk": [
+    [
+     42,
+     "predicate · 谓语"
+    ],
+    [
+     49,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "49": {
+   "w": "loved",
+   "pos": "verb",
+   "posL": "Verb · 动词",
+   "ipa": "/lʌvd/",
+   "mean": "受到喜爱",
+   "wb": "love 的过去分词，与前面的 is 构成被动语态",
+   "se": "谓语",
+   "lk": [
+    [
+     34,
+     "auxiliary verb · 助动词"
+    ],
+    [
+     50,
+     "preposition · 介词"
+    ],
+    [
+     33,
+     "subject · 主语"
+    ]
+   ]
+  },
+  "50": {
+   "w": "by",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/baɪ/",
+   "mean": "由……",
+   "se": "介词",
+   "lk": [
+    [
+     49,
+     "predicate · 谓语"
+    ],
+    [
+     51,
+     "object of a preposition · 介词宾语",
+     "listeners young and old",
+     "介词宾语"
+    ]
+   ]
+  },
+  "51": {
+   "w": "listeners",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/ˈlɪsənəz/",
+   "mean": "听众",
+   "ch": "young and old 老老少少",
+   "wb": "listen 听 → listener 听众，复数加 -s",
+   "se": "介词宾语",
+   "lk": [
+    [
+     50,
+     "preposition · 介词"
+    ],
+    [
+     52,
+     "attribute · 定语"
+    ],
+    [
+     54,
+     "attribute · 定语"
+    ]
+   ]
+  },
+  "52": {
+   "w": "young",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/jʌŋ/",
+   "mean": "年轻的",
+   "ch": "young and old 老老少少",
+   "se": "定语",
+   "lk": [
+    [
+     51,
+     "object of a preposition · 介词宾语"
+    ],
+    [
+     53,
+     "conjunction · 连词"
+    ],
+    [
+     54,
+     "attribute · 定语"
+    ]
+   ]
+  },
+  "53": {
+   "w": "and",
+   "pos": "conj",
+   "posL": "Conjunction · 连词",
+   "ipa": "/ænd/",
+   "mean": "和",
+   "ch": "young and old 老老少少",
+   "se": "连词",
+   "lk": [
+    [
+     52,
+     "attribute · 定语"
+    ],
+    [
+     54,
+     "attribute · 定语"
+    ]
+   ]
+  },
+  "54": {
+   "w": "old",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/əʊld/",
+   "mean": "年老的",
+   "ch": "young and old 老老少少",
+   "se": "定语",
+   "lk": [
+    [
+     51,
+     "object of a preposition · 介词宾语"
+    ],
+    [
+     52,
+     "attribute · 定语"
+    ],
+    [
+     53,
+     "conjunction · 连词"
+    ]
+   ]
+  }
+ }
+}

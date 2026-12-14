@@ -1,0 +1,101 @@
+{
+ "ideas": [
+  [
+   "p1",
+   "My new school"
+  ],
+  [
+   "p2",
+   "The sports field"
+  ],
+  [
+   "p3",
+   "The classroom building"
+  ],
+  [
+   "p4",
+   "The dining hall"
+  ]
+ ],
+ "notes": [
+  "My new school",
+  "The sports field",
+  "The classroom building",
+  "The dining hall"
+ ],
+ "more": [
+  {
+   "type": "cloze",
+   "no": "1b",
+   "q": "Choose the question Flora probably asked in her last email.",
+   "zh": "Flora 上一封邮件里大概问了哪个问题？选出来。",
+   "items": [
+    [
+     "Flora probably asked: “___”",
+     "What’s your new school like?",
+     "p1"
+    ]
+   ],
+   "extra": [
+    "Where’s your new school?",
+    "How is your new school different from your old one?"
+   ]
+  },
+  {
+   "type": "match",
+   "no": "1c",
+   "q": "What do these words describe?",
+   "zh": "这些词形容的是什么？连一连。",
+   "pairs": [
+    [
+     "beautiful",
+     "the school",
+     "p1"
+    ],
+    [
+     "modern",
+     "the buildings",
+     "p1"
+    ],
+    [
+     "large",
+     "the sports field",
+     "p2"
+    ],
+    [
+     "big and clean",
+     "the classroom",
+     "p3"
+    ],
+    [
+     "delicious",
+     "the jiaozi",
+     "p4"
+    ]
+   ]
+  }
+ ],
+ "tf": [
+  [
+   "All the students do exercises on the sports field in the morning.",
+   true,
+   "p2"
+  ],
+  [
+   "Every Monday the students raise the flag on the sports field.",
+   true,
+   "p2"
+  ],
+  [
+   "The dining hall is Peter’s favourite place because the food is cheap.",
+   false,
+   "p4",
+   "The dining hall is Peter’s favourite place because there are many kinds of food."
+  ]
+ ],
+ "no": {
+  "ideas": "段意复习",
+  "tf": "1d"
+ },
+ "ex": "课本 1c、1d · 读后练习"
+}

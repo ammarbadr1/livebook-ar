@@ -1,0 +1,6253 @@
+{
+ "p1": {
+  "0": {
+   "w": "On",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/ɒn/",
+   "mean": "在（某一天）",
+   "se": "介词",
+   "lk": [
+    [
+     3,
+     "object of a preposition · 介词宾语",
+     "25 September 2017",
+     "介词宾语"
+    ],
+    [
+     8,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "on + 具体的日子：在……那天"
+  },
+  "1": {
+   "w": "25",
+   "pos": "num",
+   "posL": "Numeral · 数词",
+   "ipa": "/ˌtwentiˈfɪfθ/（读作 the twenty-fifth）",
+   "mean": "二十五日",
+   "se": "介词宾语",
+   "lk": [
+    [
+     0,
+     "preposition · 介词"
+    ],
+    [
+     2,
+     "object of a preposition · 介词宾语"
+    ]
+   ],
+   "wb": "日期 25 September 读作 the twenty-fifth of September"
+  },
+  "2": {
+   "w": "September",
+   "pos": "noun",
+   "posL": "Proper Noun · 专有名词",
+   "ipa": "/sepˈtembə/",
+   "mean": "九月",
+   "se": "介词宾语",
+   "lk": [
+    [
+     0,
+     "preposition · 介词"
+    ],
+    [
+     1,
+     "object of a preposition · 介词宾语"
+    ]
+   ],
+   "wb": "月份首字母大写"
+  },
+  "3": {
+   "w": "2017,",
+   "pos": "num",
+   "posL": "Numeral · 数词",
+   "ipa": "/ˌtwenti sevnˈtiːn/",
+   "mean": "2017 年",
+   "se": "介词宾语",
+   "lk": [
+    [
+     0,
+     "time adverbial · 时间状语",
+     "On 25 September 2017",
+     "时间状语"
+    ],
+    [
+     8,
+     "predicate · 谓语"
+    ]
+   ],
+   "wb": "2017 读作 twenty seventeen"
+  },
+  "4": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Definite Article · 定冠词",
+   "ipa": "/ðə/",
+   "mean": "（特指）",
+   "se": "冠词",
+   "lk": [
+    [
+     6,
+     "subject · 主语",
+     "the scientific world",
+     "主语"
+    ]
+   ]
+  },
+  "5": {
+   "w": "scientific",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/ˌsaɪənˈtɪfɪk/",
+   "mean": "科学的",
+   "se": "定语",
+   "lk": [
+    [
+     6,
+     "subject · 主语"
+    ]
+   ],
+   "ch": "the scientific world 科学界",
+   "wb": "science（科学）→ scientific（科学的）→ scientist（科学家）"
+  },
+  "6": {
+   "w": "world",
+   "pos": "noun",
+   "posL": "Noun · 可数名词",
+   "ipa": "/wɜːld/",
+   "mean": "界；领域",
+   "se": "主语",
+   "lk": [
+    [
+     5,
+     "attribute · 定语"
+    ],
+    [
+     8,
+     "predicate · 谓语",
+     "was shaken",
+     "谓语"
+    ]
+   ],
+   "ch": "the scientific world 科学界（指全体科学工作者）"
+  },
+  "7": {
+   "w": "was",
+   "pos": "aux",
+   "posL": "Auxiliary Verb · 助动词（被动语态）",
+   "ipa": "/wəz/",
+   "mean": "（和 shaken 一起构成被动语态：被……）",
+   "se": "助动词",
+   "lk": [
+    [
+     8,
+     "predicate · 谓语"
+    ],
+    [
+     6,
+     "subject · 主语",
+     "the scientific world",
+     "主语"
+    ]
+   ],
+   "ch": "was + 过去分词：一般过去时的被动语态"
+  },
+  "8": {
+   "w": "shaken",
+   "pos": "verb",
+   "posL": "Verb (Past Participle) · 过去分词（被动语态）",
+   "ipa": "/ˈʃeɪkən/",
+   "mean": "（被）震动；震惊",
+   "se": "谓语",
+   "lk": [
+    [
+     7,
+     "auxiliary verb · 助动词"
+    ],
+    [
+     6,
+     "subject · 主语",
+     "the scientific world",
+     "主语"
+    ],
+    [
+     11,
+     "adverbial · 状语",
+     "by the news",
+     "状语"
+    ]
+   ],
+   "ch": "be shaken by … 被……震动、震惊",
+   "wb": "shake → shook → shaken"
+  },
+  "9": {
+   "w": "by",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/baɪ/",
+   "mean": "被；由（引出让科学界震惊的东西）",
+   "se": "介词",
+   "lk": [
+    [
+     11,
+     "object of a preposition · 介词宾语",
+     "the news",
+     "介词宾语"
+    ],
+    [
+     8,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "be shaken by … 被……震动"
+  },
+  "10": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Definite Article · 定冠词",
+   "ipa": "/ðə/",
+   "mean": "（特指：下面说的这条消息）",
+   "se": "冠词",
+   "lk": [
+    [
+     11,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "11": {
+   "w": "news",
+   "pos": "noun",
+   "posL": "Noun (Uncountable) · 不可数名词",
+   "ipa": "/njuːz/",
+   "mean": "消息",
+   "se": "介词宾语",
+   "lk": [
+    [
+     9,
+     "preposition · 介词"
+    ],
+    [
+     12,
+     "introductory word · 引导词"
+    ]
+   ],
+   "ch": "the news that …：that 后面讲的就是这条消息的内容",
+   "wb": "news 以 s 结尾，是不可数名词；一条消息用 a piece of news。"
+  },
+  "12": {
+   "w": "that",
+   "pos": "conj",
+   "posL": "Subordinating Conjunction · 从属连词",
+   "ipa": "/ðət/",
+   "mean": "（引出消息的内容：钟扬在车祸中去世了）",
+   "se": "引导词",
+   "lk": [
+    [
+     11,
+     "object of a preposition · 介词宾语"
+    ],
+    [
+     18,
+     "predicate · 谓语",
+     "had died",
+     "谓语"
+    ]
+   ],
+   "ch": "the news that …：that 后面讲的是什么消息"
+  },
+  "13": {
+   "w": "Chinese",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/ˌtʃaɪˈniːz/",
+   "mean": "中国的",
+   "se": "定语",
+   "lk": [
+    [
+     14,
+     "subject · 主语",
+     "Chinese professor Zhong Yang",
+     "主语"
+    ]
+   ]
+  },
+  "14": {
+   "w": "professor",
+   "pos": "noun",
+   "posL": "Noun · 可数名词",
+   "ipa": "/prəˈfesə/",
+   "mean": "教授",
+   "se": "主语",
+   "lk": [
+    [
+     13,
+     "attribute · 定语"
+    ],
+    [
+     15,
+     "subject · 主语",
+     "Zhong Yang",
+     "主语"
+    ]
+   ],
+   "ch": "professor + 人名：某某教授（这里 professor 和 Zhong Yang 说的是同一个人）"
+  },
+  "15": {
+   "w": "Zhong",
+   "pos": "noun",
+   "posL": "Proper Noun · 专有名词（人名）",
+   "ipa": "Zhōng Yáng（拼音）",
+   "mean": "钟扬（复旦大学教授，植物学家）",
+   "se": "主语",
+   "lk": [
+    [
+     14,
+     "subject · 主语",
+     "Chinese professor",
+     "主语"
+    ],
+    [
+     18,
+     "predicate · 谓语",
+     "had died",
+     "谓语"
+    ]
+   ],
+   "grp": [
+    15,
+    16
+   ],
+   "head": "Zhong Yang"
+  },
+  "16": {
+   "w": "Yang",
+   "pos": "noun",
+   "posL": "Proper Noun · 专有名词（人名）",
+   "ipa": "Zhōng Yáng（拼音）",
+   "mean": "钟扬（复旦大学教授，植物学家）",
+   "se": "主语",
+   "lk": [
+    [
+     14,
+     "subject · 主语",
+     "Chinese professor",
+     "主语"
+    ],
+    [
+     18,
+     "predicate · 谓语",
+     "had died",
+     "谓语"
+    ]
+   ],
+   "grp": [
+    15,
+    16
+   ],
+   "head": "Zhong Yang"
+  },
+  "17": {
+   "w": "had",
+   "pos": "aux",
+   "posL": "Auxiliary Verb · 助动词（had + 过去分词）",
+   "ipa": "/həd/",
+   "mean": "（had died：去世发生在消息传来之前）",
+   "se": "助动词",
+   "lk": [
+    [
+     18,
+     "predicate · 谓语"
+    ],
+    [
+     15,
+     "subject · 主语",
+     "Zhong Yang",
+     "主语"
+    ]
+   ],
+   "ch": "先去世，后来才有消息：用 had + 过去分词说更早的那件事"
+  },
+  "18": {
+   "w": "died",
+   "pos": "verb",
+   "posL": "Verb (Past Participle) · 过去分词",
+   "ipa": "/daɪd/",
+   "mean": "去世",
+   "se": "谓语",
+   "lk": [
+    [
+     17,
+     "auxiliary verb · 助动词"
+    ],
+    [
+     15,
+     "subject · 主语",
+     "Zhong Yang",
+     "主语"
+    ],
+    [
+     22,
+     "adverbial · 状语",
+     "in a car accident",
+     "状语"
+    ]
+   ],
+   "ch": "die in an accident 在事故中去世",
+   "wb": "die → died → died；die 的现在分词是 dying"
+  },
+  "19": {
+   "w": "in",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/ɪn/",
+   "mean": "在……中",
+   "se": "介词",
+   "lk": [
+    [
+     22,
+     "object of a preposition · 介词宾语",
+     "a car accident",
+     "介词宾语"
+    ],
+    [
+     18,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "20": {
+   "w": "a",
+   "pos": "det",
+   "posL": "Indefinite Article · 不定冠词",
+   "ipa": "/ə/",
+   "mean": "一（场）",
+   "se": "冠词",
+   "lk": [
+    [
+     22,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "21": {
+   "w": "car",
+   "pos": "noun",
+   "posL": "Noun · 名词（作定语）",
+   "ipa": "/kɑː/",
+   "mean": "汽车（作定语）",
+   "se": "定语",
+   "lk": [
+    [
+     22,
+     "object of a preposition · 介词宾语"
+    ]
+   ],
+   "ch": "car accident 车祸"
+  },
+  "22": {
+   "w": "accident.",
+   "pos": "noun",
+   "posL": "Noun · 可数名词",
+   "ipa": "/ˈæksɪdənt/",
+   "mean": "事故",
+   "se": "介词宾语",
+   "lk": [
+    [
+     19,
+     "preposition · 介词"
+    ],
+    [
+     21,
+     "attribute · 定语"
+    ]
+   ],
+   "ch": "car accident 车祸"
+  },
+  "23": {
+   "w": "The",
+   "pos": "det",
+   "posL": "Definite Article · 定冠词",
+   "ipa": "/ðə/",
+   "mean": "（特指：前面说的这位）",
+   "se": "冠词",
+   "lk": [
+    [
+     25,
+     "subject · 主语"
+    ]
+   ]
+  },
+  "24": {
+   "w": "well-respected",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/ˌwel rɪˈspektɪd/",
+   "mean": "备受尊敬的",
+   "se": "定语",
+   "lk": [
+    [
+     25,
+     "subject · 主语"
+    ]
+   ],
+   "wb": "well（很）+ respected（受尊敬的）→ well-respected"
+  },
+  "25": {
+   "w": "biologist",
+   "pos": "noun",
+   "posL": "Noun · 可数名词",
+   "ipa": "/baɪˈɒlədʒɪst/",
+   "mean": "生物学家（指钟扬）",
+   "se": "主语",
+   "lk": [
+    [
+     24,
+     "attribute · 定语"
+    ],
+    [
+     27,
+     "predicate · 谓语",
+     "had spent",
+     "谓语"
+    ],
+    [
+     15,
+     "referent · 指代对象",
+     "Zhong Yang",
+     "指代对象"
+    ]
+   ],
+   "wb": "biology（生物学）→ biologist（生物学家）"
+  },
+  "26": {
+   "w": "had",
+   "pos": "aux",
+   "posL": "Auxiliary Verb · 助动词（had + 过去分词）",
+   "ipa": "/həd/",
+   "mean": "（had spent：在他去世之前，一直）",
+   "se": "助动词",
+   "lk": [
+    [
+     27,
+     "predicate · 谓语"
+    ],
+    [
+     25,
+     "subject · 主语"
+    ]
+   ],
+   "ch": "说去世之前那一整段时间：用 had + 过去分词"
+  },
+  "27": {
+   "w": "spent",
+   "pos": "verb",
+   "posL": "Verb (Past Participle) · 过去分词",
+   "ipa": "/spent/",
+   "mean": "把（一生）用在……上",
+   "se": "谓语",
+   "lk": [
+    [
+     26,
+     "auxiliary verb · 助动词"
+    ],
+    [
+     30,
+     "object · 宾语",
+     "his whole life",
+     "宾语"
+    ],
+    [
+     31,
+     "adverbial · 状语",
+     "researching plants and seeds",
+     "状语"
+    ]
+   ],
+   "ch": "spend + 时间 + doing 花时间做某事",
+   "wb": "spend → spent → spent"
+  },
+  "28": {
+   "w": "his",
+   "pos": "det",
+   "posL": "Possessive Determiner · 形容词性物主代词",
+   "ipa": "/hɪz/",
+   "mean": "他的",
+   "se": "限定词",
+   "lk": [
+    [
+     30,
+     "object · 宾语"
+    ]
+   ]
+  },
+  "29": {
+   "w": "whole",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/həʊl/",
+   "mean": "整个的",
+   "se": "定语",
+   "lk": [
+    [
+     30,
+     "object · 宾语"
+    ]
+   ],
+   "ch": "his whole life 他的一生"
+  },
+  "30": {
+   "w": "life",
+   "pos": "noun",
+   "posL": "Noun · 可数名词",
+   "ipa": "/laɪf/",
+   "mean": "一生",
+   "se": "宾语",
+   "lk": [
+    [
+     27,
+     "predicate · 谓语"
+    ],
+    [
+     29,
+     "attribute · 定语"
+    ]
+   ],
+   "ch": "his whole life 他的一生"
+  },
+  "31": {
+   "w": "researching",
+   "pos": "verb",
+   "posL": "Verb (-ing Form) · 动词 -ing 形式",
+   "ipa": "/rɪˈsɜːtʃɪŋ/",
+   "mean": "研究",
+   "se": "状语",
+   "lk": [
+    [
+     27,
+     "predicate · 谓语"
+    ],
+    [
+     32,
+     "object · 宾语",
+     "plants and seeds",
+     "宾语"
+    ]
+   ],
+   "ch": "spend … doing 花……做某事",
+   "wb": "research 既是动词（研究），也是名词（研究）"
+  },
+  "32": {
+   "w": "plants",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 可数名词复数",
+   "ipa": "/plɑːnts/",
+   "mean": "植物",
+   "se": "宾语",
+   "lk": [
+    [
+     31,
+     "adverbial · 状语"
+    ],
+    [
+     34,
+     "object · 宾语"
+    ]
+   ]
+  },
+  "33": {
+   "w": "and",
+   "pos": "conj",
+   "posL": "Coordinating Conjunction · 并列连词",
+   "ipa": "/ənd/",
+   "mean": "和",
+   "se": "连词",
+   "lk": [
+    [
+     32,
+     "object · 宾语"
+    ],
+    [
+     34,
+     "object · 宾语"
+    ]
+   ]
+  },
+  "34": {
+   "w": "seeds.",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 可数名词复数",
+   "ipa": "/siːdz/",
+   "mean": "种子",
+   "se": "宾语",
+   "lk": [
+    [
+     33,
+     "conjunction · 连词"
+    ],
+    [
+     31,
+     "adverbial · 状语"
+    ]
+   ]
+  },
+  "35": {
+   "w": "Over",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/ˈəʊvə/",
+   "mean": "在……期间",
+   "se": "介词",
+   "lk": [
+    [
+     37,
+     "object of a preposition · 介词宾语",
+     "the years",
+     "介词宾语"
+    ],
+    [
+     39,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "over the years 这些年来；多年来"
+  },
+  "36": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Definite Article · 定冠词",
+   "ipa": "/ðə/",
+   "mean": "（over the years 这些年来）",
+   "se": "冠词",
+   "lk": [
+    [
+     37,
+     "object of a preposition · 介词宾语"
+    ]
+   ],
+   "ch": "over the years 这些年来"
+  },
+  "37": {
+   "w": "years,",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 可数名词复数",
+   "ipa": "/jɪəz/",
+   "mean": "年",
+   "se": "介词宾语",
+   "lk": [
+    [
+     35,
+     "preposition · 介词"
+    ],
+    [
+     35,
+     "time adverbial · 时间状语",
+     "Over the years",
+     "时间状语"
+    ]
+   ],
+   "ch": "over the years 这些年来"
+  },
+  "38": {
+   "w": "he",
+   "pos": "pron",
+   "posL": "Subject Pronoun · 主格代词",
+   "ipa": "/hiː/",
+   "mean": "他（钟扬）",
+   "se": "主语",
+   "lk": [
+    [
+     39,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "39": {
+   "w": "collected",
+   "pos": "verb",
+   "posL": "Verb (Past Tense) · 动词过去式",
+   "ipa": "/kəˈlektɪd/",
+   "mean": "收集",
+   "se": "谓语",
+   "lk": [
+    [
+     38,
+     "subject · 主语"
+    ],
+    [
+     42,
+     "object · 宾语",
+     "many important seeds",
+     "宾语"
+    ],
+    [
+     46,
+     "adverbial · 状语",
+     "for China’s seed banks",
+     "状语"
+    ]
+   ],
+   "ch": "collect … for … 为……收集……",
+   "wb": "collect（收集）→ collection（收集来的东西）"
+  },
+  "40": {
+   "w": "many",
+   "pos": "det",
+   "posL": "Quantifier · 数量限定词",
+   "ipa": "/ˈmeni/",
+   "mean": "许多",
+   "se": "定语",
+   "lk": [
+    [
+     42,
+     "object · 宾语"
+    ]
+   ]
+  },
+  "41": {
+   "w": "important",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/ɪmˈpɔːtnt/",
+   "mean": "重要的",
+   "se": "定语",
+   "lk": [
+    [
+     42,
+     "object · 宾语"
+    ]
+   ]
+  },
+  "42": {
+   "w": "seeds",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 可数名词复数",
+   "ipa": "/siːdz/",
+   "mean": "种子",
+   "se": "宾语",
+   "lk": [
+    [
+     39,
+     "predicate · 谓语"
+    ],
+    [
+     40,
+     "attribute · 定语"
+    ],
+    [
+     41,
+     "attribute · 定语"
+    ]
+   ]
+  },
+  "43": {
+   "w": "for",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/fə/",
+   "mean": "为；给",
+   "se": "介词",
+   "lk": [
+    [
+     46,
+     "object of a preposition · 介词宾语",
+     "China’s seed banks",
+     "介词宾语"
+    ],
+    [
+     39,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "44": {
+   "w": "China’s",
+   "pos": "noun",
+   "posL": "Noun (Possessive) · 名词所有格",
+   "ipa": "/ˈtʃaɪnəz/",
+   "mean": "中国的",
+   "se": "定语",
+   "lk": [
+    [
+     46,
+     "object of a preposition · 介词宾语"
+    ]
+   ],
+   "wb": "China + ’s → China’s（名词所有格：……的）"
+  },
+  "45": {
+   "w": "seed",
+   "pos": "noun",
+   "posL": "Noun · 名词（作定语）",
+   "ipa": "/siːd/",
+   "mean": "种子（作定语）",
+   "se": "定语",
+   "lk": [
+    [
+     46,
+     "object of a preposition · 介词宾语"
+    ]
+   ],
+   "ch": "seed bank 种子库"
+  },
+  "46": {
+   "w": "banks.",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 可数名词复数",
+   "ipa": "/bæŋks/",
+   "mean": "库",
+   "se": "介词宾语",
+   "lk": [
+    [
+     43,
+     "preposition · 介词"
+    ],
+    [
+     44,
+     "attribute · 定语"
+    ],
+    [
+     45,
+     "attribute · 定语"
+    ]
+   ],
+   "ch": "seed bank 种子库（保存种子的地方）",
+   "wb": "bank 常指银行；这里是“库”，存放、保管东西的地方"
+  },
+  "47": {
+   "w": "These",
+   "pos": "det",
+   "posL": "Demonstrative Determiner · 指示限定词",
+   "ipa": "/ðiːz/",
+   "mean": "这些",
+   "se": "限定词",
+   "lk": [
+    [
+     49,
+     "subject · 主语"
+    ]
+   ]
+  },
+  "48": {
+   "w": "special",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/ˈspeʃl/",
+   "mean": "特殊的；特别的",
+   "se": "定语",
+   "lk": [
+    [
+     49,
+     "subject · 主语"
+    ]
+   ]
+  },
+  "49": {
+   "w": "banks",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 可数名词复数",
+   "ipa": "/bæŋks/",
+   "mean": "库（指种子库）",
+   "se": "主语",
+   "lk": [
+    [
+     47,
+     "determiner · 限定词"
+    ],
+    [
+     48,
+     "attribute · 定语"
+    ],
+    [
+     50,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "50": {
+   "w": "protect",
+   "pos": "verb",
+   "posL": "Verb (Present Tense) · 动词（一般现在时）",
+   "ipa": "/prəˈtekt/",
+   "mean": "保护",
+   "se": "谓语",
+   "lk": [
+    [
+     49,
+     "subject · 主语"
+    ],
+    [
+     55,
+     "object · 宾语",
+     "all kinds of plant seeds",
+     "宾语"
+    ]
+   ],
+   "wb": "protect → protection（保护，名词）"
+  },
+  "51": {
+   "w": "all",
+   "pos": "det",
+   "posL": "Quantifier · 数量限定词",
+   "ipa": "/ɔːl/",
+   "mean": "所有的",
+   "se": "定语",
+   "lk": [
+    [
+     52,
+     "object · 宾语"
+    ]
+   ],
+   "ch": "all kinds of 各种各样的"
+  },
+  "52": {
+   "w": "kinds",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 可数名词复数",
+   "ipa": "/kaɪndz/",
+   "mean": "种类",
+   "se": "宾语",
+   "lk": [
+    [
+     50,
+     "predicate · 谓语"
+    ],
+    [
+     51,
+     "attribute · 定语"
+    ],
+    [
+     55,
+     "attribute · 定语",
+     "of plant seeds",
+     "定语"
+    ]
+   ],
+   "ch": "all kinds of 各种各样的"
+  },
+  "53": {
+   "w": "of",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/əv/",
+   "mean": "……的",
+   "se": "介词",
+   "lk": [
+    [
+     55,
+     "object of a preposition · 介词宾语",
+     "plant seeds",
+     "介词宾语"
+    ],
+    [
+     52,
+     "object · 宾语"
+    ]
+   ],
+   "ch": "all kinds of 各种各样的"
+  },
+  "54": {
+   "w": "plant",
+   "pos": "noun",
+   "posL": "Noun · 名词（作定语）",
+   "ipa": "/plɑːnt/",
+   "mean": "植物（作定语）",
+   "se": "定语",
+   "lk": [
+    [
+     55,
+     "object of a preposition · 介词宾语"
+    ]
+   ],
+   "ch": "plant seeds 植物的种子"
+  },
+  "55": {
+   "w": "seeds,",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 可数名词复数",
+   "ipa": "/siːdz/",
+   "mean": "种子",
+   "se": "介词宾语",
+   "lk": [
+    [
+     53,
+     "preposition · 介词"
+    ],
+    [
+     54,
+     "attribute · 定语"
+    ]
+   ]
+  },
+  "56": {
+   "w": "including",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/ɪnˈkluːdɪŋ/",
+   "mean": "包括",
+   "se": "介词",
+   "lk": [
+    [
+     58,
+     "object of a preposition · 介词宾语",
+     "the ones",
+     "介词宾语"
+    ],
+    [
+     55,
+     "object of a preposition · 介词宾语"
+    ]
+   ],
+   "ch": "A, including B：A，包括 B（B 是 A 里的一部分）",
+   "wb": "include（包括）→ including（介词：包括）"
+  },
+  "57": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Definite Article · 定冠词",
+   "ipa": "/ðə/",
+   "mean": "（特指：我们吃的那些）",
+   "se": "冠词",
+   "lk": [
+    [
+     58,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "58": {
+   "w": "ones",
+   "pos": "pron",
+   "posL": "Pronoun · 代词",
+   "ipa": "/wʌnz/",
+   "mean": "那些（种子）",
+   "se": "介词宾语",
+   "lk": [
+    [
+     56,
+     "preposition · 介词"
+    ],
+    [
+     55,
+     "antecedent · 先行词",
+     "plant seeds",
+     "先行词"
+    ],
+    [
+     62,
+     "relative clause · 定语从句",
+     "we need for food",
+     "定语从句"
+    ]
+   ],
+   "ch": "the ones = the seeds，避免重复",
+   "wb": "one 的复数 ones 代替前面说过的可数名词"
+  },
+  "59": {
+   "w": "we",
+   "pos": "pron",
+   "posL": "Subject Pronoun · 主格代词",
+   "ipa": "/wiː/",
+   "mean": "我们（泛指人们）",
+   "se": "主语",
+   "lk": [
+    [
+     60,
+     "predicate · 谓语"
+    ],
+    [
+     59,
+     "relative clause · 定语从句",
+     "we need for food",
+     "定语从句"
+    ]
+   ]
+  },
+  "60": {
+   "w": "need",
+   "pos": "verb",
+   "posL": "Verb (Present Tense) · 动词（一般现在时）",
+   "ipa": "/niːd/",
+   "mean": "需要",
+   "se": "谓语",
+   "lk": [
+    [
+     59,
+     "subject · 主语"
+    ],
+    [
+     58,
+     "antecedent · 先行词",
+     "the ones",
+     "先行词"
+    ]
+   ],
+   "ch": "we need for food 修饰 the ones，省略了关系词 that"
+  },
+  "61": {
+   "w": "for",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/fə/",
+   "mean": "作为（食物）",
+   "se": "介词",
+   "lk": [
+    [
+     62,
+     "object of a preposition · 介词宾语"
+    ],
+    [
+     60,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "need … for food 需要……作食物"
+  },
+  "62": {
+   "w": "food,",
+   "pos": "noun",
+   "posL": "Noun (Uncountable) · 不可数名词",
+   "ipa": "/fuːd/",
+   "mean": "食物",
+   "se": "介词宾语",
+   "lk": [
+    [
+     61,
+     "preposition · 介词"
+    ]
+   ]
+  },
+  "63": {
+   "w": "and",
+   "pos": "conj",
+   "posL": "Coordinating Conjunction · 并列连词",
+   "ipa": "/ənd/",
+   "mean": "而且",
+   "se": "连词",
+   "lk": [
+    [
+     50,
+     "predicate · 谓语"
+    ],
+    [
+     65,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "64": {
+   "w": "they",
+   "pos": "pron",
+   "posL": "Subject Pronoun · 主格代词",
+   "ipa": "/ðeɪ/",
+   "mean": "它们（种子库）",
+   "se": "主语",
+   "lk": [
+    [
+     65,
+     "predicate · 谓语"
+    ],
+    [
+     49,
+     "referent · 指代对象",
+     "These special banks",
+     "指代对象"
+    ]
+   ]
+  },
+  "65": {
+   "w": "make",
+   "pos": "verb",
+   "posL": "Verb (Present Tense) · 动词（一般现在时）",
+   "ipa": "/meɪk/",
+   "mean": "确保（make sure）",
+   "se": "谓语",
+   "lk": [
+    [
+     64,
+     "subject · 主语"
+    ],
+    [
+     66,
+     "predicate · 谓语"
+    ],
+    [
+     72,
+     "object clause · 宾语从句",
+     "that important plants do not disappear from the world forever",
+     "宾语从句"
+    ]
+   ],
+   "ch": "make sure (that) … 确保……"
+  },
+  "66": {
+   "w": "sure",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/ʃʊə/",
+   "mean": "（与 make 连用）确保",
+   "se": "谓语",
+   "lk": [
+    [
+     65,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "make sure (that) … 确保……"
+  },
+  "67": {
+   "w": "that",
+   "pos": "conj",
+   "posL": "Subordinating Conjunction · 从属连词",
+   "ipa": "/ðət/",
+   "mean": "（引出宾语从句：确保什么）",
+   "se": "引导词",
+   "lk": [
+    [
+     65,
+     "predicate · 谓语"
+    ],
+    [
+     72,
+     "object clause · 宾语从句",
+     "that important plants do not disappear from the world forever",
+     "宾语从句"
+    ]
+   ],
+   "ch": "make sure that … 确保……"
+  },
+  "68": {
+   "w": "important",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/ɪmˈpɔːtnt/",
+   "mean": "重要的",
+   "se": "定语",
+   "lk": [
+    [
+     69,
+     "subject · 主语"
+    ]
+   ]
+  },
+  "69": {
+   "w": "plants",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 可数名词复数",
+   "ipa": "/plɑːnts/",
+   "mean": "植物",
+   "se": "主语",
+   "lk": [
+    [
+     68,
+     "attribute · 定语"
+    ],
+    [
+     72,
+     "predicate · 谓语",
+     "do not disappear",
+     "谓语"
+    ]
+   ]
+  },
+  "70": {
+   "w": "do",
+   "pos": "aux",
+   "posL": "Auxiliary Verb · 助动词",
+   "ipa": "/duː/",
+   "mean": "（助动词，和 not 构成否定）",
+   "se": "助动词",
+   "lk": [
+    [
+     71,
+     "adverbial · 状语"
+    ],
+    [
+     72,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "do not + 动词原形：不……"
+  },
+  "71": {
+   "w": "not",
+   "pos": "adv",
+   "posL": "Adverb · 副词（表否定）",
+   "ipa": "/nɒt/",
+   "mean": "不",
+   "se": "状语",
+   "lk": [
+    [
+     70,
+     "auxiliary verb · 助动词"
+    ],
+    [
+     72,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "72": {
+   "w": "disappear",
+   "pos": "verb",
+   "posL": "Verb · 动词原形",
+   "ipa": "/ˌdɪsəˈpɪə/",
+   "mean": "消失",
+   "se": "谓语",
+   "lk": [
+    [
+     69,
+     "subject · 主语"
+    ],
+    [
+     70,
+     "auxiliary verb · 助动词"
+    ],
+    [
+     75,
+     "adverbial · 状语",
+     "from the world",
+     "状语"
+    ],
+    [
+     76,
+     "adverbial · 状语"
+    ]
+   ],
+   "ch": "disappear from … 从……消失",
+   "wb": "dis-（相反）+ appear（出现）→ disappear（消失）"
+  },
+  "73": {
+   "w": "from",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/frəm/",
+   "mean": "从",
+   "se": "介词",
+   "lk": [
+    [
+     75,
+     "object of a preposition · 介词宾语",
+     "the world",
+     "介词宾语"
+    ],
+    [
+     72,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "disappear from … 从……消失"
+  },
+  "74": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Definite Article · 定冠词",
+   "ipa": "/ðə/",
+   "mean": "（特指）",
+   "se": "冠词",
+   "lk": [
+    [
+     75,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "75": {
+   "w": "world",
+   "pos": "noun",
+   "posL": "Noun · 可数名词",
+   "ipa": "/wɜːld/",
+   "mean": "世界",
+   "se": "介词宾语",
+   "lk": [
+    [
+     73,
+     "preposition · 介词"
+    ]
+   ]
+  },
+  "76": {
+   "w": "forever.",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/fərˈevə/",
+   "mean": "永远",
+   "se": "状语",
+   "lk": [
+    [
+     72,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "do not disappear … forever 不会从世界上永久消失",
+   "wb": "for（为了）+ ever（永远）→ forever"
+  }
+ },
+ "p2": {
+  "0": {
+   "w": "Zhong",
+   "pos": "noun",
+   "posL": "Proper Noun · 专有名词（人名）",
+   "ipa": "Zhōng Yáng（拼音）",
+   "mean": "钟扬（复旦大学教授，植物学家）",
+   "se": "主语",
+   "lk": [
+    [
+     3,
+     "predicate · 谓语",
+     "was born",
+     "谓语"
+    ]
+   ],
+   "grp": [
+    0,
+    1
+   ],
+   "head": "Zhong Yang"
+  },
+  "1": {
+   "w": "Yang",
+   "pos": "noun",
+   "posL": "Proper Noun · 专有名词（人名）",
+   "ipa": "Zhōng Yáng（拼音）",
+   "mean": "钟扬（复旦大学教授，植物学家）",
+   "se": "主语",
+   "lk": [
+    [
+     3,
+     "predicate · 谓语",
+     "was born",
+     "谓语"
+    ]
+   ],
+   "grp": [
+    0,
+    1
+   ],
+   "head": "Zhong Yang"
+  },
+  "2": {
+   "w": "was",
+   "pos": "aux",
+   "posL": "Auxiliary Verb · 助动词（被动语态）",
+   "ipa": "/wəz/",
+   "mean": "（was born 出生）",
+   "se": "助动词",
+   "lk": [
+    [
+     3,
+     "predicate · 谓语"
+    ],
+    [
+     0,
+     "subject · 主语",
+     "Zhong Yang",
+     "主语"
+    ]
+   ],
+   "ch": "be born 出生；was born in + 年份：生于某年"
+  },
+  "3": {
+   "w": "born",
+   "pos": "verb",
+   "posL": "Verb (Past Participle) · 过去分词（be born 出生）",
+   "ipa": "/bɔːn/",
+   "mean": "出生",
+   "se": "谓语",
+   "lk": [
+    [
+     2,
+     "auxiliary verb · 助动词"
+    ],
+    [
+     0,
+     "subject · 主语",
+     "Zhong Yang",
+     "主语"
+    ],
+    [
+     5,
+     "time adverbial · 时间状语",
+     "in 1964",
+     "时间状语"
+    ]
+   ],
+   "ch": "be born in … 出生于……"
+  },
+  "4": {
+   "w": "in",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/ɪn/",
+   "mean": "在（某一年）",
+   "se": "介词",
+   "lk": [
+    [
+     5,
+     "object of a preposition · 介词宾语"
+    ],
+    [
+     3,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "in + 年份：在……年"
+  },
+  "5": {
+   "w": "1964.",
+   "pos": "num",
+   "posL": "Numeral · 数词",
+   "ipa": "/ˌnaɪntiːn ˌsɪksti ˈfɔː/",
+   "mean": "1964 年",
+   "se": "介词宾语",
+   "lk": [
+    [
+     4,
+     "preposition · 介词"
+    ],
+    [
+     4,
+     "time adverbial · 时间状语",
+     "in 1964",
+     "时间状语"
+    ]
+   ],
+   "wb": "1964 读作 nineteen sixty-four"
+  },
+  "6": {
+   "w": "When",
+   "pos": "conj",
+   "posL": "Subordinating Conjunction · 从属连词",
+   "ipa": "/wen/",
+   "mean": "当……的时候",
+   "se": "连词",
+   "lk": [
+    [
+     6,
+     "adverbial clause · 状语从句",
+     "When he was young",
+     "状语从句"
+    ],
+    [
+     11,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "when he was young 他小的时候（先交代时间）"
+  },
+  "7": {
+   "w": "he",
+   "pos": "pron",
+   "posL": "Subject Pronoun · 主格代词",
+   "ipa": "/hiː/",
+   "mean": "他",
+   "se": "主语",
+   "lk": [
+    [
+     8,
+     "linking verb · 系动词"
+    ],
+    [
+     9,
+     "predicative · 表语"
+    ]
+   ]
+  },
+  "8": {
+   "w": "was",
+   "pos": "verb",
+   "posL": "Linking Verb (Past Tense) · 系动词过去式",
+   "ipa": "/wɒz/",
+   "mean": "是",
+   "se": "系动词",
+   "lk": [
+    [
+     7,
+     "subject · 主语"
+    ],
+    [
+     9,
+     "predicative · 表语"
+    ]
+   ]
+  },
+  "9": {
+   "w": "young,",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/jʌŋ/",
+   "mean": "年幼的",
+   "se": "表语",
+   "lk": [
+    [
+     8,
+     "linking verb · 系动词"
+    ],
+    [
+     7,
+     "subject · 主语"
+    ]
+   ]
+  },
+  "10": {
+   "w": "he",
+   "pos": "pron",
+   "posL": "Subject Pronoun · 主格代词",
+   "ipa": "/hiː/",
+   "mean": "他",
+   "se": "主语",
+   "lk": [
+    [
+     11,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "11": {
+   "w": "showed",
+   "pos": "verb",
+   "posL": "Verb (Past Tense) · 动词过去式",
+   "ipa": "/ʃəʊd/",
+   "mean": "表现出",
+   "se": "谓语",
+   "lk": [
+    [
+     10,
+     "subject · 主语"
+    ],
+    [
+     14,
+     "object · 宾语",
+     "a deep love",
+     "宾语"
+    ],
+    [
+     18,
+     "object · 宾语",
+     "a curiosity",
+     "宾语"
+    ]
+   ],
+   "ch": "show a love for … 表现出对……的热爱",
+   "wb": "show → showed → shown"
+  },
+  "12": {
+   "w": "a",
+   "pos": "det",
+   "posL": "Indefinite Article · 不定冠词",
+   "ipa": "/ə/",
+   "mean": "一（种）",
+   "se": "冠词",
+   "lk": [
+    [
+     14,
+     "object · 宾语"
+    ]
+   ]
+  },
+  "13": {
+   "w": "deep",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/diːp/",
+   "mean": "深深的",
+   "se": "定语",
+   "lk": [
+    [
+     14,
+     "object · 宾语"
+    ]
+   ],
+   "ch": "a deep love for … 对……的深深热爱"
+  },
+  "14": {
+   "w": "love",
+   "pos": "noun",
+   "posL": "Noun · 可数名词",
+   "ipa": "/lʌv/",
+   "mean": "热爱",
+   "se": "宾语",
+   "lk": [
+    [
+     11,
+     "predicate · 谓语"
+    ],
+    [
+     13,
+     "attribute · 定语"
+    ],
+    [
+     15,
+     "preposition · 介词"
+    ]
+   ],
+   "ch": "a love for … 对……的热爱"
+  },
+  "15": {
+   "w": "for",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/fə/",
+   "mean": "对……（love for 对……的爱）",
+   "se": "介词",
+   "lk": [
+    [
+     14,
+     "object · 宾语"
+    ],
+    [
+     21,
+     "object of a preposition · 介词宾语",
+     "the things",
+     "介词宾语"
+    ]
+   ],
+   "ch": "a love for and a curiosity about the things：for 和 about 共用后面的 the things"
+  },
+  "16": {
+   "w": "and",
+   "pos": "conj",
+   "posL": "Coordinating Conjunction · 并列连词",
+   "ipa": "/ənd/",
+   "mean": "和",
+   "se": "连词",
+   "lk": [
+    [
+     14,
+     "object · 宾语"
+    ],
+    [
+     18,
+     "object · 宾语"
+    ]
+   ]
+  },
+  "17": {
+   "w": "a",
+   "pos": "det",
+   "posL": "Indefinite Article · 不定冠词",
+   "ipa": "/ə/",
+   "mean": "一（种）",
+   "se": "冠词",
+   "lk": [
+    [
+     18,
+     "object · 宾语"
+    ]
+   ]
+  },
+  "18": {
+   "w": "curiosity",
+   "pos": "noun",
+   "posL": "Noun · 可数名词",
+   "ipa": "/ˌkjʊəriˈɒsəti/",
+   "mean": "好奇心",
+   "se": "宾语",
+   "lk": [
+    [
+     11,
+     "predicate · 谓语"
+    ],
+    [
+     19,
+     "preposition · 介词"
+    ]
+   ],
+   "ch": "a curiosity about … 对……的好奇",
+   "wb": "curious（好奇的）→ curiosity（好奇心）"
+  },
+  "19": {
+   "w": "about",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/əˈbaʊt/",
+   "mean": "对……（curiosity about 对……好奇）",
+   "se": "介词",
+   "lk": [
+    [
+     18,
+     "object · 宾语"
+    ],
+    [
+     21,
+     "object of a preposition · 介词宾语",
+     "the things",
+     "介词宾语"
+    ]
+   ],
+   "ch": "curiosity about … 对……的好奇"
+  },
+  "20": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Definite Article · 定冠词",
+   "ipa": "/ðə/",
+   "mean": "（特指：他学的那些）",
+   "se": "冠词",
+   "lk": [
+    [
+     21,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "21": {
+   "w": "things",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 可数名词复数",
+   "ipa": "/θɪŋz/",
+   "mean": "东西；事物",
+   "se": "介词宾语",
+   "lk": [
+    [
+     19,
+     "preposition · 介词"
+    ],
+    [
+     23,
+     "relative clause · 定语从句",
+     "he studied",
+     "定语从句"
+    ]
+   ]
+  },
+  "22": {
+   "w": "he",
+   "pos": "pron",
+   "posL": "Subject Pronoun · 主格代词",
+   "ipa": "/hiː/",
+   "mean": "他",
+   "se": "主语",
+   "lk": [
+    [
+     23,
+     "predicate · 谓语"
+    ],
+    [
+     22,
+     "relative clause · 定语从句",
+     "he studied",
+     "定语从句"
+    ]
+   ]
+  },
+  "23": {
+   "w": "studied.",
+   "pos": "verb",
+   "posL": "Verb (Past Tense) · 动词过去式",
+   "ipa": "/ˈstʌdid/",
+   "mean": "学习",
+   "se": "谓语",
+   "lk": [
+    [
+     22,
+     "subject · 主语"
+    ],
+    [
+     21,
+     "antecedent · 先行词",
+     "the things",
+     "先行词"
+    ]
+   ],
+   "ch": "he studied 修饰 the things，省略了关系词 that",
+   "wb": "study → studied（辅音 + y，变 y 为 i 加 -ed）"
+  },
+  "24": {
+   "w": "He",
+   "pos": "pron",
+   "posL": "Subject Pronoun · 主格代词",
+   "ipa": "/hiː/",
+   "mean": "他",
+   "se": "主语",
+   "lk": [
+    [
+     25,
+     "linking verb · 系动词"
+    ],
+    [
+     28,
+     "predicative · 表语",
+     "an excellent student",
+     "表语"
+    ]
+   ]
+  },
+  "25": {
+   "w": "was",
+   "pos": "verb",
+   "posL": "Linking Verb (Past Tense) · 系动词过去式",
+   "ipa": "/wɒz/",
+   "mean": "是",
+   "se": "系动词",
+   "lk": [
+    [
+     24,
+     "subject · 主语"
+    ],
+    [
+     28,
+     "predicative · 表语",
+     "an excellent student",
+     "表语"
+    ]
+   ]
+  },
+  "26": {
+   "w": "an",
+   "pos": "det",
+   "posL": "Indefinite Article · 不定冠词",
+   "ipa": "/ən/",
+   "mean": "一（个）",
+   "se": "冠词",
+   "lk": [
+    [
+     28,
+     "predicative · 表语"
+    ]
+   ],
+   "wb": "excellent 以元音音素开头，前面用 an"
+  },
+  "27": {
+   "w": "excellent",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/ˈeksələnt/",
+   "mean": "优秀的",
+   "se": "定语",
+   "lk": [
+    [
+     28,
+     "predicative · 表语"
+    ]
+   ],
+   "wb": "excel（擅长）→ excellent（优秀的）"
+  },
+  "28": {
+   "w": "student,",
+   "pos": "noun",
+   "posL": "Noun · 可数名词",
+   "ipa": "/ˈstjuːdnt/",
+   "mean": "学生",
+   "se": "表语",
+   "lk": [
+    [
+     25,
+     "linking verb · 系动词"
+    ],
+    [
+     27,
+     "attribute · 定语"
+    ]
+   ]
+  },
+  "29": {
+   "w": "entering",
+   "pos": "verb",
+   "posL": "Verb (-ing Form) · 动词 -ing 形式",
+   "ipa": "/ˈentərɪŋ/",
+   "mean": "进入（上大学）",
+   "se": "状语",
+   "lk": [
+    [
+     30,
+     "object · 宾语"
+    ],
+    [
+     24,
+     "subject · 主语"
+    ]
+   ],
+   "ch": "enter university 上大学；-ing 短语补充说明他怎样优秀"
+  },
+  "30": {
+   "w": "university",
+   "pos": "noun",
+   "posL": "Noun · 可数名词",
+   "ipa": "/ˌjuːnɪˈvɜːsəti/",
+   "mean": "大学",
+   "se": "宾语",
+   "lk": [
+    [
+     29,
+     "adverbial · 状语"
+    ]
+   ],
+   "ch": "enter university 上大学（university 前不加冠词）"
+  },
+  "31": {
+   "w": "at",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/ət/",
+   "mean": "在（某个年龄）",
+   "se": "介词",
+   "lk": [
+    [
+     34,
+     "object of a preposition · 介词宾语",
+     "the early age",
+     "介词宾语"
+    ],
+    [
+     29,
+     "adverbial · 状语"
+    ]
+   ],
+   "ch": "at the age of … 在……岁时"
+  },
+  "32": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Definite Article · 定冠词",
+   "ipa": "/ðə/",
+   "mean": "（特指）",
+   "se": "冠词",
+   "lk": [
+    [
+     34,
+     "object of a preposition · 介词宾语"
+    ]
+   ],
+   "ch": "at the age of … 在……岁时"
+  },
+  "33": {
+   "w": "early",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/ˈɜːli/",
+   "mean": "年纪很小的",
+   "se": "定语",
+   "lk": [
+    [
+     34,
+     "object of a preposition · 介词宾语"
+    ]
+   ],
+   "ch": "at the early age of 15 才 15 岁的时候"
+  },
+  "34": {
+   "w": "age",
+   "pos": "noun",
+   "posL": "Noun · 可数名词",
+   "ipa": "/eɪdʒ/",
+   "mean": "年龄",
+   "se": "介词宾语",
+   "lk": [
+    [
+     31,
+     "preposition · 介词"
+    ],
+    [
+     33,
+     "attribute · 定语"
+    ],
+    [
+     36,
+     "attribute · 定语",
+     "of 15",
+     "定语"
+    ]
+   ],
+   "ch": "at the age of … 在……岁时"
+  },
+  "35": {
+   "w": "of",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/əv/",
+   "mean": "……的",
+   "se": "介词",
+   "lk": [
+    [
+     36,
+     "object of a preposition · 介词宾语"
+    ],
+    [
+     34,
+     "object of a preposition · 介词宾语"
+    ]
+   ],
+   "ch": "at the age of … 在……岁时"
+  },
+  "36": {
+   "w": "15.",
+   "pos": "num",
+   "posL": "Numeral · 数词",
+   "ipa": "/ˌfɪfˈtiːn/",
+   "mean": "十五（岁）",
+   "se": "介词宾语",
+   "lk": [
+    [
+     35,
+     "preposition · 介词"
+    ]
+   ]
+  },
+  "37": {
+   "w": "There,",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/ðeə/",
+   "mean": "在那里（在大学）",
+   "se": "地点状语",
+   "lk": [
+    [
+     39,
+     "predicate · 谓语"
+    ],
+    [
+     30,
+     "referent · 指代对象",
+     "university",
+     "指代对象"
+    ]
+   ]
+  },
+  "38": {
+   "w": "he",
+   "pos": "pron",
+   "posL": "Subject Pronoun · 主格代词",
+   "ipa": "/hiː/",
+   "mean": "他",
+   "se": "主语",
+   "lk": [
+    [
+     39,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "39": {
+   "w": "studied",
+   "pos": "verb",
+   "posL": "Verb (Past Tense) · 动词过去式",
+   "ipa": "/ˈstʌdid/",
+   "mean": "学习",
+   "se": "谓语",
+   "lk": [
+    [
+     38,
+     "subject · 主语"
+    ],
+    [
+     41,
+     "object · 宾语",
+     "radio engineering",
+     "宾语"
+    ]
+   ]
+  },
+  "40": {
+   "w": "radio",
+   "pos": "noun",
+   "posL": "Noun · 名词（作定语）",
+   "ipa": "/ˈreɪdiəʊ/",
+   "mean": "无线电（作定语）",
+   "se": "定语",
+   "lk": [
+    [
+     41,
+     "object · 宾语"
+    ]
+   ],
+   "ch": "radio engineering 无线电工程（学的专业）"
+  },
+  "41": {
+   "w": "engineering",
+   "pos": "noun",
+   "posL": "Noun (Uncountable) · 不可数名词",
+   "ipa": "/ˌendʒɪˈnɪərɪŋ/",
+   "mean": "工程（学）",
+   "se": "宾语",
+   "lk": [
+    [
+     39,
+     "predicate · 谓语"
+    ],
+    [
+     40,
+     "attribute · 定语"
+    ]
+   ],
+   "ch": "radio engineering 无线电工程",
+   "wb": "engine（发动机）→ engineer（工程师）→ engineering（工程）"
+  },
+  "42": {
+   "w": "and",
+   "pos": "conj",
+   "posL": "Coordinating Conjunction · 并列连词",
+   "ipa": "/ənd/",
+   "mean": "然后",
+   "se": "连词",
+   "lk": [
+    [
+     39,
+     "predicate · 谓语"
+    ],
+    [
+     44,
+     "linking verb · 系动词"
+    ]
+   ]
+  },
+  "43": {
+   "w": "later",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/ˈleɪtə/",
+   "mean": "后来",
+   "se": "状语",
+   "lk": [
+    [
+     44,
+     "linking verb · 系动词"
+    ]
+   ],
+   "ch": "later 后来（先学无线电，后来才对植物感兴趣）",
+   "wb": "late → later"
+  },
+  "44": {
+   "w": "became",
+   "pos": "verb",
+   "posL": "Linking Verb (Past Tense) · 系动词过去式",
+   "ipa": "/bɪˈkeɪm/",
+   "mean": "变得",
+   "se": "系动词",
+   "lk": [
+    [
+     45,
+     "predicative · 表语"
+    ],
+    [
+     38,
+     "subject · 主语"
+    ]
+   ],
+   "ch": "become interested in … 对……感兴趣起来",
+   "wb": "become → became → become"
+  },
+  "45": {
+   "w": "interested",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/ˈɪntrəstɪd/",
+   "mean": "感兴趣的",
+   "se": "表语",
+   "lk": [
+    [
+     44,
+     "linking verb · 系动词"
+    ],
+    [
+     46,
+     "preposition · 介词"
+    ]
+   ],
+   "ch": "be / become interested in … 对……感兴趣",
+   "wb": "interest（兴趣）→ interested（人感兴趣的）"
+  },
+  "46": {
+   "w": "in",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/ɪn/",
+   "mean": "（be interested in 对……感兴趣）",
+   "se": "介词",
+   "lk": [
+    [
+     47,
+     "object of a preposition · 介词宾语"
+    ],
+    [
+     45,
+     "predicative · 表语"
+    ]
+   ],
+   "ch": "be interested in … 对……感兴趣"
+  },
+  "47": {
+   "w": "plants.",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 可数名词复数",
+   "ipa": "/plɑːnts/",
+   "mean": "植物",
+   "se": "介词宾语",
+   "lk": [
+    [
+     46,
+     "preposition · 介词"
+    ]
+   ]
+  },
+  "48": {
+   "w": "The",
+   "pos": "det",
+   "posL": "Definite Article · 定冠词",
+   "ipa": "/ðə/",
+   "mean": "（特指）",
+   "se": "冠词",
+   "lk": [
+    [
+     49,
+     "subject · 主语",
+     "The research and study",
+     "主语"
+    ]
+   ]
+  },
+  "49": {
+   "w": "research",
+   "pos": "noun",
+   "posL": "Noun (Uncountable) · 不可数名词",
+   "ipa": "/rɪˈsɜːtʃ/",
+   "mean": "研究",
+   "se": "主语",
+   "lk": [
+    [
+     51,
+     "subject · 主语"
+    ],
+    [
+     57,
+     "linking verb · 系动词"
+    ],
+    [
+     53,
+     "attribute · 定语",
+     "of plants",
+     "定语"
+    ]
+   ]
+  },
+  "50": {
+   "w": "and",
+   "pos": "conj",
+   "posL": "Coordinating Conjunction · 并列连词",
+   "ipa": "/ənd/",
+   "mean": "和",
+   "se": "连词",
+   "lk": [
+    [
+     49,
+     "subject · 主语"
+    ],
+    [
+     51,
+     "subject · 主语"
+    ]
+   ]
+  },
+  "51": {
+   "w": "study",
+   "pos": "noun",
+   "posL": "Noun (Uncountable) · 不可数名词",
+   "ipa": "/ˈstʌdi/",
+   "mean": "研究",
+   "se": "主语",
+   "lk": [
+    [
+     49,
+     "subject · 主语"
+    ],
+    [
+     57,
+     "linking verb · 系动词"
+    ]
+   ]
+  },
+  "52": {
+   "w": "of",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/əv/",
+   "mean": "……的",
+   "se": "介词",
+   "lk": [
+    [
+     53,
+     "object of a preposition · 介词宾语"
+    ],
+    [
+     49,
+     "subject · 主语",
+     "The research and study",
+     "主语"
+    ]
+   ]
+  },
+  "53": {
+   "w": "plants,",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 可数名词复数",
+   "ipa": "/plɑːnts/",
+   "mean": "植物",
+   "se": "介词宾语",
+   "lk": [
+    [
+     52,
+     "preposition · 介词"
+    ],
+    [
+     56,
+     "appositive · 同位语",
+     "especially the seeds",
+     "同位语"
+    ]
+   ]
+  },
+  "54": {
+   "w": "especially",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/ɪˈspeʃəli/",
+   "mean": "尤其是",
+   "se": "状语",
+   "lk": [
+    [
+     56,
+     "appositive · 同位语",
+     "the seeds",
+     "同位语"
+    ],
+    [
+     53,
+     "object of a preposition · 介词宾语"
+    ]
+   ],
+   "ch": "A, especially B：A，尤其是 B（B 是 A 里最突出的部分）",
+   "wb": "especial → especially"
+  },
+  "55": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Definite Article · 定冠词",
+   "ipa": "/ðə/",
+   "mean": "（特指：植物的种子）",
+   "se": "冠词",
+   "lk": [
+    [
+     56,
+     "appositive · 同位语"
+    ]
+   ]
+  },
+  "56": {
+   "w": "seeds,",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 可数名词复数",
+   "ipa": "/siːdz/",
+   "mean": "种子",
+   "se": "同位语",
+   "lk": [
+    [
+     54,
+     "adverbial · 状语"
+    ],
+    [
+     53,
+     "object of a preposition · 介词宾语"
+    ]
+   ],
+   "ch": "especially the seeds 尤其是种子（补充说明 plants 里的重点）"
+  },
+  "57": {
+   "w": "became",
+   "pos": "verb",
+   "posL": "Linking Verb (Past Tense) · 系动词过去式",
+   "ipa": "/bɪˈkeɪm/",
+   "mean": "成为",
+   "se": "系动词",
+   "lk": [
+    [
+     49,
+     "subject · 主语",
+     "The research and study",
+     "主语"
+    ],
+    [
+     59,
+     "predicative · 表语",
+     "the focus",
+     "表语"
+    ]
+   ],
+   "ch": "become the focus of … 成为……的重心"
+  },
+  "58": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Definite Article · 定冠词",
+   "ipa": "/ðə/",
+   "mean": "（特指）",
+   "se": "冠词",
+   "lk": [
+    [
+     59,
+     "predicative · 表语"
+    ]
+   ]
+  },
+  "59": {
+   "w": "focus",
+   "pos": "noun",
+   "posL": "Noun · 可数名词",
+   "ipa": "/ˈfəʊkəs/",
+   "mean": "重心；焦点",
+   "se": "表语",
+   "lk": [
+    [
+     57,
+     "linking verb · 系动词"
+    ],
+    [
+     62,
+     "attribute · 定语",
+     "of his life",
+     "定语"
+    ]
+   ],
+   "ch": "the focus of one’s life 一生的重心"
+  },
+  "60": {
+   "w": "of",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/əv/",
+   "mean": "……的",
+   "se": "介词",
+   "lk": [
+    [
+     62,
+     "object of a preposition · 介词宾语",
+     "his life",
+     "介词宾语"
+    ],
+    [
+     59,
+     "predicative · 表语"
+    ]
+   ]
+  },
+  "61": {
+   "w": "his",
+   "pos": "det",
+   "posL": "Possessive Determiner · 形容词性物主代词",
+   "ipa": "/hɪz/",
+   "mean": "他的",
+   "se": "限定词",
+   "lk": [
+    [
+     62,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "62": {
+   "w": "life",
+   "pos": "noun",
+   "posL": "Noun · 可数名词",
+   "ipa": "/laɪf/",
+   "mean": "一生；生活",
+   "se": "介词宾语",
+   "lk": [
+    [
+     60,
+     "preposition · 介词"
+    ],
+    [
+     61,
+     "determiner · 限定词"
+    ]
+   ]
+  },
+  "63": {
+   "w": "after",
+   "pos": "conj",
+   "posL": "Subordinating Conjunction · 从属连词",
+   "ipa": "/ˈɑːftə/",
+   "mean": "在……之后（先当上教授，然后种子成了重心）",
+   "se": "连词",
+   "lk": [
+    [
+     67,
+     "adverbial clause · 状语从句",
+     "after he became a professor at Fudan University",
+     "状语从句"
+    ],
+    [
+     57,
+     "linking verb · 系动词"
+    ]
+   ],
+   "ch": "after + 句子：在……之后"
+  },
+  "64": {
+   "w": "he",
+   "pos": "pron",
+   "posL": "Subject Pronoun · 主格代词",
+   "ipa": "/hiː/",
+   "mean": "他",
+   "se": "主语",
+   "lk": [
+    [
+     65,
+     "linking verb · 系动词"
+    ]
+   ]
+  },
+  "65": {
+   "w": "became",
+   "pos": "verb",
+   "posL": "Linking Verb (Past Tense) · 系动词过去式",
+   "ipa": "/bɪˈkeɪm/",
+   "mean": "成为",
+   "se": "系动词",
+   "lk": [
+    [
+     64,
+     "subject · 主语"
+    ],
+    [
+     67,
+     "predicative · 表语",
+     "a professor",
+     "表语"
+    ]
+   ]
+  },
+  "66": {
+   "w": "a",
+   "pos": "det",
+   "posL": "Indefinite Article · 不定冠词",
+   "ipa": "/ə/",
+   "mean": "一（名）",
+   "se": "冠词",
+   "lk": [
+    [
+     67,
+     "predicative · 表语"
+    ]
+   ]
+  },
+  "67": {
+   "w": "professor",
+   "pos": "noun",
+   "posL": "Noun · 可数名词",
+   "ipa": "/prəˈfesə/",
+   "mean": "教授",
+   "se": "表语",
+   "lk": [
+    [
+     65,
+     "linking verb · 系动词"
+    ],
+    [
+     70,
+     "attribute · 定语",
+     "at Fudan University",
+     "定语"
+    ]
+   ],
+   "wb": "professor 是大学教师的职称"
+  },
+  "68": {
+   "w": "at",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/ət/",
+   "mean": "在（某所大学）",
+   "se": "介词",
+   "lk": [
+    [
+     70,
+     "object of a preposition · 介词宾语",
+     "Fudan University",
+     "介词宾语"
+    ],
+    [
+     67,
+     "predicative · 表语"
+    ]
+   ],
+   "ch": "a professor at + 学校：某校的教授"
+  },
+  "69": {
+   "w": "Fudan",
+   "pos": "noun",
+   "posL": "Proper Noun · 专有名词",
+   "ipa": "Fùdàn（拼音）/ˌjuːnɪˈvɜːsəti/",
+   "mean": "复旦大学（在上海）",
+   "se": "介词宾语",
+   "lk": [
+    [
+     68,
+     "preposition · 介词"
+    ]
+   ],
+   "grp": [
+    69,
+    70
+   ],
+   "head": "Fudan University"
+  },
+  "70": {
+   "w": "University.",
+   "pos": "noun",
+   "posL": "Proper Noun · 专有名词",
+   "ipa": "Fùdàn（拼音）/ˌjuːnɪˈvɜːsəti/",
+   "mean": "复旦大学（在上海）",
+   "se": "介词宾语",
+   "lk": [
+    [
+     68,
+     "preposition · 介词"
+    ]
+   ],
+   "grp": [
+    69,
+    70
+   ],
+   "head": "Fudan University"
+  }
+ },
+ "p3": {
+  "0": {
+   "w": "It",
+   "pos": "pron",
+   "posL": "Pronoun · 代词（形式主语）",
+   "ipa": "/ɪt/",
+   "mean": "（形式主语，本身不译；指后面的 to include …）",
+   "se": "形式主语",
+   "lk": [
+    [
+     1,
+     "linking verb · 系动词"
+    ],
+    [
+     7,
+     "real subject · 真正的主语",
+     "to include many different kinds of seeds",
+     "真正的主语"
+    ]
+   ],
+   "ch": "it 占主语的位置，真正的主语是后面的不定式短语；for 引出做这件事的人或事物。 difficult / important 评价事情，用 for；kind / brave 评价人的品质，用 of。如 It was brave of him to go. 他敢去，真勇敢。"
+  },
+  "1": {
+   "w": "is",
+   "pos": "verb",
+   "posL": "Linking Verb (Present Tense) · 系动词（一般现在时）",
+   "ipa": "/ɪz/",
+   "mean": "是",
+   "se": "系动词",
+   "lk": [
+    [
+     0,
+     "formal subject · 形式主语"
+    ],
+    [
+     2,
+     "predicative · 表语"
+    ]
+   ],
+   "ch": "it 占主语的位置，真正的主语是后面的不定式短语；for 引出做这件事的人或事物。"
+  },
+  "2": {
+   "w": "important",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/ɪmˈpɔːtnt/",
+   "mean": "重要的",
+   "se": "表语",
+   "lk": [
+    [
+     1,
+     "linking verb · 系动词"
+    ],
+    [
+     5,
+     "prepositional phrase · 介词短语",
+     "for seed banks",
+     "介词短语"
+    ]
+   ],
+   "ch": "it 占主语的位置，真正的主语是后面的不定式短语；for 引出做这件事的人或事物。"
+  },
+  "3": {
+   "w": "for",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/fə/",
+   "mean": "对……来说（说这件事重要，用 for）",
+   "se": "介词",
+   "lk": [
+    [
+     5,
+     "object of a preposition · 介词宾语",
+     "seed banks",
+     "介词宾语"
+    ],
+    [
+     2,
+     "predicative · 表语"
+    ]
+   ],
+   "ch": "it 占主语的位置，真正的主语是后面的不定式短语；for 引出做这件事的人或事物。 difficult / important 评价事情，用 for；kind / brave 评价人的品质，用 of。如 It was brave of him to go. 他敢去，真勇敢。"
+  },
+  "4": {
+   "w": "seed",
+   "pos": "noun",
+   "posL": "Noun · 名词（作定语）",
+   "ipa": "/siːd/",
+   "mean": "种子（作定语）",
+   "se": "定语",
+   "lk": [
+    [
+     5,
+     "object of a preposition · 介词宾语"
+    ]
+   ],
+   "ch": "seed bank 种子库"
+  },
+  "5": {
+   "w": "banks",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 可数名词复数",
+   "ipa": "/bæŋks/",
+   "mean": "库（seed banks 种子库）",
+   "se": "介词宾语",
+   "lk": [
+    [
+     3,
+     "preposition · 介词"
+    ],
+    [
+     4,
+     "attribute · 定语"
+    ]
+   ],
+   "ch": "seed bank 种子库"
+  },
+  "6": {
+   "w": "to",
+   "pos": "part",
+   "posL": "Infinitive Marker · 不定式符号",
+   "ipa": "/tə/",
+   "mean": "（不定式符号）",
+   "se": "不定式",
+   "lk": [
+    [
+     7,
+     "real subject · 真正的主语",
+     "to include many different kinds of seeds",
+     "真正的主语"
+    ]
+   ],
+   "ch": "it 占主语的位置，真正的主语是后面的不定式短语；for 引出做这件事的人或事物。 difficult / important 评价事情，用 for；kind / brave 评价人的品质，用 of。如 It was brave of him to go. 他敢去，真勇敢。"
+  },
+  "7": {
+   "w": "include",
+   "pos": "verb",
+   "posL": "Verb · 动词原形（不定式）",
+   "ipa": "/ɪnˈkluːd/",
+   "mean": "包含；收入",
+   "se": "真正的主语",
+   "lk": [
+    [
+     6,
+     "infinitive · 不定式"
+    ],
+    [
+     12,
+     "object · 宾语",
+     "many different kinds of seeds",
+     "宾语"
+    ],
+    [
+     0,
+     "formal subject · 形式主语"
+    ]
+   ],
+   "ch": "it 占主语的位置，真正的主语是后面的不定式短语；for 引出做这件事的人或事物。",
+   "wb": "include → including（包括）"
+  },
+  "8": {
+   "w": "many",
+   "pos": "det",
+   "posL": "Quantifier · 数量限定词",
+   "ipa": "/ˈmeni/",
+   "mean": "许多",
+   "se": "定语",
+   "lk": [
+    [
+     10,
+     "object · 宾语"
+    ]
+   ]
+  },
+  "9": {
+   "w": "different",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/ˈdɪfrənt/",
+   "mean": "不同的",
+   "se": "定语",
+   "lk": [
+    [
+     10,
+     "object · 宾语"
+    ]
+   ],
+   "wb": "differ（不同）→ different（不同的）→ difference（不同之处）"
+  },
+  "10": {
+   "w": "kinds",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 可数名词复数",
+   "ipa": "/kaɪndz/",
+   "mean": "种类",
+   "se": "宾语",
+   "lk": [
+    [
+     7,
+     "real subject · 真正的主语"
+    ],
+    [
+     12,
+     "attribute · 定语",
+     "of seeds",
+     "定语"
+    ]
+   ],
+   "ch": "many different kinds of … 许多不同种类的……"
+  },
+  "11": {
+   "w": "of",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/əv/",
+   "mean": "……的",
+   "se": "介词",
+   "lk": [
+    [
+     12,
+     "object of a preposition · 介词宾语"
+    ],
+    [
+     10,
+     "object · 宾语"
+    ]
+   ]
+  },
+  "12": {
+   "w": "seeds.",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 可数名词复数",
+   "ipa": "/siːdz/",
+   "mean": "种子",
+   "se": "介词宾语",
+   "lk": [
+    [
+     11,
+     "preposition · 介词"
+    ]
+   ]
+  },
+  "13": {
+   "w": "When",
+   "pos": "conj",
+   "posL": "Subordinating Conjunction · 从属连词",
+   "ipa": "/wen/",
+   "mean": "当……的时候",
+   "se": "连词",
+   "lk": [
+    [
+     16,
+     "predicate · 谓语"
+    ],
+    [
+     29,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "When 引出的时间状语从句：发现西藏种子研究不足时，他亲自去了那里。"
+  },
+  "14": {
+   "w": "Zhong",
+   "pos": "noun",
+   "posL": "Proper Noun · 专有名词（人名）",
+   "ipa": "Zhōng Yáng（拼音）",
+   "mean": "钟扬（复旦大学教授，植物学家）",
+   "se": "主语",
+   "lk": [
+    [
+     16,
+     "predicate · 谓语"
+    ]
+   ],
+   "grp": [
+    14,
+    15
+   ],
+   "head": "Zhong Yang"
+  },
+  "15": {
+   "w": "Yang",
+   "pos": "noun",
+   "posL": "Proper Noun · 专有名词（人名）",
+   "ipa": "Zhōng Yáng（拼音）",
+   "mean": "钟扬（复旦大学教授，植物学家）",
+   "se": "主语",
+   "lk": [
+    [
+     16,
+     "predicate · 谓语"
+    ]
+   ],
+   "grp": [
+    14,
+    15
+   ],
+   "head": "Zhong Yang"
+  },
+  "16": {
+   "w": "discovered",
+   "pos": "verb",
+   "posL": "Verb (Past Tense) · 动词过去式",
+   "ipa": "/dɪˈskʌvəd/",
+   "mean": "发现",
+   "se": "谓语",
+   "lk": [
+    [
+     14,
+     "subject · 主语",
+     "Zhong Yang",
+     "主语"
+    ],
+    [
+     22,
+     "object clause · 宾语从句",
+     "that there was not enough research on the seeds from Xizang",
+     "宾语从句"
+    ]
+   ],
+   "ch": "discover that … 发现……",
+   "wb": "dis-（去掉）+ cover（盖子）→ discover（发现）"
+  },
+  "17": {
+   "w": "that",
+   "pos": "conj",
+   "posL": "Subordinating Conjunction · 从属连词",
+   "ipa": "/ðət/",
+   "mean": "（引出宾语从句：发现了什么）",
+   "se": "引导词",
+   "lk": [
+    [
+     16,
+     "predicate · 谓语"
+    ],
+    [
+     22,
+     "object clause · 宾语从句",
+     "that there was not enough research on the seeds from Xizang",
+     "宾语从句"
+    ]
+   ]
+  },
+  "18": {
+   "w": "there",
+   "pos": "adv",
+   "posL": "There be · 引导词",
+   "ipa": "/ðeə/",
+   "mean": "（引出“有……”的存在句，本身不译）",
+   "se": "引导词",
+   "lk": [
+    [
+     19,
+     "predicate · 谓语"
+    ],
+    [
+     22,
+     "subject · 主语",
+     "not enough research",
+     "主语"
+    ]
+   ],
+   "ch": "there was … 有……（there be 存在句）"
+  },
+  "19": {
+   "w": "was",
+   "pos": "verb",
+   "posL": "Verb (Past Tense) · be 动词过去式（there be 存在句）",
+   "ipa": "/wəz/",
+   "mean": "有",
+   "se": "谓语",
+   "lk": [
+    [
+     18,
+     "introductory word · 引导词"
+    ],
+    [
+     22,
+     "subject · 主语",
+     "not enough research",
+     "主语"
+    ]
+   ],
+   "ch": "there was not enough … 没有足够的……"
+  },
+  "20": {
+   "w": "not",
+   "pos": "adv",
+   "posL": "Adverb · 副词（表否定）",
+   "ipa": "/nɒt/",
+   "mean": "不",
+   "se": "状语",
+   "lk": [
+    [
+     21,
+     "attribute · 定语"
+    ],
+    [
+     19,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "not enough … 不够的……"
+  },
+  "21": {
+   "w": "enough",
+   "pos": "det",
+   "posL": "Quantifier · 数量限定词",
+   "ipa": "/ɪˈnʌf/",
+   "mean": "足够的",
+   "se": "定语",
+   "lk": [
+    [
+     22,
+     "subject · 主语"
+    ],
+    [
+     20,
+     "adverbial · 状语"
+    ]
+   ],
+   "ch": "enough + 名词：足够的……"
+  },
+  "22": {
+   "w": "research",
+   "pos": "noun",
+   "posL": "Noun (Uncountable) · 不可数名词",
+   "ipa": "/rɪˈsɜːtʃ/",
+   "mean": "研究",
+   "se": "主语",
+   "lk": [
+    [
+     19,
+     "predicate · 谓语"
+    ],
+    [
+     21,
+     "attribute · 定语"
+    ],
+    [
+     25,
+     "attribute · 定语",
+     "on the seeds",
+     "定语"
+    ]
+   ],
+   "ch": "research on … 对……的研究（research 不可数）"
+  },
+  "23": {
+   "w": "on",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/ɒn/",
+   "mean": "关于",
+   "se": "介词",
+   "lk": [
+    [
+     25,
+     "object of a preposition · 介词宾语",
+     "the seeds",
+     "介词宾语"
+    ],
+    [
+     22,
+     "subject · 主语"
+    ]
+   ],
+   "ch": "research on … 对……的研究"
+  },
+  "24": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Definite Article · 定冠词",
+   "ipa": "/ðə/",
+   "mean": "（特指：西藏的那些）",
+   "se": "冠词",
+   "lk": [
+    [
+     25,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "25": {
+   "w": "seeds",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 可数名词复数",
+   "ipa": "/siːdz/",
+   "mean": "种子",
+   "se": "介词宾语",
+   "lk": [
+    [
+     23,
+     "preposition · 介词"
+    ],
+    [
+     27,
+     "attribute · 定语",
+     "from Xizang",
+     "定语"
+    ]
+   ]
+  },
+  "26": {
+   "w": "from",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/frəm/",
+   "mean": "来自",
+   "se": "介词",
+   "lk": [
+    [
+     27,
+     "object of a preposition · 介词宾语"
+    ],
+    [
+     25,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "27": {
+   "w": "Xizang,",
+   "pos": "noun",
+   "posL": "Proper Noun · 专有名词",
+   "ipa": "Xīzàng（拼音）",
+   "mean": "西藏",
+   "se": "介词宾语",
+   "lk": [
+    [
+     26,
+     "preposition · 介词"
+    ]
+   ]
+  },
+  "28": {
+   "w": "he",
+   "pos": "pron",
+   "posL": "Subject Pronoun · 主格代词",
+   "ipa": "/hiː/",
+   "mean": "他",
+   "se": "主语",
+   "lk": [
+    [
+     29,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "29": {
+   "w": "went",
+   "pos": "verb",
+   "posL": "Verb (Past Tense) · 动词过去式",
+   "ipa": "/went/",
+   "mean": "去",
+   "se": "谓语",
+   "lk": [
+    [
+     28,
+     "subject · 主语"
+    ],
+    [
+     30,
+     "place adverbial · 地点状语"
+    ],
+    [
+     32,
+     "purpose adverbial · 目的状语",
+     "to collect seeds",
+     "目的状语"
+    ]
+   ],
+   "ch": "go there to do … 去那里做……",
+   "wb": "go → went → gone"
+  },
+  "30": {
+   "w": "there",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/ðeə/",
+   "mean": "到那里（到西藏）",
+   "se": "地点状语",
+   "lk": [
+    [
+     29,
+     "predicate · 谓语"
+    ],
+    [
+     27,
+     "referent · 指代对象",
+     "Xizang",
+     "指代对象"
+    ]
+   ]
+  },
+  "31": {
+   "w": "to",
+   "pos": "part",
+   "posL": "Infinitive Marker · 不定式符号",
+   "ipa": "/tə/",
+   "mean": "（不定式符号，表目的）",
+   "se": "不定式",
+   "lk": [
+    [
+     32,
+     "purpose adverbial · 目的状语",
+     "to collect seeds",
+     "目的状语"
+    ]
+   ]
+  },
+  "32": {
+   "w": "collect",
+   "pos": "verb",
+   "posL": "Verb · 动词原形（不定式）",
+   "ipa": "/kəˈlekt/",
+   "mean": "收集",
+   "se": "目的状语",
+   "lk": [
+    [
+     31,
+     "infinitive · 不定式"
+    ],
+    [
+     33,
+     "object · 宾语"
+    ],
+    [
+     29,
+     "predicate · 谓语"
+    ]
+   ],
+   "wb": "collect → collection（收集来的东西）"
+  },
+  "33": {
+   "w": "seeds",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 可数名词复数",
+   "ipa": "/siːdz/",
+   "mean": "种子",
+   "se": "宾语",
+   "lk": [
+    [
+     32,
+     "purpose adverbial · 目的状语"
+    ]
+   ]
+  },
+  "34": {
+   "w": "himself.",
+   "pos": "pron",
+   "posL": "Reflexive Pronoun · 反身代词",
+   "ipa": "/hɪmˈself/",
+   "mean": "他亲自；他本人",
+   "se": "同位语",
+   "lk": [
+    [
+     28,
+     "subject · 主语"
+    ],
+    [
+     29,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "do sth oneself 亲自做某事（强调是他本人去）",
+   "wb": "him + self → himself"
+  },
+  "35": {
+   "w": "In",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/ɪn/",
+   "mean": "在（某一年）",
+   "se": "介词",
+   "lk": [
+    [
+     36,
+     "object of a preposition · 介词宾语"
+    ],
+    [
+     38,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "in + 年份"
+  },
+  "36": {
+   "w": "2001,",
+   "pos": "num",
+   "posL": "Numeral · 数词",
+   "ipa": "/ˌtuː ˌθaʊznd ənd ˈwʌn/",
+   "mean": "2001 年",
+   "se": "介词宾语",
+   "lk": [
+    [
+     35,
+     "preposition · 介词"
+    ],
+    [
+     35,
+     "time adverbial · 时间状语",
+     "In 2001",
+     "时间状语"
+    ]
+   ],
+   "wb": "2001 读作 two thousand and one"
+  },
+  "37": {
+   "w": "he",
+   "pos": "pron",
+   "posL": "Subject Pronoun · 主格代词",
+   "ipa": "/hiː/",
+   "mean": "他",
+   "se": "主语",
+   "lk": [
+    [
+     38,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "38": {
+   "w": "began",
+   "pos": "verb",
+   "posL": "Verb (Past Tense) · 动词过去式",
+   "ipa": "/bɪˈɡæn/",
+   "mean": "开始",
+   "se": "谓语",
+   "lk": [
+    [
+     37,
+     "subject · 主语"
+    ],
+    [
+     40,
+     "object · 宾语",
+     "his travels",
+     "宾语"
+    ]
+   ],
+   "wb": "begin → began → begun"
+  },
+  "39": {
+   "w": "his",
+   "pos": "det",
+   "posL": "Possessive Determiner · 形容词性物主代词",
+   "ipa": "/hɪz/",
+   "mean": "他的",
+   "se": "限定词",
+   "lk": [
+    [
+     40,
+     "object · 宾语"
+    ]
+   ]
+  },
+  "40": {
+   "w": "travels",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 可数名词复数",
+   "ipa": "/ˈtrævlz/",
+   "mean": "旅行；游历",
+   "se": "宾语",
+   "lk": [
+    [
+     38,
+     "predicate · 谓语"
+    ],
+    [
+     42,
+     "attribute · 定语",
+     "across Xizang",
+     "定语"
+    ]
+   ],
+   "ch": "one’s travels across … 走遍……的旅行",
+   "wb": "travel 作名词常用复数 travels，指长途的游历"
+  },
+  "41": {
+   "w": "across",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/əˈkrɒs/",
+   "mean": "遍及；穿过",
+   "se": "介词",
+   "lk": [
+    [
+     42,
+     "object of a preposition · 介词宾语"
+    ],
+    [
+     40,
+     "object · 宾语"
+    ]
+   ],
+   "ch": "travels across Xizang 走遍西藏"
+  },
+  "42": {
+   "w": "Xizang.",
+   "pos": "noun",
+   "posL": "Proper Noun · 专有名词",
+   "ipa": "Xīzàng（拼音）",
+   "mean": "西藏",
+   "se": "介词宾语",
+   "lk": [
+    [
+     41,
+     "preposition · 介词"
+    ]
+   ]
+  },
+  "43": {
+   "w": "It",
+   "pos": "pron",
+   "posL": "Pronoun · 代词（形式主语）",
+   "ipa": "/ɪt/",
+   "mean": "（形式主语，本身不译；指后面的 to brave …）",
+   "se": "形式主语",
+   "lk": [
+    [
+     44,
+     "linking verb · 系动词"
+    ],
+    [
+     52,
+     "real subject · 真正的主语",
+     "to brave the cold weather and great heights",
+     "真正的主语"
+    ]
+   ],
+   "ch": "it 占主语的位置，真正的主语是后面的不定式短语；for 引出做这件事的人或事物。 difficult / important 评价事情，用 for；kind / brave 评价人的品质，用 of。如 It was brave of him to go. 他敢去，真勇敢。"
+  },
+  "44": {
+   "w": "was",
+   "pos": "verb",
+   "posL": "Linking Verb (Past Tense) · 系动词过去式",
+   "ipa": "/wɒz/",
+   "mean": "是",
+   "se": "系动词",
+   "lk": [
+    [
+     43,
+     "formal subject · 形式主语"
+    ],
+    [
+     46,
+     "predicative · 表语"
+    ]
+   ],
+   "ch": "it 占主语的位置，真正的主语是后面的不定式短语；for 引出做这件事的人或事物。"
+  },
+  "45": {
+   "w": "very",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/ˈveri/",
+   "mean": "非常",
+   "se": "状语",
+   "lk": [
+    [
+     46,
+     "predicative · 表语"
+    ]
+   ]
+  },
+  "46": {
+   "w": "difficult",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/ˈdɪfɪkəlt/",
+   "mean": "困难的",
+   "se": "表语",
+   "lk": [
+    [
+     44,
+     "linking verb · 系动词"
+    ],
+    [
+     45,
+     "adverbial · 状语"
+    ],
+    [
+     48,
+     "prepositional phrase · 介词短语",
+     "for him",
+     "介词短语"
+    ]
+   ],
+   "ch": "it 占主语的位置，真正的主语是后面的不定式短语；for 引出做这件事的人或事物。",
+   "wb": "difficult → difficulty（困难，名词）"
+  },
+  "47": {
+   "w": "for",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/fə/",
+   "mean": "对……来说（说这件事难，用 for）",
+   "se": "介词",
+   "lk": [
+    [
+     48,
+     "object of a preposition · 介词宾语"
+    ],
+    [
+     46,
+     "predicative · 表语"
+    ]
+   ],
+   "ch": "it 占主语的位置，真正的主语是后面的不定式短语；for 引出做这件事的人或事物。 difficult / important 评价事情，用 for；kind / brave 评价人的品质，用 of。如 It was brave of him to go. 他敢去，真勇敢。"
+  },
+  "48": {
+   "w": "him",
+   "pos": "pron",
+   "posL": "Object Pronoun · 宾格代词",
+   "ipa": "/hɪm/",
+   "mean": "他（宾格）",
+   "se": "介词宾语",
+   "lk": [
+    [
+     47,
+     "preposition · 介词"
+    ]
+   ]
+  },
+  "49": {
+   "w": "to",
+   "pos": "part",
+   "posL": "Infinitive Marker · 不定式符号",
+   "ipa": "/tə/",
+   "mean": "（不定式符号）",
+   "se": "不定式",
+   "lk": [
+    [
+     52,
+     "real subject · 真正的主语",
+     "to brave the cold weather and great heights",
+     "真正的主语"
+    ]
+   ],
+   "ch": "it 占主语的位置，真正的主语是后面的不定式短语；for 引出做这件事的人或事物。 difficult / important 评价事情，用 for；kind / brave 评价人的品质，用 of。如 It was brave of him to go. 他敢去，真勇敢。"
+  },
+  "50": {
+   "w": "brave",
+   "pos": "verb",
+   "posL": "Verb · 动词原形（不定式）",
+   "ipa": "/breɪv/",
+   "mean": "勇敢面对；冒着",
+   "se": "真正的主语",
+   "lk": [
+    [
+     49,
+     "infinitive · 不定式"
+    ],
+    [
+     53,
+     "object · 宾语",
+     "the cold weather",
+     "宾语"
+    ],
+    [
+     56,
+     "object · 宾语",
+     "great heights",
+     "宾语"
+    ],
+    [
+     43,
+     "formal subject · 形式主语"
+    ]
+   ],
+   "ch": "brave the cold weather 冒着严寒",
+   "wb": "brave 常作形容词“勇敢的”；这里在 to 后面、带着宾语，是动词：看上下文，他要面对的是严寒和高海拔"
+  },
+  "51": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Definite Article · 定冠词",
+   "ipa": "/ðə/",
+   "mean": "（特指：那里的）",
+   "se": "冠词",
+   "lk": [
+    [
+     53,
+     "object · 宾语"
+    ]
+   ]
+  },
+  "52": {
+   "w": "cold",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/kəʊld/",
+   "mean": "寒冷的",
+   "se": "定语",
+   "lk": [
+    [
+     53,
+     "object · 宾语"
+    ]
+   ]
+  },
+  "53": {
+   "w": "weather",
+   "pos": "noun",
+   "posL": "Noun (Uncountable) · 不可数名词",
+   "ipa": "/ˈweðə/",
+   "mean": "天气",
+   "se": "宾语",
+   "lk": [
+    [
+     50,
+     "real subject · 真正的主语"
+    ],
+    [
+     52,
+     "attribute · 定语"
+    ]
+   ],
+   "ch": "cold weather 严寒的天气"
+  },
+  "54": {
+   "w": "and",
+   "pos": "conj",
+   "posL": "Coordinating Conjunction · 并列连词",
+   "ipa": "/ənd/",
+   "mean": "和",
+   "se": "连词",
+   "lk": [
+    [
+     53,
+     "object · 宾语"
+    ],
+    [
+     56,
+     "object · 宾语"
+    ]
+   ]
+  },
+  "55": {
+   "w": "great",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/ɡreɪt/",
+   "mean": "很高的（指海拔）",
+   "se": "定语",
+   "lk": [
+    [
+     56,
+     "object · 宾语"
+    ]
+   ],
+   "ch": "great heights 很高的地方；高海拔"
+  },
+  "56": {
+   "w": "heights.",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 可数名词复数",
+   "ipa": "/haɪts/",
+   "mean": "高处；高海拔",
+   "se": "宾语",
+   "lk": [
+    [
+     50,
+     "real subject · 真正的主语"
+    ],
+    [
+     55,
+     "attribute · 定语"
+    ]
+   ],
+   "ch": "great heights 高海拔的地方",
+   "wb": "high（高的）→ height（高度；高处）"
+  },
+  "57": {
+   "w": "He",
+   "pos": "pron",
+   "posL": "Subject Pronoun · 主格代词",
+   "ipa": "/hiː/",
+   "mean": "他",
+   "se": "主语",
+   "lk": [
+    [
+     59,
+     "linking verb · 系动词"
+    ]
+   ]
+  },
+  "58": {
+   "w": "sometimes",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/ˈsʌmtaɪmz/",
+   "mean": "有时",
+   "se": "状语",
+   "lk": [
+    [
+     59,
+     "linking verb · 系动词"
+    ]
+   ],
+   "wb": "some + times → sometimes"
+  },
+  "59": {
+   "w": "fell",
+   "pos": "verb",
+   "posL": "Linking Verb (Past Tense) · 系动词过去式",
+   "ipa": "/fel/",
+   "mean": "变得（fell sick 病倒）",
+   "se": "系动词",
+   "lk": [
+    [
+     57,
+     "subject · 主语"
+    ],
+    [
+     60,
+     "predicative · 表语"
+    ]
+   ],
+   "ch": "fall sick 生病；病倒",
+   "wb": "fall → fell → fallen"
+  },
+  "60": {
+   "w": "sick,",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/sɪk/",
+   "mean": "生病的",
+   "se": "表语",
+   "lk": [
+    [
+     59,
+     "linking verb · 系动词"
+    ]
+   ],
+   "ch": "fall sick 生病"
+  },
+  "61": {
+   "w": "but",
+   "pos": "conj",
+   "posL": "Coordinating Conjunction · 并列连词（表转折）",
+   "ipa": "/bət/",
+   "mean": "但是（病倒了，可他总是接着干）",
+   "se": "连词",
+   "lk": [
+    [
+     59,
+     "linking verb · 系动词"
+    ],
+    [
+     64,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "A, but B：前后意思相反"
+  },
+  "62": {
+   "w": "he",
+   "pos": "pron",
+   "posL": "Subject Pronoun · 主格代词",
+   "ipa": "/hiː/",
+   "mean": "他",
+   "se": "主语",
+   "lk": [
+    [
+     64,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "63": {
+   "w": "always",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/ˈɔːlweɪz/",
+   "mean": "总是",
+   "se": "状语",
+   "lk": [
+    [
+     64,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "64": {
+   "w": "continued",
+   "pos": "verb",
+   "posL": "Verb (Past Tense) · 动词过去式",
+   "ipa": "/kənˈtɪnjuːd/",
+   "mean": "继续",
+   "se": "谓语",
+   "lk": [
+    [
+     62,
+     "subject · 主语"
+    ],
+    [
+     63,
+     "adverbial · 状语"
+    ],
+    [
+     67,
+     "adverbial · 状语",
+     "with his work",
+     "状语"
+    ]
+   ],
+   "ch": "continue with … 继续做……",
+   "wb": "continue → continued（以 e 结尾，直接加 -d）"
+  },
+  "65": {
+   "w": "with",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/wɪð/",
+   "mean": "（continue with 继续做）",
+   "se": "介词",
+   "lk": [
+    [
+     67,
+     "object of a preposition · 介词宾语",
+     "his work",
+     "介词宾语"
+    ],
+    [
+     64,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "continue with … 继续做……"
+  },
+  "66": {
+   "w": "his",
+   "pos": "det",
+   "posL": "Possessive Determiner · 形容词性物主代词",
+   "ipa": "/hɪz/",
+   "mean": "他的",
+   "se": "限定词",
+   "lk": [
+    [
+     67,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "67": {
+   "w": "work.",
+   "pos": "noun",
+   "posL": "Noun (Uncountable) · 不可数名词",
+   "ipa": "/wɜːk/",
+   "mean": "工作",
+   "se": "介词宾语",
+   "lk": [
+    [
+     65,
+     "preposition · 介词"
+    ],
+    [
+     66,
+     "determiner · 限定词"
+    ]
+   ]
+  }
+ },
+ "p4": {
+  "0": {
+   "w": "Zhong",
+   "pos": "noun",
+   "posL": "Proper Noun · 专有名词（人名）",
+   "ipa": "Zhōng Yáng（拼音）",
+   "mean": "钟扬（复旦大学教授，植物学家）",
+   "se": "主语",
+   "lk": [
+    [
+     2,
+     "predicate · 谓语"
+    ]
+   ],
+   "grp": [
+    0,
+    1
+   ],
+   "head": "Zhong Yang"
+  },
+  "1": {
+   "w": "Yang",
+   "pos": "noun",
+   "posL": "Proper Noun · 专有名词（人名）",
+   "ipa": "Zhōng Yáng（拼音）",
+   "mean": "钟扬（复旦大学教授，植物学家）",
+   "se": "主语",
+   "lk": [
+    [
+     2,
+     "predicate · 谓语"
+    ]
+   ],
+   "grp": [
+    0,
+    1
+   ],
+   "head": "Zhong Yang"
+  },
+  "2": {
+   "w": "knew",
+   "pos": "verb",
+   "posL": "Verb (Past Tense) · 动词过去式",
+   "ipa": "/njuː/",
+   "mean": "知道",
+   "se": "谓语",
+   "lk": [
+    [
+     0,
+     "subject · 主语",
+     "Zhong Yang",
+     "主语"
+    ],
+    [
+     8,
+     "object clause · 宾语从句",
+     "it was better to include more people when doing important work",
+     "宾语从句"
+    ]
+   ],
+   "ch": "know (that) … 知道……（这里省略了 that）",
+   "wb": "know → knew → known"
+  },
+  "3": {
+   "w": "it",
+   "pos": "pron",
+   "posL": "Pronoun · 代词（形式主语）",
+   "ipa": "/ɪt/",
+   "mean": "（形式主语，本身不译；指后面的 to include more people）",
+   "se": "形式主语",
+   "lk": [
+    [
+     4,
+     "linking verb · 系动词"
+    ],
+    [
+     7,
+     "real subject · 真正的主语",
+     "to include more people",
+     "真正的主语"
+    ]
+   ],
+   "ch": "it 占主语的位置，to include more people 是真正的主语；这句没有点出动作的执行者。 difficult / important 评价事情，用 for；kind / brave 评价人的品质，用 of。如 It was brave of him to go. 他敢去，真勇敢。"
+  },
+  "4": {
+   "w": "was",
+   "pos": "verb",
+   "posL": "Linking Verb (Past Tense) · 系动词过去式",
+   "ipa": "/wɒz/",
+   "mean": "是",
+   "se": "系动词",
+   "lk": [
+    [
+     3,
+     "formal subject · 形式主语"
+    ],
+    [
+     5,
+     "predicative · 表语"
+    ]
+   ],
+   "ch": "It is better to do …：做……更好"
+  },
+  "5": {
+   "w": "better",
+   "pos": "adj",
+   "posL": "Adjective (Comparative) · 形容词比较级",
+   "ipa": "/ˈbetə/",
+   "mean": "更好的",
+   "se": "表语",
+   "lk": [
+    [
+     4,
+     "linking verb · 系动词"
+    ],
+    [
+     7,
+     "real subject · 真正的主语",
+     "to include more people",
+     "真正的主语"
+    ]
+   ],
+   "ch": "It is better to do …：做……更好",
+   "wb": "good → better → best"
+  },
+  "6": {
+   "w": "to",
+   "pos": "part",
+   "posL": "Infinitive Marker · 不定式符号",
+   "ipa": "/tə/",
+   "mean": "（不定式符号）",
+   "se": "不定式",
+   "lk": [
+    [
+     7,
+     "real subject · 真正的主语",
+     "to include more people",
+     "真正的主语"
+    ]
+   ],
+   "ch": "It is better to do …"
+  },
+  "7": {
+   "w": "include",
+   "pos": "verb",
+   "posL": "Verb · 动词原形（不定式）",
+   "ipa": "/ɪnˈkluːd/",
+   "mean": "让……参与进来",
+   "se": "真正的主语",
+   "lk": [
+    [
+     6,
+     "infinitive · 不定式"
+    ],
+    [
+     9,
+     "object · 宾语",
+     "more people",
+     "宾语"
+    ],
+    [
+     3,
+     "formal subject · 形式主语"
+    ]
+   ],
+   "ch": "include more people 让更多的人参与"
+  },
+  "8": {
+   "w": "more",
+   "pos": "det",
+   "posL": "Quantifier · 数量限定词",
+   "ipa": "/mɔː/",
+   "mean": "更多的",
+   "se": "定语",
+   "lk": [
+    [
+     9,
+     "object · 宾语"
+    ]
+   ],
+   "wb": "many / much → more → most"
+  },
+  "9": {
+   "w": "people",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 可数名词复数",
+   "ipa": "/ˈpiːpl/",
+   "mean": "人",
+   "se": "宾语",
+   "lk": [
+    [
+     7,
+     "real subject · 真正的主语"
+    ],
+    [
+     8,
+     "attribute · 定语"
+    ]
+   ],
+   "wb": "people 本身是复数，指“人们”"
+  },
+  "10": {
+   "w": "when",
+   "pos": "conj",
+   "posL": "Subordinating Conjunction · 从属连词",
+   "ipa": "/wen/",
+   "mean": "在……时",
+   "se": "连词",
+   "lk": [
+    [
+     11,
+     "time adverbial · 时间状语",
+     "when doing important work",
+     "时间状语"
+    ],
+    [
+     7,
+     "real subject · 真正的主语"
+    ]
+   ],
+   "ch": "when doing … 做……的时候（when 后面省略了主语和 be）"
+  },
+  "11": {
+   "w": "doing",
+   "pos": "verb",
+   "posL": "Verb (-ing Form) · 动词 -ing 形式",
+   "ipa": "/ˈduːɪŋ/",
+   "mean": "做",
+   "se": "时间状语",
+   "lk": [
+    [
+     10,
+     "conjunction · 连词"
+    ],
+    [
+     13,
+     "object · 宾语",
+     "important work",
+     "宾语"
+    ]
+   ],
+   "ch": "do important work 做重要的工作"
+  },
+  "12": {
+   "w": "important",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/ɪmˈpɔːtnt/",
+   "mean": "重要的",
+   "se": "定语",
+   "lk": [
+    [
+     13,
+     "object · 宾语"
+    ]
+   ]
+  },
+  "13": {
+   "w": "work.",
+   "pos": "noun",
+   "posL": "Noun (Uncountable) · 不可数名词",
+   "ipa": "/wɜːk/",
+   "mean": "工作",
+   "se": "宾语",
+   "lk": [
+    [
+     11,
+     "time adverbial · 时间状语"
+    ],
+    [
+     12,
+     "attribute · 定语"
+    ]
+   ]
+  },
+  "14": {
+   "w": "He",
+   "pos": "pron",
+   "posL": "Subject Pronoun · 主格代词",
+   "ipa": "/hiː/",
+   "mean": "他",
+   "se": "主语",
+   "lk": [
+    [
+     15,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "15": {
+   "w": "began",
+   "pos": "verb",
+   "posL": "Verb (Past Tense) · 动词过去式",
+   "ipa": "/bɪˈɡæn/",
+   "mean": "开始；创办",
+   "se": "谓语",
+   "lk": [
+    [
+     14,
+     "subject · 主语"
+    ],
+    [
+     17,
+     "object · 宾语",
+     "a programme",
+     "宾语"
+    ]
+   ],
+   "ch": "begin a programme 开始一个项目"
+  },
+  "16": {
+   "w": "a",
+   "pos": "det",
+   "posL": "Indefinite Article · 不定冠词",
+   "ipa": "/ə/",
+   "mean": "一（个）",
+   "se": "冠词",
+   "lk": [
+    [
+     17,
+     "object · 宾语"
+    ]
+   ]
+  },
+  "17": {
+   "w": "programme",
+   "pos": "noun",
+   "posL": "Noun · 可数名词",
+   "ipa": "/ˈprəʊɡræm/",
+   "mean": "项目；计划",
+   "se": "宾语",
+   "lk": [
+    [
+     15,
+     "predicate · 谓语"
+    ],
+    [
+     19,
+     "attribute · 定语",
+     "to find and train local students",
+     "定语"
+    ]
+   ],
+   "ch": "a programme to do … 做……的项目",
+   "wb": "英式拼写 programme，美式 program"
+  },
+  "18": {
+   "w": "to",
+   "pos": "part",
+   "posL": "Infinitive Marker · 不定式符号",
+   "ipa": "/tə/",
+   "mean": "（不定式符号）",
+   "se": "不定式",
+   "lk": [
+    [
+     19,
+     "attribute · 定语",
+     "to find and train local students",
+     "定语"
+    ]
+   ]
+  },
+  "19": {
+   "w": "find",
+   "pos": "verb",
+   "posL": "Verb · 动词原形（不定式）",
+   "ipa": "/faɪnd/",
+   "mean": "找到",
+   "se": "定语",
+   "lk": [
+    [
+     18,
+     "infinitive · 不定式"
+    ],
+    [
+     23,
+     "object · 宾语",
+     "local students",
+     "宾语"
+    ],
+    [
+     17,
+     "object · 宾语"
+    ]
+   ],
+   "ch": "to find and train … 修饰 a programme：什么样的项目"
+  },
+  "20": {
+   "w": "and",
+   "pos": "conj",
+   "posL": "Coordinating Conjunction · 并列连词",
+   "ipa": "/ənd/",
+   "mean": "和",
+   "se": "连词",
+   "lk": [
+    [
+     19,
+     "attribute · 定语"
+    ],
+    [
+     21,
+     "attribute · 定语"
+    ]
+   ]
+  },
+  "21": {
+   "w": "train",
+   "pos": "verb",
+   "posL": "Verb · 动词原形（不定式）",
+   "ipa": "/treɪn/",
+   "mean": "培训",
+   "se": "定语",
+   "lk": [
+    [
+     23,
+     "object · 宾语",
+     "local students",
+     "宾语"
+    ],
+    [
+     26,
+     "adverbial · 状语",
+     "in field research",
+     "状语"
+    ]
+   ],
+   "ch": "train sb in … 在……方面培训某人",
+   "wb": "train → training（培训）"
+  },
+  "22": {
+   "w": "local",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/ˈləʊkl/",
+   "mean": "当地的",
+   "se": "定语",
+   "lk": [
+    [
+     23,
+     "object · 宾语"
+    ]
+   ]
+  },
+  "23": {
+   "w": "students",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 可数名词复数",
+   "ipa": "/ˈstjuːdnts/",
+   "mean": "学生",
+   "se": "宾语",
+   "lk": [
+    [
+     19,
+     "attribute · 定语"
+    ],
+    [
+     21,
+     "attribute · 定语"
+    ],
+    [
+     22,
+     "attribute · 定语"
+    ]
+   ]
+  },
+  "24": {
+   "w": "in",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/ɪn/",
+   "mean": "在……方面",
+   "se": "介词",
+   "lk": [
+    [
+     26,
+     "object of a preposition · 介词宾语",
+     "field research",
+     "介词宾语"
+    ],
+    [
+     21,
+     "attribute · 定语"
+    ]
+   ],
+   "ch": "train sb in … 在……方面培训某人"
+  },
+  "25": {
+   "w": "field",
+   "pos": "noun",
+   "posL": "Noun · 名词（作定语）",
+   "ipa": "/fiːld/",
+   "mean": "野外（作定语）",
+   "se": "定语",
+   "lk": [
+    [
+     26,
+     "object of a preposition · 介词宾语"
+    ]
+   ],
+   "ch": "field research 野外调查"
+  },
+  "26": {
+   "w": "research",
+   "pos": "noun",
+   "posL": "Noun (Uncountable) · 不可数名词",
+   "ipa": "/rɪˈsɜːtʃ/",
+   "mean": "研究；调查",
+   "se": "介词宾语",
+   "lk": [
+    [
+     24,
+     "preposition · 介词"
+    ],
+    [
+     25,
+     "attribute · 定语"
+    ]
+   ],
+   "ch": "field research 野外调查（到大自然里去研究）"
+  },
+  "27": {
+   "w": "to",
+   "pos": "part",
+   "posL": "Infinitive Marker · 不定式符号",
+   "ipa": "/tə/",
+   "mean": "（引出学生受训后要成为什么）",
+   "se": "不定式",
+   "lk": [
+    [
+     28,
+     "object complement · 宾语补足语",
+     "to become scientists",
+     "宾语补足语"
+    ]
+   ]
+  },
+  "28": {
+   "w": "become",
+   "pos": "verb",
+   "posL": "Verb · 动词原形（不定式）",
+   "ipa": "/bɪˈkʌm/",
+   "mean": "成为",
+   "se": "宾语补足语",
+   "lk": [
+    [
+     27,
+     "infinitive · 不定式"
+    ],
+    [
+     29,
+     "predicative · 表语"
+    ],
+    [
+     23,
+     "object · 宾语"
+    ]
+   ],
+   "ch": "train sb to become … 培养某人成为……"
+  },
+  "29": {
+   "w": "scientists.",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 可数名词复数",
+   "ipa": "/ˈsaɪəntɪsts/",
+   "mean": "科学家",
+   "se": "表语",
+   "lk": [
+    [
+     28,
+     "object complement · 宾语补足语"
+    ]
+   ],
+   "wb": "science（科学）→ scientist（科学家）"
+  },
+  "30": {
+   "w": "Together,",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/təˈɡeðə/",
+   "mean": "一起",
+   "se": "状语",
+   "lk": [
+    [
+     35,
+     "predicate · 谓语"
+    ],
+    [
+     34,
+     "subject · 主语",
+     "he and his team",
+     "主语"
+    ]
+   ],
+   "ch": "together 一起（他和团队一起收集）"
+  },
+  "31": {
+   "w": "he",
+   "pos": "pron",
+   "posL": "Subject Pronoun · 主格代词",
+   "ipa": "/hiː/",
+   "mean": "他",
+   "se": "主语",
+   "lk": [
+    [
+     32,
+     "conjunction · 连词"
+    ],
+    [
+     34,
+     "subject · 主语"
+    ],
+    [
+     35,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "32": {
+   "w": "and",
+   "pos": "conj",
+   "posL": "Coordinating Conjunction · 并列连词",
+   "ipa": "/ənd/",
+   "mean": "和",
+   "se": "连词",
+   "lk": [
+    [
+     31,
+     "subject · 主语"
+    ],
+    [
+     34,
+     "subject · 主语"
+    ]
+   ]
+  },
+  "33": {
+   "w": "his",
+   "pos": "det",
+   "posL": "Possessive Determiner · 形容词性物主代词",
+   "ipa": "/hɪz/",
+   "mean": "他的",
+   "se": "限定词",
+   "lk": [
+    [
+     34,
+     "subject · 主语"
+    ]
+   ]
+  },
+  "34": {
+   "w": "team",
+   "pos": "noun",
+   "posL": "Noun · 可数名词",
+   "ipa": "/tiːm/",
+   "mean": "团队",
+   "se": "主语",
+   "lk": [
+    [
+     33,
+     "determiner · 限定词"
+    ],
+    [
+     35,
+     "predicate · 谓语"
+    ],
+    [
+     31,
+     "subject · 主语"
+    ]
+   ]
+  },
+  "35": {
+   "w": "collected",
+   "pos": "verb",
+   "posL": "Verb (Past Tense) · 动词过去式",
+   "ipa": "/kəˈlektɪd/",
+   "mean": "收集",
+   "se": "谓语",
+   "lk": [
+    [
+     31,
+     "subject · 主语",
+     "he and his team",
+     "主语"
+    ],
+    [
+     40,
+     "object · 宾语",
+     "more than 40 million seeds",
+     "宾语"
+    ]
+   ]
+  },
+  "36": {
+   "w": "more",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/mɔː/",
+   "mean": "超过（more than）",
+   "se": "定语",
+   "lk": [
+    [
+     37,
+     "preposition · 介词"
+    ],
+    [
+     40,
+     "object · 宾语"
+    ]
+   ],
+   "ch": "more than … 超过……；比……多"
+  },
+  "37": {
+   "w": "than",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/ðən/",
+   "mean": "（more than 超过）",
+   "se": "介词",
+   "lk": [
+    [
+     36,
+     "attribute · 定语"
+    ],
+    [
+     39,
+     "object of a preposition · 介词宾语"
+    ]
+   ],
+   "ch": "more than … 超过……；比……多"
+  },
+  "38": {
+   "w": "40",
+   "pos": "num",
+   "posL": "Numeral · 数词",
+   "ipa": "/ˈfɔːti/",
+   "mean": "四十",
+   "se": "定语",
+   "lk": [
+    [
+     39,
+     "attribute · 定语"
+    ]
+   ],
+   "ch": "40 million 四千万"
+  },
+  "39": {
+   "w": "million",
+   "pos": "num",
+   "posL": "Numeral · 数词",
+   "ipa": "/ˈmɪljən/",
+   "mean": "百万",
+   "se": "定语",
+   "lk": [
+    [
+     40,
+     "object · 宾语"
+    ],
+    [
+     38,
+     "attribute · 定语"
+    ]
+   ],
+   "ch": "40 million 四千万（million 前有数字时不加 -s）"
+  },
+  "40": {
+   "w": "seeds",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 可数名词复数",
+   "ipa": "/siːdz/",
+   "mean": "种子",
+   "se": "宾语",
+   "lk": [
+    [
+     35,
+     "predicate · 谓语"
+    ],
+    [
+     39,
+     "attribute · 定语"
+    ],
+    [
+     46,
+     "attribute · 定语",
+     "from over 1,000 types of plants",
+     "定语"
+    ]
+   ]
+  },
+  "41": {
+   "w": "from",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/frəm/",
+   "mean": "来自",
+   "se": "介词",
+   "lk": [
+    [
+     44,
+     "object of a preposition · 介词宾语",
+     "over 1,000 types",
+     "介词宾语"
+    ],
+    [
+     40,
+     "object · 宾语"
+    ]
+   ]
+  },
+  "42": {
+   "w": "over",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/ˈəʊvə/",
+   "mean": "超过",
+   "se": "定语",
+   "lk": [
+    [
+     43,
+     "attribute · 定语"
+    ],
+    [
+     44,
+     "object of a preposition · 介词宾语"
+    ]
+   ],
+   "ch": "over + 数字：超过……"
+  },
+  "43": {
+   "w": "1,000",
+   "pos": "num",
+   "posL": "Numeral · 数词",
+   "ipa": "/wʌn ˈθaʊznd/",
+   "mean": "一千",
+   "se": "定语",
+   "lk": [
+    [
+     44,
+     "object of a preposition · 介词宾语"
+    ],
+    [
+     42,
+     "attribute · 定语"
+    ]
+   ],
+   "wb": "1,000 读作 one thousand"
+  },
+  "44": {
+   "w": "types",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 可数名词复数",
+   "ipa": "/taɪps/",
+   "mean": "种类",
+   "se": "介词宾语",
+   "lk": [
+    [
+     41,
+     "preposition · 介词"
+    ],
+    [
+     43,
+     "attribute · 定语"
+    ],
+    [
+     46,
+     "attribute · 定语",
+     "of plants",
+     "定语"
+    ]
+   ],
+   "ch": "types of … ……的种类"
+  },
+  "45": {
+   "w": "of",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/əv/",
+   "mean": "……的",
+   "se": "介词",
+   "lk": [
+    [
+     46,
+     "object of a preposition · 介词宾语"
+    ],
+    [
+     44,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "46": {
+   "w": "plants.",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 可数名词复数",
+   "ipa": "/plɑːnts/",
+   "mean": "植物",
+   "se": "介词宾语",
+   "lk": [
+    [
+     45,
+     "preposition · 介词"
+    ]
+   ]
+  },
+  "47": {
+   "w": "Their",
+   "pos": "det",
+   "posL": "Possessive Determiner · 形容词性物主代词",
+   "ipa": "/ðeə/",
+   "mean": "他们的",
+   "se": "限定词",
+   "lk": [
+    [
+     49,
+     "subject · 主语",
+     "hard work",
+     "主语"
+    ]
+   ]
+  },
+  "48": {
+   "w": "hard",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/hɑːd/",
+   "mean": "辛苦的；努力的",
+   "se": "定语",
+   "lk": [
+    [
+     49,
+     "subject · 主语"
+    ]
+   ],
+   "ch": "hard work 辛勤的工作"
+  },
+  "49": {
+   "w": "work",
+   "pos": "noun",
+   "posL": "Noun (Uncountable) · 不可数名词",
+   "ipa": "/wɜːk/",
+   "mean": "工作",
+   "se": "主语",
+   "lk": [
+    [
+     47,
+     "determiner · 限定词"
+    ],
+    [
+     48,
+     "attribute · 定语"
+    ],
+    [
+     50,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "50": {
+   "w": "provided",
+   "pos": "verb",
+   "posL": "Verb (Past Tense) · 动词过去式",
+   "ipa": "/prəˈvaɪdɪd/",
+   "mean": "提供",
+   "se": "谓语",
+   "lk": [
+    [
+     49,
+     "subject · 主语",
+     "Their hard work",
+     "主语"
+    ],
+    [
+     52,
+     "object · 宾语",
+     "the world",
+     "宾语"
+    ],
+    [
+     54,
+     "adverbial · 状语",
+     "with lots of new information",
+     "状语"
+    ]
+   ],
+   "ch": "provide sb with sth 给某人提供某物",
+   "wb": "provide → provided"
+  },
+  "51": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Definite Article · 定冠词",
+   "ipa": "/ðə/",
+   "mean": "（特指）",
+   "se": "冠词",
+   "lk": [
+    [
+     52,
+     "object · 宾语"
+    ]
+   ]
+  },
+  "52": {
+   "w": "world",
+   "pos": "noun",
+   "posL": "Noun · 可数名词",
+   "ipa": "/wɜːld/",
+   "mean": "世界（指世界上的人）",
+   "se": "宾语",
+   "lk": [
+    [
+     50,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "provide the world with … 给世界提供……"
+  },
+  "53": {
+   "w": "with",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/wɪð/",
+   "mean": "（provide … with … 给……提供……）",
+   "se": "介词",
+   "lk": [
+    [
+     57,
+     "object of a preposition · 介词宾语",
+     "lots of new information",
+     "介词宾语"
+    ],
+    [
+     50,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "provide sb with sth 给某人提供某物"
+  },
+  "54": {
+   "w": "lots",
+   "pos": "pron",
+   "posL": "Pronoun · 代词",
+   "ipa": "/lɒts/",
+   "mean": "许多（lots of）",
+   "se": "定语",
+   "lk": [
+    [
+     55,
+     "preposition · 介词"
+    ],
+    [
+     57,
+     "object of a preposition · 介词宾语"
+    ]
+   ],
+   "ch": "lots of 许多（可接不可数名词）"
+  },
+  "55": {
+   "w": "of",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/əv/",
+   "mean": "（lots of 许多）",
+   "se": "介词",
+   "lk": [
+    [
+     54,
+     "attribute · 定语"
+    ],
+    [
+     57,
+     "object of a preposition · 介词宾语"
+    ]
+   ],
+   "ch": "lots of 许多"
+  },
+  "56": {
+   "w": "new",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/njuː/",
+   "mean": "新的",
+   "se": "定语",
+   "lk": [
+    [
+     57,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "57": {
+   "w": "information",
+   "pos": "noun",
+   "posL": "Noun (Uncountable) · 不可数名词",
+   "ipa": "/ˌɪnfəˈmeɪʃn/",
+   "mean": "信息",
+   "se": "介词宾语",
+   "lk": [
+    [
+     53,
+     "preposition · 介词"
+    ],
+    [
+     56,
+     "attribute · 定语"
+    ],
+    [
+     60,
+     "attribute · 定语",
+     "about the plants",
+     "定语"
+    ]
+   ],
+   "ch": "information 不可数：lots of information、a piece of information",
+   "wb": "inform（告知）→ information（信息）"
+  },
+  "58": {
+   "w": "about",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/əˈbaʊt/",
+   "mean": "关于",
+   "se": "介词",
+   "lk": [
+    [
+     60,
+     "object of a preposition · 介词宾语",
+     "the plants",
+     "介词宾语"
+    ],
+    [
+     57,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "59": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Definite Article · 定冠词",
+   "ipa": "/ðə/",
+   "mean": "（特指：中国的植物）",
+   "se": "冠词",
+   "lk": [
+    [
+     60,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "60": {
+   "w": "plants",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 可数名词复数",
+   "ipa": "/plɑːnts/",
+   "mean": "植物",
+   "se": "介词宾语",
+   "lk": [
+    [
+     58,
+     "preposition · 介词"
+    ],
+    [
+     62,
+     "attribute · 定语",
+     "in China",
+     "定语"
+    ]
+   ]
+  },
+  "61": {
+   "w": "in",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/ɪn/",
+   "mean": "在",
+   "se": "介词",
+   "lk": [
+    [
+     62,
+     "object of a preposition · 介词宾语"
+    ],
+    [
+     60,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "62": {
+   "w": "China.",
+   "pos": "noun",
+   "posL": "Proper Noun · 专有名词",
+   "ipa": "/ˈtʃaɪnə/",
+   "mean": "中国",
+   "se": "介词宾语",
+   "lk": [
+    [
+     61,
+     "preposition · 介词"
+    ]
+   ]
+  }
+ },
+ "p5": {
+  "0": {
+   "w": "Zhong",
+   "pos": "noun",
+   "posL": "Proper Noun · 专有名词（人名）",
+   "ipa": "Zhōng Yáng（拼音）",
+   "mean": "钟扬（复旦大学教授，植物学家）",
+   "se": "主语",
+   "lk": [
+    [
+     2,
+     "predicate · 谓语"
+    ],
+    [
+     3,
+     "particle · 小品词"
+    ]
+   ],
+   "grp": [
+    0,
+    1
+   ],
+   "head": "Zhong Yang"
+  },
+  "1": {
+   "w": "Yang",
+   "pos": "noun",
+   "posL": "Proper Noun · 专有名词（人名）",
+   "ipa": "Zhōng Yáng（拼音）",
+   "mean": "钟扬（复旦大学教授，植物学家）",
+   "se": "主语",
+   "lk": [
+    [
+     2,
+     "predicate · 谓语"
+    ],
+    [
+     3,
+     "particle · 小品词"
+    ]
+   ],
+   "grp": [
+    0,
+    1
+   ],
+   "head": "Zhong Yang"
+  },
+  "2": {
+   "w": "left",
+   "pos": "verb",
+   "posL": "Verb (Past Tense) · 动词过去式",
+   "ipa": "/left/",
+   "mean": "留下（leave behind）",
+   "se": "谓语",
+   "lk": [
+    [
+     0,
+     "subject · 主语",
+     "Zhong Yang",
+     "主语"
+    ],
+    [
+     3,
+     "particle · 小品词"
+    ],
+    [
+     9,
+     "object · 宾语",
+     "more than just a huge collection of seeds",
+     "宾语"
+    ]
+   ],
+   "ch": "leave behind 留下（人走了，东西留在身后）",
+   "wb": "leave → left → left"
+  },
+  "3": {
+   "w": "behind",
+   "pos": "part",
+   "posL": "Particle · 小品词",
+   "ipa": "/bɪˈhaɪnd/",
+   "mean": "（leave behind 留下）",
+   "se": "小品词",
+   "lk": [
+    [
+     2,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "leave behind 留下（人走了，东西留在身后）"
+  },
+  "4": {
+   "w": "more",
+   "pos": "pron",
+   "posL": "Pronoun · 代词",
+   "ipa": "/mɔː/",
+   "mean": "更多的东西（more than 不只是）",
+   "se": "宾语",
+   "lk": [
+    [
+     5,
+     "preposition · 介词"
+    ],
+    [
+     9,
+     "object of a preposition · 介词宾语",
+     "a huge collection",
+     "介词宾语"
+    ]
+   ],
+   "ch": "more than just … 不仅仅是……"
+  },
+  "5": {
+   "w": "than",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/ðən/",
+   "mean": "比（more than 不只是）",
+   "se": "介词",
+   "lk": [
+    [
+     4,
+     "object · 宾语"
+    ],
+    [
+     9,
+     "object of a preposition · 介词宾语",
+     "a huge collection",
+     "介词宾语"
+    ]
+   ],
+   "ch": "more than just … 不仅仅是……"
+  },
+  "6": {
+   "w": "just",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/dʒʌst/",
+   "mean": "仅仅",
+   "se": "状语",
+   "lk": [
+    [
+     9,
+     "object of a preposition · 介词宾语"
+    ]
+   ],
+   "ch": "more than just … 不仅仅是……"
+  },
+  "7": {
+   "w": "a",
+   "pos": "det",
+   "posL": "Indefinite Article · 不定冠词",
+   "ipa": "/ə/",
+   "mean": "一（大批）",
+   "se": "冠词",
+   "lk": [
+    [
+     9,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "8": {
+   "w": "huge",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/hjuːdʒ/",
+   "mean": "巨大的",
+   "se": "定语",
+   "lk": [
+    [
+     9,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "9": {
+   "w": "collection",
+   "pos": "noun",
+   "posL": "Noun · 可数名词",
+   "ipa": "/kəˈlekʃn/",
+   "mean": "一大批收集起来的种子",
+   "se": "介词宾语",
+   "lk": [
+    [
+     5,
+     "preposition · 介词"
+    ],
+    [
+     8,
+     "attribute · 定语"
+    ],
+    [
+     11,
+     "attribute · 定语",
+     "of seeds",
+     "定语"
+    ]
+   ],
+   "ch": "a collection of … 一批（收集来的）……",
+   "wb": "collect（收集）→ collection（收藏）"
+  },
+  "10": {
+   "w": "of",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/əv/",
+   "mean": "……的",
+   "se": "介词",
+   "lk": [
+    [
+     11,
+     "object of a preposition · 介词宾语"
+    ],
+    [
+     9,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "11": {
+   "w": "seeds.",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 可数名词复数",
+   "ipa": "/siːdz/",
+   "mean": "种子",
+   "se": "介词宾语",
+   "lk": [
+    [
+     10,
+     "preposition · 介词"
+    ]
+   ]
+  },
+  "12": {
+   "w": "His",
+   "pos": "det",
+   "posL": "Possessive Determiner · 形容词性物主代词",
+   "ipa": "/hɪz/",
+   "mean": "他的",
+   "se": "限定词",
+   "lk": [
+    [
+     13,
+     "subject · 主语"
+    ]
+   ]
+  },
+  "13": {
+   "w": "love",
+   "pos": "noun",
+   "posL": "Noun · 可数名词",
+   "ipa": "/lʌv/",
+   "mean": "热爱",
+   "se": "主语",
+   "lk": [
+    [
+     12,
+     "determiner · 限定词"
+    ],
+    [
+     18,
+     "attribute · 定语",
+     "for his job and research",
+     "定语"
+    ],
+    [
+     19,
+     "predicate · 谓语",
+     "lives on",
+     "谓语"
+    ]
+   ],
+   "ch": "love for … 对……的热爱"
+  },
+  "14": {
+   "w": "for",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/fə/",
+   "mean": "对……",
+   "se": "介词",
+   "lk": [
+    [
+     16,
+     "object of a preposition · 介词宾语",
+     "his job",
+     "介词宾语"
+    ],
+    [
+     13,
+     "subject · 主语"
+    ]
+   ],
+   "ch": "love for … 对……的热爱"
+  },
+  "15": {
+   "w": "his",
+   "pos": "det",
+   "posL": "Possessive Determiner · 形容词性物主代词",
+   "ipa": "/hɪz/",
+   "mean": "他的",
+   "se": "限定词",
+   "lk": [
+    [
+     16,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "16": {
+   "w": "job",
+   "pos": "noun",
+   "posL": "Noun · 可数名词",
+   "ipa": "/dʒɒb/",
+   "mean": "工作",
+   "se": "介词宾语",
+   "lk": [
+    [
+     14,
+     "preposition · 介词"
+    ],
+    [
+     18,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "17": {
+   "w": "and",
+   "pos": "conj",
+   "posL": "Coordinating Conjunction · 并列连词",
+   "ipa": "/ənd/",
+   "mean": "和",
+   "se": "连词",
+   "lk": [
+    [
+     16,
+     "object of a preposition · 介词宾语"
+    ],
+    [
+     18,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "18": {
+   "w": "research",
+   "pos": "noun",
+   "posL": "Noun (Uncountable) · 不可数名词",
+   "ipa": "/rɪˈsɜːtʃ/",
+   "mean": "研究",
+   "se": "介词宾语",
+   "lk": [
+    [
+     17,
+     "conjunction · 连词"
+    ],
+    [
+     14,
+     "preposition · 介词"
+    ]
+   ]
+  },
+  "19": {
+   "w": "lives",
+   "pos": "verb",
+   "posL": "Verb (Present Tense, Third Person Singular) · 动词第三人称单数（一般现在时）",
+   "ipa": "/lɪvz/",
+   "mean": "继续存在（live on）",
+   "se": "谓语",
+   "lk": [
+    [
+     13,
+     "subject · 主语",
+     "His love",
+     "主语"
+    ],
+    [
+     20,
+     "particle · 小品词"
+    ],
+    [
+     23,
+     "adverbial · 状语",
+     "in his students",
+     "状语"
+    ]
+   ],
+   "ch": "live on 继续存在；延续下去（他不在了，他的爱还在学生身上）",
+   "wb": "一般现在时：主语 His love 是第三人称单数，live 加 -s"
+  },
+  "20": {
+   "w": "on",
+   "pos": "part",
+   "posL": "Particle · 小品词",
+   "ipa": "/ɒn/",
+   "mean": "（live on 继续存在）",
+   "se": "小品词",
+   "lk": [
+    [
+     19,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "live on 继续存在；延续下去（他不在了，他的爱还在学生身上）"
+  },
+  "21": {
+   "w": "in",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/ɪn/",
+   "mean": "在……身上",
+   "se": "介词",
+   "lk": [
+    [
+     23,
+     "object of a preposition · 介词宾语",
+     "his students",
+     "介词宾语"
+    ],
+    [
+     19,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "22": {
+   "w": "his",
+   "pos": "det",
+   "posL": "Possessive Determiner · 形容词性物主代词",
+   "ipa": "/hɪz/",
+   "mean": "他的",
+   "se": "限定词",
+   "lk": [
+    [
+     23,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "23": {
+   "w": "students.",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 可数名词复数",
+   "ipa": "/ˈstjuːdnts/",
+   "mean": "学生",
+   "se": "介词宾语",
+   "lk": [
+    [
+     21,
+     "preposition · 介词"
+    ],
+    [
+     22,
+     "determiner · 限定词"
+    ]
+   ]
+  },
+  "24": {
+   "w": "He",
+   "pos": "pron",
+   "posL": "Subject Pronoun · 主格代词",
+   "ipa": "/hiː/",
+   "mean": "他（钟扬）",
+   "se": "主语",
+   "lk": [
+    [
+     26,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "25": {
+   "w": "once",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/wʌns/",
+   "mean": "曾经",
+   "se": "状语",
+   "lk": [
+    [
+     26,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "26": {
+   "w": "said,",
+   "pos": "verb",
+   "posL": "Verb (Past Tense) · 动词过去式",
+   "ipa": "/sed/",
+   "mean": "说",
+   "se": "谓语",
+   "lk": [
+    [
+     24,
+     "subject · 主语"
+    ],
+    [
+     31,
+     "direct speech · 直接引语",
+     "My students will continue on the road of scientific exploration",
+     "直接引语"
+    ]
+   ],
+   "ch": "He once said, “…” 他曾经说：“……” 引号里的两个分句都是他的原话。",
+   "wb": "say → said → said"
+  },
+  "27": {
+   "w": "“My",
+   "pos": "det",
+   "posL": "Possessive Determiner · 形容词性物主代词",
+   "ipa": "/maɪ/",
+   "mean": "我的（钟扬说自己）",
+   "se": "限定词",
+   "lk": [
+    [
+     28,
+     "subject · 主语"
+    ]
+   ]
+  },
+  "28": {
+   "w": "students",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 可数名词复数",
+   "ipa": "/ˈstjuːdnts/",
+   "mean": "学生",
+   "se": "主语",
+   "lk": [
+    [
+     27,
+     "determiner · 限定词"
+    ],
+    [
+     30,
+     "predicate · 谓语",
+     "will continue",
+     "谓语"
+    ]
+   ]
+  },
+  "29": {
+   "w": "will",
+   "pos": "aux",
+   "posL": "Auxiliary Verb · 助动词（will 表将来）",
+   "ipa": "/wɪl/",
+   "mean": "将会",
+   "se": "助动词",
+   "lk": [
+    [
+     30,
+     "predicate · 谓语"
+    ],
+    [
+     28,
+     "subject · 主语"
+    ]
+   ],
+   "ch": "will + 动词原形：一般将来时"
+  },
+  "30": {
+   "w": "continue",
+   "pos": "verb",
+   "posL": "Verb · 动词原形",
+   "ipa": "/kənˈtɪnjuː/",
+   "mean": "继续（往前走）",
+   "se": "谓语",
+   "lk": [
+    [
+     29,
+     "auxiliary verb · 助动词"
+    ],
+    [
+     28,
+     "subject · 主语"
+    ],
+    [
+     33,
+     "place adverbial · 地点状语",
+     "on the road",
+     "地点状语"
+    ]
+   ],
+   "ch": "continue on the road 在路上继续走下去",
+   "wb": "continue → continuation"
+  },
+  "31": {
+   "w": "on",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/ɒn/",
+   "mean": "在……上",
+   "se": "介词",
+   "lk": [
+    [
+     33,
+     "object of a preposition · 介词宾语",
+     "the road",
+     "介词宾语"
+    ],
+    [
+     30,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "on the road 在路上"
+  },
+  "32": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Definite Article · 定冠词",
+   "ipa": "/ðə/",
+   "mean": "（特指：科学探索的那条路）",
+   "se": "冠词",
+   "lk": [
+    [
+     33,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "33": {
+   "w": "road",
+   "pos": "noun",
+   "posL": "Noun · 可数名词",
+   "ipa": "/rəʊd/",
+   "mean": "道路",
+   "se": "介词宾语",
+   "lk": [
+    [
+     31,
+     "preposition · 介词"
+    ],
+    [
+     36,
+     "attribute · 定语",
+     "of scientific exploration",
+     "定语"
+    ]
+   ],
+   "ch": "the road of … ……的道路（这里说的是科学探索这条路）"
+  },
+  "34": {
+   "w": "of",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/əv/",
+   "mean": "……的",
+   "se": "介词",
+   "lk": [
+    [
+     36,
+     "object of a preposition · 介词宾语",
+     "scientific exploration",
+     "介词宾语"
+    ],
+    [
+     33,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "35": {
+   "w": "scientific",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/ˌsaɪənˈtɪfɪk/",
+   "mean": "科学的",
+   "se": "定语",
+   "lk": [
+    [
+     36,
+     "object of a preposition · 介词宾语"
+    ]
+   ],
+   "ch": "scientific exploration 科学探索"
+  },
+  "36": {
+   "w": "exploration,",
+   "pos": "noun",
+   "posL": "Noun (Uncountable) · 不可数名词",
+   "ipa": "/ˌekspləˈreɪʃn/",
+   "mean": "探索",
+   "se": "介词宾语",
+   "lk": [
+    [
+     34,
+     "preposition · 介词"
+    ],
+    [
+     35,
+     "attribute · 定语"
+    ]
+   ],
+   "ch": "scientific exploration 科学探索",
+   "wb": "explore（探索）→ exploration（探索，名词）"
+  },
+  "37": {
+   "w": "and",
+   "pos": "conj",
+   "posL": "Coordinating Conjunction · 并列连词",
+   "ipa": "/ənd/",
+   "mean": "并且（连接两个并列分句）",
+   "se": "连词",
+   "lk": [
+    [
+     30,
+     "predicate · 谓语"
+    ],
+    [
+     44,
+     "predicate · 谓语",
+     "may grow",
+     "谓语"
+    ]
+   ]
+  },
+  "38": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Definite Article · 定冠词",
+   "ipa": "/ðə/",
+   "mean": "（特指：我们收集的那些）",
+   "se": "冠词",
+   "lk": [
+    [
+     39,
+     "subject · 主语"
+    ]
+   ]
+  },
+  "39": {
+   "w": "seeds",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 可数名词复数",
+   "ipa": "/siːdz/",
+   "mean": "种子",
+   "se": "主语",
+   "lk": [
+    [
+     38,
+     "article · 冠词"
+    ],
+    [
+     42,
+     "relative clause · 定语从句",
+     "we have collected",
+     "定语从句"
+    ],
+    [
+     44,
+     "predicate · 谓语",
+     "may grow",
+     "谓语"
+    ]
+   ],
+   "ch": "the seeds we have collected 整体作第二个分句的主语；we have collected 修饰 seeds。"
+  },
+  "40": {
+   "w": "we",
+   "pos": "pron",
+   "posL": "Subject Pronoun · 主格代词",
+   "ipa": "/wiː/",
+   "mean": "我们（他和团队）",
+   "se": "主语",
+   "lk": [
+    [
+     41,
+     "auxiliary verb · 助动词"
+    ],
+    [
+     42,
+     "predicate · 谓语"
+    ],
+    [
+     40,
+     "relative clause · 定语从句",
+     "we have collected",
+     "定语从句"
+    ]
+   ]
+  },
+  "41": {
+   "w": "have",
+   "pos": "aux",
+   "posL": "Auxiliary Verb · 助动词（have + 过去分词：现在完成时）",
+   "ipa": "/həv/",
+   "mean": "（和 collected 一起构成现在完成时）",
+   "se": "助动词",
+   "lk": [
+    [
+     42,
+     "predicate · 谓语"
+    ],
+    [
+     40,
+     "subject · 主语"
+    ]
+   ],
+   "ch": "have + 过去分词：现在完成时（到现在为止已经收集了）"
+  },
+  "42": {
+   "w": "collected",
+   "pos": "verb",
+   "posL": "Verb (Past Participle) · 过去分词",
+   "ipa": "/kəˈlektɪd/",
+   "mean": "收集",
+   "se": "谓语",
+   "lk": [
+    [
+     41,
+     "auxiliary verb · 助动词"
+    ],
+    [
+     40,
+     "subject · 主语"
+    ],
+    [
+     39,
+     "antecedent · 先行词",
+     "the seeds",
+     "先行词"
+    ]
+   ],
+   "ch": "we have collected 修饰 the seeds，省略了关系词 that"
+  },
+  "43": {
+   "w": "may",
+   "pos": "aux",
+   "posL": "Modal Verb · 情态动词",
+   "ipa": "/meɪ/",
+   "mean": "可能",
+   "se": "情态动词",
+   "lk": [
+    [
+     44,
+     "predicate · 谓语"
+    ],
+    [
+     39,
+     "subject · 主语",
+     "the seeds we have collected",
+     "主语"
+    ]
+   ],
+   "ch": "may + 动词原形：可能……"
+  },
+  "44": {
+   "w": "grow",
+   "pos": "verb",
+   "posL": "Verb · 动词原形",
+   "ipa": "/ɡrəʊ/",
+   "mean": "生长",
+   "se": "谓语",
+   "lk": [
+    [
+     43,
+     "modal verb · 情态动词"
+    ],
+    [
+     39,
+     "subject · 主语",
+     "the seeds we have collected",
+     "主语"
+    ],
+    [
+     49,
+     "time adverbial · 时间状语",
+     "hundreds of years from now",
+     "时间状语"
+    ]
+   ],
+   "wb": "grow → grew → grown"
+  },
+  "45": {
+   "w": "hundreds",
+   "pos": "noun",
+   "posL": "Noun · 可数名词",
+   "ipa": "/ˈhʌndrədz/",
+   "mean": "好几百",
+   "se": "时间状语",
+   "lk": [
+    [
+     46,
+     "preposition · 介词"
+    ],
+    [
+     47,
+     "object of a preposition · 介词宾语"
+    ]
+   ],
+   "ch": "hundreds of years 数百年",
+   "wb": "hundred 前有具体数字时不加 -s（two hundred）；hundreds of 表示“好几百”"
+  },
+  "46": {
+   "w": "of",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/əv/",
+   "mean": "（hundreds of 好几百）",
+   "se": "介词",
+   "lk": [
+    [
+     45,
+     "time adverbial · 时间状语"
+    ],
+    [
+     47,
+     "object of a preposition · 介词宾语"
+    ]
+   ],
+   "ch": "hundreds of … 好几百……"
+  },
+  "47": {
+   "w": "years",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 可数名词复数",
+   "ipa": "/jɪəz/",
+   "mean": "年",
+   "se": "介词宾语",
+   "lk": [
+    [
+     46,
+     "preposition · 介词"
+    ],
+    [
+     49,
+     "adverbial · 状语",
+     "from now",
+     "状语"
+    ]
+   ],
+   "ch": "… years from now 从现在起……年以后"
+  },
+  "48": {
+   "w": "from",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/frəm/",
+   "mean": "从",
+   "se": "介词",
+   "lk": [
+    [
+     49,
+     "object of a preposition · 介词宾语"
+    ],
+    [
+     47,
+     "object of a preposition · 介词宾语"
+    ]
+   ],
+   "ch": "… years from now 从现在起……年以后"
+  },
+  "49": {
+   "w": "now.”",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/naʊ/",
+   "mean": "现在",
+   "se": "介词宾语",
+   "lk": [
+    [
+     48,
+     "preposition · 介词"
+    ]
+   ],
+   "ch": "… years from now 从现在起……年以后"
+  }
+ }
+}

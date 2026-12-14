@@ -1,0 +1,94 @@
+{
+ "ideas": [],
+ "notes": [
+  "A mother duck and six ducklings",
+  "Leaving to find a new home",
+  "A cat and a hen",
+  "Three swans at the lake"
+ ],
+ "tf": [
+  [
+   "The ugly duckling was bigger than the other ducklings.",
+   true,
+   "p1"
+  ],
+  [
+   "The ugly duckling was the same colour as the other ducklings.",
+   false,
+   "p1",
+   "The ugly duckling was grey, but the other ducklings were yellow."
+  ],
+  [
+   "The ugly duckling could swim as well as the other ducklings.",
+   true,
+   "p2"
+  ],
+  [
+   "The swans were not friendly to the ugly duckling.",
+   false,
+   "p4",
+   "The swans were friendly to him. One of them called him “my friend”."
+  ]
+ ],
+ "more": [
+  {
+   "type": "cloze",
+   "no": "1c",
+   "q": "Read again and answer the questions.",
+   "zh": "再读一遍，用课文里的词把句子补完整。",
+   "items": [
+    [
+     "The ugly duckling decided to search for a new ___.",
+     "home",
+     "p2"
+    ],
+    [
+     "He left because the other ducklings laughed at him and told him to ___.",
+     "go away",
+     "p2"
+    ],
+    [
+     "The swans had long ___ and white feathers.",
+     "necks",
+     "p4"
+    ]
+   ],
+   "extra": [
+    "lake",
+    "eggs"
+   ]
+  },
+  {
+   "type": "match",
+   "no": "1d",
+   "q": "Match the characters with their opinions.",
+   "zh": "这些话分别是谁说的？把每句话和说话的角色配对。",
+   "pairs": [
+    [
+     "We only like animals with special skills. You are welcome here only if you can purr or lay eggs.",
+     "D. The cat and the hen",
+     "p3"
+    ],
+    [
+     "You’re big and grey, but we’re small and yellow. You’re very ugly because you don’t look like us.",
+     "B. The five ducklings",
+     "p1"
+    ],
+    [
+     "We want you to go away. You cannot live with us because you’re too ugly!",
+     "C. The other birds",
+     "p2"
+    ],
+    [
+     "I’m not happy here. Is there a right place for me out there?",
+     "A. The ugly duckling",
+     "p2"
+    ]
+   ]
+  }
+ ],
+ "no": {
+  "tf": "1c"
+ },
+ "ex": "课本 1c、1d · 读后练习"
+}

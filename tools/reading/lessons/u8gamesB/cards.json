@@ -1,0 +1,2128 @@
+{
+ "p1": {
+  "greet": {
+   "pos": "interj",
+   "role": "问候语，开启演讲",
+   "scene": "",
+   "links": []
+  },
+  "today": {
+   "pos": "adv",
+   "role": "时间状语（修饰 talk）",
+   "scene": "",
+   "links": [
+    [
+     "talk",
+     "修饰"
+    ]
+   ]
+  },
+  "wouldlike": {
+   "pos": "verb",
+   "role": "谓语：I’d = I would，would like to 表示“想要”",
+   "scene": "",
+   "links": [
+    [
+     "talk",
+     "后接动词原形"
+    ]
+   ]
+  },
+  "talk": {
+   "pos": "verb",
+   "role": "谓语动词，about 引出谈论的话题",
+   "scene": "",
+   "links": [
+    [
+     "wouldlike",
+     "后接动词原形"
+    ],
+    [
+     "event",
+     "宾语"
+    ]
+   ]
+  },
+  "event": {
+   "pos": "noun",
+   "role": "talk about 的宾语：我最喜欢的体育赛事",
+   "scene": "",
+   "links": [
+    [
+     "talk",
+     "宾语"
+    ]
+   ]
+  },
+  "actually": {
+   "pos": "adv",
+   "role": "语气状语：下面作更准确的说明",
+   "scene": "",
+   "links": [
+    [
+     "used",
+     "修饰"
+    ]
+   ]
+  },
+  "when": {
+   "pos": "conj",
+   "role": "引导时间状语从句",
+   "scene": "",
+   "links": [
+    [
+     "i1",
+     "从句主语"
+    ],
+    [
+     "used",
+     "从句谓语"
+    ]
+   ]
+  },
+  "i1": {
+   "pos": "pron",
+   "role": "从句主语，指演讲者",
+   "scene": "",
+   "links": [
+    [
+     "wouldlike",
+     "指代"
+    ],
+    [
+     "used",
+     "主语"
+    ]
+   ]
+  },
+  "used": {
+   "pos": "verb",
+   "role": "谓语 · 一般过去时",
+   "scene": "",
+   "links": [
+    [
+     "i1",
+     "主语"
+    ],
+    [
+     "word",
+     "宾语"
+    ]
+   ]
+  },
+  "word": {
+   "pos": "noun",
+   "role": "宾语：被引用的词",
+   "scene": "",
+   "links": [
+    [
+     "used",
+     "宾语"
+    ]
+   ]
+  },
+  "i2": {
+   "pos": "pron",
+   "role": "主语，指演讲者",
+   "scene": "",
+   "links": [
+    [
+     "i1",
+     "指代"
+    ],
+    [
+     "meant",
+     "主语"
+    ]
+   ]
+  },
+  "meant": {
+   "pos": "verb",
+   "role": "谓语 · 一般过去时",
+   "scene": "",
+   "links": [
+    [
+     "i2",
+     "主语"
+    ],
+    [
+     "twoevents",
+     "宾语"
+    ]
+   ]
+  },
+  "twoevents": {
+   "pos": "noun",
+   "role": "宾语：冒号后面具体说明是哪两项",
+   "scene": "",
+   "links": [
+    [
+     "meant",
+     "宾语"
+    ],
+    [
+     "o2008",
+     "被说明"
+    ],
+    [
+     "o2022",
+     "被说明"
+    ]
+   ]
+  },
+  "o2008": {
+   "pos": "noun",
+   "role": "说明 two events 的第一项",
+   "scene": "",
+   "links": [
+    [
+     "twoevents",
+     "同位"
+    ],
+    [
+     "and",
+     "并列"
+    ],
+    [
+     "o2022",
+     "并列"
+    ]
+   ]
+  },
+  "and": {
+   "pos": "conj",
+   "role": "连接两届奥运会",
+   "scene": "",
+   "links": [
+    [
+     "o2008",
+     "并列"
+    ],
+    [
+     "o2022",
+     "并列"
+    ]
+   ]
+  },
+  "o2022": {
+   "pos": "noun",
+   "role": "说明 two events 的第二项",
+   "scene": "",
+   "links": [
+    [
+     "twoevents",
+     "同位"
+    ],
+    [
+     "and",
+     "并列"
+    ]
+   ]
+  },
+  "they": {
+   "pos": "pron",
+   "role": "主语，指两届奥运会",
+   "scene": "",
+   "links": [
+    [
+     "twoevents",
+     "指代"
+    ],
+    [
+     "held",
+     "主语"
+    ]
+   ]
+  },
+  "held": {
+   "pos": "verb",
+   "role": "谓语 · 被动语态（were held）",
+   "scene": "",
+   "links": [
+    [
+     "they",
+     "被动的主语"
+    ],
+    [
+     "beijing",
+     "地点状语"
+    ]
+   ]
+  },
+  "in": {
+   "pos": "prep",
+   "role": "引出地点",
+   "scene": "",
+   "links": [
+    [
+     "beijing",
+     "宾语"
+    ]
+   ]
+  },
+  "beijing": {
+   "pos": "noun",
+   "role": "地点状语；破折号后是同位语",
+   "scene": "",
+   "links": [
+    [
+     "held",
+     "地点状语"
+    ],
+    [
+     "firstcity",
+     "被说明"
+    ]
+   ]
+  },
+  "firstcity": {
+   "pos": "noun",
+   "role": "同位语：说明北京是座什么样的城市",
+   "scene": "",
+   "links": [
+    [
+     "beijing",
+     "说明"
+    ],
+    [
+     "tohost",
+     "被修饰"
+    ]
+   ]
+  },
+  "tohost": {
+   "pos": "verb",
+   "role": "不定式作后置定语，修饰 first city",
+   "scene": "",
+   "links": [
+    [
+     "firstcity",
+     "修饰"
+    ],
+    [
+     "both",
+     "宾语"
+    ]
+   ]
+  },
+  "both": {
+   "pos": "noun",
+   "role": "tohost 的宾语：夏奥和冬奥两者",
+   "scene": "",
+   "links": [
+    [
+     "tohost",
+     "宾语"
+    ]
+   ]
+  }
+ },
+ "p2": {
+  "recent": {
+   "pos": "adj",
+   "role": "主语：最近的一届（最高级）",
+   "scene": "",
+   "links": [
+    [
+     "was",
+     "主语"
+    ],
+    [
+     "w2022",
+     "指代"
+    ]
+   ]
+  },
+  "was": {
+   "pos": "verb",
+   "role": "系动词 · 一般过去时",
+   "scene": "",
+   "links": [
+    [
+     "recent",
+     "主语"
+    ],
+    [
+     "w2022",
+     "表语"
+    ]
+   ]
+  },
+  "w2022": {
+   "pos": "noun",
+   "role": "表语：说明最近一届是哪届",
+   "scene": "",
+   "links": [
+    [
+     "was",
+     "表语"
+    ],
+    [
+     "recent",
+     "被指代"
+    ]
+   ]
+  },
+  "total": {
+   "pos": "noun",
+   "role": "a total of 总共，引出数量",
+   "scene": "",
+   "links": [
+    [
+     "athletes",
+     "修饰"
+    ]
+   ]
+  },
+  "nearly": {
+   "pos": "adv",
+   "role": "副词，修饰数字 2,900",
+   "scene": "",
+   "links": [
+    [
+     "athletes",
+     "修饰"
+    ]
+   ]
+  },
+  "athletes": {
+   "pos": "noun",
+   "role": "主语：运动员（带数量）",
+   "scene": "",
+   "links": [
+    [
+     "attended",
+     "主语"
+    ],
+    [
+     "competed",
+     "主语"
+    ],
+    [
+     "total",
+     "被修饰"
+    ]
+   ]
+  },
+  "attended": {
+   "pos": "verb",
+   "role": "谓语 · 一般过去时",
+   "scene": "",
+   "links": [
+    [
+     "athletes",
+     "主语"
+    ],
+    [
+     "and1",
+     "并列"
+    ]
+   ]
+  },
+  "and1": {
+   "pos": "conj",
+   "role": "连接两个谓语动词",
+   "scene": "",
+   "links": [
+    [
+     "attended",
+     "并列"
+    ],
+    [
+     "competed",
+     "并列"
+    ]
+   ]
+  },
+  "competed": {
+   "pos": "verb",
+   "role": "谓语 · 一般过去时（compete in）",
+   "scene": "",
+   "links": [
+    [
+     "athletes",
+     "主语"
+    ],
+    [
+     "events",
+     "宾语"
+    ]
+   ]
+  },
+  "events": {
+   "pos": "noun",
+   "role": "competed in 的宾语：比赛项目",
+   "scene": "",
+   "links": [
+    [
+     "competed",
+     "宾语"
+    ],
+    [
+     "sports",
+     "范围"
+    ]
+   ]
+  },
+  "in2": {
+   "pos": "prep",
+   "role": "表示项目属于哪个范围",
+   "scene": "",
+   "links": [
+    [
+     "sports",
+     "宾语"
+    ]
+   ]
+  },
+  "sports": {
+   "pos": "noun",
+   "role": "说明 109 个项目属于七个冬季大项",
+   "scene": "",
+   "links": [
+    [
+     "events",
+     "范围"
+    ]
+   ]
+  },
+  "there": {
+   "pos": "adv",
+   "role": "there be 句型的引导词",
+   "scene": "",
+   "links": [
+    [
+     "moments",
+     "主语"
+    ]
+   ]
+  },
+  "moments": {
+   "pos": "noun",
+   "role": "there be 句型的主语",
+   "scene": "",
+   "links": [
+    [
+     "there",
+     "引导"
+    ],
+    [
+     "world",
+     "被观看"
+    ]
+   ]
+  },
+  "nearly2": {
+   "pos": "adv",
+   "role": "副词，修饰 the whole world",
+   "scene": "",
+   "links": [
+    [
+     "world",
+     "修饰"
+    ]
+   ]
+  },
+  "world": {
+   "pos": "noun",
+   "role": "主语：全世界的人",
+   "scene": "",
+   "links": [
+    [
+     "watched",
+     "主语"
+    ],
+    [
+     "nearly2",
+     "被修饰"
+    ]
+   ]
+  },
+  "watched": {
+   "pos": "verb",
+   "role": "谓语 · 一般过去时",
+   "scene": "",
+   "links": [
+    [
+     "world",
+     "主语"
+    ],
+    [
+     "comp",
+     "宾语"
+    ]
+   ]
+  },
+  "fantastic": {
+   "pos": "adj",
+   "role": "形容词，表示作者的赞叹",
+   "scene": "",
+   "links": [
+    [
+     "comp",
+     "修饰"
+    ]
+   ]
+  },
+  "comp": {
+   "pos": "noun",
+   "role": "宾语：两类比赛",
+   "scene": "",
+   "links": [
+    [
+     "watched",
+     "宾语"
+    ],
+    [
+     "fantastic",
+     "被修饰"
+    ]
+   ]
+  },
+  "i1": {
+   "pos": "pron",
+   "role": "主语，指演讲者",
+   "scene": "",
+   "links": [
+    [
+     "watched2",
+     "主语"
+    ],
+    [
+     "i2",
+     "被指代"
+    ],
+    [
+     "i3",
+     "被指代"
+    ]
+   ]
+  },
+  "watched2": {
+   "pos": "verb",
+   "role": "谓语 · 一般过去时",
+   "scene": "",
+   "links": [
+    [
+     "i1",
+     "主语"
+    ],
+    [
+     "freestyle",
+     "宾语"
+    ]
+   ]
+  },
+  "freestyle": {
+   "pos": "noun",
+   "role": "宾语：自由式滑雪",
+   "scene": "",
+   "links": [
+    [
+     "watched2",
+     "宾语"
+    ]
+   ]
+  },
+  "and2": {
+   "pos": "conj",
+   "role": "连接两个并列分句",
+   "scene": "",
+   "links": [
+    [
+     "watched2",
+     "并列"
+    ],
+    [
+     "fell",
+     "并列"
+    ]
+   ]
+  },
+  "likeall": {
+   "pos": "phr",
+   "role": "介词短语，表示“和别人一样”",
+   "scene": "",
+   "links": [
+    [
+     "fell",
+     "修饰"
+    ]
+   ]
+  },
+  "i2": {
+   "pos": "pron",
+   "role": "主语，指演讲者",
+   "scene": "",
+   "links": [
+    [
+     "i1",
+     "指代"
+    ],
+    [
+     "fell",
+     "主语"
+    ]
+   ]
+  },
+  "fell": {
+   "pos": "verb",
+   "role": "谓语 · fall in love with（过去式）",
+   "scene": "",
+   "links": [
+    [
+     "i2",
+     "主语"
+    ],
+    [
+     "athletes2",
+     "宾语"
+    ]
+   ]
+  },
+  "those": {
+   "pos": "det",
+   "role": "限定词，指前面提到的运动员",
+   "scene": "",
+   "links": [
+    [
+     "athletes2",
+     "修饰"
+    ]
+   ]
+  },
+  "brave": {
+   "pos": "adj",
+   "role": "形容词，表示作者的赞赏",
+   "scene": "",
+   "links": [
+    [
+     "athletes2",
+     "修饰"
+    ]
+   ]
+  },
+  "athletes2": {
+   "pos": "noun",
+   "role": "宾语：被爱上的对象",
+   "scene": "",
+   "links": [
+    [
+     "fell",
+     "宾语"
+    ],
+    [
+     "brave",
+     "被修饰"
+    ],
+    [
+     "those",
+     "被修饰"
+    ]
+   ]
+  },
+  "i3": {
+   "pos": "pron",
+   "role": "主语，指演讲者",
+   "scene": "",
+   "links": [
+    [
+     "i1",
+     "指代"
+    ],
+    [
+     "became",
+     "主语"
+    ]
+   ]
+  },
+  "also": {
+   "pos": "adv",
+   "role": "副词，表示“也”",
+   "scene": "",
+   "links": [
+    [
+     "became",
+     "修饰"
+    ]
+   ]
+  },
+  "became": {
+   "pos": "verb",
+   "role": "系动词 · 一般过去时",
+   "scene": "",
+   "links": [
+    [
+     "i3",
+     "主语"
+    ],
+    [
+     "fan",
+     "表语"
+    ]
+   ]
+  },
+  "fan": {
+   "pos": "noun",
+   "role": "表语：粉丝（huge 表示程度）",
+   "scene": "",
+   "links": [
+    [
+     "became",
+     "表语"
+    ],
+    [
+     "of",
+     "后接"
+    ]
+   ]
+  },
+  "of": {
+   "pos": "prep",
+   "role": "a fan of 表示“……的粉丝”",
+   "scene": "",
+   "links": [
+    [
+     "mascot",
+     "宾语"
+    ]
+   ]
+  },
+  "mascot": {
+   "pos": "noun",
+   "role": "of 的宾语：吉祥物",
+   "scene": "",
+   "links": [
+    [
+     "of",
+     "宾语"
+    ],
+    [
+     "bing",
+     "同位"
+    ]
+   ]
+  },
+  "bing": {
+   "pos": "noun",
+   "role": "同位语：吉祥物的名字",
+   "scene": "",
+   "links": [
+    [
+     "mascot",
+     "说明"
+    ]
+   ]
+  }
+ },
+ "p3": {
+  "and": {
+   "pos": "conj",
+   "role": "承接上文，表示递进",
+   "scene": "",
+   "links": [
+    [
+     "forget",
+     "连接"
+    ]
+   ]
+  },
+  "forget": {
+   "pos": "verb",
+   "role": "谓语：shall not forget，一般将来时否定",
+   "scene": "",
+   "links": [
+    [
+     "amazing",
+     "宾语"
+    ]
+   ]
+  },
+  "amazing": {
+   "pos": "adj",
+   "role": "形容词，表示作者的赞叹",
+   "scene": "",
+   "links": [
+    [
+     "forget",
+     "宾语的一部分"
+    ]
+   ]
+  },
+  "o2008": {
+   "pos": "noun",
+   "role": "地点/范围状语：在哪届奥运会",
+   "scene": "",
+   "links": [
+    [
+     "amazing",
+     "修饰"
+    ]
+   ]
+  },
+  "i1": {
+   "pos": "pron",
+   "role": "主语，指演讲者",
+   "scene": "",
+   "links": [
+    [
+     "watched",
+     "主语"
+    ]
+   ]
+  },
+  "watched": {
+   "pos": "verb",
+   "role": "谓语 · 一般过去时",
+   "scene": "",
+   "links": [
+    [
+     "i1",
+     "主语"
+    ],
+    [
+     "inwonder",
+     "方式"
+    ]
+   ]
+  },
+  "inwonder": {
+   "pos": "noun",
+   "role": "方式状语，in wonder 表示“惊叹”",
+   "scene": "",
+   "links": [
+    [
+     "watched",
+     "修饰"
+    ]
+   ]
+  },
+  "as": {
+   "pos": "conj",
+   "role": "引导时间状语从句",
+   "scene": "",
+   "links": [
+    [
+     "bolt",
+     "从句主语"
+    ],
+    [
+     "smiled",
+     "从句谓语"
+    ]
+   ]
+  },
+  "bolt": {
+   "pos": "noun",
+   "role": "从句主语：博尔特",
+   "scene": "",
+   "links": [
+    [
+     "smiled",
+     "主语"
+    ]
+   ]
+  },
+  "smiled": {
+   "pos": "verb",
+   "role": "谓语：smile one’s way 一路笑着跑",
+   "scene": "",
+   "links": [
+    [
+     "bolt",
+     "主语"
+    ],
+    [
+     "line",
+     "越过"
+    ]
+   ]
+  },
+  "across": {
+   "pos": "prep",
+   "role": "介词，表示“越过”",
+   "scene": "",
+   "links": [
+    [
+     "line",
+     "宾语"
+    ]
+   ]
+  },
+  "line": {
+   "pos": "noun",
+   "role": "across 的宾语：终点线",
+   "scene": "",
+   "links": [
+    [
+     "across",
+     "宾语"
+    ],
+    [
+     "smiled",
+     "越过"
+    ]
+   ]
+  },
+  "metres": {
+   "pos": "noun",
+   "role": "说明是哪个项目",
+   "scene": "",
+   "links": [
+    [
+     "line",
+     "修饰"
+    ]
+   ]
+  },
+  "setting": {
+   "pos": "verb",
+   "role": "现在分词，表示结果",
+   "scene": "",
+   "links": [
+    [
+     "record",
+     "宾语"
+    ]
+   ]
+  },
+  "record": {
+   "pos": "noun",
+   "role": "setting 的宾语",
+   "scene": "",
+   "links": [
+    [
+     "setting",
+     "宾语"
+    ]
+   ]
+  },
+  "then": {
+   "pos": "adv",
+   "role": "时间副词，表示接下来",
+   "scene": "",
+   "links": [
+    [
+     "watched2",
+     "修饰"
+    ]
+   ]
+  },
+  "i2": {
+   "pos": "pron",
+   "role": "主语，指演讲者",
+   "scene": "",
+   "links": [
+    [
+     "i1",
+     "指代"
+    ],
+    [
+     "watched2",
+     "主语"
+    ]
+   ]
+  },
+  "watched2": {
+   "pos": "verb",
+   "role": "谓语 · 一般过去时",
+   "scene": "",
+   "links": [
+    [
+     "i2",
+     "主语"
+    ],
+    [
+     "drama",
+     "宾语"
+    ]
+   ]
+  },
+  "drama": {
+   "pos": "noun",
+   "role": "宾语：比赛的戏剧性",
+   "scene": "",
+   "links": [
+    [
+     "watched2",
+     "宾语"
+    ],
+    [
+     "shooting",
+     "被修饰"
+    ]
+   ]
+  },
+  "shooting": {
+   "pos": "noun",
+   "role": "of 短语，说明是哪场比赛的",
+   "scene": "",
+   "links": [
+    [
+     "drama",
+     "修饰"
+    ]
+   ]
+  },
+  "duli": {
+   "pos": "noun",
+   "role": "主语：杜丽",
+   "scene": "",
+   "links": [
+    [
+     "won",
+     "主语"
+    ]
+   ]
+  },
+  "won": {
+   "pos": "verb",
+   "role": "谓语 · 一般过去时",
+   "scene": "",
+   "links": [
+    [
+     "duli",
+     "主语"
+    ],
+    [
+     "medal",
+     "宾语"
+    ]
+   ]
+  },
+  "medal": {
+   "pos": "noun",
+   "role": "宾语：金牌",
+   "scene": "",
+   "links": [
+    [
+     "won",
+     "宾语"
+    ],
+    [
+     "firstone",
+     "被指代"
+    ]
+   ]
+  },
+  "after": {
+   "pos": "prep",
+   "role": "介词，引出时间参照",
+   "scene": "",
+   "links": [
+    [
+     "firstone",
+     "宾语"
+    ]
+   ]
+  },
+  "firstone": {
+   "pos": "noun",
+   "role": "one 代替 gold medal，指第一枚金牌",
+   "scene": "",
+   "links": [
+    [
+     "medal",
+     "指代"
+    ],
+    [
+     "after",
+     "宾语"
+    ]
+   ]
+  },
+  "in2004": {
+   "pos": "phr",
+   "role": "时间状语：在 2004 年",
+   "scene": "",
+   "links": [
+    [
+     "firstone",
+     "修饰"
+    ]
+   ]
+  },
+  "both": {
+   "pos": "pron",
+   "role": "主语，指前后两枚金牌",
+   "scene": "",
+   "links": [
+    [
+     "medal",
+     "指代"
+    ],
+    [
+     "firstone",
+     "指代"
+    ],
+    [
+     "victories",
+     "主语"
+    ]
+   ]
+  },
+  "were": {
+   "pos": "verb",
+   "role": "系动词 · 一般过去时",
+   "scene": "",
+   "links": [
+    [
+     "both",
+     "主语"
+    ],
+    [
+     "victories",
+     "表语"
+    ]
+   ]
+  },
+  "dramatic": {
+   "pos": "adj",
+   "role": "形容词，表示作者的赞叹",
+   "scene": "",
+   "links": [
+    [
+     "victories",
+     "修饰"
+    ]
+   ]
+  },
+  "comeback": {
+   "pos": "adj",
+   "role": "复合形容词：从落后追上来的",
+   "scene": "",
+   "links": [
+    [
+     "victories",
+     "修饰"
+    ]
+   ]
+  },
+  "victories": {
+   "pos": "noun",
+   "role": "表语：说明两枚金牌的性质",
+   "scene": "",
+   "links": [
+    [
+     "were",
+     "表语"
+    ],
+    [
+     "dramatic",
+     "被修饰"
+    ],
+    [
+     "comeback",
+     "被修饰"
+    ]
+   ]
+  }
+ },
+ "p4": {
+  "hosting": {
+   "pos": "noun",
+   "role": "主语：动名词短语，表示“举办两届奥运会”这件事",
+   "scene": "",
+   "links": [
+    [
+     "brought",
+     "主语"
+    ]
+   ]
+  },
+  "brought": {
+   "pos": "verb",
+   "role": "谓语 · 一般过去时",
+   "scene": "",
+   "links": [
+    [
+     "hosting",
+     "主语"
+    ],
+    [
+     "challenges",
+     "宾语"
+    ],
+    [
+     "tobj",
+     "对象"
+    ]
+   ]
+  },
+  "challenges": {
+   "pos": "noun",
+   "role": "宾语之一",
+   "scene": "",
+   "links": [
+    [
+     "brought",
+     "宾语"
+    ],
+    [
+     "butalso",
+     "并列"
+    ]
+   ]
+  },
+  "butalso": {
+   "pos": "conj",
+   "role": "but also 连接两个宾语，表示“而且还”",
+   "scene": "",
+   "links": [
+    [
+     "challenges",
+     "并列"
+    ],
+    [
+     "opps",
+     "并列"
+    ]
+   ]
+  },
+  "opps": {
+   "pos": "noun",
+   "role": "宾语之二",
+   "scene": "",
+   "links": [
+    [
+     "brought",
+     "宾语"
+    ],
+    [
+     "butalso",
+     "并列"
+    ]
+   ]
+  },
+  "tobj": {
+   "pos": "phr",
+   "role": "表示带给谁：给北京",
+   "scene": "",
+   "links": [
+    [
+     "brought",
+     "修饰"
+    ]
+   ]
+  },
+  "bothgames": {
+   "pos": "noun",
+   "role": "主语：两届运动会",
+   "scene": "",
+   "links": [
+    [
+     "showed",
+     "主语"
+    ]
+   ]
+  },
+  "showed": {
+   "pos": "verb",
+   "role": "谓语 · 一般过去时",
+   "scene": "",
+   "links": [
+    [
+     "bothgames",
+     "主语"
+    ],
+    [
+     "success",
+     "宾语"
+    ]
+   ]
+  },
+  "success": {
+   "pos": "noun",
+   "role": "宾语：中国的成功",
+   "scene": "",
+   "links": [
+    [
+     "showed",
+     "宾语"
+    ],
+    [
+     "inreform",
+     "被修饰"
+    ]
+   ]
+  },
+  "inreform": {
+   "pos": "phr",
+   "role": "说明成功体现在改革开放上",
+   "scene": "",
+   "links": [
+    [
+     "success",
+     "修饰"
+    ]
+   ]
+  },
+  "stage": {
+   "pos": "phr",
+   "role": "地点状语：在世界舞台上",
+   "scene": "",
+   "links": [
+    [
+     "showed",
+     "修饰"
+    ]
+   ]
+  },
+  "achieve": {
+   "pos": "noun",
+   "role": "主语：中国的伟大成就",
+   "scene": "",
+   "links": [
+    [
+     "gained",
+     "主语"
+    ]
+   ]
+  },
+  "gained": {
+   "pos": "verb",
+   "role": "谓语 · 现在完成时（have gained）",
+   "scene": "",
+   "links": [
+    [
+     "achieve",
+     "主语"
+    ],
+    [
+     "attention",
+     "宾语"
+    ]
+   ]
+  },
+  "attention": {
+   "pos": "noun",
+   "role": "宾语：全世界的关注",
+   "scene": "",
+   "links": [
+    [
+     "gained",
+     "宾语"
+    ]
+   ]
+  },
+  "inboth": {
+   "pos": "phr",
+   "role": "地点/范围状语：在两项赛事中",
+   "scene": "",
+   "links": [
+    [
+     "helpedout",
+     "修饰"
+    ]
+   ]
+  },
+  "volunteers": {
+   "pos": "noun",
+   "role": "主语之一",
+   "scene": "",
+   "links": [
+    [
+     "helpedout",
+     "主语"
+    ],
+    [
+     "and",
+     "并列"
+    ],
+    [
+     "citizens",
+     "并列"
+    ]
+   ]
+  },
+  "and": {
+   "pos": "conj",
+   "role": "连接 volunteers 和 citizens",
+   "scene": "",
+   "links": [
+    [
+     "volunteers",
+     "并列"
+    ],
+    [
+     "citizens",
+     "并列"
+    ]
+   ]
+  },
+  "citizens": {
+   "pos": "noun",
+   "role": "主语之二",
+   "scene": "",
+   "links": [
+    [
+     "helpedout",
+     "主语"
+    ],
+    [
+     "and",
+     "并列"
+    ]
+   ]
+  },
+  "helpedout": {
+   "pos": "verb",
+   "role": "谓语 · 一般过去时（help out 帮忙）",
+   "scene": "",
+   "links": [
+    [
+     "volunteers",
+     "主语"
+    ],
+    [
+     "citizens",
+     "主语"
+    ]
+   ]
+  },
+  "they": {
+   "pos": "pron",
+   "role": "主语，指志愿者和市民",
+   "scene": "",
+   "links": [
+    [
+     "volunteers",
+     "指代"
+    ],
+    [
+     "citizens",
+     "指代"
+    ],
+    [
+     "worked",
+     "主语"
+    ]
+   ]
+  },
+  "worked": {
+   "pos": "verb",
+   "role": "谓语 · 一般过去时",
+   "scene": "",
+   "links": [
+    [
+     "they",
+     "主语"
+    ],
+    [
+     "pride",
+     "方式"
+    ]
+   ]
+  },
+  "pride": {
+   "pos": "phr",
+   "role": "方式状语：自豪地",
+   "scene": "",
+   "links": [
+    [
+     "worked",
+     "修饰"
+    ]
+   ]
+  },
+  "tomake": {
+   "pos": "phr",
+   "role": "不定式短语作目的状语",
+   "scene": "",
+   "links": [
+    [
+     "worked",
+     "修饰"
+    ],
+    [
+     "that",
+     "后接"
+    ]
+   ]
+  },
+  "that": {
+   "pos": "conj",
+   "role": "引导 make sure 的宾语从句",
+   "scene": "",
+   "links": [
+    [
+     "tomake",
+     "后接"
+    ],
+    [
+     "had",
+     "从句谓语"
+    ]
+   ]
+  },
+  "people": {
+   "pos": "noun",
+   "role": "从句主语：来自世界各地的人们",
+   "scene": "",
+   "links": [
+    [
+     "had",
+     "主语"
+    ]
+   ]
+  },
+  "had": {
+   "pos": "verb",
+   "role": "从句谓语 · 一般过去时",
+   "scene": "",
+   "links": [
+    [
+     "people",
+     "主语"
+    ],
+    [
+     "stay",
+     "宾语"
+    ]
+   ]
+  },
+  "stay": {
+   "pos": "noun",
+   "role": "宾语：愉快的停留",
+   "scene": "",
+   "links": [
+    [
+     "had",
+     "宾语"
+    ]
+   ]
+  }
+ },
+ "p5": {
+  "events": {
+   "pos": "noun",
+   "role": "主语：像奥运会这样的赛事",
+   "scene": "",
+   "links": [
+    [
+     "build",
+     "主语"
+    ],
+    [
+     "form",
+     "主语"
+    ]
+   ]
+  },
+  "build": {
+   "pos": "verb",
+   "role": "谓语 · 一般现在时",
+   "scene": "",
+   "links": [
+    [
+     "events",
+     "主语"
+    ],
+    [
+     "bridges",
+     "宾语"
+    ]
+   ]
+  },
+  "bridges": {
+   "pos": "noun",
+   "role": "宾语：桥梁（比喻沟通）",
+   "scene": "",
+   "links": [
+    [
+     "build",
+     "宾语"
+    ]
+   ]
+  },
+  "between1": {
+   "pos": "phr",
+   "role": "介词短语，修饰 bridges",
+   "scene": "",
+   "links": [
+    [
+     "bridges",
+     "修饰"
+    ]
+   ]
+  },
+  "and1": {
+   "pos": "conj",
+   "role": "连接两个谓语动词",
+   "scene": "",
+   "links": [
+    [
+     "build",
+     "并列"
+    ],
+    [
+     "form",
+     "并列"
+    ]
+   ]
+  },
+  "form": {
+   "pos": "verb",
+   "role": "谓语 · 一般现在时",
+   "scene": "",
+   "links": [
+    [
+     "events",
+     "主语"
+    ],
+    [
+     "friend",
+     "宾语"
+    ]
+   ]
+  },
+  "friend": {
+   "pos": "noun",
+   "role": "宾语：友谊",
+   "scene": "",
+   "links": [
+    [
+     "form",
+     "宾语"
+    ]
+   ]
+  },
+  "between2": {
+   "pos": "phr",
+   "role": "介词短语，修饰 friendships",
+   "scene": "",
+   "links": [
+    [
+     "friend",
+     "修饰"
+    ]
+   ]
+  },
+  "purpose": {
+   "pos": "noun",
+   "role": "主语：奥运会的目的",
+   "scene": "",
+   "links": [
+    [
+     "is",
+     "主语"
+    ],
+    [
+     "this",
+     "被指代"
+    ]
+   ]
+  },
+  "ofolym": {
+   "pos": "phr",
+   "role": "of 短语，说明是谁的目的",
+   "scene": "",
+   "links": [
+    [
+     "purpose",
+     "修饰"
+    ]
+   ]
+  },
+  "is": {
+   "pos": "verb",
+   "role": "系动词 · 一般现在时",
+   "scene": "",
+   "links": [
+    [
+     "purpose",
+     "主语"
+    ],
+    [
+     "tobuild",
+     "表语"
+    ]
+   ]
+  },
+  "tobuild": {
+   "pos": "verb",
+   "role": "表语：不定式，第一个目的",
+   "scene": "",
+   "links": [
+    [
+     "is",
+     "表语"
+    ],
+    [
+     "tocel",
+     "并列"
+    ],
+    [
+     "tobring",
+     "并列"
+    ]
+   ]
+  },
+  "relat": {
+   "pos": "noun",
+   "role": "tobuild 的宾语",
+   "scene": "",
+   "links": [
+    [
+     "tobuild",
+     "宾语"
+    ]
+   ]
+  },
+  "between3": {
+   "pos": "phr",
+   "role": "介词短语，修饰 relationships",
+   "scene": "",
+   "links": [
+    [
+     "relat",
+     "修饰"
+    ]
+   ]
+  },
+  "tocel": {
+   "pos": "verb",
+   "role": "表语：不定式，第二个目的",
+   "scene": "",
+   "links": [
+    [
+     "is",
+     "表语"
+    ],
+    [
+     "tobuild",
+     "并列"
+    ],
+    [
+     "spirit",
+     "宾语"
+    ]
+   ]
+  },
+  "spirit": {
+   "pos": "noun",
+   "role": "tocel 的宾语",
+   "scene": "",
+   "links": [
+    [
+     "tocel",
+     "宾语"
+    ]
+   ]
+  },
+  "and2": {
+   "pos": "conj",
+   "role": "连接并列的目的",
+   "scene": "",
+   "links": [
+    [
+     "tocel",
+     "并列"
+    ],
+    [
+     "tobring",
+     "并列"
+    ]
+   ]
+  },
+  "tobring": {
+   "pos": "verb",
+   "role": "表语：不定式，第三个目的",
+   "scene": "",
+   "links": [
+    [
+     "is",
+     "表语"
+    ],
+    [
+     "forpeace",
+     "目的"
+    ]
+   ]
+  },
+  "forpeace": {
+   "pos": "phr",
+   "role": "说明为了什么而团结",
+   "scene": "",
+   "links": [
+    [
+     "tobring",
+     "修饰"
+    ]
+   ]
+  },
+  "this": {
+   "pos": "pron",
+   "role": "主语，指上一句说的奥运会的目的",
+   "scene": "",
+   "links": [
+    [
+     "purpose",
+     "指代"
+    ],
+    [
+     "shown",
+     "主语"
+    ]
+   ]
+  },
+  "shown": {
+   "pos": "verb",
+   "role": "谓语 · 被动语态（is shown）",
+   "scene": "",
+   "links": [
+    [
+     "this",
+     "被动的主语"
+    ],
+    [
+     "inboth",
+     "地点"
+    ]
+   ]
+  },
+  "inboth": {
+   "pos": "phr",
+   "role": "引出体现这一点的两个口号",
+   "scene": "",
+   "links": [
+    [
+     "shown",
+     "修饰"
+    ],
+    [
+     "motto1",
+     "并列"
+    ],
+    [
+     "motto2",
+     "并列"
+    ]
+   ]
+  },
+  "motto1": {
+   "pos": "noun",
+   "role": "both…and… 的第一项",
+   "scene": "",
+   "links": [
+    [
+     "inboth",
+     "并列"
+    ],
+    [
+     "slogan1",
+     "同位"
+    ],
+    [
+     "motto2",
+     "并列"
+    ]
+   ]
+  },
+  "slogan1": {
+   "pos": "noun",
+   "role": "同位语：口号的具体内容",
+   "scene": "",
+   "links": [
+    [
+     "motto1",
+     "说明"
+    ]
+   ]
+  },
+  "and3": {
+   "pos": "conj",
+   "role": "与 both 配合，连接两个口号",
+   "scene": "",
+   "links": [
+    [
+     "motto1",
+     "并列"
+    ],
+    [
+     "motto2",
+     "并列"
+    ]
+   ]
+  },
+  "motto2": {
+   "pos": "noun",
+   "role": "both…and… 的第二项",
+   "scene": "",
+   "links": [
+    [
+     "inboth",
+     "并列"
+    ],
+    [
+     "slogan2",
+     "同位"
+    ],
+    [
+     "motto1",
+     "并列"
+    ]
+   ]
+  },
+  "slogan2": {
+   "pos": "noun",
+   "role": "同位语：口号的具体内容",
+   "scene": "",
+   "links": [
+    [
+     "motto2",
+     "说明"
+    ]
+   ]
+  },
+  "mottos": {
+   "pos": "noun",
+   "role": "主语：这两条口号",
+   "scene": "",
+   "links": [
+    [
+     "touch",
+     "主语"
+    ],
+    [
+     "motto1",
+     "指代"
+    ],
+    [
+     "motto2",
+     "指代"
+    ]
+   ]
+  },
+  "touch": {
+   "pos": "verb",
+   "role": "谓语 · 一般现在时，表示“触动”（作者的感受）",
+   "scene": "",
+   "links": [
+    [
+     "mottos",
+     "主语"
+    ],
+    [
+     "heart",
+     "宾语"
+    ]
+   ]
+  },
+  "heart": {
+   "pos": "noun",
+   "role": "宾语：我的心",
+   "scene": "",
+   "links": [
+    [
+     "touch",
+     "宾语"
+    ]
+   ]
+  },
+  "deeply": {
+   "pos": "adv",
+   "role": "副词，修饰 touch（程度）",
+   "scene": "",
+   "links": [
+    [
+     "touch",
+     "修饰"
+    ]
+   ]
+  },
+  "as": {
+   "pos": "conj",
+   "role": "引导原因状语从句",
+   "scene": "",
+   "links": [
+    [
+     "imsure",
+     "后接"
+    ]
+   ]
+  },
+  "imsure": {
+   "pos": "phr",
+   "role": "I’m sure 后省略 that，引出宾语从句",
+   "scene": "",
+   "links": [
+    [
+     "as",
+     "后接"
+    ],
+    [
+     "touch2",
+     "从句谓语"
+    ]
+   ]
+  },
+  "they": {
+   "pos": "pron",
+   "role": "从句主语，指这些口号",
+   "scene": "",
+   "links": [
+    [
+     "mottos",
+     "指代"
+    ],
+    [
+     "touch2",
+     "主语"
+    ]
+   ]
+  },
+  "touch2": {
+   "pos": "verb",
+   "role": "从句谓语 · 一般现在时",
+   "scene": "",
+   "links": [
+    [
+     "they",
+     "主语"
+    ],
+    [
+     "yours",
+     "宾语"
+    ]
+   ]
+  },
+  "yours": {
+   "pos": "pron",
+   "role": "宾语，等于 your hearts",
+   "scene": "",
+   "links": [
+    [
+     "heart",
+     "指代"
+    ],
+    [
+     "touch2",
+     "宾语"
+    ]
+   ]
+  },
+  "thanks": {
+   "pos": "phr",
+   "role": "感谢用语：Thank you for + 动名词",
+   "scene": "",
+   "links": [
+    [
+     "listening",
+     "后接"
+    ]
+   ]
+  },
+  "listening": {
+   "pos": "verb",
+   "role": "for 后接动名词",
+   "scene": "",
+   "links": [
+    [
+     "thanks",
+     "后接"
+    ]
+   ]
+  }
+ }
+}

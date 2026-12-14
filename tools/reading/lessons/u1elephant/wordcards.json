@@ -1,0 +1,3497 @@
+{
+ "p1": {
+  "0": {
+   "w": "Hi,",
+   "pos": "interj",
+   "posL": "Interjection · 感叹词",
+   "ipa": "/haɪ/",
+   "mean": "你好；嗨",
+   "se": "问候语",
+   "lk": [],
+   "ch": "Hi! 你好！（打招呼，比 Hello 更随意）"
+  },
+  "1": {
+   "w": "I’m",
+   "pos": "pron",
+   "posL": "Pronoun + be · I am 的缩写（一般现在时）",
+   "ipa": "/aɪm/",
+   "mean": "我是",
+   "se": "主语＋系动词",
+   "lk": [
+    [
+     2,
+     "predicative · 表语"
+    ]
+   ],
+   "ch": "I’m = I am"
+  },
+  "2": {
+   "w": "Malee",
+   "pos": "noun",
+   "posL": "Proper Noun (Name) · 专有名词（人名）",
+   "ipa": "/mɑːˈliː/",
+   "mean": "马莉（人名）",
+   "se": "表语",
+   "lk": [
+    [
+     1,
+     "subject + linking verb · 主语＋系动词"
+    ]
+   ]
+  },
+  "3": {
+   "w": "and",
+   "pos": "conj",
+   "posL": "Coordinating Conjunction · 并列连词",
+   "ipa": "/ənd/",
+   "mean": "而且",
+   "se": "连词",
+   "lk": [
+    [
+     1,
+     "subject + linking verb · 主语＋系动词"
+    ],
+    [
+     5,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "4": {
+   "w": "I",
+   "pos": "pron",
+   "posL": "Subject Pronoun · 主格代词",
+   "ipa": "/aɪ/",
+   "mean": "我（马莉）",
+   "se": "主语",
+   "lk": [
+    [
+     5,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "5": {
+   "w": "live",
+   "pos": "verb",
+   "posL": "Verb (Present Tense) · 动词（一般现在时）",
+   "ipa": "/lɪv/",
+   "mean": "住；居住",
+   "se": "谓语",
+   "lk": [
+    [
+     4,
+     "subject · 主语"
+    ],
+    [
+     7,
+     "place adverbial · 地点状语",
+     "in Thailand",
+     "地点状语"
+    ]
+   ],
+   "ch": "live in + 地方 住在某地"
+  },
+  "6": {
+   "w": "in",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/ɪn/",
+   "mean": "在（某个国家）",
+   "se": "介词",
+   "lk": [
+    [
+     7,
+     "object of a preposition · 介词宾语"
+    ],
+    [
+     5,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "live in + 地方 住在某地"
+  },
+  "7": {
+   "w": "Thailand!",
+   "pos": "noun",
+   "posL": "Proper Noun (Place) · 专有名词（国名）",
+   "ipa": "/ˈtaɪlænd/",
+   "mean": "泰国",
+   "se": "介词宾语",
+   "lk": [
+    [
+     6,
+     "preposition · 介词"
+    ]
+   ],
+   "wb": "Thai（泰国的）+ land（国土）→ Thailand"
+  },
+  "8": {
+   "w": "The",
+   "pos": "det",
+   "posL": "Definite Article · 定冠词",
+   "ipa": "/ði/",
+   "mean": "（the + 单数名词：泛指大象这一类动物）",
+   "se": "冠词",
+   "lk": [
+    [
+     9,
+     "subject · 主语"
+    ]
+   ]
+  },
+  "9": {
+   "w": "elephant",
+   "pos": "noun",
+   "posL": "Noun · 可数名词",
+   "ipa": "/ˈelɪfənt/",
+   "mean": "大象",
+   "se": "主语",
+   "lk": [
+    [
+     8,
+     "article · 冠词"
+    ],
+    [
+     10,
+     "linking verb · 系动词"
+    ],
+    [
+     13,
+     "predicative · 表语",
+     "my favourite animal",
+     "表语"
+    ]
+   ]
+  },
+  "10": {
+   "w": "is",
+   "pos": "verb",
+   "posL": "Linking Verb (Present Tense) · 系动词（一般现在时）",
+   "ipa": "/ɪz/",
+   "mean": "是",
+   "se": "系动词",
+   "lk": [
+    [
+     9,
+     "subject · 主语",
+     "The elephant",
+     "主语"
+    ],
+    [
+     13,
+     "predicative · 表语",
+     "my favourite animal",
+     "表语"
+    ]
+   ]
+  },
+  "11": {
+   "w": "my",
+   "pos": "det",
+   "posL": "Possessive Determiner · 形容词性物主代词",
+   "ipa": "/maɪ/",
+   "mean": "我的",
+   "se": "限定词",
+   "lk": [
+    [
+     13,
+     "predicative · 表语"
+    ]
+   ]
+  },
+  "12": {
+   "w": "favourite",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/ˈfeɪvərɪt/",
+   "mean": "最喜爱的",
+   "se": "定语",
+   "lk": [
+    [
+     13,
+     "predicative · 表语"
+    ],
+    [
+     11,
+     "determiner · 限定词"
+    ]
+   ],
+   "ch": "my favourite animal 我最喜爱的动物",
+   "wb": "英式拼作 favourite，美式拼作 favorite"
+  },
+  "13": {
+   "w": "animal.",
+   "pos": "noun",
+   "posL": "Noun · 可数名词",
+   "ipa": "/ˈænɪml/",
+   "mean": "动物",
+   "se": "表语",
+   "lk": [
+    [
+     10,
+     "linking verb · 系动词"
+    ],
+    [
+     12,
+     "attribute · 定语"
+    ]
+   ]
+  },
+  "14": {
+   "w": "I",
+   "pos": "pron",
+   "posL": "Subject Pronoun · 主格代词",
+   "ipa": "/aɪ/",
+   "mean": "我（马莉）",
+   "se": "主语",
+   "lk": [
+    [
+     15,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "15": {
+   "w": "love",
+   "pos": "verb",
+   "posL": "Verb (Present Tense) · 动词（一般现在时）",
+   "ipa": "/lʌv/",
+   "mean": "喜爱",
+   "se": "谓语",
+   "lk": [
+    [
+     14,
+     "subject · 主语"
+    ],
+    [
+     16,
+     "object · 宾语"
+    ],
+    [
+     18,
+     "reason adverbial · 原因状语",
+     "because they are strong and clever",
+     "原因状语"
+    ]
+   ]
+  },
+  "16": {
+   "w": "elephants",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 可数名词复数",
+   "ipa": "/ˈelɪfənts/",
+   "mean": "大象（复数：说的是大象这一类）",
+   "se": "宾语",
+   "lk": [
+    [
+     15,
+     "predicate · 谓语"
+    ]
+   ],
+   "wb": "elephant → elephants（名词复数：加 -s）"
+  },
+  "17": {
+   "w": "because",
+   "pos": "conj",
+   "posL": "Subordinating Conjunction · 从属连词（引出原因状语从句）",
+   "ipa": "/bɪˈkɒz/",
+   "mean": "因为",
+   "se": "连词",
+   "lk": [
+    [
+     15,
+     "predicate · 谓语"
+    ],
+    [
+     18,
+     "reason adverbial · 原因状语",
+     "because they are strong and clever",
+     "原因状语"
+    ]
+   ],
+   "ch": "because 引出原因，回答 Why：Why do you love elephants? — Because they are strong and clever."
+  },
+  "18": {
+   "w": "they",
+   "pos": "pron",
+   "posL": "Subject Pronoun · 主格代词",
+   "ipa": "/ðeɪ/",
+   "mean": "它们（大象）",
+   "se": "主语",
+   "lk": [
+    [
+     19,
+     "linking verb · 系动词"
+    ],
+    [
+     16,
+     "referent · 指代对象",
+     "elephants",
+     "指代对象"
+    ]
+   ]
+  },
+  "19": {
+   "w": "are",
+   "pos": "verb",
+   "posL": "Linking Verb (Present Tense) · 系动词（一般现在时）",
+   "ipa": "/ɑː/",
+   "mean": "是",
+   "se": "系动词",
+   "lk": [
+    [
+     18,
+     "subject · 主语"
+    ],
+    [
+     20,
+     "predicative · 表语",
+     "strong and clever",
+     "表语"
+    ]
+   ]
+  },
+  "20": {
+   "w": "strong",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/strɒŋ/",
+   "mean": "强壮的；力气大的",
+   "se": "表语",
+   "lk": [
+    [
+     19,
+     "linking verb · 系动词"
+    ],
+    [
+     22,
+     "predicative · 表语"
+    ]
+   ]
+  },
+  "21": {
+   "w": "and",
+   "pos": "conj",
+   "posL": "Coordinating Conjunction · 并列连词",
+   "ipa": "/ənd/",
+   "mean": "和（又强壮又聪明）",
+   "se": "连词",
+   "lk": [
+    [
+     20,
+     "predicative · 表语"
+    ],
+    [
+     22,
+     "predicative · 表语"
+    ]
+   ]
+  },
+  "22": {
+   "w": "clever.",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/ˈklevə/",
+   "mean": "聪明的",
+   "se": "表语",
+   "lk": [
+    [
+     19,
+     "linking verb · 系动词"
+    ],
+    [
+     20,
+     "predicative · 表语"
+    ]
+   ]
+  },
+  "23": {
+   "w": "They",
+   "pos": "pron",
+   "posL": "Subject Pronoun · 主格代词",
+   "ipa": "/ðeɪ/",
+   "mean": "它们（大象）",
+   "se": "主语",
+   "lk": [
+    [
+     24,
+     "linking verb · 系动词"
+    ],
+    [
+     16,
+     "referent · 指代对象",
+     "elephants",
+     "指代对象"
+    ]
+   ]
+  },
+  "24": {
+   "w": "are",
+   "pos": "verb",
+   "posL": "Linking Verb (Present Tense) · 系动词（一般现在时）",
+   "ipa": "/ɑː/",
+   "mean": "是",
+   "se": "系动词",
+   "lk": [
+    [
+     23,
+     "subject · 主语"
+    ],
+    [
+     27,
+     "predicative · 表语",
+     "a symbol of good luck",
+     "表语"
+    ]
+   ]
+  },
+  "25": {
+   "w": "also",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/ˈɔːlsəʊ/",
+   "mean": "也",
+   "se": "状语",
+   "lk": [
+    [
+     24,
+     "linking verb · 系动词"
+    ]
+   ]
+  },
+  "26": {
+   "w": "a",
+   "pos": "det",
+   "posL": "Indefinite Article · 不定冠词",
+   "ipa": "/ə/",
+   "mean": "一个",
+   "se": "冠词",
+   "lk": [
+    [
+     27,
+     "predicative · 表语"
+    ]
+   ]
+  },
+  "27": {
+   "w": "symbol",
+   "pos": "noun",
+   "posL": "Noun · 可数名词",
+   "ipa": "/ˈsɪmbl/",
+   "mean": "象征",
+   "se": "表语",
+   "lk": [
+    [
+     24,
+     "linking verb · 系动词"
+    ],
+    [
+     26,
+     "article · 冠词"
+    ],
+    [
+     30,
+     "attribute · 定语",
+     "of good luck",
+     "定语"
+    ]
+   ],
+   "ch": "a symbol of good luck 好运的象征"
+  },
+  "28": {
+   "w": "of",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/əv/",
+   "mean": "……的",
+   "se": "介词",
+   "lk": [
+    [
+     30,
+     "object of a preposition · 介词宾语",
+     "good luck",
+     "介词宾语"
+    ],
+    [
+     27,
+     "predicative · 表语"
+    ]
+   ],
+   "ch": "a symbol of good luck 好运的象征"
+  },
+  "29": {
+   "w": "good",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/ɡʊd/",
+   "mean": "好的",
+   "se": "定语",
+   "lk": [
+    [
+     30,
+     "object of a preposition · 介词宾语"
+    ]
+   ],
+   "ch": "good luck 好运"
+  },
+  "30": {
+   "w": "luck",
+   "pos": "noun",
+   "posL": "Noun (Uncountable) · 不可数名词",
+   "ipa": "/lʌk/",
+   "mean": "运气",
+   "se": "介词宾语",
+   "lk": [
+    [
+     28,
+     "preposition · 介词"
+    ],
+    [
+     29,
+     "attribute · 定语"
+    ]
+   ],
+   "ch": "good luck 好运"
+  },
+  "31": {
+   "w": "here.",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/hɪə/",
+   "mean": "在这里（在泰国）",
+   "se": "地点状语",
+   "lk": [
+    [
+     24,
+     "linking verb · 系动词"
+    ]
+   ]
+  },
+  "32": {
+   "w": "The",
+   "pos": "det",
+   "posL": "Definite Article · 定冠词",
+   "ipa": "/ði/",
+   "mean": "（the + 单数名词：泛指大象这一类动物）",
+   "se": "冠词",
+   "lk": [
+    [
+     33,
+     "subject · 主语"
+    ]
+   ]
+  },
+  "33": {
+   "w": "elephant",
+   "pos": "noun",
+   "posL": "Noun · 可数名词",
+   "ipa": "/ˈelɪfənt/",
+   "mean": "大象",
+   "se": "主语",
+   "lk": [
+    [
+     32,
+     "article · 冠词"
+    ],
+    [
+     34,
+     "linking verb · 系动词"
+    ],
+    [
+     37,
+     "predicative · 表语",
+     "our national animal",
+     "表语"
+    ]
+   ]
+  },
+  "34": {
+   "w": "is",
+   "pos": "verb",
+   "posL": "Linking Verb (Present Tense) · 系动词（一般现在时）",
+   "ipa": "/ɪz/",
+   "mean": "是",
+   "se": "系动词",
+   "lk": [
+    [
+     33,
+     "subject · 主语",
+     "The elephant",
+     "主语"
+    ],
+    [
+     37,
+     "predicative · 表语",
+     "our national animal",
+     "表语"
+    ]
+   ]
+  },
+  "35": {
+   "w": "our",
+   "pos": "det",
+   "posL": "Possessive Determiner · 形容词性物主代词",
+   "ipa": "/ˈaʊə/",
+   "mean": "我们的（泰国人的）",
+   "se": "限定词",
+   "lk": [
+    [
+     37,
+     "predicative · 表语"
+    ]
+   ]
+  },
+  "36": {
+   "w": "national",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/ˈnæʃnəl/",
+   "mean": "国家的",
+   "se": "定语",
+   "lk": [
+    [
+     37,
+     "predicative · 表语"
+    ],
+    [
+     35,
+     "determiner · 限定词"
+    ]
+   ],
+   "ch": "national animal 国家的象征动物",
+   "wb": "nation（国家）+ -al → national"
+  },
+  "37": {
+   "w": "animal.",
+   "pos": "noun",
+   "posL": "Noun · 可数名词",
+   "ipa": "/ˈænɪml/",
+   "mean": "动物",
+   "se": "表语",
+   "lk": [
+    [
+     34,
+     "linking verb · 系动词"
+    ],
+    [
+     36,
+     "attribute · 定语"
+    ]
+   ]
+  },
+  "38": {
+   "w": "On",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/ɒn/",
+   "mean": "在（某一天）",
+   "se": "介词",
+   "lk": [
+    [
+     39,
+     "object of a preposition · 介词宾语",
+     "13 March",
+     "介词宾语"
+    ],
+    [
+     42,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "on + 具体的某一天"
+  },
+  "39": {
+   "w": "13",
+   "pos": "noun",
+   "posL": "Noun Phrase (Date) · 日期",
+   "ipa": "/ðə ˌθɜːˈtiːnθ əv mɑːtʃ/",
+   "mean": "3 月 13 日",
+   "se": "介词宾语",
+   "lk": [
+    [
+     38,
+     "preposition · 介词"
+    ],
+    [
+     42,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "on 13 March 在 3 月 13 日",
+   "wb": "英式写法日在前、月在后，读作 the thirteenth of March",
+   "grp": [
+    39,
+    40
+   ],
+   "head": "13 March"
+  },
+  "40": {
+   "w": "March,",
+   "pos": "noun",
+   "posL": "Noun Phrase (Date) · 日期",
+   "ipa": "/ðə ˌθɜːˈtiːnθ əv mɑːtʃ/",
+   "mean": "3 月 13 日",
+   "se": "介词宾语",
+   "lk": [
+    [
+     38,
+     "preposition · 介词"
+    ],
+    [
+     42,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "on 13 March 在 3 月 13 日",
+   "wb": "英式写法日在前、月在后，读作 the thirteenth of March",
+   "grp": [
+    39,
+    40
+   ],
+   "head": "13 March"
+  },
+  "41": {
+   "w": "we",
+   "pos": "pron",
+   "posL": "Subject Pronoun · 主格代词",
+   "ipa": "/wiː/",
+   "mean": "我们（泰国人）",
+   "se": "主语",
+   "lk": [
+    [
+     42,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "42": {
+   "w": "celebrate",
+   "pos": "verb",
+   "posL": "Verb (Present Tense) · 动词（一般现在时）",
+   "ipa": "/ˈselɪbreɪt/",
+   "mean": "庆祝",
+   "se": "谓语",
+   "lk": [
+    [
+     41,
+     "subject · 主语"
+    ],
+    [
+     45,
+     "object · 宾语",
+     "Thai Elephant Day",
+     "宾语"
+    ],
+    [
+     38,
+     "time adverbial · 时间状语",
+     "On 13 March",
+     "时间状语"
+    ]
+   ],
+   "wb": "celebrate → celebration（庆祝活动）"
+  },
+  "43": {
+   "w": "Thai",
+   "pos": "noun",
+   "posL": "Proper Noun (Festival) · 专有名词（节日名）",
+   "ipa": "/ˌtaɪ ˈelɪfənt deɪ/",
+   "mean": "泰国大象日",
+   "se": "宾语",
+   "lk": [
+    [
+     42,
+     "predicate · 谓语"
+    ]
+   ],
+   "wb": "节日名每个词首字母都大写",
+   "grp": [
+    43,
+    44,
+    45
+   ],
+   "head": "Thai Elephant Day"
+  },
+  "44": {
+   "w": "Elephant",
+   "pos": "noun",
+   "posL": "Proper Noun (Festival) · 专有名词（节日名）",
+   "ipa": "/ˌtaɪ ˈelɪfənt deɪ/",
+   "mean": "泰国大象日",
+   "se": "宾语",
+   "lk": [
+    [
+     42,
+     "predicate · 谓语"
+    ]
+   ],
+   "wb": "节日名每个词首字母都大写",
+   "grp": [
+    43,
+    44,
+    45
+   ],
+   "head": "Thai Elephant Day"
+  },
+  "45": {
+   "w": "Day.",
+   "pos": "noun",
+   "posL": "Proper Noun (Festival) · 专有名词（节日名）",
+   "ipa": "/ˌtaɪ ˈelɪfənt deɪ/",
+   "mean": "泰国大象日",
+   "se": "宾语",
+   "lk": [
+    [
+     42,
+     "predicate · 谓语"
+    ]
+   ],
+   "wb": "节日名每个词首字母都大写",
+   "grp": [
+    43,
+    44,
+    45
+   ],
+   "head": "Thai Elephant Day"
+  }
+ },
+ "p2": {
+  "0": {
+   "w": "Elephants",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 可数名词复数",
+   "ipa": "/ˈelɪfənts/",
+   "mean": "大象（复数：说的是大象这一类）",
+   "se": "主语",
+   "lk": [
+    [
+     1,
+     "linking verb · 系动词"
+    ],
+    [
+     3,
+     "predicative · 表语"
+    ]
+   ],
+   "wb": "elephant → elephants（名词复数：加 -s）"
+  },
+  "1": {
+   "w": "look",
+   "pos": "verb",
+   "posL": "Linking Verb (Present Tense) · 系动词（一般现在时）",
+   "ipa": "/lʊk/",
+   "mean": "看起来",
+   "se": "系动词",
+   "lk": [
+    [
+     0,
+     "subject · 主语"
+    ],
+    [
+     3,
+     "predicative · 表语"
+    ]
+   ],
+   "ch": "look + 形容词 看起来……"
+  },
+  "2": {
+   "w": "very",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/ˈveri/",
+   "mean": "非常",
+   "se": "状语",
+   "lk": [
+    [
+     3,
+     "predicative · 表语"
+    ]
+   ]
+  },
+  "3": {
+   "w": "different",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/ˈdɪfrənt/",
+   "mean": "不同的；不一样的",
+   "se": "表语",
+   "lk": [
+    [
+     1,
+     "linking verb · 系动词"
+    ],
+    [
+     2,
+     "adverbial · 状语"
+    ],
+    [
+     6,
+     "object of a preposition · 介词宾语",
+     "other animals",
+     "介词宾语"
+    ]
+   ],
+   "ch": "be / look different from … 和……不一样"
+  },
+  "4": {
+   "w": "from",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/frəm/",
+   "mean": "（different from 和……不同）",
+   "se": "介词",
+   "lk": [
+    [
+     3,
+     "predicative · 表语"
+    ],
+    [
+     6,
+     "object of a preposition · 介词宾语",
+     "other animals",
+     "介词宾语"
+    ]
+   ],
+   "ch": "be / look different from … 和……不一样"
+  },
+  "5": {
+   "w": "other",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/ˈʌðə/",
+   "mean": "别的；其他的",
+   "se": "定语",
+   "lk": [
+    [
+     6,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "6": {
+   "w": "animals.",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 可数名词复数",
+   "ipa": "/ˈænɪmlz/",
+   "mean": "动物（复数）",
+   "se": "介词宾语",
+   "lk": [
+    [
+     4,
+     "preposition · 介词"
+    ],
+    [
+     5,
+     "attribute · 定语"
+    ]
+   ],
+   "wb": "animal → animals（名词复数：加 -s）"
+  },
+  "7": {
+   "w": "They",
+   "pos": "pron",
+   "posL": "Subject Pronoun · 主格代词",
+   "ipa": "/ðeɪ/",
+   "mean": "它们（大象）",
+   "se": "主语",
+   "lk": [
+    [
+     8,
+     "linking verb · 系动词"
+    ],
+    [
+     0,
+     "referent · 指代对象",
+     "Elephants",
+     "指代对象"
+    ]
+   ]
+  },
+  "8": {
+   "w": "are",
+   "pos": "verb",
+   "posL": "Linking Verb (Present Tense) · 系动词（一般现在时）",
+   "ipa": "/ɑː/",
+   "mean": "是",
+   "se": "系动词",
+   "lk": [
+    [
+     7,
+     "subject · 主语"
+    ],
+    [
+     9,
+     "predicative · 表语"
+    ]
+   ]
+  },
+  "9": {
+   "w": "huge.",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/hjuːdʒ/",
+   "mean": "巨大的",
+   "se": "表语",
+   "lk": [
+    [
+     8,
+     "linking verb · 系动词"
+    ],
+    [
+     7,
+     "subject · 主语"
+    ]
+   ],
+   "wb": "huge 表示“非常大”"
+  },
+  "10": {
+   "w": "They",
+   "pos": "pron",
+   "posL": "Subject Pronoun · 主格代词",
+   "ipa": "/ðeɪ/",
+   "mean": "它们（大象）",
+   "se": "主语",
+   "lk": [
+    [
+     11,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "11": {
+   "w": "have",
+   "pos": "verb",
+   "posL": "Verb (Present Tense) · 动词（一般现在时）",
+   "ipa": "/hæv/",
+   "mean": "有",
+   "se": "谓语",
+   "lk": [
+    [
+     10,
+     "subject · 主语"
+    ],
+    [
+     13,
+     "object · 宾语",
+     "large ears",
+     "宾语"
+    ],
+    [
+     16,
+     "object · 宾语",
+     "long trunks",
+     "宾语"
+    ]
+   ]
+  },
+  "12": {
+   "w": "large",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/lɑːdʒ/",
+   "mean": "大的",
+   "se": "定语",
+   "lk": [
+    [
+     13,
+     "object · 宾语"
+    ]
+   ]
+  },
+  "13": {
+   "w": "ears",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 可数名词复数",
+   "ipa": "/ɪəz/",
+   "mean": "耳朵（复数：一头象一对耳朵）",
+   "se": "宾语",
+   "lk": [
+    [
+     11,
+     "predicate · 谓语"
+    ],
+    [
+     12,
+     "attribute · 定语"
+    ]
+   ],
+   "wb": "ear → ears（名词复数：加 -s）"
+  },
+  "14": {
+   "w": "and",
+   "pos": "conj",
+   "posL": "Coordinating Conjunction · 并列连词",
+   "ipa": "/ənd/",
+   "mean": "和",
+   "se": "连词",
+   "lk": [
+    [
+     13,
+     "object · 宾语"
+    ],
+    [
+     16,
+     "object · 宾语"
+    ]
+   ]
+  },
+  "15": {
+   "w": "long",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/lɒŋ/",
+   "mean": "长的",
+   "se": "定语",
+   "lk": [
+    [
+     16,
+     "object · 宾语"
+    ]
+   ]
+  },
+  "16": {
+   "w": "trunks.",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 可数名词复数",
+   "ipa": "/trʌŋks/",
+   "mean": "象鼻（复数：每头象一条）",
+   "se": "宾语",
+   "lk": [
+    [
+     11,
+     "predicate · 谓语"
+    ],
+    [
+     15,
+     "attribute · 定语"
+    ]
+   ],
+   "wb": "trunk → trunks（名词复数：加 -s）"
+  },
+  "17": {
+   "w": "They",
+   "pos": "pron",
+   "posL": "Subject Pronoun · 主格代词",
+   "ipa": "/ðeɪ/",
+   "mean": "它们（大象）",
+   "se": "主语",
+   "lk": [
+    [
+     18,
+     "modal verb · 情态动词"
+    ],
+    [
+     19,
+     "predicate · 谓语",
+     "pick up",
+     "谓语"
+    ],
+    [
+     22,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "18": {
+   "w": "can",
+   "pos": "aux",
+   "posL": "Modal Verb · 情态动词",
+   "ipa": "/kæn/",
+   "mean": "能；会",
+   "se": "情态动词",
+   "lk": [
+    [
+     17,
+     "subject · 主语"
+    ],
+    [
+     19,
+     "predicate · 谓语",
+     "pick up",
+     "谓语"
+    ],
+    [
+     22,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "can + 动词原形 能做……"
+  },
+  "19": {
+   "w": "pick",
+   "pos": "verb",
+   "posL": "Verb · 动词原形（跟在 can 后面）",
+   "ipa": "/pɪk/",
+   "mean": "拿起（和 up 一起）",
+   "se": "谓语",
+   "lk": [
+    [
+     20,
+     "particle · 小品词"
+    ],
+    [
+     18,
+     "modal verb · 情态动词"
+    ],
+    [
+     24,
+     "object · 宾语",
+     "heavy things",
+     "宾语"
+    ]
+   ],
+   "ch": "pick up 拿起；举起"
+  },
+  "20": {
+   "w": "up",
+   "pos": "adv",
+   "posL": "Particle · 小品词",
+   "ipa": "/ʌp/",
+   "mean": "（pick up 里的 up：往上）",
+   "se": "小品词",
+   "lk": [
+    [
+     19,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "pick up 拿起；举起"
+  },
+  "21": {
+   "w": "and",
+   "pos": "conj",
+   "posL": "Coordinating Conjunction · 并列连词",
+   "ipa": "/ənd/",
+   "mean": "和（先拿起，再搬走）",
+   "se": "连词",
+   "lk": [
+    [
+     19,
+     "predicate · 谓语",
+     "pick up",
+     "谓语"
+    ],
+    [
+     22,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "22": {
+   "w": "carry",
+   "pos": "verb",
+   "posL": "Verb · 动词原形（跟在 can 后面）",
+   "ipa": "/ˈkæri/",
+   "mean": "搬；拿着走",
+   "se": "谓语",
+   "lk": [
+    [
+     18,
+     "modal verb · 情态动词"
+    ],
+    [
+     24,
+     "object · 宾语",
+     "heavy things",
+     "宾语"
+    ],
+    [
+     27,
+     "manner adverbial · 方式状语",
+     "with their trunks",
+     "方式状语"
+    ]
+   ]
+  },
+  "23": {
+   "w": "heavy",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/ˈhevi/",
+   "mean": "重的",
+   "se": "定语",
+   "lk": [
+    [
+     24,
+     "object · 宾语"
+    ]
+   ]
+  },
+  "24": {
+   "w": "things",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 可数名词复数",
+   "ipa": "/θɪŋz/",
+   "mean": "东西（复数）",
+   "se": "宾语",
+   "lk": [
+    [
+     19,
+     "predicate · 谓语",
+     "pick up",
+     "谓语"
+    ],
+    [
+     22,
+     "predicate · 谓语"
+    ],
+    [
+     23,
+     "attribute · 定语"
+    ]
+   ],
+   "ch": "pick up 和 carry 共用这一个宾语"
+  },
+  "25": {
+   "w": "with",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/wɪð/",
+   "mean": "用",
+   "se": "介词",
+   "lk": [
+    [
+     27,
+     "object of a preposition · 介词宾语",
+     "their trunks",
+     "介词宾语"
+    ],
+    [
+     22,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "with + 工具 用……"
+  },
+  "26": {
+   "w": "their",
+   "pos": "det",
+   "posL": "Possessive Determiner · 形容词性物主代词",
+   "ipa": "/ðeə/",
+   "mean": "它们的（大象的）",
+   "se": "限定词",
+   "lk": [
+    [
+     27,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "27": {
+   "w": "trunks.",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 可数名词复数",
+   "ipa": "/trʌŋks/",
+   "mean": "象鼻（复数）",
+   "se": "介词宾语",
+   "lk": [
+    [
+     25,
+     "preposition · 介词"
+    ],
+    [
+     26,
+     "determiner · 限定词"
+    ]
+   ],
+   "wb": "trunk → trunks（名词复数：加 -s）"
+  }
+ },
+ "p3": {
+  "0": {
+   "w": "Elephants",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 可数名词复数",
+   "ipa": "/ˈelɪfənts/",
+   "mean": "大象（复数）",
+   "se": "主语",
+   "lk": [
+    [
+     1,
+     "linking verb · 系动词"
+    ],
+    [
+     3,
+     "predicative · 表语",
+     "like us",
+     "表语"
+    ]
+   ],
+   "wb": "elephant → elephants（名词复数：加 -s）"
+  },
+  "1": {
+   "w": "are",
+   "pos": "verb",
+   "posL": "Linking Verb (Present Tense) · 系动词（一般现在时）",
+   "ipa": "/ɑː/",
+   "mean": "是",
+   "se": "系动词",
+   "lk": [
+    [
+     0,
+     "subject · 主语"
+    ],
+    [
+     3,
+     "predicative · 表语",
+     "like us",
+     "表语"
+    ]
+   ]
+  },
+  "2": {
+   "w": "like",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/laɪk/",
+   "mean": "像",
+   "se": "介词",
+   "lk": [
+    [
+     3,
+     "object of a preposition · 介词宾语"
+    ],
+    [
+     1,
+     "linking verb · 系动词"
+    ],
+    [
+     2,
+     "predicative · 表语",
+     "like us",
+     "表语"
+    ]
+   ],
+   "ch": "be like … 像……"
+  },
+  "3": {
+   "w": "us",
+   "pos": "pron",
+   "posL": "Object Pronoun · 宾格代词",
+   "ipa": "/ʌs/",
+   "mean": "我们（人）",
+   "se": "介词宾语",
+   "lk": [
+    [
+     2,
+     "preposition · 介词"
+    ],
+    [
+     2,
+     "predicative · 表语",
+     "like us",
+     "表语"
+    ]
+   ],
+   "ch": "be like … 像……"
+  },
+  "4": {
+   "w": "in",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/ɪn/",
+   "mean": "在（某些方面）",
+   "se": "介词",
+   "lk": [
+    [
+     6,
+     "object of a preposition · 介词宾语",
+     "some ways",
+     "介词宾语"
+    ],
+    [
+     1,
+     "linking verb · 系动词"
+    ]
+   ],
+   "ch": "in some ways 在某些方面"
+  },
+  "5": {
+   "w": "some",
+   "pos": "det",
+   "posL": "Quantifier · 数量限定词",
+   "ipa": "/sʌm/",
+   "mean": "一些",
+   "se": "限定词",
+   "lk": [
+    [
+     6,
+     "object of a preposition · 介词宾语"
+    ]
+   ],
+   "ch": "in some ways 在某些方面"
+  },
+  "6": {
+   "w": "ways.",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 可数名词复数",
+   "ipa": "/weɪz/",
+   "mean": "方面（复数）",
+   "se": "介词宾语",
+   "lk": [
+    [
+     4,
+     "preposition · 介词"
+    ],
+    [
+     5,
+     "determiner · 限定词"
+    ]
+   ],
+   "ch": "in some ways 在某些方面"
+  },
+  "7": {
+   "w": "They",
+   "pos": "pron",
+   "posL": "Subject Pronoun · 主格代词",
+   "ipa": "/ðeɪ/",
+   "mean": "它们（大象）",
+   "se": "主语",
+   "lk": [
+    [
+     8,
+     "linking verb · 系动词"
+    ],
+    [
+     12,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "8": {
+   "w": "are",
+   "pos": "verb",
+   "posL": "Linking Verb (Present Tense) · 系动词（一般现在时）",
+   "ipa": "/ɑː/",
+   "mean": "是",
+   "se": "系动词",
+   "lk": [
+    [
+     7,
+     "subject · 主语"
+    ],
+    [
+     10,
+     "predicative · 表语"
+    ]
+   ]
+  },
+  "9": {
+   "w": "very",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/ˈveri/",
+   "mean": "非常",
+   "se": "状语",
+   "lk": [
+    [
+     10,
+     "predicative · 表语"
+    ]
+   ]
+  },
+  "10": {
+   "w": "playful",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/ˈpleɪfl/",
+   "mean": "爱嬉戏的；爱玩的",
+   "se": "表语",
+   "lk": [
+    [
+     8,
+     "linking verb · 系动词"
+    ],
+    [
+     9,
+     "adverbial · 状语"
+    ]
+   ],
+   "wb": "play（玩）+ -ful（充满……的）→ playful"
+  },
+  "11": {
+   "w": "and",
+   "pos": "conj",
+   "posL": "Coordinating Conjunction · 并列连词",
+   "ipa": "/ənd/",
+   "mean": "而且",
+   "se": "连词",
+   "lk": [
+    [
+     8,
+     "linking verb · 系动词"
+    ],
+    [
+     12,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "12": {
+   "w": "love",
+   "pos": "verb",
+   "posL": "Verb (Present Tense) · 动词（一般现在时）",
+   "ipa": "/lʌv/",
+   "mean": "喜爱",
+   "se": "谓语",
+   "lk": [
+    [
+     7,
+     "subject · 主语"
+    ],
+    [
+     14,
+     "object · 宾语",
+     "to play",
+     "宾语"
+    ]
+   ],
+   "ch": "love to do 喜欢做某事"
+  },
+  "13": {
+   "w": "to",
+   "pos": "part",
+   "posL": "Infinitive Marker · 不定式符号",
+   "ipa": "/tə/",
+   "mean": "（不定式符号）",
+   "se": "不定式",
+   "lk": [
+    [
+     14,
+     "object · 宾语",
+     "to play",
+     "宾语"
+    ],
+    [
+     12,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "love to do 喜欢做某事"
+  },
+  "14": {
+   "w": "play",
+   "pos": "verb",
+   "posL": "Verb · 动词原形（不定式）",
+   "ipa": "/pleɪ/",
+   "mean": "玩",
+   "se": "宾语",
+   "lk": [
+    [
+     13,
+     "infinitive · 不定式"
+    ],
+    [
+     12,
+     "predicate · 谓语"
+    ],
+    [
+     17,
+     "place adverbial · 地点状语",
+     "in the water",
+     "地点状语"
+    ]
+   ],
+   "ch": "love to play 喜欢玩"
+  },
+  "15": {
+   "w": "in",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/ɪn/",
+   "mean": "在……里",
+   "se": "介词",
+   "lk": [
+    [
+     17,
+     "object of a preposition · 介词宾语",
+     "the water",
+     "介词宾语"
+    ],
+    [
+     14,
+     "object · 宾语"
+    ]
+   ]
+  },
+  "16": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Definite Article · 定冠词",
+   "ipa": "/ðə/",
+   "mean": "（特指：河里的水）",
+   "se": "冠词",
+   "lk": [
+    [
+     17,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "17": {
+   "w": "water.",
+   "pos": "noun",
+   "posL": "Noun (Uncountable) · 不可数名词",
+   "ipa": "/ˈwɔːtə/",
+   "mean": "水",
+   "se": "介词宾语",
+   "lk": [
+    [
+     15,
+     "preposition · 介词"
+    ],
+    [
+     16,
+     "article · 冠词"
+    ]
+   ]
+  },
+  "18": {
+   "w": "They",
+   "pos": "pron",
+   "posL": "Subject Pronoun · 主格代词",
+   "ipa": "/ðeɪ/",
+   "mean": "它们（大象）",
+   "se": "主语",
+   "lk": [
+    [
+     19,
+     "linking verb · 系动词"
+    ],
+    [
+     21,
+     "predicative · 表语",
+     "great swimmers",
+     "表语"
+    ]
+   ]
+  },
+  "19": {
+   "w": "are",
+   "pos": "verb",
+   "posL": "Linking Verb (Present Tense) · 系动词（一般现在时）",
+   "ipa": "/ɑː/",
+   "mean": "是",
+   "se": "系动词",
+   "lk": [
+    [
+     18,
+     "subject · 主语"
+    ],
+    [
+     21,
+     "predicative · 表语",
+     "great swimmers",
+     "表语"
+    ]
+   ]
+  },
+  "20": {
+   "w": "great",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/ɡreɪt/",
+   "mean": "很棒的；出色的",
+   "se": "定语",
+   "lk": [
+    [
+     21,
+     "predicative · 表语"
+    ]
+   ],
+   "ch": "great swimmers 游泳好手"
+  },
+  "21": {
+   "w": "swimmers.",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 可数名词复数",
+   "ipa": "/ˈswɪməz/",
+   "mean": "游泳者（复数）",
+   "se": "表语",
+   "lk": [
+    [
+     19,
+     "linking verb · 系动词"
+    ],
+    [
+     20,
+     "attribute · 定语"
+    ]
+   ],
+   "ch": "great swimmers 游泳好手",
+   "wb": "swim（游泳）+ m + -er（……的人或动物）→ swimmer，复数 swimmers"
+  },
+  "22": {
+   "w": "They",
+   "pos": "pron",
+   "posL": "Subject Pronoun · 主格代词",
+   "ipa": "/ðeɪ/",
+   "mean": "它们（大象）",
+   "se": "主语",
+   "lk": [
+    [
+     23,
+     "linking verb · 系动词"
+    ],
+    [
+     25,
+     "predicative · 表语"
+    ]
+   ]
+  },
+  "23": {
+   "w": "are",
+   "pos": "verb",
+   "posL": "Linking Verb (Present Tense) · 系动词（一般现在时）",
+   "ipa": "/ɑː/",
+   "mean": "是",
+   "se": "系动词",
+   "lk": [
+    [
+     22,
+     "subject · 主语"
+    ],
+    [
+     25,
+     "predicative · 表语"
+    ]
+   ]
+  },
+  "24": {
+   "w": "also",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/ˈɔːlsəʊ/",
+   "mean": "也",
+   "se": "状语",
+   "lk": [
+    [
+     23,
+     "linking verb · 系动词"
+    ]
+   ]
+  },
+  "25": {
+   "w": "clever.",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/ˈklevə/",
+   "mean": "聪明的",
+   "se": "表语",
+   "lk": [
+    [
+     23,
+     "linking verb · 系动词"
+    ]
+   ],
+   "ch": "下一句用 for example 举例说明它们聪明"
+  },
+  "26": {
+   "w": "For",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/fə/",
+   "mean": "（for example 例如）",
+   "se": "介词",
+   "lk": [
+    [
+     27,
+     "object of a preposition · 介词宾语"
+    ],
+    [
+     26,
+     "independent element · 独立成分",
+     "For example",
+     "独立成分"
+    ]
+   ],
+   "ch": "for example 例如"
+  },
+  "27": {
+   "w": "example,",
+   "pos": "noun",
+   "posL": "Noun · 可数名词",
+   "ipa": "/ɪɡˈzɑːmpl/",
+   "mean": "例子",
+   "se": "介词宾语",
+   "lk": [
+    [
+     26,
+     "preposition · 介词"
+    ],
+    [
+     26,
+     "independent element · 独立成分",
+     "For example",
+     "独立成分"
+    ]
+   ],
+   "ch": "for example 例如"
+  },
+  "28": {
+   "w": "they",
+   "pos": "pron",
+   "posL": "Subject Pronoun · 主格代词",
+   "ipa": "/ðeɪ/",
+   "mean": "它们（大象）",
+   "se": "主语",
+   "lk": [
+    [
+     29,
+     "modal verb · 情态动词"
+    ],
+    [
+     30,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "29": {
+   "w": "can",
+   "pos": "aux",
+   "posL": "Modal Verb · 情态动词",
+   "ipa": "/kæn/",
+   "mean": "能",
+   "se": "情态动词",
+   "lk": [
+    [
+     28,
+     "subject · 主语"
+    ],
+    [
+     30,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "can + 动词原形 能做……"
+  },
+  "30": {
+   "w": "remember",
+   "pos": "verb",
+   "posL": "Verb · 动词原形（跟在 can 后面）",
+   "ipa": "/rɪˈmembə/",
+   "mean": "记得",
+   "se": "谓语",
+   "lk": [
+    [
+     29,
+     "modal verb · 情态动词"
+    ],
+    [
+     32,
+     "object · 宾语",
+     "one another",
+     "宾语"
+    ],
+    [
+     34,
+     "object · 宾语"
+    ],
+    [
+     41,
+     "time adverbial · 时间状语",
+     "after many years",
+     "时间状语"
+    ]
+   ]
+  },
+  "31": {
+   "w": "one",
+   "pos": "pron",
+   "posL": "Reciprocal Pronoun · 相互代词（one another）",
+   "ipa": "/wʌn/",
+   "mean": "（one another 互相；彼此）",
+   "se": "宾语",
+   "lk": [
+    [
+     31,
+     "object · 宾语",
+     "one another",
+     "宾语"
+    ],
+    [
+     30,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "one another 互相；彼此"
+  },
+  "32": {
+   "w": "another",
+   "pos": "pron",
+   "posL": "Reciprocal Pronoun · 相互代词（one another）",
+   "ipa": "/əˈnʌðə/",
+   "mean": "（one another 互相；彼此）",
+   "se": "宾语",
+   "lk": [
+    [
+     31,
+     "object · 宾语",
+     "one another",
+     "宾语"
+    ],
+    [
+     30,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "one another 互相；彼此"
+  },
+  "33": {
+   "w": "and",
+   "pos": "conj",
+   "posL": "Coordinating Conjunction · 并列连词",
+   "ipa": "/ənd/",
+   "mean": "和",
+   "se": "连词",
+   "lk": [
+    [
+     32,
+     "object · 宾语",
+     "one another",
+     "宾语"
+    ],
+    [
+     34,
+     "object · 宾语"
+    ]
+   ]
+  },
+  "34": {
+   "w": "places",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 可数名词复数",
+   "ipa": "/ˈpleɪsɪz/",
+   "mean": "地方（复数）",
+   "se": "宾语",
+   "lk": [
+    [
+     30,
+     "predicate · 谓语"
+    ],
+    [
+     38,
+     "attribute · 定语",
+     "with food and water",
+     "定语"
+    ]
+   ],
+   "wb": "place → places（加 -s，复数词尾读 /ɪz/）"
+  },
+  "35": {
+   "w": "with",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/wɪð/",
+   "mean": "有；带有",
+   "se": "介词",
+   "lk": [
+    [
+     38,
+     "object of a preposition · 介词宾语",
+     "food and water",
+     "介词宾语"
+    ],
+    [
+     34,
+     "object · 宾语"
+    ]
+   ],
+   "ch": "places with food and water 有吃有喝的地方"
+  },
+  "36": {
+   "w": "food",
+   "pos": "noun",
+   "posL": "Noun (Uncountable) · 不可数名词",
+   "ipa": "/fuːd/",
+   "mean": "食物",
+   "se": "介词宾语",
+   "lk": [
+    [
+     35,
+     "preposition · 介词"
+    ],
+    [
+     38,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "37": {
+   "w": "and",
+   "pos": "conj",
+   "posL": "Coordinating Conjunction · 并列连词",
+   "ipa": "/ənd/",
+   "mean": "和",
+   "se": "连词",
+   "lk": [
+    [
+     36,
+     "object of a preposition · 介词宾语"
+    ],
+    [
+     38,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "38": {
+   "w": "water",
+   "pos": "noun",
+   "posL": "Noun (Uncountable) · 不可数名词",
+   "ipa": "/ˈwɔːtə/",
+   "mean": "水",
+   "se": "介词宾语",
+   "lk": [
+    [
+     35,
+     "preposition · 介词"
+    ],
+    [
+     36,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "39": {
+   "w": "after",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/ˈɑːftə/",
+   "mean": "在……以后",
+   "se": "介词",
+   "lk": [
+    [
+     41,
+     "object of a preposition · 介词宾语",
+     "many years",
+     "介词宾语"
+    ],
+    [
+     30,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "after many years 很多年以后"
+  },
+  "40": {
+   "w": "many",
+   "pos": "det",
+   "posL": "Quantifier · 数量限定词",
+   "ipa": "/ˈmeni/",
+   "mean": "许多",
+   "se": "限定词",
+   "lk": [
+    [
+     41,
+     "object of a preposition · 介词宾语"
+    ]
+   ],
+   "ch": "many + 可数名词复数"
+  },
+  "41": {
+   "w": "years.",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 可数名词复数",
+   "ipa": "/jɪəz/",
+   "mean": "年（复数）",
+   "se": "介词宾语",
+   "lk": [
+    [
+     39,
+     "preposition · 介词"
+    ],
+    [
+     40,
+     "determiner · 限定词"
+    ]
+   ]
+  },
+  "42": {
+   "w": "Elephants",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 可数名词复数",
+   "ipa": "/ˈelɪfənts/",
+   "mean": "大象（复数）",
+   "se": "主语",
+   "lk": [
+    [
+     43,
+     "linking verb · 系动词"
+    ],
+    [
+     45,
+     "predicative · 表语"
+    ]
+   ]
+  },
+  "43": {
+   "w": "are",
+   "pos": "verb",
+   "posL": "Linking Verb (Present Tense) · 系动词（一般现在时）",
+   "ipa": "/ɑː/",
+   "mean": "是",
+   "se": "系动词",
+   "lk": [
+    [
+     42,
+     "subject · 主语"
+    ],
+    [
+     45,
+     "predicative · 表语"
+    ]
+   ]
+  },
+  "44": {
+   "w": "very",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/ˈveri/",
+   "mean": "非常",
+   "se": "状语",
+   "lk": [
+    [
+     45,
+     "predicative · 表语"
+    ]
+   ]
+  },
+  "45": {
+   "w": "kind",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/kaɪnd/",
+   "mean": "善良的；友好的",
+   "se": "表语",
+   "lk": [
+    [
+     43,
+     "linking verb · 系动词"
+    ],
+    [
+     44,
+     "adverbial · 状语"
+    ]
+   ]
+  },
+  "46": {
+   "w": "too.",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/tuː/",
+   "mean": "也",
+   "se": "状语",
+   "lk": [
+    [
+     43,
+     "linking verb · 系动词"
+    ]
+   ],
+   "ch": "too 放在句末，表示“也”"
+  },
+  "47": {
+   "w": "They",
+   "pos": "pron",
+   "posL": "Subject Pronoun · 主格代词",
+   "ipa": "/ðeɪ/",
+   "mean": "它们（大象）",
+   "se": "主语",
+   "lk": [
+    [
+     48,
+     "predicate · 谓语",
+     "look after",
+     "谓语"
+    ]
+   ]
+  },
+  "48": {
+   "w": "look",
+   "pos": "verb",
+   "posL": "Verb (Present Tense) · 动词（一般现在时）",
+   "ipa": "/lʊk/",
+   "mean": "照顾（和 after 一起）",
+   "se": "谓语",
+   "lk": [
+    [
+     49,
+     "preposition · 介词"
+    ],
+    [
+     51,
+     "object · 宾语",
+     "other elephants",
+     "宾语"
+    ],
+    [
+     56,
+     "time adverbial · 时间状语",
+     "when they don’t feel well",
+     "时间状语"
+    ]
+   ],
+   "ch": "look after 照顾"
+  },
+  "49": {
+   "w": "after",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/ˈɑːftə/",
+   "mean": "（look after 里的 after）",
+   "se": "介词",
+   "lk": [
+    [
+     48,
+     "predicate · 谓语",
+     "look after",
+     "谓语"
+    ],
+    [
+     51,
+     "object · 宾语",
+     "other elephants",
+     "宾语"
+    ]
+   ],
+   "ch": "look after 照顾"
+  },
+  "50": {
+   "w": "other",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/ˈʌðə/",
+   "mean": "别的；其他的",
+   "se": "定语",
+   "lk": [
+    [
+     51,
+     "object · 宾语"
+    ]
+   ]
+  },
+  "51": {
+   "w": "elephants",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 可数名词复数",
+   "ipa": "/ˈelɪfənts/",
+   "mean": "大象（复数）",
+   "se": "宾语",
+   "lk": [
+    [
+     48,
+     "predicate · 谓语",
+     "look after",
+     "谓语"
+    ],
+    [
+     50,
+     "attribute · 定语"
+    ]
+   ]
+  },
+  "52": {
+   "w": "when",
+   "pos": "conj",
+   "posL": "Subordinating Conjunction · 从属连词（引出时间状语从句）",
+   "ipa": "/wen/",
+   "mean": "当……的时候",
+   "se": "连词",
+   "lk": [
+    [
+     48,
+     "predicate · 谓语",
+     "look after",
+     "谓语"
+    ],
+    [
+     56,
+     "time adverbial · 时间状语",
+     "when they don’t feel well",
+     "时间状语"
+    ]
+   ],
+   "ch": "when 引出时间状语从句，说明什么时候照顾"
+  },
+  "53": {
+   "w": "they",
+   "pos": "pron",
+   "posL": "Subject Pronoun · 主格代词",
+   "ipa": "/ðeɪ/",
+   "mean": "它们（不舒服的那些大象）",
+   "se": "主语",
+   "lk": [
+    [
+     54,
+     "auxiliary verb · 助动词"
+    ],
+    [
+     55,
+     "linking verb · 系动词"
+    ],
+    [
+     51,
+     "referent · 指代对象",
+     "other elephants",
+     "指代对象"
+    ]
+   ]
+  },
+  "54": {
+   "w": "don’t",
+   "pos": "aux",
+   "posL": "Auxiliary Verb · 助动词（do not 的缩写，一般现在时否定）",
+   "ipa": "/dəʊnt/",
+   "mean": "不（do not）",
+   "se": "助动词",
+   "lk": [
+    [
+     53,
+     "subject · 主语"
+    ],
+    [
+     55,
+     "linking verb · 系动词"
+    ]
+   ],
+   "ch": "don’t = do not"
+  },
+  "55": {
+   "w": "feel",
+   "pos": "verb",
+   "posL": "Linking Verb · 系动词原形（跟在 don’t 后面）",
+   "ipa": "/fiːl/",
+   "mean": "感觉",
+   "se": "系动词",
+   "lk": [
+    [
+     53,
+     "subject · 主语"
+    ],
+    [
+     54,
+     "auxiliary verb · 助动词"
+    ],
+    [
+     56,
+     "predicative · 表语"
+    ]
+   ],
+   "ch": "feel well 感觉身体好；don’t feel well 身体不舒服"
+  },
+  "56": {
+   "w": "well.",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/wel/",
+   "mean": "身体好的；健康的",
+   "se": "表语",
+   "lk": [
+    [
+     55,
+     "linking verb · 系动词"
+    ]
+   ],
+   "ch": "feel well 感觉身体好",
+   "wb": "well 在这里是形容词“身体好”"
+  },
+  "57": {
+   "w": "The",
+   "pos": "det",
+   "posL": "Definite Article · 定冠词",
+   "ipa": "/ðə/",
+   "mean": "（特指：象群里的）",
+   "se": "冠词",
+   "lk": [
+    [
+     59,
+     "subject · 主语"
+    ]
+   ]
+  },
+  "58": {
+   "w": "big",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/bɪɡ/",
+   "mean": "大的",
+   "se": "定语",
+   "lk": [
+    [
+     59,
+     "subject · 主语"
+    ]
+   ]
+  },
+  "59": {
+   "w": "elephants",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 可数名词复数",
+   "ipa": "/ˈelɪfənts/",
+   "mean": "大象（复数）",
+   "se": "主语",
+   "lk": [
+    [
+     58,
+     "attribute · 定语"
+    ],
+    [
+     61,
+     "predicate · 谓语"
+    ],
+    [
+     64,
+     "object · 宾语",
+     "the baby ones",
+     "宾语"
+    ]
+   ]
+  },
+  "60": {
+   "w": "also",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/ˈɔːlsəʊ/",
+   "mean": "也；还",
+   "se": "状语",
+   "lk": [
+    [
+     61,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "61": {
+   "w": "help",
+   "pos": "verb",
+   "posL": "Verb (Present Tense) · 动词（一般现在时）",
+   "ipa": "/help/",
+   "mean": "帮助",
+   "se": "谓语",
+   "lk": [
+    [
+     59,
+     "subject · 主语",
+     "The big elephants",
+     "主语"
+    ],
+    [
+     64,
+     "object · 宾语",
+     "the baby ones",
+     "宾语"
+    ]
+   ]
+  },
+  "62": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Definite Article · 定冠词",
+   "ipa": "/ðə/",
+   "mean": "（特指）",
+   "se": "冠词",
+   "lk": [
+    [
+     64,
+     "object · 宾语"
+    ]
+   ]
+  },
+  "63": {
+   "w": "baby",
+   "pos": "noun",
+   "posL": "Noun as Modifier · 名词作定语",
+   "ipa": "/ˈbeɪbi/",
+   "mean": "小的；幼小的（说的是小象）",
+   "se": "定语",
+   "lk": [
+    [
+     64,
+     "object · 宾语"
+    ]
+   ],
+   "ch": "the baby ones = the baby elephants 小象"
+  },
+  "64": {
+   "w": "ones.",
+   "pos": "pron",
+   "posL": "Pronoun · 代词（ones 代替前面说过的复数名词）",
+   "ipa": "/wʌnz/",
+   "mean": "象（ones 代替复数名词 elephants，the baby ones 就是小象）",
+   "se": "宾语",
+   "lk": [
+    [
+     59,
+     "referent · 指代对象",
+     "elephants",
+     "指代对象"
+    ],
+    [
+     63,
+     "attribute · 定语"
+    ],
+    [
+     61,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "the baby ones = the baby elephants 小象",
+   "wb": "one → ones（代替复数名词时用 ones）"
+  }
+ },
+ "p4": {
+  "0": {
+   "w": "Elephants",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 可数名词复数",
+   "ipa": "/ˈelɪfənts/",
+   "mean": "大象（复数）",
+   "se": "主语",
+   "lk": [
+    [
+     1,
+     "linking verb · 系动词"
+    ],
+    [
+     4,
+     "predicative · 表语",
+     "an important part",
+     "表语"
+    ]
+   ]
+  },
+  "1": {
+   "w": "are",
+   "pos": "verb",
+   "posL": "Linking Verb (Present Tense) · 系动词（一般现在时）",
+   "ipa": "/ɑː/",
+   "mean": "是",
+   "se": "系动词",
+   "lk": [
+    [
+     0,
+     "subject · 主语"
+    ],
+    [
+     4,
+     "predicative · 表语",
+     "an important part",
+     "表语"
+    ]
+   ]
+  },
+  "2": {
+   "w": "an",
+   "pos": "det",
+   "posL": "Indefinite Article · 不定冠词",
+   "ipa": "/ən/",
+   "mean": "一个（important 以元音音素开头，用 an）",
+   "se": "冠词",
+   "lk": [
+    [
+     4,
+     "predicative · 表语"
+    ]
+   ],
+   "ch": "an important part of … ……的重要部分"
+  },
+  "3": {
+   "w": "important",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/ɪmˈpɔːtnt/",
+   "mean": "重要的",
+   "se": "定语",
+   "lk": [
+    [
+     4,
+     "predicative · 表语"
+    ]
+   ],
+   "ch": "an important part of … ……的重要部分"
+  },
+  "4": {
+   "w": "part",
+   "pos": "noun",
+   "posL": "Noun · 可数名词",
+   "ipa": "/pɑːt/",
+   "mean": "部分",
+   "se": "表语",
+   "lk": [
+    [
+     1,
+     "linking verb · 系动词"
+    ],
+    [
+     3,
+     "attribute · 定语"
+    ],
+    [
+     9,
+     "attribute · 定语",
+     "of Thai life and culture",
+     "定语"
+    ]
+   ],
+   "ch": "an important part of … ……的重要部分"
+  },
+  "5": {
+   "w": "of",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/əv/",
+   "mean": "……的",
+   "se": "介词",
+   "lk": [
+    [
+     9,
+     "object of a preposition · 介词宾语",
+     "Thai life and culture",
+     "介词宾语"
+    ],
+    [
+     4,
+     "predicative · 表语"
+    ]
+   ],
+   "ch": "an important part of … ……的重要部分"
+  },
+  "6": {
+   "w": "Thai",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/taɪ/",
+   "mean": "泰国的",
+   "se": "定语",
+   "lk": [
+    [
+     7,
+     "object of a preposition · 介词宾语"
+    ],
+    [
+     9,
+     "object of a preposition · 介词宾语"
+    ]
+   ],
+   "wb": "Thailand（泰国）→ Thai（泰国的）"
+  },
+  "7": {
+   "w": "life",
+   "pos": "noun",
+   "posL": "Noun (Uncountable) · 不可数名词",
+   "ipa": "/laɪf/",
+   "mean": "生活",
+   "se": "介词宾语",
+   "lk": [
+    [
+     5,
+     "preposition · 介词"
+    ],
+    [
+     6,
+     "attribute · 定语"
+    ]
+   ]
+  },
+  "8": {
+   "w": "and",
+   "pos": "conj",
+   "posL": "Coordinating Conjunction · 并列连词",
+   "ipa": "/ənd/",
+   "mean": "和",
+   "se": "连词",
+   "lk": [
+    [
+     7,
+     "object of a preposition · 介词宾语"
+    ],
+    [
+     9,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "9": {
+   "w": "culture.",
+   "pos": "noun",
+   "posL": "Noun (Uncountable) · 不可数名词",
+   "ipa": "/ˈkʌltʃə/",
+   "mean": "文化",
+   "se": "介词宾语",
+   "lk": [
+    [
+     5,
+     "preposition · 介词"
+    ],
+    [
+     6,
+     "attribute · 定语"
+    ]
+   ]
+  },
+  "10": {
+   "w": "However,",
+   "pos": "adv",
+   "posL": "Adverb · 副词（表转折）",
+   "ipa": "/haʊˈevə/",
+   "mean": "然而；不过",
+   "se": "状语",
+   "lk": [
+    [
+     12,
+     "linking verb · 系动词"
+    ]
+   ],
+   "ch": "However, … 然而……（放在句首，后面加逗号）"
+  },
+  "11": {
+   "w": "they",
+   "pos": "pron",
+   "posL": "Subject Pronoun · 主格代词",
+   "ipa": "/ðeɪ/",
+   "mean": "它们（大象）",
+   "se": "主语",
+   "lk": [
+    [
+     12,
+     "linking verb · 系动词"
+    ],
+    [
+     14,
+     "predicative · 表语",
+     "in danger",
+     "表语"
+    ]
+   ]
+  },
+  "12": {
+   "w": "are",
+   "pos": "verb",
+   "posL": "Linking Verb (Present Tense) · 系动词（一般现在时）",
+   "ipa": "/ɑː/",
+   "mean": "是；处于",
+   "se": "系动词",
+   "lk": [
+    [
+     11,
+     "subject · 主语"
+    ],
+    [
+     14,
+     "predicative · 表语",
+     "in danger",
+     "表语"
+    ]
+   ]
+  },
+  "13": {
+   "w": "in",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/ɪn/",
+   "mean": "（in danger 处于危险之中）",
+   "se": "介词",
+   "lk": [
+    [
+     14,
+     "object of a preposition · 介词宾语"
+    ],
+    [
+     13,
+     "predicative · 表语",
+     "in danger",
+     "表语"
+    ]
+   ],
+   "ch": "in danger 处于危险之中"
+  },
+  "14": {
+   "w": "danger.",
+   "pos": "noun",
+   "posL": "Noun (Uncountable) · 不可数名词",
+   "ipa": "/ˈdeɪndʒə/",
+   "mean": "危险",
+   "se": "介词宾语",
+   "lk": [
+    [
+     13,
+     "preposition · 介词"
+    ],
+    [
+     13,
+     "predicative · 表语",
+     "in danger",
+     "表语"
+    ]
+   ],
+   "ch": "in danger 处于危险之中",
+   "wb": "danger（危险）→ dangerous（危险的）"
+  },
+  "15": {
+   "w": "They",
+   "pos": "pron",
+   "posL": "Subject Pronoun · 主格代词",
+   "ipa": "/ðeɪ/",
+   "mean": "它们（大象）",
+   "se": "主语",
+   "lk": [
+    [
+     16,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "16": {
+   "w": "live",
+   "pos": "verb",
+   "posL": "Verb (Present Tense) · 动词（一般现在时）",
+   "ipa": "/lɪv/",
+   "mean": "生活；居住",
+   "se": "谓语",
+   "lk": [
+    [
+     15,
+     "subject · 主语"
+    ],
+    [
+     18,
+     "place adverbial · 地点状语",
+     "in forests",
+     "地点状语"
+    ]
+   ]
+  },
+  "17": {
+   "w": "in",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/ɪn/",
+   "mean": "在……里",
+   "se": "介词",
+   "lk": [
+    [
+     18,
+     "object of a preposition · 介词宾语"
+    ],
+    [
+     16,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "18": {
+   "w": "forests,",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 可数名词复数",
+   "ipa": "/ˈfɒrɪsts/",
+   "mean": "森林（复数）",
+   "se": "介词宾语",
+   "lk": [
+    [
+     17,
+     "preposition · 介词"
+    ]
+   ],
+   "wb": "forest → forests（名词复数：加 -s）"
+  },
+  "19": {
+   "w": "but",
+   "pos": "conj",
+   "posL": "Coordinating Conjunction · 并列连词（表转折）",
+   "ipa": "/bət/",
+   "mean": "但是",
+   "se": "连词",
+   "lk": [
+    [
+     16,
+     "predicate · 谓语"
+    ],
+    [
+     21,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "20": {
+   "w": "people",
+   "pos": "noun",
+   "posL": "Noun (Plural Meaning) · 名词（表示复数意义）",
+   "ipa": "/ˈpiːpl/",
+   "mean": "人们",
+   "se": "主语",
+   "lk": [
+    [
+     21,
+     "predicate · 谓语"
+    ]
+   ],
+   "wb": "people 本身就表示复数，不加 -s"
+  },
+  "21": {
+   "w": "cut",
+   "pos": "verb",
+   "posL": "Verb (Present Tense) · 动词（一般现在时）",
+   "ipa": "/kʌt/",
+   "mean": "砍（和 down 一起：砍倒）",
+   "se": "谓语",
+   "lk": [
+    [
+     20,
+     "subject · 主语"
+    ],
+    [
+     22,
+     "particle · 小品词"
+    ],
+    [
+     25,
+     "object · 宾语",
+     "too many trees",
+     "宾语"
+    ]
+   ],
+   "ch": "cut down 砍倒；砍伐"
+  },
+  "22": {
+   "w": "down",
+   "pos": "adv",
+   "posL": "Particle · 小品词",
+   "ipa": "/daʊn/",
+   "mean": "（cut down 里的 down：倒下）",
+   "se": "小品词",
+   "lk": [
+    [
+     21,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "cut down 砍倒；砍伐"
+  },
+  "23": {
+   "w": "too",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/tuː/",
+   "mean": "太",
+   "se": "状语",
+   "lk": [
+    [
+     24,
+     "determiner · 限定词"
+    ]
+   ],
+   "ch": "too many + 可数名词复数 太多的……"
+  },
+  "24": {
+   "w": "many",
+   "pos": "det",
+   "posL": "Quantifier · 数量限定词",
+   "ipa": "/ˈmeni/",
+   "mean": "多",
+   "se": "限定词",
+   "lk": [
+    [
+     23,
+     "adverbial · 状语"
+    ],
+    [
+     25,
+     "object · 宾语"
+    ]
+   ],
+   "ch": "too many + 可数名词复数 太多的……"
+  },
+  "25": {
+   "w": "trees.",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 可数名词复数",
+   "ipa": "/triːz/",
+   "mean": "树（复数）",
+   "se": "宾语",
+   "lk": [
+    [
+     21,
+     "predicate · 谓语"
+    ],
+    [
+     24,
+     "determiner · 限定词"
+    ]
+   ],
+   "wb": "tree → trees（名词复数：加 -s）"
+  },
+  "26": {
+   "w": "People",
+   "pos": "noun",
+   "posL": "Noun (Plural Meaning) · 名词（表示复数意义）",
+   "ipa": "/ˈpiːpl/",
+   "mean": "人们",
+   "se": "主语",
+   "lk": [
+    [
+     28,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "27": {
+   "w": "also",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/ˈɔːlsəʊ/",
+   "mean": "还；也",
+   "se": "状语",
+   "lk": [
+    [
+     28,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "28": {
+   "w": "kill",
+   "pos": "verb",
+   "posL": "Verb (Present Tense) · 动词（一般现在时）",
+   "ipa": "/kɪl/",
+   "mean": "杀死",
+   "se": "谓语",
+   "lk": [
+    [
+     26,
+     "subject · 主语"
+    ],
+    [
+     29,
+     "object · 宾语"
+    ],
+    [
+     32,
+     "purpose adverbial · 目的状语",
+     "for their ivory",
+     "目的状语"
+    ]
+   ]
+  },
+  "29": {
+   "w": "elephants",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 可数名词复数",
+   "ipa": "/ˈelɪfənts/",
+   "mean": "大象（复数）",
+   "se": "宾语",
+   "lk": [
+    [
+     28,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "30": {
+   "w": "for",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/fə/",
+   "mean": "为了（得到）",
+   "se": "介词",
+   "lk": [
+    [
+     32,
+     "object of a preposition · 介词宾语",
+     "their ivory",
+     "介词宾语"
+    ],
+    [
+     28,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "for + 名词 为了得到……"
+  },
+  "31": {
+   "w": "their",
+   "pos": "det",
+   "posL": "Possessive Determiner · 形容词性物主代词",
+   "ipa": "/ðeə/",
+   "mean": "它们的（大象的）",
+   "se": "限定词",
+   "lk": [
+    [
+     32,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "32": {
+   "w": "ivory.",
+   "pos": "noun",
+   "posL": "Noun (Uncountable) · 不可数名词",
+   "ipa": "/ˈaɪvəri/",
+   "mean": "象牙",
+   "se": "介词宾语",
+   "lk": [
+    [
+     30,
+     "preposition · 介词"
+    ],
+    [
+     31,
+     "determiner · 限定词"
+    ]
+   ]
+  },
+  "33": {
+   "w": "Let’s",
+   "pos": "verb",
+   "posL": "Let’s = Let us · 祈使句（提议一起做）",
+   "ipa": "/lets/",
+   "mean": "让我们（一起）",
+   "se": "谓语＋宾语",
+   "lk": [
+    [
+     34,
+     "object complement · 宾语补足语"
+    ],
+    [
+     39,
+     "object complement · 宾语补足语"
+    ]
+   ],
+   "ch": "Let’s + 动词原形 我们（一起）……吧"
+  },
+  "34": {
+   "w": "save",
+   "pos": "verb",
+   "posL": "Verb · 动词原形（跟在 Let’s 后面）",
+   "ipa": "/seɪv/",
+   "mean": "保护；救",
+   "se": "宾语补足语",
+   "lk": [
+    [
+     33,
+     "predicate + object · 谓语＋宾语"
+    ],
+    [
+     36,
+     "object · 宾语",
+     "the forests",
+     "宾语"
+    ]
+   ]
+  },
+  "35": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Definite Article · 定冠词",
+   "ipa": "/ðə/",
+   "mean": "（特指：大象生活的森林）",
+   "se": "冠词",
+   "lk": [
+    [
+     36,
+     "object · 宾语"
+    ]
+   ]
+  },
+  "36": {
+   "w": "forests",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 可数名词复数",
+   "ipa": "/ˈfɒrɪsts/",
+   "mean": "森林（复数）",
+   "se": "宾语",
+   "lk": [
+    [
+     34,
+     "object complement · 宾语补足语"
+    ],
+    [
+     35,
+     "article · 冠词"
+    ]
+   ]
+  },
+  "37": {
+   "w": "and",
+   "pos": "conj",
+   "posL": "Coordinating Conjunction · 并列连词",
+   "ipa": "/ənd/",
+   "mean": "和；并且",
+   "se": "连词",
+   "lk": [
+    [
+     34,
+     "object complement · 宾语补足语"
+    ],
+    [
+     39,
+     "object complement · 宾语补足语"
+    ]
+   ]
+  },
+  "38": {
+   "w": "not",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/nɒt/",
+   "mean": "不",
+   "se": "状语",
+   "lk": [
+    [
+     39,
+     "object complement · 宾语补足语"
+    ]
+   ],
+   "ch": "Let’s … and not … 我们……，并且不……"
+  },
+  "39": {
+   "w": "buy",
+   "pos": "verb",
+   "posL": "Verb · 动词原形（跟在 Let’s 后面）",
+   "ipa": "/baɪ/",
+   "mean": "买",
+   "se": "宾语补足语",
+   "lk": [
+    [
+     33,
+     "predicate + object · 谓语＋宾语"
+    ],
+    [
+     38,
+     "adverbial · 状语"
+    ],
+    [
+     40,
+     "object · 宾语"
+    ]
+   ]
+  },
+  "40": {
+   "w": "things",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 可数名词复数",
+   "ipa": "/θɪŋz/",
+   "mean": "东西（复数）",
+   "se": "宾语",
+   "lk": [
+    [
+     39,
+     "object complement · 宾语补足语"
+    ],
+    [
+     43,
+     "attribute · 定语",
+     "made of ivory",
+     "定语"
+    ]
+   ],
+   "ch": "be made of … 由……制成；things made of ivory 象牙制品"
+  },
+  "41": {
+   "w": "made",
+   "pos": "verb",
+   "posL": "Past Participle · 过去分词",
+   "ipa": "/meɪd/",
+   "mean": "（made of 由……制成的）",
+   "se": "定语",
+   "lk": [
+    [
+     43,
+     "attribute · 定语",
+     "made of ivory",
+     "定语"
+    ],
+    [
+     40,
+     "object · 宾语"
+    ]
+   ],
+   "ch": "be made of … 由……制成；things made of ivory 象牙制品",
+   "wb": "make → made（过去式、过去分词）"
+  },
+  "42": {
+   "w": "of",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/əv/",
+   "mean": "（made of 里的 of）",
+   "se": "介词",
+   "lk": [
+    [
+     43,
+     "object of a preposition · 介词宾语"
+    ],
+    [
+     41,
+     "attribute · 定语"
+    ]
+   ],
+   "ch": "be made of … 由……制成；things made of ivory 象牙制品"
+  },
+  "43": {
+   "w": "ivory.",
+   "pos": "noun",
+   "posL": "Noun (Uncountable) · 不可数名词",
+   "ipa": "/ˈaɪvəri/",
+   "mean": "象牙",
+   "se": "介词宾语",
+   "lk": [
+    [
+     42,
+     "preposition · 介词"
+    ]
+   ]
+  },
+  "44": {
+   "w": "Every",
+   "pos": "det",
+   "posL": "Quantifier · 数量限定词",
+   "ipa": "/ˈevri/",
+   "mean": "每一（头）",
+   "se": "限定词",
+   "lk": [
+    [
+     45,
+     "subject · 主语"
+    ]
+   ],
+   "ch": "every + 可数名词单数（谓语用单数）"
+  },
+  "45": {
+   "w": "elephant",
+   "pos": "noun",
+   "posL": "Noun · 可数名词",
+   "ipa": "/ˈelɪfənt/",
+   "mean": "大象",
+   "se": "主语",
+   "lk": [
+    [
+     44,
+     "determiner · 限定词"
+    ],
+    [
+     46,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "46": {
+   "w": "counts.",
+   "pos": "verb",
+   "posL": "Verb (Present Tense, Third Person Singular) · 动词第三人称单数（一般现在时）",
+   "ipa": "/kaʊnts/",
+   "mean": "重要；要紧",
+   "se": "谓语",
+   "lk": [
+    [
+     45,
+     "subject · 主语",
+     "Every elephant",
+     "主语"
+    ]
+   ],
+   "ch": "Every … counts. 每一个……都要紧",
+   "wb": "第三人称单数：count → counts"
+  }
+ }
+}

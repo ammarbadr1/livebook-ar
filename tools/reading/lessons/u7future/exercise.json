@@ -1,0 +1,32 @@
+{
+ "ex": "1d 根据访谈推断。能推断的选 True，依据不足或与原文相反的选 False。",
+ "no": {"ideas": "", "tf": "1d"},
+ "ideas": [],
+ "notes": ["Welcome", "Robots everywhere", "Jobs in the future", "Robots and humans", "How AI will change our world", "Preparing for the future"],
+ "more": [
+  {
+   "type": "cloze",
+   "no": "1c",
+   "q": "Complete the table with the information from the interview.",
+   "zh": "根据访谈把表格补全。",
+   "items": [
+    ["Guest name: ___", "Dr Lu Xingyuan", "p1"],
+    ["Job: ___ of the Future World Research Centre", "chief researcher", "p1"],
+    ["Future prediction about robots: You’ll see robots ___.", "working everywhere", "p2"],
+    ["About jobs in the future: Some jobs today will ___ in the coming years.", "disappear", "p3"],
+    ["About jobs in the future: There will be more ___ jobs, such as space pilots and AI experts.", "challenging", "p3"],
+    ["About AI: It will certainly change how we ___.", "work, study, and live", "p5"],
+    ["Advice: Just accept ___. Keep learning and working hard.", "change", "p6"]
+   ],
+   "extra": ["replace humans", "easier"]
+  }
+ ],
+ "tf": [
+  ["Dr Lu is very positive about the future.", true, "p2"],
+  ["In the future, robots will take over most jobs of today.", false, "p3", "Some jobs today will disappear in the coming years, and there will be more challenging jobs in the future."],
+  ["Robots will save lives during emergencies.", true, "p2"],
+  ["Humans will have more challenging jobs and do creative work.", true, "p3"],
+  ["Our emotional intelligence will always be important.", true, "p4"],
+  ["It is impossible for us to prepare for the future.", false, "p6", "It is simple to prepare for the future: accept change, and keep learning and working hard."]
+ ]
+}

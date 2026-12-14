@@ -1,0 +1,1880 @@
+{
+ "p1": {
+  "its": {
+   "pos": "adv",
+   "role": "说明春节快到了，时间已经临近",
+   "scene": "",
+   "links": [
+    [
+     "sf",
+     "表语"
+    ]
+   ]
+  },
+  "sf": {
+   "pos": "noun",
+   "role": "时间上的目标：春节快到了",
+   "scene": "",
+   "links": [
+    [
+     "its",
+     "被修饰"
+    ],
+    [
+     "holiday",
+     "同指（节日假期）"
+    ]
+   ]
+  },
+  "can": {
+   "pos": "aux",
+   "role": "用 Can we …? 礼貌地向爸爸提出请求",
+   "scene": "",
+   "links": [
+    [
+     "go",
+     "谓语（后接动词原形）"
+    ],
+    [
+     "dad",
+     "对话对象"
+    ]
+   ]
+  },
+  "go": {
+   "pos": "verb",
+   "role": "Can we 的谓语：想去的行动",
+   "scene": "",
+   "links": [
+    [
+     "can",
+     "被情态动词支配"
+    ],
+    [
+     "holiday",
+     "目的状语"
+    ]
+   ]
+  },
+  "holiday": {
+   "pos": "noun",
+   "role": "去海南的目的：过假期",
+   "scene": "",
+   "links": [
+    [
+     "go",
+     "修饰"
+    ]
+   ]
+  },
+  "dad": {
+   "pos": "noun",
+   "role": "被询问的对象，也是回答的人",
+   "scene": "",
+   "links": [
+    [
+     "can",
+     "对话对象"
+    ],
+    [
+     "dadans",
+     "主语"
+    ]
+   ]
+  },
+  "not": {
+   "pos": "adv",
+   "role": "否定：这次不去海南",
+   "scene": "",
+   "links": [
+    [
+     "dadans",
+     "回答的内容"
+    ]
+   ]
+  },
+  "dadans": {
+   "pos": "verb",
+   "role": "爸爸回答（answer 的过去式）",
+   "scene": "",
+   "links": [
+    [
+     "dad",
+     "主语"
+    ],
+    [
+     "not",
+     "回答的内容"
+    ],
+    [
+     "smile",
+     "伴随状语"
+    ]
+   ]
+  },
+  "smile": {
+   "pos": "noun",
+   "role": "回答时的神情：面带微笑",
+   "scene": "",
+   "links": [
+    [
+     "dadans",
+     "修饰"
+    ]
+   ]
+  },
+  "going": {
+   "pos": "verb",
+   "role": "go 的现在进行时表示已安排的行程，to 后接目的地",
+   "scene": "",
+   "links": [
+    [
+     "hometown",
+     "宾语（去的地方）"
+    ]
+   ]
+  },
+  "hometown": {
+   "pos": "noun",
+   "role": "真正的目的地：妈妈的老家，也是这篇的“家”",
+   "scene": "",
+   "links": [
+    [
+     "going",
+     "宾语"
+    ],
+    [
+     "not",
+     "对比（不去海南）"
+    ]
+   ]
+  }
+ },
+ "p2": {
+  "soon": {
+   "pos": "adv",
+   "role": "说明出行的日子很快到了",
+   "scene": "",
+   "links": [
+    [
+     "came",
+     "修饰"
+    ]
+   ]
+  },
+  "day": {
+   "pos": "noun",
+   "role": "句子主语：全家出行的那一天",
+   "scene": "",
+   "links": [
+    [
+     "came",
+     "主语"
+    ],
+    [
+     "soon",
+     "被修饰"
+    ]
+   ]
+  },
+  "came": {
+   "pos": "verb",
+   "role": "come 的过去式，日子“到来”",
+   "scene": "",
+   "links": [
+    [
+     "day",
+     "主语"
+    ],
+    [
+     "soon",
+     "被修饰"
+    ]
+   ]
+  },
+  "we": {
+   "pos": "pron",
+   "role": "三处 we 都指我和爸爸妈妈，分别作三个动作的主语",
+   "scene": "",
+   "links": [
+    [
+     "i",
+     "指代（含我在内的一家人）"
+    ],
+    [
+     "gotup",
+     "第一处 we 的谓语"
+    ],
+    [
+     "changed",
+     "第二处 we 的谓语"
+    ],
+    [
+     "walked",
+     "第三处 we 的谓语"
+    ]
+   ]
+  },
+  "gotup": {
+   "pos": "verb",
+   "role": "起床（过去式），这趟旅行的第一个动作",
+   "scene": "",
+   "links": [
+    [
+     "we",
+     "主语"
+    ],
+    [
+     "early",
+     "被修饰"
+    ],
+    [
+     "morning",
+     "时间状语"
+    ],
+    [
+     "catch",
+     "目的状语"
+    ]
+   ]
+  },
+  "early": {
+   "pos": "adv",
+   "role": "说明起床起得很早",
+   "scene": "",
+   "links": [
+    [
+     "gotup",
+     "修饰"
+    ]
+   ]
+  },
+  "morning": {
+   "pos": "noun",
+   "role": "起床的时间",
+   "scene": "",
+   "links": [
+    [
+     "gotup",
+     "修饰"
+    ]
+   ]
+  },
+  "catch": {
+   "pos": "verb",
+   "role": "起这么早的目的：赶火车",
+   "scene": "",
+   "links": [
+    [
+     "gotup",
+     "修饰（目的）"
+    ]
+   ]
+  },
+  "journey": {
+   "pos": "noun",
+   "role": "句子主语：火车旅程",
+   "scene": "",
+   "links": [
+    [
+     "took",
+     "主语"
+    ]
+   ]
+  },
+  "took": {
+   "pos": "verb",
+   "role": "花费（时间），take 的过去式",
+   "scene": "",
+   "links": [
+    [
+     "journey",
+     "主语"
+    ],
+    [
+     "andthen",
+     "并列"
+    ]
+   ]
+  },
+  "andthen": {
+   "pos": "conj",
+   "role": "连接两个先后发生的动作",
+   "scene": "",
+   "links": [
+    [
+     "took",
+     "并列"
+    ],
+    [
+     "changed",
+     "连接"
+    ]
+   ]
+  },
+  "changed": {
+   "pos": "verb",
+   "role": "换乘（过去式），接着发生的动作",
+   "scene": "",
+   "links": [
+    [
+     "we",
+     "主语"
+    ],
+    [
+     "andthen",
+     "被连接"
+    ],
+    [
+     "toget",
+     "被修饰"
+    ]
+   ]
+  },
+  "toget": {
+   "pos": "verb",
+   "role": "换车的目的：到达村子",
+   "scene": "",
+   "links": [
+    [
+     "changed",
+     "修饰（目的）"
+    ],
+    [
+     "village",
+     "宾语"
+    ]
+   ]
+  },
+  "village": {
+   "pos": "noun",
+   "role": "目的地：外公外婆的村子",
+   "scene": "",
+   "links": [
+    [
+     "toget",
+     "宾语"
+    ],
+    [
+     "afternoon",
+     "被修饰（时间）"
+    ]
+   ]
+  },
+  "afternoon": {
+   "pos": "noun",
+   "role": "到达的时间",
+   "scene": "",
+   "links": [
+    [
+     "changed",
+     "修饰（时间）"
+    ]
+   ]
+  },
+  "atend": {
+   "pos": "prep",
+   "role": "说明看到外公的地点",
+   "scene": "",
+   "links": [
+    [
+     "saw",
+     "修饰（地点）"
+    ]
+   ]
+  },
+  "i": {
+   "pos": "pron",
+   "role": "“我”就是文文，作 saw 的主语",
+   "scene": "",
+   "links": [
+    [
+     "we",
+     "被指代（我属于“我们”）"
+    ],
+    [
+     "saw",
+     "主语"
+    ]
+   ]
+  },
+  "saw": {
+   "pos": "verb",
+   "role": "看见（see 的过去式）",
+   "scene": "",
+   "links": [
+    [
+     "i",
+     "主语"
+    ],
+    [
+     "grandpa",
+     "宾语"
+    ],
+    [
+     "cousin",
+     "宾语"
+    ],
+    [
+     "standing",
+     "宾补"
+    ]
+   ]
+  },
+  "grandpa": {
+   "pos": "noun",
+   "role": "被看见的人之一：外公",
+   "scene": "",
+   "links": [
+    [
+     "saw",
+     "宾语"
+    ],
+    [
+     "and2",
+     "并列"
+    ],
+    [
+     "standing",
+     "被修饰"
+    ]
+   ]
+  },
+  "and2": {
+   "pos": "conj",
+   "role": "连接外公和表弟（妹）",
+   "scene": "",
+   "links": [
+    [
+     "grandpa",
+     "并列"
+    ],
+    [
+     "cousin",
+     "并列"
+    ]
+   ]
+  },
+  "cousin": {
+   "pos": "noun",
+   "role": "被看见的另一个人：小表弟（妹）",
+   "scene": "",
+   "links": [
+    [
+     "saw",
+     "宾语"
+    ],
+    [
+     "grandpa",
+     "并列"
+    ],
+    [
+     "them",
+     "被指代"
+    ]
+   ]
+  },
+  "standing": {
+   "pos": "verb",
+   "role": "现在分词，说明外公和表弟（妹）在做什么",
+   "scene": "",
+   "links": [
+    [
+     "grandpa",
+     "修饰"
+    ],
+    [
+     "cousin",
+     "修饰"
+    ],
+    [
+     "waiting",
+     "并列"
+    ]
+   ]
+  },
+  "waiting": {
+   "pos": "verb",
+   "role": "现在分词，补充：他们在等我们",
+   "scene": "",
+   "links": [
+    [
+     "standing",
+     "并列"
+    ],
+    [
+     "us",
+     "宾语"
+    ]
+   ]
+  },
+  "us": {
+   "pos": "pron",
+   "role": "宾语：被等待的人，指我们一家",
+   "scene": "",
+   "links": [
+    [
+     "we",
+     "指代"
+    ],
+    [
+     "waiting",
+     "宾语"
+    ]
+   ]
+  },
+  "walked": {
+   "pos": "verb",
+   "role": "走（过去式），迎上去的动作",
+   "scene": "",
+   "links": [
+    [
+     "we",
+     "主语"
+    ],
+    [
+     "greet",
+     "目的"
+    ]
+   ]
+  },
+  "greet": {
+   "pos": "verb",
+   "role": "走过去的目的：迎接",
+   "scene": "",
+   "links": [
+    [
+     "walked",
+     "修饰（目的）"
+    ],
+    [
+     "them",
+     "宾语"
+    ]
+   ]
+  },
+  "them": {
+   "pos": "pron",
+   "role": "宾语：被迎接的人",
+   "scene": "",
+   "links": [
+    [
+     "grandpa",
+     "指代"
+    ],
+    [
+     "cousin",
+     "指代"
+    ],
+    [
+     "greet",
+     "宾语"
+    ]
+   ]
+  }
+ },
+ "p3": {
+  "grandpa": {
+   "pos": "noun",
+   "role": "句子主语：外公",
+   "scene": "",
+   "links": [
+    [
+     "helped",
+     "主语"
+    ]
+   ]
+  },
+  "helped": {
+   "pos": "verb",
+   "role": "帮助（过去式），help sb. do sth.",
+   "scene": "",
+   "links": [
+    [
+     "grandpa",
+     "主语"
+    ],
+    [
+     "us",
+     "宾语"
+    ],
+    [
+     "pull",
+     "宾补"
+    ]
+   ]
+  },
+  "us": {
+   "pos": "pron",
+   "role": "我们：我和爸爸妈妈",
+   "scene": "",
+   "links": [
+    [
+     "parents",
+     "指代（包含爸爸妈妈）"
+    ],
+    [
+     "helped",
+     "第一处 us 的谓语（宾语）"
+    ],
+    [
+     "see",
+     "第二处 us 的谓语（宾语）"
+    ]
+   ]
+  },
+  "pull": {
+   "pos": "verb",
+   "role": "动词原形作宾补：拉行李",
+   "scene": "",
+   "links": [
+    [
+     "us",
+     "逻辑主语"
+    ],
+    [
+     "luggage",
+     "宾语"
+    ],
+    [
+     "helped",
+     "宾补"
+    ]
+   ]
+  },
+  "luggage": {
+   "pos": "noun",
+   "role": "被拉的东西：沉重的行李",
+   "scene": "",
+   "links": [
+    [
+     "pull",
+     "宾语"
+    ]
+   ]
+  },
+  "into": {
+   "pos": "prep",
+   "role": "行李被拉的方向",
+   "scene": "",
+   "links": [
+    [
+     "pull",
+     "修饰（方向）"
+    ]
+   ]
+  },
+  "ah": {
+   "pos": "interj",
+   "role": "妈妈的感叹：又回到家了",
+   "scene": "",
+   "links": [
+    [
+     "said",
+     "引语内容"
+    ]
+   ]
+  },
+  "said": {
+   "pos": "verb",
+   "role": "说（过去式），主语是妈妈",
+   "scene": "",
+   "links": [
+    [
+     "ah",
+     "引语内容"
+    ],
+    [
+     "smile",
+     "伴随状语"
+    ]
+   ]
+  },
+  "smile": {
+   "pos": "noun",
+   "role": "妈妈说话时的神情",
+   "scene": "",
+   "links": [
+    [
+     "said",
+     "修饰"
+    ]
+   ]
+  },
+  "grandma": {
+   "pos": "noun",
+   "role": "主语之一：外婆",
+   "scene": "",
+   "links": [
+    [
+     "busy",
+     "主语"
+    ],
+    [
+     "aunt",
+     "并列"
+    ],
+    [
+     "they",
+     "被指代"
+    ]
+   ]
+  },
+  "aunt": {
+   "pos": "noun",
+   "role": "主语之一：姨妈",
+   "scene": "",
+   "links": [
+    [
+     "grandma",
+     "并列"
+    ],
+    [
+     "uncle",
+     "并列"
+    ],
+    [
+     "they",
+     "被指代"
+    ]
+   ]
+  },
+  "and1": {
+   "pos": "conj",
+   "role": "连接外婆、姨妈和舅舅",
+   "scene": "",
+   "links": [
+    [
+     "aunt",
+     "并列"
+    ],
+    [
+     "uncle",
+     "并列"
+    ]
+   ]
+  },
+  "uncle": {
+   "pos": "noun",
+   "role": "主语之一：舅舅",
+   "scene": "",
+   "links": [
+    [
+     "aunt",
+     "并列"
+    ],
+    [
+     "grandma",
+     "并列"
+    ],
+    [
+     "busy",
+     "主语"
+    ],
+    [
+     "they",
+     "被指代"
+    ]
+   ]
+  },
+  "busy": {
+   "pos": "adj",
+   "role": "be busy doing：忙着做饭",
+   "scene": "",
+   "links": [
+    [
+     "grandma",
+     "主语"
+    ],
+    [
+     "inkit",
+     "地点状语"
+    ]
+   ]
+  },
+  "inkit": {
+   "pos": "prep",
+   "role": "做饭的地点",
+   "scene": "",
+   "links": [
+    [
+     "busy",
+     "修饰"
+    ]
+   ]
+  },
+  "they": {
+   "pos": "pron",
+   "role": "他们：外婆、姨妈和舅舅",
+   "scene": "",
+   "links": [
+    [
+     "grandma",
+     "指代"
+    ],
+    [
+     "aunt",
+     "指代"
+    ],
+    [
+     "uncle",
+     "指代"
+    ],
+    [
+     "happy",
+     "主语"
+    ]
+   ]
+  },
+  "happy": {
+   "pos": "adj",
+   "role": "他们的心情：很高兴",
+   "scene": "",
+   "links": [
+    [
+     "they",
+     "主语"
+    ],
+    [
+     "see",
+     "修饰（原因）"
+    ]
+   ]
+  },
+  "see": {
+   "pos": "verb",
+   "role": "高兴的原因：见到我们",
+   "scene": "",
+   "links": [
+    [
+     "happy",
+     "修饰（原因）"
+    ],
+    [
+     "us",
+     "宾语"
+    ]
+   ]
+  },
+  "after": {
+   "pos": "prep",
+   "role": "过了一会儿，引出新的动作",
+   "scene": "",
+   "links": [
+    [
+     "went",
+     "修饰（时间）"
+    ]
+   ]
+  },
+  "parents": {
+   "pos": "noun",
+   "role": "句子主语：我的爸爸妈妈",
+   "scene": "",
+   "links": [
+    [
+     "went",
+     "主语"
+    ],
+    [
+     "us",
+     "被指代"
+    ]
+   ]
+  },
+  "went": {
+   "pos": "verb",
+   "role": "去（过去式）",
+   "scene": "",
+   "links": [
+    [
+     "parents",
+     "主语"
+    ],
+    [
+     "tokit",
+     "地点"
+    ],
+    [
+     "help",
+     "目的状语"
+    ]
+   ]
+  },
+  "tokit": {
+   "pos": "prep",
+   "role": "去的地方：厨房",
+   "scene": "",
+   "links": [
+    [
+     "went",
+     "修饰"
+    ]
+   ]
+  },
+  "help": {
+   "pos": "verb",
+   "role": "去厨房的目的：帮忙",
+   "scene": "",
+   "links": [
+    [
+     "went",
+     "修饰（目的）"
+    ]
+   ]
+  }
+ },
+ "p4": {
+  "could": {
+   "pos": "aux",
+   "role": "比 can 更客气的请求",
+   "scene": "",
+   "links": [
+    [
+     "you",
+     "主语"
+    ],
+    [
+     "bring",
+     "谓语（后接动词原形）"
+    ]
+   ]
+  },
+  "you": {
+   "pos": "pron",
+   "role": "你：外婆在对外公说话",
+   "scene": "",
+   "links": [
+    [
+     "grandpa",
+     "指代"
+    ],
+    [
+     "could",
+     "主语"
+    ],
+    [
+     "bring",
+     "主语"
+    ]
+   ]
+  },
+  "bring": {
+   "pos": "verb",
+   "role": "带来：请求外公做的事",
+   "scene": "",
+   "links": [
+    [
+     "you",
+     "主语"
+    ],
+    [
+     "wenwen",
+     "间接宾语"
+    ],
+    [
+     "snacks1",
+     "直接宾语"
+    ]
+   ]
+  },
+  "wenwen": {
+   "pos": "noun",
+   "role": "间接宾语：接受零食的人（就是我）",
+   "scene": "",
+   "links": [
+    [
+     "bring",
+     "间接宾语"
+    ],
+    [
+     "her",
+     "被指代"
+    ],
+    [
+     "i",
+     "被指代"
+    ]
+   ]
+  },
+  "her": {
+   "pos": "pron",
+   "role": "她的，指文文",
+   "scene": "",
+   "links": [
+    [
+     "wenwen",
+     "指代"
+    ],
+    [
+     "snacks1",
+     "修饰"
+    ]
+   ]
+  },
+  "snacks1": {
+   "pos": "noun",
+   "role": "直接宾语：文文最喜欢的零食",
+   "scene": "",
+   "links": [
+    [
+     "bring",
+     "直接宾语"
+    ],
+    [
+     "her",
+     "被修饰"
+    ],
+    [
+     "snacks2",
+     "被指代"
+    ]
+   ]
+  },
+  "grandma": {
+   "pos": "noun",
+   "role": "句子主语：外婆",
+   "scene": "",
+   "links": [
+    [
+     "asked",
+     "主语"
+    ]
+   ]
+  },
+  "asked": {
+   "pos": "verb",
+   "role": "两处 asked：外婆请求外公；我问能不能帮忙",
+   "scene": "",
+   "links": [
+    [
+     "grandma",
+     "第一处 asked 的主语"
+    ],
+    [
+     "grandpa",
+     "宾语"
+    ],
+    [
+     "i",
+     "第二处 asked 的主语"
+    ],
+    [
+     "can",
+     "引语内容"
+    ]
+   ]
+  },
+  "grandpa": {
+   "pos": "noun",
+   "role": "被请求的人：外公",
+   "scene": "",
+   "links": [
+    [
+     "asked",
+     "宾语"
+    ],
+    [
+     "you",
+     "被指代"
+    ],
+    [
+     "grandpa2",
+     "被指代"
+    ]
+   ]
+  },
+  "i": {
+   "pos": "pron",
+   "role": "“我”就是文文，三处 I 分别作不同动作的主语",
+   "scene": "",
+   "links": [
+    [
+     "wenwen",
+     "指代"
+    ],
+    [
+     "shared",
+     "主语"
+    ],
+    [
+     "told",
+     "主语"
+    ],
+    [
+     "doing",
+     "主语"
+    ],
+    [
+     "asked",
+     "主语"
+    ]
+   ]
+  },
+  "shared": {
+   "pos": "verb",
+   "role": "分享（share 的过去式）",
+   "scene": "",
+   "links": [
+    [
+     "i",
+     "主语"
+    ],
+    [
+     "snacks2",
+     "宾语"
+    ],
+    [
+     "cousin",
+     "修饰（和谁分享）"
+    ]
+   ]
+  },
+  "snacks2": {
+   "pos": "noun",
+   "role": "被分享的东西",
+   "scene": "",
+   "links": [
+    [
+     "shared",
+     "宾语"
+    ],
+    [
+     "snacks1",
+     "指代"
+    ]
+   ]
+  },
+  "cousin": {
+   "pos": "noun",
+   "role": "一起分享的人：表弟（妹）",
+   "scene": "",
+   "links": [
+    [
+     "shared",
+     "修饰（和谁分享）"
+    ]
+   ]
+  },
+  "and": {
+   "pos": "conj",
+   "role": "连接“我”做的两件事",
+   "scene": "",
+   "links": [
+    [
+     "shared",
+     "并列"
+    ],
+    [
+     "told",
+     "并列"
+    ]
+   ]
+  },
+  "told": {
+   "pos": "verb",
+   "role": "告诉（tell 的过去式）",
+   "scene": "",
+   "links": [
+    [
+     "i",
+     "主语"
+    ],
+    [
+     "grandpa2",
+     "宾语"
+    ],
+    [
+     "aboutsch",
+     "宾语"
+    ]
+   ]
+  },
+  "grandpa2": {
+   "pos": "noun",
+   "role": "被告诉的人：外公",
+   "scene": "",
+   "links": [
+    [
+     "grandpa",
+     "指代"
+    ],
+    [
+     "told",
+     "宾语"
+    ]
+   ]
+  },
+  "aboutsch": {
+   "pos": "phr",
+   "role": "告诉的内容：学校的事",
+   "scene": "",
+   "links": [
+    [
+     "told",
+     "宾语"
+    ]
+   ]
+  },
+  "he": {
+   "pos": "pron",
+   "role": "他，指外公",
+   "scene": "",
+   "links": [
+    [
+     "grandpa2",
+     "指代"
+    ],
+    [
+     "happy",
+     "主语"
+    ]
+   ]
+  },
+  "happy": {
+   "pos": "adj",
+   "role": "外公的心情：高兴",
+   "scene": "",
+   "links": [
+    [
+     "he",
+     "主语"
+    ],
+    [
+     "hear",
+     "修饰（原因）"
+    ]
+   ]
+  },
+  "hear": {
+   "pos": "verb",
+   "role": "高兴的原因：听到我学得好",
+   "scene": "",
+   "links": [
+    [
+     "happy",
+     "修饰（原因）"
+    ],
+    [
+     "doing",
+     "宾语从句"
+    ]
+   ]
+  },
+  "doing": {
+   "pos": "verb",
+   "role": "我在学校表现得好（过去进行时）",
+   "scene": "",
+   "links": [
+    [
+     "i",
+     "主语"
+    ],
+    [
+     "hear",
+     "宾语从句"
+    ],
+    [
+     "atsch",
+     "地点状语"
+    ]
+   ]
+  },
+  "atsch": {
+   "pos": "prep",
+   "role": "表现得好的地点",
+   "scene": "",
+   "links": [
+    [
+     "doing",
+     "修饰"
+    ]
+   ]
+  },
+  "when": {
+   "pos": "conj",
+   "role": "引导时间状语从句",
+   "scene": "",
+   "links": [
+    [
+     "ready",
+     "引导"
+    ],
+    [
+     "asked",
+     "修饰"
+    ]
+   ]
+  },
+  "ready": {
+   "pos": "adj",
+   "role": "从句内容：晚饭准备好了",
+   "scene": "",
+   "links": [
+    [
+     "when",
+     "被引导"
+    ],
+    [
+     "asked",
+     "修饰（时间）"
+    ]
+   ]
+  },
+  "can": {
+   "pos": "aux",
+   "role": "用 Can I …? 主动提出帮忙",
+   "scene": "",
+   "links": [
+    [
+     "i",
+     "主语"
+    ],
+    [
+     "help",
+     "谓语（后接动词原形）"
+    ]
+   ]
+  },
+  "help": {
+   "pos": "verb",
+   "role": "提出的帮忙",
+   "scene": "",
+   "links": [
+    [
+     "can",
+     "被情态动词支配"
+    ],
+    [
+     "asked",
+     "引语内容"
+    ]
+   ]
+  }
+ },
+ "p5": {
+  "you": {
+   "pos": "pron",
+   "role": "你：爸爸在对文文说话",
+   "scene": "",
+   "links": [
+    [
+     "we",
+     "指代（文文，在“我们”之中）"
+    ],
+    [
+     "can",
+     "主语"
+    ],
+    [
+     "set",
+     "主语"
+    ]
+   ]
+  },
+  "can": {
+   "pos": "aux",
+   "role": "表示允许：可以做",
+   "scene": "",
+   "links": [
+    [
+     "you",
+     "主语"
+    ],
+    [
+     "set",
+     "谓语（后接动词原形）"
+    ]
+   ]
+  },
+  "set": {
+   "pos": "verb",
+   "role": "摆（餐具）：爸爸交给我的任务",
+   "scene": "",
+   "links": [
+    [
+     "you",
+     "主语"
+    ],
+    [
+     "can",
+     "被情态动词支配"
+    ]
+   ]
+  },
+  "dadsaid": {
+   "pos": "verb",
+   "role": "说（过去式），主语是爸爸",
+   "scene": "",
+   "links": [
+    [
+     "can",
+     "引语内容"
+    ]
+   ]
+  },
+  "we": {
+   "pos": "pron",
+   "role": "两处 we 都指我们一家，分别作 enjoyed 和 had 的主语",
+   "scene": "",
+   "links": [
+    [
+     "you",
+     "包含（含“你”这个人）"
+    ],
+    [
+     "enjoyed",
+     "第一处 we 的谓语"
+    ],
+    [
+     "had",
+     "第二处 we 的谓语"
+    ],
+    [
+     "us",
+     "被指代"
+    ]
+   ]
+  },
+  "then": {
+   "pos": "adv",
+   "role": "说明先摆桌子，然后吃饭",
+   "scene": "",
+   "links": [
+    [
+     "enjoyed",
+     "修饰"
+    ]
+   ]
+  },
+  "enjoyed": {
+   "pos": "verb",
+   "role": "享用（过去式）",
+   "scene": "",
+   "links": [
+    [
+     "we",
+     "主语"
+    ],
+    [
+     "food",
+     "宾语"
+    ],
+    [
+     "then",
+     "被修饰"
+    ]
+   ]
+  },
+  "food": {
+   "pos": "noun",
+   "role": "被享用的东西：美味的食物",
+   "scene": "",
+   "links": [
+    [
+     "enjoyed",
+     "宾语"
+    ]
+   ]
+  },
+  "mm": {
+   "pos": "interj",
+   "role": "满足的感叹",
+   "scene": "",
+   "links": [
+    [
+     "taste",
+     "修饰"
+    ],
+    [
+     "mumsaid",
+     "引语内容"
+    ]
+   ]
+  },
+  "taste": {
+   "pos": "noun",
+   "role": "妈妈的感叹：家的味道",
+   "scene": "",
+   "links": [
+    [
+     "mm",
+     "被感叹"
+    ],
+    [
+     "mumsaid",
+     "引语内容"
+    ]
+   ]
+  },
+  "mumsaid": {
+   "pos": "verb",
+   "role": "说（过去式），主语是妈妈",
+   "scene": "",
+   "links": [
+    [
+     "taste",
+     "引语内容"
+    ],
+    [
+     "mm",
+     "引语内容"
+    ]
+   ]
+  },
+  "during": {
+   "pos": "prep",
+   "role": "说明笑话是在晚饭期间讲的",
+   "scene": "",
+   "links": [
+    [
+     "told",
+     "修饰（时间）"
+    ],
+    [
+     "had",
+     "修饰（时间）"
+    ]
+   ]
+  },
+  "uncle": {
+   "pos": "noun",
+   "role": "句子主语：舅舅",
+   "scene": "",
+   "links": [
+    [
+     "told",
+     "主语"
+    ]
+   ]
+  },
+  "told": {
+   "pos": "verb",
+   "role": "讲（过去式），tell sb. sth.",
+   "scene": "",
+   "links": [
+    [
+     "uncle",
+     "主语"
+    ],
+    [
+     "us",
+     "间接宾语"
+    ],
+    [
+     "jokes",
+     "直接宾语"
+    ]
+   ]
+  },
+  "us": {
+   "pos": "pron",
+   "role": "我们：听笑话的人",
+   "scene": "",
+   "links": [
+    [
+     "we",
+     "指代"
+    ],
+    [
+     "told",
+     "间接宾语"
+    ]
+   ]
+  },
+  "jokes": {
+   "pos": "noun",
+   "role": "被讲的东西：笑话",
+   "scene": "",
+   "links": [
+    [
+     "told",
+     "直接宾语"
+    ]
+   ]
+  },
+  "and": {
+   "pos": "conj",
+   "role": "连接两个分句",
+   "scene": "",
+   "links": [
+    [
+     "told",
+     "并列"
+    ],
+    [
+     "had",
+     "并列"
+    ]
+   ]
+  },
+  "had": {
+   "pos": "verb",
+   "role": "have a good laugh：痛快笑一场",
+   "scene": "",
+   "links": [
+    [
+     "we",
+     "主语"
+    ],
+    [
+     "and",
+     "被连接"
+    ],
+    [
+     "during",
+     "被修饰"
+    ]
+   ]
+  }
+ },
+ "p6": {
+  "later": {
+   "pos": "adv",
+   "role": "说明时间：几天之后",
+   "scene": "",
+   "links": [
+    [
+     "held",
+     "修饰（时间）"
+    ]
+   ]
+  },
+  "when": {
+   "pos": "conj",
+   "role": "引导时间状语从句",
+   "scene": "",
+   "links": [
+    [
+     "we",
+     "引导"
+    ],
+    [
+     "leaving",
+     "被引导"
+    ]
+   ]
+  },
+  "we": {
+   "pos": "pron",
+   "role": "我们：我和爸爸妈妈",
+   "scene": "",
+   "links": [
+    [
+     "us",
+     "指代（同一批人）"
+    ],
+    [
+     "leaving",
+     "谓语"
+    ]
+   ]
+  },
+  "leaving": {
+   "pos": "verb",
+   "role": "正要离开（过去进行时）",
+   "scene": "",
+   "links": [
+    [
+     "we",
+     "主语"
+    ],
+    [
+     "when",
+     "被引导"
+    ]
+   ]
+  },
+  "grandma": {
+   "pos": "noun",
+   "role": "句子主语：外婆",
+   "scene": "",
+   "links": [
+    [
+     "held",
+     "主语"
+    ],
+    [
+     "asked",
+     "主语"
+    ]
+   ]
+  },
+  "held": {
+   "pos": "verb",
+   "role": "握住（hold 的过去式）",
+   "scene": "",
+   "links": [
+    [
+     "grandma",
+     "主语"
+    ],
+    [
+     "hands",
+     "宾语"
+    ]
+   ]
+  },
+  "hands": {
+   "pos": "noun",
+   "role": "被握住的：我的手",
+   "scene": "",
+   "links": [
+    [
+     "held",
+     "宾语"
+    ]
+   ]
+  },
+  "and": {
+   "pos": "conj",
+   "role": "连接外婆做的两件事",
+   "scene": "",
+   "links": [
+    [
+     "held",
+     "并列"
+    ],
+    [
+     "asked",
+     "并列"
+    ]
+   ]
+  },
+  "asked": {
+   "pos": "verb",
+   "role": "问（过去式）",
+   "scene": "",
+   "links": [
+    [
+     "grandma",
+     "主语"
+    ],
+    [
+     "us",
+     "宾语"
+    ],
+    [
+     "will",
+     "引语内容"
+    ]
+   ]
+  },
+  "us": {
+   "pos": "pron",
+   "role": "宾语：被问的人，指我们一家",
+   "scene": "",
+   "links": [
+    [
+     "we",
+     "指代"
+    ],
+    [
+     "asked",
+     "宾语"
+    ]
+   ]
+  },
+  "will": {
+   "pos": "aux",
+   "role": "询问意愿：你们会……吗",
+   "scene": "",
+   "links": [
+    [
+     "you",
+     "主语"
+    ],
+    [
+     "come",
+     "谓语（后接动词原形）"
+    ]
+   ]
+  },
+  "you": {
+   "pos": "pron",
+   "role": "你们：外婆问的我们一家",
+   "scene": "",
+   "links": [
+    [
+     "us",
+     "指代"
+    ],
+    [
+     "come",
+     "主语"
+    ]
+   ]
+  },
+  "come": {
+   "pos": "verb",
+   "role": "回家，外婆的愿望",
+   "scene": "",
+   "links": [
+    [
+     "you",
+     "主语"
+    ],
+    [
+     "will",
+     "被情态动词支配"
+    ],
+    [
+     "often",
+     "被修饰"
+    ]
+   ]
+  },
+  "often": {
+   "pos": "adv",
+   "role": "说明回家的频率：更经常",
+   "scene": "",
+   "links": [
+    [
+     "come",
+     "修饰"
+    ]
+   ]
+  },
+  "mum": {
+   "pos": "noun",
+   "role": "句子主语：妈妈",
+   "scene": "",
+   "links": [
+    [
+     "nodded",
+     "主语"
+    ]
+   ]
+  },
+  "nodded": {
+   "pos": "verb",
+   "role": "点头（过去式），回答外婆",
+   "scene": "",
+   "links": [
+    [
+     "mum",
+     "主语"
+    ],
+    [
+     "tears",
+     "伴随状语"
+    ]
+   ]
+  },
+  "tears": {
+   "pos": "noun",
+   "role": "点头时的神情：含着泪",
+   "scene": "",
+   "links": [
+    [
+     "nodded",
+     "修饰（伴随）"
+    ],
+    [
+     "mum",
+     "属于"
+    ]
+   ]
+  }
+ }
+}

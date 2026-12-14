@@ -1,0 +1,108 @@
+{
+ "ideas": [],
+ "tf": [
+  [
+   "Grandpa and the little cousin waited in the cold wind for the family.",
+   true,
+   "p2"
+  ],
+  [
+   "Grandma helped the family pull their luggage into the house.",
+   false,
+   "p3",
+   "Grandpa helped the family pull their luggage into the house."
+  ],
+  [
+   "Grandma, the aunt and the uncle were busy cooking in the kitchen.",
+   true,
+   "p3"
+  ],
+  [
+   "Wenwen’s parents stayed in the living room while the others cooked.",
+   false,
+   "p3",
+   "Wenwen’s parents went to the kitchen to help."
+  ],
+  [
+   "Grandpa brought Wenwen’s favourite snacks, and Wenwen shared them with a cousin.",
+   true,
+   "p4"
+  ]
+ ],
+ "ex": "课本 1b、1c · 读后练习",
+ "notes": [
+  "The family plans to visit Mum’s hometown",
+  "A long trip ends with a warm welcome",
+  "A busy, happy welcome at the house",
+  "Sharing snacks and offering to help",
+  "A dinner full of food and laughter",
+  "Grandma asks them to come home more often"
+ ],
+ "no": {
+  "tf": "1c 改编"
+ },
+ "more": [
+  {
+   "type": "match",
+   "no": "1b",
+   "q": "Read the story and answer the questions.",
+   "zh": "把课本中的问题和答案配起来。",
+   "pairs": [
+    [
+     "Where did the writer go for the Spring Festival?",
+     "To the village where Wenwen’s grandparents live.",
+     "p2"
+    ],
+    [
+     "What is the name of the writer?",
+     "Wenwen.",
+     "p4"
+    ],
+    [
+     "In the text, what words are used to describe people’s feelings?",
+     "For example, “happy”, “smile”, “laugh” and “tears”.",
+     "p6"
+    ]
+   ]
+  },
+  {
+   "type": "cloze",
+   "no": "1c",
+   "q": "Complete the sentences to see what each family member did to make the home full of love.",
+   "zh": "根据课文选出人物或动作，补全六句话。",
+   "items": [
+    [
+     "Grandpa and my cousin ___ in the cold wind.",
+     "waited for us",
+     "p2"
+    ],
+    [
+     "___ helped us pull our luggage into the house.",
+     "Grandpa",
+     "p3"
+    ],
+    [
+     "Grandma, my aunt, and my uncle ___ in the kitchen.",
+     "were busy cooking dinner",
+     "p3"
+    ],
+    [
+     "___ went to the kitchen to help.",
+     "My parents",
+     "p3"
+    ],
+    [
+     "Grandpa ___ my favourite snacks.",
+     "brought me",
+     "p4"
+    ],
+    [
+     "___ shared the snacks with my cousin.",
+     "I",
+     "p4"
+    ]
+   ],
+   "extra": []
+  }
+ ]
+}

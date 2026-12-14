@@ -1,0 +1,1078 @@
+{
+ "p1": {
+  "once": {
+   "pos": "adv",
+   "role": "从前；曾经",
+   "scene": "",
+   "links": []
+  },
+  "upon": {
+   "pos": "prep",
+   "role": "在……（once upon a time 从前）",
+   "scene": "",
+   "links": []
+  },
+  "a": {
+   "pos": "det",
+   "role": "一（个、只）",
+   "scene": "",
+   "links": []
+  },
+  "time": {
+   "pos": "noun",
+   "role": "时候",
+   "scene": "",
+   "links": []
+  },
+  "there": {
+   "pos": "pron",
+   "role": "（存在句的引导词）",
+   "scene": "",
+   "links": []
+  },
+  "was": {
+   "pos": "verb",
+   "role": "是；有（be 的过去式）",
+   "scene": "",
+   "links": []
+  },
+  "mother": {
+   "pos": "noun",
+   "role": "母亲",
+   "scene": "",
+   "links": []
+  },
+  "duck": {
+   "pos": "noun",
+   "role": "鸭子",
+   "scene": "",
+   "links": []
+  },
+  "she": {
+   "pos": "pron",
+   "role": "她（鸭妈妈）",
+   "scene": "",
+   "links": []
+  },
+  "had": {
+   "pos": "verb",
+   "role": "有（have 的过去式）",
+   "scene": "",
+   "links": []
+  },
+  "six": {
+   "pos": "num",
+   "role": "六",
+   "scene": "",
+   "links": []
+  },
+  "little": {
+   "pos": "adj",
+   "role": "小的",
+   "scene": "",
+   "links": []
+  },
+  "ducklings": {
+   "pos": "noun",
+   "role": "小鸭子（复数）",
+   "scene": "",
+   "links": []
+  },
+  "five": {
+   "pos": "num",
+   "role": "五（只）",
+   "scene": "",
+   "links": []
+  },
+  "of": {
+   "pos": "prep",
+   "role": "……之中的",
+   "scene": "",
+   "links": []
+  },
+  "the": {
+   "pos": "det",
+   "role": "这；那（特指）",
+   "scene": "",
+   "links": []
+  },
+  "were": {
+   "pos": "verb",
+   "role": "是（be 的过去式）",
+   "scene": "",
+   "links": []
+  },
+  "small": {
+   "pos": "adj",
+   "role": "小的",
+   "scene": "",
+   "links": []
+  },
+  "and": {
+   "pos": "conj",
+   "role": "和；又",
+   "scene": "",
+   "links": []
+  },
+  "yellow": {
+   "pos": "adj",
+   "role": "黄色的",
+   "scene": "",
+   "links": []
+  },
+  "but": {
+   "pos": "conj",
+   "role": "但是",
+   "scene": "",
+   "links": []
+  },
+  "last": {
+   "pos": "adj",
+   "role": "最后的",
+   "scene": "",
+   "links": []
+  },
+  "duckling": {
+   "pos": "noun",
+   "role": "小鸭子",
+   "scene": "",
+   "links": []
+  },
+  "big": {
+   "pos": "adj",
+   "role": "大的",
+   "scene": "",
+   "links": []
+  },
+  "grey": {
+   "pos": "adj",
+   "role": "灰色的",
+   "scene": "",
+   "links": []
+  },
+  "he": {
+   "pos": "pron",
+   "role": "他（丑小鸭）",
+   "scene": "",
+   "links": []
+  },
+  "doesnt": {
+   "pos": "verb",
+   "role": "不（does not 的缩写）",
+   "scene": "",
+   "links": []
+  },
+  "look": {
+   "pos": "verb",
+   "role": "看起来",
+   "scene": "",
+   "links": []
+  },
+  "like": {
+   "pos": "prep",
+   "role": "像",
+   "scene": "",
+   "links": []
+  },
+  "us": {
+   "pos": "pron",
+   "role": "我们（宾格）",
+   "scene": "",
+   "links": []
+  },
+  "what": {
+   "pos": "det",
+   "role": "多么（感叹）",
+   "scene": "",
+   "links": []
+  },
+  "an": {
+   "pos": "det",
+   "role": "一（只）",
+   "scene": "",
+   "links": []
+  },
+  "ugly": {
+   "pos": "adj",
+   "role": "丑的",
+   "scene": "",
+   "links": []
+  },
+  "other": {
+   "pos": "adj",
+   "role": "其他的",
+   "scene": "",
+   "links": []
+  },
+  "said": {
+   "pos": "verb",
+   "role": "说（say 的过去式）",
+   "scene": "",
+   "links": []
+  },
+  "thats": {
+   "pos": "pron",
+   "role": "那是（that is 的缩写）",
+   "scene": "",
+   "links": []
+  },
+  "not": {
+   "pos": "adv",
+   "role": "不",
+   "scene": "",
+   "links": []
+  },
+  "nice": {
+   "pos": "adj",
+   "role": "友好的；好的",
+   "scene": "",
+   "links": []
+  },
+  "motherduck": {
+   "pos": "noun",
+   "role": "鸭妈妈",
+   "scene": "",
+   "links": []
+  },
+  "hes": {
+   "pos": "pron",
+   "role": "他是（he is 的缩写）",
+   "scene": "",
+   "links": []
+  },
+  "still": {
+   "pos": "adv",
+   "role": "仍然；还是",
+   "scene": "",
+   "links": []
+  },
+  "us2": {
+   "pos": "pron",
+   "role": "我们（鸭子）",
+   "scene": "",
+   "links": []
+  }
+ },
+ "p2": {
+  "at": {
+   "pos": "prep",
+   "role": "在",
+   "scene": "",
+   "links": []
+  },
+  "the": {
+   "pos": "det",
+   "role": "这；那（特指）",
+   "scene": "",
+   "links": []
+  },
+  "river": {
+   "pos": "noun",
+   "role": "河",
+   "scene": "",
+   "links": []
+  },
+  "ugly": {
+   "pos": "adj",
+   "role": "丑的",
+   "scene": "",
+   "links": []
+  },
+  "duckling": {
+   "pos": "noun",
+   "role": "小鸭子",
+   "scene": "",
+   "links": []
+  },
+  "swam": {
+   "pos": "verb",
+   "role": "游泳（swim 的过去式）",
+   "scene": "",
+   "links": []
+  },
+  "well": {
+   "pos": "adv",
+   "role": "好地",
+   "scene": "",
+   "links": []
+  },
+  "just": {
+   "pos": "adv",
+   "role": "正好；完全",
+   "scene": "",
+   "links": []
+  },
+  "like": {
+   "pos": "prep",
+   "role": "像",
+   "scene": "",
+   "links": []
+  },
+  "all": {
+   "pos": "det",
+   "role": "所有的",
+   "scene": "",
+   "links": []
+  },
+  "other": {
+   "pos": "adj",
+   "role": "其他的",
+   "scene": "",
+   "links": []
+  },
+  "ducklings": {
+   "pos": "noun",
+   "role": "小鸭子（复数）",
+   "scene": "",
+   "links": []
+  },
+  "but2": {
+   "pos": "conj",
+   "role": "但是",
+   "scene": "",
+   "links": []
+  },
+  "still": {
+   "pos": "adv",
+   "role": "仍然；还是",
+   "scene": "",
+   "links": []
+  },
+  "laughed": {
+   "pos": "verb",
+   "role": "笑（laugh 的过去式）",
+   "scene": "",
+   "links": []
+  },
+  "at2": {
+   "pos": "prep",
+   "role": "（laugh at 嘲笑）",
+   "scene": "",
+   "links": []
+  },
+  "him": {
+   "pos": "pron",
+   "role": "他（宾格）",
+   "scene": "",
+   "links": []
+  },
+  "and": {
+   "pos": "conj",
+   "role": "和；又",
+   "scene": "",
+   "links": []
+  },
+  "told": {
+   "pos": "verb",
+   "role": "告诉；叫（tell 的过去式）",
+   "scene": "",
+   "links": []
+  },
+  "to": {
+   "pos": "part",
+   "role": "（不定式符号）",
+   "scene": "",
+   "links": []
+  },
+  "go": {
+   "pos": "verb",
+   "role": "走；离开",
+   "scene": "",
+   "links": []
+  },
+  "away": {
+   "pos": "adv",
+   "role": "离开；走开",
+   "scene": "",
+   "links": []
+  },
+  "it": {
+   "pos": "pron",
+   "role": "这（指被嘲笑、被赶走这件事）",
+   "scene": "",
+   "links": []
+  },
+  "made": {
+   "pos": "verb",
+   "role": "使（make 的过去式）",
+   "scene": "",
+   "links": []
+  },
+  "poor": {
+   "pos": "adj",
+   "role": "可怜的",
+   "scene": "",
+   "links": []
+  },
+  "very": {
+   "pos": "adv",
+   "role": "非常",
+   "scene": "",
+   "links": []
+  },
+  "sad": {
+   "pos": "adj",
+   "role": "难过的",
+   "scene": "",
+   "links": []
+  },
+  "so": {
+   "pos": "conj",
+   "role": "所以",
+   "scene": "",
+   "links": []
+  },
+  "he2": {
+   "pos": "pron",
+   "role": "他（丑小鸭）",
+   "scene": "",
+   "links": []
+  },
+  "decided": {
+   "pos": "verb",
+   "role": "决定（decide 的过去式）",
+   "scene": "",
+   "links": []
+  },
+  "search": {
+   "pos": "verb",
+   "role": "寻找（search for）",
+   "scene": "",
+   "links": []
+  },
+  "for": {
+   "pos": "prep",
+   "role": "（search for 寻找）",
+   "scene": "",
+   "links": []
+  },
+  "a": {
+   "pos": "det",
+   "role": "一（个、只）",
+   "scene": "",
+   "links": []
+  },
+  "new": {
+   "pos": "adj",
+   "role": "新的",
+   "scene": "",
+   "links": []
+  },
+  "home": {
+   "pos": "noun",
+   "role": "家",
+   "scene": "",
+   "links": []
+  },
+  "he": {
+   "pos": "pron",
+   "role": "他（丑小鸭）",
+   "scene": "",
+   "links": []
+  },
+  "met": {
+   "pos": "verb",
+   "role": "遇见（meet 的过去式）",
+   "scene": "",
+   "links": []
+  },
+  "many": {
+   "pos": "det",
+   "role": "许多",
+   "scene": "",
+   "links": []
+  },
+  "birds": {
+   "pos": "noun",
+   "role": "鸟（复数）",
+   "scene": "",
+   "links": []
+  },
+  "but": {
+   "pos": "conj",
+   "role": "但是",
+   "scene": "",
+   "links": []
+  },
+  "of": {
+   "pos": "prep",
+   "role": "……之中的",
+   "scene": "",
+   "links": []
+  },
+  "them": {
+   "pos": "pron",
+   "role": "他们（宾格，指那些鸟）",
+   "scene": "",
+   "links": []
+  },
+  "thought": {
+   "pos": "verb",
+   "role": "认为（think 的过去式）",
+   "scene": "",
+   "links": []
+  },
+  "that": {
+   "pos": "conj",
+   "role": "（引出宾语从句）",
+   "scene": "",
+   "links": []
+  },
+  "was": {
+   "pos": "verb",
+   "role": "是；有（be 的过去式）",
+   "scene": "",
+   "links": []
+  },
+  "too": {
+   "pos": "adv",
+   "role": "也",
+   "scene": "",
+   "links": []
+  },
+  "they": {
+   "pos": "pron",
+   "role": "他们（那些鸟）",
+   "scene": "",
+   "links": []
+  },
+  "did": {
+   "pos": "verb",
+   "role": "（助动词，构成一般过去时的否定）",
+   "scene": "",
+   "links": []
+  },
+  "not": {
+   "pos": "adv",
+   "role": "不",
+   "scene": "",
+   "links": []
+  },
+  "want": {
+   "pos": "verb",
+   "role": "想要",
+   "scene": "",
+   "links": []
+  },
+  "live": {
+   "pos": "verb",
+   "role": "生活；居住",
+   "scene": "",
+   "links": []
+  },
+  "with": {
+   "pos": "prep",
+   "role": "和……一起",
+   "scene": "",
+   "links": []
+  },
+  "them2": {
+   "pos": "pron",
+   "role": "他们（那些鸟自己）",
+   "scene": "",
+   "links": []
+  }
+ },
+ "p3": {
+  "one": {
+   "pos": "det",
+   "role": "某一（one day 有一天）",
+   "scene": "",
+   "links": []
+  },
+  "day": {
+   "pos": "noun",
+   "role": "天",
+   "scene": "",
+   "links": []
+  },
+  "the": {
+   "pos": "det",
+   "role": "这；那（特指）",
+   "scene": "",
+   "links": []
+  },
+  "duckling": {
+   "pos": "noun",
+   "role": "小鸭子",
+   "scene": "",
+   "links": []
+  },
+  "met": {
+   "pos": "verb",
+   "role": "遇见（meet 的过去式）",
+   "scene": "",
+   "links": []
+  },
+  "a": {
+   "pos": "det",
+   "role": "一（个、只）",
+   "scene": "",
+   "links": []
+  },
+  "cat": {
+   "pos": "noun",
+   "role": "猫",
+   "scene": "",
+   "links": []
+  },
+  "and": {
+   "pos": "conj",
+   "role": "和；又",
+   "scene": "",
+   "links": []
+  },
+  "hen": {
+   "pos": "noun",
+   "role": "母鸡",
+   "scene": "",
+   "links": []
+  },
+  "may": {
+   "pos": "verb",
+   "role": "可以（请求许可）",
+   "scene": "",
+   "links": []
+  },
+  "i": {
+   "pos": "pron",
+   "role": "我",
+   "scene": "",
+   "links": []
+  },
+  "stay": {
+   "pos": "verb",
+   "role": "待；住下",
+   "scene": "",
+   "links": []
+  },
+  "with": {
+   "pos": "prep",
+   "role": "和……一起",
+   "scene": "",
+   "links": []
+  },
+  "you": {
+   "pos": "pron",
+   "role": "你们",
+   "scene": "",
+   "links": []
+  },
+  "he3": {
+   "pos": "pron",
+   "role": "他（丑小鸭）",
+   "scene": "",
+   "links": []
+  },
+  "asked": {
+   "pos": "verb",
+   "role": "问（ask 的过去式）",
+   "scene": "",
+   "links": []
+  },
+  "hopefully": {
+   "pos": "adv",
+   "role": "满怀希望地",
+   "scene": "",
+   "links": []
+  },
+  "but2": {
+   "pos": "conj",
+   "role": "但是",
+   "scene": "",
+   "links": []
+  },
+  "two": {
+   "pos": "num",
+   "role": "两（只）",
+   "scene": "",
+   "links": []
+  },
+  "animals": {
+   "pos": "noun",
+   "role": "动物（复数）",
+   "scene": "",
+   "links": []
+  },
+  "said3": {
+   "pos": "verb",
+   "role": "说（say 的过去式）",
+   "scene": "",
+   "links": []
+  },
+  "no": {
+   "pos": "noun",
+   "role": "不（said no 拒绝）",
+   "scene": "",
+   "links": []
+  },
+  "they3": {
+   "pos": "pron",
+   "role": "它们（猫和母鸡）",
+   "scene": "",
+   "links": []
+  },
+  "did": {
+   "pos": "verb",
+   "role": "（助动词，构成一般过去时的否定）",
+   "scene": "",
+   "links": []
+  },
+  "not": {
+   "pos": "adv",
+   "role": "不",
+   "scene": "",
+   "links": []
+  },
+  "like3": {
+   "pos": "verb",
+   "role": "喜欢",
+   "scene": "",
+   "links": []
+  },
+  "him": {
+   "pos": "pron",
+   "role": "他（宾格）",
+   "scene": "",
+   "links": []
+  },
+  "because": {
+   "pos": "conj",
+   "role": "因为",
+   "scene": "",
+   "links": []
+  },
+  "could": {
+   "pos": "verb",
+   "role": "能（can 的过去式）",
+   "scene": "",
+   "links": []
+  },
+  "purr": {
+   "pos": "verb",
+   "role": "（猫）打呼噜",
+   "scene": "",
+   "links": []
+  },
+  "or": {
+   "pos": "conj",
+   "role": "或；也不（用在否定句里）",
+   "scene": "",
+   "links": []
+  },
+  "lay": {
+   "pos": "verb",
+   "role": "下（蛋）",
+   "scene": "",
+   "links": []
+  },
+  "eggs": {
+   "pos": "noun",
+   "role": "蛋（复数）",
+   "scene": "",
+   "links": []
+  }
+ },
+ "p4": {
+  "some": {
+   "pos": "det",
+   "role": "几（个）；一些",
+   "scene": "",
+   "links": []
+  },
+  "days": {
+   "pos": "noun",
+   "role": "天（复数）",
+   "scene": "",
+   "links": []
+  },
+  "later": {
+   "pos": "adv",
+   "role": "……以后",
+   "scene": "",
+   "links": []
+  },
+  "the": {
+   "pos": "det",
+   "role": "这；那（特指）",
+   "scene": "",
+   "links": []
+  },
+  "ugly": {
+   "pos": "adj",
+   "role": "丑的",
+   "scene": "",
+   "links": []
+  },
+  "duckling": {
+   "pos": "noun",
+   "role": "小鸭子",
+   "scene": "",
+   "links": []
+  },
+  "came": {
+   "pos": "verb",
+   "role": "来（come 的过去式）",
+   "scene": "",
+   "links": []
+  },
+  "to4": {
+   "pos": "prep",
+   "role": "到",
+   "scene": "",
+   "links": []
+  },
+  "a": {
+   "pos": "det",
+   "role": "一（个、只）",
+   "scene": "",
+   "links": []
+  },
+  "lake": {
+   "pos": "noun",
+   "role": "湖",
+   "scene": "",
+   "links": []
+  },
+  "there4": {
+   "pos": "adv",
+   "role": "在那里",
+   "scene": "",
+   "links": []
+  },
+  "he4": {
+   "pos": "pron",
+   "role": "他（丑小鸭）",
+   "scene": "",
+   "links": []
+  },
+  "saw": {
+   "pos": "verb",
+   "role": "看见（see 的过去式）",
+   "scene": "",
+   "links": []
+  },
+  "three": {
+   "pos": "num",
+   "role": "三（只）",
+   "scene": "",
+   "links": []
+  },
+  "beautiful": {
+   "pos": "adj",
+   "role": "美丽的",
+   "scene": "",
+   "links": []
+  },
+  "swans": {
+   "pos": "noun",
+   "role": "天鹅（复数）",
+   "scene": "",
+   "links": []
+  },
+  "with4": {
+   "pos": "prep",
+   "role": "有；带着",
+   "scene": "",
+   "links": []
+  },
+  "long": {
+   "pos": "adj",
+   "role": "长的",
+   "scene": "",
+   "links": []
+  },
+  "necks": {
+   "pos": "noun",
+   "role": "脖子（复数）",
+   "scene": "",
+   "links": []
+  },
+  "and": {
+   "pos": "conj",
+   "role": "和；又",
+   "scene": "",
+   "links": []
+  },
+  "white": {
+   "pos": "adj",
+   "role": "白色的",
+   "scene": "",
+   "links": []
+  },
+  "feathers": {
+   "pos": "noun",
+   "role": "羽毛（复数）",
+   "scene": "",
+   "links": []
+  },
+  "i4": {
+   "pos": "pron",
+   "role": "我（丑小鸭）",
+   "scene": "",
+   "links": []
+  },
+  "wish": {
+   "pos": "verb",
+   "role": "希望；但愿（一般现在时）",
+   "scene": "",
+   "links": []
+  },
+  "looked": {
+   "pos": "verb",
+   "role": "看起来（wish 后面用过去式）",
+   "scene": "",
+   "links": []
+  },
+  "like": {
+   "pos": "prep",
+   "role": "像",
+   "scene": "",
+   "links": []
+  },
+  "you4": {
+   "pos": "pron",
+   "role": "你们（天鹅）",
+   "scene": "",
+   "links": []
+  },
+  "cried": {
+   "pos": "verb",
+   "role": "喊；叫（cry 的过去式）",
+   "scene": "",
+   "links": []
+  },
+  "my": {
+   "pos": "det",
+   "role": "我的",
+   "scene": "",
+   "links": []
+  },
+  "friend": {
+   "pos": "noun",
+   "role": "朋友",
+   "scene": "",
+   "links": []
+  },
+  "you5": {
+   "pos": "pron",
+   "role": "你（丑小鸭）",
+   "scene": "",
+   "links": []
+  },
+  "do": {
+   "pos": "verb",
+   "role": "确实（加强语气）",
+   "scene": "",
+   "links": []
+  },
+  "look4": {
+   "pos": "verb",
+   "role": "看起来",
+   "scene": "",
+   "links": []
+  },
+  "us4": {
+   "pos": "pron",
+   "role": "我们（天鹅）",
+   "scene": "",
+   "links": []
+  },
+  "lookimp": {
+   "pos": "verb",
+   "role": "看（祈使句）",
+   "scene": "",
+   "links": []
+  },
+  "in": {
+   "pos": "prep",
+   "role": "在……里",
+   "scene": "",
+   "links": []
+  },
+  "water": {
+   "pos": "noun",
+   "role": "水",
+   "scene": "",
+   "links": []
+  },
+  "one4": {
+   "pos": "pron",
+   "role": "一只",
+   "scene": "",
+   "links": []
+  },
+  "of": {
+   "pos": "prep",
+   "role": "……之中的",
+   "scene": "",
+   "links": []
+  },
+  "said4": {
+   "pos": "verb",
+   "role": "说（say 的过去式）",
+   "scene": "",
+   "links": []
+  },
+  "thecap4": {
+   "pos": "det",
+   "role": "这；那（特指）",
+   "scene": "",
+   "links": []
+  },
+  "looked2": {
+   "pos": "verb",
+   "role": "看（look 的过去式）",
+   "scene": "",
+   "links": []
+  },
+  "down": {
+   "pos": "adv",
+   "role": "向下",
+   "scene": "",
+   "links": []
+  },
+  "to5": {
+   "pos": "prep",
+   "role": "（to his surprise 让他吃惊的是）",
+   "scene": "",
+   "links": []
+  },
+  "his": {
+   "pos": "det",
+   "role": "他的",
+   "scene": "",
+   "links": []
+  },
+  "surprise": {
+   "pos": "noun",
+   "role": "惊讶（to his surprise 让他吃惊的是）",
+   "scene": "",
+   "links": []
+  },
+  "that": {
+   "pos": "conj",
+   "role": "（引出宾语从句）",
+   "scene": "",
+   "links": []
+  },
+  "was": {
+   "pos": "verb",
+   "role": "是；有（be 的过去式）",
+   "scene": "",
+   "links": []
+  },
+  "swan": {
+   "pos": "noun",
+   "role": "天鹅",
+   "scene": "",
+   "links": []
+  },
+  "too": {
+   "pos": "adv",
+   "role": "也",
+   "scene": "",
+   "links": []
+  }
+ }
+}

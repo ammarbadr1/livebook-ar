@@ -1,0 +1,914 @@
+{
+ "p1": {
+  "on": {
+   "pos": "prep",
+   "role": "在（某一天）",
+   "scene": "",
+   "links": []
+  },
+  "date": {
+   "pos": "noun",
+   "role": "2004 年 12 月 26 日",
+   "scene": "",
+   "links": []
+  },
+  "tilly": {
+   "pos": "noun",
+   "role": "蒂莉·史密斯（人名）",
+   "scene": "",
+   "links": []
+  },
+  "girl": {
+   "pos": "noun",
+   "role": "一个 10 岁的英国女学生",
+   "scene": "",
+   "links": []
+  },
+  "and": {
+   "pos": "conj",
+   "role": "和",
+   "scene": "",
+   "links": []
+  },
+  "family": {
+   "pos": "noun",
+   "role": "她的家人",
+   "scene": "",
+   "links": []
+  },
+  "holiday": {
+   "pos": "phr",
+   "role": "在度假",
+   "scene": "",
+   "links": []
+  },
+  "in": {
+   "pos": "prep",
+   "role": "在（某地）",
+   "scene": "",
+   "links": []
+  },
+  "phuket": {
+   "pos": "noun",
+   "role": "泰国普吉岛",
+   "scene": "",
+   "links": []
+  },
+  "everyone": {
+   "pos": "pron",
+   "role": "每个人",
+   "scene": "",
+   "links": []
+  },
+  "enjoying": {
+   "pos": "verb",
+   "role": "正在享受（过去进行时）",
+   "scene": "",
+   "links": []
+  },
+  "weather": {
+   "pos": "noun",
+   "role": "美好的天气",
+   "scene": "",
+   "links": []
+  },
+  "morning": {
+   "pos": "phr",
+   "role": "那天早上",
+   "scene": "",
+   "links": []
+  },
+  "some1": {
+   "pos": "noun",
+   "role": "一些人",
+   "scene": "",
+   "links": []
+  },
+  "swimming": {
+   "pos": "verb",
+   "role": "正在游泳（过去进行时）",
+   "scene": "",
+   "links": []
+  },
+  "insea": {
+   "pos": "phr",
+   "role": "在海里",
+   "scene": "",
+   "links": []
+  },
+  "and2": {
+   "pos": "conj",
+   "role": "而",
+   "scene": "",
+   "links": []
+  },
+  "some2": {
+   "pos": "pron",
+   "role": "一些人",
+   "scene": "",
+   "links": []
+  },
+  "relaxing": {
+   "pos": "verb",
+   "role": "正在放松（过去进行时）",
+   "scene": "",
+   "links": []
+  },
+  "onbeach": {
+   "pos": "phr",
+   "role": "在沙滩上",
+   "scene": "",
+   "links": []
+  },
+  "but": {
+   "pos": "conj",
+   "role": "但是",
+   "scene": "",
+   "links": []
+  },
+  "while": {
+   "pos": "conj",
+   "role": "当……的时候（引出一直在进行的事）",
+   "scene": "",
+   "links": []
+  },
+  "tilly2": {
+   "pos": "noun",
+   "role": "蒂莉",
+   "scene": "",
+   "links": []
+  },
+  "walking": {
+   "pos": "verb",
+   "role": "正在走（过去进行时）",
+   "scene": "",
+   "links": []
+  },
+  "along": {
+   "pos": "phr",
+   "role": "沿着沙滩",
+   "scene": "",
+   "links": []
+  },
+  "with": {
+   "pos": "phr",
+   "role": "和她的家人一起",
+   "scene": "",
+   "links": []
+  },
+  "she": {
+   "pos": "pron",
+   "role": "她（蒂莉）",
+   "scene": "",
+   "links": []
+  },
+  "noticed": {
+   "pos": "verb",
+   "role": "注意到（notice 的过去式）",
+   "scene": "",
+   "links": []
+  },
+  "strange": {
+   "pos": "noun",
+   "role": "奇怪的事情",
+   "scene": "",
+   "links": []
+  },
+  "froth": {
+   "pos": "noun",
+   "role": "厚厚的白色泡沫",
+   "scene": "",
+   "links": []
+  },
+  "forming": {
+   "pos": "verb",
+   "role": "正在形成（过去进行时）",
+   "scene": "",
+   "links": []
+  },
+  "ontop": {
+   "pos": "phr",
+   "role": "在海浪顶上",
+   "scene": "",
+   "links": []
+  },
+  "next": {
+   "pos": "adv",
+   "role": "接着",
+   "scene": "",
+   "links": []
+  },
+  "she2": {
+   "pos": "pron",
+   "role": "她（蒂莉）",
+   "scene": "",
+   "links": []
+  },
+  "saw": {
+   "pos": "verb",
+   "role": "看见（see 的过去式）",
+   "scene": "",
+   "links": []
+  },
+  "that": {
+   "pos": "conj",
+   "role": "（引出看见的内容）",
+   "scene": "",
+   "links": []
+  },
+  "waves": {
+   "pos": "noun",
+   "role": "海浪",
+   "scene": "",
+   "links": []
+  },
+  "comingin": {
+   "pos": "verb",
+   "role": "正在往岸上涌（过去进行时）",
+   "scene": "",
+   "links": []
+  },
+  "instead": {
+   "pos": "phr",
+   "role": "而不是往外退",
+   "scene": "",
+   "links": []
+  }
+ },
+ "p2": {
+  "justthen": {
+   "pos": "phr",
+   "role": "就在那时",
+   "scene": "",
+   "links": []
+  },
+  "she": {
+   "pos": "pron",
+   "role": "她（蒂莉）",
+   "scene": "",
+   "links": []
+  },
+  "remembered": {
+   "pos": "verb",
+   "role": "想起（remember 的过去式）",
+   "scene": "",
+   "links": []
+  },
+  "important": {
+   "pos": "noun",
+   "role": "重要的事情",
+   "scene": "",
+   "links": []
+  },
+  "before": {
+   "pos": "phr",
+   "role": "两周以前",
+   "scene": "",
+   "links": []
+  },
+  "teacher": {
+   "pos": "noun",
+   "role": "她的地理老师",
+   "scene": "",
+   "links": []
+  },
+  "explained": {
+   "pos": "verb",
+   "role": "（在那之前）讲解过（过去完成时）",
+   "scene": "",
+   "links": []
+  },
+  "that": {
+   "pos": "conj",
+   "role": "（引出讲解的内容）",
+   "scene": "",
+   "links": []
+  },
+  "quakes": {
+   "pos": "noun",
+   "role": "地震",
+   "scene": "",
+   "links": []
+  },
+  "under": {
+   "pos": "phr",
+   "role": "在海底",
+   "scene": "",
+   "links": []
+  },
+  "could": {
+   "pos": "verb",
+   "role": "可能引发",
+   "scene": "",
+   "links": []
+  },
+  "waves": {
+   "pos": "noun",
+   "role": "危险的海浪",
+   "scene": "",
+   "links": []
+  },
+  "called": {
+   "pos": "phr",
+   "role": "叫作海啸",
+   "scene": "",
+   "links": []
+  }
+ },
+ "p3": {
+  "i": {
+   "pos": "pron",
+   "role": "我（蒂莉）",
+   "scene": "",
+   "links": []
+  },
+  "know": {
+   "pos": "verb",
+   "role": "知道",
+   "scene": "",
+   "links": []
+  },
+  "what": {
+   "pos": "phr",
+   "role": "将要发生什么",
+   "scene": "",
+   "links": []
+  },
+  "there": {
+   "pos": "phr",
+   "role": "将会有（根据眼前的迹象说将要发生）",
+   "scene": "",
+   "links": []
+  },
+  "bigwave": {
+   "pos": "noun",
+   "role": "一个大浪",
+   "scene": "",
+   "links": []
+  },
+  "tilly": {
+   "pos": "noun",
+   "role": "蒂莉",
+   "scene": "",
+   "links": []
+  },
+  "cried": {
+   "pos": "verb",
+   "role": "喊道（cry 的过去式）",
+   "scene": "",
+   "links": []
+  },
+  "unfort": {
+   "pos": "adv",
+   "role": "不幸的是",
+   "scene": "",
+   "links": []
+  },
+  "family": {
+   "pos": "noun",
+   "role": "她的家人",
+   "scene": "",
+   "links": []
+  },
+  "didnt": {
+   "pos": "verb",
+   "role": "不相信",
+   "scene": "",
+   "links": []
+  },
+  "her": {
+   "pos": "pron",
+   "role": "她（蒂莉）",
+   "scene": "",
+   "links": []
+  },
+  "and": {
+   "pos": "conj",
+   "role": "并且",
+   "scene": "",
+   "links": []
+  },
+  "wanted": {
+   "pos": "verb",
+   "role": "想要继续",
+   "scene": "",
+   "links": []
+  },
+  "theirwalk": {
+   "pos": "noun",
+   "role": "他们的散步",
+   "scene": "",
+   "links": []
+  },
+  "however": {
+   "pos": "adv",
+   "role": "然而",
+   "scene": "",
+   "links": []
+  },
+  "tilly2": {
+   "pos": "noun",
+   "role": "蒂莉",
+   "scene": "",
+   "links": []
+  },
+  "refused": {
+   "pos": "verb",
+   "role": "不肯迈出",
+   "scene": "",
+   "links": []
+  },
+  "step": {
+   "pos": "phr",
+   "role": "再往前一步",
+   "scene": "",
+   "links": []
+  },
+  "finally": {
+   "pos": "adv",
+   "role": "最后",
+   "scene": "",
+   "links": []
+  },
+  "mother": {
+   "pos": "noun",
+   "role": "她的妈妈",
+   "scene": "",
+   "links": []
+  },
+  "decided": {
+   "pos": "verb",
+   "role": "决定继续",
+   "scene": "",
+   "links": []
+  },
+  "thewalk": {
+   "pos": "noun",
+   "role": "散步",
+   "scene": "",
+   "links": []
+  },
+  "alone": {
+   "pos": "adv",
+   "role": "独自",
+   "scene": "",
+   "links": []
+  },
+  "and2": {
+   "pos": "conj",
+   "role": "而",
+   "scene": "",
+   "links": []
+  },
+  "rest": {
+   "pos": "noun",
+   "role": "她家里其余的人",
+   "scene": "",
+   "links": []
+  },
+  "returned": {
+   "pos": "verb",
+   "role": "回到",
+   "scene": "",
+   "links": []
+  },
+  "hotel": {
+   "pos": "noun",
+   "role": "酒店",
+   "scene": "",
+   "links": []
+  }
+ },
+ "p4": {
+  "back": {
+   "pos": "phr",
+   "role": "回到酒店",
+   "scene": "",
+   "links": []
+  },
+  "father": {
+   "pos": "noun",
+   "role": "蒂莉的爸爸",
+   "scene": "",
+   "links": []
+  },
+  "told": {
+   "pos": "verb",
+   "role": "告诉（tell 的过去式）",
+   "scene": "",
+   "links": []
+  },
+  "guard": {
+   "pos": "noun",
+   "role": "一名保安",
+   "scene": "",
+   "links": []
+  },
+  "about": {
+   "pos": "phr",
+   "role": "关于海啸的事",
+   "scene": "",
+   "links": []
+  },
+  "guard2": {
+   "pos": "noun",
+   "role": "这名保安",
+   "scene": "",
+   "links": []
+  },
+  "shocked": {
+   "pos": "phr",
+   "role": "很震惊",
+   "scene": "",
+   "links": []
+  },
+  "he": {
+   "pos": "pron",
+   "role": "他（保安）",
+   "scene": "",
+   "links": []
+  },
+  "knew": {
+   "pos": "verb",
+   "role": "知道（know 的过去式）",
+   "scene": "",
+   "links": []
+  },
+  "quake": {
+   "pos": "noun",
+   "role": "那场大地震",
+   "scene": "",
+   "links": []
+  },
+  "indo": {
+   "pos": "phr",
+   "role": "在附近的印度尼西亚",
+   "scene": "",
+   "links": []
+  },
+  "it": {
+   "pos": "pron",
+   "role": "这（指那场地震）",
+   "scene": "",
+   "links": []
+  },
+  "meant": {
+   "pos": "verb",
+   "role": "意味着（mean 的过去式）",
+   "scene": "",
+   "links": []
+  },
+  "that": {
+   "pos": "conj",
+   "role": "（引出意味着的内容）",
+   "scene": "",
+   "links": []
+  },
+  "possible": {
+   "pos": "phr",
+   "role": "可能会有海啸",
+   "scene": "",
+   "links": []
+  },
+  "he2": {
+   "pos": "pron",
+   "role": "他（保安）",
+   "scene": "",
+   "links": []
+  },
+  "jumped": {
+   "pos": "phr",
+   "role": "立刻行动起来",
+   "scene": "",
+   "links": []
+  },
+  "rightaway": {
+   "pos": "phr",
+   "role": "马上",
+   "scene": "",
+   "links": []
+  },
+  "and": {
+   "pos": "conj",
+   "role": "并且",
+   "scene": "",
+   "links": []
+  },
+  "rushed": {
+   "pos": "verb",
+   "role": "急忙去让",
+   "scene": "",
+   "links": []
+  },
+  "people": {
+   "pos": "noun",
+   "role": "人们",
+   "scene": "",
+   "links": []
+  },
+  "off": {
+   "pos": "phr",
+   "role": "离开沙滩",
+   "scene": "",
+   "links": []
+  },
+  "everyone": {
+   "pos": "pron",
+   "role": "每个人",
+   "scene": "",
+   "links": []
+  },
+  "panic": {
+   "pos": "verb",
+   "role": "开始惊慌",
+   "scene": "",
+   "links": []
+  },
+  "people2": {
+   "pos": "noun",
+   "role": "人们",
+   "scene": "",
+   "links": []
+  },
+  "screaming": {
+   "pos": "verb",
+   "role": "正在尖叫（过去进行时）",
+   "scene": "",
+   "links": []
+  },
+  "and3": {
+   "pos": "conj",
+   "role": "和",
+   "scene": "",
+   "links": []
+  },
+  "running": {
+   "pos": "verb",
+   "role": "奔跑",
+   "scene": "",
+   "links": []
+  },
+  "fast": {
+   "pos": "phr",
+   "role": "尽可能快地",
+   "scene": "",
+   "links": []
+  },
+  "when": {
+   "pos": "conj",
+   "role": "这时（引出突然发生的事）",
+   "scene": "",
+   "links": []
+  },
+  "they": {
+   "pos": "pron",
+   "role": "他们（这些人）",
+   "scene": "",
+   "links": []
+  },
+  "saw": {
+   "pos": "verb",
+   "role": "看见（see 的过去式）",
+   "scene": "",
+   "links": []
+  },
+  "wall": {
+   "pos": "noun",
+   "role": "一堵巨大的水墙",
+   "scene": "",
+   "links": []
+  },
+  "coming": {
+   "pos": "phr",
+   "role": "从海上涌来",
+   "scene": "",
+   "links": []
+  }
+ },
+ "p5": {
+  "tilly": {
+   "pos": "noun",
+   "role": "蒂莉",
+   "scene": "",
+   "links": []
+  },
+  "right": {
+   "pos": "phr",
+   "role": "是对的",
+   "scene": "",
+   "links": []
+  },
+  "mother": {
+   "pos": "noun",
+   "role": "她的妈妈",
+   "scene": "",
+   "links": []
+  },
+  "was": {
+   "pos": "verb",
+   "role": "是",
+   "scene": "",
+   "links": []
+  },
+  "last": {
+   "pos": "phr",
+   "role": "最后离开的几个人之一",
+   "scene": "",
+   "links": []
+  },
+  "onbeach": {
+   "pos": "phr",
+   "role": "在沙滩上",
+   "scene": "",
+   "links": []
+  },
+  "but": {
+   "pos": "conj",
+   "role": "但是",
+   "scene": "",
+   "links": []
+  },
+  "thankfully": {
+   "pos": "adv",
+   "role": "幸好",
+   "scene": "",
+   "links": []
+  },
+  "family": {
+   "pos": "noun",
+   "role": "她的家人",
+   "scene": "",
+   "links": []
+  },
+  "made": {
+   "pos": "phr",
+   "role": "到了安全的地方",
+   "scene": "",
+   "links": []
+  },
+  "justas": {
+   "pos": "conj",
+   "role": "正好在……的那一刻",
+   "scene": "",
+   "links": []
+  },
+  "water": {
+   "pos": "noun",
+   "role": "海水",
+   "scene": "",
+   "links": []
+  },
+  "hit": {
+   "pos": "verb",
+   "role": "撞上（hit 的过去式）",
+   "scene": "",
+   "links": []
+  },
+  "hotel": {
+   "pos": "noun",
+   "role": "酒店",
+   "scene": "",
+   "links": []
+  },
+  "tsunami": {
+   "pos": "noun",
+   "role": "2004 年的那场海啸",
+   "scene": "",
+   "links": []
+  },
+  "caused": {
+   "pos": "verb",
+   "role": "造成（cause 的过去式）",
+   "scene": "",
+   "links": []
+  },
+  "deaths": {
+   "pos": "noun",
+   "role": "二十多万人死亡",
+   "scene": "",
+   "links": []
+  },
+  "but2": {
+   "pos": "conj",
+   "role": "但是",
+   "scene": "",
+   "links": []
+  },
+  "noone": {
+   "pos": "pron",
+   "role": "没有一个人",
+   "scene": "",
+   "links": []
+  },
+  "onbeach2": {
+   "pos": "phr",
+   "role": "在沙滩上的",
+   "scene": "",
+   "links": []
+  },
+  "died": {
+   "pos": "verb",
+   "role": "死亡（die 的过去式）",
+   "scene": "",
+   "links": []
+  },
+  "thatday": {
+   "pos": "phr",
+   "role": "那天",
+   "scene": "",
+   "links": []
+  }
+ },
+ "p6": {
+  "story": {
+   "pos": "noun",
+   "role": "这个真实的故事",
+   "scene": "",
+   "links": []
+  },
+  "shows": {
+   "pos": "verb",
+   "role": "表明",
+   "scene": "",
+   "links": []
+  },
+  "how": {
+   "pos": "adv",
+   "role": "（引出）怎样……",
+   "scene": "",
+   "links": []
+  },
+  "lesson": {
+   "pos": "noun",
+   "role": "仅仅一节课",
+   "scene": "",
+   "links": []
+  },
+  "mean": {
+   "pos": "verb",
+   "role": "可能意味着",
+   "scene": "",
+   "links": []
+  },
+  "diff": {
+   "pos": "noun",
+   "role": "差别",
+   "scene": "",
+   "links": []
+  },
+  "between": {
+   "pos": "phr",
+   "role": "生与死之间",
+   "scene": "",
+   "links": []
+  },
+  "thanks": {
+   "pos": "phr",
+   "role": "多亏了",
+   "scene": "",
+   "links": []
+  },
+  "knowledge": {
+   "pos": "noun",
+   "role": "她的知识",
+   "scene": "",
+   "links": []
+  },
+  "and": {
+   "pos": "conj",
+   "role": "和",
+   "scene": "",
+   "links": []
+  },
+  "quick": {
+   "pos": "noun",
+   "role": "快速的思考（反应快）",
+   "scene": "",
+   "links": []
+  },
+  "girl": {
+   "pos": "noun",
+   "role": "一个女学生",
+   "scene": "",
+   "links": []
+  },
+  "able": {
+   "pos": "phr",
+   "role": "能够",
+   "scene": "",
+   "links": []
+  },
+  "save": {
+   "pos": "verb",
+   "role": "挽救",
+   "scene": "",
+   "links": []
+  },
+  "lives": {
+   "pos": "noun",
+   "role": "一百多条生命",
+   "scene": "",
+   "links": []
+  }
+ }
+}

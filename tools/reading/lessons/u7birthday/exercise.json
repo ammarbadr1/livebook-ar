@@ -1,0 +1,80 @@
+{
+ "notes": [
+  "Xiaoming: noodles, a family photo and a new tree",
+  "Judy: a party, a cake, gifts and marks on the door"
+ ],
+ "ex": "课本 1c、1d · 读后练习",
+ "more": [
+  {
+   "type": "cloze",
+   "no": "1c",
+   "q": "Complete the birthdays and activities.",
+   "zh": "补全两位发帖人的生日和活动",
+   "items": [
+    [
+     "Yu Xiaoming’s birthday is on ___.",
+     "13th June",
+     "p1"
+    ],
+    [
+     "Judy Clark’s birthday is on ___.",
+     "28th July",
+     "p2"
+    ],
+    [
+     "Yu Xiaoming eats ___ with eggs and takes a family photo every year.",
+     "birthday noodles",
+     "p1"
+    ],
+    [
+     "This year Xiaoming wants to ___.",
+     "plant a small tree",
+     "p1"
+    ],
+    [
+     "Judy has ___ with her friends. They sing, and she makes a wish and blows out the candles.",
+     "a party",
+     "p2"
+    ],
+    [
+     "After they enjoy the cake, Judy opens ___.",
+     "all her gifts",
+     "p2"
+    ],
+    [
+     "Every year Judy’s father marks her height ___.",
+     "on the door",
+     "p2"
+    ]
+   ]
+  },
+  {
+   "type": "cloze",
+   "no": "1d",
+   "q": "Complete the answers to questions 1–4.",
+   "zh": "根据帖子补全回答",
+   "items": [
+    [
+     "1. Xiaoming eats birthday noodles because long noodles are ___.",
+     "a symbol of long life",
+     "p1"
+    ],
+    [
+     "2. Every year Xiaoming and his family take a photo together ___.",
+     "under the big tree in their village",
+     "p1"
+    ],
+    [
+     "3. Judy likes Xiaoming’s idea of ___ for his 14th birthday.",
+     "planting a tree",
+     "p2"
+    ],
+    [
+     "4. Judy’s mother makes a chocolate cake because it is ___.",
+     "Judy’s favourite",
+     "p2"
+    ]
+   ]
+  }
+ ]
+}

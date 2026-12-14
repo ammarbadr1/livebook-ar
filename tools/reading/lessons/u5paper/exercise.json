@@ -1,0 +1,115 @@
+{
+ "ideas": [
+  [
+   "p1",
+   "Introduction to the topic"
+  ],
+  [
+   "p2",
+   "Early materials to write on"
+  ],
+  [
+   "p3",
+   "Cai Lun’s creative idea"
+  ],
+  [
+   "p4",
+   "Cai Lun’s experiment"
+  ],
+  [
+   "p5",
+   "How paper changed the world"
+  ]
+ ],
+ "tf": [],
+ "ex": "课本 1b–1e · 读后练习",
+ "no": {
+  "ideas": "1b"
+ },
+ "more": [
+  {
+   "type": "match",
+   "no": "1c",
+   "q": "Match each pronoun with the words it refers back to in its paragraph.",
+   "zh": "在各自段落中，找出代词所指的原文",
+   "pairs": [
+    [
+     "It, more than any other invention … (¶1)",
+     "one invention—papermaking (¶1)",
+     "p1"
+    ],
+    [
+     "It first spread … (¶5)",
+     "the papermaking technique (¶5)",
+     "p5"
+    ],
+    [
+     "it led to … (¶5)",
+     "the use of paper and printing came together (¶5)",
+     "p5"
+    ],
+    [
+     "This resulted in … (¶5)",
+     "a rapid increase in the number of books (¶5)",
+     "p5"
+    ]
+   ]
+  },
+  {
+   "type": "match",
+   "no": "1d",
+   "q": "Compare the earlier writing materials with Cai Lun’s paper.",
+   "zh": "给课本表格的四个格子找到各自的答案",
+   "pairs": [
+    [
+     "Before Cai Lun · What was it like?",
+     "Difficult to use and store, or very expensive.",
+     "p2"
+    ],
+    [
+     "Before Cai Lun · What was used to make it?",
+     "Animal bones, bronze ware, stones, wood, bamboo and silk. Early paper was made from jute.",
+     "p2"
+    ],
+    [
+     "Cai Lun’s paper · What was it like?",
+     "Soft, light, easy to make and use, and cheap.",
+     "p4"
+    ],
+    [
+     "Cai Lun’s paper · What was used to make it?",
+     "Bark, certain plants, and old clothes.",
+     "p3"
+    ]
+   ]
+  },
+  {
+   "type": "match",
+   "no": "1e",
+   "q": "Put the sentences in order.",
+   "zh": "把 A–D 四个步骤放到正确的位置，再用自己的话复述",
+   "pairs": [
+    [
+     "First",
+     "B. All the ingredients were mixed and boiled in water.",
+     "p4"
+    ],
+    [
+     "Then",
+     "A. The material was beaten, cut up, and mixed with water.",
+     "p4"
+    ],
+    [
+     "Next",
+     "D. The liquid was poured over a bamboo screen, leaving just the fibre.",
+     "p4"
+    ],
+    [
+     "Finally",
+     "C. The fibre was dried and pressed to form paper.",
+     "p4"
+    ]
+   ]
+  }
+ ]
+}

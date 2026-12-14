@@ -1,0 +1,412 @@
+{
+ "p1": {
+  "thanks": {
+   "pos": "phr",
+   "role": "谢谢……、为……感谢",
+   "scene": "",
+   "links": []
+  },
+  "email": {
+   "pos": "noun",
+   "role": "你的电子邮件",
+   "scene": "",
+   "links": []
+  },
+  "toanswer": {
+   "pos": "verb",
+   "role": "为了回答（不定式）",
+   "scene": "",
+   "links": []
+  },
+  "question": {
+   "pos": "noun",
+   "role": "你的问题",
+   "scene": "",
+   "links": []
+  },
+  "school": {
+   "pos": "noun",
+   "role": "我的新学校",
+   "scene": "",
+   "links": []
+  },
+  "is": {
+   "pos": "verb",
+   "role": "是",
+   "scene": "",
+   "links": []
+  },
+  "great": {
+   "pos": "adj",
+   "role": "很棒的",
+   "scene": "",
+   "links": []
+  },
+  "its": {
+   "pos": "phr",
+   "role": "它是（it is）",
+   "scene": "",
+   "links": []
+  },
+  "beautiful": {
+   "pos": "adj",
+   "role": "非常美丽的",
+   "scene": "",
+   "links": []
+  },
+  "thereare": {
+   "pos": "phr",
+   "role": "有（there be）",
+   "scene": "",
+   "links": []
+  },
+  "buildings": {
+   "pos": "noun",
+   "role": "许多现代的楼",
+   "scene": "",
+   "links": []
+  }
+ },
+ "p2": {
+  "theres": {
+   "pos": "phr",
+   "role": "有（there is）",
+   "scene": "",
+   "links": []
+  },
+  "field": {
+   "pos": "noun",
+   "role": "一个大操场",
+   "scene": "",
+   "links": []
+  },
+  "nextto": {
+   "pos": "prep",
+   "role": "紧挨着、在……旁边",
+   "scene": "",
+   "links": []
+  },
+  "tch": {
+   "pos": "noun",
+   "role": "教师楼",
+   "scene": "",
+   "links": []
+  },
+  "students": {
+   "pos": "noun",
+   "role": "所有的学生",
+   "scene": "",
+   "links": []
+  },
+  "go": {
+   "pos": "verb",
+   "role": "去",
+   "scene": "",
+   "links": []
+  },
+  "there1": {
+   "pos": "adv",
+   "role": "那里（操场）",
+   "scene": "",
+   "links": []
+  },
+  "and": {
+   "pos": "conj",
+   "role": "并且",
+   "scene": "",
+   "links": []
+  },
+  "doex": {
+   "pos": "phr",
+   "role": "做操、锻炼",
+   "scene": "",
+   "links": []
+  },
+  "together": {
+   "pos": "adv",
+   "role": "一起",
+   "scene": "",
+   "links": []
+  },
+  "morning": {
+   "pos": "phr",
+   "role": "在早上",
+   "scene": "",
+   "links": []
+  },
+  "its1": {
+   "pos": "phr",
+   "role": "那真是（it is）",
+   "scene": "",
+   "links": []
+  },
+  "amazing": {
+   "pos": "adj",
+   "role": "令人惊叹的",
+   "scene": "",
+   "links": []
+  },
+  "monday": {
+   "pos": "phr",
+   "role": "每个星期一",
+   "scene": "",
+   "links": []
+  },
+  "we": {
+   "pos": "pron",
+   "role": "我们（全校学生）",
+   "scene": "",
+   "links": []
+  },
+  "raise": {
+   "pos": "phr",
+   "role": "升旗",
+   "scene": "",
+   "links": []
+  },
+  "there2": {
+   "pos": "adv",
+   "role": "在那里（操场）",
+   "scene": "",
+   "links": []
+  },
+  "its2": {
+   "pos": "phr",
+   "role": "这是（it is）",
+   "scene": "",
+   "links": []
+  },
+  "way": {
+   "pos": "noun",
+   "role": "一种特别的方式",
+   "scene": "",
+   "links": []
+  },
+  "start": {
+   "pos": "phr",
+   "role": "开始一周",
+   "scene": "",
+   "links": []
+  }
+ },
+ "p3": {
+  "cbl": {
+   "pos": "noun",
+   "role": "教学楼",
+   "scene": "",
+   "links": []
+  },
+  "is": {
+   "pos": "verb",
+   "role": "是、在",
+   "scene": "",
+   "links": []
+  },
+  "behind": {
+   "pos": "prep",
+   "role": "在……后面",
+   "scene": "",
+   "links": []
+  },
+  "field": {
+   "pos": "noun",
+   "role": "操场",
+   "scene": "",
+   "links": []
+  },
+  "we1": {
+   "pos": "pron",
+   "role": "我们（全班同学）",
+   "scene": "",
+   "links": []
+  },
+  "spend": {
+   "pos": "verb",
+   "role": "度过、花（时间）",
+   "scene": "",
+   "links": []
+  },
+  "most": {
+   "pos": "phr",
+   "role": "大部分时间",
+   "scene": "",
+   "links": []
+  },
+  "inc": {
+   "pos": "phr",
+   "role": "在我们的教室里",
+   "scene": "",
+   "links": []
+  },
+  "its": {
+   "pos": "phr",
+   "role": "它是（it is）",
+   "scene": "",
+   "links": []
+  },
+  "bigclean": {
+   "pos": "adj",
+   "role": "又大又干净",
+   "scene": "",
+   "links": []
+  },
+  "everyweek": {
+   "pos": "phr",
+   "role": "每周",
+   "scene": "",
+   "links": []
+  },
+  "we2": {
+   "pos": "pron",
+   "role": "我们",
+   "scene": "",
+   "links": []
+  },
+  "change": {
+   "pos": "phr",
+   "role": "换座位",
+   "scene": "",
+   "links": []
+  },
+  "thisweek": {
+   "pos": "phr",
+   "role": "这周",
+   "scene": "",
+   "links": []
+  },
+  "i": {
+   "pos": "pron",
+   "role": "我（Peter）",
+   "scene": "",
+   "links": []
+  },
+  "sit": {
+   "pos": "verb",
+   "role": "坐",
+   "scene": "",
+   "links": []
+  },
+  "nextto": {
+   "pos": "prep",
+   "role": "紧挨着",
+   "scene": "",
+   "links": []
+  },
+  "friend": {
+   "pos": "noun",
+   "role": "我最好的朋友",
+   "scene": "",
+   "links": []
+  },
+  "han": {
+   "pos": "noun",
+   "role": "Han Lin（人名）",
+   "scene": "",
+   "links": []
+  }
+ },
+ "p4": {
+  "dh": {
+   "pos": "noun",
+   "role": "食堂",
+   "scene": "",
+   "links": []
+  },
+  "is": {
+   "pos": "verb",
+   "role": "是、在",
+   "scene": "",
+   "links": []
+  },
+  "across": {
+   "pos": "prep",
+   "role": "在……对面",
+   "scene": "",
+   "links": []
+  },
+  "field": {
+   "pos": "noun",
+   "role": "操场",
+   "scene": "",
+   "links": []
+  },
+  "its": {
+   "pos": "phr",
+   "role": "它是（it is）",
+   "scene": "",
+   "links": []
+  },
+  "place": {
+   "pos": "noun",
+   "role": "我最喜欢的地方",
+   "scene": "",
+   "links": []
+  },
+  "because": {
+   "pos": "conj",
+   "role": "因为",
+   "scene": "",
+   "links": []
+  },
+  "thereare": {
+   "pos": "phr",
+   "role": "有（there be）",
+   "scene": "",
+   "links": []
+  },
+  "kinds": {
+   "pos": "noun",
+   "role": "许多种食物",
+   "scene": "",
+   "links": []
+  },
+  "i": {
+   "pos": "pron",
+   "role": "我（Peter）",
+   "scene": "",
+   "links": []
+  },
+  "love": {
+   "pos": "verb",
+   "role": "喜爱",
+   "scene": "",
+   "links": []
+  },
+  "chinese": {
+   "pos": "noun",
+   "role": "中餐",
+   "scene": "",
+   "links": []
+  },
+  "there": {
+   "pos": "adv",
+   "role": "那里（食堂）",
+   "scene": "",
+   "links": []
+  },
+  "they": {
+   "pos": "pron",
+   "role": "他们（食堂的师傅）",
+   "scene": "",
+   "links": []
+  },
+  "make": {
+   "pos": "verb",
+   "role": "做",
+   "scene": "",
+   "links": []
+  },
+  "jiaozi": {
+   "pos": "noun",
+   "role": "美味的饺子",
+   "scene": "",
+   "links": []
+  },
+  "howabout": {
+   "pos": "phr",
+   "role": "你的学校怎么样？",
+   "scene": "",
+   "links": []
+  }
+ }
+}

@@ -1,0 +1,1006 @@
+{
+ "p1": {
+  "since": {
+   "pos": "prep",
+   "role": "自从",
+   "scene": "",
+   "links": []
+  },
+  "beginning": {
+   "pos": "noun",
+   "role": "人类历史的开端",
+   "scene": "",
+   "links": []
+  },
+  "people": {
+   "pos": "noun",
+   "role": "人们",
+   "scene": "",
+   "links": []
+  },
+  "looked": {
+   "pos": "verb",
+   "role": "（一直）抬头看（现在完成时）",
+   "scene": "",
+   "links": []
+  },
+  "stars1": {
+   "pos": "noun",
+   "role": "星星",
+   "scene": "",
+   "links": []
+  },
+  "and1": {
+   "pos": "conj",
+   "role": "并且",
+   "scene": "",
+   "links": []
+  },
+  "wondered": {
+   "pos": "verb",
+   "role": "想知道",
+   "scene": "",
+   "links": []
+  },
+  "whatlike": {
+   "pos": "phr",
+   "role": "它们是什么样子",
+   "scene": "",
+   "links": []
+  },
+  "cultures": {
+   "pos": "noun",
+   "role": "许多古代文化",
+   "scene": "",
+   "links": []
+  },
+  "believed": {
+   "pos": "verb",
+   "role": "相信，认为",
+   "scene": "",
+   "links": []
+  },
+  "that1": {
+   "pos": "conj",
+   "role": "（引导宾语从句）",
+   "scene": "",
+   "links": []
+  },
+  "points": {
+   "pos": "noun",
+   "role": "这些光点",
+   "scene": "",
+   "links": []
+  },
+  "werefrom": {
+   "pos": "phr",
+   "role": "来自",
+   "scene": "",
+   "links": []
+  },
+  "gods": {
+   "pos": "noun",
+   "role": "神",
+   "scene": "",
+   "links": []
+  },
+  "or": {
+   "pos": "conj",
+   "role": "或者",
+   "scene": "",
+   "links": []
+  },
+  "worlds": {
+   "pos": "noun",
+   "role": "其他神秘的世界",
+   "scene": "",
+   "links": []
+  },
+  "however": {
+   "pos": "adv",
+   "role": "然而",
+   "scene": "",
+   "links": []
+  },
+  "as": {
+   "pos": "conj",
+   "role": "随着",
+   "scene": "",
+   "links": []
+  },
+  "science": {
+   "pos": "noun",
+   "role": "科学技术",
+   "scene": "",
+   "links": []
+  },
+  "developed": {
+   "pos": "verb",
+   "role": "发展",
+   "scene": "",
+   "links": []
+  },
+  "we1": {
+   "pos": "pron",
+   "role": "我们（人类）",
+   "scene": "",
+   "links": []
+  },
+  "learnt": {
+   "pos": "verb",
+   "role": "得知（learn 的过去式）",
+   "scene": "",
+   "links": []
+  },
+  "truth": {
+   "pos": "noun",
+   "role": "关于恒星的真相",
+   "scene": "",
+   "links": []
+  },
+  "they1": {
+   "pos": "pron",
+   "role": "它们（恒星）",
+   "scene": "",
+   "links": []
+  },
+  "are1": {
+   "pos": "verb",
+   "role": "是",
+   "scene": "",
+   "links": []
+  },
+  "places": {
+   "pos": "noun",
+   "role": "真实存在的地方",
+   "scene": "",
+   "links": []
+  },
+  "like": {
+   "pos": "phr",
+   "role": "像我们自己的太阳",
+   "scene": "",
+   "links": []
+  },
+  "and2": {
+   "pos": "conj",
+   "role": "而且",
+   "scene": "",
+   "links": []
+  },
+  "they2": {
+   "pos": "pron",
+   "role": "它们（恒星）",
+   "scene": "",
+   "links": []
+  },
+  "are2": {
+   "pos": "verb",
+   "role": "是",
+   "scene": "",
+   "links": []
+  },
+  "farther": {
+   "pos": "phr",
+   "role": "比……更远（far 的比较级）",
+   "scene": "",
+   "links": []
+  },
+  "anyone": {
+   "pos": "phr",
+   "role": "任何人想象的",
+   "scene": "",
+   "links": []
+  },
+  "this": {
+   "pos": "pron",
+   "role": "这（指上面说的这些）",
+   "scene": "",
+   "links": []
+  },
+  "raises": {
+   "pos": "phr",
+   "role": "引出这个问题",
+   "scene": "",
+   "links": []
+  },
+  "can": {
+   "pos": "phr",
+   "role": "我们能去……吗",
+   "scene": "",
+   "links": []
+  },
+  "stars2": {
+   "pos": "noun",
+   "role": "恒星",
+   "scene": "",
+   "links": []
+  },
+  "oneday": {
+   "pos": "phr",
+   "role": "有一天（将来）",
+   "scene": "",
+   "links": []
+  }
+ },
+ "p2": {
+  "object": {
+   "pos": "noun",
+   "role": "人造物体",
+   "scene": "",
+   "links": []
+  },
+  "which": {
+   "pos": "pron",
+   "role": "（引导定语从句，指这个人造物体）",
+   "scene": "",
+   "links": []
+  },
+  "travelled": {
+   "pos": "verb",
+   "role": "已经飞行（现在完成时）",
+   "scene": "",
+   "links": []
+  },
+  "farthest": {
+   "pos": "adv",
+   "role": "最远（far 的最高级）",
+   "scene": "",
+   "links": []
+  },
+  "from1": {
+   "pos": "phr",
+   "role": "离地球",
+   "scene": "",
+   "links": []
+  },
+  "is1": {
+   "pos": "verb",
+   "role": "是",
+   "scene": "",
+   "links": []
+  },
+  "v1": {
+   "pos": "noun",
+   "role": "旅行者 1 号（探测器）",
+   "scene": "",
+   "links": []
+  },
+  "this": {
+   "pos": "noun",
+   "role": "这个航天器",
+   "scene": "",
+   "links": []
+  },
+  "launched": {
+   "pos": "verb",
+   "role": "被发射（被动）",
+   "scene": "",
+   "links": []
+  },
+  "in1977": {
+   "pos": "phr",
+   "role": "在 1977 年",
+   "scene": "",
+   "links": []
+  },
+  "incase": {
+   "pos": "conj",
+   "role": "万一，以防",
+   "scene": "",
+   "links": []
+  },
+  "v1b": {
+   "pos": "noun",
+   "role": "旅行者 1 号",
+   "scene": "",
+   "links": []
+  },
+  "found": {
+   "pos": "verb",
+   "role": "被发现（被动）",
+   "scene": "",
+   "links": []
+  },
+  "by": {
+   "pos": "prep",
+   "role": "被（引出动作的发出者）",
+   "scene": "",
+   "links": []
+  },
+  "alien": {
+   "pos": "noun",
+   "role": "外星生命",
+   "scene": "",
+   "links": []
+  },
+  "record": {
+   "pos": "noun",
+   "role": "一张特别的唱片",
+   "scene": "",
+   "links": []
+  },
+  "with": {
+   "pos": "prep",
+   "role": "带有",
+   "scene": "",
+   "links": []
+  },
+  "sounds": {
+   "pos": "noun",
+   "role": "声音和图片",
+   "scene": "",
+   "links": []
+  },
+  "from2": {
+   "pos": "phr",
+   "role": "来自地球的",
+   "scene": "",
+   "links": []
+  },
+  "carried": {
+   "pos": "verb",
+   "role": "被携带（被动）",
+   "scene": "",
+   "links": []
+  },
+  "onboard": {
+   "pos": "phr",
+   "role": "在（航天器）上",
+   "scene": "",
+   "links": []
+  },
+  "it": {
+   "pos": "pron",
+   "role": "它（这张唱片）",
+   "scene": "",
+   "links": []
+  },
+  "shows": {
+   "pos": "verb",
+   "role": "展示",
+   "scene": "",
+   "links": []
+  },
+  "who": {
+   "pos": "phr",
+   "role": "我们是谁",
+   "scene": "",
+   "links": []
+  },
+  "and": {
+   "pos": "conj",
+   "role": "和",
+   "scene": "",
+   "links": []
+  },
+  "where": {
+   "pos": "phr",
+   "role": "我们来自哪里",
+   "scene": "",
+   "links": []
+  },
+  "by2025": {
+   "pos": "phr",
+   "role": "到 2025 年",
+   "scene": "",
+   "links": []
+  },
+  "v1c": {
+   "pos": "noun",
+   "role": "旅行者 1 号",
+   "scene": "",
+   "links": []
+  },
+  "was": {
+   "pos": "verb",
+   "role": "（那时）离",
+   "scene": "",
+   "links": []
+  },
+  "over": {
+   "pos": "adv",
+   "role": "超过",
+   "scene": "",
+   "links": []
+  },
+  "km25": {
+   "pos": "noun",
+   "role": "250 亿千米",
+   "scene": "",
+   "links": []
+  },
+  "from3": {
+   "pos": "phr",
+   "role": "离地球",
+   "scene": "",
+   "links": []
+  },
+  "but": {
+   "pos": "conj",
+   "role": "但是",
+   "scene": "",
+   "links": []
+  },
+  "that": {
+   "pos": "pron",
+   "role": "那（指 250 多亿千米这段距离）",
+   "scene": "",
+   "links": []
+  },
+  "is2": {
+   "pos": "verb",
+   "role": "是",
+   "scene": "",
+   "links": []
+  },
+  "still": {
+   "pos": "adv",
+   "role": "仍然",
+   "scene": "",
+   "links": []
+  },
+  "longway": {
+   "pos": "phr",
+   "role": "离……很远",
+   "scene": "",
+   "links": []
+  },
+  "second": {
+   "pos": "noun",
+   "role": "离地球第二近的恒星",
+   "scene": "",
+   "links": []
+  },
+  "proxima": {
+   "pos": "noun",
+   "role": "比邻星",
+   "scene": "",
+   "links": []
+  },
+  "thatstar": {
+   "pos": "noun",
+   "role": "那颗恒星（比邻星）",
+   "scene": "",
+   "links": []
+  },
+  "is3": {
+   "pos": "verb",
+   "role": "是",
+   "scene": "",
+   "links": []
+  },
+  "ly": {
+   "pos": "noun",
+   "role": "4.2 光年",
+   "scene": "",
+   "links": []
+  },
+  "away": {
+   "pos": "phr",
+   "role": "远——大约",
+   "scene": "",
+   "links": []
+  },
+  "km40": {
+   "pos": "noun",
+   "role": "40 万亿千米",
+   "scene": "",
+   "links": []
+  }
+ },
+ "p3": {
+  "challenge": {
+   "pos": "noun",
+   "role": "探访恒星的挑战",
+   "scene": "",
+   "links": []
+  },
+  "gets": {
+   "pos": "phr",
+   "role": "变得更大（big 的比较级）",
+   "scene": "",
+   "links": []
+  },
+  "for": {
+   "pos": "prep",
+   "role": "对……来说",
+   "scene": "",
+   "links": []
+  },
+  "flights": {
+   "pos": "noun",
+   "role": "载人航天飞行",
+   "scene": "",
+   "links": []
+  },
+  "farthest": {
+   "pos": "noun",
+   "role": "最远的距离（far 的最高级）",
+   "scene": "",
+   "links": []
+  },
+  "that": {
+   "pos": "pron",
+   "role": "（引导定语从句）",
+   "scene": "",
+   "links": []
+  },
+  "anyhuman": {
+   "pos": "noun",
+   "role": "任何人",
+   "scene": "",
+   "links": []
+  },
+  "travelled": {
+   "pos": "verb",
+   "role": "已经到过（现在完成时）",
+   "scene": "",
+   "links": []
+  },
+  "inspace": {
+   "pos": "phr",
+   "role": "在太空中",
+   "scene": "",
+   "links": []
+  },
+  "is1": {
+   "pos": "verb",
+   "role": "是",
+   "scene": "",
+   "links": []
+  },
+  "only": {
+   "pos": "adv",
+   "role": "只有大约",
+   "scene": "",
+   "links": []
+  },
+  "km400": {
+   "pos": "noun",
+   "role": "40 万千米",
+   "scene": "",
+   "links": []
+  },
+  "farside": {
+   "pos": "phr",
+   "role": "到月球背面",
+   "scene": "",
+   "links": []
+  },
+  "time": {
+   "pos": "noun",
+   "role": "时间",
+   "scene": "",
+   "links": []
+  },
+  "is2": {
+   "pos": "verb",
+   "role": "是",
+   "scene": "",
+   "links": []
+  },
+  "problem": {
+   "pos": "noun",
+   "role": "一个大问题",
+   "scene": "",
+   "links": []
+  },
+  "atpresent": {
+   "pos": "phr",
+   "role": "目前",
+   "scene": "",
+   "links": []
+  },
+  "even": {
+   "pos": "adv",
+   "role": "就连",
+   "scene": "",
+   "links": []
+  },
+  "journey": {
+   "pos": "noun",
+   "role": "去火星的旅程",
+   "scene": "",
+   "links": []
+  },
+  "willtake": {
+   "pos": "verb",
+   "role": "将要花费（时间）",
+   "scene": "",
+   "links": []
+  },
+  "months": {
+   "pos": "phr",
+   "role": "大约六到九个月",
+   "scene": "",
+   "links": []
+  },
+  "what": {
+   "pos": "pron",
+   "role": "什么",
+   "scene": "",
+   "links": []
+  },
+  "will": {
+   "pos": "verb",
+   "role": "将要",
+   "scene": "",
+   "links": []
+  },
+  "astronauts": {
+   "pos": "noun",
+   "role": "宇航员",
+   "scene": "",
+   "links": []
+  },
+  "eat": {
+   "pos": "verb",
+   "role": "吃和喝",
+   "scene": "",
+   "links": []
+  },
+  "during": {
+   "pos": "phr",
+   "role": "在这段时间里",
+   "scene": "",
+   "links": []
+  },
+  "howabout": {
+   "pos": "phr",
+   "role": "还有……怎么样",
+   "scene": "",
+   "links": []
+  },
+  "health": {
+   "pos": "noun",
+   "role": "他们的健康和安全",
+   "scene": "",
+   "links": []
+  },
+  "problems": {
+   "pos": "noun",
+   "role": "这些问题",
+   "scene": "",
+   "links": []
+  },
+  "grow": {
+   "pos": "verb",
+   "role": "变大",
+   "scene": "",
+   "links": []
+  },
+  "when": {
+   "pos": "conj",
+   "role": "当……的时候",
+   "scene": "",
+   "links": []
+  },
+  "we": {
+   "pos": "pron",
+   "role": "我们",
+   "scene": "",
+   "links": []
+  },
+  "talk": {
+   "pos": "verb",
+   "role": "谈到",
+   "scene": "",
+   "links": []
+  },
+  "visiting": {
+   "pos": "phr",
+   "role": "去另一颗恒星",
+   "scene": "",
+   "links": []
+  },
+  "it": {
+   "pos": "pron",
+   "role": "（形式主语，指后面的 to get there）",
+   "scene": "",
+   "links": []
+  },
+  "mighttake": {
+   "pos": "verb",
+   "role": "可能要花费",
+   "scene": "",
+   "links": []
+  },
+  "years": {
+   "pos": "phr",
+   "role": "几十万年",
+   "scene": "",
+   "links": []
+  },
+  "getthere": {
+   "pos": "phr",
+   "role": "到达那里",
+   "scene": "",
+   "links": []
+  }
+ },
+ "p4": {
+  "scientists": {
+   "pos": "noun",
+   "role": "科学家们",
+   "scene": "",
+   "links": []
+  },
+  "however": {
+   "pos": "adv",
+   "role": "然而",
+   "scene": "",
+   "links": []
+  },
+  "believe": {
+   "pos": "verb",
+   "role": "相信，认为",
+   "scene": "",
+   "links": []
+  },
+  "that1": {
+   "pos": "conj",
+   "role": "（引导宾语从句）",
+   "scene": "",
+   "links": []
+  },
+  "visiting": {
+   "pos": "phr",
+   "role": "探访恒星",
+   "scene": "",
+   "links": []
+  },
+  "isnot": {
+   "pos": "verb",
+   "role": "不是",
+   "scene": "",
+   "links": []
+  },
+  "dream": {
+   "pos": "noun",
+   "role": "完全不切实际的梦想",
+   "scene": "",
+   "links": []
+  },
+  "oneidea": {
+   "pos": "noun",
+   "role": "一个想法",
+   "scene": "",
+   "links": []
+  },
+  "is1": {
+   "pos": "verb",
+   "role": "是",
+   "scene": "",
+   "links": []
+  },
+  "tohave": {
+   "pos": "verb",
+   "role": "让（have sb. do sth.）",
+   "scene": "",
+   "links": []
+  },
+  "astronauts": {
+   "pos": "noun",
+   "role": "宇航员",
+   "scene": "",
+   "links": []
+  },
+  "sleep": {
+   "pos": "verb",
+   "role": "睡觉",
+   "scene": "",
+   "links": []
+  },
+  "during": {
+   "pos": "phr",
+   "role": "在旅途中",
+   "scene": "",
+   "links": []
+  },
+  "like": {
+   "pos": "conj",
+   "role": "就像",
+   "scene": "",
+   "links": []
+  },
+  "animals": {
+   "pos": "noun",
+   "role": "一些动物",
+   "scene": "",
+   "links": []
+  },
+  "do": {
+   "pos": "verb",
+   "role": "（代替前面的 sleep）",
+   "scene": "",
+   "links": []
+  },
+  "winter": {
+   "pos": "phr",
+   "role": "在冬天",
+   "scene": "",
+   "links": []
+  },
+  "another": {
+   "pos": "pron",
+   "role": "另一个（想法）",
+   "scene": "",
+   "links": []
+  },
+  "is2": {
+   "pos": "verb",
+   "role": "是",
+   "scene": "",
+   "links": []
+  },
+  "develop": {
+   "pos": "verb",
+   "role": "研制",
+   "scene": "",
+   "links": []
+  },
+  "faster": {
+   "pos": "noun",
+   "role": "快得多的航天器",
+   "scene": "",
+   "links": []
+  },
+  "while": {
+   "pos": "conj",
+   "role": "虽然",
+   "scene": "",
+   "links": []
+  },
+  "this": {
+   "pos": "pron",
+   "role": "这（指上面的想法）",
+   "scene": "",
+   "links": []
+  },
+  "notpossible": {
+   "pos": "phr",
+   "role": "是不可能的",
+   "scene": "",
+   "links": []
+  },
+  "rightnow": {
+   "pos": "phr",
+   "role": "眼下",
+   "scene": "",
+   "links": []
+  },
+  "with": {
+   "pos": "prep",
+   "role": "随着，有了",
+   "scene": "",
+   "links": []
+  },
+  "nations": {
+   "pos": "noun",
+   "role": "各国和科学家",
+   "scene": "",
+   "links": []
+  },
+  "cooperating": {
+   "pos": "phr",
+   "role": "互相合作",
+   "scene": "",
+   "links": []
+  },
+  "thereis": {
+   "pos": "phr",
+   "role": "有（there be）",
+   "scene": "",
+   "links": []
+  },
+  "hope": {
+   "pos": "noun",
+   "role": "希望",
+   "scene": "",
+   "links": []
+  },
+  "that2": {
+   "pos": "conj",
+   "role": "（引导同位语从句，说明 hope 的内容）",
+   "scene": "",
+   "links": []
+  },
+  "technology": {
+   "pos": "noun",
+   "role": "必要的技术",
+   "scene": "",
+   "links": []
+  },
+  "developed": {
+   "pos": "verb",
+   "role": "将被研制出来（被动）",
+   "scene": "",
+   "links": []
+  },
+  "humans": {
+   "pos": "noun",
+   "role": "人类",
+   "scene": "",
+   "links": []
+  },
+  "photographed": {
+   "pos": "verb",
+   "role": "已经拍摄过（现在完成时）",
+   "scene": "",
+   "links": []
+  },
+  "galaxies": {
+   "pos": "noun",
+   "role": "其他星系",
+   "scene": "",
+   "links": []
+  },
+  "setfoot": {
+   "pos": "phr",
+   "role": "踏上月球",
+   "scene": "",
+   "links": []
+  },
+  "and": {
+   "pos": "conj",
+   "role": "并且",
+   "scene": "",
+   "links": []
+  },
+  "even": {
+   "pos": "adv",
+   "role": "甚至",
+   "scene": "",
+   "links": []
+  },
+  "successfully": {
+   "pos": "adv",
+   "role": "成功地",
+   "scene": "",
+   "links": []
+  },
+  "landed": {
+   "pos": "phr",
+   "role": "让火星车降落在火星上",
+   "scene": "",
+   "links": []
+  },
+  "it": {
+   "pos": "phr",
+   "role": "看起来很可能",
+   "scene": "",
+   "links": []
+  },
+  "that3": {
+   "pos": "conj",
+   "role": "（引导主语从句）",
+   "scene": "",
+   "links": []
+  },
+  "oneday": {
+   "pos": "phr",
+   "role": "有一天（将来）",
+   "scene": "",
+   "links": []
+  },
+  "we": {
+   "pos": "pron",
+   "role": "我们（人类）",
+   "scene": "",
+   "links": []
+  },
+  "reach": {
+   "pos": "verb",
+   "role": "将到达",
+   "scene": "",
+   "links": []
+  },
+  "stars": {
+   "pos": "noun",
+   "role": "恒星",
+   "scene": "",
+   "links": []
+  }
+ }
+}

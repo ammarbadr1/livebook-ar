@@ -1,0 +1,167 @@
+"""Per-paragraph data, 八上 Unit 4 Section B 1b (We Can’t Live Without Bees)."""
+R = lambda a, b: list(range(a, b + 1))
+P = {}
+# 三个颜色槽沿用引擎的名字：chopin（金）= 蜜蜂；bal（蓝）= 人（代表“你”的买东西的人、科学家）；第 3 段的 bal 是跳舞的那只蜜蜂（找到新食物的那一只）
+#   folk（红）= 植物（花、十株植物、果树）和第 3 段的新食物（远处那片花）
+# 标记：方框 = 连接关系的词（but、from…to、without、however）；下划线 = 最高级和关键短语
+# 单元语法：形容词和副词的最高级（-est、most；one of the + 最高级 + 复数）
+N = {
+    'imagine': ['Imagine', '/ɪˈmædʒɪn/', 'v.', '想象（祈使句）'], 'you': ['you', '/juː/', 'pron.', '你（泛指读者）'], 'go': ['go', '/ɡəʊ/', 'v.', '去'],
+    'to': ['to', '/tə/', 'prep.', '到'], 'the': ['the', '/ðə/', 'det.', '（特指）'], 'supermarket': ['supermarket', '/ˈsuːpəmɑːkɪt/', 'n.', '超市'],
+    'in': ['in', '/ɪn/', 'prep.', '在……里'], 'your': ['your', '/jɔː/', 'det.', '你的'], 'area': ['area', '/ˈeəriə/', 'n.', '地区；区域'],
+    'but': ['but', '/bʌt/', 'conj.', '但是'], 'there': ['there', '/ðeə/', 'pron.', '（存在句的引导词）'], 'are': ['are', '/ɑː/', 'v.', '有（there are）'],
+    'almost': ['almost', '/ˈɔːlməʊst/', 'adv.', '几乎'], 'no': ['no', '/nəʊ/', 'det.', '没有'], 'fruits': ['fruits', '/fruːts/', 'n.', '水果（复数）'],
+    'vegetables': ['vegetables', '/ˈvedʒtəblz/', 'n.', '蔬菜（复数）'], 'honey': ['honey', '/ˈhʌni/', 'n.', '蜂蜜'], 'milk': ['milk', '/mɪlk/', 'n.', '牛奶'],
+    'eggs': ['eggs', '/eɡz/', 'n.', '鸡蛋（复数）'], 'or': ['or', '/ɔː/', 'conj.', '或；也不（用在否定里）'], 'chocolate': ['chocolate', '/ˈtʃɒklət/', 'n.', '巧克力'],
+    'how': ['How', '/haʊ/', 'adv.', '怎样'], 'would': ['would', '/wʊd/', 'v.', '会（假设的情况）'], 'feel': ['feel', '/fiːl/', 'v.', '感觉'],
+    'disappointed': ['Disappointed', '/ˌdɪsəˈpɔɪntɪd/', 'adj.', '失望的'], 'angry': ['Angry', '/ˈæŋɡri/', 'adj.', '生气的'], 'sad': ['Sad', '/sæd/', 'adj.', '难过的'],
+    'at': ['At', '/ət/', 'prep.', '在（at this moment 此刻）'], 'this': ['this', '/ðɪs/', 'det.', '这'], 'moment': ['moment', '/ˈməʊmənt/', 'n.', '时刻'],
+    'realize': ['realize', '/ˈriːəlaɪz/', 'v.', '意识到'], 'people': ['people', '/ˈpiːpl/', 'n.', '人；人们'], 'plants': ['plants', '/plɑːnts/', 'n.', '植物（复数）'],
+    'and': ['and', '/ənd/', 'conj.', '和'], 'animals': ['animals', '/ˈænɪmlz/', 'n.', '动物（复数）'], 'are2': ['are', '/ɑː/', 'v.', '是（系动词）'],
+    'all': ['all', '/ɔːl/', 'pron.', '全都'], 'connected': ['connected', '/kəˈnektɪd/', 'adj.', '连在一起的；有联系的'], 'we': ['We', '/wiː/', 'pron.', '我们（人、植物、动物）'],
+    'need': ['need', '/niːd/', 'v.', '需要'], 'each': ['each', '/iːtʃ/', 'pron.', '（each other 彼此）'], 'other': ['other', '/ˈʌðə/', 'pron.', '（each other 彼此）'],
+    'to2': ['to', '/tə/', 'part.', '（不定式符号）'], 'live': ['live', '/lɪv/', 'v.', '生存；活'], 'and2': ['and', '/ənd/', 'conj.', '而且'],
+    'bees': ['bees', '/biːz/', 'n.', '蜜蜂（复数）'], 'are3': ['are', '/ɑː/', 'v.', '是（系动词）'], 'one': ['one', '/wʌn/', 'pron.', '（……之中的）一个'],
+    'of': ['of', '/əv/', 'prep.', '……之中的'], 'best': ['best', '/best/', 'adj.', '最好的（good 的最高级）'], 'examples': ['examples', '/ɪɡˈzɑːmplz/', 'n.', '例子（复数）'],
+    'of2': ['of', '/əv/', 'prep.', '……的'], 'this2': ['this', '/ðɪs/', 'det.', '这（指上面说的联系）'], 'connection': ['connection', '/kəˈnekʃn/', 'n.', '联系'],
+    'the2': ['the', '/ðə/', 'det.', '（最高级前用 the）'], 'you2': ['you', '/juː/', 'pron.', '你（问读者）'], 'you3': ['you', '/juː/', 'pron.', '你（泛指读者）'],
+}
+def notes(keys):
+    return {k: N[k] for k in keys}
+# ── 第 1 段：去超市，货架上几乎什么都没有；你会怎么想？此刻你意识到人、植物和动物全都连在一起；蜜蜂是这种联系最好的例子之一
+k1 = ['imagine', 'you', 'go', 'to', 'the', 'supermarket', 'in', 'your', 'area', 'but', 'there', 'are', 'almost', 'no', 'fruits', 'vegetables', 'honey', 'milk', 'eggs', 'or', 'chocolate',
+      'how', 'would', 'you2', 'feel', 'disappointed', 'angry', 'sad', 'at', 'this', 'moment', 'you3', 'realize', 'people', 'plants', 'and', 'animals', 'are2', 'all', 'connected',
+      'we', 'need', 'each', 'other', 'to2', 'live', 'and2', 'bees', 'are3', 'one', 'of', 'the2', 'best', 'examples', 'of2', 'this2', 'connection']
+P['p1'] = dict(no=1, sent=[[0, 20], [21, 24], [25, 25], [26, 26], [27, 27], [28, 39], [40, 56]],
+  chunks=[R(0, 2), R(3, 5), R(6, 8), R(9, 13), R(14, 16), R(17, 20), R(21, 24), [25], [26], [27], R(28, 30), [31, 32], R(33, 36), R(37, 39), R(40, 43), [44, 45], R(46, 48), R(49, 53), R(54, 56)],
+  refs={'bal': [[1], [23], [31], [33]], 'folk': [[34]], 'chopin': [[47]]},
+  note=notes(dict.fromkeys(k1)), noteOf={i: k for i, k in enumerate(k1)},
+  anat={5: [
+    {'id': 'you', 'parts': [['you', 'bal']], 'kind': 'trunk', 'ref': 'bal', 'g': '你', 'gl': '主语', 'ps': [31]},
+    {'id': 'realize', 'parts': [['realize', 'ink']], 'kind': 'trunk', 'g': '意识到', 'gl': '谓语', 'ps': [32]},
+    {'id': 'obj', 'parts': [['people,', 'bal'], [' plants,', 'folk'], [' and ', 'ink'], ['animals', 'chopin'], [' are all connected.', 'ink']], 'kind': 'mod', 'head': 'realize', 'ref': 'folk',
+     'q': 'Realize what? 意识到什么？', 'g': '人、植物和动物全都连在一起', 'gl': '宾语从句（省略了引导词 that）', 'ps': R(33, 39)},
+    {'id': 'at', 'parts': [['At this moment', 'ink']], 'kind': 'mod', 'head': 'realize', 'q': 'When? 什么时候？', 'g': '在这一刻', 'gl': '时间状语（介词短语）', 'ps': [28, 29, 30]}]},
+  marks=[[['box', [9]], ['under', [12, 13]]], [], [], [], [], [['under', [37, 38, 39]]], [['under', R(49, 53)]]],
+  actors={'bal': ['shopper', [1], 'you'], 'folk': ['plants', [34], 'plants'], 'chopin': ['bees', [47], 'bees']},
+  routes={'folk': {12: 'almost no', 13: 'almost no'}, 'bal': {38: 'all connected', 39: 'all connected'},
+          'chopin': {49: 'one of the best examples', 50: 'one of the best examples', 51: 'one of the best examples', 52: 'one of the best examples', 53: 'one of the best examples'}})
+# ── 第 2 段：蜜蜂勤劳，最了不起的工作是传粉；一趟 50 到 100 朵花；从一朵飞到另一朵，带着花粉；帮植物长；没有它们，八成植物长不起来；科学家认为蜜蜂是地球上最重要的动物
+N.update({
+    'bees2': ['Bees', '/biːz/', 'n.', '蜜蜂（复数）'], 'very': ['very', '/ˈveri/', 'adv.', '非常'], 'hardworking': ['hard-working', '/ˌhɑːdˈwɜːkɪŋ/', 'adj.', '勤劳的；努力工作的'],
+    'animals2': ['animals', '/ˈænɪmlz/', 'n.', '动物（复数）'], 'their': ['their', '/ðeə/', 'det.', '它们的（蜜蜂的）'], 'greatest': ['greatest', '/ˈɡreɪtɪst/', 'adj.', '最了不起的（great 的最高级）'],
+    'work': ['work', '/wɜːk/', 'n.', '工作；劳动'], 'is': ['is', '/ɪz/', 'v.', '是（系动词）'], 'pollination': ['pollination', '/ˌpɒləˈneɪʃən/', 'n.', '传粉；授粉'],
+    'on': ['On', '/ɒn/', 'prep.', '在……期间（on one trip 一趟里）'], 'one2': ['one', '/wʌn/', 'num.', '一（趟）'], 'trip': ['trip', '/trɪp/', 'n.', '（出去一趟的）行程'],
+    'they': ['they', '/ðeɪ/', 'pron.', '它们（蜜蜂）'], 'often': ['often', '/ˈɒfn/', 'adv.', '常常'], 'visit': ['visit', '/ˈvɪzɪt/', 'v.', '逐朵造访（花朵）'],
+    'fifty': ['50', '/ˈfɪfti/', 'num.', '五十'], 'to3': ['to', '/tə/', 'prep.', '到（50 to 100 五十到一百）'], 'hundred': ['100', '/wʌn ˈhʌndrəd/', 'num.', '一百'],
+    'flowers': ['flowers', '/ˈflaʊəz/', 'n.', '花（复数）'], 'as': ['As', '/əz/', 'conj.', '当……的时候'], 'fly': ['fly', '/flaɪ/', 'v.', '飞'],
+    'from': ['from', '/frəm/', 'prep.', '从'], 'one3': ['one', '/wʌn/', 'det.', '一（朵）'], 'flower': ['flower', '/ˈflaʊə/', 'n.', '花'],
+    'to4': ['to', '/tə/', 'prep.', '到'], 'another': ['another', '/əˈnʌðə/', 'pron.', '另一个（另一朵花）'], 'take': ['take', '/teɪk/', 'v.', '带；携带'],
+    'pollen': ['pollen', '/ˈpɒlən/', 'n.', '花粉'], 'with': ['with', '/wɪð/', 'prep.', '带着（take … with … 随身带着）'], 'them': ['them', '/ðəm/', 'pron.', '它们（蜜蜂自己）'],
+    'thiscap': ['This', '/ðɪs/', 'det.', '这个'], 'action': ['action', '/ˈækʃn/', 'n.', '行为；行动'], 'helps': ['helps', '/helps/', 'v.', '帮助（一般现在时，第三人称单数）'],
+    'plants2': ['plants', '/plɑːnts/', 'n.', '植物（复数）'], 'grow': ['grow', '/ɡrəʊ/', 'v.', '生长'], 'incap': ['In', '/ɪn/', 'prep.', '（in fact 事实上）'],
+    'fact': ['fact', '/fækt/', 'n.', '事实（in fact 事实上）'], 'without': ['without', '/wɪˈðaʊt/', 'prep.', '没有'], 'about': ['about', '/əˈbaʊt/', 'adv.', '大约'],
+    'eighty': ['80', '/ˈeɪti/', 'num.', '八十'], 'per': ['per', '/pə/', 'prep.', '（per cent 百分之……）'], 'cent': ['cent', '/sent/', 'n.', '（per cent 百分之……）'],
+    'of3': ['of', '/əv/', 'prep.', '……的（80 per cent of … ……的百分之八十）'], 'the3': ['the', '/ðə/', 'det.', '（特指）'], 'in2': ['in', '/ɪn/', 'prep.', '在……上'],
+    'world': ['world', '/wɜːld/', 'n.', '世界'], 'cannot': ['cannot', '/ˈkænɒt/', 'v.', '不能'], 'grow2': ['grow', '/ɡrəʊ/', 'v.', '生长'],
+    'for': ['For', '/fə/', 'prep.', '（for this reason 因为这个原因）'], 'this3': ['this', '/ðɪs/', 'det.', '这个'], 'reason': ['reason', '/ˈriːzn/', 'n.', '原因；理由'],
+    'many': ['many', '/ˈmeni/', 'det.', '许多'], 'scientists': ['scientists', '/ˈsaɪəntɪsts/', 'n.', '科学家（复数）'], 'believe': ['believe', '/bɪˈliːv/', 'v.', '相信；认为'],
+    'that': ['that', '/ðət/', 'conj.', '（引出宾语从句）'], 'bees3': ['bees', '/biːz/', 'n.', '蜜蜂（复数）'], 'are4': ['are', '/ɑː/', 'v.', '是（系动词）'],
+    'most': ['most', '/məʊst/', 'adv.', '最（构成最高级）'], 'important': ['important', '/ɪmˈpɔːtnt/', 'adj.', '重要的'], 'animals3': ['animals', '/ˈænɪmlz/', 'n.', '动物（复数）'],
+    'on2': ['on', '/ɒn/', 'prep.', '在……上'], 'this4': ['this', '/ðɪs/', 'det.', '这个'], 'planet': ['planet', '/ˈplænɪt/', 'n.', '星球（这里指地球）'],
+    'are5': ['are', '/ɑː/', 'v.', '是（系动词）'], 'and3': ['and', '/ənd/', 'conj.', '而且'], 'they2': ['they', '/ðeɪ/', 'pron.', '它们（蜜蜂）'], 'they3': ['they', '/ðeɪ/', 'pron.', '它们（蜜蜂）'],
+    'their2': ['their', '/ðeə/', 'det.', '它们的（蜜蜂的）'], 'work2': ['work', '/wɜːk/', 'n.', '工作；劳动'], 'the4': ['the', '/ðə/', 'det.', '（最高级前用 the）'],
+})
+k2 = ['bees2', 'are5', 'very', 'hardworking', 'animals2', 'and3', 'their', 'greatest', 'work', 'is', 'pollination', 'on', 'one2', 'trip', 'they', 'often', 'visit', 'fifty', 'to3', 'hundred', 'flowers',
+      'as', 'they2', 'fly', 'from', 'one3', 'flower', 'to4', 'another', 'they3', 'take', 'pollen', 'with', 'them', 'thiscap', 'action', 'helps', 'plants2', 'grow',
+      'incap', 'fact', 'without', 'their2', 'work2', 'about', 'eighty', 'per', 'cent', 'of3', 'the3', 'plants', 'in2', 'the', 'world', 'cannot', 'grow2',
+      'for', 'this3', 'reason', 'many', 'scientists', 'believe', 'that', 'bees3', 'are4', 'the4', 'most', 'important', 'animals3', 'on2', 'this4', 'planet']
+P['p2'] = dict(no=2, sent=[[0, 10], [11, 20], [21, 33], [34, 38], [39, 55], [56, 71]],
+  chunks=[R(0, 4), R(5, 8), [9, 10], R(11, 13), R(14, 16), R(17, 20), R(21, 23), R(24, 28), R(29, 33), [34, 35], R(36, 38), [39, 40], R(41, 43), R(44, 50), R(51, 55), R(56, 58), R(59, 61), R(62, 64), R(65, 68), R(69, 71)],
+  refs={'chopin': [[0], [6], [14], [22], [29], [42], [63]], 'folk': [[20], [25, 26], [28], [37], [50]], 'bal': [[59, 60]]},
+  note=notes(dict.fromkeys(k2)), noteOf={i: k for i, k in enumerate(k2)},
+  anat={4: [
+    {'id': 'pc', 'parts': [['about 80 per cent', 'folk']], 'kind': 'trunk', 'ref': 'folk', 'g': '大约百分之八十', 'gl': '主语', 'ps': R(44, 47)},
+    {'id': 'grow', 'parts': [['cannot grow.', 'ink']], 'kind': 'trunk', 'g': '不能生长', 'gl': '谓语', 'ps': [54, 55]},
+    {'id': 'ofp', 'parts': [['of the plants in the world', 'folk']], 'kind': 'mod', 'head': 'pc', 'ref': 'folk', 'q': 'Eighty per cent of what? 什么的百分之八十？', 'g': '世界上的植物的', 'gl': '定语（介词短语，说明是什么的百分之八十）', 'ps': R(48, 53)},
+    {'id': 'wo', 'parts': [['without ', 'ink'], ['their', 'chopin'], [' work,', 'ink']], 'kind': 'mod', 'head': 'grow', 'ref': 'chopin', 'q': 'Under what condition? 在什么情况下？', 'g': '没有它们（蜜蜂）的劳动', 'gl': '状语（without 引出的介词短语，表示条件）', 'ps': [41, 42, 43]},
+    {'id': 'fact', 'parts': [['In fact,', 'ink']], 'kind': 'next', 'g': '事实上', 'gl': '插入语', 'ps': [39, 40]}]},
+  marks=[[['under', [7, 8]]], [['under', R(17, 19)]], [['box', [24]], ['box', [27]], ['under', [30, 31]]], [['under', [36, 37, 38]]], [['box', [41]], ['under', R(44, 47)]], [['under', R(65, 68)]]],
+  actors={'chopin': ['bees', [0], 'Bees'], 'folk': ['plants', [37], 'plants'], 'bal': ['scientists', [59, 60], 'many scientists']},
+  routes={'chopin': {3: 'hard-working', 24: 'from one flower to another', 25: 'from one flower to another', 26: 'from one flower to another', 27: 'from one flower to another', 28: 'from one flower to another',
+                     65: 'the most important animals', 66: 'the most important animals', 67: 'the most important animals', 68: 'the most important animals'},
+          'folk': {44: 'about 80 per cent', 45: 'about 80 per cent', 46: 'about 80 per cent', 47: 'about 80 per cent'}})
+# ── 第 3 段：蜜蜂也是世界上最有趣的动物之一；一起筑巢；为了存蜜造蜂房；交流：找到新食物的那只用舞蹈告诉别的蜜蜂食物在哪、多远
+N.update({
+    'bees4': ['Bees', '/biːz/', 'n.', '蜜蜂（复数）'], 'are6': ['are', '/ɑː/', 'v.', '是（系动词）'], 'also': ['also', '/ˈɔːlsəʊ/', 'adv.', '也'],
+    'one4': ['one', '/wʌn/', 'pron.', '（……之中的）一个'], 'of4': ['of', '/əv/', 'prep.', '……之中的'], 'the5': ['the', '/ðə/', 'det.', '（最高级前用 the）'],
+    'most2': ['most', '/məʊst/', 'adv.', '最（构成最高级）'], 'interesting': ['interesting', '/ˈɪntrəstɪŋ/', 'adj.', '有趣的'], 'animals4': ['animals', '/ˈænɪmlz/', 'n.', '动物（复数）'],
+    'in3': ['in', '/ɪn/', 'prep.', '在……上'], 'the6': ['the', '/ðə/', 'det.', '（特指）'], 'world2': ['world', '/wɜːld/', 'n.', '世界'],
+    'for2': ['For', '/fə/', 'prep.', '（for example 例如）'], 'example': ['example', '/ɪɡˈzɑːmpl/', 'n.', '例子（for example 例如）'], 'they4': ['they', '/ðeɪ/', 'pron.', '它们（蜜蜂）'],
+    'work3': ['work', '/wɜːk/', 'v.', '工作；干活'], 'hard': ['hard', '/hɑːd/', 'adv.', '努力地'], 'together': ['together', '/təˈɡeðə/', 'adv.', '一起'],
+    'to5': ['to', '/tə/', 'part.', '（不定式符号，表目的）'], 'make': ['make', '/meɪk/', 'v.', '建造；做'], 'their3': ['their', '/ðeə/', 'det.', '它们的'],
+    'homes': ['homes', '/həʊmz/', 'n.', '家；住处（复数）'], 'in4': ['In', '/ɪn/', 'prep.', '（in order to 为了）'], 'order': ['order', '/ˈɔːdə/', 'n.', '（in order to 为了）'],
+    'to6': ['to', '/tə/', 'part.', '（in order to 为了）'], 'store': ['store', '/stɔː/', 'v.', '储存'], 'honey2': ['honey', '/ˈhʌni/', 'n.', '蜂蜜'],
+    'they5': ['they', '/ðeɪ/', 'pron.', '它们（蜜蜂）'], 'create': ['create', '/kriˈeɪt/', 'v.', '创造；造出'], 'honeycombs': ['honeycombs', '/ˈhʌnikəʊmz/', 'n.', '蜂巢；蜂房（复数）'],
+    'another2': ['Another', '/əˈnʌðə/', 'det.', '另一个'], 'interesting2': ['interesting', '/ˈɪntrəstɪŋ/', 'adj.', '有趣的'], 'thing': ['thing', '/θɪŋ/', 'n.', '事情'],
+    'about2': ['about', '/əˈbaʊt/', 'prep.', '关于'], 'bees5': ['bees', '/biːz/', 'n.', '蜜蜂（复数）'], 'is2': ['is', '/ɪz/', 'v.', '是（系动词）'],
+    'how2': ['how', '/haʊ/', 'adv.', '怎样（引出表语从句）'], 'they6': ['they', '/ðeɪ/', 'pron.', '它们（蜜蜂）'], 'communicate': ['communicate', '/kəˈmjuːnɪkeɪt/', 'v.', '交流；沟通'],
+    'when': ['When', '/wen/', 'conj.', '当……的时候'], 'a': ['a', '/ə/', 'det.', '一（只）'], 'bee': ['bee', '/biː/', 'n.', '蜜蜂'],
+    'finds': ['finds', '/faɪndz/', 'v.', '找到（一般现在时，第三人称单数）'], 'new': ['new', '/njuː/', 'adj.', '新的'], 'food': ['food', '/fuːd/', 'n.', '食物'],
+    'it': ['it', '/ɪt/', 'pron.', '它（找到食物的那只蜜蜂）'], 'uses': ['uses', '/ˈjuːzɪz/', 'v.', '用（一般现在时，第三人称单数）'], 'a2': ['a', '/ə/', 'det.', '一（支）'],
+    'dance': ['dance', '/dɑːns/', 'n.', '舞蹈'], 'to7': ['to', '/tə/', 'part.', '（不定式符号，表目的）'], 'tell': ['tell', '/tel/', 'v.', '告诉'],
+    'the7': ['the', '/ðə/', 'det.', '（特指）'], 'others': ['others', '/ˈʌðəz/', 'pron.', '其他的（蜜蜂）'], 'where': ['where', '/weə/', 'adv.', '在哪里（引出宾语从句）'],
+    'and4': ['and', '/ənd/', 'conj.', '和'], 'how3': ['how', '/haʊ/', 'adv.', '多么（how far 多远）'], 'far': ['far', '/fɑː/', 'adv.', '远（how far away 多远）'],
+    'away': ['away', '/əˈweɪ/', 'adv.', '离开；在远处'], 'the8': ['the', '/ðə/', 'det.', '（特指）'], 'food2': ['food', '/fuːd/', 'n.', '食物'], 'is3': ['is', '/ɪz/', 'v.', '在（系动词）'],
+})
+k3 = ['bees4', 'are6', 'also', 'one4', 'of4', 'the5', 'most2', 'interesting', 'animals4', 'in3', 'the6', 'world2', 'for2', 'example', 'they4', 'work3', 'hard', 'together', 'to5', 'make', 'their3', 'homes',
+      'in4', 'order', 'to6', 'store', 'honey2', 'they5', 'create', 'honeycombs', 'another2', 'interesting2', 'thing', 'about2', 'bees5', 'is2', 'how2', 'they6', 'communicate',
+      'when', 'a', 'bee', 'finds', 'new', 'food', 'it', 'uses', 'a2', 'dance', 'to7', 'tell', 'the7', 'others', 'where', 'and4', 'how3', 'far', 'away', 'the8', 'food2', 'is3']
+P['p3'] = dict(no=3, sent=[[0, 11], [12, 21], [22, 29], [30, 38], [39, 60]],
+  chunks=[R(0, 2), R(3, 8), R(9, 11), [12, 13], R(14, 17), R(18, 21), R(22, 26), R(27, 29), R(30, 34), R(35, 38), R(39, 44), R(45, 48), R(49, 52), R(53, 57), R(58, 60)],
+  refs={'chopin': [[0], [14], [27], [34], [37], [52]], 'bal': [[40, 41], [45]], 'folk': [[43, 44], [59]]},
+  note=notes(dict.fromkeys(k3)), noteOf={i: k for i, k in enumerate(k3)},
+  anat={4: [
+    {'id': 'it', 'parts': [['it', 'bal']], 'kind': 'trunk', 'ref': 'bal', 'g': '它（那只蜜蜂）', 'gl': '主语', 'ps': [45]},
+    {'id': 'uses', 'parts': [['uses', 'ink']], 'kind': 'trunk', 'g': '用', 'gl': '谓语', 'ps': [46]},
+    {'id': 'dance', 'parts': [['a dance', 'bal']], 'kind': 'trunk', 'ref': 'bal', 'g': '一支舞', 'gl': '宾语', 'ps': [47, 48]},
+    {'id': 'when', 'parts': [['When ', 'ink'], ['a bee', 'bal'], [' finds ', 'ink'], ['new food,', 'folk']], 'kind': 'mod', 'head': 'uses', 'ref': 'bal', 'q': 'When? 什么时候？', 'g': '一只蜜蜂找到新的食物时', 'gl': '时间状语从句（when 引导）', 'ps': R(39, 44)},
+    {'id': 'tell', 'parts': [['to tell ', 'ink'], ['the others', 'chopin']], 'kind': 'mod', 'head': 'uses', 'ref': 'chopin', 'q': 'What for? 用来做什么？', 'g': '告诉其他蜜蜂', 'gl': '目的状语（不定式）', 'ps': R(49, 52)},
+    {'id': 'where', 'parts': [['where and how far away ', 'ink'], ['the food', 'folk'], [' is.', 'ink']], 'kind': 'mod', 'head': 'tell', 'ref': 'folk', 'q': 'Tell them what? 告诉它们什么？', 'g': '食物在哪里、离得多远', 'gl': '宾语从句（where 和 how far 引导，作 tell 的直接宾语）', 'ps': R(53, 60)}]},
+  marks=[[['under', R(3, 8)]], [['under', [15, 16, 17]]], [['box', [22, 23, 24]], ['under', [28, 29]]], [['under', [36, 37, 38]]], [['under', R(53, 57)]]],
+  actors={'chopin': ['bees', [0], 'Bees'], 'bal': ['dancer', [40, 41], 'a bee'], 'folk': ['food', [43, 44], 'new food']},
+  routes={'chopin': {3: 'one of the most interesting animals', 4: 'one of the most interesting animals', 5: 'one of the most interesting animals', 6: 'one of the most interesting animals', 7: 'one of the most interesting animals', 8: 'one of the most interesting animals',
+                     22: 'in order to store honey', 23: 'in order to store honey', 24: 'in order to store honey', 25: 'in order to store honey', 26: 'in order to store honey'},
+          'bal': {53: 'where and how far away', 54: 'where and how far away', 55: 'where and how far away', 56: 'where and how far away', 57: 'where and how far away'}})
+# ── 第 4 段：蜜蜂在生态系统里很重要；可是数量在减少，科学家很担心；蜜蜂需要我们的帮助；想想你能做什么来保护地球上最神奇的动物之一
+N.update({
+    'bees6': ['Bees', '/biːz/', 'n.', '蜜蜂（复数）'], 'play': ['play', '/pleɪ/', 'v.', '起（作用）；扮演（play a part in 在……中起作用）'], 'an': ['an', '/ən/', 'det.', '一个'],
+    'important2': ['important', '/ɪmˈpɔːtnt/', 'adj.', '重要的'], 'part': ['part', '/pɑːt/', 'n.', '作用；角色（play a part in）'], 'in5': ['in', '/ɪn/', 'prep.', '在……中'],
+    'the9': ['the', '/ðə/', 'det.', '（特指）'], 'ecosystem': ['ecosystem', '/ˈiːkəʊsɪstəm/', 'n.', '生态系统'], 'of5': ['of', '/əv/', 'prep.', '……的'],
+    'our': ['our', '/ˈaʊə/', 'det.', '我们的'], 'planet2': ['planet', '/ˈplænɪt/', 'n.', '星球（这里指地球）'], 'however': ['However', '/haʊˈevə/', 'adv.', '然而；可是'],
+    'the10': ['the', '/ðə/', 'det.', '（特指）'], 'number': ['number', '/ˈnʌmbə/', 'n.', '数量'], 'of6': ['of', '/əv/', 'prep.', '……的'],
+    'bees7': ['bees', '/biːz/', 'n.', '蜜蜂（复数）'], 'is4': ['is', '/ɪz/', 'v.', '（助动词，构成现在进行时）'], 'dropping': ['dropping', '/ˈdrɒpɪŋ/', 'v.', '下降；减少（现在进行时）'],
+    'and5': ['and', '/ənd/', 'conj.', '而且'], 'scientists2': ['scientists', '/ˈsaɪəntɪsts/', 'n.', '科学家（复数）'], 'are7': ['are', '/ɑː/', 'v.', '是（系动词）'],
+    'worried': ['worried', '/ˈwʌrid/', 'adj.', '担心的'], 'bees8': ['Bees', '/biːz/', 'n.', '蜜蜂（复数）'], 'need2': ['need', '/niːd/', 'v.', '需要'],
+    'our2': ['our', '/ˈaʊə/', 'det.', '我们的'], 'help': ['help', '/help/', 'n.', '帮助'], 'and6': ['and', '/ənd/', 'conj.', '而且'],
+    'there2': ['there', '/ðeə/', 'pron.', '（存在句的引导词）'], 'is5': ['is', '/ɪz/', 'v.', '有（there is）'], 'a3': ['a', '/ə/', 'det.', '（a lot 很多）'],
+    'lot': ['lot', '/lɒt/', 'pron.', '很多（a lot 很多事）'], 'we2': ['we', '/wiː/', 'pron.', '我们'], 'can': ['can', '/kæn/', 'v.', '能；可以'],
+    'do': ['do', '/duː/', 'v.', '做'], 'think': ['Think', '/θɪŋk/', 'v.', '想；思考（祈使句）'], 'about3': ['about', '/əˈbaʊt/', 'prep.', '关于（think about 考虑）'],
+    'what': ['what', '/wɒt/', 'pron.', '什么（引出宾语从句）'], 'you4': ['you', '/juː/', 'pron.', '你（读者）'], 'can2': ['can', '/kæn/', 'v.', '能；可以'],
+    'do2': ['do', '/duː/', 'v.', '做'], 'to8': ['to', '/tə/', 'part.', '（不定式符号，表目的）'], 'protect': ['protect', '/prəˈtekt/', 'v.', '保护'],
+    'one5': ['one', '/wʌn/', 'pron.', '（……之中的）一个'], 'of7': ['of', '/əv/', 'prep.', '……之中的'], 'the11': ['the', '/ðə/', 'det.', '（最高级前用 the）'],
+    'most3': ['most', '/məʊst/', 'adv.', '最（构成最高级）'], 'amazing': ['amazing', '/əˈmeɪzɪŋ/', 'adj.', '神奇的；令人惊叹的'], 'animals5': ['animals', '/ˈænɪmlz/', 'n.', '动物（复数）'],
+    'on3': ['on', '/ɒn/', 'prep.', '在……上'], 'earth': ['earth', '/ɜːθ/', 'n.', '地球'],
+})
+k4 = ['bees6', 'play', 'an', 'important2', 'part', 'in5', 'the9', 'ecosystem', 'of5', 'our', 'planet2', 'however', 'the10', 'number', 'of6', 'bees7', 'is4', 'dropping', 'and5', 'scientists2', 'are7', 'worried',
+      'bees8', 'need2', 'our2', 'help', 'and6', 'there2', 'is5', 'a3', 'lot', 'we2', 'can', 'do', 'think', 'about3', 'what', 'you4', 'can2', 'do2', 'to8', 'protect', 'one5', 'of7', 'the11', 'most3', 'amazing', 'animals5', 'on3', 'earth']
+P['p4'] = dict(no=4, sent=[[0, 10], [11, 21], [22, 33], [34, 49]],
+  chunks=[R(0, 4), R(5, 7), R(8, 10), [11], R(12, 15), [16, 17], R(18, 21), R(22, 25), R(26, 30), R(31, 33), [34, 35], R(36, 39), [40, 41], R(42, 47), [48, 49]],
+  refs={'chopin': [[0], [15], [22]], 'bal': [[19], [24], [31], [37]]},
+  note=notes(dict.fromkeys(k4)), noteOf={i: k for i, k in enumerate(k4)},
+  anat={},
+  marks=[[['under', [1, 2, 3, 4]]], [['box', [11]], ['under', [16, 17]]], [], [['under', [41]], ['under', R(42, 47)]]],
+  actors={'chopin': ['bees', [0], 'Bees'], 'bal': ['shopper', [37], 'you']},
+  routes={'chopin': {2: 'an important part', 3: 'an important part', 4: 'an important part', 16: 'is dropping', 17: 'is dropping',
+                     42: 'one of the most amazing animals', 43: 'one of the most amazing animals', 44: 'one of the most amazing animals', 45: 'one of the most amazing animals', 46: 'one of the most amazing animals', 47: 'one of the most amazing animals'},
+          'bal': {41: 'protect'}})

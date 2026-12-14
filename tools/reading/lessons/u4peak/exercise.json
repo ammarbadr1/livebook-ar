@@ -1,0 +1,17 @@
+{
+ "ideas": [
+  ["p1", "Difficulties and dangers: the mountain itself"],
+  ["p2", "Difficulties and dangers: the “Death Road”"],
+  ["p3", "Achievements of Chinese teams: 1960"],
+  ["p4", "Achievements of Chinese teams: 1975 and 2020"],
+  ["p5", "Reasons for climbing Qomolangma"]
+ ],
+ "tf": [
+  ["A few climbers reached the top of Qomolangma from the northern side before 1960.", false, "p2"],
+  ["In 1960, Liu Lianman’s teammates used a ladder to get past the Second Step.", false, "p3"],
+  ["The Chinese team brought a national flag to the top of Qomolangma in 1960.", true, "p3"],
+  ["The “Chinese Ladder” was placed at 8,600 metres above sea level.", true, "p4"],
+  ["Climbers first started to use the “Chinese Ladder” in 2007.", false, "p4"]
+ ],
+ "ex": "课本 1c、1d · 读后练习"
+}

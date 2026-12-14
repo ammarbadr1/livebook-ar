@@ -1,0 +1,606 @@
+{
+ "p1": {
+  "mybday": {
+   "pos": "noun",
+   "role": "我的生日",
+   "scene": "",
+   "links": []
+  },
+  "is1": {
+   "pos": "verb",
+   "role": "是",
+   "scene": "",
+   "links": []
+  },
+  "on13": {
+   "pos": "phr",
+   "role": "在 6 月 13 日",
+   "scene": "",
+   "links": []
+  },
+  "onthat": {
+   "pos": "phr",
+   "role": "在那一天",
+   "scene": "",
+   "links": []
+  },
+  "i1": {
+   "pos": "pron",
+   "role": "我（于小明）",
+   "scene": "",
+   "links": []
+  },
+  "always": {
+   "pos": "adv",
+   "role": "总是",
+   "scene": "",
+   "links": []
+  },
+  "eat": {
+   "pos": "verb",
+   "role": "吃",
+   "scene": "",
+   "links": []
+  },
+  "noodles": {
+   "pos": "noun",
+   "role": "生日面（长寿面）",
+   "scene": "",
+   "links": []
+  },
+  "witheggs": {
+   "pos": "phr",
+   "role": "加鸡蛋的",
+   "scene": "",
+   "links": []
+  },
+  "longn": {
+   "pos": "noun",
+   "role": "长长的面条",
+   "scene": "",
+   "links": []
+  },
+  "are": {
+   "pos": "verb",
+   "role": "是",
+   "scene": "",
+   "links": []
+  },
+  "symbol": {
+   "pos": "phr",
+   "role": "……的象征",
+   "scene": "",
+   "links": []
+  },
+  "longlife": {
+   "pos": "noun",
+   "role": "长寿",
+   "scene": "",
+   "links": []
+  },
+  "every1": {
+   "pos": "phr",
+   "role": "每年",
+   "scene": "",
+   "links": []
+  },
+  "family": {
+   "pos": "noun",
+   "role": "我和我的家人",
+   "scene": "",
+   "links": []
+  },
+  "take": {
+   "pos": "phr",
+   "role": "拍照",
+   "scene": "",
+   "links": []
+  },
+  "together": {
+   "pos": "adv",
+   "role": "一起",
+   "scene": "",
+   "links": []
+  },
+  "under": {
+   "pos": "prep",
+   "role": "在……下面",
+   "scene": "",
+   "links": []
+  },
+  "bigtree": {
+   "pos": "noun",
+   "role": "那棵大树",
+   "scene": "",
+   "links": []
+  },
+  "village": {
+   "pos": "phr",
+   "role": "在我们村里",
+   "scene": "",
+   "links": []
+  },
+  "i2": {
+   "pos": "pron",
+   "role": "我",
+   "scene": "",
+   "links": []
+  },
+  "like": {
+   "pos": "verb",
+   "role": "喜欢",
+   "scene": "",
+   "links": []
+  },
+  "taking": {
+   "pos": "phr",
+   "role": "拍照（动名词短语）",
+   "scene": "",
+   "links": []
+  },
+  "because": {
+   "pos": "conj",
+   "role": "因为",
+   "scene": "",
+   "links": []
+  },
+  "they": {
+   "pos": "pron",
+   "role": "它们（照片）",
+   "scene": "",
+   "links": []
+  },
+  "help": {
+   "pos": "phr",
+   "role": "帮助我",
+   "scene": "",
+   "links": []
+  },
+  "remember": {
+   "pos": "verb",
+   "role": "记住",
+   "scene": "",
+   "links": []
+  },
+  "funtimes": {
+   "pos": "noun",
+   "role": "快乐的时光",
+   "scene": "",
+   "links": []
+  },
+  "withfam": {
+   "pos": "phr",
+   "role": "和我的家人（一起）",
+   "scene": "",
+   "links": []
+  },
+  "thisyear": {
+   "pos": "phr",
+   "role": "今年",
+   "scene": "",
+   "links": []
+  },
+  "i3": {
+   "pos": "pron",
+   "role": "我",
+   "scene": "",
+   "links": []
+  },
+  "want": {
+   "pos": "phr",
+   "role": "想要",
+   "scene": "",
+   "links": []
+  },
+  "plant": {
+   "pos": "verb",
+   "role": "种",
+   "scene": "",
+   "links": []
+  },
+  "smalltree": {
+   "pos": "noun",
+   "role": "一棵小树",
+   "scene": "",
+   "links": []
+  },
+  "for14": {
+   "pos": "phr",
+   "role": "为了我的 14 岁生日",
+   "scene": "",
+   "links": []
+  },
+  "idlike": {
+   "pos": "phr",
+   "role": "我想要（I would like to）",
+   "scene": "",
+   "links": []
+  },
+  "watch": {
+   "pos": "verb",
+   "role": "看着",
+   "scene": "",
+   "links": []
+  },
+  "it1": {
+   "pos": "pron",
+   "role": "它（那棵小树）",
+   "scene": "",
+   "links": []
+  },
+  "grow": {
+   "pos": "verb",
+   "role": "生长",
+   "scene": "",
+   "links": []
+  },
+  "withme": {
+   "pos": "phr",
+   "role": "和我一起",
+   "scene": "",
+   "links": []
+  },
+  "when": {
+   "pos": "adv",
+   "role": "什么时候",
+   "scene": "",
+   "links": []
+  },
+  "is2": {
+   "pos": "verb",
+   "role": "是",
+   "scene": "",
+   "links": []
+  },
+  "yourbday": {
+   "pos": "noun",
+   "role": "你的生日",
+   "scene": "",
+   "links": []
+  },
+  "how": {
+   "pos": "adv",
+   "role": "怎样",
+   "scene": "",
+   "links": []
+  },
+  "do": {
+   "pos": "verb",
+   "role": "（助动词，构成疑问）",
+   "scene": "",
+   "links": []
+  },
+  "you": {
+   "pos": "pron",
+   "role": "你",
+   "scene": "",
+   "links": []
+  },
+  "celebrate": {
+   "pos": "verb",
+   "role": "庆祝",
+   "scene": "",
+   "links": []
+  },
+  "it2": {
+   "pos": "pron",
+   "role": "它（你的生日）",
+   "scene": "",
+   "links": []
+  }
+ },
+ "p2": {
+  "its": {
+   "pos": "phr",
+   "role": "（It is）……是（it 是形式主语，不译）",
+   "scene": "",
+   "links": []
+  },
+  "greatidea": {
+   "pos": "noun",
+   "role": "一个好主意",
+   "scene": "",
+   "links": []
+  },
+  "toplant": {
+   "pos": "verb",
+   "role": "种（不定式）",
+   "scene": "",
+   "links": []
+  },
+  "atree": {
+   "pos": "noun",
+   "role": "一棵树",
+   "scene": "",
+   "links": []
+  },
+  "foryour": {
+   "pos": "phr",
+   "role": "为你的生日",
+   "scene": "",
+   "links": []
+  },
+  "mybday": {
+   "pos": "noun",
+   "role": "我的生日",
+   "scene": "",
+   "links": []
+  },
+  "is": {
+   "pos": "verb",
+   "role": "是",
+   "scene": "",
+   "links": []
+  },
+  "on28": {
+   "pos": "phr",
+   "role": "在 7 月 28 日",
+   "scene": "",
+   "links": []
+  },
+  "i1": {
+   "pos": "pron",
+   "role": "我（朱迪）",
+   "scene": "",
+   "links": []
+  },
+  "usually": {
+   "pos": "adv",
+   "role": "通常",
+   "scene": "",
+   "links": []
+  },
+  "haveparty": {
+   "pos": "phr",
+   "role": "开派对",
+   "scene": "",
+   "links": []
+  },
+  "withfriends": {
+   "pos": "phr",
+   "role": "和我的朋友们",
+   "scene": "",
+   "links": []
+  },
+  "tocel": {
+   "pos": "verb",
+   "role": "来庆祝（不定式表目的）",
+   "scene": "",
+   "links": []
+  },
+  "mother": {
+   "pos": "noun",
+   "role": "我妈妈",
+   "scene": "",
+   "links": []
+  },
+  "always": {
+   "pos": "adv",
+   "role": "总是",
+   "scene": "",
+   "links": []
+  },
+  "makes": {
+   "pos": "verb",
+   "role": "做",
+   "scene": "",
+   "links": []
+  },
+  "cake": {
+   "pos": "noun",
+   "role": "我最喜欢的巧克力蛋糕",
+   "scene": "",
+   "links": []
+  },
+  "everyone": {
+   "pos": "pron",
+   "role": "每个人",
+   "scene": "",
+   "links": []
+  },
+  "sings": {
+   "pos": "verb",
+   "role": "唱",
+   "scene": "",
+   "links": []
+  },
+  "song": {
+   "pos": "noun",
+   "role": "《生日快乐》歌",
+   "scene": "",
+   "links": []
+  },
+  "and1": {
+   "pos": "conj",
+   "role": "并且",
+   "scene": "",
+   "links": []
+  },
+  "then": {
+   "pos": "adv",
+   "role": "然后",
+   "scene": "",
+   "links": []
+  },
+  "i2": {
+   "pos": "pron",
+   "role": "我",
+   "scene": "",
+   "links": []
+  },
+  "wish": {
+   "pos": "phr",
+   "role": "许愿",
+   "scene": "",
+   "links": []
+  },
+  "and2": {
+   "pos": "conj",
+   "role": "和；然后",
+   "scene": "",
+   "links": []
+  },
+  "blowout": {
+   "pos": "phr",
+   "role": "吹灭",
+   "scene": "",
+   "links": []
+  },
+  "candles": {
+   "pos": "noun",
+   "role": "蜡烛",
+   "scene": "",
+   "links": []
+  },
+  "next1": {
+   "pos": "adv",
+   "role": "接下来",
+   "scene": "",
+   "links": []
+  },
+  "we": {
+   "pos": "pron",
+   "role": "我们（派对上的大家）",
+   "scene": "",
+   "links": []
+  },
+  "enjoy": {
+   "pos": "verb",
+   "role": "享用",
+   "scene": "",
+   "links": []
+  },
+  "thecake": {
+   "pos": "noun",
+   "role": "蛋糕",
+   "scene": "",
+   "links": []
+  },
+  "and3": {
+   "pos": "conj",
+   "role": "并且",
+   "scene": "",
+   "links": []
+  },
+  "i3": {
+   "pos": "pron",
+   "role": "我",
+   "scene": "",
+   "links": []
+  },
+  "open": {
+   "pos": "verb",
+   "role": "打开",
+   "scene": "",
+   "links": []
+  },
+  "gifts": {
+   "pos": "noun",
+   "role": "我所有的礼物",
+   "scene": "",
+   "links": []
+  },
+  "father": {
+   "pos": "noun",
+   "role": "我爸爸",
+   "scene": "",
+   "links": []
+  },
+  "marks": {
+   "pos": "verb",
+   "role": "做记号、标出",
+   "scene": "",
+   "links": []
+  },
+  "height": {
+   "pos": "noun",
+   "role": "我的身高",
+   "scene": "",
+   "links": []
+  },
+  "door": {
+   "pos": "phr",
+   "role": "在门上",
+   "scene": "",
+   "links": []
+  },
+  "every": {
+   "pos": "phr",
+   "role": "每年",
+   "scene": "",
+   "links": []
+  },
+  "its2": {
+   "pos": "phr",
+   "role": "（It is）……是",
+   "scene": "",
+   "links": []
+  },
+  "fun": {
+   "pos": "adj",
+   "role": "有趣的",
+   "scene": "",
+   "links": []
+  },
+  "tolook": {
+   "pos": "phr",
+   "role": "看（不定式）",
+   "scene": "",
+   "links": []
+  },
+  "themarks": {
+   "pos": "noun",
+   "role": "那些记号",
+   "scene": "",
+   "links": []
+  },
+  "later": {
+   "pos": "adv",
+   "role": "以后",
+   "scene": "",
+   "links": []
+  },
+  "nexttime": {
+   "pos": "phr",
+   "role": "下一次",
+   "scene": "",
+   "links": []
+  },
+  "i4": {
+   "pos": "pron",
+   "role": "我",
+   "scene": "",
+   "links": []
+  },
+  "also": {
+   "pos": "adv",
+   "role": "也",
+   "scene": "",
+   "links": []
+  },
+  "wantto": {
+   "pos": "phr",
+   "role": "想要",
+   "scene": "",
+   "links": []
+  },
+  "do": {
+   "pos": "verb",
+   "role": "做",
+   "scene": "",
+   "links": []
+  },
+  "something": {
+   "pos": "noun",
+   "role": "一些不一样的事",
+   "scene": "",
+   "links": []
+  },
+  "anyideas": {
+   "pos": "phr",
+   "role": "有什么好主意吗？",
+   "scene": "",
+   "links": []
+  }
+ }
+}

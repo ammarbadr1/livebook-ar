@@ -1,0 +1,92 @@
+{
+ "ideas": [],
+ "tf": [],
+ "notes": [
+  "Night in Chongqing",
+  "Afternoon in Nairobi",
+  "Morning in New York"
+ ],
+ "more": [
+  {
+   "type": "cloze",
+   "no": "1b",
+   "q": "Read the video script and add the times from 1a into the text.",
+   "zh": "读视频脚本，把 1a 里三只钟的时间填进课文。",
+   "items": [
+    [
+     "It’s ___ in Chongqing, China.",
+     "8 p.m.",
+     "p1"
+    ],
+    [
+     "In Nairobi, Kenya, it’s ___",
+     "3 p.m.",
+     "p2"
+    ],
+    [
+     "It’s ___ in New York, USA.",
+     "8 a.m.",
+     "p3"
+    ]
+   ]
+  },
+  {
+   "type": "cloze",
+   "no": "1c",
+   "q": "Read the script again and answer the questions.",
+   "zh": "再读一遍，用课文里的词把答句补完整。",
+   "items": [
+    [
+     "What special dishes can people eat in Chongqing? — Chongqing ___.",
+     "hot pot and noodles",
+     "p1"
+    ],
+    [
+     "Where can people in Nairobi see big animals like elephants and giraffes? — ___.",
+     "In the parks",
+     "p2"
+    ],
+    [
+     "What are people doing in Central Park? — They are ___.",
+     "jogging, walking, and riding bikes",
+     "p3"
+    ]
+   ]
+  },
+  {
+   "type": "cloze",
+   "no": "1d",
+   "q": "People from the places in 1a are saying the sentences below. Write the names of the places.",
+   "zh": "下面的话是 1a 里哪个地方的人说的？选出城市名，填到对应话语后面（城市可以重复使用）。",
+   "items": [
+    [
+     "“Look at that giraffe! It’s drinking water.”  ___",
+     "Nairobi",
+     "p2"
+    ],
+    [
+     "“Our family are taking part in a boat tour right now. We can see the city well from here!”  ___",
+     "Chongqing",
+     "p1"
+    ],
+    [
+     "“I’m jogging with my dog. The air is clean, and the morning sunshine is great.”  ___",
+     "New York",
+     "p3"
+    ],
+    [
+     "“We’re shopping because I want to buy some gifts for my friends.”  ___",
+     "Nairobi",
+     "p2"
+    ],
+    [
+     "“I’m driving to work today, but it’s taking a long time because it’s rush hour.”  ___",
+     "New York",
+     "p3"
+    ]
+   ]
+  }
+ ],
+ "no": {},
+ "ex": "课本 1b、1c、1d"
+}

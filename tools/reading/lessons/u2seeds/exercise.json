@@ -1,0 +1,115 @@
+{
+ "ideas": [
+  [
+   "p1",
+   "B. Introduction to Zhong Yang and seed banks"
+  ],
+  [
+   "p2",
+   "D. Becoming interested in seeds"
+  ],
+  [
+   "p3",
+   "E. Starting to work and collect seeds in Xizang"
+  ],
+  [
+   "p4",
+   "A. Training local students to do important work"
+  ],
+  [
+   "p5",
+   "C. What he left behind"
+  ]
+ ],
+ "tf": [],
+ "notes": [
+  "Introduction to Zhong Yang and seed banks",
+  "Becoming interested in seeds",
+  "Starting to work and collect seeds in Xizang",
+  "Training local students to do important work",
+  "What he left behind"
+ ],
+ "more": [
+  {
+   "type": "cloze",
+   "no": "1d",
+   "q": "Fill in the blanks with the information from the text.",
+   "zh": "用课文里的信息把时间线上的事件补完整。",
+   "items": [
+    [
+     "B. He ___ at the age of 15.",
+     "entered university",
+     "p2"
+    ],
+    [
+     "C. He began ___ to train local students.",
+     "a programme",
+     "p4"
+    ],
+    [
+     "D. He died in ___.",
+     "a car accident",
+     "p1"
+    ],
+    [
+     "E. He studied ___",
+     "radio engineering",
+     "p2"
+    ],
+    [
+     "E. … and later ___.",
+     "became interested in plants",
+     "p2"
+    ],
+    [
+     "F. He travelled around Xizang to ___.",
+     "collect seeds",
+     "p3"
+    ]
+   ],
+   "extra": []
+  },
+  {
+   "type": "match",
+   "no": "1d",
+   "q": "Put the events into the timeline.",
+   "zh": "把六件事按先后排进时间线（1964 → 2017）。",
+   "pairs": [
+    [
+     "1st (1964)",
+     "A. Zhong Yang was born.",
+     "p2"
+    ],
+    [
+     "2nd",
+     "B. He entered university at the age of 15.",
+     "p2"
+    ],
+    [
+     "3rd",
+     "E. He studied radio engineering and later became interested in plants.",
+     "p2"
+    ],
+    [
+     "4th (from 2001)",
+     "F. He travelled around Xizang to collect seeds.",
+     "p3"
+    ],
+    [
+     "5th",
+     "C. He began a programme to train local students.",
+     "p4"
+    ],
+    [
+     "6th (2017)",
+     "D. He died in a car accident.",
+     "p1"
+    ]
+   ]
+  }
+ ],
+ "no": {
+  "ideas": "1c"
+ },
+ "ex": "课本 1c、1d · 读后练习"
+}

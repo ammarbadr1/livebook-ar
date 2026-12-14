@@ -1,0 +1,5913 @@
+{
+ "p1": {
+  "0": {
+   "w": "Since",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/sɪns/",
+   "mean": "自从",
+   "se": "介词",
+   "lk": [
+    [
+     5,
+     "object of a preposition · 介词宾语",
+     "the beginning of human history",
+     "介词宾语"
+    ]
+   ],
+   "ch": "since … 自从……（后面常用现在完成时）"
+  },
+  "1": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Article · 冠词",
+   "ipa": "/ðə/",
+   "mean": "（特指）这个",
+   "se": "冠词",
+   "lk": [
+    [
+     2,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "2": {
+   "w": "beginning",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/bɪˈɡɪnɪŋ/",
+   "mean": "开端，开始",
+   "se": "介词宾语",
+   "lk": [
+    [
+     0,
+     "preposition · 介词"
+    ],
+    [
+     3,
+     "preposition · 介词"
+    ]
+   ],
+   "ch": "the beginning of … ……的开端",
+   "wb": "begin 开始 + -ing"
+  },
+  "3": {
+   "w": "of",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/əv/",
+   "mean": "……的",
+   "se": "介词",
+   "lk": [
+    [
+     2,
+     "object of a preposition · 介词宾语"
+    ],
+    [
+     5,
+     "object of a preposition · 介词宾语",
+     "human history",
+     "介词宾语"
+    ]
+   ]
+  },
+  "4": {
+   "w": "human",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/ˈhjuːmən/",
+   "mean": "人类的",
+   "se": "定语",
+   "lk": [
+    [
+     5,
+     "object of a preposition · 介词宾语"
+    ]
+   ],
+   "ch": "human history 人类历史"
+  },
+  "5": {
+   "w": "history,",
+   "pos": "noun",
+   "posL": "Noun · 不可数名词",
+   "ipa": "/ˈhɪstri/",
+   "mean": "历史",
+   "se": "介词宾语",
+   "lk": [
+    [
+     3,
+     "preposition · 介词"
+    ],
+    [
+     4,
+     "attribute · 定语"
+    ]
+   ]
+  },
+  "6": {
+   "w": "people",
+   "pos": "noun",
+   "posL": "Noun · 名词（复数意义）",
+   "ipa": "/ˈpiːpl/",
+   "mean": "人们",
+   "se": "主语",
+   "lk": [
+    [
+     8,
+     "predicate · 谓语",
+     "have looked",
+     "谓语"
+    ],
+    [
+     14,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "7": {
+   "w": "have",
+   "pos": "verb",
+   "posL": "Auxiliary verb · 助动词",
+   "ipa": "/həv/",
+   "mean": "（和 looked 构成现在完成时）",
+   "se": "助动词",
+   "lk": [
+    [
+     6,
+     "subject · 主语"
+    ],
+    [
+     8,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "have looked 现在完成时：从古到今一直在看"
+  },
+  "8": {
+   "w": "looked",
+   "pos": "verb",
+   "posL": "Verb · 动词（过去分词）",
+   "ipa": "/lʊkt/",
+   "mean": "看",
+   "se": "谓语",
+   "lk": [
+    [
+     6,
+     "subject · 主语"
+    ],
+    [
+     12,
+     "object of a preposition · 介词宾语",
+     "the stars",
+     "介词宾语"
+    ]
+   ],
+   "ch": "look up at … 抬头看……"
+  },
+  "9": {
+   "w": "up",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/ʌp/",
+   "mean": "向上",
+   "se": "小品词",
+   "lk": [
+    [
+     8,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "look up at … 抬头看……"
+  },
+  "10": {
+   "w": "at",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/æt/",
+   "mean": "（看）向",
+   "se": "介词",
+   "lk": [
+    [
+     8,
+     "predicate · 谓语"
+    ],
+    [
+     12,
+     "object of a preposition · 介词宾语",
+     "the stars",
+     "介词宾语"
+    ]
+   ],
+   "ch": "look at … 看……"
+  },
+  "11": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Article · 冠词",
+   "ipa": "/ðə/",
+   "mean": "（特指）这些",
+   "se": "冠词",
+   "lk": [
+    [
+     12,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "12": {
+   "w": "stars",
+   "pos": "noun",
+   "posL": "Noun · 名词（复数）",
+   "ipa": "/stɑːz/",
+   "mean": "星星",
+   "se": "介词宾语",
+   "lk": [
+    [
+     10,
+     "preposition · 介词"
+    ]
+   ]
+  },
+  "13": {
+   "w": "and",
+   "pos": "conj",
+   "posL": "Conjunction · 连词",
+   "ipa": "/ənd/",
+   "mean": "并且",
+   "se": "连词",
+   "lk": [
+    [
+     8,
+     "predicate · 谓语"
+    ],
+    [
+     14,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "14": {
+   "w": "wondered",
+   "pos": "verb",
+   "posL": "Verb · 动词（过去分词，和 looked 共用 have）",
+   "ipa": "/ˈwʌndəd/",
+   "mean": "想知道",
+   "se": "谓语",
+   "lk": [
+    [
+     6,
+     "subject · 主语"
+    ],
+    [
+     18,
+     "object clause · 宾语从句",
+     "what they were like",
+     "宾语从句"
+    ]
+   ],
+   "ch": "wonder what … 想知道……"
+  },
+  "15": {
+   "w": "what",
+   "pos": "pron",
+   "posL": "Question word · 疑问代词",
+   "ipa": "/wɒt/",
+   "mean": "什么（样子）",
+   "se": "介词宾语",
+   "lk": [
+    [
+     18,
+     "preposition · 介词"
+    ]
+   ],
+   "ch": "what … be like ……是什么样子"
+  },
+  "16": {
+   "w": "they",
+   "pos": "pron",
+   "posL": "Subject pronoun · 主格代词",
+   "ipa": "/ðeɪ/",
+   "mean": "它们（星星）",
+   "se": "主语",
+   "lk": [
+    [
+     17,
+     "linking verb · 系动词"
+    ],
+    [
+     12,
+     "referent · 指代对象",
+     "stars"
+    ]
+   ]
+  },
+  "17": {
+   "w": "were",
+   "pos": "verb",
+   "posL": "Linking verb · 系动词（过去式）",
+   "ipa": "/wɜː/",
+   "mean": "是",
+   "se": "系动词",
+   "lk": [
+    [
+     16,
+     "subject · 主语"
+    ],
+    [
+     18,
+     "preposition · 介词"
+    ]
+   ]
+  },
+  "18": {
+   "w": "like.",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/laɪk/",
+   "mean": "是什么样子（与 what、be 连用）",
+   "se": "介词",
+   "lk": [
+    [
+     15,
+     "object of a preposition · 介词宾语"
+    ],
+    [
+     17,
+     "linking verb · 系动词"
+    ]
+   ],
+   "ch": "What is it like? 它是什么样子？"
+  },
+  "19": {
+   "w": "Many",
+   "pos": "det",
+   "posL": "Determiner · 限定词",
+   "ipa": "/ˈmeni/",
+   "mean": "许多",
+   "se": "限定词",
+   "lk": [
+    [
+     21,
+     "subject · 主语"
+    ]
+   ]
+  },
+  "20": {
+   "w": "ancient",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/ˈeɪnʃənt/",
+   "mean": "古代的",
+   "se": "定语",
+   "lk": [
+    [
+     21,
+     "subject · 主语"
+    ]
+   ],
+   "ch": "ancient cultures 古代文化"
+  },
+  "21": {
+   "w": "cultures",
+   "pos": "noun",
+   "posL": "Noun · 名词（复数）",
+   "ipa": "/ˈkʌltʃəz/",
+   "mean": "文化（这里指各有自己文化的古代民族）",
+   "se": "主语",
+   "lk": [
+    [
+     22,
+     "predicate · 谓语"
+    ],
+    [
+     34,
+     "object clause · 宾语从句",
+     "that these points of light were from gods or other mysterious worlds",
+     "宾语从句"
+    ]
+   ]
+  },
+  "22": {
+   "w": "believed",
+   "pos": "verb",
+   "posL": "Verb · 动词（过去式）",
+   "ipa": "/bɪˈliːvd/",
+   "mean": "相信，认为",
+   "se": "谓语",
+   "lk": [
+    [
+     21,
+     "subject · 主语"
+    ],
+    [
+     23,
+     "conjunction · 连词"
+    ]
+   ],
+   "ch": "believe that … 认为……"
+  },
+  "23": {
+   "w": "that",
+   "pos": "conj",
+   "posL": "Conjunction · 连词",
+   "ipa": "/ðæt/",
+   "mean": "（引导宾语从句，不译）",
+   "se": "连词",
+   "lk": [
+    [
+     22,
+     "predicate · 谓语"
+    ],
+    [
+     25,
+     "subject · 主语",
+     "these points of light",
+     "主语"
+    ]
+   ]
+  },
+  "24": {
+   "w": "these",
+   "pos": "det",
+   "posL": "Demonstrative determiner · 指示限定词",
+   "ipa": "/ðiːz/",
+   "mean": "这些",
+   "se": "限定词",
+   "lk": [
+    [
+     25,
+     "subject · 主语"
+    ]
+   ]
+  },
+  "25": {
+   "w": "points",
+   "pos": "noun",
+   "posL": "Noun · 名词（复数）",
+   "ipa": "/pɔɪnts/",
+   "mean": "点",
+   "se": "主语",
+   "lk": [
+    [
+     28,
+     "linking verb · 系动词"
+    ],
+    [
+     26,
+     "preposition · 介词"
+    ]
+   ],
+   "ch": "points of light 光点"
+  },
+  "26": {
+   "w": "of",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/əv/",
+   "mean": "……的",
+   "se": "介词",
+   "lk": [
+    [
+     25,
+     "subject · 主语"
+    ],
+    [
+     27,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "27": {
+   "w": "light",
+   "pos": "noun",
+   "posL": "Noun · 不可数名词",
+   "ipa": "/laɪt/",
+   "mean": "光",
+   "se": "介词宾语",
+   "lk": [
+    [
+     26,
+     "preposition · 介词"
+    ]
+   ]
+  },
+  "28": {
+   "w": "were",
+   "pos": "verb",
+   "posL": "Linking verb · 系动词（过去式）",
+   "ipa": "/wɜː/",
+   "mean": "是",
+   "se": "系动词",
+   "lk": [
+    [
+     25,
+     "subject · 主语",
+     "these points of light",
+     "主语"
+    ],
+    [
+     29,
+     "preposition · 介词"
+    ]
+   ]
+  },
+  "29": {
+   "w": "from",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/frəm/",
+   "mean": "来自",
+   "se": "介词",
+   "lk": [
+    [
+     28,
+     "linking verb · 系动词"
+    ],
+    [
+     30,
+     "object of a preposition · 介词宾语"
+    ],
+    [
+     34,
+     "object of a preposition · 介词宾语",
+     "other mysterious worlds",
+     "介词宾语"
+    ]
+   ],
+   "ch": "be from … 来自……"
+  },
+  "30": {
+   "w": "gods",
+   "pos": "noun",
+   "posL": "Noun · 名词（复数）",
+   "ipa": "/ɡɒdz/",
+   "mean": "神",
+   "se": "介词宾语",
+   "lk": [
+    [
+     29,
+     "preposition · 介词"
+    ],
+    [
+     31,
+     "conjunction · 连词"
+    ]
+   ]
+  },
+  "31": {
+   "w": "or",
+   "pos": "conj",
+   "posL": "Conjunction · 连词",
+   "ipa": "/ɔː/",
+   "mean": "或者",
+   "se": "连词",
+   "lk": [
+    [
+     30,
+     "object of a preposition · 介词宾语"
+    ],
+    [
+     34,
+     "object of a preposition · 介词宾语",
+     "other mysterious worlds",
+     "介词宾语"
+    ]
+   ]
+  },
+  "32": {
+   "w": "other",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/ˈʌðə/",
+   "mean": "其他的",
+   "se": "定语",
+   "lk": [
+    [
+     34,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "33": {
+   "w": "mysterious",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/mɪˈstɪəriəs/",
+   "mean": "神秘的",
+   "se": "定语",
+   "lk": [
+    [
+     34,
+     "object of a preposition · 介词宾语"
+    ]
+   ],
+   "wb": "mystery 神秘 + -ous"
+  },
+  "34": {
+   "w": "worlds.",
+   "pos": "noun",
+   "posL": "Noun · 名词（复数）",
+   "ipa": "/wɜːldz/",
+   "mean": "世界",
+   "se": "介词宾语",
+   "lk": [
+    [
+     29,
+     "preposition · 介词"
+    ],
+    [
+     33,
+     "attribute · 定语"
+    ]
+   ]
+  },
+  "35": {
+   "w": "However,",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/haʊˈevə/",
+   "mean": "然而",
+   "se": "状语",
+   "lk": [
+    [
+     42,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "However, … 然而……（表示转折，后面跟逗号）"
+  },
+  "36": {
+   "w": "as",
+   "pos": "conj",
+   "posL": "Conjunction · 连词",
+   "ipa": "/æz/",
+   "mean": "随着",
+   "se": "连词",
+   "lk": [
+    [
+     37,
+     "subject · 主语",
+     "science and technology",
+     "主语"
+    ],
+    [
+     40,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "as … developed 随着……的发展"
+  },
+  "37": {
+   "w": "science",
+   "pos": "noun",
+   "posL": "Noun · 不可数名词",
+   "ipa": "/ˈsaɪəns/",
+   "mean": "科学",
+   "se": "主语",
+   "lk": [
+    [
+     40,
+     "predicate · 谓语"
+    ],
+    [
+     38,
+     "conjunction · 连词"
+    ]
+   ],
+   "ch": "science and technology 科学技术"
+  },
+  "38": {
+   "w": "and",
+   "pos": "conj",
+   "posL": "Conjunction · 连词",
+   "ipa": "/ənd/",
+   "mean": "和",
+   "se": "连词",
+   "lk": [
+    [
+     37,
+     "subject · 主语"
+    ],
+    [
+     39,
+     "subject · 主语"
+    ]
+   ]
+  },
+  "39": {
+   "w": "technology",
+   "pos": "noun",
+   "posL": "Noun · 不可数名词",
+   "ipa": "/tekˈnɒlədʒi/",
+   "mean": "技术",
+   "se": "主语",
+   "lk": [
+    [
+     40,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "40": {
+   "w": "developed,",
+   "pos": "verb",
+   "posL": "Verb · 动词（过去式）",
+   "ipa": "/dɪˈveləpt/",
+   "mean": "发展",
+   "se": "谓语",
+   "lk": [
+    [
+     37,
+     "subject · 主语",
+     "science and technology",
+     "主语"
+    ],
+    [
+     36,
+     "conjunction · 连词"
+    ]
+   ]
+  },
+  "41": {
+   "w": "we",
+   "pos": "pron",
+   "posL": "Subject pronoun · 主格代词",
+   "ipa": "/wiː/",
+   "mean": "我们（人类）",
+   "se": "主语",
+   "lk": [
+    [
+     42,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "42": {
+   "w": "learnt",
+   "pos": "verb",
+   "posL": "Verb · 动词（过去式）",
+   "ipa": "/lɜːnt/",
+   "mean": "得知，了解到",
+   "se": "谓语",
+   "lk": [
+    [
+     41,
+     "subject · 主语"
+    ],
+    [
+     44,
+     "object · 宾语",
+     "the truth",
+     "宾语"
+    ]
+   ],
+   "wb": "learn 的过去式，英式常写 learnt（美式 learned）"
+  },
+  "43": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Article · 冠词",
+   "ipa": "/ðə/",
+   "mean": "（特指）",
+   "se": "冠词",
+   "lk": [
+    [
+     44,
+     "object · 宾语"
+    ]
+   ]
+  },
+  "44": {
+   "w": "truth",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/truːθ/",
+   "mean": "真相",
+   "se": "宾语",
+   "lk": [
+    [
+     42,
+     "predicate · 谓语"
+    ],
+    [
+     45,
+     "preposition · 介词"
+    ]
+   ],
+   "ch": "the truth about … 关于……的真相",
+   "wb": "true 真的 → truth 真相"
+  },
+  "45": {
+   "w": "about",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/əˈbaʊt/",
+   "mean": "关于",
+   "se": "介词",
+   "lk": [
+    [
+     44,
+     "object · 宾语"
+    ],
+    [
+     46,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "46": {
+   "w": "stars.",
+   "pos": "noun",
+   "posL": "Noun · 名词（复数）",
+   "ipa": "/stɑːz/",
+   "mean": "恒星",
+   "se": "介词宾语",
+   "lk": [
+    [
+     45,
+     "preposition · 介词"
+    ]
+   ]
+  },
+  "47": {
+   "w": "They",
+   "pos": "pron",
+   "posL": "Subject pronoun · 主格代词",
+   "ipa": "/ðeɪ/",
+   "mean": "它们（恒星）",
+   "se": "主语",
+   "lk": [
+    [
+     48,
+     "linking verb · 系动词"
+    ],
+    [
+     46,
+     "referent · 指代对象",
+     "stars"
+    ]
+   ]
+  },
+  "48": {
+   "w": "are",
+   "pos": "verb",
+   "posL": "Linking verb · 系动词",
+   "ipa": "/ɑː/",
+   "mean": "是",
+   "se": "系动词",
+   "lk": [
+    [
+     47,
+     "subject · 主语"
+    ],
+    [
+     50,
+     "predicative · 表语",
+     "real places",
+     "表语"
+    ]
+   ]
+  },
+  "49": {
+   "w": "real",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/rɪəl/",
+   "mean": "真实的",
+   "se": "定语",
+   "lk": [
+    [
+     50,
+     "predicative · 表语"
+    ]
+   ]
+  },
+  "50": {
+   "w": "places",
+   "pos": "noun",
+   "posL": "Noun · 名词（复数）",
+   "ipa": "/ˈpleɪsɪz/",
+   "mean": "地方",
+   "se": "表语",
+   "lk": [
+    [
+     48,
+     "linking verb · 系动词"
+    ],
+    [
+     51,
+     "preposition · 介词"
+    ]
+   ]
+  },
+  "51": {
+   "w": "like",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/laɪk/",
+   "mean": "像",
+   "se": "介词",
+   "lk": [
+    [
+     50,
+     "predicative · 表语"
+    ],
+    [
+     54,
+     "object of a preposition · 介词宾语",
+     "our own sun",
+     "介词宾语"
+    ]
+   ],
+   "ch": "like … 像……一样"
+  },
+  "52": {
+   "w": "our",
+   "pos": "pron",
+   "posL": "Possessive determiner · 形容词性物主代词",
+   "ipa": "/ˈaʊə/",
+   "mean": "我们的",
+   "se": "限定词",
+   "lk": [
+    [
+     54,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "53": {
+   "w": "own",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/əʊn/",
+   "mean": "自己的",
+   "se": "定语",
+   "lk": [
+    [
+     54,
+     "object of a preposition · 介词宾语"
+    ]
+   ],
+   "ch": "our own … 我们自己的……"
+  },
+  "54": {
+   "w": "sun,",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/sʌn/",
+   "mean": "太阳",
+   "se": "介词宾语",
+   "lk": [
+    [
+     51,
+     "preposition · 介词"
+    ]
+   ]
+  },
+  "55": {
+   "w": "and",
+   "pos": "conj",
+   "posL": "Conjunction · 连词",
+   "ipa": "/ənd/",
+   "mean": "而且",
+   "se": "连词",
+   "lk": [
+    [
+     48,
+     "linking verb · 系动词"
+    ],
+    [
+     57,
+     "linking verb · 系动词"
+    ]
+   ]
+  },
+  "56": {
+   "w": "they",
+   "pos": "pron",
+   "posL": "Subject pronoun · 主格代词",
+   "ipa": "/ðeɪ/",
+   "mean": "它们（恒星）",
+   "se": "主语",
+   "lk": [
+    [
+     57,
+     "linking verb · 系动词"
+    ],
+    [
+     46,
+     "referent · 指代对象",
+     "stars"
+    ]
+   ]
+  },
+  "57": {
+   "w": "are",
+   "pos": "verb",
+   "posL": "Linking verb · 系动词",
+   "ipa": "/ɑː/",
+   "mean": "是",
+   "se": "系动词",
+   "lk": [
+    [
+     56,
+     "subject · 主语"
+    ],
+    [
+     59,
+     "predicative · 表语",
+     "farther away",
+     "表语"
+    ]
+   ]
+  },
+  "58": {
+   "w": "farther",
+   "pos": "adv",
+   "posL": "Adverb (comparative) · 副词比较级",
+   "ipa": "/ˈfɑːðə/",
+   "mean": "更远",
+   "se": "状语",
+   "lk": [
+    [
+     59,
+     "predicative · 表语"
+    ],
+    [
+     60,
+     "conjunction · 连词"
+    ]
+   ],
+   "ch": "farther … than … 比……更远",
+   "wb": "far → farther → farthest"
+  },
+  "59": {
+   "w": "away",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/əˈweɪ/",
+   "mean": "在远处",
+   "se": "表语",
+   "lk": [
+    [
+     57,
+     "linking verb · 系动词"
+    ],
+    [
+     58,
+     "adverbial · 状语"
+    ]
+   ],
+   "ch": "far away 遥远"
+  },
+  "60": {
+   "w": "than",
+   "pos": "conj",
+   "posL": "Conjunction · 连词",
+   "ipa": "/ðæn/",
+   "mean": "比",
+   "se": "连词",
+   "lk": [
+    [
+     58,
+     "adverbial · 状语"
+    ],
+    [
+     62,
+     "adverbial clause · 状语从句",
+     "anyone imagined",
+     "状语从句"
+    ]
+   ]
+  },
+  "61": {
+   "w": "anyone",
+   "pos": "pron",
+   "posL": "Indefinite pronoun · 不定代词",
+   "ipa": "/ˈeniwʌn/",
+   "mean": "任何人",
+   "se": "主语",
+   "lk": [
+    [
+     62,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "62": {
+   "w": "imagined.",
+   "pos": "verb",
+   "posL": "Verb · 动词（过去式）",
+   "ipa": "/ɪˈmædʒɪnd/",
+   "mean": "想象",
+   "se": "谓语",
+   "lk": [
+    [
+     61,
+     "subject · 主语"
+    ]
+   ],
+   "ch": "than anyone imagined 超出任何人的想象"
+  },
+  "63": {
+   "w": "This",
+   "pos": "pron",
+   "posL": "Demonstrative pronoun · 指示代词",
+   "ipa": "/ðɪs/",
+   "mean": "这（指上面说的这些）",
+   "se": "主语",
+   "lk": [
+    [
+     64,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "64": {
+   "w": "raises",
+   "pos": "verb",
+   "posL": "Verb · 动词（第三人称单数）",
+   "ipa": "/ˈreɪzɪz/",
+   "mean": "引出，提出",
+   "se": "谓语",
+   "lk": [
+    [
+     63,
+     "subject · 主语"
+    ],
+    [
+     66,
+     "object · 宾语",
+     "the question",
+     "宾语"
+    ]
+   ],
+   "ch": "raise a question 提出一个问题"
+  },
+  "65": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Article · 冠词",
+   "ipa": "/ðə/",
+   "mean": "（特指）这个",
+   "se": "冠词",
+   "lk": [
+    [
+     66,
+     "object · 宾语"
+    ]
+   ]
+  },
+  "66": {
+   "w": "question:",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/ˈkwestʃən/",
+   "mean": "问题",
+   "se": "宾语",
+   "lk": [
+    [
+     64,
+     "predicate · 谓语"
+    ],
+    [
+     70,
+     "appositive · 同位语",
+     "Can we visit the stars one day",
+     "同位语"
+    ]
+   ]
+  },
+  "67": {
+   "w": "Can",
+   "pos": "verb",
+   "posL": "Modal verb · 情态动词",
+   "ipa": "/kæn/",
+   "mean": "能",
+   "se": "情态动词",
+   "lk": [
+    [
+     68,
+     "subject · 主语"
+    ],
+    [
+     69,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "Can we …? 我们能……吗？"
+  },
+  "68": {
+   "w": "we",
+   "pos": "pron",
+   "posL": "Subject pronoun · 主格代词",
+   "ipa": "/wiː/",
+   "mean": "我们（人类）",
+   "se": "主语",
+   "lk": [
+    [
+     69,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "69": {
+   "w": "visit",
+   "pos": "verb",
+   "posL": "Verb · 动词（原形）",
+   "ipa": "/ˈvɪzɪt/",
+   "mean": "去，拜访",
+   "se": "谓语",
+   "lk": [
+    [
+     68,
+     "subject · 主语"
+    ],
+    [
+     71,
+     "object · 宾语",
+     "the stars",
+     "宾语"
+    ]
+   ]
+  },
+  "70": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Article · 冠词",
+   "ipa": "/ðə/",
+   "mean": "（特指）",
+   "se": "冠词",
+   "lk": [
+    [
+     71,
+     "object · 宾语"
+    ]
+   ]
+  },
+  "71": {
+   "w": "stars",
+   "pos": "noun",
+   "posL": "Noun · 名词（复数）",
+   "ipa": "/stɑːz/",
+   "mean": "恒星",
+   "se": "宾语",
+   "lk": [
+    [
+     69,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "72": {
+   "w": "one",
+   "pos": "num",
+   "posL": "Numeral · 数词",
+   "ipa": "/wʌn/",
+   "mean": "某一（天）",
+   "se": "定语",
+   "lk": [
+    [
+     73,
+     "time adverbial · 时间状语"
+    ]
+   ],
+   "ch": "one day （将来）有一天"
+  },
+  "73": {
+   "w": "day?",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/deɪ/",
+   "mean": "天",
+   "se": "时间状语",
+   "lk": [
+    [
+     72,
+     "attribute · 定语"
+    ],
+    [
+     69,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "one day （将来）有一天"
+  }
+ },
+ "p2": {
+  "0": {
+   "w": "The",
+   "pos": "det",
+   "posL": "Article · 冠词",
+   "ipa": "/ðə/",
+   "mean": "（特指）那个",
+   "se": "冠词",
+   "lk": [
+    [
+     2,
+     "subject · 主语"
+    ]
+   ]
+  },
+  "1": {
+   "w": "man-made",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/ˌmæn ˈmeɪd/",
+   "mean": "人造的",
+   "se": "定语",
+   "lk": [
+    [
+     2,
+     "subject · 主语"
+    ]
+   ],
+   "wb": "man 人 + made 制造的"
+  },
+  "2": {
+   "w": "object",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/ˈɒbdʒɪkt/",
+   "mean": "物体",
+   "se": "主语",
+   "lk": [
+    [
+     9,
+     "linking verb · 系动词"
+    ],
+    [
+     8,
+     "relative clause · 定语从句",
+     "which has travelled farthest from Earth",
+     "定语从句"
+    ]
+   ]
+  },
+  "3": {
+   "w": "which",
+   "pos": "pron",
+   "posL": "Relative pronoun · 关系代词",
+   "ipa": "/wɪtʃ/",
+   "mean": "（引导定语从句，指 object）",
+   "se": "主语",
+   "lk": [
+    [
+     2,
+     "antecedent · 先行词"
+    ],
+    [
+     5,
+     "predicate · 谓语",
+     "has travelled",
+     "谓语"
+    ]
+   ]
+  },
+  "4": {
+   "w": "has",
+   "pos": "verb",
+   "posL": "Auxiliary verb · 助动词",
+   "ipa": "/hæz/",
+   "mean": "（和 travelled 构成现在完成时）",
+   "se": "助动词",
+   "lk": [
+    [
+     3,
+     "subject · 主语"
+    ],
+    [
+     5,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "5": {
+   "w": "travelled",
+   "pos": "verb",
+   "posL": "Verb · 动词（过去分词）",
+   "ipa": "/ˈtrævld/",
+   "mean": "行进，飞行",
+   "se": "谓语",
+   "lk": [
+    [
+     3,
+     "subject · 主语"
+    ],
+    [
+     6,
+     "adverbial · 状语"
+    ]
+   ],
+   "ch": "has travelled 现在完成时：一路飞到现在",
+   "wb": "英式拼写双写 l：travelled（美式 traveled）"
+  },
+  "6": {
+   "w": "farthest",
+   "pos": "adv",
+   "posL": "Adverb (superlative) · 副词最高级",
+   "ipa": "/ˈfɑːðɪst/",
+   "mean": "最远",
+   "se": "状语",
+   "lk": [
+    [
+     5,
+     "predicate · 谓语"
+    ],
+    [
+     8,
+     "adverbial · 状语",
+     "from Earth",
+     "状语"
+    ]
+   ],
+   "wb": "far → farther → farthest"
+  },
+  "7": {
+   "w": "from",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/frəm/",
+   "mean": "离，从",
+   "se": "介词",
+   "lk": [
+    [
+     6,
+     "adverbial · 状语"
+    ],
+    [
+     8,
+     "object of a preposition · 介词宾语"
+    ]
+   ],
+   "ch": "far from … 离……远"
+  },
+  "8": {
+   "w": "Earth",
+   "pos": "noun",
+   "posL": "Proper noun · 专有名词",
+   "ipa": "/ɜːθ/",
+   "mean": "地球",
+   "se": "介词宾语",
+   "lk": [
+    [
+     7,
+     "preposition · 介词"
+    ]
+   ]
+  },
+  "9": {
+   "w": "is",
+   "pos": "verb",
+   "posL": "Linking verb · 系动词",
+   "ipa": "/ɪz/",
+   "mean": "是",
+   "se": "系动词",
+   "lk": [
+    [
+     2,
+     "subject · 主语",
+     "The man-made object",
+     "主语"
+    ],
+    [
+     10,
+     "predicative · 表语",
+     "Voyager 1",
+     "表语"
+    ]
+   ]
+  },
+  "10": {
+   "w": "Voyager",
+   "pos": "noun",
+   "posL": "Proper noun · 专有名词",
+   "ipa": "/ˈvɔɪɪdʒə wʌn/",
+   "mean": "旅行者 1 号（美国 1977 年发射的探测器）",
+   "se": "表语",
+   "lk": [
+    [
+     9,
+     "linking verb · 系动词"
+    ]
+   ],
+   "wb": "voyage 航行 + -er（……的人、物）",
+   "grp": [
+    10,
+    11
+   ],
+   "head": "Voyager 1"
+  },
+  "11": {
+   "w": "1.",
+   "pos": "noun",
+   "posL": "Proper noun · 专有名词",
+   "ipa": "/ˈvɔɪɪdʒə wʌn/",
+   "mean": "旅行者 1 号（美国 1977 年发射的探测器）",
+   "se": "表语",
+   "lk": [
+    [
+     9,
+     "linking verb · 系动词"
+    ]
+   ],
+   "wb": "voyage 航行 + -er（……的人、物）",
+   "grp": [
+    10,
+    11
+   ],
+   "head": "Voyager 1"
+  },
+  "12": {
+   "w": "This",
+   "pos": "det",
+   "posL": "Demonstrative determiner · 指示限定词",
+   "ipa": "/ðɪs/",
+   "mean": "这个",
+   "se": "限定词",
+   "lk": [
+    [
+     13,
+     "subject · 主语"
+    ]
+   ]
+  },
+  "13": {
+   "w": "spacecraft",
+   "pos": "noun",
+   "posL": "Noun · 名词（单复数同形）",
+   "ipa": "/ˈspeɪskrɑːft/",
+   "mean": "航天器",
+   "se": "主语",
+   "lk": [
+    [
+     15,
+     "predicate · 谓语",
+     "was launched",
+     "谓语"
+    ]
+   ],
+   "wb": "space 太空 + craft 飞行器"
+  },
+  "14": {
+   "w": "was",
+   "pos": "verb",
+   "posL": "Auxiliary verb · 助动词（被动语态）",
+   "ipa": "/wɒz/",
+   "mean": "被（和 launched 构成被动语态）",
+   "se": "助动词",
+   "lk": [
+    [
+     13,
+     "subject · 主语"
+    ],
+    [
+     15,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "15": {
+   "w": "launched",
+   "pos": "verb",
+   "posL": "Verb · 动词（过去分词）",
+   "ipa": "/lɔːntʃt/",
+   "mean": "发射",
+   "se": "谓语",
+   "lk": [
+    [
+     13,
+     "subject · 主语"
+    ],
+    [
+     17,
+     "time adverbial · 时间状语",
+     "in 1977",
+     "时间状语"
+    ]
+   ],
+   "ch": "be launched 被发射"
+  },
+  "16": {
+   "w": "in",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/ɪn/",
+   "mean": "在（某一年）",
+   "se": "介词",
+   "lk": [
+    [
+     15,
+     "predicate · 谓语"
+    ],
+    [
+     17,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "17": {
+   "w": "1977.",
+   "pos": "num",
+   "posL": "Numeral · 数词（年份）",
+   "ipa": "nineteen seventy-seven",
+   "mean": "1977 年",
+   "se": "介词宾语",
+   "lk": [
+    [
+     16,
+     "preposition · 介词"
+    ]
+   ]
+  },
+  "18": {
+   "w": "In",
+   "pos": "conj",
+   "posL": "Conjunction · 连词（in case）",
+   "ipa": "/ɪn/",
+   "mean": "与 case 连用，表示万一",
+   "se": "连词",
+   "lk": [
+    [
+     19,
+     "conjunction · 连词"
+    ],
+    [
+     23,
+     "predicate · 谓语",
+     "is found",
+     "谓语"
+    ]
+   ],
+   "ch": "in case … 万一……，以防……"
+  },
+  "19": {
+   "w": "case",
+   "pos": "conj",
+   "posL": "Conjunction · 连词（in case）",
+   "ipa": "/keɪs/",
+   "mean": "与 in 连用，表示万一",
+   "se": "连词",
+   "lk": [
+    [
+     18,
+     "conjunction · 连词"
+    ],
+    [
+     23,
+     "predicate · 谓语",
+     "is found",
+     "谓语"
+    ]
+   ],
+   "ch": "in case … 万一……，以防……"
+  },
+  "20": {
+   "w": "Voyager",
+   "pos": "noun",
+   "posL": "Proper noun · 专有名词",
+   "ipa": "/ˈvɔɪɪdʒə wʌn/",
+   "mean": "旅行者 1 号（美国 1977 年发射的探测器）",
+   "se": "主语",
+   "lk": [
+    [
+     23,
+     "predicate · 谓语",
+     "is found",
+     "谓语"
+    ]
+   ],
+   "wb": "voyage 航行 + -er（……的人、物）",
+   "grp": [
+    20,
+    21
+   ],
+   "head": "Voyager 1"
+  },
+  "21": {
+   "w": "1",
+   "pos": "noun",
+   "posL": "Proper noun · 专有名词",
+   "ipa": "/ˈvɔɪɪdʒə wʌn/",
+   "mean": "旅行者 1 号（美国 1977 年发射的探测器）",
+   "se": "主语",
+   "lk": [
+    [
+     23,
+     "predicate · 谓语",
+     "is found",
+     "谓语"
+    ]
+   ],
+   "wb": "voyage 航行 + -er（……的人、物）",
+   "grp": [
+    20,
+    21
+   ],
+   "head": "Voyager 1"
+  },
+  "22": {
+   "w": "is",
+   "pos": "verb",
+   "posL": "Auxiliary verb · 助动词（被动语态）",
+   "ipa": "/ɪz/",
+   "mean": "被（和 found 构成被动语态）",
+   "se": "助动词",
+   "lk": [
+    [
+     20,
+     "subject · 主语",
+     "Voyager 1",
+     "主语"
+    ],
+    [
+     23,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "23": {
+   "w": "found",
+   "pos": "verb",
+   "posL": "Verb · 动词（过去分词）",
+   "ipa": "/faʊnd/",
+   "mean": "发现",
+   "se": "谓语",
+   "lk": [
+    [
+     20,
+     "subject · 主语",
+     "Voyager 1",
+     "主语"
+    ],
+    [
+     24,
+     "preposition · 介词"
+    ]
+   ],
+   "ch": "be found by … 被……发现",
+   "wb": "find 的过去分词"
+  },
+  "24": {
+   "w": "by",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/baɪ/",
+   "mean": "被（引出动作的发出者）",
+   "se": "介词",
+   "lk": [
+    [
+     23,
+     "predicate · 谓语"
+    ],
+    [
+     26,
+     "object of a preposition · 介词宾语",
+     "alien life",
+     "介词宾语"
+    ]
+   ]
+  },
+  "25": {
+   "w": "alien",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/ˈeɪliən/",
+   "mean": "外星的",
+   "se": "定语",
+   "lk": [
+    [
+     26,
+     "object of a preposition · 介词宾语"
+    ]
+   ],
+   "ch": "alien life 外星生命"
+  },
+  "26": {
+   "w": "life,",
+   "pos": "noun",
+   "posL": "Noun · 不可数名词",
+   "ipa": "/laɪf/",
+   "mean": "生命",
+   "se": "介词宾语",
+   "lk": [
+    [
+     24,
+     "preposition · 介词"
+    ],
+    [
+     25,
+     "attribute · 定语"
+    ]
+   ]
+  },
+  "27": {
+   "w": "a",
+   "pos": "det",
+   "posL": "Article · 冠词",
+   "ipa": "/ə/",
+   "mean": "一（张）",
+   "se": "冠词",
+   "lk": [
+    [
+     29,
+     "subject · 主语"
+    ]
+   ]
+  },
+  "28": {
+   "w": "special",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/ˈspeʃl/",
+   "mean": "特别的",
+   "se": "定语",
+   "lk": [
+    [
+     29,
+     "subject · 主语"
+    ]
+   ]
+  },
+  "29": {
+   "w": "record",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/ˈrekɔːd/",
+   "mean": "唱片",
+   "se": "主语",
+   "lk": [
+    [
+     37,
+     "predicate · 谓语",
+     "is carried",
+     "谓语"
+    ],
+    [
+     30,
+     "preposition · 介词"
+    ]
+   ],
+   "wb": "名词重音在前 RE-cord；动词 re-CORD 是“记录”"
+  },
+  "30": {
+   "w": "with",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/wɪð/",
+   "mean": "带有",
+   "se": "介词",
+   "lk": [
+    [
+     29,
+     "subject · 主语"
+    ],
+    [
+     33,
+     "object of a preposition · 介词宾语",
+     "sounds and pictures",
+     "介词宾语"
+    ]
+   ]
+  },
+  "31": {
+   "w": "sounds",
+   "pos": "noun",
+   "posL": "Noun · 名词（复数）",
+   "ipa": "/saʊndz/",
+   "mean": "声音",
+   "se": "介词宾语",
+   "lk": [
+    [
+     30,
+     "preposition · 介词"
+    ],
+    [
+     32,
+     "conjunction · 连词"
+    ]
+   ]
+  },
+  "32": {
+   "w": "and",
+   "pos": "conj",
+   "posL": "Conjunction · 连词",
+   "ipa": "/ənd/",
+   "mean": "和",
+   "se": "连词",
+   "lk": [
+    [
+     31,
+     "object of a preposition · 介词宾语"
+    ],
+    [
+     33,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "33": {
+   "w": "pictures",
+   "pos": "noun",
+   "posL": "Noun · 名词（复数）",
+   "ipa": "/ˈpɪktʃəz/",
+   "mean": "图片",
+   "se": "介词宾语",
+   "lk": [
+    [
+     30,
+     "preposition · 介词"
+    ],
+    [
+     34,
+     "preposition · 介词"
+    ]
+   ]
+  },
+  "34": {
+   "w": "from",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/frəm/",
+   "mean": "来自",
+   "se": "介词",
+   "lk": [
+    [
+     33,
+     "object of a preposition · 介词宾语"
+    ],
+    [
+     35,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "35": {
+   "w": "Earth",
+   "pos": "noun",
+   "posL": "Proper noun · 专有名词",
+   "ipa": "/ɜːθ/",
+   "mean": "地球",
+   "se": "介词宾语",
+   "lk": [
+    [
+     34,
+     "preposition · 介词"
+    ]
+   ]
+  },
+  "36": {
+   "w": "is",
+   "pos": "verb",
+   "posL": "Auxiliary verb · 助动词（被动语态）",
+   "ipa": "/ɪz/",
+   "mean": "被（和 carried 构成被动语态）",
+   "se": "助动词",
+   "lk": [
+    [
+     29,
+     "subject · 主语",
+     "a special record",
+     "主语"
+    ],
+    [
+     37,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "37": {
+   "w": "carried",
+   "pos": "verb",
+   "posL": "Verb · 动词（过去分词）",
+   "ipa": "/ˈkærid/",
+   "mean": "携带，运载",
+   "se": "谓语",
+   "lk": [
+    [
+     29,
+     "subject · 主语",
+     "a special record",
+     "主语"
+    ],
+    [
+     39,
+     "place adverbial · 地点状语",
+     "on board",
+     "地点状语"
+    ]
+   ],
+   "ch": "be carried on board 被带在（航天器）上"
+  },
+  "38": {
+   "w": "on",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/ɒn/",
+   "mean": "在……上",
+   "se": "介词",
+   "lk": [
+    [
+     37,
+     "predicate · 谓语"
+    ],
+    [
+     39,
+     "object of a preposition · 介词宾语"
+    ]
+   ],
+   "ch": "on board 在（船、飞机、航天器）上"
+  },
+  "39": {
+   "w": "board.",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/bɔːd/",
+   "mean": "（船、航天器）上",
+   "se": "介词宾语",
+   "lk": [
+    [
+     38,
+     "preposition · 介词"
+    ]
+   ],
+   "ch": "on board 在船上、在航天器上"
+  },
+  "40": {
+   "w": "It",
+   "pos": "pron",
+   "posL": "Subject pronoun · 主格代词",
+   "ipa": "/ɪt/",
+   "mean": "它（这张唱片）",
+   "se": "主语",
+   "lk": [
+    [
+     41,
+     "predicate · 谓语"
+    ],
+    [
+     29,
+     "referent · 指代对象",
+     "record"
+    ]
+   ]
+  },
+  "41": {
+   "w": "shows",
+   "pos": "verb",
+   "posL": "Verb · 动词（第三人称单数）",
+   "ipa": "/ʃəʊz/",
+   "mean": "展示，表明",
+   "se": "谓语",
+   "lk": [
+    [
+     40,
+     "subject · 主语"
+    ],
+    [
+     44,
+     "object clause · 宾语从句",
+     "who we are",
+     "宾语从句"
+    ],
+    [
+     49,
+     "object clause · 宾语从句",
+     "where we are from",
+     "宾语从句"
+    ]
+   ]
+  },
+  "42": {
+   "w": "who",
+   "pos": "pron",
+   "posL": "Question word · 疑问代词",
+   "ipa": "/huː/",
+   "mean": "谁",
+   "se": "表语",
+   "lk": [
+    [
+     44,
+     "linking verb · 系动词"
+    ]
+   ],
+   "ch": "who we are 我们是谁（宾语从句用陈述语序）"
+  },
+  "43": {
+   "w": "we",
+   "pos": "pron",
+   "posL": "Subject pronoun · 主格代词",
+   "ipa": "/wiː/",
+   "mean": "我们（人类）",
+   "se": "主语",
+   "lk": [
+    [
+     44,
+     "linking verb · 系动词"
+    ]
+   ]
+  },
+  "44": {
+   "w": "are",
+   "pos": "verb",
+   "posL": "Linking verb · 系动词",
+   "ipa": "/ɑː/",
+   "mean": "是",
+   "se": "系动词",
+   "lk": [
+    [
+     43,
+     "subject · 主语"
+    ],
+    [
+     42,
+     "predicative · 表语"
+    ]
+   ]
+  },
+  "45": {
+   "w": "and",
+   "pos": "conj",
+   "posL": "Conjunction · 连词",
+   "ipa": "/ənd/",
+   "mean": "和",
+   "se": "连词",
+   "lk": [
+    [
+     44,
+     "object clause · 宾语从句",
+     "who we are",
+     "宾语从句"
+    ],
+    [
+     49,
+     "object clause · 宾语从句",
+     "where we are from",
+     "宾语从句"
+    ]
+   ]
+  },
+  "46": {
+   "w": "where",
+   "pos": "adv",
+   "posL": "Question word · 疑问副词",
+   "ipa": "/weə/",
+   "mean": "哪里",
+   "se": "介词宾语",
+   "lk": [
+    [
+     49,
+     "preposition · 介词"
+    ]
+   ],
+   "ch": "where we are from 我们来自哪里"
+  },
+  "47": {
+   "w": "we",
+   "pos": "pron",
+   "posL": "Subject pronoun · 主格代词",
+   "ipa": "/wiː/",
+   "mean": "我们（人类）",
+   "se": "主语",
+   "lk": [
+    [
+     48,
+     "linking verb · 系动词"
+    ]
+   ]
+  },
+  "48": {
+   "w": "are",
+   "pos": "verb",
+   "posL": "Linking verb · 系动词",
+   "ipa": "/ɑː/",
+   "mean": "是",
+   "se": "系动词",
+   "lk": [
+    [
+     47,
+     "subject · 主语"
+    ],
+    [
+     49,
+     "preposition · 介词"
+    ]
+   ]
+  },
+  "49": {
+   "w": "from.",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/frɒm/",
+   "mean": "来自",
+   "se": "介词",
+   "lk": [
+    [
+     46,
+     "object of a preposition · 介词宾语"
+    ],
+    [
+     48,
+     "linking verb · 系动词"
+    ]
+   ],
+   "ch": "be from … 来自……"
+  },
+  "50": {
+   "w": "By",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/baɪ/",
+   "mean": "到……为止",
+   "se": "介词",
+   "lk": [
+    [
+     51,
+     "object of a preposition · 介词宾语"
+    ]
+   ],
+   "ch": "by + 时间 到……为止"
+  },
+  "51": {
+   "w": "2025,",
+   "pos": "num",
+   "posL": "Numeral · 数词（年份）",
+   "ipa": "twenty twenty-five",
+   "mean": "2025 年",
+   "se": "介词宾语",
+   "lk": [
+    [
+     50,
+     "preposition · 介词"
+    ]
+   ]
+  },
+  "52": {
+   "w": "Voyager",
+   "pos": "noun",
+   "posL": "Proper noun · 专有名词",
+   "ipa": "/ˈvɔɪɪdʒə wʌn/",
+   "mean": "旅行者 1 号（美国 1977 年发射的探测器）",
+   "se": "主语",
+   "lk": [
+    [
+     54,
+     "linking verb · 系动词"
+    ]
+   ],
+   "wb": "voyage 航行 + -er（……的人、物）",
+   "grp": [
+    52,
+    53
+   ],
+   "head": "Voyager 1"
+  },
+  "53": {
+   "w": "1",
+   "pos": "noun",
+   "posL": "Proper noun · 专有名词",
+   "ipa": "/ˈvɔɪɪdʒə wʌn/",
+   "mean": "旅行者 1 号（美国 1977 年发射的探测器）",
+   "se": "主语",
+   "lk": [
+    [
+     54,
+     "linking verb · 系动词"
+    ]
+   ],
+   "wb": "voyage 航行 + -er（……的人、物）",
+   "grp": [
+    52,
+    53
+   ],
+   "head": "Voyager 1"
+  },
+  "54": {
+   "w": "was",
+   "pos": "verb",
+   "posL": "Linking verb · 系动词（过去式）",
+   "ipa": "/wɒz/",
+   "mean": "（那时）离……有",
+   "se": "系动词",
+   "lk": [
+    [
+     52,
+     "subject · 主语",
+     "Voyager 1",
+     "主语"
+    ],
+    [
+     58,
+     "predicative · 表语",
+     "over 25 billion kilometres from Earth",
+     "表语"
+    ]
+   ]
+  },
+  "55": {
+   "w": "over",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/ˈəʊvə/",
+   "mean": "超过",
+   "se": "状语",
+   "lk": [
+    [
+     56,
+     "number · 数词",
+     "25 billion",
+     "数量"
+    ]
+   ],
+   "ch": "over + 数字 超过……"
+  },
+  "56": {
+   "w": "25",
+   "pos": "num",
+   "posL": "Numeral · 数词",
+   "ipa": "twenty-five",
+   "mean": "二十五",
+   "se": "定语",
+   "lk": [
+    [
+     57,
+     "attribute · 定语"
+    ]
+   ],
+   "ch": "25 billion 250 亿"
+  },
+  "57": {
+   "w": "billion",
+   "pos": "num",
+   "posL": "Numeral · 数词",
+   "ipa": "/ˈbɪljən/",
+   "mean": "十亿",
+   "se": "定语",
+   "lk": [
+    [
+     58,
+     "predicative · 表语"
+    ]
+   ],
+   "wb": "billion = 1,000,000,000（十亿）；25 billion = 250 亿"
+  },
+  "58": {
+   "w": "kilometres",
+   "pos": "noun",
+   "posL": "Noun · 名词（复数）",
+   "ipa": "/ˈkɪləmiːtəz/",
+   "mean": "千米，公里",
+   "se": "表语",
+   "lk": [
+    [
+     54,
+     "linking verb · 系动词"
+    ],
+    [
+     59,
+     "preposition · 介词"
+    ]
+   ],
+   "wb": "英式拼写 kilometre（美式 kilometer）"
+  },
+  "59": {
+   "w": "from",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/frəm/",
+   "mean": "离",
+   "se": "介词",
+   "lk": [
+    [
+     58,
+     "predicative · 表语"
+    ],
+    [
+     60,
+     "object of a preposition · 介词宾语"
+    ]
+   ],
+   "ch": "… kilometres from … 离……多少千米"
+  },
+  "60": {
+   "w": "Earth,",
+   "pos": "noun",
+   "posL": "Proper noun · 专有名词",
+   "ipa": "/ɜːθ/",
+   "mean": "地球",
+   "se": "介词宾语",
+   "lk": [
+    [
+     59,
+     "preposition · 介词"
+    ]
+   ]
+  },
+  "61": {
+   "w": "but",
+   "pos": "conj",
+   "posL": "Conjunction · 连词",
+   "ipa": "/bʌt/",
+   "mean": "但是",
+   "se": "连词",
+   "lk": [
+    [
+     54,
+     "linking verb · 系动词"
+    ],
+    [
+     63,
+     "linking verb · 系动词"
+    ]
+   ]
+  },
+  "62": {
+   "w": "that",
+   "pos": "pron",
+   "posL": "Demonstrative pronoun · 指示代词",
+   "ipa": "/ðæt/",
+   "mean": "那（指旅行者 1 号当时所在的位置）",
+   "se": "主语",
+   "lk": [
+    [
+     63,
+     "linking verb · 系动词"
+    ],
+    [
+     58,
+     "referent · 指代对象",
+     "over 25 billion kilometres"
+    ]
+   ]
+  },
+  "63": {
+   "w": "is",
+   "pos": "verb",
+   "posL": "Linking verb · 系动词",
+   "ipa": "/ɪz/",
+   "mean": "是",
+   "se": "系动词",
+   "lk": [
+    [
+     62,
+     "subject · 主语"
+    ],
+    [
+     67,
+     "predicative · 表语",
+     "a long way",
+     "表语"
+    ]
+   ]
+  },
+  "64": {
+   "w": "still",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/stɪl/",
+   "mean": "仍然",
+   "se": "状语",
+   "lk": [
+    [
+     63,
+     "linking verb · 系动词"
+    ]
+   ]
+  },
+  "65": {
+   "w": "a",
+   "pos": "det",
+   "posL": "Article · 冠词",
+   "ipa": "/ə/",
+   "mean": "一（段）",
+   "se": "冠词",
+   "lk": [
+    [
+     67,
+     "predicative · 表语"
+    ]
+   ]
+  },
+  "66": {
+   "w": "long",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/lɒŋ/",
+   "mean": "长的",
+   "se": "定语",
+   "lk": [
+    [
+     67,
+     "predicative · 表语"
+    ]
+   ],
+   "ch": "a long way from … 离……很远"
+  },
+  "67": {
+   "w": "way",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/weɪ/",
+   "mean": "路程，距离",
+   "se": "表语",
+   "lk": [
+    [
+     63,
+     "linking verb · 系动词"
+    ],
+    [
+     68,
+     "preposition · 介词"
+    ]
+   ],
+   "ch": "a long way 很远的路"
+  },
+  "68": {
+   "w": "from",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/frəm/",
+   "mean": "离",
+   "se": "介词",
+   "lk": [
+    [
+     67,
+     "predicative · 表语"
+    ],
+    [
+     71,
+     "object of a preposition · 介词宾语",
+     "Earth’s second-closest star",
+     "介词宾语"
+    ]
+   ]
+  },
+  "69": {
+   "w": "Earth’s",
+   "pos": "noun",
+   "posL": "Noun (possessive) · 名词所有格",
+   "ipa": "/ɜːθs/",
+   "mean": "地球的",
+   "se": "定语",
+   "lk": [
+    [
+     71,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "70": {
+   "w": "second-closest",
+   "pos": "adj",
+   "posL": "Adjective (superlative) · 形容词最高级",
+   "ipa": "/ˈsekənd ˈkləʊsɪst/",
+   "mean": "第二近的",
+   "se": "定语",
+   "lk": [
+    [
+     71,
+     "object of a preposition · 介词宾语"
+    ]
+   ],
+   "wb": "close → closer → closest；second-closest 第二近（最近的恒星是太阳）"
+  },
+  "71": {
+   "w": "star,",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/stɑː/",
+   "mean": "恒星",
+   "se": "介词宾语",
+   "lk": [
+    [
+     68,
+     "preposition · 介词"
+    ],
+    [
+     73,
+     "appositive · 同位语",
+     "Proxima Centauri",
+     "同位语"
+    ]
+   ]
+  },
+  "72": {
+   "w": "Proxima",
+   "pos": "noun",
+   "posL": "Proper noun · 专有名词",
+   "ipa": "/ˈprɒksɪmə senˈtɔːraɪ/",
+   "mean": "比邻星（离太阳最近的恒星）",
+   "se": "同位语",
+   "lk": [
+    [
+     71,
+     "object of a preposition · 介词宾语",
+     "Earth’s second-closest star",
+     "介词宾语"
+    ]
+   ],
+   "wb": "Proxima 拉丁语“最近的”",
+   "grp": [
+    72,
+    73
+   ],
+   "head": "Proxima Centauri"
+  },
+  "73": {
+   "w": "Centauri.",
+   "pos": "noun",
+   "posL": "Proper noun · 专有名词",
+   "ipa": "/ˈprɒksɪmə senˈtɔːraɪ/",
+   "mean": "比邻星（离太阳最近的恒星）",
+   "se": "同位语",
+   "lk": [
+    [
+     71,
+     "object of a preposition · 介词宾语",
+     "Earth’s second-closest star",
+     "介词宾语"
+    ]
+   ],
+   "wb": "Proxima 拉丁语“最近的”",
+   "grp": [
+    72,
+    73
+   ],
+   "head": "Proxima Centauri"
+  },
+  "74": {
+   "w": "That",
+   "pos": "det",
+   "posL": "Demonstrative determiner · 指示限定词",
+   "ipa": "/ðæt/",
+   "mean": "那（颗）",
+   "se": "限定词",
+   "lk": [
+    [
+     75,
+     "subject · 主语"
+    ]
+   ]
+  },
+  "75": {
+   "w": "star",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/stɑː/",
+   "mean": "恒星",
+   "se": "主语",
+   "lk": [
+    [
+     76,
+     "linking verb · 系动词"
+    ],
+    [
+     73,
+     "referent · 指代对象",
+     "Proxima Centauri"
+    ]
+   ]
+  },
+  "76": {
+   "w": "is",
+   "pos": "verb",
+   "posL": "Linking verb · 系动词",
+   "ipa": "/ɪz/",
+   "mean": "是",
+   "se": "系动词",
+   "lk": [
+    [
+     75,
+     "subject · 主语",
+     "That star",
+     "主语"
+    ],
+    [
+     80,
+     "predicative · 表语"
+    ]
+   ]
+  },
+  "77": {
+   "w": "4.2",
+   "pos": "num",
+   "posL": "Numeral · 数词",
+   "ipa": "four point two",
+   "mean": "四点二",
+   "se": "定语",
+   "lk": [
+    [
+     79,
+     "adverbial · 状语"
+    ]
+   ]
+  },
+  "78": {
+   "w": "light",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/laɪt/",
+   "mean": "光",
+   "se": "定语",
+   "lk": [
+    [
+     79,
+     "adverbial · 状语"
+    ]
+   ],
+   "ch": "light year 光年（光走一年的距离）"
+  },
+  "79": {
+   "w": "years",
+   "pos": "noun",
+   "posL": "Noun · 名词（复数）",
+   "ipa": "/jɪəz/",
+   "mean": "年",
+   "se": "状语",
+   "lk": [
+    [
+     77,
+     "attribute · 定语"
+    ],
+    [
+     80,
+     "predicative · 表语"
+    ]
+   ],
+   "ch": "4.2 light years away 4.2 光年远"
+  },
+  "80": {
+   "w": "away—about",
+   "pos": "adv",
+   "posL": "Adverbs · 两个副词",
+   "ipa": "/əˈweɪ əˈbaʊt/",
+   "mean": "away 表示相距，about 表示大约",
+   "se": "表语＋状语",
+   "lk": [
+    [
+     79,
+     "adverbial · 状语"
+    ],
+    [
+     83,
+     "appositive · 同位语",
+     "40 trillion kilometres",
+     "同位语"
+    ]
+   ],
+   "wb": "破折号后面补充说明：about 40 trillion kilometres 大约 40 万亿千米"
+  },
+  "81": {
+   "w": "40",
+   "pos": "num",
+   "posL": "Numeral · 数词",
+   "ipa": "forty",
+   "mean": "四十",
+   "se": "定语",
+   "lk": [
+    [
+     82,
+     "attribute · 定语"
+    ]
+   ]
+  },
+  "82": {
+   "w": "trillion",
+   "pos": "num",
+   "posL": "Numeral · 数词",
+   "ipa": "/ˈtrɪljən/",
+   "mean": "万亿",
+   "se": "定语",
+   "lk": [
+    [
+     83,
+     "appositive · 同位语"
+    ]
+   ],
+   "wb": "trillion = 1,000,000,000,000（万亿）；40 trillion = 40 万亿"
+  },
+  "83": {
+   "w": "kilometres!",
+   "pos": "noun",
+   "posL": "Noun · 名词（复数）",
+   "ipa": "/ˈkɪləmiːtəz/",
+   "mean": "千米，公里",
+   "se": "同位语",
+   "lk": [
+    [
+     80,
+     "predicative · 表语"
+    ]
+   ]
+  }
+ },
+ "p3": {
+  "0": {
+   "w": "The",
+   "pos": "det",
+   "posL": "Article · 冠词",
+   "ipa": "/ðə/",
+   "mean": "（特指）这个",
+   "se": "冠词",
+   "lk": [
+    [
+     1,
+     "subject · 主语"
+    ]
+   ]
+  },
+  "1": {
+   "w": "challenge",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/ˈtʃælɪndʒ/",
+   "mean": "挑战",
+   "se": "主语",
+   "lk": [
+    [
+     6,
+     "linking verb · 系动词"
+    ],
+    [
+     2,
+     "preposition · 介词"
+    ]
+   ]
+  },
+  "2": {
+   "w": "of",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/əv/",
+   "mean": "……的",
+   "se": "介词",
+   "lk": [
+    [
+     1,
+     "subject · 主语"
+    ],
+    [
+     5,
+     "object of a preposition · 介词宾语",
+     "visiting the stars",
+     "介词宾语"
+    ]
+   ]
+  },
+  "3": {
+   "w": "visiting",
+   "pos": "verb",
+   "posL": "Gerund · 动名词",
+   "ipa": "/ˈvɪzɪtɪŋ/",
+   "mean": "去，探访",
+   "se": "介词宾语",
+   "lk": [
+    [
+     2,
+     "preposition · 介词"
+    ],
+    [
+     5,
+     "object · 宾语",
+     "the stars",
+     "宾语"
+    ]
+   ]
+  },
+  "4": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Article · 冠词",
+   "ipa": "/ðə/",
+   "mean": "（特指）",
+   "se": "冠词",
+   "lk": [
+    [
+     5,
+     "object · 宾语"
+    ]
+   ]
+  },
+  "5": {
+   "w": "stars",
+   "pos": "noun",
+   "posL": "Noun · 名词（复数）",
+   "ipa": "/stɑːz/",
+   "mean": "恒星",
+   "se": "宾语",
+   "lk": [
+    [
+     3,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "6": {
+   "w": "gets",
+   "pos": "verb",
+   "posL": "Linking verb · 系动词",
+   "ipa": "/ɡets/",
+   "mean": "变得",
+   "se": "系动词",
+   "lk": [
+    [
+     1,
+     "subject · 主语",
+     "The challenge",
+     "主语"
+    ],
+    [
+     8,
+     "predicative · 表语"
+    ]
+   ],
+   "ch": "get + 形容词比较级 变得更……"
+  },
+  "7": {
+   "w": "even",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/ˈiːvn/",
+   "mean": "更加",
+   "se": "状语",
+   "lk": [
+    [
+     8,
+     "predicative · 表语"
+    ]
+   ],
+   "ch": "even + 比较级 更加……"
+  },
+  "8": {
+   "w": "bigger",
+   "pos": "adj",
+   "posL": "Adjective (comparative) · 形容词比较级",
+   "ipa": "/ˈbɪɡə/",
+   "mean": "更大",
+   "se": "表语",
+   "lk": [
+    [
+     6,
+     "linking verb · 系动词"
+    ],
+    [
+     7,
+     "adverbial · 状语"
+    ]
+   ],
+   "wb": "big → bigger → biggest（双写 g）"
+  },
+  "9": {
+   "w": "for",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/fə/",
+   "mean": "对……来说",
+   "se": "介词",
+   "lk": [
+    [
+     8,
+     "predicative · 表语"
+    ],
+    [
+     11,
+     "object of a preposition · 介词宾语",
+     "space flights",
+     "介词宾语"
+    ]
+   ]
+  },
+  "10": {
+   "w": "space",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/speɪs/",
+   "mean": "太空",
+   "se": "定语",
+   "lk": [
+    [
+     11,
+     "object of a preposition · 介词宾语"
+    ]
+   ],
+   "ch": "space flight 航天飞行"
+  },
+  "11": {
+   "w": "flights",
+   "pos": "noun",
+   "posL": "Noun · 名词（复数）",
+   "ipa": "/flaɪts/",
+   "mean": "飞行",
+   "se": "介词宾语",
+   "lk": [
+    [
+     9,
+     "preposition · 介词"
+    ],
+    [
+     12,
+     "preposition · 介词"
+    ]
+   ]
+  },
+  "12": {
+   "w": "with",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/wɪð/",
+   "mean": "载有，带着",
+   "se": "介词",
+   "lk": [
+    [
+     11,
+     "object of a preposition · 介词宾语"
+    ],
+    [
+     13,
+     "object of a preposition · 介词宾语"
+    ]
+   ],
+   "ch": "space flights with humans 载人航天飞行"
+  },
+  "13": {
+   "w": "humans.",
+   "pos": "noun",
+   "posL": "Noun · 名词（复数）",
+   "ipa": "/ˈhjuːmənz/",
+   "mean": "人",
+   "se": "介词宾语",
+   "lk": [
+    [
+     12,
+     "preposition · 介词"
+    ]
+   ]
+  },
+  "14": {
+   "w": "The",
+   "pos": "det",
+   "posL": "Article · 冠词",
+   "ipa": "/ðə/",
+   "mean": "（特指）",
+   "se": "冠词",
+   "lk": [
+    [
+     15,
+     "subject · 主语"
+    ]
+   ]
+  },
+  "15": {
+   "w": "farthest",
+   "pos": "adj",
+   "posL": "Adjective (superlative, used as noun) · 形容词最高级（作名词）",
+   "ipa": "/ˈfɑːðɪst/",
+   "mean": "最远的（距离）",
+   "se": "主语",
+   "lk": [
+    [
+     23,
+     "linking verb · 系动词"
+    ],
+    [
+     19,
+     "relative clause · 定语从句",
+     "that any human has travelled in space",
+     "定语从句"
+    ]
+   ],
+   "wb": "far → farther → farthest"
+  },
+  "16": {
+   "w": "that",
+   "pos": "pron",
+   "posL": "Relative pronoun · 关系代词",
+   "ipa": "/ðət/",
+   "mean": "（引导定语从句，指 the farthest）",
+   "se": "状语",
+   "lk": [
+    [
+     15,
+     "antecedent · 先行词"
+    ],
+    [
+     20,
+     "predicate · 谓语",
+     "has travelled",
+     "谓语"
+    ]
+   ]
+  },
+  "17": {
+   "w": "any",
+   "pos": "det",
+   "posL": "Determiner · 限定词",
+   "ipa": "/ˈeni/",
+   "mean": "任何",
+   "se": "限定词",
+   "lk": [
+    [
+     18,
+     "subject · 主语"
+    ]
+   ]
+  },
+  "18": {
+   "w": "human",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/ˈhjuːmən/",
+   "mean": "人",
+   "se": "主语",
+   "lk": [
+    [
+     20,
+     "predicate · 谓语",
+     "has travelled",
+     "谓语"
+    ]
+   ]
+  },
+  "19": {
+   "w": "has",
+   "pos": "verb",
+   "posL": "Auxiliary verb · 助动词",
+   "ipa": "/hæz/",
+   "mean": "（和 travelled 构成现在完成时）",
+   "se": "助动词",
+   "lk": [
+    [
+     18,
+     "subject · 主语"
+    ],
+    [
+     20,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "20": {
+   "w": "travelled",
+   "pos": "verb",
+   "posL": "Verb · 动词（过去分词）",
+   "ipa": "/ˈtrævld/",
+   "mean": "去过，到过",
+   "se": "谓语",
+   "lk": [
+    [
+     18,
+     "subject · 主语"
+    ],
+    [
+     22,
+     "place adverbial · 地点状语",
+     "in space",
+     "地点状语"
+    ]
+   ],
+   "ch": "has travelled 现在完成时：到现在为止去过"
+  },
+  "21": {
+   "w": "in",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/ɪn/",
+   "mean": "在……里",
+   "se": "介词",
+   "lk": [
+    [
+     20,
+     "predicate · 谓语"
+    ],
+    [
+     22,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "22": {
+   "w": "space",
+   "pos": "noun",
+   "posL": "Noun · 不可数名词",
+   "ipa": "/speɪs/",
+   "mean": "太空",
+   "se": "介词宾语",
+   "lk": [
+    [
+     21,
+     "preposition · 介词"
+    ]
+   ]
+  },
+  "23": {
+   "w": "is",
+   "pos": "verb",
+   "posL": "Linking verb · 系动词",
+   "ipa": "/ɪz/",
+   "mean": "是",
+   "se": "系动词",
+   "lk": [
+    [
+     15,
+     "subject · 主语",
+     "The farthest",
+     "主语"
+    ],
+    [
+     27,
+     "predicative · 表语"
+    ]
+   ]
+  },
+  "24": {
+   "w": "only",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/ˈəʊnli/",
+   "mean": "只有",
+   "se": "状语",
+   "lk": [
+    [
+     27,
+     "predicative · 表语"
+    ]
+   ]
+  },
+  "25": {
+   "w": "about",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/əˈbaʊt/",
+   "mean": "大约",
+   "se": "状语",
+   "lk": [
+    [
+     26,
+     "attribute · 定语"
+    ]
+   ]
+  },
+  "26": {
+   "w": "400,000",
+   "pos": "num",
+   "posL": "Numeral · 数词",
+   "ipa": "four hundred thousand",
+   "mean": "四十万",
+   "se": "定语",
+   "lk": [
+    [
+     27,
+     "predicative · 表语"
+    ]
+   ],
+   "wb": "400,000 读作 four hundred thousand"
+  },
+  "27": {
+   "w": "kilometres,",
+   "pos": "noun",
+   "posL": "Noun · 名词（复数）",
+   "ipa": "/ˈkɪləmiːtəz/",
+   "mean": "千米，公里",
+   "se": "表语",
+   "lk": [
+    [
+     23,
+     "linking verb · 系动词"
+    ],
+    [
+     28,
+     "preposition · 介词"
+    ]
+   ]
+  },
+  "28": {
+   "w": "to",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/tə/",
+   "mean": "到",
+   "se": "介词",
+   "lk": [
+    [
+     27,
+     "predicative · 表语"
+    ],
+    [
+     31,
+     "object of a preposition · 介词宾语",
+     "the far side",
+     "介词宾语"
+    ]
+   ]
+  },
+  "29": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Article · 冠词",
+   "ipa": "/ðə/",
+   "mean": "（特指）",
+   "se": "冠词",
+   "lk": [
+    [
+     31,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "30": {
+   "w": "far",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/fɑː/",
+   "mean": "远的",
+   "se": "定语",
+   "lk": [
+    [
+     31,
+     "object of a preposition · 介词宾语"
+    ]
+   ],
+   "ch": "the far side of the moon 月球背面（总是背对地球的那一面）"
+  },
+  "31": {
+   "w": "side",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/saɪd/",
+   "mean": "面，一侧",
+   "se": "介词宾语",
+   "lk": [
+    [
+     28,
+     "preposition · 介词"
+    ],
+    [
+     32,
+     "preposition · 介词"
+    ]
+   ]
+  },
+  "32": {
+   "w": "of",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/əv/",
+   "mean": "……的",
+   "se": "介词",
+   "lk": [
+    [
+     31,
+     "object of a preposition · 介词宾语"
+    ],
+    [
+     34,
+     "object of a preposition · 介词宾语",
+     "the moon",
+     "介词宾语"
+    ]
+   ]
+  },
+  "33": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Article · 冠词",
+   "ipa": "/ðə/",
+   "mean": "（特指）",
+   "se": "冠词",
+   "lk": [
+    [
+     34,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "34": {
+   "w": "moon.",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/muːn/",
+   "mean": "月球",
+   "se": "介词宾语",
+   "lk": [
+    [
+     32,
+     "preposition · 介词"
+    ]
+   ]
+  },
+  "35": {
+   "w": "Time",
+   "pos": "noun",
+   "posL": "Noun · 不可数名词",
+   "ipa": "/taɪm/",
+   "mean": "时间",
+   "se": "主语",
+   "lk": [
+    [
+     36,
+     "linking verb · 系动词"
+    ],
+    [
+     39,
+     "predicative · 表语",
+     "a big problem",
+     "表语"
+    ]
+   ]
+  },
+  "36": {
+   "w": "is",
+   "pos": "verb",
+   "posL": "Linking verb · 系动词",
+   "ipa": "/ɪz/",
+   "mean": "是",
+   "se": "系动词",
+   "lk": [
+    [
+     35,
+     "subject · 主语"
+    ],
+    [
+     39,
+     "predicative · 表语",
+     "a big problem",
+     "表语"
+    ]
+   ]
+  },
+  "37": {
+   "w": "a",
+   "pos": "det",
+   "posL": "Article · 冠词",
+   "ipa": "/ə/",
+   "mean": "一（个）",
+   "se": "冠词",
+   "lk": [
+    [
+     39,
+     "predicative · 表语"
+    ]
+   ]
+  },
+  "38": {
+   "w": "big",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/bɪɡ/",
+   "mean": "大的",
+   "se": "定语",
+   "lk": [
+    [
+     39,
+     "predicative · 表语"
+    ]
+   ]
+  },
+  "39": {
+   "w": "problem.",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/ˈprɒbləm/",
+   "mean": "问题",
+   "se": "表语",
+   "lk": [
+    [
+     36,
+     "linking verb · 系动词"
+    ]
+   ]
+  },
+  "40": {
+   "w": "At",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/æt/",
+   "mean": "在",
+   "se": "介词",
+   "lk": [
+    [
+     41,
+     "object of a preposition · 介词宾语"
+    ]
+   ],
+   "ch": "at present 目前，现在"
+  },
+  "41": {
+   "w": "present,",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/ˈpreznt/",
+   "mean": "现在",
+   "se": "介词宾语",
+   "lk": [
+    [
+     40,
+     "preposition · 介词"
+    ]
+   ],
+   "ch": "at present 目前"
+  },
+  "42": {
+   "w": "even",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/ˈiːvn/",
+   "mean": "就连",
+   "se": "状语",
+   "lk": [
+    [
+     44,
+     "subject · 主语",
+     "a journey",
+     "主语"
+    ]
+   ]
+  },
+  "43": {
+   "w": "a",
+   "pos": "det",
+   "posL": "Article · 冠词",
+   "ipa": "/ə/",
+   "mean": "一（次）",
+   "se": "冠词",
+   "lk": [
+    [
+     44,
+     "subject · 主语"
+    ]
+   ]
+  },
+  "44": {
+   "w": "journey",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/ˈdʒɜːni/",
+   "mean": "旅程",
+   "se": "主语",
+   "lk": [
+    [
+     50,
+     "predicate · 谓语",
+     "will take",
+     "谓语"
+    ],
+    [
+     45,
+     "preposition · 介词"
+    ]
+   ]
+  },
+  "45": {
+   "w": "to",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/tə/",
+   "mean": "到",
+   "se": "介词",
+   "lk": [
+    [
+     44,
+     "subject · 主语"
+    ],
+    [
+     48,
+     "object of a preposition · 介词宾语",
+     "the planet Mars",
+     "介词宾语"
+    ]
+   ]
+  },
+  "46": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Article · 冠词",
+   "ipa": "/ðə/",
+   "mean": "（特指）",
+   "se": "冠词",
+   "lk": [
+    [
+     47,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "47": {
+   "w": "planet",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/ˈplænɪt/",
+   "mean": "行星",
+   "se": "介词宾语",
+   "lk": [
+    [
+     45,
+     "preposition · 介词"
+    ],
+    [
+     48,
+     "appositive · 同位语"
+    ]
+   ]
+  },
+  "48": {
+   "w": "Mars",
+   "pos": "noun",
+   "posL": "Proper noun · 专有名词",
+   "ipa": "/mɑːz/",
+   "mean": "火星",
+   "se": "同位语",
+   "lk": [
+    [
+     47,
+     "object of a preposition · 介词宾语"
+    ]
+   ],
+   "ch": "the planet Mars 火星这颗行星"
+  },
+  "49": {
+   "w": "will",
+   "pos": "verb",
+   "posL": "Modal verb · 情态动词（表示将来）",
+   "ipa": "/wɪl/",
+   "mean": "将要",
+   "se": "情态动词",
+   "lk": [
+    [
+     50,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "50": {
+   "w": "take",
+   "pos": "verb",
+   "posL": "Verb · 动词（原形）",
+   "ipa": "/teɪk/",
+   "mean": "花费（时间）",
+   "se": "谓语",
+   "lk": [
+    [
+     44,
+     "subject · 主语",
+     "a journey",
+     "主语"
+    ],
+    [
+     55,
+     "object · 宾语",
+     "around six to nine months",
+     "宾语"
+    ]
+   ],
+   "ch": "take + 时间 要花……时间"
+  },
+  "51": {
+   "w": "around",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/əˈraʊnd/",
+   "mean": "大约",
+   "se": "状语",
+   "lk": [
+    [
+     55,
+     "object · 宾语"
+    ]
+   ]
+  },
+  "52": {
+   "w": "six",
+   "pos": "num",
+   "posL": "Numeral · 数词",
+   "ipa": "/sɪks/",
+   "mean": "六",
+   "se": "定语",
+   "lk": [
+    [
+     55,
+     "object · 宾语"
+    ]
+   ],
+   "ch": "six to nine months 六到九个月"
+  },
+  "53": {
+   "w": "to",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/tə/",
+   "mean": "到",
+   "se": "介词",
+   "lk": [
+    [
+     52,
+     "attribute · 定语"
+    ],
+    [
+     54,
+     "attribute · 定语"
+    ]
+   ]
+  },
+  "54": {
+   "w": "nine",
+   "pos": "num",
+   "posL": "Numeral · 数词",
+   "ipa": "/naɪn/",
+   "mean": "九",
+   "se": "定语",
+   "lk": [
+    [
+     55,
+     "object · 宾语"
+    ]
+   ]
+  },
+  "55": {
+   "w": "months.",
+   "pos": "noun",
+   "posL": "Noun · 名词（复数）",
+   "ipa": "/mʌnθs/",
+   "mean": "月",
+   "se": "宾语",
+   "lk": [
+    [
+     50,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "56": {
+   "w": "What",
+   "pos": "pron",
+   "posL": "Question word · 疑问代词",
+   "ipa": "/wɒt/",
+   "mean": "什么",
+   "se": "宾语",
+   "lk": [
+    [
+     61,
+     "predicate · 谓语"
+    ],
+    [
+     63,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "57": {
+   "w": "will",
+   "pos": "verb",
+   "posL": "Modal verb · 情态动词（表示将来）",
+   "ipa": "/wɪl/",
+   "mean": "将要",
+   "se": "情态动词",
+   "lk": [
+    [
+     60,
+     "subject · 主语"
+    ],
+    [
+     61,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "58": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Article · 冠词",
+   "ipa": "/ði/",
+   "mean": "（特指）这些",
+   "se": "冠词",
+   "lk": [
+    [
+     60,
+     "subject · 主语"
+    ]
+   ]
+  },
+  "59": {
+   "w": "astro-",
+   "pos": "noun",
+   "posL": "Noun · 名词（复数）",
+   "ipa": "/ˈæstrənɔːts/",
+   "mean": "宇航员",
+   "se": "主语",
+   "lk": [
+    [
+     61,
+     "predicate · 谓语"
+    ],
+    [
+     63,
+     "predicate · 谓语"
+    ]
+   ],
+   "wb": "astronaut 宇航员，复数 astronauts",
+   "grp": [
+    59,
+    60
+   ],
+   "head": "astronauts"
+  },
+  "60": {
+   "w": "astronauts",
+   "pos": "noun",
+   "posL": "Noun · 名词（复数）",
+   "ipa": "/ˈæstrənɔːts/",
+   "mean": "宇航员",
+   "se": "主语",
+   "lk": [
+    [
+     61,
+     "predicate · 谓语"
+    ],
+    [
+     63,
+     "predicate · 谓语"
+    ]
+   ],
+   "wb": "astronaut 宇航员，复数 astronauts",
+   "grp": [
+    59,
+    60
+   ],
+   "head": "astronauts"
+  },
+  "61": {
+   "w": "eat",
+   "pos": "verb",
+   "posL": "Verb · 动词（原形）",
+   "ipa": "/iːt/",
+   "mean": "吃",
+   "se": "谓语",
+   "lk": [
+    [
+     60,
+     "subject · 主语"
+    ],
+    [
+     56,
+     "object · 宾语"
+    ]
+   ]
+  },
+  "62": {
+   "w": "and",
+   "pos": "conj",
+   "posL": "Conjunction · 连词",
+   "ipa": "/ənd/",
+   "mean": "和",
+   "se": "连词",
+   "lk": [
+    [
+     61,
+     "predicate · 谓语"
+    ],
+    [
+     63,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "63": {
+   "w": "drink",
+   "pos": "verb",
+   "posL": "Verb · 动词（原形）",
+   "ipa": "/drɪŋk/",
+   "mean": "喝",
+   "se": "谓语",
+   "lk": [
+    [
+     60,
+     "subject · 主语"
+    ],
+    [
+     56,
+     "object · 宾语"
+    ]
+   ]
+  },
+  "64": {
+   "w": "during",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/ˈdjʊərɪŋ/",
+   "mean": "在……期间",
+   "se": "介词",
+   "lk": [
+    [
+     66,
+     "object of a preposition · 介词宾语",
+     "this period",
+     "介词宾语"
+    ]
+   ]
+  },
+  "65": {
+   "w": "this",
+   "pos": "det",
+   "posL": "Demonstrative determiner · 指示限定词",
+   "ipa": "/ðɪs/",
+   "mean": "这（段）",
+   "se": "限定词",
+   "lk": [
+    [
+     66,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "66": {
+   "w": "period?",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/ˈpɪəriəd/",
+   "mean": "时期，一段时间",
+   "se": "介词宾语",
+   "lk": [
+    [
+     64,
+     "preposition · 介词"
+    ]
+   ]
+  },
+  "67": {
+   "w": "And",
+   "pos": "conj",
+   "posL": "Conjunction · 连词",
+   "ipa": "/ənd/",
+   "mean": "还有",
+   "se": "连词",
+   "lk": [
+    [
+     68,
+     "question word · 疑问词"
+    ]
+   ]
+  },
+  "68": {
+   "w": "how",
+   "pos": "adv",
+   "posL": "Question word · 疑问副词",
+   "ipa": "/haʊ/",
+   "mean": "怎么样",
+   "se": "疑问词",
+   "lk": [
+    [
+     69,
+     "preposition · 介词"
+    ]
+   ],
+   "ch": "How about …? ……怎么样？"
+  },
+  "69": {
+   "w": "about",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/əˈbaʊt/",
+   "mean": "和 how 连用，询问……怎么样",
+   "se": "介词",
+   "lk": [
+    [
+     68,
+     "question word · 疑问词"
+    ],
+    [
+     71,
+     "object of a preposition · 介词宾语",
+     "health and safety",
+     "介词宾语"
+    ]
+   ]
+  },
+  "70": {
+   "w": "their",
+   "pos": "pron",
+   "posL": "Possessive determiner · 形容词性物主代词",
+   "ipa": "/ðeə/",
+   "mean": "他们的（宇航员的）",
+   "se": "限定词",
+   "lk": [
+    [
+     71,
+     "object of a preposition · 介词宾语"
+    ],
+    [
+     60,
+     "referent · 指代对象"
+    ]
+   ]
+  },
+  "71": {
+   "w": "health",
+   "pos": "noun",
+   "posL": "Noun · 不可数名词",
+   "ipa": "/helθ/",
+   "mean": "健康",
+   "se": "介词宾语",
+   "lk": [
+    [
+     69,
+     "preposition · 介词"
+    ],
+    [
+     72,
+     "conjunction · 连词"
+    ]
+   ]
+  },
+  "72": {
+   "w": "and",
+   "pos": "conj",
+   "posL": "Conjunction · 连词",
+   "ipa": "/ənd/",
+   "mean": "和",
+   "se": "连词",
+   "lk": [
+    [
+     71,
+     "object of a preposition · 介词宾语"
+    ],
+    [
+     73,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "73": {
+   "w": "safety?",
+   "pos": "noun",
+   "posL": "Noun · 不可数名词",
+   "ipa": "/ˈseɪfti/",
+   "mean": "安全",
+   "se": "介词宾语",
+   "lk": [
+    [
+     69,
+     "preposition · 介词"
+    ]
+   ],
+   "wb": "safe 安全的 → safety 安全"
+  },
+  "74": {
+   "w": "These",
+   "pos": "det",
+   "posL": "Demonstrative determiner · 指示限定词",
+   "ipa": "/ðiːz/",
+   "mean": "这些",
+   "se": "限定词",
+   "lk": [
+    [
+     75,
+     "subject · 主语"
+    ]
+   ]
+  },
+  "75": {
+   "w": "problems",
+   "pos": "noun",
+   "posL": "Noun · 名词（复数）",
+   "ipa": "/ˈprɒbləmz/",
+   "mean": "问题",
+   "se": "主语",
+   "lk": [
+    [
+     76,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "76": {
+   "w": "grow",
+   "pos": "verb",
+   "posL": "Verb · 动词（原形）",
+   "ipa": "/ɡrəʊ/",
+   "mean": "变大，增加",
+   "se": "谓语",
+   "lk": [
+    [
+     75,
+     "subject · 主语",
+     "These problems",
+     "主语"
+    ],
+    [
+     77,
+     "conjunction · 连词"
+    ]
+   ]
+  },
+  "77": {
+   "w": "when",
+   "pos": "conj",
+   "posL": "Conjunction · 连词",
+   "ipa": "/wen/",
+   "mean": "当……的时候",
+   "se": "连词",
+   "lk": [
+    [
+     78,
+     "subject · 主语"
+    ],
+    [
+     79,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "78": {
+   "w": "we",
+   "pos": "pron",
+   "posL": "Subject pronoun · 主格代词",
+   "ipa": "/wiː/",
+   "mean": "我们",
+   "se": "主语",
+   "lk": [
+    [
+     79,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "79": {
+   "w": "talk",
+   "pos": "verb",
+   "posL": "Verb · 动词（原形）",
+   "ipa": "/tɔːk/",
+   "mean": "谈论",
+   "se": "谓语",
+   "lk": [
+    [
+     78,
+     "subject · 主语"
+    ],
+    [
+     80,
+     "preposition · 介词"
+    ]
+   ],
+   "ch": "talk about … 谈论……"
+  },
+  "80": {
+   "w": "about",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/əˈbaʊt/",
+   "mean": "关于",
+   "se": "介词",
+   "lk": [
+    [
+     79,
+     "predicate · 谓语"
+    ],
+    [
+     83,
+     "object of a preposition · 介词宾语",
+     "visiting another star",
+     "介词宾语"
+    ]
+   ]
+  },
+  "81": {
+   "w": "visiting",
+   "pos": "verb",
+   "posL": "Gerund · 动名词",
+   "ipa": "/ˈvɪzɪtɪŋ/",
+   "mean": "去，探访",
+   "se": "介词宾语",
+   "lk": [
+    [
+     80,
+     "preposition · 介词"
+    ],
+    [
+     83,
+     "object · 宾语",
+     "another star",
+     "宾语"
+    ]
+   ]
+  },
+  "82": {
+   "w": "another",
+   "pos": "det",
+   "posL": "Determiner · 限定词",
+   "ipa": "/əˈnʌðə/",
+   "mean": "另一个",
+   "se": "限定词",
+   "lk": [
+    [
+     83,
+     "object · 宾语"
+    ]
+   ]
+  },
+  "83": {
+   "w": "star.",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/stɑː/",
+   "mean": "恒星",
+   "se": "宾语",
+   "lk": [
+    [
+     81,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "84": {
+   "w": "It",
+   "pos": "pron",
+   "posL": "Pronoun · 代词（形式主语）",
+   "ipa": "/ɪt/",
+   "mean": "（形式主语，指后面的 to get there）",
+   "se": "形式主语",
+   "lk": [
+    [
+     94,
+     "real subject · 真正的主语",
+     "to get there",
+     "真正的主语"
+    ]
+   ]
+  },
+  "85": {
+   "w": "might",
+   "pos": "verb",
+   "posL": "Modal verb · 情态动词",
+   "ipa": "/maɪt/",
+   "mean": "可能",
+   "se": "情态动词",
+   "lk": [
+    [
+     86,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "86": {
+   "w": "take",
+   "pos": "verb",
+   "posL": "Verb · 动词（原形）",
+   "ipa": "/teɪk/",
+   "mean": "花费（时间）",
+   "se": "谓语",
+   "lk": [
+    [
+     84,
+     "formal subject · 形式主语"
+    ],
+    [
+     91,
+     "object · 宾语",
+     "hundreds of thousands of years",
+     "宾语"
+    ]
+   ],
+   "ch": "It takes + 时间 + to do 做……要花……时间"
+  },
+  "87": {
+   "w": "hundreds",
+   "pos": "noun",
+   "posL": "Noun · 名词（复数）",
+   "ipa": "/ˈhʌndrədz/",
+   "mean": "数以百计",
+   "se": "宾语",
+   "lk": [
+    [
+     88,
+     "preposition · 介词"
+    ]
+   ],
+   "ch": "hundreds of thousands of … 几十万的……"
+  },
+  "88": {
+   "w": "of",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/əv/",
+   "mean": "……的",
+   "se": "介词",
+   "lk": [
+    [
+     87,
+     "object · 宾语"
+    ],
+    [
+     89,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "89": {
+   "w": "thousands",
+   "pos": "noun",
+   "posL": "Noun · 名词（复数）",
+   "ipa": "/ˈθaʊzndz/",
+   "mean": "数以千计",
+   "se": "介词宾语",
+   "lk": [
+    [
+     88,
+     "preposition · 介词"
+    ],
+    [
+     90,
+     "preposition · 介词"
+    ]
+   ]
+  },
+  "90": {
+   "w": "of",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/əv/",
+   "mean": "……的",
+   "se": "介词",
+   "lk": [
+    [
+     89,
+     "object of a preposition · 介词宾语"
+    ],
+    [
+     91,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "91": {
+   "w": "years",
+   "pos": "noun",
+   "posL": "Noun · 名词（复数）",
+   "ipa": "/jɪəz/",
+   "mean": "年",
+   "se": "介词宾语",
+   "lk": [
+    [
+     90,
+     "preposition · 介词"
+    ]
+   ]
+  },
+  "92": {
+   "w": "to",
+   "pos": "prep",
+   "posL": "Infinitive marker · 不定式符号",
+   "ipa": "/tə/",
+   "mean": "（不定式符号）",
+   "se": "不定式",
+   "lk": [
+    [
+     93,
+     "real subject · 真正的主语"
+    ],
+    [
+     84,
+     "formal subject · 形式主语"
+    ]
+   ]
+  },
+  "93": {
+   "w": "get",
+   "pos": "verb",
+   "posL": "Verb · 动词（不定式）",
+   "ipa": "/ɡet/",
+   "mean": "到达",
+   "se": "真正的主语",
+   "lk": [
+    [
+     84,
+     "formal subject · 形式主语"
+    ],
+    [
+     94,
+     "place adverbial · 地点状语"
+    ]
+   ],
+   "ch": "get there 到达那里"
+  },
+  "94": {
+   "w": "there!",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/ðeə/",
+   "mean": "那里（另一颗恒星）",
+   "se": "地点状语",
+   "lk": [
+    [
+     93,
+     "real subject · 真正的主语"
+    ],
+    [
+     83,
+     "referent · 指代对象",
+     "another star"
+    ]
+   ]
+  }
+ },
+ "p4": {
+  "0": {
+   "w": "Scientists,",
+   "pos": "noun",
+   "posL": "Noun · 名词（复数）",
+   "ipa": "/ˈsaɪəntɪsts/",
+   "mean": "科学家们",
+   "se": "主语",
+   "lk": [
+    [
+     2,
+     "predicate · 谓语"
+    ]
+   ],
+   "wb": "science 科学 → scientist 科学家"
+  },
+  "1": {
+   "w": "however,",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/haʊˈevə/",
+   "mean": "然而",
+   "se": "独立成分",
+   "lk": [
+    [
+     2,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "however 放在句中时，前后用逗号隔开"
+  },
+  "2": {
+   "w": "believe",
+   "pos": "verb",
+   "posL": "Verb · 动词（原形）",
+   "ipa": "/bɪˈliːv/",
+   "mean": "相信，认为",
+   "se": "谓语",
+   "lk": [
+    [
+     0,
+     "subject · 主语"
+    ],
+    [
+     7,
+     "object clause · 宾语从句",
+     "that visiting the stars is not a completely wild dream",
+     "宾语从句"
+    ]
+   ]
+  },
+  "3": {
+   "w": "that",
+   "pos": "conj",
+   "posL": "Conjunction · 连词",
+   "ipa": "/ðæt/",
+   "mean": "（引导宾语从句，不译）",
+   "se": "连词",
+   "lk": [
+    [
+     2,
+     "predicate · 谓语"
+    ],
+    [
+     6,
+     "subject · 主语",
+     "visiting the stars",
+     "主语"
+    ]
+   ]
+  },
+  "4": {
+   "w": "visiting",
+   "pos": "verb",
+   "posL": "Gerund · 动名词",
+   "ipa": "/ˈvɪzɪtɪŋ/",
+   "mean": "探访，去",
+   "se": "主语",
+   "lk": [
+    [
+     7,
+     "linking verb · 系动词"
+    ],
+    [
+     6,
+     "object · 宾语",
+     "the stars",
+     "宾语"
+    ]
+   ]
+  },
+  "5": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Article · 冠词",
+   "ipa": "/ðə/",
+   "mean": "（特指）",
+   "se": "冠词",
+   "lk": [
+    [
+     6,
+     "object · 宾语"
+    ]
+   ]
+  },
+  "6": {
+   "w": "stars",
+   "pos": "noun",
+   "posL": "Noun · 名词（复数）",
+   "ipa": "/stɑːz/",
+   "mean": "恒星",
+   "se": "宾语",
+   "lk": [
+    [
+     4,
+     "subject · 主语"
+    ]
+   ]
+  },
+  "7": {
+   "w": "is",
+   "pos": "verb",
+   "posL": "Linking verb · 系动词",
+   "ipa": "/ɪz/",
+   "mean": "是",
+   "se": "系动词",
+   "lk": [
+    [
+     6,
+     "subject · 主语",
+     "visiting the stars",
+     "主语"
+    ],
+    [
+     12,
+     "predicative · 表语",
+     "a completely wild dream",
+     "表语"
+    ]
+   ]
+  },
+  "8": {
+   "w": "not",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/nɒt/",
+   "mean": "不",
+   "se": "状语",
+   "lk": [
+    [
+     7,
+     "linking verb · 系动词"
+    ]
+   ]
+  },
+  "9": {
+   "w": "a",
+   "pos": "det",
+   "posL": "Article · 冠词",
+   "ipa": "/ə/",
+   "mean": "一（个）",
+   "se": "冠词",
+   "lk": [
+    [
+     12,
+     "predicative · 表语"
+    ]
+   ]
+  },
+  "10": {
+   "w": "completely",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/kəmˈpliːtli/",
+   "mean": "完全地",
+   "se": "状语",
+   "lk": [
+    [
+     11,
+     "attribute · 定语"
+    ]
+   ],
+   "wb": "complete 完全的 + -ly"
+  },
+  "11": {
+   "w": "wild",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/waɪld/",
+   "mean": "不切实际的，荒唐的",
+   "se": "定语",
+   "lk": [
+    [
+     12,
+     "predicative · 表语"
+    ]
+   ],
+   "ch": "a wild dream 不切实际的梦想"
+  },
+  "12": {
+   "w": "dream.",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/driːm/",
+   "mean": "梦想",
+   "se": "表语",
+   "lk": [
+    [
+     7,
+     "linking verb · 系动词"
+    ]
+   ]
+  },
+  "13": {
+   "w": "One",
+   "pos": "num",
+   "posL": "Numeral · 数词",
+   "ipa": "/wʌn/",
+   "mean": "一个",
+   "se": "定语",
+   "lk": [
+    [
+     14,
+     "subject · 主语"
+    ]
+   ]
+  },
+  "14": {
+   "w": "idea",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/aɪˈdɪə/",
+   "mean": "想法，主意",
+   "se": "主语",
+   "lk": [
+    [
+     15,
+     "linking verb · 系动词"
+    ],
+    [
+     17,
+     "predicative · 表语"
+    ]
+   ]
+  },
+  "15": {
+   "w": "is",
+   "pos": "verb",
+   "posL": "Linking verb · 系动词",
+   "ipa": "/ɪz/",
+   "mean": "是",
+   "se": "系动词",
+   "lk": [
+    [
+     14,
+     "subject · 主语",
+     "One idea",
+     "主语"
+    ],
+    [
+     17,
+     "predicative · 表语"
+    ]
+   ]
+  },
+  "16": {
+   "w": "to",
+   "pos": "prep",
+   "posL": "Infinitive marker · 不定式符号",
+   "ipa": "/tə/",
+   "mean": "（不定式符号）",
+   "se": "不定式",
+   "lk": [
+    [
+     17,
+     "predicative · 表语"
+    ]
+   ]
+  },
+  "17": {
+   "w": "have",
+   "pos": "verb",
+   "posL": "Verb · 动词（不定式，使役）",
+   "ipa": "/hæv/",
+   "mean": "让（某人做某事）",
+   "se": "表语",
+   "lk": [
+    [
+     19,
+     "object · 宾语",
+     "the astronauts",
+     "宾语"
+    ],
+    [
+     20,
+     "object complement · 宾语补足语"
+    ]
+   ],
+   "ch": "have sb. do sth. 让某人做某事"
+  },
+  "18": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Article · 冠词",
+   "ipa": "/ði/",
+   "mean": "（特指）",
+   "se": "冠词",
+   "lk": [
+    [
+     19,
+     "object · 宾语"
+    ]
+   ]
+  },
+  "19": {
+   "w": "astronauts",
+   "pos": "noun",
+   "posL": "Noun · 名词（复数）",
+   "ipa": "/ˈæstrənɔːts/",
+   "mean": "宇航员",
+   "se": "宾语",
+   "lk": [
+    [
+     17,
+     "predicative · 表语"
+    ],
+    [
+     20,
+     "object complement · 宾语补足语"
+    ]
+   ],
+   "wb": "astro 星 + naut 航行者"
+  },
+  "20": {
+   "w": "sleep",
+   "pos": "verb",
+   "posL": "Verb · 动词（原形）",
+   "ipa": "/sliːp/",
+   "mean": "睡觉",
+   "se": "宾语补足语",
+   "lk": [
+    [
+     19,
+     "object · 宾语"
+    ],
+    [
+     23,
+     "time adverbial · 时间状语",
+     "during their journey",
+     "时间状语"
+    ]
+   ]
+  },
+  "21": {
+   "w": "during",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/ˈdjʊərɪŋ/",
+   "mean": "在……期间",
+   "se": "介词",
+   "lk": [
+    [
+     23,
+     "object of a preposition · 介词宾语",
+     "their journey",
+     "介词宾语"
+    ]
+   ]
+  },
+  "22": {
+   "w": "their",
+   "pos": "pron",
+   "posL": "Possessive determiner · 形容词性物主代词",
+   "ipa": "/ðeə/",
+   "mean": "他们的",
+   "se": "限定词",
+   "lk": [
+    [
+     23,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "23": {
+   "w": "journey,",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/ˈdʒɜːni/",
+   "mean": "旅程",
+   "se": "介词宾语",
+   "lk": [
+    [
+     21,
+     "preposition · 介词"
+    ]
+   ]
+  },
+  "24": {
+   "w": "like",
+   "pos": "conj",
+   "posL": "Conjunction · 连词",
+   "ipa": "/laɪk/",
+   "mean": "就像",
+   "se": "连词",
+   "lk": [
+    [
+     26,
+     "subject · 主语",
+     "some animals",
+     "主语"
+    ],
+    [
+     27,
+     "predicate · 谓语"
+    ]
+   ],
+   "wb": "like 在这里当连词用，相当于 as"
+  },
+  "25": {
+   "w": "some",
+   "pos": "det",
+   "posL": "Determiner · 限定词",
+   "ipa": "/sʌm/",
+   "mean": "一些",
+   "se": "限定词",
+   "lk": [
+    [
+     26,
+     "subject · 主语"
+    ]
+   ]
+  },
+  "26": {
+   "w": "animals",
+   "pos": "noun",
+   "posL": "Noun · 名词（复数）",
+   "ipa": "/ˈænɪmlz/",
+   "mean": "动物",
+   "se": "主语",
+   "lk": [
+    [
+     27,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "27": {
+   "w": "do",
+   "pos": "verb",
+   "posL": "Verb · 代动词（代替 sleep）",
+   "ipa": "/duː/",
+   "mean": "（这样）做（指睡觉）",
+   "se": "谓语",
+   "lk": [
+    [
+     26,
+     "subject · 主语"
+    ],
+    [
+     20,
+     "referent · 指代对象",
+     "sleep"
+    ]
+   ]
+  },
+  "28": {
+   "w": "in",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/ɪn/",
+   "mean": "在",
+   "se": "介词",
+   "lk": [
+    [
+     29,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "29": {
+   "w": "winter.",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/ˈwɪntə/",
+   "mean": "冬天",
+   "se": "介词宾语",
+   "lk": [
+    [
+     28,
+     "preposition · 介词"
+    ]
+   ]
+  },
+  "30": {
+   "w": "Another",
+   "pos": "pron",
+   "posL": "Pronoun · 代词",
+   "ipa": "/əˈnʌðə/",
+   "mean": "另一个（想法）",
+   "se": "主语",
+   "lk": [
+    [
+     31,
+     "linking verb · 系动词"
+    ],
+    [
+     14,
+     "referent · 指代对象",
+     "idea"
+    ]
+   ]
+  },
+  "31": {
+   "w": "is",
+   "pos": "verb",
+   "posL": "Linking verb · 系动词",
+   "ipa": "/ɪz/",
+   "mean": "是",
+   "se": "系动词",
+   "lk": [
+    [
+     30,
+     "subject · 主语"
+    ],
+    [
+     33,
+     "predicative · 表语"
+    ]
+   ]
+  },
+  "32": {
+   "w": "to",
+   "pos": "prep",
+   "posL": "Infinitive marker · 不定式符号",
+   "ipa": "/tə/",
+   "mean": "（不定式符号）",
+   "se": "不定式",
+   "lk": [
+    [
+     33,
+     "predicative · 表语"
+    ]
+   ]
+  },
+  "33": {
+   "w": "develop",
+   "pos": "verb",
+   "posL": "Verb · 动词（不定式）",
+   "ipa": "/dɪˈveləp/",
+   "mean": "研制，开发",
+   "se": "表语",
+   "lk": [
+    [
+     36,
+     "object · 宾语",
+     "much faster spacecraft",
+     "宾语"
+    ]
+   ]
+  },
+  "34": {
+   "w": "much",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/mʌtʃ/",
+   "mean": "……得多",
+   "se": "状语",
+   "lk": [
+    [
+     35,
+     "attribute · 定语"
+    ]
+   ],
+   "ch": "much + 比较级 ……得多"
+  },
+  "35": {
+   "w": "faster",
+   "pos": "adj",
+   "posL": "Adjective (comparative) · 形容词比较级",
+   "ipa": "/ˈfɑːstə/",
+   "mean": "更快的",
+   "se": "定语",
+   "lk": [
+    [
+     36,
+     "object · 宾语"
+    ],
+    [
+     34,
+     "adverbial · 状语"
+    ]
+   ],
+   "wb": "fast → faster → fastest"
+  },
+  "36": {
+   "w": "spacecraft.",
+   "pos": "noun",
+   "posL": "Noun · 名词（单复数同形）",
+   "ipa": "/ˈspeɪskrɑːft/",
+   "mean": "航天器",
+   "se": "宾语",
+   "lk": [
+    [
+     33,
+     "predicative · 表语"
+    ]
+   ]
+  },
+  "37": {
+   "w": "While",
+   "pos": "conj",
+   "posL": "Conjunction · 连词",
+   "ipa": "/waɪl/",
+   "mean": "虽然",
+   "se": "连词",
+   "lk": [
+    [
+     38,
+     "subject · 主语"
+    ],
+    [
+     39,
+     "linking verb · 系动词"
+    ]
+   ]
+  },
+  "38": {
+   "w": "this",
+   "pos": "pron",
+   "posL": "Demonstrative pronoun · 指示代词",
+   "ipa": "/ðɪs/",
+   "mean": "这（指上面的想法）",
+   "se": "主语",
+   "lk": [
+    [
+     39,
+     "linking verb · 系动词"
+    ]
+   ]
+  },
+  "39": {
+   "w": "is",
+   "pos": "verb",
+   "posL": "Linking verb · 系动词",
+   "ipa": "/ɪz/",
+   "mean": "是",
+   "se": "系动词",
+   "lk": [
+    [
+     38,
+     "subject · 主语"
+    ],
+    [
+     41,
+     "predicative · 表语"
+    ]
+   ]
+  },
+  "40": {
+   "w": "not",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/nɒt/",
+   "mean": "不",
+   "se": "状语",
+   "lk": [
+    [
+     39,
+     "linking verb · 系动词"
+    ]
+   ]
+  },
+  "41": {
+   "w": "possible",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/ˈpɒsəbl/",
+   "mean": "可能的",
+   "se": "表语",
+   "lk": [
+    [
+     39,
+     "linking verb · 系动词"
+    ]
+   ]
+  },
+  "42": {
+   "w": "right",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/raɪt/",
+   "mean": "正，就",
+   "se": "状语",
+   "lk": [
+    [
+     43,
+     "time adverbial · 时间状语"
+    ]
+   ],
+   "ch": "right now 现在，眼下"
+  },
+  "43": {
+   "w": "now,",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/naʊ/",
+   "mean": "现在",
+   "se": "时间状语",
+   "lk": [
+    [
+     42,
+     "adverbial · 状语"
+    ]
+   ]
+  },
+  "44": {
+   "w": "with",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/wɪð/",
+   "mean": "随着，有了",
+   "se": "介词",
+   "lk": [
+    [
+     47,
+     "object of a preposition · 介词宾语",
+     "nations and scientists",
+     "介词宾语"
+    ],
+    [
+     48,
+     "object complement · 宾语补足语"
+    ]
+   ],
+   "ch": "with + 名词 + doing 随着……在做……"
+  },
+  "45": {
+   "w": "nations",
+   "pos": "noun",
+   "posL": "Noun · 名词（复数）",
+   "ipa": "/ˈneɪʃnz/",
+   "mean": "国家",
+   "se": "介词宾语",
+   "lk": [
+    [
+     44,
+     "preposition · 介词"
+    ],
+    [
+     48,
+     "object complement · 宾语补足语"
+    ]
+   ]
+  },
+  "46": {
+   "w": "and",
+   "pos": "conj",
+   "posL": "Conjunction · 连词",
+   "ipa": "/ənd/",
+   "mean": "和",
+   "se": "连词",
+   "lk": [
+    [
+     45,
+     "object of a preposition · 介词宾语"
+    ],
+    [
+     47,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "47": {
+   "w": "scientists",
+   "pos": "noun",
+   "posL": "Noun · 名词（复数）",
+   "ipa": "/ˈsaɪəntɪsts/",
+   "mean": "科学家",
+   "se": "介词宾语",
+   "lk": [
+    [
+     44,
+     "preposition · 介词"
+    ]
+   ]
+  },
+  "48": {
+   "w": "cooperating",
+   "pos": "verb",
+   "posL": "Verb · 动词（现在分词）",
+   "ipa": "/kəʊˈɒpəreɪtɪŋ/",
+   "mean": "合作",
+   "se": "宾语补足语",
+   "lk": [
+    [
+     47,
+     "object of a preposition · 介词宾语",
+     "nations and scientists",
+     "介词宾语"
+    ],
+    [
+     51,
+     "object of a preposition · 介词宾语",
+     "one another",
+     "介词宾语"
+    ]
+   ],
+   "ch": "cooperate with … 和……合作"
+  },
+  "49": {
+   "w": "with",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/wɪð/",
+   "mean": "和",
+   "se": "介词",
+   "lk": [
+    [
+     48,
+     "object complement · 宾语补足语"
+    ],
+    [
+     51,
+     "object of a preposition · 介词宾语",
+     "one another",
+     "介词宾语"
+    ]
+   ]
+  },
+  "50": {
+   "w": "one",
+   "pos": "pron",
+   "posL": "Pronoun · 代词（one another）",
+   "ipa": "/wʌn/",
+   "mean": "与 another 连用，表示彼此",
+   "se": "介词宾语",
+   "lk": [
+    [
+     49,
+     "preposition · 介词"
+    ]
+   ],
+   "ch": "one another 互相，彼此"
+  },
+  "51": {
+   "w": "another,",
+   "pos": "pron",
+   "posL": "Pronoun · 代词（one another）",
+   "ipa": "/əˈnʌðə/",
+   "mean": "与 one 连用，表示彼此",
+   "se": "介词宾语",
+   "lk": [
+    [
+     49,
+     "preposition · 介词"
+    ]
+   ],
+   "ch": "one another 互相，彼此"
+  },
+  "52": {
+   "w": "there",
+   "pos": "adv",
+   "posL": "Introductory word · 引导词",
+   "ipa": "/ðeə/",
+   "mean": "（there be：有）",
+   "se": "引导词",
+   "lk": [
+    [
+     53,
+     "predicate · 谓语"
+    ],
+    [
+     54,
+     "subject · 主语"
+    ]
+   ],
+   "ch": "there is … 有……"
+  },
+  "53": {
+   "w": "is",
+   "pos": "verb",
+   "posL": "Verb · be 动词",
+   "ipa": "/ɪz/",
+   "mean": "有",
+   "se": "谓语",
+   "lk": [
+    [
+     54,
+     "subject · 主语"
+    ]
+   ]
+  },
+  "54": {
+   "w": "hope",
+   "pos": "noun",
+   "posL": "Noun · 不可数名词",
+   "ipa": "/həʊp/",
+   "mean": "希望",
+   "se": "主语",
+   "lk": [
+    [
+     53,
+     "predicate · 谓语"
+    ],
+    [
+     58,
+     "appositive · 同位语",
+     "that the necessary technology will be developed",
+     "同位语"
+    ]
+   ]
+  },
+  "55": {
+   "w": "that",
+   "pos": "conj",
+   "posL": "Conjunction · 连词",
+   "ipa": "/ðæt/",
+   "mean": "（引导同位语从句，说明 hope 的内容）",
+   "se": "连词",
+   "lk": [
+    [
+     54,
+     "subject · 主语"
+    ]
+   ]
+  },
+  "56": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Article · 冠词",
+   "ipa": "/ðə/",
+   "mean": "（特指）",
+   "se": "冠词",
+   "lk": [
+    [
+     58,
+     "subject · 主语"
+    ]
+   ]
+  },
+  "57": {
+   "w": "necessary",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/ˈnesəsəri/",
+   "mean": "必要的",
+   "se": "定语",
+   "lk": [
+    [
+     58,
+     "subject · 主语"
+    ]
+   ]
+  },
+  "58": {
+   "w": "technology",
+   "pos": "noun",
+   "posL": "Noun · 不可数名词",
+   "ipa": "/tekˈnɒlədʒi/",
+   "mean": "技术",
+   "se": "主语",
+   "lk": [
+    [
+     61,
+     "predicate · 谓语",
+     "will be developed",
+     "谓语"
+    ]
+   ]
+  },
+  "59": {
+   "w": "will",
+   "pos": "verb",
+   "posL": "Modal verb · 情态动词（表示将来）",
+   "ipa": "/wɪl/",
+   "mean": "将要",
+   "se": "情态动词",
+   "lk": [
+    [
+     61,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "60": {
+   "w": "be",
+   "pos": "verb",
+   "posL": "Auxiliary verb · 助动词（被动语态）",
+   "ipa": "/bi/",
+   "mean": "被（和 developed 构成被动语态）",
+   "se": "助动词",
+   "lk": [
+    [
+     61,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "61": {
+   "w": "developed.",
+   "pos": "verb",
+   "posL": "Verb · 动词（过去分词）",
+   "ipa": "/dɪˈveləpt/",
+   "mean": "研制，开发",
+   "se": "谓语",
+   "lk": [
+    [
+     58,
+     "subject · 主语",
+     "the necessary technology",
+     "主语"
+    ]
+   ],
+   "ch": "will be done 将来会被做（一般将来时的被动语态）"
+  },
+  "62": {
+   "w": "Humans",
+   "pos": "noun",
+   "posL": "Noun · 名词（复数）",
+   "ipa": "/ˈhjuːmənz/",
+   "mean": "人类",
+   "se": "主语",
+   "lk": [
+    [
+     64,
+     "predicate · 谓语",
+     "have photographed",
+     "谓语"
+    ]
+   ]
+  },
+  "63": {
+   "w": "have",
+   "pos": "verb",
+   "posL": "Auxiliary verb · 助动词",
+   "ipa": "/həv/",
+   "mean": "与 photographed、set、landed 共用，表示已经做过",
+   "se": "助动词",
+   "lk": [
+    [
+     62,
+     "subject · 主语"
+    ],
+    [
+     64,
+     "predicate · 谓语"
+    ],
+    [
+     67,
+     "predicate · 谓语"
+    ],
+    [
+     75,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "have done 现在完成时：已经做到，结果还在"
+  },
+  "64": {
+   "w": "photographed",
+   "pos": "verb",
+   "posL": "Verb · 动词（过去分词）",
+   "ipa": "/ˈfəʊtəɡrɑːft/",
+   "mean": "拍摄",
+   "se": "谓语",
+   "lk": [
+    [
+     62,
+     "subject · 主语"
+    ],
+    [
+     66,
+     "object · 宾语",
+     "other galaxies",
+     "宾语"
+    ],
+    [
+     63,
+     "auxiliary verb · 助动词"
+    ]
+   ],
+   "wb": "photograph 照片；拍照（名词、动词同形）"
+  },
+  "65": {
+   "w": "other",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/ˈʌðə/",
+   "mean": "其他的",
+   "se": "定语",
+   "lk": [
+    [
+     66,
+     "object · 宾语"
+    ]
+   ]
+  },
+  "66": {
+   "w": "galaxies,",
+   "pos": "noun",
+   "posL": "Noun · 名词（复数）",
+   "ipa": "/ˈɡæləksiz/",
+   "mean": "星系",
+   "se": "宾语",
+   "lk": [
+    [
+     64,
+     "predicate · 谓语"
+    ]
+   ],
+   "wb": "galaxy → galaxies（y 变 i 加 es）"
+  },
+  "67": {
+   "w": "set",
+   "pos": "verb",
+   "posL": "Verb · 动词（过去分词）",
+   "ipa": "/set/",
+   "mean": "踏上（set foot on）",
+   "se": "谓语",
+   "lk": [
+    [
+     62,
+     "subject · 主语"
+    ],
+    [
+     68,
+     "object · 宾语"
+    ],
+    [
+     63,
+     "auxiliary verb · 助动词"
+    ]
+   ],
+   "ch": "set foot on … 踏上……",
+   "wb": "set 的过去分词还是 set"
+  },
+  "68": {
+   "w": "foot",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/fʊt/",
+   "mean": "脚",
+   "se": "宾语",
+   "lk": [
+    [
+     67,
+     "predicate · 谓语"
+    ],
+    [
+     69,
+     "preposition · 介词"
+    ]
+   ],
+   "ch": "set foot on … 踏上……"
+  },
+  "69": {
+   "w": "on",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/ɒn/",
+   "mean": "在……上",
+   "se": "介词",
+   "lk": [
+    [
+     68,
+     "object · 宾语"
+    ],
+    [
+     71,
+     "object of a preposition · 介词宾语",
+     "the moon",
+     "介词宾语"
+    ]
+   ]
+  },
+  "70": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Article · 冠词",
+   "ipa": "/ðə/",
+   "mean": "（特指）",
+   "se": "冠词",
+   "lk": [
+    [
+     71,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "71": {
+   "w": "moon,",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/muːn/",
+   "mean": "月球",
+   "se": "介词宾语",
+   "lk": [
+    [
+     69,
+     "preposition · 介词"
+    ]
+   ]
+  },
+  "72": {
+   "w": "and",
+   "pos": "conj",
+   "posL": "Conjunction · 连词",
+   "ipa": "/ənd/",
+   "mean": "并且",
+   "se": "连词",
+   "lk": [
+    [
+     67,
+     "predicate · 谓语"
+    ],
+    [
+     75,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "73": {
+   "w": "even",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/ˈiːvn/",
+   "mean": "甚至",
+   "se": "状语",
+   "lk": [
+    [
+     75,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "74": {
+   "w": "successfully",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/səkˈsesfəli/",
+   "mean": "成功地",
+   "se": "状语",
+   "lk": [
+    [
+     75,
+     "predicate · 谓语"
+    ]
+   ],
+   "wb": "success 成功 → successful → successfully"
+  },
+  "75": {
+   "w": "landed",
+   "pos": "verb",
+   "posL": "Verb · 动词（过去分词）",
+   "ipa": "/ˈlændɪd/",
+   "mean": "使着陆",
+   "se": "谓语",
+   "lk": [
+    [
+     62,
+     "subject · 主语"
+    ],
+    [
+     76,
+     "object · 宾语"
+    ],
+    [
+     63,
+     "auxiliary verb · 助动词"
+    ]
+   ],
+   "ch": "land … on … 让……降落在……上"
+  },
+  "76": {
+   "w": "rovers",
+   "pos": "noun",
+   "posL": "Noun · 名词（复数）",
+   "ipa": "/ˈrəʊvəz/",
+   "mean": "漫游车，探测车",
+   "se": "宾语",
+   "lk": [
+    [
+     75,
+     "predicate · 谓语"
+    ],
+    [
+     77,
+     "preposition · 介词"
+    ]
+   ],
+   "wb": "rove 漫游 + -er"
+  },
+  "77": {
+   "w": "on",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/ɒn/",
+   "mean": "在……上",
+   "se": "介词",
+   "lk": [
+    [
+     76,
+     "object · 宾语"
+    ],
+    [
+     78,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "78": {
+   "w": "Mars.",
+   "pos": "noun",
+   "posL": "Proper noun · 专有名词",
+   "ipa": "/mɑːz/",
+   "mean": "火星",
+   "se": "介词宾语",
+   "lk": [
+    [
+     77,
+     "preposition · 介词"
+    ]
+   ]
+  },
+  "79": {
+   "w": "It",
+   "pos": "pron",
+   "posL": "Pronoun · 代词（形式主语）",
+   "ipa": "/ɪt/",
+   "mean": "（形式主语，指后面 that 引导的从句）",
+   "se": "形式主语",
+   "lk": [
+    [
+     85,
+     "real subject · 真正的主语",
+     "that one day we will reach the stars",
+     "真正的主语"
+    ]
+   ]
+  },
+  "80": {
+   "w": "seems",
+   "pos": "verb",
+   "posL": "Linking verb · 系动词",
+   "ipa": "/siːmz/",
+   "mean": "看起来",
+   "se": "系动词",
+   "lk": [
+    [
+     79,
+     "formal subject · 形式主语"
+    ],
+    [
+     81,
+     "predicative · 表语"
+    ]
+   ],
+   "ch": "It seems likely that … 看起来很可能……"
+  },
+  "81": {
+   "w": "likely",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/ˈlaɪkli/",
+   "mean": "很可能的",
+   "se": "表语",
+   "lk": [
+    [
+     80,
+     "linking verb · 系动词"
+    ]
+   ]
+  },
+  "82": {
+   "w": "that",
+   "pos": "conj",
+   "posL": "Conjunction · 连词",
+   "ipa": "/ðæt/",
+   "mean": "（引导主语从句，不译）",
+   "se": "连词",
+   "lk": [
+    [
+     79,
+     "formal subject · 形式主语"
+    ]
+   ]
+  },
+  "83": {
+   "w": "one",
+   "pos": "num",
+   "posL": "Numeral · 数词",
+   "ipa": "/wʌn/",
+   "mean": "某一（天）",
+   "se": "定语",
+   "lk": [
+    [
+     84,
+     "time adverbial · 时间状语"
+    ]
+   ],
+   "ch": "one day （将来）有一天"
+  },
+  "84": {
+   "w": "day",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/deɪ/",
+   "mean": "天",
+   "se": "时间状语",
+   "lk": [
+    [
+     83,
+     "attribute · 定语"
+    ],
+    [
+     87,
+     "predicate · 谓语",
+     "will reach",
+     "谓语"
+    ]
+   ],
+   "ch": "one day （将来）有一天"
+  },
+  "85": {
+   "w": "we",
+   "pos": "pron",
+   "posL": "Subject pronoun · 主格代词",
+   "ipa": "/wiː/",
+   "mean": "我们（人类）",
+   "se": "主语",
+   "lk": [
+    [
+     87,
+     "predicate · 谓语",
+     "will reach",
+     "谓语"
+    ]
+   ]
+  },
+  "86": {
+   "w": "will",
+   "pos": "verb",
+   "posL": "Modal verb · 情态动词（表示将来）",
+   "ipa": "/wɪl/",
+   "mean": "将要",
+   "se": "情态动词",
+   "lk": [
+    [
+     87,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "87": {
+   "w": "reach",
+   "pos": "verb",
+   "posL": "Verb · 动词（原形）",
+   "ipa": "/riːtʃ/",
+   "mean": "到达",
+   "se": "谓语",
+   "lk": [
+    [
+     85,
+     "subject · 主语"
+    ],
+    [
+     89,
+     "object · 宾语",
+     "the stars",
+     "宾语"
+    ]
+   ]
+  },
+  "88": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Article · 冠词",
+   "ipa": "/ðə/",
+   "mean": "（特指）",
+   "se": "冠词",
+   "lk": [
+    [
+     89,
+     "object · 宾语"
+    ]
+   ]
+  },
+  "89": {
+   "w": "stars.",
+   "pos": "noun",
+   "posL": "Noun · 名词（复数）",
+   "ipa": "/stɑːz/",
+   "mean": "恒星",
+   "se": "宾语",
+   "lk": [
+    [
+     87,
+     "predicate · 谓语"
+    ]
+   ]
+  }
+ }
+}

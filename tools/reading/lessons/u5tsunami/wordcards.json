@@ -1,0 +1,5196 @@
+{
+"p1": {
+"0": {
+"w": "On",
+"pos": "prep",
+"posL": "Preposition · 介词（具体某一天）",
+"ipa": "/ɒn/",
+"mean": "在（某一天）",
+"se": "介词",
+"lk": [
+[
+3,
+"object of a preposition · 介词宾语",
+"26 December 2004",
+"介词宾语"
+]
+],
+"ch": "on + 具体日期：on 26 December 2004"
+},
+"1": {
+"w": "26",
+"pos": "num",
+"posL": "Numeral · 数词（日期）",
+"ipa": "the twenty-sixth",
+"mean": "26 日",
+"se": "介词宾语",
+"lk": [
+[
+0,
+"preposition · 介词"
+]
+],
+"ch": "on 26 December 2004 在 2004 年 12 月 26 日"
+},
+"2": {
+"w": "December",
+"pos": "noun",
+"posL": "Proper Noun (Month) · 专有名词（月份）",
+"ipa": "/dɪˈsembə/",
+"mean": "十二月",
+"se": "介词宾语",
+"lk": [
+[
+0,
+"preposition · 介词"
+]
+]
+},
+"3": {
+"w": "2004,",
+"pos": "num",
+"posL": "Numeral · 数词（年份）",
+"ipa": "two thousand and four",
+"mean": "2004 年",
+"se": "介词宾语",
+"lk": [
+[
+0,
+"preposition · 介词"
+]
+]
+},
+"4": {
+"w": "Tilly",
+"pos": "noun",
+"posL": "Proper Noun (Name) · 专有名词（人名）",
+"ipa": "/ˈtɪli smɪθ/",
+"mean": "Tilly Smith（英国女孩：名 Tilly，姓 Smith）",
+"se": "主语",
+"lk": [
+[
+13,
+"linking verb · 系动词"
+],
+[
+9,
+"appositive · 同位语",
+"a 10-year-old English schoolgirl",
+"同位语"
+]
+],
+"grp": [
+4,
+5
+],
+"head": "Tilly Smith"
+},
+"5": {
+"w": "Smith,",
+"pos": "noun",
+"posL": "Proper Noun (Name) · 专有名词（人名）",
+"ipa": "/ˈtɪli smɪθ/",
+"mean": "Tilly Smith（英国女孩：名 Tilly，姓 Smith）",
+"se": "主语",
+"lk": [
+[
+13,
+"linking verb · 系动词"
+],
+[
+9,
+"appositive · 同位语",
+"a 10-year-old English schoolgirl",
+"同位语"
+]
+],
+"grp": [
+4,
+5
+],
+"head": "Tilly Smith"
+},
+"6": {
+"w": "a",
+"pos": "det",
+"posL": "Article · 不定冠词",
+"ipa": "/ə/",
+"mean": "一（个）",
+"se": "限定词",
+"lk": [
+[
+9,
+"appositive · 同位语",
+"a 10-year-old English schoolgirl",
+"同位语"
+]
+]
+},
+"7": {
+"w": "10-year-old",
+"pos": "adj",
+"posL": "Compound Adjective · 复合形容词",
+"ipa": "ten-year-old",
+"mean": "10 岁的",
+"se": "定语",
+"lk": [
+[
+9,
+"appositive · 同位语"
+]
+],
+"wb": "10 + year + old 用连字符连成一个词作定语，year 不加 s"
+},
+"8": {
+"w": "English",
+"pos": "adj",
+"posL": "Adjective · 形容词",
+"ipa": "/ˈɪŋɡlɪʃ/",
+"mean": "英格兰的",
+"se": "定语",
+"lk": [
+[
+9,
+"appositive · 同位语"
+]
+]
+},
+"9": {
+"w": "schoolgirl,",
+"pos": "noun",
+"posL": "Noun · 可数名词",
+"ipa": "/ˈskuːlɡɜːl/",
+"mean": "女学生",
+"se": "同位语",
+"lk": [
+[
+4,
+"subject · 主语",
+"Tilly Smith",
+"主语"
+]
+],
+"wb": "school（学校）+ girl（女孩）→ 女学生"
+},
+"10": {
+"w": "and",
+"pos": "conj",
+"posL": "Conjunction · 并列连词",
+"ipa": "/ænd/",
+"mean": "和",
+"se": "连词",
+"lk": [
+[
+4,
+"subject · 主语",
+"Tilly Smith",
+"主语"
+],
+[
+12,
+"subject · 主语",
+"her family",
+"主语"
+]
+]
+},
+"11": {
+"w": "her",
+"pos": "det",
+"posL": "Possessive Determiner · 形容词性物主代词",
+"ipa": "/hɜː/",
+"mean": "她的（蒂莉的）",
+"se": "限定词",
+"lk": [
+[
+12,
+"subject · 主语"
+]
+]
+},
+"12": {
+"w": "family",
+"pos": "noun",
+"posL": "Noun · 集体名词",
+"ipa": "/ˈfæməli/",
+"mean": "家人",
+"se": "主语",
+"lk": [
+[
+13,
+"linking verb · 系动词"
+],
+[
+15,
+"predicative · 表语",
+"on holiday",
+"表语"
+]
+]
+},
+"13": {
+"w": "were",
+"pos": "verb",
+"posL": "Linking Verb · 系动词（be 的过去式）",
+"ipa": "/wɜː/",
+"mean": "是；处在（某种状态）",
+"se": "系动词",
+"lk": [
+[
+4,
+"subject · 主语",
+"Tilly Smith",
+"主语"
+],
+[
+15,
+"predicative · 表语",
+"on holiday",
+"表语"
+]
+]
+},
+"14": {
+"w": "on",
+"pos": "prep",
+"posL": "Preposition · 介词",
+"ipa": "/ɒn/",
+"mean": "处于（度假状态）",
+"se": "介词",
+"lk": [
+[
+15,
+"object of a preposition · 介词宾语"
+]
+],
+"ch": "on holiday 在度假"
+},
+"15": {
+"w": "holiday",
+"pos": "noun",
+"posL": "Noun · 名词",
+"ipa": "/ˈhɒlədeɪ/",
+"mean": "假期",
+"se": "介词宾语",
+"lk": [
+[
+14,
+"preposition · 介词"
+]
+],
+"ch": "on holiday 在度假"
+},
+"16": {
+"w": "in",
+"pos": "prep",
+"posL": "Preposition · 介词（地点）",
+"ipa": "/ɪn/",
+"mean": "在（某地）",
+"se": "介词",
+"lk": [
+[
+17,
+"object of a preposition · 介词宾语"
+]
+]
+},
+"17": {
+"w": "Phuket,",
+"pos": "noun",
+"posL": "Proper Noun (Place) · 专有名词（地名）",
+"ipa": "/puːˈket/",
+"mean": "普吉岛",
+"se": "介词宾语",
+"lk": [
+[
+16,
+"preposition · 介词"
+],
+[
+18,
+"location · 所在国家"
+]
+],
+"ch": "in Phuket, Thailand 在泰国普吉岛"
+},
+"18": {
+"w": "Thailand.",
+"pos": "noun",
+"posL": "Proper Noun (Place) · 专有名词（地名）",
+"ipa": "/ˈtaɪlænd/",
+"mean": "泰国",
+"se": "地点补充说明",
+"lk": [
+[
+17,
+"object of a preposition · 介词宾语"
+]
+],
+"ch": "Phuket, Thailand 普吉岛，泰国"
+},
+"19": {
+"w": "Everyone",
+"pos": "pron",
+"posL": "Indefinite Pronoun · 不定代词",
+"ipa": "/ˈevriwʌn/",
+"mean": "每个人",
+"se": "主语",
+"lk": [
+[
+21,
+"predicate · 谓语",
+"was enjoying",
+"谓语"
+]
+],
+"wb": "every + one；作主语时谓语用单数（was）"
+},
+"20": {
+"w": "was",
+"pos": "verb",
+"posL": "Auxiliary Verb · 助动词（be 的过去式）",
+"ipa": "/wɒz/",
+"mean": "（和 -ing 一起构成过去进行时：那时正在……）",
+"se": "助动词",
+"lk": [
+[
+21,
+"predicate · 谓语"
+],
+[
+19,
+"subject · 主语"
+]
+],
+"ch": "was / were + 动词-ing：过去某一时刻正在做"
+},
+"21": {
+"w": "enjoying",
+"pos": "verb",
+"posL": "Verb (-ing) · 动词现在分词",
+"ipa": "/ɪnˈdʒɔɪɪŋ/",
+"mean": "享受",
+"se": "谓语",
+"lk": [
+[
+19,
+"subject · 主语"
+],
+[
+24,
+"object · 宾语",
+"the beautiful weather",
+"宾语"
+]
+],
+"ch": "enjoy the weather 享受好天气"
+},
+"22": {
+"w": "the",
+"pos": "det",
+"posL": "Article · 定冠词",
+"ipa": "/ðə/",
+"mean": "这，那（特指）",
+"se": "限定词",
+"lk": [
+[
+24,
+"object · 宾语"
+]
+]
+},
+"23": {
+"w": "beautiful",
+"pos": "adj",
+"posL": "Adjective · 形容词",
+"ipa": "/ˈbjuːtɪfl/",
+"mean": "美好的",
+"se": "定语",
+"lk": [
+[
+24,
+"object · 宾语"
+]
+],
+"wb": "beauty（美）+ -ful → 美好的"
+},
+"24": {
+"w": "weather",
+"pos": "noun",
+"posL": "Noun (Uncountable) · 不可数名词",
+"ipa": "/ˈweðə/",
+"mean": "天气",
+"se": "宾语",
+"lk": [
+[
+21,
+"predicate · 谓语",
+"was enjoying",
+"谓语"
+]
+]
+},
+"25": {
+"w": "that",
+"pos": "det",
+"posL": "Demonstrative Determiner · 指示限定词",
+"ipa": "/ðæt/",
+"mean": "那（个）",
+"se": "限定词",
+"lk": [
+[
+26,
+"time adverbial · 时间状语",
+"that morning",
+"时间状语"
+]
+]
+},
+"26": {
+"w": "morning.",
+"pos": "noun",
+"posL": "Noun · 名词",
+"ipa": "/ˈmɔːnɪŋ/",
+"mean": "早上",
+"se": "时间状语",
+"lk": [
+[
+21,
+"predicate · 谓语",
+"was enjoying",
+"谓语"
+]
+],
+"ch": "that morning 那天早上（前面不加介词）"
+},
+"27": {
+"w": "Some",
+"pos": "det",
+"posL": "Determiner · 限定词",
+"ipa": "/sʌm/",
+"mean": "一些",
+"se": "限定词",
+"lk": [
+[
+28,
+"subject · 主语"
+]
+],
+"ch": "some …, and some … 一些……，另一些……"
+},
+"28": {
+"w": "people",
+"pos": "noun",
+"posL": "Noun (Plural) · 名词（复数）",
+"ipa": "/ˈpiːpl/",
+"mean": "人们",
+"se": "主语",
+"lk": [
+[
+30,
+"predicate · 谓语",
+"were swimming",
+"谓语"
+]
+]
+},
+"29": {
+"w": "were",
+"pos": "verb",
+"posL": "Auxiliary Verb · 助动词（be 的过去式）",
+"ipa": "/wɜː/",
+"mean": "（和 -ing 一起构成过去进行时：那时正在……）",
+"se": "助动词",
+"lk": [
+[
+30,
+"predicate · 谓语"
+],
+[
+28,
+"subject · 主语",
+"Some people",
+"主语"
+]
+],
+"ch": "was / were + 动词-ing：过去某一时刻正在做"
+},
+"30": {
+"w": "swimming",
+"pos": "verb",
+"posL": "Verb (-ing) · 动词现在分词",
+"ipa": "/ˈswɪmɪŋ/",
+"mean": "游泳",
+"se": "谓语",
+"lk": [
+[
+28,
+"subject · 主语",
+"Some people",
+"主语"
+],
+[
+33,
+"place adverbial · 地点状语",
+"in the sea",
+"地点状语"
+]
+],
+"wb": "swim → swimming（双写 m 再加 -ing）"
+},
+"31": {
+"w": "in",
+"pos": "prep",
+"posL": "Preposition · 介词（地点）",
+"ipa": "/ɪn/",
+"mean": "在……里",
+"se": "介词",
+"lk": [
+[
+33,
+"object of a preposition · 介词宾语",
+"the sea",
+"介词宾语"
+]
+],
+"ch": "in the sea 在海里"
+},
+"32": {
+"w": "the",
+"pos": "det",
+"posL": "Article · 定冠词",
+"ipa": "/ðə/",
+"mean": "这，那（特指）",
+"se": "限定词",
+"lk": [
+[
+33,
+"object of a preposition · 介词宾语"
+]
+]
+},
+"33": {
+"w": "sea,",
+"pos": "noun",
+"posL": "Noun · 名词",
+"ipa": "/siː/",
+"mean": "大海",
+"se": "介词宾语",
+"lk": [
+[
+31,
+"preposition · 介词"
+]
+]
+},
+"34": {
+"w": "and",
+"pos": "conj",
+"posL": "Conjunction · 并列连词",
+"ipa": "/ænd/",
+"mean": "而",
+"se": "连词",
+"lk": [
+[
+30,
+"predicate · 谓语",
+"were swimming",
+"谓语"
+],
+[
+37,
+"predicate · 谓语",
+"were relaxing",
+"谓语"
+]
+]
+},
+"35": {
+"w": "some",
+"pos": "pron",
+"posL": "Indefinite Pronoun · 不定代词",
+"ipa": "/sʌm/",
+"mean": "另一些人",
+"se": "主语",
+"lk": [
+[
+37,
+"predicate · 谓语",
+"were relaxing",
+"谓语"
+],
+[
+28,
+"referent · 指代对象",
+"people"
+]
+],
+"ch": "some …, and some … 一些……，另一些……"
+},
+"36": {
+"w": "were",
+"pos": "verb",
+"posL": "Auxiliary Verb · 助动词（be 的过去式）",
+"ipa": "/wɜː/",
+"mean": "（和 -ing 一起构成过去进行时：那时正在……）",
+"se": "助动词",
+"lk": [
+[
+37,
+"predicate · 谓语"
+],
+[
+35,
+"subject · 主语"
+]
+],
+"ch": "was / were + 动词-ing：过去某一时刻正在做"
+},
+"37": {
+"w": "relaxing",
+"pos": "verb",
+"posL": "Verb (-ing) · 动词现在分词",
+"ipa": "/rɪˈlæksɪŋ/",
+"mean": "放松，休息",
+"se": "谓语",
+"lk": [
+[
+35,
+"subject · 主语"
+],
+[
+40,
+"place adverbial · 地点状语",
+"on the beach",
+"地点状语"
+]
+]
+},
+"38": {
+"w": "on",
+"pos": "prep",
+"posL": "Preposition · 介词（地点）",
+"ipa": "/ɒn/",
+"mean": "在……上",
+"se": "介词",
+"lk": [
+[
+40,
+"object of a preposition · 介词宾语",
+"the beach",
+"介词宾语"
+]
+],
+"ch": "on the beach 在沙滩上"
+},
+"39": {
+"w": "the",
+"pos": "det",
+"posL": "Article · 定冠词",
+"ipa": "/ðə/",
+"mean": "这，那（特指）",
+"se": "限定词",
+"lk": [
+[
+40,
+"object of a preposition · 介词宾语"
+]
+]
+},
+"40": {
+"w": "beach.",
+"pos": "noun",
+"posL": "Noun · 可数名词",
+"ipa": "/biːtʃ/",
+"mean": "沙滩，海滩",
+"se": "介词宾语",
+"lk": [
+[
+38,
+"preposition · 介词"
+]
+]
+},
+"41": {
+"w": "But",
+"pos": "conj",
+"posL": "Conjunction · 转折连词",
+"ipa": "/bʌt/",
+"mean": "但是",
+"se": "连词",
+"lk": [
+[
+53,
+"predicate · 谓语"
+]
+]
+},
+"42": {
+"w": "while",
+"pos": "conj",
+"posL": "Conjunction · 从属连词（时间）",
+"ipa": "/waɪl/",
+"mean": "当……的时候",
+"se": "连词",
+"lk": [
+[
+45,
+"predicate · 谓语",
+"was walking",
+"谓语"
+],
+[
+53,
+"predicate · 谓语"
+]
+],
+"ch": "while + 过去进行时：一件事正在进行，另一件事发生了"
+},
+"43": {
+"w": "Tilly",
+"pos": "noun",
+"posL": "Proper Noun (Name) · 专有名词（人名）",
+"ipa": "/ˈtɪli/",
+"mean": "蒂莉",
+"se": "主语",
+"lk": [
+[
+45,
+"predicate · 谓语",
+"was walking",
+"谓语"
+]
+]
+},
+"44": {
+"w": "was",
+"pos": "verb",
+"posL": "Auxiliary Verb · 助动词（be 的过去式）",
+"ipa": "/wɒz/",
+"mean": "（和 -ing 一起构成过去进行时：那时正在……）",
+"se": "助动词",
+"lk": [
+[
+45,
+"predicate · 谓语"
+],
+[
+43,
+"subject · 主语"
+]
+],
+"ch": "was / were + 动词-ing：过去某一时刻正在做"
+},
+"45": {
+"w": "walking",
+"pos": "verb",
+"posL": "Verb (-ing) · 动词现在分词",
+"ipa": "/ˈwɔːkɪŋ/",
+"mean": "走，散步",
+"se": "谓语",
+"lk": [
+[
+43,
+"subject · 主语"
+],
+[
+48,
+"place adverbial · 地点状语",
+"along the beach",
+"地点状语"
+]
+]
+},
+"46": {
+"w": "along",
+"pos": "prep",
+"posL": "Preposition · 介词（路线）",
+"ipa": "/əˈlɒŋ/",
+"mean": "沿着",
+"se": "介词",
+"lk": [
+[
+48,
+"object of a preposition · 介词宾语",
+"the beach",
+"介词宾语"
+],
+[
+45,
+"predicate · 谓语",
+"was walking",
+"谓语"
+]
+],
+"ch": "walk along the beach 沿着沙滩走"
+},
+"47": {
+"w": "the",
+"pos": "det",
+"posL": "Article · 定冠词",
+"ipa": "/ðə/",
+"mean": "这，那（特指）",
+"se": "限定词",
+"lk": [
+[
+48,
+"object of a preposition · 介词宾语"
+]
+]
+},
+"48": {
+"w": "beach",
+"pos": "noun",
+"posL": "Noun · 可数名词",
+"ipa": "/biːtʃ/",
+"mean": "沙滩",
+"se": "介词宾语",
+"lk": [
+[
+46,
+"preposition · 介词"
+]
+]
+},
+"49": {
+"w": "with",
+"pos": "prep",
+"posL": "Preposition · 介词",
+"ipa": "/wɪð/",
+"mean": "和……一起",
+"se": "介词",
+"lk": [
+[
+51,
+"object of a preposition · 介词宾语",
+"her family",
+"介词宾语"
+]
+]
+},
+"50": {
+"w": "her",
+"pos": "det",
+"posL": "Possessive Determiner · 形容词性物主代词",
+"ipa": "/hɜː/",
+"mean": "她的（蒂莉的）",
+"se": "限定词",
+"lk": [
+[
+51,
+"object of a preposition · 介词宾语"
+]
+]
+},
+"51": {
+"w": "family,",
+"pos": "noun",
+"posL": "Noun · 集体名词",
+"ipa": "/ˈfæməli/",
+"mean": "家人",
+"se": "介词宾语",
+"lk": [
+[
+49,
+"preposition · 介词"
+]
+]
+},
+"52": {
+"w": "she",
+"pos": "pron",
+"posL": "Personal Pronoun · 人称代词（主格）",
+"ipa": "/ʃiː/",
+"mean": "她（蒂莉）",
+"se": "主语",
+"lk": [
+[
+53,
+"predicate · 谓语"
+],
+[
+43,
+"referent · 指代对象",
+"Tilly"
+]
+]
+},
+"53": {
+"w": "noticed",
+"pos": "verb",
+"posL": "Verb (Past Tense) · 动词过去式",
+"ipa": "/ˈnəʊtɪst/",
+"mean": "注意到",
+"se": "谓语",
+"lk": [
+[
+52,
+"subject · 主语"
+],
+[
+54,
+"object · 宾语",
+"something strange",
+"宾语"
+],
+[
+46,
+"adverbial clause · 状语从句",
+"while Tilly was walking along the beach with her family",
+"时间状语从句"
+]
+],
+"wb": "notice → noticed（一般过去时：切进来的一下）"
+},
+"54": {
+"w": "something",
+"pos": "pron",
+"posL": "Indefinite Pronoun · 不定代词",
+"ipa": "/ˈsʌmθɪŋ/",
+"mean": "某事",
+"se": "宾语",
+"lk": [
+[
+53,
+"predicate · 谓语"
+],
+[
+55,
+"attribute · 定语"
+]
+],
+"ch": "something + 形容词：something strange 奇怪的事"
+},
+"55": {
+"w": "strange.",
+"pos": "adj",
+"posL": "Adjective · 形容词",
+"ipa": "/streɪndʒ/",
+"mean": "奇怪的",
+"se": "定语",
+"lk": [
+[
+54,
+"object · 宾语"
+]
+],
+"ch": "something strange（形容词放在 something 后面）"
+},
+"56": {
+"w": "Thick",
+"pos": "adj",
+"posL": "Adjective · 形容词",
+"ipa": "/θɪk/",
+"mean": "厚的",
+"se": "定语",
+"lk": [
+[
+58,
+"subject · 主语"
+]
+]
+},
+"57": {
+"w": "white",
+"pos": "adj",
+"posL": "Adjective · 形容词（颜色）",
+"ipa": "/waɪt/",
+"mean": "白色的",
+"se": "定语",
+"lk": [
+[
+58,
+"subject · 主语"
+]
+]
+},
+"58": {
+"w": "froth",
+"pos": "noun",
+"posL": "Noun (Uncountable) · 不可数名词",
+"ipa": "/frɒθ/",
+"mean": "泡沫",
+"se": "主语",
+"lk": [
+[
+60,
+"predicate · 谓语",
+"was forming",
+"谓语"
+],
+[
+65,
+"place adverbial · 地点状语",
+"on top of the waves",
+"地点状语"
+]
+]
+},
+"59": {
+"w": "was",
+"pos": "verb",
+"posL": "Auxiliary Verb · 助动词（be 的过去式）",
+"ipa": "/wɒz/",
+"mean": "（和 -ing 一起构成过去进行时：那时正在……）",
+"se": "助动词",
+"lk": [
+[
+60,
+"predicate · 谓语"
+],
+[
+58,
+"subject · 主语",
+"Thick white froth",
+"主语"
+]
+],
+"ch": "was / were + 动词-ing：过去某一时刻正在做"
+},
+"60": {
+"w": "forming",
+"pos": "verb",
+"posL": "Verb (-ing) · 动词现在分词",
+"ipa": "/ˈfɔːmɪŋ/",
+"mean": "形成",
+"se": "谓语",
+"lk": [
+[
+58,
+"subject · 主语",
+"Thick white froth",
+"主语"
+],
+[
+65,
+"place adverbial · 地点状语",
+"on top of the waves",
+"地点状语"
+]
+]
+},
+"61": {
+"w": "on",
+"pos": "prep",
+"posL": "Preposition · 介词",
+"ipa": "/ɒn/",
+"mean": "在……上",
+"se": "介词",
+"lk": [
+[
+62,
+"object of a preposition · 介词宾语"
+]
+],
+"ch": "on top of … 在……的顶上"
+},
+"62": {
+"w": "top",
+"pos": "noun",
+"posL": "Noun · 名词",
+"ipa": "/tɒp/",
+"mean": "顶部",
+"se": "介词宾语",
+"lk": [
+[
+61,
+"preposition · 介词"
+],
+[
+65,
+"attribute · 定语",
+"of the waves",
+"定语"
+]
+],
+"ch": "on top of … 在……的顶上"
+},
+"63": {
+"w": "of",
+"pos": "prep",
+"posL": "Preposition · 介词",
+"ipa": "/əv/",
+"mean": "……的",
+"se": "介词",
+"lk": [
+[
+65,
+"object of a preposition · 介词宾语",
+"the waves",
+"介词宾语"
+]
+],
+"ch": "on top of … 在……的顶上"
+},
+"64": {
+"w": "the",
+"pos": "det",
+"posL": "Article · 定冠词",
+"ipa": "/ðə/",
+"mean": "这，那（特指）",
+"se": "限定词",
+"lk": [
+[
+65,
+"object of a preposition · 介词宾语"
+]
+]
+},
+"65": {
+"w": "waves.",
+"pos": "noun",
+"posL": "Noun (Plural) · 可数名词复数",
+"ipa": "/weɪvz/",
+"mean": "海浪",
+"se": "介词宾语",
+"lk": [
+[
+63,
+"preposition · 介词"
+]
+]
+},
+"66": {
+"w": "Next,",
+"pos": "adv",
+"posL": "Adverb · 副词（顺序）",
+"ipa": "/nekst/",
+"mean": "接着",
+"se": "状语",
+"lk": [
+[
+68,
+"predicate · 谓语"
+]
+]
+},
+"67": {
+"w": "she",
+"pos": "pron",
+"posL": "Personal Pronoun · 人称代词（主格）",
+"ipa": "/ʃiː/",
+"mean": "她（蒂莉）",
+"se": "主语",
+"lk": [
+[
+68,
+"predicate · 谓语"
+]
+]
+},
+"68": {
+"w": "saw",
+"pos": "verb",
+"posL": "Verb (Past Tense) · 动词过去式",
+"ipa": "/sɔː/",
+"mean": "看见",
+"se": "谓语",
+"lk": [
+[
+67,
+"subject · 主语"
+],
+[
+73,
+"predicate · 谓语",
+"were coming in",
+"从句谓语"
+]
+],
+"wb": "see → saw（不规则变化）"
+},
+"69": {
+"w": "that",
+"pos": "conj",
+"posL": "Conjunction · 连词（引出宾语从句）",
+"ipa": "/ðæt/",
+"mean": "（引出看见的内容）",
+"se": "连词",
+"lk": [
+[
+68,
+"predicate · 谓语"
+],
+[
+73,
+"predicate · 谓语",
+"were coming in",
+"从句谓语"
+]
+]
+},
+"70": {
+"w": "the",
+"pos": "det",
+"posL": "Article · 定冠词",
+"ipa": "/ðə/",
+"mean": "这，那（特指）",
+"se": "限定词",
+"lk": [
+[
+71,
+"subject · 主语"
+]
+]
+},
+"71": {
+"w": "waves",
+"pos": "noun",
+"posL": "Noun (Plural) · 可数名词复数",
+"ipa": "/weɪvz/",
+"mean": "海浪",
+"se": "主语",
+"lk": [
+[
+73,
+"predicate · 谓语",
+"were coming in",
+"谓语"
+]
+]
+},
+"72": {
+"w": "were",
+"pos": "verb",
+"posL": "Auxiliary Verb · 助动词（be 的过去式）",
+"ipa": "/wɜː/",
+"mean": "（和 -ing 一起构成过去进行时：那时正在……）",
+"se": "助动词",
+"lk": [
+[
+73,
+"predicate · 谓语"
+],
+[
+71,
+"subject · 主语",
+"the waves",
+"主语"
+]
+],
+"ch": "was / were + 动词-ing：过去某一时刻正在做"
+},
+"73": {
+"w": "coming",
+"pos": "verb",
+"posL": "Verb (-ing) · 动词现在分词",
+"ipa": "/ˈkʌmɪŋ/",
+"mean": "涌来（和 in 连用）",
+"se": "谓语",
+"lk": [
+[
+71,
+"subject · 主语",
+"the waves",
+"主语"
+],
+[
+74,
+"particle · 小品词"
+]
+],
+"ch": "come in （潮水）涌进来"
+},
+"74": {
+"w": "in",
+"pos": "adv",
+"posL": "Adverbial Particle · 副词小品词",
+"ipa": "/ɪn/",
+"mean": "进来，往岸上",
+"se": "小品词",
+"lk": [
+[
+73,
+"predicate · 谓语"
+]
+],
+"ch": "come in 涌进来 ↔ go out 退出去"
+},
+"75": {
+"w": "instead",
+"pos": "adv",
+"posL": "Adverb · 副词",
+"ipa": "/ɪnˈsted/",
+"mean": "（和 of 连用）而不是",
+"se": "状语",
+"lk": [
+[
+76,
+"preposition · 介词"
+],
+[
+73,
+"predicate · 谓语",
+"were coming in",
+"谓语"
+]
+],
+"ch": "instead of doing 而不是做……"
+},
+"76": {
+"w": "of",
+"pos": "prep",
+"posL": "Preposition · 介词",
+"ipa": "/əv/",
+"mean": "（instead of 而不是）",
+"se": "介词",
+"lk": [
+[
+77,
+"object of a preposition · 介词宾语",
+"going out",
+"介词宾语"
+]
+],
+"ch": "instead of + 动词-ing"
+},
+"77": {
+"w": "going",
+"pos": "verb",
+"posL": "Gerund · 动名词",
+"ipa": "/ˈɡəʊɪŋ/",
+"mean": "退（和 out 连用）",
+"se": "介词宾语",
+"lk": [
+[
+76,
+"preposition · 介词"
+],
+[
+78,
+"particle · 小品词"
+]
+],
+"ch": "go out （潮水）退出去"
+},
+"78": {
+"w": "out.",
+"pos": "adv",
+"posL": "Adverbial Particle · 副词小品词",
+"ipa": "/aʊt/",
+"mean": "出去，往外",
+"se": "小品词",
+"lk": [
+[
+77,
+"object of a preposition · 介词宾语"
+]
+],
+"ch": "go out 退出去 ↔ come in 涌进来"
+}
+},
+"p2": {
+"0": {
+"w": "Just",
+"pos": "adv",
+"posL": "Adverb · 副词",
+"ipa": "/dʒʌst/",
+"mean": "正好",
+"se": "状语",
+"lk": [
+[
+1,
+"time adverbial · 时间状语"
+]
+],
+"ch": "just then 就在那时"
+},
+"1": {
+"w": "then,",
+"pos": "adv",
+"posL": "Adverb · 副词（时间）",
+"ipa": "/ðen/",
+"mean": "那时",
+"se": "时间状语",
+"lk": [
+[
+3,
+"predicate · 谓语"
+]
+],
+"ch": "just then 就在那时"
+},
+"2": {
+"w": "she",
+"pos": "pron",
+"posL": "Personal Pronoun · 人称代词（主格）",
+"ipa": "/ʃiː/",
+"mean": "她（蒂莉）",
+"se": "主语",
+"lk": [
+[
+3,
+"predicate · 谓语"
+]
+]
+},
+"3": {
+"w": "remembered",
+"pos": "verb",
+"posL": "Verb (Past Tense) · 动词过去式",
+"ipa": "/rɪˈmembəd/",
+"mean": "想起",
+"se": "谓语",
+"lk": [
+[
+2,
+"subject · 主语"
+],
+[
+5,
+"object · 宾语",
+"something important",
+"宾语"
+]
+]
+},
+"4": {
+"w": "something",
+"pos": "pron",
+"posL": "Indefinite Pronoun · 不定代词",
+"ipa": "/ˈsʌmθɪŋ/",
+"mean": "某事",
+"se": "宾语",
+"lk": [
+[
+3,
+"predicate · 谓语"
+],
+[
+5,
+"attribute · 定语"
+]
+],
+"ch": "something + 形容词：something important 重要的事"
+},
+"5": {
+"w": "important.",
+"pos": "adj",
+"posL": "Adjective · 形容词",
+"ipa": "/ɪmˈpɔːtnt/",
+"mean": "重要的",
+"se": "定语",
+"lk": [
+[
+4,
+"object · 宾语"
+]
+]
+},
+"6": {
+"w": "Two",
+"pos": "num",
+"posL": "Numeral · 数词",
+"ipa": "/tuː/",
+"mean": "两（个）",
+"se": "定语",
+"lk": [
+[
+7,
+"time adverbial · 时间状语"
+]
+]
+},
+"7": {
+"w": "weeks",
+"pos": "noun",
+"posL": "Noun (Plural) · 可数名词复数",
+"ipa": "/wiːks/",
+"mean": "星期，周",
+"se": "时间状语",
+"lk": [
+[
+8,
+"adverbial · 状语"
+]
+],
+"ch": "two weeks before 两周以前（以过去某时为准往前推）"
+},
+"8": {
+"w": "before,",
+"pos": "adv",
+"posL": "Adverb · 副词（时间）",
+"ipa": "/bɪˈfɔː/",
+"mean": "以前",
+"se": "时间状语",
+"lk": [
+[
+13,
+"predicate · 谓语",
+"had explained",
+"谓语"
+]
+],
+"ch": "… before（从那天往前算）↔ … ago（从现在往前算）"
+},
+"9": {
+"w": "her",
+"pos": "det",
+"posL": "Possessive Determiner · 形容词性物主代词",
+"ipa": "/hɜː/",
+"mean": "她的（蒂莉的）",
+"se": "限定词",
+"lk": [
+[
+11,
+"subject · 主语"
+]
+]
+},
+"10": {
+"w": "geography",
+"pos": "noun",
+"posL": "Noun · 名词（作定语）",
+"ipa": "/dʒiˈɒɡrəfi/",
+"mean": "地理",
+"se": "定语",
+"lk": [
+[
+11,
+"subject · 主语"
+]
+],
+"ch": "geography teacher 地理老师"
+},
+"11": {
+"w": "teacher",
+"pos": "noun",
+"posL": "Noun · 可数名词",
+"ipa": "/ˈtiːtʃə/",
+"mean": "老师",
+"se": "主语",
+"lk": [
+[
+13,
+"predicate · 谓语",
+"had explained",
+"谓语"
+]
+]
+},
+"12": {
+"w": "had",
+"pos": "verb",
+"posL": "Auxiliary Verb · 助动词（have 的过去式）",
+"ipa": "/hæd/",
+"mean": "（和过去分词构成过去完成时）",
+"se": "助动词",
+"lk": [
+[
+13,
+"predicate · 谓语"
+]
+],
+"ch": "had + 过去分词：在过去某时之前就已经发生"
+},
+"13": {
+"w": "explained",
+"pos": "verb",
+"posL": "Verb (Past Participle) · 动词过去分词",
+"ipa": "/ɪkˈspleɪnd/",
+"mean": "讲解，解释",
+"se": "谓语",
+"lk": [
+[
+11,
+"subject · 主语",
+"her geography teacher",
+"主语"
+],
+[
+15,
+"subject · 主语"
+],
+[
+20,
+"predicate · 谓语",
+"could create",
+"从句谓语"
+]
+],
+"wb": "had explained：比 Tilly 想起的那天更早"
+},
+"14": {
+"w": "that",
+"pos": "conj",
+"posL": "Conjunction · 连词（引出宾语从句）",
+"ipa": "/ðæt/",
+"mean": "（引出讲解的内容）",
+"se": "连词",
+"lk": [
+[
+13,
+"predicate · 谓语"
+]
+]
+},
+"15": {
+"w": "earthquakes",
+"pos": "noun",
+"posL": "Noun (Plural) · 可数名词复数",
+"ipa": "/ˈɜːθkweɪks/",
+"mean": "地震",
+"se": "主语",
+"lk": [
+[
+20,
+"predicate · 谓语",
+"could create",
+"谓语"
+],
+[
+18,
+"attribute · 定语",
+"under the sea",
+"定语"
+]
+],
+"wb": "earth（大地）+ quake（震动）→ 地震"
+},
+"16": {
+"w": "under",
+"pos": "prep",
+"posL": "Preposition · 介词（位置）",
+"ipa": "/ˈʌndə/",
+"mean": "在……下面",
+"se": "介词",
+"lk": [
+[
+18,
+"object of a preposition · 介词宾语",
+"the sea",
+"介词宾语"
+],
+[
+15,
+"subject · 主语"
+]
+],
+"ch": "under the sea 海底的"
+},
+"17": {
+"w": "the",
+"pos": "det",
+"posL": "Article · 定冠词",
+"ipa": "/ðə/",
+"mean": "这，那（特指）",
+"se": "限定词",
+"lk": [
+[
+18,
+"object of a preposition · 介词宾语"
+]
+]
+},
+"18": {
+"w": "sea",
+"pos": "noun",
+"posL": "Noun · 名词",
+"ipa": "/siː/",
+"mean": "大海",
+"se": "介词宾语",
+"lk": [
+[
+16,
+"preposition · 介词"
+]
+]
+},
+"19": {
+"w": "could",
+"pos": "verb",
+"posL": "Modal Verb · 情态动词（can 的过去式）",
+"ipa": "/kʊd/",
+"mean": "可能（会）",
+"se": "情态动词",
+"lk": [
+[
+20,
+"predicate · 谓语"
+]
+]
+},
+"20": {
+"w": "create",
+"pos": "verb",
+"posL": "Verb · 动词",
+"ipa": "/kriˈeɪt/",
+"mean": "引发，造成",
+"se": "谓语",
+"lk": [
+[
+15,
+"subject · 主语"
+],
+[
+22,
+"object · 宾语",
+"dangerous waves",
+"宾语"
+]
+]
+},
+"21": {
+"w": "dangerous",
+"pos": "adj",
+"posL": "Adjective · 形容词",
+"ipa": "/ˈdeɪndʒərəs/",
+"mean": "危险的",
+"se": "定语",
+"lk": [
+[
+22,
+"object · 宾语"
+]
+],
+"wb": "danger（危险）+ -ous → 危险的"
+},
+"22": {
+"w": "waves",
+"pos": "noun",
+"posL": "Noun (Plural) · 可数名词复数",
+"ipa": "/weɪvz/",
+"mean": "海浪",
+"se": "宾语",
+"lk": [
+[
+20,
+"predicate · 谓语"
+],
+[
+24,
+"attribute · 定语",
+"called tsunamis",
+"定语"
+]
+]
+},
+"23": {
+"w": "called",
+"pos": "verb",
+"posL": "Past Participle · 过去分词",
+"ipa": "/kɔːld/",
+"mean": "被叫作",
+"se": "定语",
+"lk": [
+[
+22,
+"object · 宾语"
+],
+[
+24,
+"name complement · 名称补足语"
+]
+],
+"ch": "… called … 叫作……的"
+},
+"24": {
+"w": "tsunamis!",
+"pos": "noun",
+"posL": "Noun (Plural) · 可数名词复数",
+"ipa": "/tsuːˈnɑːmiz/",
+"mean": "海啸",
+"se": "名称补足语",
+"lk": [
+[
+23,
+"attribute · 定语"
+],
+[
+22,
+"object · 宾语"
+]
+],
+"ch": "waves called tsunamis 名为海啸的海浪"
+}
+},
+"p3": {
+"0": {
+"w": "“I",
+"pos": "pron",
+"posL": "Personal Pronoun · 人称代词（主格）",
+"ipa": "/aɪ/",
+"mean": "我（蒂莉）",
+"se": "主语",
+"lk": [
+[
+1,
+"predicate · 谓语"
+]
+]
+},
+"1": {
+"w": "know",
+"pos": "verb",
+"posL": "Verb · 动词",
+"ipa": "/nəʊ/",
+"mean": "知道",
+"se": "谓语",
+"lk": [
+[
+0,
+"subject · 主语"
+],
+[
+5,
+"object clause · 宾语从句",
+"what’s going to happen",
+"宾语从句"
+]
+]
+},
+"2": {
+"w": "what’s",
+"pos": "pron",
+"posL": "Question Word + is · what is 的缩写",
+"ipa": "/wɒts/",
+"mean": "什么（what 作主语，’s 是 is）",
+"se": "主语＋助动词",
+"lk": [
+[
+5,
+"predicate · 谓语",
+"going to happen",
+"谓语的一部分"
+]
+],
+"wb": "what is → what’s"
+},
+"3": {
+"w": "going",
+"pos": "verb",
+"posL": "Verb (-ing) · 现在分词（be going to 结构）",
+"ipa": "/ˈɡəʊɪŋ/",
+"mean": "（be going to 将要）",
+"se": "谓语",
+"lk": [
+[
+5,
+"predicate · 谓语"
+]
+],
+"ch": "be going to + 动词原形：将要"
+},
+"4": {
+"w": "to",
+"pos": "prep",
+"posL": "Infinitive Marker · 不定式符号",
+"ipa": "/tə/",
+"mean": "连接后面的动词原形",
+"se": "不定式符号",
+"lk": [
+[
+5,
+"predicate · 谓语"
+]
+],
+"ch": "be going to + 动词原形：将要"
+},
+"5": {
+"w": "happen!",
+"pos": "verb",
+"posL": "Verb · 动词",
+"ipa": "/ˈhæpən/",
+"mean": "发生",
+"se": "谓语",
+"lk": [
+[
+2,
+"subject · 主语"
+]
+],
+"ch": "be going to happen 将要发生"
+},
+"6": {
+"w": "There’s",
+"pos": "phr",
+"posL": "there + is · there is 的缩写",
+"ipa": "/ðeəz/",
+"mean": "将会有（there is going to be）",
+"se": "引导词＋谓语",
+"lk": [
+[
+12,
+"subject · 主语",
+"a big wave",
+"主语"
+]
+],
+"wb": "there is → there’s"
+},
+"7": {
+"w": "going",
+"pos": "verb",
+"posL": "Verb (-ing) · 现在分词（be going to 结构）",
+"ipa": "/ˈɡəʊɪŋ/",
+"mean": "（be going to 将要）",
+"se": "谓语",
+"lk": [
+[
+9,
+"predicate · 谓语"
+]
+],
+"ch": "there is going to be … 将会有……（根据眼前的迹象）"
+},
+"8": {
+"w": "to",
+"pos": "prep",
+"posL": "Infinitive Marker · 不定式符号",
+"ipa": "/tə/",
+"mean": "连接后面的动词原形",
+"se": "不定式符号",
+"lk": [
+[
+9,
+"predicate · 谓语"
+]
+],
+"ch": "there is going to be … 将会有……"
+},
+"9": {
+"w": "be",
+"pos": "verb",
+"posL": "Verb · 动词原形（be）",
+"ipa": "/biː/",
+"mean": "有，存在",
+"se": "谓语",
+"lk": [
+[
+12,
+"subject · 主语",
+"a big wave",
+"主语"
+]
+],
+"ch": "there is going to be … 将会有……"
+},
+"10": {
+"w": "a",
+"pos": "det",
+"posL": "Article · 不定冠词",
+"ipa": "/ə/",
+"mean": "一（个）",
+"se": "限定词",
+"lk": [
+[
+12,
+"subject · 主语"
+]
+]
+},
+"11": {
+"w": "big",
+"pos": "adj",
+"posL": "Adjective · 形容词",
+"ipa": "/bɪɡ/",
+"mean": "大的",
+"se": "定语",
+"lk": [
+[
+12,
+"subject · 主语"
+]
+]
+},
+"12": {
+"w": "wave,”",
+"pos": "noun",
+"posL": "Noun · 可数名词",
+"ipa": "/weɪv/",
+"mean": "浪",
+"se": "主语",
+"lk": [
+[
+6,
+"introductory word · 引导词"
+],
+[
+9,
+"predicate · 谓语"
+]
+]
+},
+"13": {
+"w": "Tilly",
+"pos": "noun",
+"posL": "Proper Noun (Name) · 专有名词（人名）",
+"ipa": "/ˈtɪli/",
+"mean": "蒂莉",
+"se": "主语",
+"lk": [
+[
+14,
+"predicate · 谓语"
+]
+]
+},
+"14": {
+"w": "cried.",
+"pos": "verb",
+"posL": "Verb (Past Tense) · 动词过去式",
+"ipa": "/kraɪd/",
+"mean": "喊道",
+"se": "谓语",
+"lk": [
+[
+13,
+"subject · 主语"
+],
+[
+12,
+"subject · 主语",
+"a big wave",
+"引语中的主语"
+]
+],
+"wb": "cry → cried（y 变 i 加 -ed）；这里是“大喊”，不是“哭”"
+},
+"15": {
+"w": "Unfortunately,",
+"pos": "adv",
+"posL": "Adverb · 副词（评注）",
+"ipa": "/ʌnˈfɔːtʃənətli/",
+"mean": "不幸的是",
+"se": "状语",
+"lk": [
+[
+19,
+"predicate · 谓语"
+]
+],
+"wb": "un-（不）+ fortunate（幸运的）+ -ly → 不幸地"
+},
+"16": {
+"w": "her",
+"pos": "det",
+"posL": "Possessive Determiner · 形容词性物主代词",
+"ipa": "/hɜː/",
+"mean": "她的（蒂莉的）",
+"se": "限定词",
+"lk": [
+[
+17,
+"subject · 主语"
+]
+]
+},
+"17": {
+"w": "family",
+"pos": "noun",
+"posL": "Noun · 集体名词",
+"ipa": "/ˈfæməli/",
+"mean": "家人",
+"se": "主语",
+"lk": [
+[
+19,
+"predicate · 谓语",
+"didn’t believe",
+"谓语"
+],
+[
+22,
+"predicate · 谓语",
+"wanted",
+"谓语"
+]
+]
+},
+"18": {
+"w": "didn’t",
+"pos": "verb",
+"posL": "Auxiliary Verb · 助动词（did not 的缩写）",
+"ipa": "/ˈdɪdnt/",
+"mean": "没有，不（过去）",
+"se": "助动词",
+"lk": [
+[
+19,
+"predicate · 谓语"
+]
+],
+"wb": "did not → didn’t"
+},
+"19": {
+"w": "believe",
+"pos": "verb",
+"posL": "Verb · 动词",
+"ipa": "/bɪˈliːv/",
+"mean": "相信",
+"se": "谓语",
+"lk": [
+[
+17,
+"subject · 主语"
+],
+[
+20,
+"object · 宾语"
+]
+]
+},
+"20": {
+"w": "her",
+"pos": "pron",
+"posL": "Personal Pronoun · 人称代词（宾格）",
+"ipa": "/hɜː/",
+"mean": "她（蒂莉）",
+"se": "宾语",
+"lk": [
+[
+19,
+"predicate · 谓语"
+]
+]
+},
+"21": {
+"w": "and",
+"pos": "conj",
+"posL": "Conjunction · 并列连词",
+"ipa": "/ænd/",
+"mean": "并且",
+"se": "连词",
+"lk": [
+[
+19,
+"predicate · 谓语"
+],
+[
+22,
+"predicate · 谓语"
+]
+]
+},
+"22": {
+"w": "wanted",
+"pos": "verb",
+"posL": "Verb (Past Tense) · 动词过去式",
+"ipa": "/ˈwɒntɪd/",
+"mean": "想要",
+"se": "谓语",
+"lk": [
+[
+17,
+"subject · 主语"
+],
+[
+24,
+"object · 宾语",
+"to continue their walk",
+"宾语"
+]
+],
+"ch": "want to do 想要做"
+},
+"23": {
+"w": "to",
+"pos": "prep",
+"posL": "Infinitive Marker · 不定式符号",
+"ipa": "/tə/",
+"mean": "（引出动词原形）",
+"se": "不定式符号",
+"lk": [
+[
+24,
+"object · 宾语"
+]
+]
+},
+"24": {
+"w": "continue",
+"pos": "verb",
+"posL": "Verb · 动词（不定式）",
+"ipa": "/kənˈtɪnjuː/",
+"mean": "继续",
+"se": "宾语",
+"lk": [
+[
+22,
+"predicate · 谓语"
+],
+[
+26,
+"object · 宾语",
+"their walk",
+"宾语"
+]
+]
+},
+"25": {
+"w": "their",
+"pos": "det",
+"posL": "Possessive Determiner · 形容词性物主代词",
+"ipa": "/ðeə/",
+"mean": "他们的",
+"se": "限定词",
+"lk": [
+[
+26,
+"object · 宾语"
+]
+]
+},
+"26": {
+"w": "walk.",
+"pos": "noun",
+"posL": "Noun · 名词",
+"ipa": "/wɔːk/",
+"mean": "散步",
+"se": "宾语",
+"lk": [
+[
+24,
+"object · 宾语"
+]
+],
+"ch": "continue the walk 接着散步"
+},
+"27": {
+"w": "However,",
+"pos": "adv",
+"posL": "Adverb · 副词（转折）",
+"ipa": "/haʊˈevə/",
+"mean": "然而",
+"se": "状语",
+"lk": [
+[
+29,
+"predicate · 谓语"
+]
+]
+},
+"28": {
+"w": "Tilly",
+"pos": "noun",
+"posL": "Proper Noun (Name) · 专有名词（人名）",
+"ipa": "/ˈtɪli/",
+"mean": "蒂莉",
+"se": "主语",
+"lk": [
+[
+29,
+"predicate · 谓语"
+]
+]
+},
+"29": {
+"w": "refused",
+"pos": "verb",
+"posL": "Verb (Past Tense) · 动词过去式",
+"ipa": "/rɪˈfjuːzd/",
+"mean": "拒绝，不肯",
+"se": "谓语",
+"lk": [
+[
+28,
+"subject · 主语"
+],
+[
+31,
+"object · 宾语",
+"to take a single step further",
+"宾语"
+]
+],
+"ch": "refuse to do 不肯做"
+},
+"30": {
+"w": "to",
+"pos": "prep",
+"posL": "Infinitive Marker · 不定式符号",
+"ipa": "/tə/",
+"mean": "（引出动词原形）",
+"se": "不定式符号",
+"lk": [
+[
+31,
+"object · 宾语"
+]
+]
+},
+"31": {
+"w": "take",
+"pos": "verb",
+"posL": "Verb · 动词（不定式）",
+"ipa": "/teɪk/",
+"mean": "迈出（一步）",
+"se": "宾语",
+"lk": [
+[
+29,
+"predicate · 谓语"
+],
+[
+34,
+"object · 宾语",
+"a single step",
+"宾语"
+]
+],
+"ch": "take a step 迈一步"
+},
+"32": {
+"w": "a",
+"pos": "det",
+"posL": "Article · 不定冠词",
+"ipa": "/ə/",
+"mean": "一（个）",
+"se": "限定词",
+"lk": [
+[
+34,
+"object · 宾语"
+]
+]
+},
+"33": {
+"w": "single",
+"pos": "adj",
+"posL": "Adjective · 形容词",
+"ipa": "/ˈsɪŋɡl/",
+"mean": "单个的，仅一（步）",
+"se": "定语",
+"lk": [
+[
+34,
+"object · 宾语"
+]
+],
+"ch": "a single step 哪怕一步"
+},
+"34": {
+"w": "step",
+"pos": "noun",
+"posL": "Noun · 可数名词",
+"ipa": "/step/",
+"mean": "一步",
+"se": "宾语",
+"lk": [
+[
+31,
+"object · 宾语"
+]
+]
+},
+"35": {
+"w": "further.",
+"pos": "adv",
+"posL": "Adverb · 副词（比较级）",
+"ipa": "/ˈfɜːðə/",
+"mean": "再往前",
+"se": "状语",
+"lk": [
+[
+31,
+"object · 宾语"
+]
+],
+"wb": "far 的比较级（指距离、程度）"
+},
+"36": {
+"w": "Finally,",
+"pos": "adv",
+"posL": "Adverb · 副词（顺序）",
+"ipa": "/ˈfaɪnəli/",
+"mean": "最后",
+"se": "状语",
+"lk": [
+[
+39,
+"predicate · 谓语"
+]
+]
+},
+"37": {
+"w": "her",
+"pos": "det",
+"posL": "Possessive Determiner · 形容词性物主代词",
+"ipa": "/hɜː/",
+"mean": "她的（蒂莉的）",
+"se": "限定词",
+"lk": [
+[
+38,
+"subject · 主语"
+]
+]
+},
+"38": {
+"w": "mother",
+"pos": "noun",
+"posL": "Noun · 可数名词",
+"ipa": "/ˈmʌðə/",
+"mean": "妈妈",
+"se": "主语",
+"lk": [
+[
+39,
+"predicate · 谓语"
+]
+]
+},
+"39": {
+"w": "decided",
+"pos": "verb",
+"posL": "Verb (Past Tense) · 动词过去式",
+"ipa": "/dɪˈsaɪdɪd/",
+"mean": "决定",
+"se": "谓语",
+"lk": [
+[
+38,
+"subject · 主语",
+"her mother",
+"主语"
+],
+[
+41,
+"object · 宾语",
+"to continue the walk",
+"宾语"
+]
+],
+"ch": "decide to do 决定做"
+},
+"40": {
+"w": "to",
+"pos": "prep",
+"posL": "Infinitive Marker · 不定式符号",
+"ipa": "/tə/",
+"mean": "（引出动词原形）",
+"se": "不定式符号",
+"lk": [
+[
+41,
+"object · 宾语"
+]
+]
+},
+"41": {
+"w": "continue",
+"pos": "verb",
+"posL": "Verb · 动词（不定式）",
+"ipa": "/kənˈtɪnjuː/",
+"mean": "继续",
+"se": "宾语",
+"lk": [
+[
+39,
+"predicate · 谓语"
+],
+[
+43,
+"object · 宾语",
+"the walk",
+"宾语"
+]
+]
+},
+"42": {
+"w": "the",
+"pos": "det",
+"posL": "Article · 定冠词",
+"ipa": "/ðə/",
+"mean": "这，那（特指）",
+"se": "限定词",
+"lk": [
+[
+43,
+"object · 宾语"
+]
+]
+},
+"43": {
+"w": "walk",
+"pos": "noun",
+"posL": "Noun · 名词",
+"ipa": "/wɔːk/",
+"mean": "散步",
+"se": "宾语",
+"lk": [
+[
+41,
+"object · 宾语"
+]
+]
+},
+"44": {
+"w": "alone,",
+"pos": "adv",
+"posL": "Adverb · 副词",
+"ipa": "/əˈləʊn/",
+"mean": "独自",
+"se": "方式状语",
+"lk": [
+[
+41,
+"object · 宾语"
+]
+]
+},
+"45": {
+"w": "and",
+"pos": "conj",
+"posL": "Conjunction · 并列连词",
+"ipa": "/ænd/",
+"mean": "而",
+"se": "连词",
+"lk": [
+[
+39,
+"predicate · 谓语"
+],
+[
+51,
+"predicate · 谓语"
+]
+]
+},
+"46": {
+"w": "the",
+"pos": "det",
+"posL": "Article · 定冠词",
+"ipa": "/ðə/",
+"mean": "这，那（特指）",
+"se": "限定词",
+"lk": [
+[
+47,
+"subject · 主语"
+]
+]
+},
+"47": {
+"w": "rest",
+"pos": "noun",
+"posL": "Noun · 名词",
+"ipa": "/rest/",
+"mean": "其余的人",
+"se": "主语",
+"lk": [
+[
+51,
+"predicate · 谓语"
+],
+[
+50,
+"attribute · 定语",
+"of her family",
+"定语"
+]
+],
+"ch": "the rest of … ……中其余的"
+},
+"48": {
+"w": "of",
+"pos": "prep",
+"posL": "Preposition · 介词",
+"ipa": "/əv/",
+"mean": "……中的",
+"se": "介词",
+"lk": [
+[
+50,
+"object of a preposition · 介词宾语",
+"her family",
+"介词宾语"
+]
+],
+"ch": "the rest of …"
+},
+"49": {
+"w": "her",
+"pos": "det",
+"posL": "Possessive Determiner · 形容词性物主代词",
+"ipa": "/hɜː/",
+"mean": "她的（蒂莉的）",
+"se": "限定词",
+"lk": [
+[
+50,
+"object of a preposition · 介词宾语"
+]
+]
+},
+"50": {
+"w": "family",
+"pos": "noun",
+"posL": "Noun · 集体名词",
+"ipa": "/ˈfæməli/",
+"mean": "家人",
+"se": "介词宾语",
+"lk": [
+[
+48,
+"preposition · 介词"
+]
+]
+},
+"51": {
+"w": "returned",
+"pos": "verb",
+"posL": "Verb (Past Tense) · 动词过去式",
+"ipa": "/rɪˈtɜːnd/",
+"mean": "回到",
+"se": "谓语",
+"lk": [
+[
+47,
+"subject · 主语",
+"the rest of her family",
+"主语"
+],
+[
+54,
+"place adverbial · 地点状语",
+"to the hotel",
+"地点状语"
+]
+],
+"ch": "return to … 回到……"
+},
+"52": {
+"w": "to",
+"pos": "prep",
+"posL": "Preposition · 介词（方向）",
+"ipa": "/tuː/",
+"mean": "到",
+"se": "介词",
+"lk": [
+[
+54,
+"object of a preposition · 介词宾语",
+"the hotel",
+"介词宾语"
+]
+]
+},
+"53": {
+"w": "the",
+"pos": "det",
+"posL": "Article · 定冠词",
+"ipa": "/ðə/",
+"mean": "这，那（特指）",
+"se": "限定词",
+"lk": [
+[
+54,
+"object of a preposition · 介词宾语"
+]
+]
+},
+"54": {
+"w": "hotel.",
+"pos": "noun",
+"posL": "Noun · 可数名词",
+"ipa": "/həʊˈtel/",
+"mean": "酒店",
+"se": "介词宾语",
+"lk": [
+[
+52,
+"preposition · 介词"
+]
+]
+}
+},
+"p4": {
+"0": {
+"w": "Back",
+"pos": "adv",
+"posL": "Adverb · 副词",
+"ipa": "/bæk/",
+"mean": "回到",
+"se": "地点状语",
+"lk": [
+[
+3,
+"place adverbial · 地点状语",
+"at the hotel",
+"地点状语"
+],
+[
+6,
+"predicate · 谓语"
+]
+],
+"ch": "back at … 回到……"
+},
+"1": {
+"w": "at",
+"pos": "prep",
+"posL": "Preposition · 介词（地点）",
+"ipa": "/æt/",
+"mean": "在",
+"se": "介词",
+"lk": [
+[
+3,
+"object of a preposition · 介词宾语",
+"the hotel",
+"介词宾语"
+]
+]
+},
+"2": {
+"w": "the",
+"pos": "det",
+"posL": "Article · 定冠词",
+"ipa": "/ðə/",
+"mean": "这，那（特指）",
+"se": "限定词",
+"lk": [
+[
+3,
+"object of a preposition · 介词宾语"
+]
+]
+},
+"3": {
+"w": "hotel,",
+"pos": "noun",
+"posL": "Noun · 可数名词",
+"ipa": "/həʊˈtel/",
+"mean": "酒店",
+"se": "介词宾语",
+"lk": [
+[
+1,
+"preposition · 介词"
+]
+]
+},
+"4": {
+"w": "Tilly’s",
+"pos": "noun",
+"posL": "Possessive Noun · 名词所有格",
+"ipa": "/ˈtɪliz/",
+"mean": "蒂莉的",
+"se": "定语",
+"lk": [
+[
+5,
+"subject · 主语"
+]
+],
+"wb": "Tilly + ’s → 蒂莉的"
+},
+"5": {
+"w": "father",
+"pos": "noun",
+"posL": "Noun · 可数名词",
+"ipa": "/ˈfɑːðə/",
+"mean": "爸爸",
+"se": "主语",
+"lk": [
+[
+6,
+"predicate · 谓语"
+]
+]
+},
+"6": {
+"w": "told",
+"pos": "verb",
+"posL": "Verb (Past Tense) · 动词过去式",
+"ipa": "/təʊld/",
+"mean": "告诉",
+"se": "谓语",
+"lk": [
+[
+5,
+"subject · 主语",
+"Tilly’s father",
+"主语"
+],
+[
+9,
+"object · 宾语",
+"a security guard",
+"宾语"
+],
+[
+12,
+"adverbial · 状语",
+"about the tsunami",
+"状语"
+]
+],
+"ch": "tell sb. about sth. 告诉某人关于某事",
+"wb": "tell → told（不规则变化）"
+},
+"7": {
+"w": "a",
+"pos": "det",
+"posL": "Article · 不定冠词",
+"ipa": "/ə/",
+"mean": "一（个）",
+"se": "限定词",
+"lk": [
+[
+9,
+"object · 宾语"
+]
+]
+},
+"8": {
+"w": "security",
+"pos": "noun",
+"posL": "Noun · 名词（作定语）",
+"ipa": "/sɪˈkjʊərəti/",
+"mean": "安全；保安",
+"se": "定语",
+"lk": [
+[
+9,
+"object · 宾语"
+]
+],
+"ch": "security guard 保安"
+},
+"9": {
+"w": "guard",
+"pos": "noun",
+"posL": "Noun · 可数名词",
+"ipa": "/ɡɑːd/",
+"mean": "警卫，保安",
+"se": "宾语",
+"lk": [
+[
+6,
+"predicate · 谓语"
+]
+],
+"ch": "security guard 保安"
+},
+"10": {
+"w": "about",
+"pos": "prep",
+"posL": "Preposition · 介词",
+"ipa": "/əˈbaʊt/",
+"mean": "关于",
+"se": "介词",
+"lk": [
+[
+12,
+"object of a preposition · 介词宾语",
+"the tsunami",
+"介词宾语"
+]
+]
+},
+"11": {
+"w": "the",
+"pos": "det",
+"posL": "Article · 定冠词",
+"ipa": "/ðə/",
+"mean": "这，那（特指）",
+"se": "限定词",
+"lk": [
+[
+12,
+"object of a preposition · 介词宾语"
+]
+]
+},
+"12": {
+"w": "tsunami.",
+"pos": "noun",
+"posL": "Noun · 可数名词",
+"ipa": "/tsuːˈnɑːmi/",
+"mean": "海啸",
+"se": "介词宾语",
+"lk": [
+[
+10,
+"preposition · 介词"
+]
+]
+},
+"13": {
+"w": "The",
+"pos": "det",
+"posL": "Article · 定冠词",
+"ipa": "/ðə/",
+"mean": "这，那（特指）",
+"se": "限定词",
+"lk": [
+[
+15,
+"subject · 主语"
+]
+]
+},
+"14": {
+"w": "security",
+"pos": "noun",
+"posL": "Noun · 名词（作定语）",
+"ipa": "/sɪˈkjʊərəti/",
+"mean": "安全；保安",
+"se": "定语",
+"lk": [
+[
+15,
+"subject · 主语"
+]
+],
+"ch": "security guard 保安"
+},
+"15": {
+"w": "guard",
+"pos": "noun",
+"posL": "Noun · 可数名词",
+"ipa": "/ɡɑːd/",
+"mean": "保安",
+"se": "主语",
+"lk": [
+[
+16,
+"linking verb · 系动词"
+]
+]
+},
+"16": {
+"w": "was",
+"pos": "verb",
+"posL": "Linking Verb · 系动词（be 的过去式）",
+"ipa": "/wɒz/",
+"mean": "是；感到",
+"se": "系动词",
+"lk": [
+[
+15,
+"subject · 主语",
+"The security guard",
+"主语"
+],
+[
+17,
+"predicative · 表语"
+]
+]
+},
+"17": {
+"w": "shocked.",
+"pos": "adj",
+"posL": "Adjective · 形容词",
+"ipa": "/ʃɒkt/",
+"mean": "震惊的",
+"se": "表语",
+"lk": [
+[
+16,
+"linking verb · 系动词"
+]
+],
+"wb": "shock（震惊）+ -ed → 感到震惊的（说人）"
+},
+"18": {
+"w": "He",
+"pos": "pron",
+"posL": "Personal Pronoun · 人称代词（主格）",
+"ipa": "/hiː/",
+"mean": "他（保安）",
+"se": "主语",
+"lk": [
+[
+19,
+"predicate · 谓语"
+],
+[
+15,
+"referent · 指代对象",
+"guard"
+]
+]
+},
+"19": {
+"w": "knew",
+"pos": "verb",
+"posL": "Verb (Past Tense) · 动词过去式",
+"ipa": "/njuː/",
+"mean": "知道",
+"se": "谓语",
+"lk": [
+[
+18,
+"subject · 主语"
+],
+[
+23,
+"object of a preposition · 介词宾语",
+"the huge earthquake",
+"介词宾语"
+]
+],
+"ch": "know about … 知道……的事",
+"wb": "know → knew（不规则变化）"
+},
+"20": {
+"w": "about",
+"pos": "prep",
+"posL": "Preposition · 介词",
+"ipa": "/əˈbaʊt/",
+"mean": "关于",
+"se": "介词",
+"lk": [
+[
+23,
+"object of a preposition · 介词宾语",
+"the huge earthquake",
+"介词宾语"
+]
+]
+},
+"21": {
+"w": "the",
+"pos": "det",
+"posL": "Article · 定冠词",
+"ipa": "/ðə/",
+"mean": "这，那（特指）",
+"se": "限定词",
+"lk": [
+[
+23,
+"object of a preposition · 介词宾语"
+]
+]
+},
+"22": {
+"w": "huge",
+"pos": "adj",
+"posL": "Adjective · 形容词",
+"ipa": "/hjuːdʒ/",
+"mean": "巨大的",
+"se": "定语",
+"lk": [
+[
+23,
+"object of a preposition · 介词宾语"
+]
+]
+},
+"23": {
+"w": "earthquake",
+"pos": "noun",
+"posL": "Noun · 可数名词",
+"ipa": "/ˈɜːθkweɪk/",
+"mean": "地震",
+"se": "介词宾语",
+"lk": [
+[
+20,
+"preposition · 介词"
+],
+[
+26,
+"attribute · 定语",
+"in nearby Indonesia",
+"定语"
+]
+]
+},
+"24": {
+"w": "in",
+"pos": "prep",
+"posL": "Preposition · 介词（地点）",
+"ipa": "/ɪn/",
+"mean": "在",
+"se": "介词",
+"lk": [
+[
+26,
+"object of a preposition · 介词宾语",
+"nearby Indonesia",
+"介词宾语"
+]
+]
+},
+"25": {
+"w": "nearby",
+"pos": "adj",
+"posL": "Adjective · 形容词",
+"ipa": "/ˌnɪəˈbaɪ/",
+"mean": "附近的",
+"se": "定语",
+"lk": [
+[
+26,
+"object of a preposition · 介词宾语"
+]
+],
+"wb": "near + by → 附近的"
+},
+"26": {
+"w": "Indonesia.",
+"pos": "noun",
+"posL": "Proper Noun (Place) · 专有名词（国名）",
+"ipa": "/ˌɪndəˈniːʒə/",
+"mean": "印度尼西亚",
+"se": "介词宾语",
+"lk": [
+[
+24,
+"preposition · 介词"
+]
+]
+},
+"27": {
+"w": "It",
+"pos": "pron",
+"posL": "Personal Pronoun · 人称代词",
+"ipa": "/ɪt/",
+"mean": "这（指那场地震）",
+"se": "主语",
+"lk": [
+[
+28,
+"predicate · 谓语"
+],
+[
+23,
+"referent · 指代对象",
+"earthquake"
+]
+]
+},
+"28": {
+"w": "meant",
+"pos": "verb",
+"posL": "Verb (Past Tense) · 动词过去式",
+"ipa": "/ment/",
+"mean": "意味着",
+"se": "谓语",
+"lk": [
+[
+27,
+"subject · 主语"
+],
+[
+33,
+"object clause · 宾语从句",
+"a tsunami was possible",
+"宾语从句"
+]
+],
+"wb": "mean → meant（不规则变化）"
+},
+"29": {
+"w": "that",
+"pos": "conj",
+"posL": "Conjunction · 连词（引出宾语从句）",
+"ipa": "/ðæt/",
+"mean": "（引出意味着的内容）",
+"se": "连词",
+"lk": [
+[
+28,
+"predicate · 谓语"
+]
+]
+},
+"30": {
+"w": "a",
+"pos": "det",
+"posL": "Article · 不定冠词",
+"ipa": "/ə/",
+"mean": "一（个）",
+"se": "限定词",
+"lk": [
+[
+31,
+"subject · 主语"
+]
+]
+},
+"31": {
+"w": "tsunami",
+"pos": "noun",
+"posL": "Noun · 可数名词",
+"ipa": "/tsuːˈnɑːmi/",
+"mean": "海啸",
+"se": "主语",
+"lk": [
+[
+32,
+"linking verb · 系动词"
+],
+[
+33,
+"predicative · 表语"
+]
+]
+},
+"32": {
+"w": "was",
+"pos": "verb",
+"posL": "Linking Verb · 系动词（be 的过去式）",
+"ipa": "/wɒz/",
+"mean": "是",
+"se": "系动词",
+"lk": [
+[
+31,
+"subject · 主语"
+],
+[
+33,
+"predicative · 表语"
+]
+]
+},
+"33": {
+"w": "possible!",
+"pos": "adj",
+"posL": "Adjective · 形容词",
+"ipa": "/ˈpɒsəbl/",
+"mean": "可能的",
+"se": "表语",
+"lk": [
+[
+32,
+"linking verb · 系动词"
+]
+]
+},
+"34": {
+"w": "He",
+"pos": "pron",
+"posL": "Personal Pronoun · 人称代词（主格）",
+"ipa": "/hiː/",
+"mean": "他（保安）",
+"se": "主语",
+"lk": [
+[
+35,
+"predicate · 谓语"
+],
+[
+41,
+"predicate · 谓语"
+]
+]
+},
+"35": {
+"w": "jumped",
+"pos": "verb",
+"posL": "Verb (Past Tense) · 动词过去式",
+"ipa": "/dʒʌmpt/",
+"mean": "立即行动起来（jumped into action）",
+"se": "谓语",
+"lk": [
+[
+34,
+"subject · 主语"
+],
+[
+37,
+"adverbial · 状语",
+"into action",
+"状语"
+]
+],
+"ch": "jump into action 立刻行动起来"
+},
+"36": {
+"w": "into",
+"pos": "prep",
+"posL": "Preposition · 介词",
+"ipa": "/ˈɪntuː/",
+"mean": "进入（某种状态）",
+"se": "介词",
+"lk": [
+[
+37,
+"object of a preposition · 介词宾语"
+]
+],
+"ch": "jump into action 立刻行动起来"
+},
+"37": {
+"w": "action",
+"pos": "noun",
+"posL": "Noun · 名词",
+"ipa": "/ˈækʃn/",
+"mean": "行动",
+"se": "介词宾语",
+"lk": [
+[
+36,
+"preposition · 介词"
+]
+],
+"ch": "jump into action 立刻行动起来"
+},
+"38": {
+"w": "right",
+"pos": "adv",
+"posL": "Adverb · 副词",
+"ipa": "/raɪt/",
+"mean": "立刻（和 away 连用）",
+"se": "时间状语",
+"lk": [
+[
+39,
+"time adverbial · 时间状语"
+]
+],
+"ch": "right away 马上"
+},
+"39": {
+"w": "away",
+"pos": "adv",
+"posL": "Adverb · 副词",
+"ipa": "/əˈweɪ/",
+"mean": "立刻（和 right 连用）",
+"se": "时间状语",
+"lk": [
+[
+35,
+"predicate · 谓语"
+]
+],
+"ch": "right away 马上"
+},
+"40": {
+"w": "and",
+"pos": "conj",
+"posL": "Conjunction · 并列连词",
+"ipa": "/ænd/",
+"mean": "并且",
+"se": "连词",
+"lk": [
+[
+35,
+"predicate · 谓语"
+],
+[
+41,
+"predicate · 谓语"
+]
+]
+},
+"41": {
+"w": "rushed",
+"pos": "verb",
+"posL": "Verb (Past Tense) · 动词过去式",
+"ipa": "/rʌʃt/",
+"mean": "冲，急忙去",
+"se": "谓语",
+"lk": [
+[
+34,
+"subject · 主语"
+],
+[
+47,
+"purpose adverbial · 目的状语",
+"to get people off the beach",
+"目的状语"
+]
+],
+"ch": "rush to do 急忙去做"
+},
+"42": {
+"w": "to",
+"pos": "prep",
+"posL": "Infinitive Marker · 不定式符号",
+"ipa": "/tə/",
+"mean": "（引出目的）",
+"se": "不定式符号",
+"lk": [
+[
+43,
+"purpose adverbial · 目的状语"
+]
+]
+},
+"43": {
+"w": "get",
+"pos": "verb",
+"posL": "Verb · 动词（不定式）",
+"ipa": "/ɡet/",
+"mean": "使（某人离开）",
+"se": "目的状语",
+"lk": [
+[
+44,
+"object · 宾语"
+],
+[
+47,
+"object complement · 宾语补足语",
+"off the beach",
+"宾语补足语"
+]
+],
+"ch": "get sb. off … 让某人离开……"
+},
+"44": {
+"w": "people",
+"pos": "noun",
+"posL": "Noun (Plural) · 名词（复数）",
+"ipa": "/ˈpiːpl/",
+"mean": "人们",
+"se": "宾语",
+"lk": [
+[
+43,
+"purpose adverbial · 目的状语"
+]
+]
+},
+"45": {
+"w": "off",
+"pos": "prep",
+"posL": "Preposition · 介词（离开）",
+"ipa": "/ɒf/",
+"mean": "离开",
+"se": "介词",
+"lk": [
+[
+47,
+"object of a preposition · 介词宾语",
+"the beach",
+"介词宾语"
+]
+],
+"ch": "get people off the beach 让人们离开沙滩"
+},
+"46": {
+"w": "the",
+"pos": "det",
+"posL": "Article · 定冠词",
+"ipa": "/ðə/",
+"mean": "这，那（特指）",
+"se": "限定词",
+"lk": [
+[
+47,
+"object of a preposition · 介词宾语"
+]
+]
+},
+"47": {
+"w": "beach.",
+"pos": "noun",
+"posL": "Noun · 可数名词",
+"ipa": "/biːtʃ/",
+"mean": "沙滩",
+"se": "介词宾语",
+"lk": [
+[
+45,
+"preposition · 介词"
+]
+]
+},
+"48": {
+"w": "Everyone",
+"pos": "pron",
+"posL": "Indefinite Pronoun · 不定代词",
+"ipa": "/ˈevriwʌn/",
+"mean": "每个人",
+"se": "主语",
+"lk": [
+[
+49,
+"predicate · 谓语"
+]
+]
+},
+"49": {
+"w": "began",
+"pos": "verb",
+"posL": "Verb (Past Tense) · 动词过去式",
+"ipa": "/bɪˈɡæn/",
+"mean": "开始",
+"se": "谓语",
+"lk": [
+[
+48,
+"subject · 主语"
+],
+[
+51,
+"object · 宾语",
+"to panic",
+"宾语"
+]
+],
+"ch": "begin to do 开始做",
+"wb": "begin → began（不规则变化）"
+},
+"50": {
+"w": "to",
+"pos": "prep",
+"posL": "Infinitive Marker · 不定式符号",
+"ipa": "/tə/",
+"mean": "（引出动词原形）",
+"se": "不定式符号",
+"lk": [
+[
+51,
+"object · 宾语"
+]
+]
+},
+"51": {
+"w": "panic.",
+"pos": "verb",
+"posL": "Verb · 动词（不定式）",
+"ipa": "/ˈpænɪk/",
+"mean": "惊慌",
+"se": "宾语",
+"lk": [
+[
+49,
+"predicate · 谓语"
+]
+]
+},
+"52": {
+"w": "People",
+"pos": "noun",
+"posL": "Noun (Plural) · 名词（复数）",
+"ipa": "/ˈpiːpl/",
+"mean": "人们",
+"se": "主语",
+"lk": [
+[
+54,
+"predicate · 谓语",
+"were screaming and running",
+"谓语"
+]
+]
+},
+"53": {
+"w": "were",
+"pos": "verb",
+"posL": "Auxiliary Verb · 助动词（be 的过去式）",
+"ipa": "/wɜː/",
+"mean": "（和 -ing 一起构成过去进行时：那时正在……）",
+"se": "助动词",
+"lk": [
+[
+54,
+"predicate · 谓语"
+],
+[
+52,
+"subject · 主语"
+]
+],
+"ch": "was / were + 动词-ing：过去某一时刻正在做"
+},
+"54": {
+"w": "screaming",
+"pos": "verb",
+"posL": "Verb (-ing) · 动词现在分词",
+"ipa": "/ˈskriːmɪŋ/",
+"mean": "尖叫",
+"se": "谓语",
+"lk": [
+[
+52,
+"subject · 主语"
+],
+[
+56,
+"predicate · 谓语"
+]
+]
+},
+"55": {
+"w": "and",
+"pos": "conj",
+"posL": "Conjunction · 并列连词",
+"ipa": "/ænd/",
+"mean": "和",
+"se": "连词",
+"lk": [
+[
+54,
+"predicate · 谓语"
+],
+[
+56,
+"predicate · 谓语"
+]
+]
+},
+"56": {
+"w": "running",
+"pos": "verb",
+"posL": "Verb (-ing) · 动词现在分词",
+"ipa": "/ˈrʌnɪŋ/",
+"mean": "奔跑",
+"se": "谓语",
+"lk": [
+[
+52,
+"subject · 主语"
+],
+[
+61,
+"manner adverbial · 方式状语",
+"as fast as they could",
+"方式状语"
+]
+],
+"wb": "run → running（双写 n 再加 -ing）"
+},
+"57": {
+"w": "as",
+"pos": "adv",
+"posL": "Adverb · 副词（as … as）",
+"ipa": "/æz/",
+"mean": "和……一样（as … as）",
+"se": "方式状语",
+"lk": [
+[
+61,
+"manner adverbial · 方式状语"
+]
+],
+"ch": "as fast as they could 尽可能快地"
+},
+"58": {
+"w": "fast",
+"pos": "adv",
+"posL": "Adverb · 副词",
+"ipa": "/fɑːst/",
+"mean": "快",
+"se": "方式状语",
+"lk": [
+[
+56,
+"predicate · 谓语"
+]
+],
+"ch": "as fast as they could 尽可能快地"
+},
+"59": {
+"w": "as",
+"pos": "conj",
+"posL": "Conjunction · 连词（as … as）",
+"ipa": "/əz/",
+"mean": "和……一样（as … as）",
+"se": "连词",
+"lk": [
+[
+61,
+"manner adverbial · 方式状语"
+]
+],
+"ch": "as … as sb. could 尽某人所能地……"
+},
+"60": {
+"w": "they",
+"pos": "pron",
+"posL": "Personal Pronoun · 人称代词（主格）",
+"ipa": "/ðeɪ/",
+"mean": "他们（这些人）",
+"se": "主语",
+"lk": [
+[
+61,
+"modal verb · 情态动词"
+]
+]
+},
+"61": {
+"w": "could",
+"pos": "verb",
+"posL": "Modal Verb · 情态动词（can 的过去式）",
+"ipa": "/kʊd/",
+"mean": "能（够）",
+"se": "情态动词",
+"lk": [
+[
+60,
+"subject · 主语"
+]
+],
+"ch": "as fast as they could 尽可能快地"
+},
+"62": {
+"w": "when",
+"pos": "conj",
+"posL": "Conjunction · 从属连词（时间）",
+"ipa": "/wen/",
+"mean": "这时（突然）",
+"se": "连词",
+"lk": [
+[
+64,
+"predicate · 谓语"
+],
+[
+56,
+"predicate · 谓语"
+]
+],
+"ch": "be doing … when + 一般过去时：正在做……这时（突然）……"
+},
+"63": {
+"w": "they",
+"pos": "pron",
+"posL": "Personal Pronoun · 人称代词（主格）",
+"ipa": "/ðeɪ/",
+"mean": "他们（这些人）",
+"se": "主语",
+"lk": [
+[
+64,
+"predicate · 谓语"
+],
+[
+52,
+"referent · 指代对象",
+"People"
+]
+]
+},
+"64": {
+"w": "saw",
+"pos": "verb",
+"posL": "Verb (Past Tense) · 动词过去式",
+"ipa": "/sɔː/",
+"mean": "看见",
+"se": "谓语",
+"lk": [
+[
+63,
+"subject · 主语"
+],
+[
+67,
+"object · 宾语",
+"a huge wall",
+"宾语"
+],
+[
+73,
+"object complement · 宾语补足语",
+"coming from the sea",
+"宾语补足语"
+]
+],
+"ch": "see sb./sth. doing 看见……正在……"
+},
+"65": {
+"w": "a",
+"pos": "det",
+"posL": "Article · 不定冠词",
+"ipa": "/ə/",
+"mean": "一（个）",
+"se": "限定词",
+"lk": [
+[
+67,
+"object · 宾语"
+]
+]
+},
+"66": {
+"w": "huge",
+"pos": "adj",
+"posL": "Adjective · 形容词",
+"ipa": "/hjuːdʒ/",
+"mean": "巨大的",
+"se": "定语",
+"lk": [
+[
+67,
+"object · 宾语"
+]
+]
+},
+"67": {
+"w": "wall",
+"pos": "noun",
+"posL": "Noun · 可数名词",
+"ipa": "/wɔːl/",
+"mean": "墙",
+"se": "宾语",
+"lk": [
+[
+64,
+"predicate · 谓语"
+],
+[
+69,
+"attribute · 定语",
+"of water",
+"定语"
+]
+],
+"ch": "a wall of water 一堵水墙"
+},
+"68": {
+"w": "of",
+"pos": "prep",
+"posL": "Preposition · 介词",
+"ipa": "/əv/",
+"mean": "……的（由……构成）",
+"se": "介词",
+"lk": [
+[
+69,
+"object of a preposition · 介词宾语"
+]
+],
+"ch": "a wall of water 一堵水墙"
+},
+"69": {
+"w": "water",
+"pos": "noun",
+"posL": "Noun (Uncountable) · 不可数名词",
+"ipa": "/ˈwɔːtə/",
+"mean": "水",
+"se": "介词宾语",
+"lk": [
+[
+68,
+"preposition · 介词"
+]
+]
+},
+"70": {
+"w": "coming",
+"pos": "verb",
+"posL": "Verb (-ing) · 动词现在分词",
+"ipa": "/ˈkʌmɪŋ/",
+"mean": "涌来",
+"se": "宾语补足语",
+"lk": [
+[
+67,
+"object · 宾语"
+],
+[
+73,
+"place adverbial · 地点状语",
+"from the sea",
+"地点状语"
+]
+],
+"ch": "see sth. coming 看见……涌来"
+},
+"71": {
+"w": "from",
+"pos": "prep",
+"posL": "Preposition · 介词（来源）",
+"ipa": "/frəm/",
+"mean": "从",
+"se": "介词",
+"lk": [
+[
+73,
+"object of a preposition · 介词宾语",
+"the sea",
+"介词宾语"
+]
+]
+},
+"72": {
+"w": "the",
+"pos": "det",
+"posL": "Article · 定冠词",
+"ipa": "/ðə/",
+"mean": "这，那（特指）",
+"se": "限定词",
+"lk": [
+[
+73,
+"object of a preposition · 介词宾语"
+]
+]
+},
+"73": {
+"w": "sea.",
+"pos": "noun",
+"posL": "Noun · 名词",
+"ipa": "/siː/",
+"mean": "大海",
+"se": "介词宾语",
+"lk": [
+[
+71,
+"preposition · 介词"
+]
+]
+}
+},
+"p5": {
+"0": {
+"w": "Tilly",
+"pos": "noun",
+"posL": "Proper Noun (Name) · 专有名词（人名）",
+"ipa": "/ˈtɪli/",
+"mean": "蒂莉",
+"se": "主语",
+"lk": [
+[
+1,
+"linking verb · 系动词"
+]
+]
+},
+"1": {
+"w": "was",
+"pos": "verb",
+"posL": "Linking Verb · 系动词（be 的过去式）",
+"ipa": "/wɒz/",
+"mean": "是",
+"se": "系动词",
+"lk": [
+[
+0,
+"subject · 主语"
+],
+[
+2,
+"predicative · 表语"
+]
+]
+},
+"2": {
+"w": "right!",
+"pos": "adj",
+"posL": "Adjective · 形容词",
+"ipa": "/raɪt/",
+"mean": "对的，正确的",
+"se": "表语",
+"lk": [
+[
+1,
+"linking verb · 系动词"
+]
+]
+},
+"3": {
+"w": "Her",
+"pos": "det",
+"posL": "Possessive Determiner · 形容词性物主代词",
+"ipa": "/hɜː/",
+"mean": "她的（蒂莉的）",
+"se": "限定词",
+"lk": [
+[
+4,
+"subject · 主语"
+]
+]
+},
+"4": {
+"w": "mother",
+"pos": "noun",
+"posL": "Noun · 可数名词",
+"ipa": "/ˈmʌðə/",
+"mean": "妈妈",
+"se": "主语",
+"lk": [
+[
+5,
+"linking verb · 系动词"
+],
+[
+10,
+"predicative · 表语",
+"one of the last people",
+"表语"
+]
+]
+},
+"5": {
+"w": "was",
+"pos": "verb",
+"posL": "Linking Verb · 系动词（be 的过去式）",
+"ipa": "/wɒz/",
+"mean": "是",
+"se": "系动词",
+"lk": [
+[
+4,
+"subject · 主语",
+"Her mother",
+"主语"
+],
+[
+10,
+"predicative · 表语",
+"one of the last people",
+"表语"
+]
+]
+},
+"6": {
+"w": "one",
+"pos": "pron",
+"posL": "Pronoun · 代词",
+"ipa": "/wʌn/",
+"mean": "一个",
+"se": "表语",
+"lk": [
+[
+5,
+"linking verb · 系动词"
+],
+[
+10,
+"object of a preposition · 介词宾语",
+"the last people",
+"介词宾语"
+]
+],
+"ch": "one of + 复数名词：……之一"
+},
+"7": {
+"w": "of",
+"pos": "prep",
+"posL": "Preposition · 介词",
+"ipa": "/əv/",
+"mean": "……中的",
+"se": "介词",
+"lk": [
+[
+10,
+"object of a preposition · 介词宾语",
+"the last people",
+"介词宾语"
+]
+],
+"ch": "one of … ……之一"
+},
+"8": {
+"w": "the",
+"pos": "det",
+"posL": "Article · 定冠词",
+"ipa": "/ðə/",
+"mean": "这，那（特指）",
+"se": "限定词",
+"lk": [
+[
+10,
+"object of a preposition · 介词宾语"
+]
+]
+},
+"9": {
+"w": "last",
+"pos": "adj",
+"posL": "Adjective · 形容词",
+"ipa": "/lɑːst/",
+"mean": "最后的",
+"se": "定语",
+"lk": [
+[
+10,
+"object of a preposition · 介词宾语"
+]
+]
+},
+"10": {
+"w": "people",
+"pos": "noun",
+"posL": "Noun (Plural) · 名词（复数）",
+"ipa": "/ˈpiːpl/",
+"mean": "人",
+"se": "介词宾语",
+"lk": [
+[
+7,
+"preposition · 介词"
+],
+[
+13,
+"attribute · 定语",
+"on the beach",
+"定语"
+]
+]
+},
+"11": {
+"w": "on",
+"pos": "prep",
+"posL": "Preposition · 介词（地点）",
+"ipa": "/ɒn/",
+"mean": "在……上",
+"se": "介词",
+"lk": [
+[
+13,
+"object of a preposition · 介词宾语",
+"the beach",
+"介词宾语"
+]
+]
+},
+"12": {
+"w": "the",
+"pos": "det",
+"posL": "Article · 定冠词",
+"ipa": "/ðə/",
+"mean": "这，那（特指）",
+"se": "限定词",
+"lk": [
+[
+13,
+"object of a preposition · 介词宾语"
+]
+]
+},
+"13": {
+"w": "beach,",
+"pos": "noun",
+"posL": "Noun · 可数名词",
+"ipa": "/biːtʃ/",
+"mean": "沙滩",
+"se": "介词宾语",
+"lk": [
+[
+11,
+"preposition · 介词"
+]
+]
+},
+"14": {
+"w": "but",
+"pos": "conj",
+"posL": "Conjunction · 转折连词",
+"ipa": "/bʌt/",
+"mean": "但是",
+"se": "连词",
+"lk": [
+[
+18,
+"predicate · 谓语"
+]
+]
+},
+"15": {
+"w": "thankfully,",
+"pos": "adv",
+"posL": "Adverb · 副词（评注）",
+"ipa": "/ˈθæŋkfəli/",
+"mean": "幸好",
+"se": "状语",
+"lk": [
+[
+18,
+"predicate · 谓语"
+]
+],
+"wb": "thank + -ful + -ly → 值得庆幸地"
+},
+"16": {
+"w": "her",
+"pos": "det",
+"posL": "Possessive Determiner · 形容词性物主代词",
+"ipa": "/hɜː/",
+"mean": "她的（蒂莉的）",
+"se": "限定词",
+"lk": [
+[
+17,
+"subject · 主语"
+]
+]
+},
+"17": {
+"w": "family",
+"pos": "noun",
+"posL": "Noun · 集体名词",
+"ipa": "/ˈfæməli/",
+"mean": "家人",
+"se": "主语",
+"lk": [
+[
+18,
+"predicate · 谓语"
+]
+]
+},
+"18": {
+"w": "made",
+"pos": "verb",
+"posL": "Verb (Past Tense) · 动词过去式",
+"ipa": "/meɪd/",
+"mean": "成功到达（make it to …）",
+"se": "谓语",
+"lk": [
+[
+17,
+"subject · 主语",
+"her family",
+"主语"
+],
+[
+19,
+"object · 宾语"
+],
+[
+21,
+"place adverbial · 地点状语",
+"to safety",
+"地点状语"
+]
+],
+"ch": "make it to … 成功到达……",
+"wb": "make → made（不规则变化）"
+},
+"19": {
+"w": "it",
+"pos": "pron",
+"posL": "Pronoun · 代词（固定搭配里）",
+"ipa": "/ɪt/",
+"mean": "（make it 成功做到）",
+"se": "宾语",
+"lk": [
+[
+18,
+"predicate · 谓语"
+]
+],
+"ch": "make it 成功做到、及时赶到"
+},
+"20": {
+"w": "to",
+"pos": "prep",
+"posL": "Preposition · 介词（方向）",
+"ipa": "/tuː/",
+"mean": "到",
+"se": "介词",
+"lk": [
+[
+21,
+"object of a preposition · 介词宾语"
+]
+]
+},
+"21": {
+"w": "safety",
+"pos": "noun",
+"posL": "Noun (Uncountable) · 不可数名词",
+"ipa": "/ˈseɪfti/",
+"mean": "安全的地方",
+"se": "介词宾语",
+"lk": [
+[
+20,
+"preposition · 介词"
+]
+],
+"wb": "safe（安全的）+ -ty → 安全"
+},
+"22": {
+"w": "just",
+"pos": "adv",
+"posL": "Adverb · 副词",
+"ipa": "/dʒʌst/",
+"mean": "正好（和 as 连用）",
+"se": "状语",
+"lk": [
+[
+23,
+"conjunction · 连词"
+]
+],
+"ch": "just as … 正好在……的那一刻"
+},
+"23": {
+"w": "as",
+"pos": "conj",
+"posL": "Conjunction · 从属连词（时间）",
+"ipa": "/æz/",
+"mean": "当……时",
+"se": "连词",
+"lk": [
+[
+26,
+"predicate · 谓语"
+],
+[
+18,
+"predicate · 谓语"
+]
+],
+"ch": "just as … 正好在……的那一刻"
+},
+"24": {
+"w": "the",
+"pos": "det",
+"posL": "Article · 定冠词",
+"ipa": "/ðə/",
+"mean": "这，那（特指）",
+"se": "限定词",
+"lk": [
+[
+25,
+"subject · 主语"
+]
+]
+},
+"25": {
+"w": "water",
+"pos": "noun",
+"posL": "Noun (Uncountable) · 不可数名词",
+"ipa": "/ˈwɔːtə/",
+"mean": "海水",
+"se": "主语",
+"lk": [
+[
+26,
+"predicate · 谓语"
+]
+]
+},
+"26": {
+"w": "hit",
+"pos": "verb",
+"posL": "Verb (Past Tense) · 动词过去式",
+"ipa": "/hɪt/",
+"mean": "撞上，打到",
+"se": "谓语",
+"lk": [
+[
+25,
+"subject · 主语",
+"the water",
+"主语"
+],
+[
+28,
+"object · 宾语",
+"the hotel",
+"宾语"
+]
+],
+"wb": "hit → hit（过去式和原形一样）"
+},
+"27": {
+"w": "the",
+"pos": "det",
+"posL": "Article · 定冠词",
+"ipa": "/ðə/",
+"mean": "这，那（特指）",
+"se": "限定词",
+"lk": [
+[
+28,
+"object · 宾语"
+]
+]
+},
+"28": {
+"w": "hotel.",
+"pos": "noun",
+"posL": "Noun · 可数名词",
+"ipa": "/həʊˈtel/",
+"mean": "酒店",
+"se": "宾语",
+"lk": [
+[
+26,
+"predicate · 谓语"
+]
+]
+},
+"29": {
+"w": "The",
+"pos": "det",
+"posL": "Article · 定冠词",
+"ipa": "/ðə/",
+"mean": "这，那（特指）",
+"se": "限定词",
+"lk": [
+[
+31,
+"subject · 主语"
+]
+]
+},
+"30": {
+"w": "2004",
+"pos": "num",
+"posL": "Numeral · 数词（年份，作定语）",
+"ipa": "two thousand and four",
+"mean": "2004 年的",
+"se": "定语",
+"lk": [
+[
+31,
+"subject · 主语"
+]
+]
+},
+"31": {
+"w": "tsunami",
+"pos": "noun",
+"posL": "Noun · 可数名词",
+"ipa": "/tsuːˈnɑːmi/",
+"mean": "海啸",
+"se": "主语",
+"lk": [
+[
+32,
+"predicate · 谓语"
+]
+]
+},
+"32": {
+"w": "caused",
+"pos": "verb",
+"posL": "Verb (Past Tense) · 动词过去式",
+"ipa": "/kɔːzd/",
+"mean": "造成",
+"se": "谓语",
+"lk": [
+[
+31,
+"subject · 主语",
+"The 2004 tsunami",
+"主语"
+],
+[
+35,
+"object · 宾语",
+"over 200,000 deaths",
+"宾语"
+]
+]
+},
+"33": {
+"w": "over",
+"pos": "prep",
+"posL": "Preposition · 介词（数量）",
+"ipa": "/ˈəʊvə/",
+"mean": "超过",
+"se": "介词",
+"lk": [
+[
+34,
+"object of a preposition · 介词宾语"
+]
+],
+"ch": "over + 数字：……多，超过……"
+},
+"34": {
+"w": "200,000",
+"pos": "num",
+"posL": "Numeral · 数词",
+"ipa": "two hundred thousand",
+"mean": "二十万",
+"se": "定语",
+"lk": [
+[
+35,
+"object · 宾语"
+]
+]
+},
+"35": {
+"w": "deaths,",
+"pos": "noun",
+"posL": "Noun (Plural) · 可数名词复数",
+"ipa": "/deθs/",
+"mean": "死亡（人数）",
+"se": "宾语",
+"lk": [
+[
+32,
+"predicate · 谓语"
+]
+],
+"wb": "die（死）→ death（死亡）"
+},
+"36": {
+"w": "but",
+"pos": "conj",
+"posL": "Conjunction · 转折连词",
+"ipa": "/bʌt/",
+"mean": "但是",
+"se": "连词",
+"lk": [
+[
+42,
+"predicate · 谓语"
+]
+]
+},
+"37": {
+"w": "no",
+"pos": "det",
+"posL": "Determiner · 限定词",
+"ipa": "/nəʊ/",
+"mean": "没有",
+"se": "限定词",
+"lk": [
+[
+38,
+"subject · 主语"
+]
+],
+"ch": "no one 没有人"
+},
+"38": {
+"w": "one",
+"pos": "pron",
+"posL": "Pronoun · 代词",
+"ipa": "/wʌn/",
+"mean": "人",
+"se": "主语",
+"lk": [
+[
+42,
+"predicate · 谓语"
+],
+[
+41,
+"attribute · 定语",
+"on the beach",
+"定语"
+]
+],
+"ch": "no one 没有人（谓语用单数）"
+},
+"39": {
+"w": "on",
+"pos": "prep",
+"posL": "Preposition · 介词（地点）",
+"ipa": "/ɒn/",
+"mean": "在……上",
+"se": "介词",
+"lk": [
+[
+41,
+"object of a preposition · 介词宾语",
+"the beach",
+"介词宾语"
+]
+]
+},
+"40": {
+"w": "the",
+"pos": "det",
+"posL": "Article · 定冠词",
+"ipa": "/ðə/",
+"mean": "这，那（特指）",
+"se": "限定词",
+"lk": [
+[
+41,
+"object of a preposition · 介词宾语"
+]
+]
+},
+"41": {
+"w": "beach",
+"pos": "noun",
+"posL": "Noun · 可数名词",
+"ipa": "/biːtʃ/",
+"mean": "沙滩",
+"se": "介词宾语",
+"lk": [
+[
+39,
+"preposition · 介词"
+]
+]
+},
+"42": {
+"w": "died",
+"pos": "verb",
+"posL": "Verb (Past Tense) · 动词过去式",
+"ipa": "/daɪd/",
+"mean": "死亡",
+"se": "谓语",
+"lk": [
+[
+38,
+"subject · 主语",
+"no one",
+"主语"
+],
+[
+44,
+"time adverbial · 时间状语",
+"that day",
+"时间状语"
+]
+]
+},
+"43": {
+"w": "that",
+"pos": "det",
+"posL": "Demonstrative Determiner · 指示限定词",
+"ipa": "/ðæt/",
+"mean": "那（个）",
+"se": "限定词",
+"lk": [
+[
+44,
+"time adverbial · 时间状语"
+]
+]
+},
+"44": {
+"w": "day.",
+"pos": "noun",
+"posL": "Noun · 可数名词",
+"ipa": "/deɪ/",
+"mean": "天",
+"se": "时间状语",
+"lk": [
+[
+42,
+"predicate · 谓语"
+]
+],
+"ch": "that day 那天（前面不加介词）"
+}
+},
+"p6": {
+"0": {
+"w": "This",
+"pos": "det",
+"posL": "Demonstrative Determiner · 指示限定词",
+"ipa": "/ðɪs/",
+"mean": "这个",
+"se": "限定词",
+"lk": [
+[
+2,
+"subject · 主语"
+]
+]
+},
+"1": {
+"w": "true",
+"pos": "adj",
+"posL": "Adjective · 形容词",
+"ipa": "/truː/",
+"mean": "真实的",
+"se": "定语",
+"lk": [
+[
+2,
+"subject · 主语"
+]
+]
+},
+"2": {
+"w": "story",
+"pos": "noun",
+"posL": "Noun · 可数名词",
+"ipa": "/ˈstɔːri/",
+"mean": "故事",
+"se": "主语",
+"lk": [
+[
+3,
+"predicate · 谓语"
+]
+]
+},
+"3": {
+"w": "shows",
+"pos": "verb",
+"posL": "Verb · 动词（第三人称单数）",
+"ipa": "/ʃəʊz/",
+"mean": "表明",
+"se": "谓语",
+"lk": [
+[
+2,
+"subject · 主语",
+"This true story",
+"主语"
+],
+[
+4,
+"introductory word · 引导词"
+],
+[
+9,
+"predicate · 谓语",
+"could mean",
+"从句谓语"
+]
+]
+},
+"4": {
+"w": "how",
+"pos": "adv",
+"posL": "Adverb · 疑问副词（引出宾语从句）",
+"ipa": "/haʊ/",
+"mean": "怎样，如何",
+"se": "状语",
+"lk": [
+[
+3,
+"predicate · 谓语"
+]
+]
+},
+"5": {
+"w": "a",
+"pos": "det",
+"posL": "Article · 不定冠词",
+"ipa": "/ə/",
+"mean": "一（个）",
+"se": "限定词",
+"lk": [
+[
+7,
+"subject · 主语"
+]
+]
+},
+"6": {
+"w": "single",
+"pos": "adj",
+"posL": "Adjective · 形容词",
+"ipa": "/ˈsɪŋɡl/",
+"mean": "仅仅一个的",
+"se": "定语",
+"lk": [
+[
+7,
+"subject · 主语"
+]
+]
+},
+"7": {
+"w": "lesson",
+"pos": "noun",
+"posL": "Noun · 可数名词",
+"ipa": "/ˈlesn/",
+"mean": "一节课",
+"se": "主语",
+"lk": [
+[
+9,
+"predicate · 谓语",
+"could mean",
+"谓语"
+]
+]
+},
+"8": {
+"w": "could",
+"pos": "verb",
+"posL": "Modal Verb · 情态动词",
+"ipa": "/kʊd/",
+"mean": "可能",
+"se": "情态动词",
+"lk": [
+[
+9,
+"predicate · 谓语"
+]
+]
+},
+"9": {
+"w": "mean",
+"pos": "verb",
+"posL": "Verb · 动词",
+"ipa": "/miːn/",
+"mean": "意味着",
+"se": "谓语",
+"lk": [
+[
+7,
+"subject · 主语",
+"a single lesson",
+"主语"
+],
+[
+11,
+"object · 宾语",
+"the difference",
+"宾语"
+]
+]
+},
+"10": {
+"w": "the",
+"pos": "det",
+"posL": "Article · 定冠词",
+"ipa": "/ðə/",
+"mean": "这，那（特指）",
+"se": "限定词",
+"lk": [
+[
+11,
+"object · 宾语"
+]
+]
+},
+"11": {
+"w": "difference",
+"pos": "noun",
+"posL": "Noun · 名词",
+"ipa": "/ˈdɪfrəns/",
+"mean": "差别",
+"se": "宾语",
+"lk": [
+[
+9,
+"predicate · 谓语"
+],
+[
+15,
+"attribute · 定语",
+"between life and death",
+"定语"
+]
+],
+"wb": "different（不同的）→ difference（差别）"
+},
+"12": {
+"w": "between",
+"pos": "prep",
+"posL": "Preposition · 介词",
+"ipa": "/bɪˈtwiːn/",
+"mean": "在（两者）之间",
+"se": "介词",
+"lk": [
+[
+13,
+"object of a preposition · 介词宾语"
+],
+[
+15,
+"object of a preposition · 介词宾语"
+]
+],
+"ch": "between A and B 在 A 和 B 之间"
+},
+"13": {
+"w": "life",
+"pos": "noun",
+"posL": "Noun · 名词",
+"ipa": "/laɪf/",
+"mean": "生",
+"se": "介词宾语",
+"lk": [
+[
+12,
+"preposition · 介词"
+]
+],
+"ch": "life and death 生与死"
+},
+"14": {
+"w": "and",
+"pos": "conj",
+"posL": "Conjunction · 并列连词",
+"ipa": "/ənd/",
+"mean": "和",
+"se": "连词",
+"lk": [
+[
+13,
+"object of a preposition · 介词宾语"
+],
+[
+15,
+"object of a preposition · 介词宾语"
+]
+]
+},
+"15": {
+"w": "death.",
+"pos": "noun",
+"posL": "Noun · 名词",
+"ipa": "/deθ/",
+"mean": "死",
+"se": "介词宾语",
+"lk": [
+[
+12,
+"preposition · 介词"
+]
+],
+"ch": "life and death 生与死"
+},
+"16": {
+"w": "Thanks",
+"pos": "phr",
+"posL": "Phrase · 短语（介词性）",
+"ipa": "/θæŋks/",
+"mean": "多亏（和 to 连用）",
+"se": "原因状语",
+"lk": [
+[
+17,
+"preposition · 介词"
+]
+],
+"ch": "thanks to … 多亏了……"
+},
+"17": {
+"w": "to",
+"pos": "prep",
+"posL": "Preposition · 介词",
+"ipa": "/tuː/",
+"mean": "（thanks to 多亏了）",
+"se": "介词",
+"lk": [
+[
+19,
+"object of a preposition · 介词宾语",
+"her knowledge",
+"介词宾语"
+],
+[
+22,
+"object of a preposition · 介词宾语",
+"quick thinking",
+"介词宾语"
+]
+],
+"ch": "thanks to … 多亏了……"
+},
+"18": {
+"w": "her",
+"pos": "det",
+"posL": "Possessive Determiner · 形容词性物主代词",
+"ipa": "/hɜː/",
+"mean": "她的（蒂莉的）",
+"se": "限定词",
+"lk": [
+[
+19,
+"object of a preposition · 介词宾语"
+],
+[
+22,
+"object of a preposition · 介词宾语"
+]
+]
+},
+"19": {
+"w": "knowledge",
+"pos": "noun",
+"posL": "Noun (Uncountable) · 不可数名词",
+"ipa": "/ˈnɒlɪdʒ/",
+"mean": "知识",
+"se": "介词宾语",
+"lk": [
+[
+17,
+"preposition · 介词"
+]
+],
+"wb": "know（知道）→ knowledge（知识），k 不发音"
+},
+"20": {
+"w": "and",
+"pos": "conj",
+"posL": "Conjunction · 并列连词",
+"ipa": "/ænd/",
+"mean": "和",
+"se": "连词",
+"lk": [
+[
+19,
+"object of a preposition · 介词宾语"
+],
+[
+22,
+"object of a preposition · 介词宾语"
+]
+]
+},
+"21": {
+"w": "quick",
+"pos": "adj",
+"posL": "Adjective · 形容词",
+"ipa": "/kwɪk/",
+"mean": "快的",
+"se": "定语",
+"lk": [
+[
+22,
+"object of a preposition · 介词宾语"
+]
+]
+},
+"22": {
+"w": "thinking,",
+"pos": "noun",
+"posL": "Noun (Gerund) · 名词（动名词）",
+"ipa": "/ˈθɪŋkɪŋ/",
+"mean": "思考",
+"se": "介词宾语",
+"lk": [
+[
+17,
+"preposition · 介词"
+]
+],
+"ch": "quick thinking 反应快、头脑灵活"
+},
+"23": {
+"w": "one",
+"pos": "num",
+"posL": "Numeral · 数词",
+"ipa": "/wʌn/",
+"mean": "一个",
+"se": "定语",
+"lk": [
+[
+24,
+"subject · 主语"
+]
+]
+},
+"24": {
+"w": "schoolgirl",
+"pos": "noun",
+"posL": "Noun · 可数名词",
+"ipa": "/ˈskuːlɡɜːl/",
+"mean": "女学生",
+"se": "主语",
+"lk": [
+[
+25,
+"linking verb · 系动词"
+],
+[
+26,
+"predicative · 表语",
+"able",
+"表语"
+]
+]
+},
+"25": {
+"w": "was",
+"pos": "verb",
+"posL": "Linking Verb · 系动词（be 的过去式）",
+"ipa": "/wɒz/",
+"mean": "是",
+"se": "系动词",
+"lk": [
+[
+24,
+"subject · 主语",
+"one schoolgirl",
+"主语"
+],
+[
+26,
+"predicative · 表语"
+]
+]
+},
+"26": {
+"w": "able",
+"pos": "adj",
+"posL": "Adjective · 形容词",
+"ipa": "/ˈeɪbl/",
+"mean": "能够的",
+"se": "表语",
+"lk": [
+[
+25,
+"linking verb · 系动词"
+],
+[
+28,
+"infinitive · 不定式",
+"to save",
+"不定式"
+]
+],
+"ch": "be able to do 能够做"
+},
+"27": {
+"w": "to",
+"pos": "prep",
+"posL": "Infinitive Marker · 不定式符号",
+"ipa": "/tə/",
+"mean": "（引出动词原形）",
+"se": "不定式符号",
+"lk": [
+[
+28,
+"infinitive · 不定式"
+]
+],
+"ch": "be able to do 能够做"
+},
+"28": {
+"w": "save",
+"pos": "verb",
+"posL": "Verb · 动词（不定式）",
+"ipa": "/seɪv/",
+"mean": "挽救",
+"se": "不定式",
+"lk": [
+[
+26,
+"predicative · 表语"
+],
+[
+31,
+"object · 宾语",
+"over 100 lives",
+"宾语"
+]
+],
+"ch": "save a life 救一条命"
+},
+"29": {
+"w": "over",
+"pos": "prep",
+"posL": "Preposition · 介词（数量）",
+"ipa": "/ˈəʊvə/",
+"mean": "超过",
+"se": "介词",
+"lk": [
+[
+30,
+"object of a preposition · 介词宾语"
+]
+],
+"ch": "over + 数字：……多"
+},
+"30": {
+"w": "100",
+"pos": "num",
+"posL": "Numeral · 数词",
+"ipa": "one hundred",
+"mean": "一百",
+"se": "定语",
+"lk": [
+[
+31,
+"object · 宾语"
+]
+]
+},
+"31": {
+"w": "lives.",
+"pos": "noun",
+"posL": "Noun (Plural) · 可数名词复数",
+"ipa": "/laɪvz/",
+"mean": "生命",
+"se": "宾语",
+"lk": [
+[
+28,
+"infinitive · 不定式"
+]
+],
+"wb": "life → lives（f 变 v 加 -es）"
+}
+}
+}

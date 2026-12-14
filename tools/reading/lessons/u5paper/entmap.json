@@ -1,0 +1,1673 @@
+{
+ "p1": {
+  "words": {
+   "0": {
+    "ent": "",
+    "focus": 2,
+    "play": false
+   },
+   "1": {
+    "ent": "",
+    "focus": 2
+   },
+   "2": {
+    "ent": "",
+    "focus": 2,
+    "play": false
+   },
+   "3": {
+    "ent": "room",
+    "focus": 4
+   },
+   "4": {
+    "ent": "room",
+    "focus": 4
+   },
+   "5": {
+    "ent": "emptyRacks",
+    "focus": 9,
+    "play": 5,
+    "ground": "",
+    "viz": "without"
+   },
+   "6": {
+    "ent": "books",
+    "focus": 6
+   },
+   "7": {
+    "ent": "newspapers",
+    "focus": 7
+   },
+   "8": {
+    "ent": "",
+    "focus": 9
+   },
+   "9": {
+    "ent": "magazines",
+    "focus": 9,
+    "viz": "magazines"
+   },
+   "10": {
+    "ent": "media",
+    "focus": 17
+   },
+   "11": {
+    "ent": "media",
+    "focus": 17,
+    "play": false,
+    "ground": ""
+   },
+   "12": {
+    "ent": "media",
+    "focus": 17
+   },
+   "13": {
+    "ent": "media",
+    "focus": 17
+   },
+   "14": {
+    "ent": "media",
+    "focus": 17,
+    "play": 14
+   },
+   "15": {
+    "ent": "media",
+    "focus": 17,
+    "play": 14,
+    "ground": "paper"
+   },
+   "16": {
+    "ent": "paper",
+    "focus": 17
+   },
+   "17": {
+    "ent": "paper",
+    "focus": 17
+   },
+   "18": {
+    "ent": "paper",
+    "focus": 18
+   },
+   "19": {
+    "ent": "",
+    "focus": 19
+   },
+   "20": {
+    "ent": "",
+    "focus": 20,
+    "play": false,
+    "ground": ""
+   },
+   "21": {
+    "ent": "",
+    "focus": 21
+   },
+   "22": {
+    "ent": "",
+    "focus": 22
+   },
+   "23": {
+    "ent": "",
+    "focus": 23
+   },
+   "24": {
+    "ent": "",
+    "focus": 24,
+    "play": false
+   },
+   "25": {
+    "ent": "",
+    "focus": 25
+   },
+   "26": {
+    "ent": "",
+    "focus": 26,
+    "play": false,
+    "ground": ""
+   },
+   "27": {
+    "ent": "info",
+    "focus": 31
+   },
+   "28": {
+    "ent": "info",
+    "focus": 31
+   },
+   "29": {
+    "ent": "info",
+    "focus": 31
+   },
+   "30": {
+    "ent": "info",
+    "focus": 31,
+    "play": false,
+    "ground": ""
+   },
+   "31": {
+    "ent": "info",
+    "focus": 31
+   },
+   "32": {
+    "ent": "info",
+    "focus": 32
+   },
+   "33": {
+    "ent": "city",
+    "focus": 36,
+    "play": 33
+   },
+   "34": {
+    "ent": "city",
+    "focus": 36
+   },
+   "35": {
+    "ent": "city",
+    "focus": 36
+   },
+   "36": {
+    "ent": "city",
+    "focus": 36
+   }
+  },
+  "pins": {
+   "books": "books",
+   "newspapers": "newspapers",
+   "magazines": "magazines"
+  },
+  "pick": [
+   "books",
+   "newspapers",
+   "magazines"
+  ]
+ },
+ "p2": {
+  "words": {
+   "0": {
+    "ent": "materials",
+    "focus": 5,
+    "play": false,
+    "ground": ""
+   },
+   "1": {
+    "ent": "",
+    "focus": 2
+   },
+   "2": {
+    "ent": "",
+    "focus": 2
+   },
+   "3": {
+    "ent": "materials",
+    "focus": 6
+   },
+   "4": {
+    "ent": "materials",
+    "focus": 6
+   },
+   "5": {
+    "ent": "materials",
+    "focus": 6
+   },
+   "6": {
+    "ent": "",
+    "focus": 10,
+    "play": false
+   },
+   "7": {
+    "ent": "materials",
+    "focus": 10,
+    "play": 6
+   },
+   "8": {
+    "ent": "",
+    "focus": 10
+   },
+   "9": {
+    "ent": "ink",
+    "focus": 10,
+    "play": 6
+   },
+   "10": {
+    "ent": "ink",
+    "focus": 10,
+    "play": 6,
+    "ground": "materials"
+   },
+   "11": {
+    "ent": "",
+    "focus": 14
+   },
+   "12": {
+    "ent": "",
+    "focus": 14,
+    "play": false,
+    "ground": ""
+   },
+   "13": {
+    "ent": "bone",
+    "focus": 14
+   },
+   "14": {
+    "ent": "bone",
+    "focus": 14
+   },
+   "15": {
+    "ent": "bronze",
+    "focus": 16
+   },
+   "16": {
+    "ent": "bronze",
+    "focus": 16
+   },
+   "17": {
+    "ent": "stone",
+    "focus": 17
+   },
+   "18": {
+    "ent": "wood",
+    "focus": 18
+   },
+   "19": {
+    "ent": "bamboo",
+    "focus": 19
+   },
+   "20": {
+    "ent": "",
+    "focus": 22
+   },
+   "21": {
+    "ent": "",
+    "focus": 22
+   },
+   "22": {
+    "ent": "silk",
+    "focus": 22
+   },
+   "23": {
+    "ent": "",
+    "focus": 27,
+    "play": false,
+    "ground": ""
+   },
+   "24": {
+    "ent": "",
+    "focus": 27
+   },
+   "25": {
+    "ent": "",
+    "focus": 27
+   },
+   "26": {
+    "ent": "",
+    "focus": 27
+   },
+   "27": {
+    "ent": "",
+    "focus": 27
+   },
+   "28": {
+    "ent": "",
+    "focus": 27
+   },
+   "29": {
+    "ent": "early",
+    "focus": 36,
+    "play": false
+   },
+   "30": {
+    "ent": "",
+    "focus": 36
+   },
+   "31": {
+    "ent": "early",
+    "focus": 36
+   },
+   "32": {
+    "ent": "early",
+    "focus": 36
+   },
+   "33": {
+    "ent": "early",
+    "focus": 36
+   },
+   "34": {
+    "ent": "early",
+    "focus": 36
+   },
+   "35": {
+    "ent": "early",
+    "focus": 36,
+    "play": false,
+    "ground": ""
+   },
+   "36": {
+    "ent": "early",
+    "focus": 36
+   },
+   "37": {
+    "ent": "early",
+    "focus": 44,
+    "play": 39
+   },
+   "38": {
+    "ent": "early",
+    "focus": 44,
+    "play": 39,
+    "ground": "jute"
+   },
+   "39": {
+    "ent": "jute",
+    "focus": 40
+   },
+   "40": {
+    "ent": "fibres2",
+    "focus": 41
+   },
+   "41": {
+    "ent": "fibres2",
+    "focus": 41
+   },
+   "42": {
+    "ent": "fibres2",
+    "focus": 44,
+    "play": 39
+   },
+   "43": {
+    "ent": "fibres2",
+    "focus": 44,
+    "play": 39,
+    "ground": "jute"
+   },
+   "44": {
+    "ent": "jute",
+    "focus": 44
+   },
+   "45": {
+    "ent": "",
+    "focus": 45
+   },
+   "46": {
+    "ent": "materials",
+    "focus": 49
+   },
+   "47": {
+    "ent": "materials",
+    "focus": 49,
+    "play": false,
+    "ground": ""
+   },
+   "48": {
+    "ent": "materials",
+    "focus": 49
+   },
+   "49": {
+    "ent": "materials",
+    "focus": 49
+   },
+   "50": {
+    "ent": "",
+    "focus": 52,
+    "play": false
+   },
+   "51": {
+    "ent": "",
+    "focus": 52
+   },
+   "52": {
+    "ent": "scribe",
+    "focus": 54
+   },
+   "53": {
+    "ent": "",
+    "focus": 56
+   },
+   "54": {
+    "ent": "",
+    "focus": 56,
+    "play": false
+   },
+   "55": {
+    "ent": "",
+    "focus": 56
+   },
+   "56": {
+    "ent": "heap",
+    "focus": 56,
+    "play": 55
+   },
+   "57": {
+    "ent": "",
+    "focus": 59
+   },
+   "58": {
+    "ent": "coins",
+    "focus": 59
+   },
+   "59": {
+    "ent": "coins",
+    "focus": 59
+   }
+  },
+  "pins": {
+   "bone": "animal bones",
+   "bronze": "bronze ware",
+   "stone": "stones",
+   "wood": "wood",
+   "bamboo": "bamboo",
+   "silk": "silk",
+   "early": "paper",
+   "jute": "jute",
+   "fibres2": "fibre"
+  },
+  "pick": [
+   "bone",
+   "bronze",
+   "stone",
+   "wood",
+   "bamboo",
+   "silk",
+   "early",
+   "jute",
+   "fibres2"
+  ]
+ },
+ "p3": {
+  "words": {
+   "0": {
+    "ent": "cailun",
+    "focus": 4,
+    "play": false,
+    "ground": ""
+   },
+   "1": {
+    "ent": "cailun",
+    "focus": 4
+   },
+   "2": {
+    "ent": "cailun",
+    "focus": 4
+   },
+   "3": {
+    "ent": "cailun",
+    "focus": 4
+   },
+   "4": {
+    "ent": "cailun",
+    "focus": 7,
+    "play": false,
+    "ground": "workArea"
+   },
+   "5": {
+    "ent": "workArea",
+    "focus": 18
+   },
+   "6": {
+    "ent": "palace",
+    "focus": 7
+   },
+   "7": {
+    "ent": "workArea",
+    "focus": 18
+   },
+   "8": {
+    "ent": "workArea",
+    "focus": 10,
+    "play": false,
+    "ground": "emperor"
+   },
+   "9": {
+    "ent": "emperor",
+    "focus": 10
+   },
+   "10": {
+    "ent": "emperor",
+    "focus": 10
+   },
+   "11": {
+    "ent": "",
+    "focus": 15,
+    "play": false,
+    "ground": ""
+   },
+   "12": {
+    "ent": "",
+    "focus": 15
+   },
+   "13": {
+    "ent": "",
+    "focus": 15
+   },
+   "14": {
+    "ent": "",
+    "focus": 15
+   },
+   "15": {
+    "ent": "",
+    "focus": 15
+   },
+   "16": {
+    "ent": "cailun",
+    "focus": 18
+   },
+   "17": {
+    "ent": "cailun",
+    "focus": 18
+   },
+   "18": {
+    "ent": "cailun",
+    "focus": 21,
+    "play": 16
+   },
+   "19": {
+    "ent": "cailun",
+    "focus": 21
+   },
+   "20": {
+    "ent": "",
+    "focus": 25,
+    "play": false,
+    "ground": ""
+   },
+   "21": {
+    "ent": "",
+    "focus": 25,
+    "play": false
+   },
+   "22": {
+    "ent": "",
+    "focus": 25
+   },
+   "23": {
+    "ent": "",
+    "focus": 25,
+    "play": false
+   },
+   "24": {
+    "ent": "",
+    "focus": 25
+   },
+   "25": {
+    "ent": "",
+    "focus": 25
+   },
+   "26": {
+    "ent": "trials",
+    "focus": 35
+   },
+   "27": {
+    "ent": "trials",
+    "focus": 35
+   },
+   "28": {
+    "ent": "",
+    "focus": 35,
+    "play": false,
+    "ground": ""
+   },
+   "29": {
+    "ent": "",
+    "focus": 35,
+    "play": false
+   },
+   "30": {
+    "ent": "trials",
+    "focus": 35
+   },
+   "31": {
+    "ent": "",
+    "focus": 35
+   },
+   "32": {
+    "ent": "",
+    "focus": 35,
+    "play": false
+   },
+   "33": {
+    "ent": "",
+    "focus": 35,
+    "play": false,
+    "ground": ""
+   },
+   "34": {
+    "ent": "",
+    "focus": 35,
+    "play": false
+   },
+   "35": {
+    "ent": "trials",
+    "focus": 35,
+    "play": 27
+   },
+   "36": {
+    "ent": "",
+    "focus": 39
+   },
+   "37": {
+    "ent": "trials",
+    "focus": 39
+   },
+   "38": {
+    "ent": "",
+    "focus": 39,
+    "play": false
+   },
+   "39": {
+    "ent": "trials",
+    "focus": 39
+   },
+   "40": {
+    "ent": "",
+    "focus": 40,
+    "play": false,
+    "ground": ""
+   },
+   "41": {
+    "ent": "",
+    "focus": 41
+   },
+   "42": {
+    "ent": "",
+    "focus": 42
+   },
+   "43": {
+    "ent": "",
+    "focus": 43
+   },
+   "44": {
+    "ent": "",
+    "focus": 44
+   },
+   "45": {
+    "ent": "",
+    "focus": 45,
+    "play": false,
+    "ground": ""
+   },
+   "46": {
+    "ent": "peel",
+    "focus": 48
+   },
+   "47": {
+    "ent": "peel",
+    "focus": 48
+   },
+   "48": {
+    "ent": "peel",
+    "focus": 48
+   },
+   "49": {
+    "ent": "peel",
+    "focus": 49,
+    "play": false,
+    "ground": "tree"
+   },
+   "50": {
+    "ent": "tree",
+    "focus": 50
+   },
+   "51": {
+    "ent": "clothes",
+    "focus": 54,
+    "play": false
+   },
+   "52": {
+    "ent": "",
+    "focus": 54
+   },
+   "53": {
+    "ent": "clothes",
+    "focus": 54,
+    "play": false
+   },
+   "54": {
+    "ent": "clothes",
+    "focus": 54
+   },
+   "55": {
+    "ent": "",
+    "focus": 57,
+    "play": false,
+    "ground": ""
+   },
+   "56": {
+    "ent": "",
+    "focus": 57
+   },
+   "57": {
+    "ent": "",
+    "focus": 57
+   },
+   "58": {
+    "ent": "cailun",
+    "focus": 59
+   },
+   "59": {
+    "ent": "cailun",
+    "focus": 59
+   },
+   "60": {
+    "ent": "cailun",
+    "focus": 60,
+    "play": 58
+   },
+   "61": {
+    "ent": "idea",
+    "focus": 77
+   },
+   "62": {
+    "ent": "idea",
+    "focus": 77
+   },
+   "63": {
+    "ent": "",
+    "focus": 64
+   },
+   "64": {
+    "ent": "bark",
+    "focus": 64
+   },
+   "65": {
+    "ent": "plants",
+    "focus": 66
+   },
+   "66": {
+    "ent": "plants",
+    "focus": 66
+   },
+   "67": {
+    "ent": "",
+    "focus": 69
+   },
+   "68": {
+    "ent": "rags",
+    "focus": 69
+   },
+   "69": {
+    "ent": "rags",
+    "focus": 69
+   },
+   "70": {
+    "ent": "",
+    "focus": 74,
+    "play": false
+   },
+   "71": {
+    "ent": "",
+    "focus": 74,
+    "play": false
+   },
+   "72": {
+    "ent": "",
+    "focus": 74,
+    "play": false
+   },
+   "73": {
+    "ent": "",
+    "focus": 74
+   },
+   "74": {
+    "ent": "idea",
+    "focus": 77,
+    "play": 75
+   },
+   "75": {
+    "ent": "idea",
+    "focus": 80
+   },
+   "76": {
+    "ent": "idea",
+    "focus": 80
+   },
+   "77": {
+    "ent": "idea",
+    "focus": 80
+   },
+   "78": {
+    "ent": "idea",
+    "focus": 80
+   },
+   "79": {
+    "ent": "",
+    "focus": 80
+   },
+   "80": {
+    "ent": "writing3",
+    "focus": 81,
+    "play": 79
+   },
+   "81": {
+    "ent": "writing3",
+    "focus": 81,
+    "play": 79,
+    "ground": "idea"
+   }
+  },
+  "pins": {
+   "cailun": "Cai Lun",
+   "emperor": "emperor",
+   "palace": "palace",
+   "clothes": "clothes",
+   "bark": "bark",
+   "plants": "plants",
+   "rags": "clothes",
+   "idea": "material",
+   "tree": "trees",
+   "peel": "bark"
+  },
+  "pick": [
+   "cailun",
+   "emperor",
+   "palace",
+   "clothes",
+   "bark",
+   "plants",
+   "rags",
+   "idea",
+   "tree",
+   "peel"
+  ]
+ },
+ "p4": {
+  "words": {
+   "0": {
+    "ent": "",
+    "focus": 7,
+    "play": false,
+    "ground": ""
+   },
+   "1": {
+    "ent": "",
+    "focus": 7
+   },
+   "2": {
+    "ent": "",
+    "focus": 7
+   },
+   "3": {
+    "ent": "",
+    "focus": 7
+   },
+   "4": {
+    "ent": "",
+    "focus": 7,
+    "play": false,
+    "ground": ""
+   },
+   "5": {
+    "ent": "cailun",
+    "focus": 7
+   },
+   "6": {
+    "ent": "cailun",
+    "focus": 7
+   },
+   "7": {
+    "ent": "",
+    "focus": 7
+   },
+   "8": {
+    "ent": "ingredients",
+    "focus": 10
+   },
+   "9": {
+    "ent": "ingredients",
+    "focus": 10
+   },
+   "10": {
+    "ent": "ingredients",
+    "focus": 10
+   },
+   "11": {
+    "ent": "",
+    "focus": 12,
+    "play": false
+   },
+   "12": {
+    "ent": "water",
+    "focus": 12,
+    "play": 12
+   },
+   "13": {
+    "ent": "",
+    "focus": 14
+   },
+   "14": {
+    "ent": "water",
+    "focus": 16,
+    "play": 14
+   },
+   "15": {
+    "ent": "ingredients",
+    "focus": 16,
+    "play": false,
+    "ground": "water"
+   },
+   "16": {
+    "ent": "water",
+    "focus": 16
+   },
+   "17": {
+    "ent": "",
+    "focus": 19
+   },
+   "18": {
+    "ent": "lump",
+    "focus": 19
+   },
+   "19": {
+    "ent": "lump",
+    "focus": 19
+   },
+   "20": {
+    "ent": "",
+    "focus": 21,
+    "play": false
+   },
+   "21": {
+    "ent": "lump",
+    "focus": 21,
+    "play": 21
+   },
+   "22": {
+    "ent": "bits",
+    "focus": 23,
+    "play": 22
+   },
+   "23": {
+    "ent": "bits",
+    "focus": 23,
+    "play": 22
+   },
+   "24": {
+    "ent": "",
+    "focus": 25
+   },
+   "25": {
+    "ent": "vatMix",
+    "focus": 28,
+    "play": 25
+   },
+   "26": {
+    "ent": "bits",
+    "focus": 26,
+    "play": 25,
+    "ground": "vatWater"
+   },
+   "27": {
+    "ent": "vatWater",
+    "focus": 28
+   },
+   "28": {
+    "ent": "vatMix",
+    "focus": 28
+   },
+   "29": {
+    "ent": "",
+    "focus": 31
+   },
+   "30": {
+    "ent": "pulp",
+    "focus": 31
+   },
+   "31": {
+    "ent": "pulp",
+    "focus": 31
+   },
+   "32": {
+    "ent": "",
+    "focus": 33,
+    "play": false
+   },
+   "33": {
+    "ent": "poured",
+    "focus": 36,
+    "play": 32
+   },
+   "34": {
+    "ent": "poured",
+    "focus": 36,
+    "play": 32,
+    "ground": "screen"
+   },
+   "35": {
+    "ent": "screen",
+    "focus": 37
+   },
+   "36": {
+    "ent": "slats",
+    "focus": 37
+   },
+   "37": {
+    "ent": "screen",
+    "focus": 37
+   },
+   "38": {
+    "ent": "fibre",
+    "focus": 41,
+    "play": 33
+   },
+   "39": {
+    "ent": "fibre",
+    "focus": 41
+   },
+   "40": {
+    "ent": "fibre",
+    "focus": 41
+   },
+   "41": {
+    "ent": "fibre",
+    "focus": 41
+   },
+   "42": {
+    "ent": "",
+    "focus": 44
+   },
+   "43": {
+    "ent": "wet",
+    "focus": 44
+   },
+   "44": {
+    "ent": "wet",
+    "focus": 44
+   },
+   "45": {
+    "ent": "",
+    "focus": 46,
+    "play": false
+   },
+   "46": {
+    "ent": "wet",
+    "focus": 46,
+    "play": 46
+   },
+   "47": {
+    "ent": "",
+    "focus": 48
+   },
+   "48": {
+    "ent": "pressing",
+    "focus": 48,
+    "play": 48,
+    "viz": "pressed"
+   },
+   "49": {
+    "ent": "",
+    "focus": 51
+   },
+   "50": {
+    "ent": "stack",
+    "focus": 51,
+    "play": 48
+   },
+   "51": {
+    "ent": "stack",
+    "focus": 51
+   },
+   "52": {
+    "ent": "",
+    "focus": 54,
+    "play": false,
+    "ground": ""
+   },
+   "53": {
+    "ent": "workers",
+    "focus": 54
+   },
+   "54": {
+    "ent": "workers",
+    "focus": 54
+   },
+   "55": {
+    "ent": "sheet",
+    "focus": 56
+   },
+   "56": {
+    "ent": "sheet",
+    "focus": 56
+   },
+   "57": {
+    "ent": "",
+    "focus": 58,
+    "play": false
+   },
+   "58": {
+    "ent": "sheet",
+    "focus": 58,
+    "viz": "soft"
+   },
+   "59": {
+    "ent": "sheet",
+    "focus": 59,
+    "viz": "light"
+   },
+   "60": {
+    "ent": "sheet",
+    "focus": 64
+   },
+   "61": {
+    "ent": "",
+    "focus": 64
+   },
+   "62": {
+    "ent": "",
+    "focus": 64,
+    "play": false
+   },
+   "63": {
+    "ent": "",
+    "focus": 64
+   },
+   "64": {
+    "ent": "sheet",
+    "focus": 64,
+    "play": 60
+   },
+   "65": {
+    "ent": "",
+    "focus": 68
+   },
+   "66": {
+    "ent": "",
+    "focus": 68
+   },
+   "67": {
+    "ent": "",
+    "focus": 68
+   },
+   "68": {
+    "ent": "coin",
+    "focus": 68
+   },
+   "69": {
+    "ent": "",
+    "focus": 71,
+    "play": false,
+    "ground": ""
+   },
+   "70": {
+    "ent": "",
+    "focus": 71
+   },
+   "71": {
+    "ent": "",
+    "focus": 71
+   },
+   "72": {
+    "ent": "cailun",
+    "focus": 74
+   },
+   "73": {
+    "ent": "cailun",
+    "focus": 74
+   },
+   "74": {
+    "ent": "sheet",
+    "focus": 79,
+    "play": 72
+   },
+   "75": {
+    "ent": "sheet",
+    "focus": 79
+   },
+   "76": {
+    "ent": "sheet",
+    "focus": 79
+   },
+   "77": {
+    "ent": "sheet",
+    "focus": 79,
+    "play": 72,
+    "ground": "emperor"
+   },
+   "78": {
+    "ent": "emperor",
+    "focus": 79
+   },
+   "79": {
+    "ent": "emperor",
+    "focus": 79
+   },
+   "80": {
+    "ent": "emperor",
+    "focus": 81
+   },
+   "81": {
+    "ent": "emperor",
+    "focus": 81
+   },
+   "82": {
+    "ent": "",
+    "focus": 84,
+    "play": false
+   },
+   "83": {
+    "ent": "emperor",
+    "focus": 84
+   },
+   "84": {
+    "ent": "emperor",
+    "focus": 84
+   },
+   "85": {
+    "ent": "",
+    "focus": 86
+   },
+   "86": {
+    "ent": "emperor",
+    "focus": 88,
+    "play": 86
+   },
+   "87": {
+    "ent": "cailun",
+    "focus": 88
+   },
+   "88": {
+    "ent": "cailun",
+    "focus": 88
+   },
+   "89": {
+    "ent": "sheet",
+    "focus": 92,
+    "play": false,
+    "ground": ""
+   },
+   "90": {
+    "ent": "sheet",
+    "focus": 92
+   },
+   "91": {
+    "ent": "sheet",
+    "focus": 92
+   },
+   "92": {
+    "ent": "sheet",
+    "focus": 92
+   }
+  },
+  "pins": {
+   "cailun": "Cai Lun",
+   "emperor": "emperor",
+   "sheet": "paper",
+   "screen": "screen",
+   "ingredients": "ingredients",
+   "water": "water",
+   "lump": "material",
+   "vatWater": "water",
+   "pulp": "liquid",
+   "fibre": "fibre",
+   "wet": "fibre",
+   "stack": "paper"
+  },
+  "pick": [
+   "cailun",
+   "emperor",
+   "sheet",
+   "screen",
+   "ingredients",
+   "water",
+   "lump",
+   "vatWater",
+   "pulp",
+   "fibre",
+   "wet",
+   "stack"
+  ]
+ },
+ "p5": {
+  "words": {
+   "0": {
+    "ent": "",
+    "focus": 1
+   },
+   "1": {
+    "ent": "",
+    "focus": 1
+   },
+   "2": {
+    "ent": "paper",
+    "focus": 4
+   },
+   "3": {
+    "ent": "paper",
+    "focus": 4
+   },
+   "4": {
+    "ent": "paper",
+    "focus": 4
+   },
+   "5": {
+    "ent": "",
+    "focus": 7
+   },
+   "6": {
+    "ent": "",
+    "focus": 7
+   },
+   "7": {
+    "ent": "scrolls",
+    "focus": 13,
+    "play": 7
+   },
+   "8": {
+    "ent": "scrolls",
+    "focus": 13,
+    "play": 7
+   },
+   "9": {
+    "ent": "scrolls",
+    "focus": 13
+   },
+   "10": {
+    "ent": "scrolls",
+    "focus": 13
+   },
+   "11": {
+    "ent": "scrolls",
+    "focus": 13,
+    "play": false,
+    "ground": ""
+   },
+   "12": {
+    "ent": "china",
+    "focus": 13
+   },
+   "13": {
+    "ent": "scrolls",
+    "focus": 13
+   },
+   "14": {
+    "ent": "",
+    "focus": 16
+   },
+   "15": {
+    "ent": "",
+    "focus": 16
+   },
+   "16": {
+    "ent": "civs",
+    "focus": 20,
+    "play": 16
+   },
+   "17": {
+    "ent": "civs",
+    "focus": 20
+   },
+   "18": {
+    "ent": "civs",
+    "focus": 20,
+    "play": false,
+    "ground": "map"
+   },
+   "19": {
+    "ent": "map",
+    "focus": 20
+   },
+   "20": {
+    "ent": "map",
+    "focus": 20
+   },
+   "21": {
+    "ent": "paper",
+    "focus": 21
+   },
+   "22": {
+    "ent": "route",
+    "focus": 27
+   },
+   "23": {
+    "ent": "route",
+    "focus": 27,
+    "play": 22
+   },
+   "24": {
+    "ent": "route",
+    "focus": 27,
+    "play": 22,
+    "ground": "neighbours"
+   },
+   "25": {
+    "ent": "china",
+    "focus": 27
+   },
+   "26": {
+    "ent": "neighbours",
+    "focus": 27
+   },
+   "27": {
+    "ent": "neighbours",
+    "focus": 27
+   },
+   "28": {
+    "ent": "",
+    "focus": 30
+   },
+   "29": {
+    "ent": "route",
+    "focus": 38
+   },
+   "30": {
+    "ent": "route",
+    "focus": 38,
+    "play": 29
+   },
+   "31": {
+    "ent": "europe",
+    "focus": 38
+   },
+   "32": {
+    "ent": "route",
+    "focus": 38,
+    "play": 29,
+    "ground": "arab"
+   },
+   "33": {
+    "ent": "arab",
+    "focus": 34
+   },
+   "34": {
+    "ent": "arab",
+    "focus": 34
+   },
+   "35": {
+    "ent": "",
+    "focus": 35,
+    "play": false,
+    "ground": ""
+   },
+   "36": {
+    "ent": "",
+    "focus": 36
+   },
+   "37": {
+    "ent": "",
+    "focus": 37
+   },
+   "38": {
+    "ent": "",
+    "focus": 38
+   },
+   "39": {
+    "ent": "",
+    "focus": 39
+   },
+   "40": {
+    "ent": "",
+    "focus": 40
+   },
+   "41": {
+    "ent": "printed",
+    "focus": 47
+   },
+   "42": {
+    "ent": "printed",
+    "focus": 44,
+    "play": false,
+    "ground": ""
+   },
+   "43": {
+    "ent": "printed",
+    "focus": 44
+   },
+   "44": {
+    "ent": "",
+    "focus": 45
+   },
+   "45": {
+    "ent": "printing",
+    "focus": 47
+   },
+   "46": {
+    "ent": "printPair",
+    "focus": 47,
+    "play": 45
+   },
+   "47": {
+    "ent": "printPair",
+    "focus": 47,
+    "play": 45
+   },
+   "48": {
+    "ent": "",
+    "focus": 50,
+    "play": false,
+    "ground": ""
+   },
+   "49": {
+    "ent": "",
+    "focus": 50
+   },
+   "50": {
+    "ent": "",
+    "focus": 50
+   },
+   "51": {
+    "ent": "printPair",
+    "focus": 51
+   },
+   "52": {
+    "ent": "stacks",
+    "focus": 61,
+    "play": 52
+   },
+   "53": {
+    "ent": "stacks",
+    "focus": 61,
+    "play": 52,
+    "ground": ""
+   },
+   "54": {
+    "ent": "stacks",
+    "focus": 61
+   },
+   "55": {
+    "ent": "stacks",
+    "focus": 61
+   },
+   "56": {
+    "ent": "stacks",
+    "focus": 61
+   },
+   "57": {
+    "ent": "stacks",
+    "focus": 61,
+    "play": false,
+    "ground": ""
+   },
+   "58": {
+    "ent": "stacks",
+    "focus": 61
+   },
+   "59": {
+    "ent": "stacks",
+    "focus": 61
+   },
+   "60": {
+    "ent": "stacks",
+    "focus": 61,
+    "play": false,
+    "ground": ""
+   },
+   "61": {
+    "ent": "stacks",
+    "focus": 61
+   },
+   "62": {
+    "ent": "stacks",
+    "focus": 62
+   },
+   "63": {
+    "ent": "",
+    "focus": 69,
+    "play": false
+   },
+   "64": {
+    "ent": "",
+    "focus": 69,
+    "play": false,
+    "ground": ""
+   },
+   "65": {
+    "ent": "",
+    "focus": 69
+   },
+   "66": {
+    "ent": "",
+    "focus": 69
+   },
+   "67": {
+    "ent": "",
+    "focus": 69
+   },
+   "68": {
+    "ent": "",
+    "focus": 69,
+    "play": false,
+    "ground": ""
+   },
+   "69": {
+    "ent": "",
+    "focus": 69
+   },
+   "70": {
+    "ent": "city",
+    "focus": 75,
+    "play": 70
+   },
+   "71": {
+    "ent": "city",
+    "focus": 75
+   },
+   "72": {
+    "ent": "city",
+    "focus": 75
+   },
+   "73": {
+    "ent": "",
+    "focus": 75
+   },
+   "74": {
+    "ent": "",
+    "focus": 75,
+    "play": false
+   },
+   "75": {
+    "ent": "city",
+    "focus": 75
+   }
+  },
+  "pins": {
+   "europe": "Europe",
+   "arab": "Arab countries",
+   "neighbours": "neighbouring countries",
+   "printed": "paper",
+   "stacks": "books"
+  },
+  "pick": [
+   "europe",
+   "arab",
+   "neighbours",
+   "printed",
+   "stacks"
+  ]
+ }
+}

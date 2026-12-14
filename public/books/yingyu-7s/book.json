@@ -1,0 +1,193 @@
+{
+  "id": "yingyu-7s",
+  "title": "英语 七年级上册",
+  "publisher": "人民教育出版社",
+  "pageCount": 138,
+  "pageSize": [
+    521.575,
+    737.008
+  ],
+  "pageOffset": 8,
+  "chapters": [
+    {
+      "title": "Starter Unit 1 Hello!",
+      "page": 9,
+      "sections": [
+        {
+          "title": "Section A",
+          "page": 10
+        },
+        {
+          "title": "Section B",
+          "page": 14
+        },
+        {
+          "title": "Project",
+          "page": 18
+        }
+      ]
+    },
+    {
+      "title": "Starter Unit 2 Keep Tidy!",
+      "page": 15,
+      "sections": [
+        {
+          "title": "Section A",
+          "page": 16
+        },
+        {
+          "title": "Section B",
+          "page": 20
+        },
+        {
+          "title": "Project",
+          "page": 24
+        }
+      ]
+    },
+    {
+      "title": "Starter Unit 3 Welcome!",
+      "page": 21,
+      "sections": [
+        {
+          "title": "Section A",
+          "page": 22
+        },
+        {
+          "title": "Section B",
+          "page": 26
+        },
+        {
+          "title": "Project",
+          "page": 30
+        }
+      ]
+    },
+    {
+      "title": "Unit 1 You and Me",
+      "page": 27,
+      "sections": [
+        {
+          "title": "Section A",
+          "page": 28
+        },
+        {
+          "title": "Section B",
+          "page": 32
+        },
+        {
+          "title": "Project",
+          "page": 36
+        }
+      ]
+    },
+    {
+      "title": "Unit 2 We’re Family!",
+      "page": 35,
+      "sections": [
+        {
+          "title": "Section A",
+          "page": 36
+        },
+        {
+          "title": "Section B",
+          "page": 40
+        },
+        {
+          "title": "Project",
+          "page": 44
+        }
+      ]
+    },
+    {
+      "title": "Unit 3 My School",
+      "page": 43,
+      "sections": [
+        {
+          "title": "Section A",
+          "page": 44
+        },
+        {
+          "title": "Section B",
+          "page": 48
+        },
+        {
+          "title": "Project",
+          "page": 52
+        }
+      ]
+    },
+    {
+      "title": "Unit 4 My Favourite Subject",
+      "page": 51,
+      "sections": [
+        {
+          "title": "Section A",
+          "page": 52
+        },
+        {
+          "title": "Section B",
+          "page": 56
+        },
+        {
+          "title": "Project",
+          "page": 60
+        }
+      ]
+    },
+    {
+      "title": "Unit 5 Fun Clubs",
+      "page": 59,
+      "sections": [
+        {
+          "title": "Section A",
+          "page": 60
+        },
+        {
+          "title": "Section B",
+          "page": 64
+        },
+        {
+          "title": "Project",
+          "page": 68
+        }
+      ]
+    },
+    {
+      "title": "Unit 6 A Day in the Life",
+      "page": 67,
+      "sections": [
+        {
+          "title": "Section A",
+          "page": 68
+        },
+        {
+          "title": "Section B",
+          "page": 72
+        },
+        {
+          "title": "Project",
+          "page": 76
+        }
+      ]
+    },
+    {
+      "title": "Unit 7 Happy Birthday!",
+      "page": 75,
+      "sections": [
+        {
+          "title": "Section A",
+          "page": 76
+        },
+        {
+          "title": "Section B",
+          "page": 80
+        },
+        {
+          "title": "Project",
+          "page": 84
+        }
+      ]
+    }
+  ]
+}

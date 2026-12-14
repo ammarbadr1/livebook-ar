@@ -1,0 +1,650 @@
+{
+ "p1": {
+  "today": {
+   "pos": "adv",
+   "role": "今天",
+   "scene": "",
+   "links": []
+  },
+  "we1": {
+   "pos": "pron",
+   "role": "我们（Sam 和同学们）",
+   "scene": "",
+   "links": []
+  },
+  "went": {
+   "pos": "phr",
+   "role": "去（参加）（go on 的过去式）",
+   "scene": "",
+   "links": []
+  },
+  "trip": {
+   "pos": "noun",
+   "role": "一次学校组织的出游",
+   "scene": "",
+   "links": []
+  },
+  "farm1": {
+   "pos": "phr",
+   "role": "去一个农场",
+   "scene": "",
+   "links": []
+  },
+  "itwas": {
+   "pos": "phr",
+   "role": "这（次出游）是",
+   "scene": "",
+   "links": []
+  },
+  "tiring": {
+   "pos": "adj",
+   "role": "累人的",
+   "scene": "",
+   "links": []
+  },
+  "but": {
+   "pos": "conj",
+   "role": "但是",
+   "scene": "",
+   "links": []
+  },
+  "fun": {
+   "pos": "noun",
+   "role": "非常有趣",
+   "scene": "",
+   "links": []
+  },
+  "morning": {
+   "pos": "phr",
+   "role": "在上午",
+   "scene": "",
+   "links": []
+  },
+  "we2": {
+   "pos": "pron",
+   "role": "我们",
+   "scene": "",
+   "links": []
+  },
+  "explored": {
+   "pos": "verb",
+   "role": "探索、到处看看（explore 的过去式）",
+   "scene": "",
+   "links": []
+  },
+  "farm2": {
+   "pos": "noun",
+   "role": "农场",
+   "scene": "",
+   "links": []
+  },
+  "there": {
+   "pos": "phr",
+   "role": "有（there be 的过去时）",
+   "scene": "",
+   "links": []
+  },
+  "tents": {
+   "pos": "noun",
+   "role": "大棚",
+   "scene": "",
+   "links": []
+  },
+  "with": {
+   "pos": "prep",
+   "role": "带有、种着",
+   "scene": "",
+   "links": []
+  },
+  "tomatoes": {
+   "pos": "noun",
+   "role": "番茄",
+   "scene": "",
+   "links": []
+  },
+  "cucumbers": {
+   "pos": "noun",
+   "role": "黄瓜",
+   "scene": "",
+   "links": []
+  },
+  "others": {
+   "pos": "noun",
+   "role": "以及许多别的水果和蔬菜",
+   "scene": "",
+   "links": []
+  },
+  "farmer": {
+   "pos": "noun",
+   "role": "农场主",
+   "scene": "",
+   "links": []
+  },
+  "told": {
+   "pos": "phr",
+   "role": "给我们讲（tell 的过去式）",
+   "scene": "",
+   "links": []
+  },
+  "about": {
+   "pos": "phr",
+   "role": "关于……是怎样",
+   "scene": "",
+   "links": []
+  },
+  "these": {
+   "pos": "noun",
+   "role": "这些水果和蔬菜",
+   "scene": "",
+   "links": []
+  },
+  "go": {
+   "pos": "verb",
+   "role": "走、来到",
+   "scene": "",
+   "links": []
+  },
+  "fields": {
+   "pos": "phr",
+   "role": "从田里",
+   "scene": "",
+   "links": []
+  },
+  "tables": {
+   "pos": "phr",
+   "role": "到我们的餐桌上",
+   "scene": "",
+   "links": []
+  },
+  "iwas": {
+   "pos": "phr",
+   "role": "我（当时）",
+   "scene": "",
+   "links": []
+  },
+  "interested": {
+   "pos": "adj",
+   "role": "非常感兴趣的",
+   "scene": "",
+   "links": []
+  },
+  "because": {
+   "pos": "conj",
+   "role": "因为",
+   "scene": "",
+   "links": []
+  },
+  "i2": {
+   "pos": "pron",
+   "role": "我",
+   "scene": "",
+   "links": []
+  },
+  "usually": {
+   "pos": "adv",
+   "role": "平常只",
+   "scene": "",
+   "links": []
+  },
+  "see": {
+   "pos": "verb",
+   "role": "看见",
+   "scene": "",
+   "links": []
+  },
+  "them": {
+   "pos": "pron",
+   "role": "它们（这些水果和蔬菜）",
+   "scene": "",
+   "links": []
+  },
+  "super": {
+   "pos": "phr",
+   "role": "在超市里",
+   "scene": "",
+   "links": []
+  }
+ },
+ "p2": {
+  "then": {
+   "pos": "adv",
+   "role": "然后",
+   "scene": "",
+   "links": []
+  },
+  "we1": {
+   "pos": "pron",
+   "role": "我们（Sam 和同学们）",
+   "scene": "",
+   "links": []
+  },
+  "got": {
+   "pos": "phr",
+   "role": "马上动手干活（get 的过去式）",
+   "scene": "",
+   "links": []
+  },
+  "first": {
+   "pos": "adv",
+   "role": "首先",
+   "scene": "",
+   "links": []
+  },
+  "we2": {
+   "pos": "pron",
+   "role": "我们",
+   "scene": "",
+   "links": []
+  },
+  "picked": {
+   "pos": "verb",
+   "role": "摘（pick 的过去式）",
+   "scene": "",
+   "links": []
+  },
+  "straw": {
+   "pos": "noun",
+   "role": "一些草莓",
+   "scene": "",
+   "links": []
+  },
+  "work2": {
+   "pos": "noun",
+   "role": "这活儿",
+   "scene": "",
+   "links": []
+  },
+  "seemed": {
+   "pos": "verb",
+   "role": "看起来容易（seem 的过去式）",
+   "scene": "",
+   "links": []
+  },
+  "but1": {
+   "pos": "conj",
+   "role": "但是",
+   "scene": "",
+   "links": []
+  },
+  "took": {
+   "pos": "phr",
+   "role": "花了时间（take 的过去式）",
+   "scene": "",
+   "links": []
+  },
+  "right": {
+   "pos": "phr",
+   "role": "把它做对",
+   "scene": "",
+   "links": []
+  },
+  "slowly": {
+   "pos": "adv",
+   "role": "慢慢地",
+   "scene": "",
+   "links": []
+  },
+  "we3": {
+   "pos": "pron",
+   "role": "我们",
+   "scene": "",
+   "links": []
+  },
+  "filled": {
+   "pos": "verb",
+   "role": "装满（fill 的过去式）",
+   "scene": "",
+   "links": []
+  },
+  "baskets": {
+   "pos": "noun",
+   "role": "许多篮子",
+   "scene": "",
+   "links": []
+  },
+  "afternoon": {
+   "pos": "phr",
+   "role": "在下午",
+   "scene": "",
+   "links": []
+  },
+  "farmer": {
+   "pos": "noun",
+   "role": "农场主",
+   "scene": "",
+   "links": []
+  },
+  "taught": {
+   "pos": "verb",
+   "role": "教（teach 的过去式）",
+   "scene": "",
+   "links": []
+  },
+  "us": {
+   "pos": "pron",
+   "role": "我们（宾格）",
+   "scene": "",
+   "links": []
+  },
+  "howto": {
+   "pos": "phr",
+   "role": "怎样剪",
+   "scene": "",
+   "links": []
+  },
+  "branches": {
+   "pos": "noun",
+   "role": "枝和叶",
+   "scene": "",
+   "links": []
+  },
+  "from": {
+   "pos": "prep",
+   "role": "从……上",
+   "scene": "",
+   "links": []
+  },
+  "tomato": {
+   "pos": "noun",
+   "role": "番茄植株",
+   "scene": "",
+   "links": []
+  },
+  "this": {
+   "pos": "pron",
+   "role": "这（指剪掉枝叶这件事）",
+   "scene": "",
+   "links": []
+  },
+  "helps": {
+   "pos": "verb",
+   "role": "帮助",
+   "scene": "",
+   "links": []
+  },
+  "them": {
+   "pos": "pron",
+   "role": "它们（番茄植株）",
+   "scene": "",
+   "links": []
+  },
+  "grow": {
+   "pos": "verb",
+   "role": "长出（不定式）",
+   "scene": "",
+   "links": []
+  },
+  "fruit": {
+   "pos": "noun",
+   "role": "更多的果实",
+   "scene": "",
+   "links": []
+  },
+  "finally": {
+   "pos": "adv",
+   "role": "最后",
+   "scene": "",
+   "links": []
+  },
+  "we4": {
+   "pos": "pron",
+   "role": "我们",
+   "scene": "",
+   "links": []
+  },
+  "watered": {
+   "pos": "verb",
+   "role": "给……浇水（water 的过去式）",
+   "scene": "",
+   "links": []
+  },
+  "plants1": {
+   "pos": "noun",
+   "role": "这些植物",
+   "scene": "",
+   "links": []
+  },
+  "plants2": {
+   "pos": "noun",
+   "role": "植物（泛指）",
+   "scene": "",
+   "links": []
+  },
+  "need": {
+   "pos": "verb",
+   "role": "需要",
+   "scene": "",
+   "links": []
+  },
+  "somuch": {
+   "pos": "noun",
+   "role": "这么多活儿",
+   "scene": "",
+   "links": []
+  },
+  "tiring": {
+   "pos": "phr",
+   "role": "很累人",
+   "scene": "",
+   "links": []
+  },
+  "but2": {
+   "pos": "conj",
+   "role": "但是",
+   "scene": "",
+   "links": []
+  },
+  "i": {
+   "pos": "pron",
+   "role": "我（Sam）",
+   "scene": "",
+   "links": []
+  },
+  "enjoyed": {
+   "pos": "phr",
+   "role": "喜欢干活（enjoy + doing）",
+   "scene": "",
+   "links": []
+  },
+  "hands": {
+   "pos": "phr",
+   "role": "用我的双手",
+   "scene": "",
+   "links": []
+  }
+ },
+ "p3": {
+  "onething": {
+   "pos": "noun",
+   "role": "一件事",
+   "scene": "",
+   "links": []
+  },
+  "i1": {
+   "pos": "pron",
+   "role": "我（Sam）",
+   "scene": "",
+   "links": []
+  },
+  "learnt": {
+   "pos": "verb",
+   "role": "学到（learn 的过去式）",
+   "scene": "",
+   "links": []
+  },
+  "today": {
+   "pos": "adv",
+   "role": "今天",
+   "scene": "",
+   "links": []
+  },
+  "farming": {
+   "pos": "noun",
+   "role": "种地、务农",
+   "scene": "",
+   "links": []
+  },
+  "isnt": {
+   "pos": "phr",
+   "role": "不容易",
+   "scene": "",
+   "links": []
+  },
+  "it": {
+   "pos": "pron",
+   "role": "这（指学到的这件事）",
+   "scene": "",
+   "links": []
+  },
+  "made": {
+   "pos": "phr",
+   "role": "让我想起（make 的过去式）",
+   "scene": "",
+   "links": []
+  },
+  "saying": {
+   "pos": "noun",
+   "role": "那句俗话",
+   "scene": "",
+   "links": []
+  },
+  "grain": {
+   "pos": "noun",
+   "role": "每一粒粮食",
+   "scene": "",
+   "links": []
+  },
+  "comes": {
+   "pos": "phr",
+   "role": "来自",
+   "scene": "",
+   "links": []
+  },
+  "hard": {
+   "pos": "noun",
+   "role": "辛勤的劳动",
+   "scene": "",
+   "links": []
+  },
+  "farmer": {
+   "pos": "noun",
+   "role": "农场主",
+   "scene": "",
+   "links": []
+  },
+  "let": {
+   "pos": "phr",
+   "role": "让我们（let 的过去式，和原形一样）",
+   "scene": "",
+   "links": []
+  },
+  "take": {
+   "pos": "verb",
+   "role": "带、拿",
+   "scene": "",
+   "links": []
+  },
+  "veg": {
+   "pos": "noun",
+   "role": "一些蔬菜",
+   "scene": "",
+   "links": []
+  },
+  "home": {
+   "pos": "adv",
+   "role": "回家",
+   "scene": "",
+   "links": []
+  },
+  "mum": {
+   "pos": "noun",
+   "role": "我妈妈",
+   "scene": "",
+   "links": []
+  },
+  "cooked": {
+   "pos": "phr",
+   "role": "做了一些（cook 的过去式）",
+   "scene": "",
+   "links": []
+  },
+  "dinner": {
+   "pos": "phr",
+   "role": "当晚饭",
+   "scene": "",
+   "links": []
+  },
+  "and": {
+   "pos": "conj",
+   "role": "而且",
+   "scene": "",
+   "links": []
+  },
+  "they": {
+   "pos": "phr",
+   "role": "它们（妈妈做的这些菜）",
+   "scene": "",
+   "links": []
+  },
+  "fresh": {
+   "pos": "adj",
+   "role": "又新鲜又好吃",
+   "scene": "",
+   "links": []
+  },
+  "they2": {
+   "pos": "pron",
+   "role": "它们（带回家、妈妈做的这些菜）",
+   "scene": "",
+   "links": []
+  },
+  "certainly": {
+   "pos": "adv",
+   "role": "确实",
+   "scene": "",
+   "links": []
+  },
+  "taste": {
+   "pos": "phr",
+   "role": "尝起来更好",
+   "scene": "",
+   "links": []
+  },
+  "when": {
+   "pos": "conj",
+   "role": "当……的时候",
+   "scene": "",
+   "links": []
+  },
+  "you": {
+   "pos": "pron",
+   "role": "你（泛指任何人）",
+   "scene": "",
+   "links": []
+  },
+  "workfor": {
+   "pos": "phr",
+   "role": "为它们付出劳动",
+   "scene": "",
+   "links": []
+  },
+  "today2": {
+   "pos": "noun",
+   "role": "今天",
+   "scene": "",
+   "links": []
+  },
+  "was": {
+   "pos": "phr",
+   "role": "真的是",
+   "scene": "",
+   "links": []
+  },
+  "day": {
+   "pos": "noun",
+   "role": "值得纪念的一天",
+   "scene": "",
+   "links": []
+  }
+ }
+}

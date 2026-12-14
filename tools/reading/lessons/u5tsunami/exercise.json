@@ -1,0 +1,31 @@
+{
+ "ideas": [],
+ "notes": ["Something strange on the beach", "A lesson from school", "Tilly’s warning", "Getting people off the beach", "Everyone on the beach was safe", "Knowledge saves lives"],
+ "more": [
+  {
+   "type": "cloze",
+   "no": "1c",
+   "q": "Read the text again and complete the timeline.",
+   "zh": "再读一遍，按事情发生的顺序把时间线补完整。",
+   "items": [
+    ["Tilly noticed something strange about the ___.", "waves", "p1"],
+    ["Tilly remembered learning about ___ in class.", "tsunamis", "p2"],
+    ["Tilly warned her ___ about the tsunami.", "family", "p3"],
+    ["Tilly’s family went back to the hotel except her ___.", "mother", "p3"],
+    ["People at the ___ learnt about the tsunami.", "hotel", "p4"],
+    ["The ___ warned people on the beach.", "security guard", "p4"],
+    ["People rushed to leave the ___.", "beach", "p4"]
+   ],
+   "extra": ["teacher"]
+  }
+ ],
+ "tf": [
+  ["Tilly found that the waves were moving away from the beach.", false, "p1", "Tilly found that the waves were coming in instead of going out."],
+  ["Tilly remembered what she read about in her geography book.", false, "p2", "Tilly remembered what her geography teacher had explained."],
+  ["Tilly’s father believed her as soon as she told her family about the strong waves.", false, "p3", "Tilly’s family didn’t believe her when she told them about the big wave."],
+  ["The security guard learnt about the tsunami from Tilly’s father.", true, "p4"],
+  ["Tilly’s mother did not reach the hotel before the tsunami did.", true, "p5", "按题意选 T。just as 把全家脱险与海水击中酒店放在同一刻。课文没有单独交代妈妈抵达酒店的时刻。"]
+ ],
+ "no": {"tf": "1d"},
+ "ex": "课本 1c、1d · 读后练习"
+}

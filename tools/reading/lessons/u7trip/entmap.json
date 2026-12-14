@@ -1,0 +1,1063 @@
+{
+ "p1": {
+  "words": {
+   "0": {
+    "ent": "",
+    "focus": 9,
+    "scene": ""
+   },
+   "1": {
+    "ent": "we",
+    "focus": 6,
+    "scene": ""
+   },
+   "2": {
+    "ent": "we",
+    "focus": 6,
+    "scene": ""
+   },
+   "3": {
+    "ent": "we",
+    "focus": 6,
+    "scene": ""
+   },
+   "4": {
+    "ent": "we",
+    "focus": 6,
+    "scene": ""
+   },
+   "5": {
+    "ent": "we",
+    "focus": 6,
+    "scene": ""
+   },
+   "6": {
+    "ent": "we",
+    "focus": 6,
+    "scene": ""
+   },
+   "7": {
+    "ent": "farm",
+    "focus": 9,
+    "scene": ""
+   },
+   "8": {
+    "ent": "farm",
+    "focus": 9,
+    "scene": ""
+   },
+   "9": {
+    "ent": "farm",
+    "focus": 9,
+    "scene": ""
+   },
+   "10": {
+    "ent": "",
+    "focus": 12,
+    "scene": ""
+   },
+   "11": {
+    "ent": "sam",
+    "focus": 12,
+    "scene": "",
+    "play": false
+   },
+   "12": {
+    "ent": "sam",
+    "focus": 12,
+    "scene": ""
+   },
+   "13": {
+    "ent": "sam",
+    "focus": 15,
+    "scene": ""
+   },
+   "14": {
+    "ent": "sam",
+    "focus": 15,
+    "scene": ""
+   },
+   "15": {
+    "ent": "sam",
+    "focus": 15,
+    "scene": ""
+   },
+   "16": {
+    "ent": "sun",
+    "focus": 18,
+    "scene": ""
+   },
+   "17": {
+    "ent": "sun",
+    "focus": 18,
+    "scene": ""
+   },
+   "18": {
+    "ent": "sun",
+    "focus": 18,
+    "scene": ""
+   },
+   "19": {
+    "ent": "we",
+    "focus": 22,
+    "scene": ""
+   },
+   "20": {
+    "ent": "we",
+    "focus": 22,
+    "scene": ""
+   },
+   "21": {
+    "ent": "farm",
+    "focus": 22,
+    "scene": ""
+   },
+   "22": {
+    "ent": "farm",
+    "focus": 22,
+    "scene": ""
+   },
+   "23": {
+    "ent": "tents",
+    "focus": 26,
+    "scene": ""
+   },
+   "24": {
+    "ent": "tents",
+    "focus": 26,
+    "scene": "",
+    "play": false
+   },
+   "25": {
+    "ent": "tents",
+    "focus": 26,
+    "scene": ""
+   },
+   "26": {
+    "ent": "tents",
+    "focus": 26,
+    "scene": ""
+   },
+   "27": {
+    "ent": "tomatoes",
+    "focus": 28,
+    "scene": ""
+   },
+   "28": {
+    "ent": "tomatoes",
+    "focus": 28,
+    "scene": ""
+   },
+   "29": {
+    "ent": "cukes",
+    "focus": 29,
+    "scene": ""
+   },
+   "30": {
+    "ent": "fruitveg",
+    "focus": 35,
+    "scene": ""
+   },
+   "31": {
+    "ent": "fruitveg",
+    "focus": 35,
+    "scene": ""
+   },
+   "32": {
+    "ent": "fruitveg",
+    "focus": 35,
+    "scene": ""
+   },
+   "33": {
+    "ent": "fruitveg",
+    "focus": 35,
+    "scene": ""
+   },
+   "34": {
+    "ent": "fruitveg",
+    "focus": 35,
+    "scene": ""
+   },
+   "35": {
+    "ent": "fruitveg",
+    "focus": 35,
+    "scene": ""
+   },
+   "36": {
+    "ent": "farmer",
+    "focus": 38,
+    "scene": ""
+   },
+   "37": {
+    "ent": "farmer",
+    "focus": 38,
+    "scene": ""
+   },
+   "38": {
+    "ent": "farmer",
+    "focus": 38,
+    "scene": ""
+   },
+   "39": {
+    "ent": "we",
+    "focus": 39,
+    "scene": ""
+   },
+   "40": {
+    "ent": "",
+    "focus": 46,
+    "scene": ""
+   },
+   "41": {
+    "ent": "tomRoll",
+    "focus": 52,
+    "scene": ""
+   },
+   "42": {
+    "ent": "fruitveg",
+    "focus": 45,
+    "scene": ""
+   },
+   "43": {
+    "ent": "fruitveg",
+    "focus": 45,
+    "scene": ""
+   },
+   "44": {
+    "ent": "fruitveg",
+    "focus": 45,
+    "scene": ""
+   },
+   "45": {
+    "ent": "fruitveg",
+    "focus": 45,
+    "scene": ""
+   },
+   "46": {
+    "ent": "tomRoll",
+    "focus": 52,
+    "scene": "",
+    "play": 46
+   },
+   "47": {
+    "ent": "fields",
+    "focus": 49,
+    "scene": ""
+   },
+   "48": {
+    "ent": "fields",
+    "focus": 49,
+    "scene": ""
+   },
+   "49": {
+    "ent": "fields",
+    "focus": 49,
+    "scene": ""
+   },
+   "50": {
+    "ent": "table",
+    "focus": 52,
+    "scene": ""
+   },
+   "51": {
+    "ent": "table",
+    "focus": 52,
+    "scene": ""
+   },
+   "52": {
+    "ent": "table",
+    "focus": 52,
+    "scene": ""
+   },
+   "53": {
+    "ent": "sam",
+    "focus": 56,
+    "scene": ""
+   },
+   "54": {
+    "ent": "sam",
+    "focus": 56,
+    "scene": "",
+    "play": false
+   },
+   "55": {
+    "ent": "sam",
+    "focus": 56,
+    "scene": ""
+   },
+   "56": {
+    "ent": "sam",
+    "focus": 56,
+    "scene": ""
+   },
+   "57": {
+    "ent": "shelf",
+    "focus": 65,
+    "scene": ""
+   },
+   "58": {
+    "ent": "sam",
+    "focus": 61,
+    "scene": ""
+   },
+   "59": {
+    "ent": "",
+    "focus": 65,
+    "scene": ""
+   },
+   "60": {
+    "ent": "",
+    "focus": 65,
+    "scene": ""
+   },
+   "61": {
+    "ent": "sam",
+    "focus": 65,
+    "scene": "",
+    "play": false
+   },
+   "62": {
+    "ent": "fruitveg",
+    "focus": 62,
+    "scene": ""
+   },
+   "63": {
+    "ent": "shelf",
+    "focus": 65,
+    "scene": ""
+   },
+   "64": {
+    "ent": "shelf",
+    "focus": 65,
+    "scene": ""
+   },
+   "65": {
+    "ent": "shelf",
+    "focus": 65,
+    "scene": ""
+   }
+  },
+  "pins": {
+   "sam": "I",
+   "farmer": "The farmer",
+   "tents": "large tents",
+   "table": "our tables",
+   "shelf": "the supermarket",
+   "cukes": "cucumbers",
+   "tomatoes": "tomatoes"
+  },
+  "pick": [
+   "sam",
+   "farmer",
+   "tents",
+   "cukes",
+   "table",
+   "shelf",
+   "tomatoes"
+  ]
+ },
+ "p2": {
+  "words": {
+   "0": {
+    "ent": "we",
+    "focus": 5,
+    "scene": ""
+   },
+   "1": {
+    "ent": "we",
+    "focus": 5,
+    "scene": ""
+   },
+   "2": {
+    "ent": "we",
+    "focus": 5,
+    "scene": "",
+    "play": 0
+   },
+   "3": {
+    "ent": "we",
+    "focus": 5,
+    "scene": ""
+   },
+   "4": {
+    "ent": "",
+    "focus": 5,
+    "scene": ""
+   },
+   "5": {
+    "ent": "we",
+    "focus": 5,
+    "scene": "",
+    "play": 0
+   },
+   "6": {
+    "ent": "sam",
+    "focus": 8,
+    "scene": ""
+   },
+   "7": {
+    "ent": "we",
+    "focus": 8,
+    "scene": ""
+   },
+   "8": {
+    "ent": "berry1",
+    "focus": 8,
+    "scene": ""
+   },
+   "9": {
+    "ent": "strawberries",
+    "focus": 10,
+    "scene": ""
+   },
+   "10": {
+    "ent": "strawberries",
+    "focus": 10,
+    "scene": ""
+   },
+   "11": {
+    "ent": "",
+    "focus": 14,
+    "scene": "",
+    "play": false
+   },
+   "12": {
+    "ent": "sam",
+    "focus": 14,
+    "scene": ""
+   },
+   "13": {
+    "ent": "berryC",
+    "focus": 13,
+    "scene": "",
+    "play": 11
+   },
+   "14": {
+    "ent": "berryC",
+    "focus": 14,
+    "scene": "",
+    "play": 11
+   },
+   "15": {
+    "ent": "berry2",
+    "focus": 22,
+    "scene": ""
+   },
+   "16": {
+    "ent": "berry2",
+    "focus": 22,
+    "scene": ""
+   },
+   "17": {
+    "ent": "berry2",
+    "focus": 22,
+    "scene": "",
+    "play": 15
+   },
+   "18": {
+    "ent": "berry2",
+    "focus": 22,
+    "scene": ""
+   },
+   "19": {
+    "ent": "berry2",
+    "focus": 22,
+    "scene": ""
+   },
+   "20": {
+    "ent": "berry2",
+    "focus": 22,
+    "scene": "",
+    "play": 15
+   },
+   "21": {
+    "ent": "berry2",
+    "focus": 22,
+    "scene": ""
+   },
+   "22": {
+    "ent": "berry2",
+    "focus": 22,
+    "scene": ""
+   },
+   "23": {
+    "ent": "baskets",
+    "focus": 23,
+    "scene": ""
+   },
+   "24": {
+    "ent": "we",
+    "focus": 25,
+    "scene": ""
+   },
+   "25": {
+    "ent": "baskets",
+    "focus": 25,
+    "scene": ""
+   },
+   "26": {
+    "ent": "baskets",
+    "focus": 27,
+    "scene": ""
+   },
+   "27": {
+    "ent": "baskets",
+    "focus": 27,
+    "scene": ""
+   },
+   "28": {
+    "ent": "sun",
+    "focus": 30,
+    "scene": ""
+   },
+   "29": {
+    "ent": "sun",
+    "focus": 30,
+    "scene": ""
+   },
+   "30": {
+    "ent": "sun",
+    "focus": 30,
+    "scene": ""
+   },
+   "31": {
+    "ent": "farmer",
+    "focus": 33,
+    "scene": ""
+   },
+   "32": {
+    "ent": "farmer",
+    "focus": 33,
+    "scene": ""
+   },
+   "33": {
+    "ent": "farmer",
+    "focus": 33,
+    "scene": ""
+   },
+   "34": {
+    "ent": "we",
+    "focus": 34,
+    "scene": ""
+   },
+   "35": {
+    "ent": "",
+    "focus": 37,
+    "scene": ""
+   },
+   "36": {
+    "ent": "",
+    "focus": 37,
+    "scene": ""
+   },
+   "37": {
+    "ent": "sam",
+    "focus": 37,
+    "scene": ""
+   },
+   "38": {
+    "ent": "cut",
+    "focus": 40,
+    "scene": ""
+   },
+   "39": {
+    "ent": "cut",
+    "focus": 40,
+    "scene": ""
+   },
+   "40": {
+    "ent": "cut",
+    "focus": 40,
+    "scene": ""
+   },
+   "41": {
+    "ent": "tomato",
+    "focus": 43,
+    "scene": ""
+   },
+   "42": {
+    "ent": "tomato",
+    "focus": 43,
+    "scene": ""
+   },
+   "43": {
+    "ent": "tomato",
+    "focus": 43,
+    "scene": ""
+   },
+   "44": {
+    "ent": "cut",
+    "focus": 44,
+    "scene": ""
+   },
+   "45": {
+    "ent": "fruit",
+    "focus": 50,
+    "scene": "",
+    "play": 44
+   },
+   "46": {
+    "ent": "tomato",
+    "focus": 46,
+    "scene": ""
+   },
+   "47": {
+    "ent": "fruit",
+    "focus": 48,
+    "scene": ""
+   },
+   "48": {
+    "ent": "fruit",
+    "focus": 48,
+    "scene": ""
+   },
+   "49": {
+    "ent": "fruit",
+    "focus": 50,
+    "scene": ""
+   },
+   "50": {
+    "ent": "fruit",
+    "focus": 50,
+    "scene": ""
+   },
+   "51": {
+    "ent": "we",
+    "focus": 53,
+    "scene": ""
+   },
+   "52": {
+    "ent": "we",
+    "focus": 53,
+    "scene": ""
+   },
+   "53": {
+    "ent": "we",
+    "focus": 53,
+    "scene": ""
+   },
+   "54": {
+    "ent": "plants",
+    "focus": 55,
+    "scene": ""
+   },
+   "55": {
+    "ent": "plants",
+    "focus": 55,
+    "scene": ""
+   },
+   "56": {
+    "ent": "field",
+    "focus": 60,
+    "scene": ""
+   },
+   "57": {
+    "ent": "field",
+    "focus": 60,
+    "scene": "",
+    "play": false
+   },
+   "58": {
+    "ent": "field",
+    "focus": 60,
+    "scene": ""
+   },
+   "59": {
+    "ent": "field",
+    "focus": 60,
+    "scene": ""
+   },
+   "60": {
+    "ent": "field",
+    "focus": 60,
+    "scene": ""
+   },
+   "61": {
+    "ent": "sam",
+    "focus": 63,
+    "scene": ""
+   },
+   "62": {
+    "ent": "sam",
+    "focus": 63,
+    "scene": "",
+    "play": false
+   },
+   "63": {
+    "ent": "sam",
+    "focus": 63,
+    "scene": ""
+   },
+   "64": {
+    "ent": "sam",
+    "focus": 66,
+    "scene": ""
+   },
+   "65": {
+    "ent": "sam",
+    "focus": 66,
+    "scene": ""
+   },
+   "66": {
+    "ent": "sam",
+    "focus": 66,
+    "scene": ""
+   },
+   "67": {
+    "ent": "hands",
+    "focus": 70,
+    "scene": ""
+   },
+   "68": {
+    "ent": "hands",
+    "focus": 70,
+    "scene": ""
+   },
+   "69": {
+    "ent": "hands",
+    "focus": 70,
+    "scene": ""
+   },
+   "70": {
+    "ent": "hands",
+    "focus": 70,
+    "scene": ""
+   }
+  },
+  "pins": {
+   "sam": "I",
+   "farmer": "the farmer",
+   "baskets": "many baskets",
+   "strawberries": "some strawberries",
+   "tomato": "tomato plants",
+   "cut": "branches and leaves",
+   "fruit": "more fruit",
+   "plants": "the plants",
+   "sun": "In the afternoon",
+   "hands": "my hands"
+  },
+  "pick": [
+   "sam",
+   "farmer",
+   "baskets",
+   "strawberries",
+   "tomato",
+   "cut",
+   "plants",
+   "sun"
+  ]
+ },
+ "p3": {
+  "words": {
+   "0": {
+    "ent": "",
+    "focus": 4,
+    "scene": ""
+   },
+   "1": {
+    "ent": "",
+    "focus": 4,
+    "scene": ""
+   },
+   "2": {
+    "ent": "sam",
+    "focus": 3,
+    "scene": ""
+   },
+   "3": {
+    "ent": "sam",
+    "focus": 3,
+    "scene": ""
+   },
+   "4": {
+    "ent": "sam",
+    "focus": 4,
+    "scene": ""
+   },
+   "5": {
+    "ent": "field",
+    "focus": 7,
+    "scene": ""
+   },
+   "6": {
+    "ent": "field",
+    "focus": 7,
+    "scene": "",
+    "play": false
+   },
+   "7": {
+    "ent": "field",
+    "focus": 7,
+    "scene": ""
+   },
+   "8": {
+    "ent": "",
+    "focus": 14,
+    "scene": ""
+   },
+   "9": {
+    "ent": "sam",
+    "focus": 11,
+    "scene": "",
+    "play": false
+   },
+   "10": {
+    "ent": "sam",
+    "focus": 11,
+    "scene": ""
+   },
+   "11": {
+    "ent": "sam",
+    "focus": 11,
+    "scene": "",
+    "play": false
+   },
+   "12": {
+    "ent": "",
+    "focus": 14,
+    "scene": ""
+   },
+   "13": {
+    "ent": "",
+    "focus": 14,
+    "scene": ""
+   },
+   "14": {
+    "ent": "",
+    "focus": 14,
+    "scene": ""
+   },
+   "15": {
+    "ent": "day",
+    "focus": 20,
+    "scene": ""
+   },
+   "16": {
+    "ent": "day",
+    "focus": 20,
+    "scene": ""
+   },
+   "17": {
+    "ent": "day",
+    "focus": 20,
+    "scene": "",
+    "play": 15
+   },
+   "18": {
+    "ent": "day",
+    "focus": 20,
+    "scene": ""
+   },
+   "19": {
+    "ent": "day",
+    "focus": 20,
+    "scene": ""
+   },
+   "20": {
+    "ent": "day",
+    "focus": 20,
+    "scene": ""
+   },
+   "21": {
+    "ent": "farmer",
+    "focus": 23,
+    "scene": ""
+   },
+   "22": {
+    "ent": "farmer",
+    "focus": 23,
+    "scene": ""
+   },
+   "23": {
+    "ent": "veg",
+    "focus": 23,
+    "scene": ""
+   },
+   "24": {
+    "ent": "we",
+    "focus": 24,
+    "scene": ""
+   },
+   "25": {
+    "ent": "sam",
+    "focus": 28,
+    "scene": "",
+    "play": 25
+   },
+   "26": {
+    "ent": "veg",
+    "focus": 27,
+    "scene": ""
+   },
+   "27": {
+    "ent": "veg",
+    "focus": 27,
+    "scene": ""
+   },
+   "28": {
+    "ent": "sam",
+    "focus": 28,
+    "scene": ""
+   },
+   "29": {
+    "ent": "mum",
+    "focus": 30,
+    "scene": ""
+   },
+   "30": {
+    "ent": "mum",
+    "focus": 30,
+    "scene": ""
+   },
+   "31": {
+    "ent": "dinner",
+    "focus": 31,
+    "scene": ""
+   },
+   "32": {
+    "ent": "dinner",
+    "focus": 32,
+    "scene": ""
+   },
+   "33": {
+    "ent": "dinner",
+    "focus": 34,
+    "scene": ""
+   },
+   "34": {
+    "ent": "dinner",
+    "focus": 34,
+    "scene": ""
+   },
+   "35": {
+    "ent": "",
+    "focus": 40,
+    "scene": ""
+   },
+   "36": {
+    "ent": "dinner",
+    "focus": 36,
+    "scene": ""
+   },
+   "37": {
+    "ent": "dinner",
+    "focus": 38,
+    "scene": "",
+    "play": false
+   },
+   "38": {
+    "ent": "dinner",
+    "focus": 38,
+    "scene": ""
+   },
+   "39": {
+    "ent": "dinner",
+    "focus": 40,
+    "scene": ""
+   },
+   "40": {
+    "ent": "sam",
+    "focus": 40,
+    "scene": ""
+   },
+   "41": {
+    "ent": "dinner",
+    "focus": 41,
+    "scene": ""
+   },
+   "42": {
+    "ent": "sam",
+    "focus": 44,
+    "scene": ""
+   },
+   "43": {
+    "ent": "sam",
+    "focus": 44,
+    "scene": "",
+    "play": false
+   },
+   "44": {
+    "ent": "sam",
+    "focus": 44,
+    "scene": ""
+   },
+   "45": {
+    "ent": "sam",
+    "focus": 49,
+    "scene": ""
+   },
+   "46": {
+    "ent": "sam",
+    "focus": 46,
+    "scene": ""
+   },
+   "47": {
+    "ent": "hands",
+    "focus": 47,
+    "scene": "",
+    "play": false
+   },
+   "48": {
+    "ent": "veg",
+    "focus": 49,
+    "scene": ""
+   },
+   "49": {
+    "ent": "veg",
+    "focus": 49,
+    "scene": ""
+   },
+   "50": {
+    "ent": "note",
+    "focus": 56,
+    "scene": ""
+   },
+   "51": {
+    "ent": "note",
+    "focus": 56,
+    "scene": "",
+    "play": false
+   },
+   "52": {
+    "ent": "note",
+    "focus": 56,
+    "scene": ""
+   },
+   "53": {
+    "ent": "note",
+    "focus": 56,
+    "scene": ""
+   },
+   "54": {
+    "ent": "note",
+    "focus": 56,
+    "scene": ""
+   },
+   "55": {
+    "ent": "note",
+    "focus": 56,
+    "scene": ""
+   },
+   "56": {
+    "ent": "note",
+    "focus": 56,
+    "scene": "",
+    "play": false
+   }
+  },
+  "pins": {
+   "sam": "I",
+   "farmer": "The farmer",
+   "mum": "My mum",
+   "veg": "some vegetables",
+   "dinner": "dinner"
+  },
+  "pick": [
+   "sam",
+   "farmer",
+   "mum",
+   "veg",
+   "dinner"
+  ]
+ }
+}

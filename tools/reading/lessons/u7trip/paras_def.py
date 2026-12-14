@@ -1,0 +1,95 @@
+"""Per-paragraph data, 七下 Unit 7 Section B (Sam's diary: a school trip to a farm)."""
+def expand(m):
+    out = {}
+    for k, v in m.items():
+        idx = list(range(v[0], v[1] + 1)) if isinstance(v, tuple) else v
+        for i in idx: out[i] = k
+    return out
+R = lambda a, b: list(range(a, b + 1))
+P = {}
+# ── 第 1 段：上午到农场、参观、听农场主讲
+P['p1'] = dict(no=1, sent=[[0, 9], [10, 15], [16, 22], [23, 35], [36, 52], [53, 65]],
+  chunks=[[0], [1, 2, 3], R(4, 6), R(7, 9), R(10, 12), R(13, 15), R(16, 18), [19, 20], [21, 22], [23, 24], [25, 26], [27, 28], [29], R(30, 35), [36, 37], [38, 39], [40, 41], R(42, 45), [46], R(47, 49), R(50, 52), R(53, 56), [57, 58], R(59, 62), R(63, 65)],
+  refs={'bal': [[1], R(4, 6), [19], [39], [53], [58]], 'chopin': [[28], [29], R(31, 35), R(42, 45)], 'folk': [R(7, 9), [21, 22], [25, 26], [36, 37], R(47, 49), R(50, 52), R(63, 65)]},
+  note={'today': ['Today', '/təˈdeɪ/', 'adv.', '今天'], 'we1': ['we', '/wiː/', 'pron.', '我们（Sam 和同学们）'], 'went': ['went on', '/went ɒn/', 'phr.', '去（参加）（go on 的过去式）'], 'trip': ['a school trip', '/ə skuːl trɪp/', 'n.', '一次学校组织的出游'],
+        'farm1': ['to a farm', '/tə ə fɑːm/', 'phr.', '去一个农场'], 'itwas': ['It was', '/ɪt wɒz/', 'phr.', '这（次出游）是'], 'tiring': ['tiring', '/ˈtaɪərɪŋ/', 'adj.', '累人的'], 'but': ['but', '/bʌt/', 'conj.', '但是'], 'fun': ['great fun', '/ɡreɪt fʌn/', 'n.', '非常有趣'],
+        'morning': ['In the morning', '/ɪn ðə ˈmɔːnɪŋ/', 'phr.', '在上午'], 'we2': ['we', '/wiː/', 'pron.', '我们'], 'explored': ['explored', '/ɪkˈsplɔːd/', 'v.', '探索、到处看看（explore 的过去式）'], 'farm2': ['the farm', '/ðə fɑːm/', 'n.', '农场'],
+        'there': ['There were', '/ðeə wɜː/', 'phr.', '有（there be 的过去时）'], 'tents': ['large tents', '/lɑːdʒ tents/', 'n.', '大棚'], 'with': ['with', '/wɪð/', 'prep.', '带有、种着'], 'tomatoes': ['tomatoes', '/təˈmɑːtəʊz/', 'n.', '番茄'],
+        'cucumbers': ['cucumbers', '/ˈkjuːkʌmbəz/', 'n.', '黄瓜'], 'others': ['and many other fruits and vegetables', '/ənd ˈmeni ˈʌðə fruːts ənd ˈvedʒtəblz/', 'n.', '以及许多别的水果和蔬菜'],
+        'farmer': ['The farmer', '/ðə ˈfɑːmə/', 'n.', '农场主'], 'told': ['told us', '/təʊld ʌs/', 'phr.', '给我们讲（tell 的过去式）'], 'about': ['about how', '/əˈbaʊt haʊ/', 'phr.', '关于……是怎样'], 'these': ['these fruits and vegetables', '/ðiːz fruːts ənd ˈvedʒtəblz/', 'n.', '这些水果和蔬菜'],
+        'go': ['go', '/ɡəʊ/', 'v.', '走、来到'], 'fields': ['from the fields', '/frəm ðə fiːldz/', 'phr.', '从田里'], 'tables': ['to our tables', '/tə ˈaʊə ˈteɪblz/', 'phr.', '到我们的餐桌上'],
+        'iwas': ['I was', '/aɪ wɒz/', 'phr.', '我（当时）'], 'interested': ['very interested', '/ˈveri ˈɪntrəstɪd/', 'adj.', '非常感兴趣的'], 'because': ['because', '/bɪˈkɒz/', 'conj.', '因为'], 'i2': ['I', '/aɪ/', 'pron.', '我'],
+        'usually': ['usually only', '/ˈjuːʒuəli ˈəʊnli/', 'adv.', '平常只'], 'see': ['see', '/siː/', 'v.', '看见'], 'them': ['them', '/ðəm/', 'pron.', '它们（这些水果和蔬菜）'], 'super': ['in the supermarket', '/ɪn ðə ˈsuːpəmɑːkɪt/', 'phr.', '在超市里']},
+  noteOf=expand({'today': [0], 'we1': [1], 'went': [2, 3], 'trip': (4, 6), 'farm1': (7, 9), 'itwas': [10, 11], 'tiring': [12], 'but': [13], 'fun': [14, 15], 'morning': (16, 18), 'we2': [19], 'explored': [20], 'farm2': [21, 22],
+                 'there': [23, 24], 'tents': [25, 26], 'with': [27], 'tomatoes': [28], 'cucumbers': [29], 'others': (30, 35), 'farmer': [36, 37], 'told': [38, 39], 'about': [40, 41], 'these': (42, 45), 'go': [46], 'fields': (47, 49), 'tables': (50, 52),
+                 'iwas': [53, 54], 'interested': [55, 56], 'because': [57], 'i2': [58], 'usually': [59, 60], 'see': [61], 'them': [62], 'super': (63, 65)}),
+  anat={4: [
+    {'id': 'farmer', 'parts': [['The farmer', 'folk']], 'kind': 'trunk', 'ref': 'folk', 'g': '农场主', 'gl': '主语', 'ps': [36, 37]},
+    {'id': 'told', 'parts': [['told', 'ink']], 'kind': 'trunk', 'g': '给……讲', 'gl': '谓语（tell 的过去式）', 'ps': [38]},
+    {'id': 'us', 'parts': [['us', 'bal']], 'kind': 'trunk', 'ref': 'bal', 'g': '我们', 'gl': '宾语', 'ps': [39]},
+    {'id': 'about', 'parts': [['about how ', 'ink'], ['these fruits and vegetables', 'chopin'], [' go', 'ink']], 'kind': 'mod', 'head': 'told', 'ref': 'chopin', 'q': 'Told us about what? 讲了什么？', 'g': '这些水果和蔬菜是怎样“走”的', 'gl': 'about + how 引导的宾语从句', 'ps': R(40, 46)},
+    {'id': 'route', 'parts': [['from the fields to our tables.', 'folk']], 'kind': 'mod', 'head': 'about', 'ref': 'folk', 'q': 'From where to where? 从哪儿到哪儿？', 'g': '从田里到我们的餐桌上', 'gl': 'from … to … 说路线', 'ps': R(47, 52)}]},
+  marks=[[['under', [2]]], [['box', [13]]], [['box', R(16, 18)], ['under', [20]]], [['box', [23, 24]]], [['under', [38]], ['box', [47]], ['box', [50]]], [['box', [57]]]],
+  actors={'bal': ['we1', [1], 'we'], 'chopin': ['tomatoes', [28], 'tomatoes'], 'folk': ['farmer', [36, 37], 'The farmer']},
+  routes={'bal': {1: 'we', **{i: 'a school trip' for i in R(4, 6)}, 19: 'we', 39: 'us', 53: 'I', 58: 'I'},
+          'chopin': {28: 'tomatoes', 29: 'cucumbers', **{i: 'many other fruits and vegetables' for i in R(31, 35)}, **{i: 'these fruits and vegetables' for i in R(42, 45)}},
+          'folk': {**{i: 'a farm' for i in R(7, 9)}, 21: 'the farm', 22: 'the farm', 25: 'large tents', 26: 'large tents', 36: 'The farmer', 37: 'The farmer', **{i: 'from the fields' for i in R(47, 49)}, **{i: 'to our tables' for i in R(50, 52)}, **{i: 'the supermarket' for i in R(63, 65)}}})
+# ── 第 2 段：干活——摘草莓、装篮子、下午剪番茄枝叶、浇水
+P['p2'] = dict(no=2, sent=[[0, 5], [6, 10], [11, 22], [23, 27], [28, 43], [44, 50], [51, 55], [56, 60], [61, 70]],
+  chunks=[[0], [1, 2], [3, 4, 5], [6], [7, 8], R(9, 10), [11, 12], [13, 14], R(15, 18), R(19, 22), [23], [24, 25], [26, 27], R(28, 30), [31, 32], [33, 34], R(35, 37), R(38, 40), R(41, 43), R(44, 46), R(47, 50), [51], [52, 53], [54, 55], [56, 57], R(58, 60), R(61, 63), R(64, 66), R(67, 70)],
+  refs={'bal': [[1], [7], [24], [34], [52], [65]], 'chopin': [[9, 10], [26, 27], R(48, 50)], 'folk': [[31, 32], R(38, 40), [42, 43], [54, 55]]},
+  note={'then': ['Then', '/ðen/', 'adv.', '然后'], 'we1': ['we', '/wiː/', 'pron.', '我们（Sam 和同学们）'], 'got': ['got straight to work', '/ɡɒt streɪt tə wɜːk/', 'phr.', '马上动手干活（get 的过去式）'],
+        'first': ['First', '/fɜːst/', 'adv.', '首先'], 'we2': ['we', '/wiː/', 'pron.', '我们'], 'picked': ['picked', '/pɪkt/', 'v.', '摘（pick 的过去式）'], 'straw': ['some strawberries', '/sʌm ˈstrɔːbəriz/', 'n.', '一些草莓'],
+        'work2': ['The work', '/ðə wɜːk/', 'n.', '这活儿'], 'seemed': ['seemed easy', '/siːmd ˈiːzi/', 'v.', '看起来容易（seem 的过去式）'], 'but1': ['but', '/bʌt/', 'conj.', '但是'],
+        'took': ['it took time', '/ɪt tʊk taɪm/', 'phr.', '花了时间（take 的过去式）'], 'right': ['to get it right', '/tə ɡet ɪt raɪt/', 'phr.', '把它做对'],
+        'slowly': ['Slowly', '/ˈsləʊli/', 'adv.', '慢慢地'], 'we3': ['we', '/wiː/', 'pron.', '我们'], 'filled': ['filled', '/fɪld/', 'v.', '装满（fill 的过去式）'], 'baskets': ['many baskets', '/ˈmeni ˈbɑːskɪts/', 'n.', '许多篮子'],
+        'afternoon': ['In the afternoon', '/ɪn ði ˌɑːftəˈnuːn/', 'phr.', '在下午'], 'farmer': ['the farmer', '/ðə ˈfɑːmə/', 'n.', '农场主'], 'taught': ['taught', '/tɔːt/', 'v.', '教（teach 的过去式）'],
+        'us': ['us', '/ʌs/', 'pron.', '我们（宾格）'], 'howto': ['how to cut', '/haʊ tə kʌt/', 'phr.', '怎样剪'], 'branches': ['branches and leaves', '/ˈbrɑːntʃɪz ənd liːvz/', 'n.', '枝和叶'],
+        'from': ['from', '/frəm/', 'prep.', '从……上'], 'tomato': ['tomato plants', '/təˈmɑːtəʊ plɑːnts/', 'n.', '番茄植株'],
+        'this': ['This', '/ðɪs/', 'pron.', '这（指剪掉枝叶这件事）'], 'helps': ['helps', '/helps/', 'v.', '帮助'], 'them': ['them', '/ðəm/', 'pron.', '它们（番茄植株）'],
+        'grow': ['to grow', '/tə ɡrəʊ/', 'v.', '长出（不定式）'], 'fruit': ['more fruit', '/mɔː fruːt/', 'n.', '更多的果实'],
+        'finally': ['Finally', '/ˈfaɪnəli/', 'adv.', '最后'], 'we4': ['we', '/wiː/', 'pron.', '我们'], 'watered': ['watered', '/ˈwɔːtəd/', 'v.', '给……浇水（water 的过去式）'], 'plants1': ['the plants', '/ðə plɑːnts/', 'n.', '这些植物'],
+        'plants2': ['Plants', '/plɑːnts/', 'n.', '植物（泛指）'], 'need': ['need', '/niːd/', 'v.', '需要'], 'somuch': ['so much work', '/səʊ mʌtʃ wɜːk/', 'n.', '这么多活儿'],
+        'tiring': ['It was tiring', '/ɪt wəz ˈtaɪərɪŋ/', 'phr.', '很累人'], 'but2': ['but', '/bʌt/', 'conj.', '但是'], 'i': ['I', '/aɪ/', 'pron.', '我（Sam）'],
+        'enjoyed': ['enjoyed working', '/ɪnˈdʒɔɪd ˈwɜːkɪŋ/', 'phr.', '喜欢干活（enjoy + doing）'], 'hands': ['with my hands', '/wɪð maɪ hændz/', 'phr.', '用我的双手']},
+  noteOf=expand({'then': [0], 'we1': [1], 'got': (2, 5), 'first': [6], 'we2': [7], 'picked': [8], 'straw': [9, 10], 'work2': [11, 12], 'seemed': [13, 14], 'but1': [15], 'took': (16, 18), 'right': (19, 22),
+                 'slowly': [23], 'we3': [24], 'filled': [25], 'baskets': [26, 27], 'afternoon': (28, 30), 'farmer': [31, 32], 'taught': [33], 'us': [34], 'howto': (35, 37), 'branches': (38, 40), 'from': [41], 'tomato': [42, 43],
+                 'this': [44], 'helps': [45], 'them': [46], 'grow': [47, 48], 'fruit': [49, 50], 'finally': [51], 'we4': [52], 'watered': [53], 'plants1': [54, 55], 'plants2': [56], 'need': [57], 'somuch': (58, 60),
+                 'tiring': (61, 63), 'but2': [64], 'i': [65], 'enjoyed': [66, 67], 'hands': (68, 70)}),
+  anat={4: [
+    {'id': 'aft', 'parts': [['In the afternoon,', 'ink']], 'kind': 'next', 'g': '下午', 'gl': '时间状语', 'q': 'When? 什么时候？', 'ps': R(28, 30)},
+    {'id': 'farmer', 'parts': [['the farmer', 'folk']], 'kind': 'trunk', 'ref': 'folk', 'g': '农场主', 'gl': '主语', 'ps': [31, 32]},
+    {'id': 'taught', 'parts': [['taught', 'ink']], 'kind': 'trunk', 'g': '教', 'gl': '谓语（teach 的过去式）', 'ps': [33]},
+    {'id': 'us', 'parts': [['us', 'bal']], 'kind': 'trunk', 'ref': 'bal', 'g': '我们', 'gl': '间接宾语（教谁）', 'ps': [34]},
+    {'id': 'how', 'parts': [['how to cut ', 'ink'], ['branches and leaves', 'folk']], 'kind': 'trunk', 'ref': 'folk', 'g': '怎样剪掉枝叶', 'gl': '直接宾语（教什么：疑问词 + 不定式）', 'ps': R(35, 40)},
+    {'id': 'from', 'parts': [['from tomato plants.', 'folk']], 'kind': 'mod', 'head': 'how', 'ref': 'folk', 'q': 'From what? 从哪儿剪？', 'g': '从番茄植株上', 'gl': '介词短语作状语', 'ps': R(41, 43)}]},
+  marks=[[['box', [0]], ['under', [2]]], [['box', [6]], ['under', [8]]], [['box', [15]], ['under', [13]], ['under', [17]]], [['box', [23]], ['under', [25]]], [['box', R(28, 30)], ['under', [33]]], [], [['box', [51]], ['under', [53]]], [], [['box', [64]], ['under', [66]]]],
+  actors={'bal': ['we1', [1], 'we'], 'chopin': ['straw', [9, 10], 'some strawberries'], 'folk': ['farmer', [31, 32], 'the farmer']},
+  routes={'chopin': {**{i: 'some strawberries' for i in [9, 10]}, **{i: 'many baskets' for i in [26, 27]}, **{i: 'more fruit' for i in R(48, 50)}},
+          'bal': {1: 'we', 7: 'we', 24: 'we', 34: 'us', 52: 'we', 65: 'I', **{i: 'my hands' for i in R(68, 70)}},
+          'folk': {**{i: 'the farmer' for i in [31, 32]}, **{i: 'branches and leaves' for i in R(38, 40)}, **{i: 'tomato plants' for i in [42, 43]}, **{i: 'the plants' for i in [54, 55]}}})
+# ── 第 3 段：学到了什么、带菜回家、晚饭、日记
+P['p3'] = dict(no=3, sent=[[0, 7], [8, 20], [21, 28], [29, 40], [41, 49], [50, 56]],
+  chunks=[[0, 1], [2, 3, 4], [5, 6, 7], [8, 9, 10], R(11, 14), [15, 16], R(17, 20), [21, 22], [23, 24], R(25, 28), [29, 30], [31, 32], [33, 34], [35, 36, 37], R(38, 40), [41, 42], [43, 44], R(45, 47), [48, 49], R(50, 52), R(53, 56)],
+  refs={'bal': [[2], [10], [24], [46]], 'chopin': [[26, 27], [32], [36], [41], [49]], 'folk': [[5], [21, 22], [29, 30], [34]]},
+  note={'onething': ['One thing', '/wʌn θɪŋ/', 'n.', '一件事'], 'i1': ['I', '/aɪ/', 'pron.', '我（Sam）'], 'learnt': ['learnt', '/lɜːnt/', 'v.', '学到（learn 的过去式）'], 'today': ['today', '/təˈdeɪ/', 'adv.', '今天'],
+        'farming': ['Farming', '/ˈfɑːmɪŋ/', 'n.', '种地、务农'], 'isnt': ['isn’t easy', '/ˈɪznt ˈiːzi/', 'phr.', '不容易'], 'it': ['It', '/ɪt/', 'pron.', '这（指学到的这件事）'], 'made': ['made me think of', '/meɪd miː θɪŋk əv/', 'phr.', '让我想起（make 的过去式）'],
+        'saying': ['the saying', '/ðə ˈseɪɪŋ/', 'n.', '那句俗话'], 'grain': ['Every grain', '/ˈevri ɡreɪn/', 'n.', '每一粒粮食'], 'comes': ['comes from', '/kʌmz frəm/', 'phr.', '来自'], 'hard': ['hard work', '/hɑːd wɜːk/', 'n.', '辛勤的劳动'],
+        'farmer': ['The farmer', '/ðə ˈfɑːmə/', 'n.', '农场主'], 'let': ['let us', '/let ʌs/', 'phr.', '让我们（let 的过去式，和原形一样）'], 'take': ['take', '/teɪk/', 'v.', '带、拿'], 'veg': ['some vegetables', '/səm ˈvedʒtəblz/', 'n.', '一些蔬菜'], 'home': ['home', '/həʊm/', 'adv.', '回家'],
+        'mum': ['My mum', '/maɪ mʌm/', 'n.', '我妈妈'], 'cooked': ['cooked some', '/kʊkt sʌm/', 'phr.', '做了一些（cook 的过去式）'], 'dinner': ['for dinner', '/fə ˈdɪnə/', 'phr.', '当晚饭'], 'and': ['and', '/ənd/', 'conj.', '而且'], 'they': ['they were', '/ðeɪ wɜː/', 'phr.', '它们（妈妈做的这些菜）'],
+        'fresh': ['fresh and delicious', '/freʃ ənd dɪˈlɪʃəs/', 'adj.', '又新鲜又好吃'], 'they2': ['They', '/ðeɪ/', 'pron.', '它们（带回家、妈妈做的这些菜）'], 'certainly': ['certainly', '/ˈsɜːtnli/', 'adv.', '确实'], 'taste': ['taste better', '/teɪst ˈbetə/', 'phr.', '尝起来更好'],
+        'when': ['when', '/wen/', 'conj.', '当……的时候'], 'you': ['you', '/juː/', 'pron.', '你（泛指任何人）'], 'workfor': ['work for them', '/wɜːk fə ðəm/', 'phr.', '为它们付出劳动'],
+        'today2': ['Today', '/təˈdeɪ/', 'n.', '今天'], 'was': ['was really', '/wɒz ˈrɪəli/', 'phr.', '真的是'], 'day': ['a day to remember', '/ə deɪ tə rɪˈmembə/', 'n.', '值得纪念的一天']},
+  noteOf=expand({'onething': [0, 1], 'i1': [2], 'learnt': [3], 'today': [4], 'farming': [5], 'isnt': [6, 7], 'it': [8], 'made': (9, 12), 'saying': [13, 14], 'grain': [15, 16], 'comes': [17, 18], 'hard': [19, 20],
+                 'farmer': [21, 22], 'let': [23, 24], 'take': [25], 'veg': [26, 27], 'home': [28], 'mum': [29, 30], 'cooked': [31, 32], 'dinner': [33, 34], 'and': [35], 'they': [36, 37], 'fresh': (38, 40),
+                 'they2': [41], 'certainly': [42], 'taste': [43, 44], 'when': [45], 'you': [46], 'workfor': (47, 49), 'today2': [50], 'was': [51, 52], 'day': (53, 56)}),
+  anat={4: [
+    {'id': 'they', 'parts': [['They', 'chopin']], 'kind': 'trunk', 'ref': 'chopin', 'g': '它们（带回家、妈妈做的这些菜）', 'gl': '主语', 'ps': [41]},
+    {'id': 'cert', 'parts': [['certainly', 'ink']], 'kind': 'trunk', 'g': '确实', 'gl': '状语（加强语气）', 'ps': [42]},
+    {'id': 'taste', 'parts': [['taste better', 'ink']], 'kind': 'trunk', 'g': '尝起来更好', 'gl': '系动词 taste + 表语（比较级 better）', 'ps': [43, 44]},
+    {'id': 'when', 'parts': [['when ', 'ink'], ['you', 'bal'], [' work for them!', 'ink']], 'kind': 'mod', 'head': 'taste', 'ref': 'bal', 'q': 'When? 什么时候更好吃？', 'g': '当你为它们付出劳动的时候', 'gl': 'when 引导的时间状语从句；you 泛指任何人', 'ps': R(45, 49)}]},
+  marks=[[['under', [3]]], [['under', [9]]], [['under', [23]]], [['under', [31]], ['box', [35]]], [['box', [44]], ['box', [45]]], []],
+  actors={'bal': ['i1', [2], 'I'], 'chopin': ['veg', [26, 27], 'some vegetables'], 'folk': ['farmer', [21, 22], 'The farmer']},
+  routes={'bal': {2: 'I', 10: 'me', 24: 'us', 46: 'you'},
+          'chopin': {26: 'some vegetables', 27: 'some vegetables', 32: 'some', 36: 'they', 41: 'They', 49: 'them'},
+          'folk': {5: 'Farming', 21: 'The farmer', 22: 'The farmer', 29: 'My mum', 30: 'My mum', 33: 'dinner', 34: 'dinner'}})

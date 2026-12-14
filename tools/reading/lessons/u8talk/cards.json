@@ -1,0 +1,870 @@
+{
+ "p1": {
+  "do1": {
+   "pos": "aux",
+   "role": "（助动词，构成一般疑问句）",
+   "scene": "",
+   "links": []
+  },
+  "you1": {
+   "pos": "pron",
+   "role": "你（泛指）",
+   "scene": "",
+   "links": []
+  },
+  "getn": {
+   "pos": "phr",
+   "role": "变得紧张",
+   "scene": "",
+   "links": []
+  },
+  "when": {
+   "pos": "conj",
+   "role": "当……的时候",
+   "scene": "",
+   "links": []
+  },
+  "you2": {
+   "pos": "pron",
+   "role": "你（泛指）",
+   "scene": "",
+   "links": []
+  },
+  "talkto": {
+   "pos": "verb",
+   "role": "和……说话",
+   "scene": "",
+   "links": []
+  },
+  "someone": {
+   "pos": "pron",
+   "role": "某人",
+   "scene": "",
+   "links": []
+  },
+  "do2": {
+   "pos": "aux",
+   "role": "（助动词，构成一般疑问句）",
+   "scene": "",
+   "links": []
+  },
+  "you3": {
+   "pos": "pron",
+   "role": "你（泛指）",
+   "scene": "",
+   "links": []
+  },
+  "find": {
+   "pos": "verb",
+   "role": "觉得",
+   "scene": "",
+   "links": []
+  },
+  "it1": {
+   "pos": "pron",
+   "role": "（形式宾语）",
+   "scene": "",
+   "links": []
+  },
+  "hard": {
+   "pos": "adj",
+   "role": "困难的",
+   "scene": "",
+   "links": []
+  },
+  "tohave": {
+   "pos": "phr",
+   "role": "进行一次谈话",
+   "scene": "",
+   "links": []
+  },
+  "stranger": {
+   "pos": "phr",
+   "role": "和一个陌生人",
+   "scene": "",
+   "links": []
+  },
+  "if": {
+   "pos": "conj",
+   "role": "如果",
+   "scene": "",
+   "links": []
+  },
+  "you4": {
+   "pos": "pron",
+   "role": "你（泛指）",
+   "scene": "",
+   "links": []
+  },
+  "have": {
+   "pos": "verb",
+   "role": "有",
+   "scene": "",
+   "links": []
+  },
+  "worries": {
+   "pos": "noun",
+   "role": "这样的担忧",
+   "scene": "",
+   "links": []
+  },
+  "itis": {
+   "pos": "phr",
+   "role": "是……的时候了",
+   "scene": "",
+   "links": []
+  },
+  "foryou": {
+   "pos": "phr",
+   "role": "（该）你",
+   "scene": "",
+   "links": []
+  },
+  "tolearn": {
+   "pos": "verb",
+   "role": "去学习",
+   "scene": "",
+   "links": []
+  },
+  "skills": {
+   "pos": "noun",
+   "role": "更多的谈话技巧",
+   "scene": "",
+   "links": []
+  },
+  "here": {
+   "pos": "phr",
+   "role": "这里有",
+   "scene": "",
+   "links": []
+  },
+  "tips": {
+   "pos": "noun",
+   "role": "一些建议",
+   "scene": "",
+   "links": []
+  },
+  "formaking": {
+   "pos": "phr",
+   "role": "为了进行",
+   "scene": "",
+   "links": []
+  },
+  "better": {
+   "pos": "noun",
+   "role": "更好的谈话",
+   "scene": "",
+   "links": []
+  }
+ },
+ "p2": {
+  "no1": {
+   "pos": "num",
+   "role": "第一条",
+   "scene": "",
+   "links": []
+  },
+  "listen": {
+   "pos": "verb",
+   "role": "听",
+   "scene": "",
+   "links": []
+  },
+  "carefully": {
+   "pos": "adv",
+   "role": "仔细地、认真地",
+   "scene": "",
+   "links": []
+  },
+  "and1": {
+   "pos": "conj",
+   "role": "并且",
+   "scene": "",
+   "links": []
+  },
+  "show": {
+   "pos": "phr",
+   "role": "对……表现出兴趣",
+   "scene": "",
+   "links": []
+  },
+  "others": {
+   "pos": "pron",
+   "role": "别人",
+   "scene": "",
+   "links": []
+  },
+  "one": {
+   "pos": "noun",
+   "role": "最重要的事情之一",
+   "scene": "",
+   "links": []
+  },
+  "is": {
+   "pos": "verb",
+   "role": "是",
+   "scene": "",
+   "links": []
+  },
+  "tolisten": {
+   "pos": "verb",
+   "role": "听（不定式作表语）",
+   "scene": "",
+   "links": []
+  },
+  "person": {
+   "pos": "noun",
+   "role": "那个人",
+   "scene": "",
+   "links": []
+  },
+  "you1": {
+   "pos": "pron",
+   "role": "你（泛指）",
+   "scene": "",
+   "links": []
+  },
+  "speak": {
+   "pos": "verb",
+   "role": "和……说话",
+   "scene": "",
+   "links": []
+  },
+  "if1": {
+   "pos": "conj",
+   "role": "如果",
+   "scene": "",
+   "links": []
+  },
+  "you2": {
+   "pos": "pron",
+   "role": "你（泛指）",
+   "scene": "",
+   "links": []
+  },
+  "are": {
+   "pos": "verb",
+   "role": "是",
+   "scene": "",
+   "links": []
+  },
+  "listener": {
+   "pos": "noun",
+   "role": "一个好的倾听者",
+   "scene": "",
+   "links": []
+  },
+  "you3": {
+   "pos": "pron",
+   "role": "你（泛指）",
+   "scene": "",
+   "links": []
+  },
+  "willfind": {
+   "pos": "verb",
+   "role": "会发现（将来时）",
+   "scene": "",
+   "links": []
+  },
+  "points": {
+   "pos": "noun",
+   "role": "一些值得接着问的要点",
+   "scene": "",
+   "links": []
+  },
+  "toask": {
+   "pos": "phr",
+   "role": "可以拿来问问题的",
+   "scene": "",
+   "links": []
+  },
+  "forex": {
+   "pos": "phr",
+   "role": "例如",
+   "scene": "",
+   "links": []
+  },
+  "if2": {
+   "pos": "conj",
+   "role": "如果",
+   "scene": "",
+   "links": []
+  },
+  "someone": {
+   "pos": "pron",
+   "role": "某人",
+   "scene": "",
+   "links": []
+  },
+  "tells": {
+   "pos": "verb",
+   "role": "告诉",
+   "scene": "",
+   "links": []
+  },
+  "you4": {
+   "pos": "pron",
+   "role": "你（泛指）",
+   "scene": "",
+   "links": []
+  },
+  "hobby": {
+   "pos": "noun",
+   "role": "那个人的爱好",
+   "scene": "",
+   "links": []
+  },
+  "and2": {
+   "pos": "conj",
+   "role": "并且",
+   "scene": "",
+   "links": []
+  },
+  "you5": {
+   "pos": "pron",
+   "role": "你（泛指）",
+   "scene": "",
+   "links": []
+  },
+  "can": {
+   "pos": "verb",
+   "role": "能够",
+   "scene": "",
+   "links": []
+  },
+  "ask": {
+   "pos": "phr",
+   "role": "就……提问",
+   "scene": "",
+   "links": []
+  },
+  "it": {
+   "pos": "pron",
+   "role": "它（那个爱好）",
+   "scene": "",
+   "links": []
+  },
+  "they": {
+   "pos": "pron",
+   "role": "那个人",
+   "scene": "",
+   "links": []
+  },
+  "will": {
+   "pos": "verb",
+   "role": "会、将",
+   "scene": "",
+   "links": []
+  },
+  "surely": {
+   "pos": "adv",
+   "role": "一定",
+   "scene": "",
+   "links": []
+  },
+  "behappy": {
+   "pos": "phr",
+   "role": "乐意（做某事）",
+   "scene": "",
+   "links": []
+  },
+  "continue": {
+   "pos": "verb",
+   "role": "继续谈话",
+   "scene": "",
+   "links": []
+  }
+ },
+ "p3": {
+  "no2": {
+   "pos": "num",
+   "role": "第二条",
+   "scene": "",
+   "links": []
+  },
+  "choose": {
+   "pos": "verb",
+   "role": "选择",
+   "scene": "",
+   "links": []
+  },
+  "topic1": {
+   "pos": "noun",
+   "role": "合适的话题",
+   "scene": "",
+   "links": []
+  },
+  "someof": {
+   "pos": "noun",
+   "role": "最好的话题中的一些",
+   "scene": "",
+   "links": []
+  },
+  "mightbe": {
+   "pos": "verb",
+   "role": "可能是",
+   "scene": "",
+   "links": []
+  },
+  "weather": {
+   "pos": "noun",
+   "role": "天气",
+   "scene": "",
+   "links": []
+  },
+  "sports": {
+   "pos": "noun",
+   "role": "体育运动",
+   "scene": "",
+   "links": []
+  },
+  "music": {
+   "pos": "noun",
+   "role": "音乐",
+   "scene": "",
+   "links": []
+  },
+  "films": {
+   "pos": "noun",
+   "role": "电影",
+   "scene": "",
+   "links": []
+  },
+  "food": {
+   "pos": "noun",
+   "role": "食物",
+   "scene": "",
+   "links": []
+  },
+  "or1": {
+   "pos": "conj",
+   "role": "或者",
+   "scene": "",
+   "links": []
+  },
+  "travel": {
+   "pos": "noun",
+   "role": "旅行",
+   "scene": "",
+   "links": []
+  },
+  "however": {
+   "pos": "adv",
+   "role": "然而",
+   "scene": "",
+   "links": []
+  },
+  "itis": {
+   "pos": "phr",
+   "role": "（it 是形式主语）",
+   "scene": "",
+   "links": []
+  },
+  "impolite": {
+   "pos": "adj",
+   "role": "不礼貌的",
+   "scene": "",
+   "links": []
+  },
+  "toask": {
+   "pos": "verb",
+   "role": "去问",
+   "scene": "",
+   "links": []
+  },
+  "age": {
+   "pos": "noun",
+   "role": "别人的年龄",
+   "scene": "",
+   "links": []
+  },
+  "weight": {
+   "pos": "noun",
+   "role": "体重",
+   "scene": "",
+   "links": []
+  },
+  "or2": {
+   "pos": "conj",
+   "role": "或者",
+   "scene": "",
+   "links": []
+  },
+  "info": {
+   "pos": "noun",
+   "role": "其他个人信息",
+   "scene": "",
+   "links": []
+  },
+  "also": {
+   "pos": "adv",
+   "role": "另外",
+   "scene": "",
+   "links": []
+  },
+  "if": {
+   "pos": "conj",
+   "role": "如果",
+   "scene": "",
+   "links": []
+  },
+  "you": {
+   "pos": "pron",
+   "role": "你（泛指）",
+   "scene": "",
+   "links": []
+  },
+  "dontagree": {
+   "pos": "phr",
+   "role": "不同意",
+   "scene": "",
+   "links": []
+  },
+  "others": {
+   "pos": "pron",
+   "role": "别人",
+   "scene": "",
+   "links": []
+  },
+  "dontargue": {
+   "pos": "phr",
+   "role": "不要和……争论",
+   "scene": "",
+   "links": []
+  },
+  "them": {
+   "pos": "pron",
+   "role": "他们（指 others）",
+   "scene": "",
+   "links": []
+  },
+  "just": {
+   "pos": "adv",
+   "role": "只要、就",
+   "scene": "",
+   "links": []
+  },
+  "moveon": {
+   "pos": "phr",
+   "role": "转到（另一个）",
+   "scene": "",
+   "links": []
+  },
+  "another": {
+   "pos": "noun",
+   "role": "另一个话题",
+   "scene": "",
+   "links": []
+  }
+ },
+ "p4": {
+  "no3": {
+   "pos": "num",
+   "role": "第三条",
+   "scene": "",
+   "links": []
+  },
+  "be": {
+   "pos": "verb",
+   "role": "要（做到）",
+   "scene": "",
+   "links": []
+  },
+  "honest": {
+   "pos": "adj",
+   "role": "诚实的",
+   "scene": "",
+   "links": []
+  },
+  "and1": {
+   "pos": "conj",
+   "role": "并且",
+   "scene": "",
+   "links": []
+  },
+  "sincere": {
+   "pos": "adj",
+   "role": "真诚的",
+   "scene": "",
+   "links": []
+  },
+  "if1": {
+   "pos": "conj",
+   "role": "如果",
+   "scene": "",
+   "links": []
+  },
+  "you1": {
+   "pos": "pron",
+   "role": "你（泛指）",
+   "scene": "",
+   "links": []
+  },
+  "noidea": {
+   "pos": "phr",
+   "role": "一点不了解",
+   "scene": "",
+   "links": []
+  },
+  "subject": {
+   "pos": "phr",
+   "role": "关于一个话题",
+   "scene": "",
+   "links": []
+  },
+  "justsay": {
+   "pos": "verb",
+   "role": "就说",
+   "scene": "",
+   "links": []
+  },
+  "quote": {
+   "pos": "phr",
+   "role": "“我对它不太了解。”",
+   "scene": "",
+   "links": []
+  },
+  "if2": {
+   "pos": "conj",
+   "role": "如果",
+   "scene": "",
+   "links": []
+  },
+  "you2": {
+   "pos": "pron",
+   "role": "你（泛指）",
+   "scene": "",
+   "links": []
+  },
+  "want": {
+   "pos": "verb",
+   "role": "想要",
+   "scene": "",
+   "links": []
+  },
+  "make": {
+   "pos": "verb",
+   "role": "让、使",
+   "scene": "",
+   "links": []
+  },
+  "person": {
+   "pos": "noun",
+   "role": "对方",
+   "scene": "",
+   "links": []
+  },
+  "happy": {
+   "pos": "adj",
+   "role": "开心的",
+   "scene": "",
+   "links": []
+  },
+  "mention": {
+   "pos": "verb",
+   "role": "提到",
+   "scene": "",
+   "links": []
+  },
+  "strong": {
+   "pos": "noun",
+   "role": "他或她的长处",
+   "scene": "",
+   "links": []
+  },
+  "but": {
+   "pos": "conj",
+   "role": "但是",
+   "scene": "",
+   "links": []
+  },
+  "dontjust": {
+   "pos": "phr",
+   "role": "不要只是",
+   "scene": "",
+   "links": []
+  },
+  "pretend": {
+   "pos": "verb",
+   "role": "假装",
+   "scene": "",
+   "links": []
+  },
+  "nice": {
+   "pos": "phr",
+   "role": "很友好、客气",
+   "scene": "",
+   "links": []
+  },
+  "because": {
+   "pos": "conj",
+   "role": "因为",
+   "scene": "",
+   "links": []
+  },
+  "people": {
+   "pos": "noun",
+   "role": "人们",
+   "scene": "",
+   "links": []
+  },
+  "findout": {
+   "pos": "verb",
+   "role": "能看出来、发现",
+   "scene": "",
+   "links": []
+  },
+  "you3": {
+   "pos": "pron",
+   "role": "你（泛指）",
+   "scene": "",
+   "links": []
+  },
+  "arenot": {
+   "pos": "aux",
+   "role": "不是（正在）",
+   "scene": "",
+   "links": []
+  },
+  "truth": {
+   "pos": "phr",
+   "role": "说实话",
+   "scene": "",
+   "links": []
+  }
+ },
+ "p5": {
+  "no4": {
+   "pos": "num",
+   "role": "第四条",
+   "scene": "",
+   "links": []
+  },
+  "pay": {
+   "pos": "phr",
+   "role": "注意",
+   "scene": "",
+   "links": []
+  },
+  "body": {
+   "pos": "noun",
+   "role": "你的肢体语言",
+   "scene": "",
+   "links": []
+  },
+  "sometimes": {
+   "pos": "adv",
+   "role": "有时",
+   "scene": "",
+   "links": []
+  },
+  "itis": {
+   "pos": "phr",
+   "role": "它是（指肢体语言）",
+   "scene": "",
+   "links": []
+  },
+  "asas": {
+   "pos": "phr",
+   "role": "和……一样重要",
+   "scene": "",
+   "links": []
+  },
+  "words": {
+   "pos": "noun",
+   "role": "你说的话",
+   "scene": "",
+   "links": []
+  },
+  "dont": {
+   "pos": "phr",
+   "role": "不要紧张",
+   "scene": "",
+   "links": []
+  },
+  "stand": {
+   "pos": "phr",
+   "role": "站直",
+   "scene": "",
+   "links": []
+  },
+  "smile": {
+   "pos": "verb",
+   "role": "微笑",
+   "scene": "",
+   "links": []
+  },
+  "and": {
+   "pos": "conj",
+   "role": "并且",
+   "scene": "",
+   "links": []
+  },
+  "beyou": {
+   "pos": "phr",
+   "role": "做你自己",
+   "scene": "",
+   "links": []
+  },
+  "have": {
+   "pos": "phr",
+   "role": "你有很多",
+   "scene": "",
+   "links": []
+  },
+  "offer": {
+   "pos": "verb",
+   "role": "可以拿出来、贡献的",
+   "scene": "",
+   "links": []
+  },
+  "if": {
+   "pos": "conj",
+   "role": "如果",
+   "scene": "",
+   "links": []
+  },
+  "you1": {
+   "pos": "pron",
+   "role": "你（泛指）",
+   "scene": "",
+   "links": []
+  },
+  "really": {
+   "pos": "adv",
+   "role": "真正地",
+   "scene": "",
+   "links": []
+  },
+  "workat": {
+   "pos": "phr",
+   "role": "在改善交谈这件事上下功夫",
+   "scene": "",
+   "links": []
+  },
+  "you2": {
+   "pos": "pron",
+   "role": "你（泛指）",
+   "scene": "",
+   "links": []
+  },
+  "willfind": {
+   "pos": "verb",
+   "role": "会发现",
+   "scene": "",
+   "links": []
+  },
+  "having": {
+   "pos": "noun",
+   "role": "和人谈话",
+   "scene": "",
+   "links": []
+  },
+  "easier": {
+   "pos": "adj",
+   "role": "容易得多",
+   "scene": "",
+   "links": []
+  }
+ }
+}

@@ -1,0 +1,3106 @@
+{
+ "p1": {
+  "0": {
+   "w": "My",
+   "pos": "det",
+   "posL": "Possessive determiner · 形容词性物主代词",
+   "ipa": "/maɪ/",
+   "mean": "我的",
+   "se": "限定词",
+   "lk": [
+    [
+     1,
+     "subject · 主语"
+    ]
+   ]
+  },
+  "1": {
+   "w": "birthday",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/ˈbɜːθdeɪ/",
+   "mean": "生日",
+   "se": "主语",
+   "lk": [
+    [
+     0,
+     "determiner · 限定词"
+    ],
+    [
+     2,
+     "linking verb · 系动词"
+    ]
+   ],
+   "wb": "birth（出生）+ day（日子）→ birthday"
+  },
+  "2": {
+   "w": "is",
+   "pos": "verb",
+   "posL": "Linking Verb · 系动词（be 的第三人称单数）",
+   "ipa": "/ɪz/",
+   "mean": "是",
+   "se": "系动词",
+   "lk": [
+    [
+     1,
+     "subject · 主语"
+    ],
+    [
+     3,
+     "predicative · 表语",
+     "on 13th June",
+     "表语"
+    ]
+   ]
+  },
+  "3": {
+   "w": "on",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/ɒn/",
+   "mean": "在（某一天）",
+   "se": "介词",
+   "lk": [
+    [
+     1,
+     "subject · 主语"
+    ],
+    [
+     5,
+     "object of a preposition · 介词宾语",
+     "13th June"
+    ]
+   ],
+   "ch": "on + 具体某一天：on 13th June 在 6 月 13 日"
+  },
+  "4": {
+   "w": "13th",
+   "pos": "num",
+   "posL": "Ordinal Number · 序数词",
+   "ipa": "thirteenth /ˌθɜːˈtiːnθ/",
+   "mean": "第十三（13 日）",
+   "se": "定语",
+   "lk": [
+    [
+     3,
+     "preposition · 介词"
+    ]
+   ],
+   "ch": "on 13th June 在 6 月 13 日",
+   "wb": "13 + th → 13th，读 thirteenth；英式写法日在前、月在后"
+  },
+  "5": {
+   "w": "June.",
+   "pos": "noun",
+   "posL": "Proper Noun · 专有名词（月份）",
+   "ipa": "/dʒuːn/",
+   "mean": "六月",
+   "se": "介词宾语",
+   "lk": [
+    [
+     3,
+     "preposition · 介词"
+    ]
+   ],
+   "ch": "on 13th June 在 6 月 13 日",
+   "wb": "月份名首字母大写"
+  },
+  "6": {
+   "w": "On",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/ɒn/",
+   "mean": "在（那天）",
+   "se": "介词",
+   "lk": [
+    [
+     11,
+     "predicate · 谓语"
+    ],
+    [
+     8,
+     "object of a preposition · 介词宾语",
+     "that day"
+    ]
+   ],
+   "ch": "on that day 在那一天"
+  },
+  "7": {
+   "w": "that",
+   "pos": "det",
+   "posL": "Demonstrative · 指示限定词",
+   "ipa": "/ðæt/",
+   "mean": "那（一天）",
+   "se": "限定词",
+   "lk": [
+    [
+     8,
+     "object of a preposition · 介词宾语"
+    ]
+   ],
+   "ch": "on that day 在那一天"
+  },
+  "8": {
+   "w": "day,",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/deɪ/",
+   "mean": "天；日子",
+   "se": "介词宾语",
+   "lk": [
+    [
+     6,
+     "preposition · 介词"
+    ],
+    [
+     5,
+     "referent · 指代对象",
+     "13th June"
+    ]
+   ],
+   "ch": "on that day 在那一天（指 6 月 13 日）"
+  },
+  "9": {
+   "w": "I",
+   "pos": "pron",
+   "posL": "Personal Pronoun · 人称代词（主格）",
+   "ipa": "/aɪ/",
+   "mean": "我（于小明）",
+   "se": "主语",
+   "lk": [
+    [
+     11,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "10": {
+   "w": "always",
+   "pos": "adv",
+   "posL": "Adverb of Frequency · 频度副词",
+   "ipa": "/ˈɔːlweɪz/",
+   "mean": "总是",
+   "se": "状语",
+   "lk": [
+    [
+     11,
+     "predicate · 谓语"
+    ]
+   ],
+   "wb": "频度副词放在实义动词前：always eat"
+  },
+  "11": {
+   "w": "eat",
+   "pos": "verb",
+   "posL": "Verb (Base) · 动词原形",
+   "ipa": "/iːt/",
+   "mean": "吃",
+   "se": "谓语",
+   "lk": [
+    [
+     9,
+     "subject · 主语"
+    ],
+    [
+     13,
+     "object · 宾语",
+     "birthday noodles"
+    ]
+   ],
+   "ch": "eat birthday noodles 吃长寿面"
+  },
+  "12": {
+   "w": "birthday",
+   "pos": "noun",
+   "posL": "Noun as Modifier · 名词作定语",
+   "ipa": "/ˈbɜːθdeɪ/",
+   "mean": "生日（的）",
+   "se": "定语",
+   "lk": [
+    [
+     13,
+     "object · 宾语"
+    ]
+   ],
+   "ch": "birthday noodles 生日面（长寿面）"
+  },
+  "13": {
+   "w": "noodles",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 名词复数",
+   "ipa": "/ˈnuːdlz/",
+   "mean": "面条",
+   "se": "宾语",
+   "lk": [
+    [
+     11,
+     "predicate · 谓语"
+    ],
+    [
+     12,
+     "attribute · 定语"
+    ],
+    [
+     14,
+     "attribute · 定语",
+     "with eggs",
+     "定语"
+    ]
+   ],
+   "ch": "birthday noodles 生日面（长寿面）",
+   "wb": "noodle + -s → noodles"
+  },
+  "14": {
+   "w": "with",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/wɪð/",
+   "mean": "加有；带着",
+   "se": "介词",
+   "lk": [
+    [
+     13,
+     "object · 宾语",
+     "birthday noodles"
+    ],
+    [
+     15,
+     "object of a preposition · 介词宾语"
+    ]
+   ],
+   "ch": "noodles with eggs 加了鸡蛋的面条"
+  },
+  "15": {
+   "w": "eggs.",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 名词复数",
+   "ipa": "/eɡz/",
+   "mean": "鸡蛋",
+   "se": "介词宾语",
+   "lk": [
+    [
+     14,
+     "preposition · 介词"
+    ]
+   ],
+   "wb": "egg + -s → eggs"
+  },
+  "16": {
+   "w": "Long",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/lɒŋ/",
+   "mean": "长的",
+   "se": "定语",
+   "lk": [
+    [
+     17,
+     "subject · 主语"
+    ]
+   ],
+   "ch": "long noodles 长面条"
+  },
+  "17": {
+   "w": "noodles",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 名词复数",
+   "ipa": "/ˈnuːdlz/",
+   "mean": "面条",
+   "se": "主语",
+   "lk": [
+    [
+     16,
+     "attribute · 定语"
+    ],
+    [
+     18,
+     "linking verb · 系动词"
+    ],
+    [
+     20,
+     "predicative · 表语",
+     "a symbol"
+    ]
+   ]
+  },
+  "18": {
+   "w": "are",
+   "pos": "verb",
+   "posL": "Linking Verb · 系动词（be 的复数形式）",
+   "ipa": "/ɑː(r)/",
+   "mean": "是",
+   "se": "系动词",
+   "lk": [
+    [
+     17,
+     "subject · 主语"
+    ],
+    [
+     20,
+     "predicative · 表语",
+     "a symbol"
+    ]
+   ]
+  },
+  "19": {
+   "w": "a",
+   "pos": "det",
+   "posL": "Indefinite Article · 不定冠词",
+   "ipa": "/ə/",
+   "mean": "一个",
+   "se": "冠词",
+   "lk": [
+    [
+     20,
+     "predicative · 表语"
+    ]
+   ],
+   "ch": "a symbol of …  ……的象征"
+  },
+  "20": {
+   "w": "symbol",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/ˈsɪmbl/",
+   "mean": "象征；标志",
+   "se": "表语",
+   "lk": [
+    [
+     18,
+     "linking verb · 系动词"
+    ],
+    [
+     21,
+     "preposition · 介词"
+    ],
+    [
+     23,
+     "object of a preposition · 介词宾语",
+     "long life"
+    ]
+   ],
+   "ch": "a symbol of …  ……的象征"
+  },
+  "21": {
+   "w": "of",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/əv/",
+   "mean": "……的",
+   "se": "介词",
+   "lk": [
+    [
+     20,
+     "predicative · 表语"
+    ],
+    [
+     23,
+     "object of a preposition · 介词宾语",
+     "long life"
+    ]
+   ],
+   "ch": "a symbol of …  ……的象征"
+  },
+  "22": {
+   "w": "long",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/lɒŋ/",
+   "mean": "长的",
+   "se": "定语",
+   "lk": [
+    [
+     23,
+     "object of a preposition · 介词宾语"
+    ]
+   ],
+   "ch": "long life 长寿"
+  },
+  "23": {
+   "w": "life.",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/laɪf/",
+   "mean": "生命；寿命",
+   "se": "介词宾语",
+   "lk": [
+    [
+     21,
+     "preposition · 介词"
+    ],
+    [
+     22,
+     "attribute · 定语"
+    ]
+   ],
+   "ch": "long life 长寿"
+  },
+  "24": {
+   "w": "Every",
+   "pos": "det",
+   "posL": "Determiner · 限定词",
+   "ipa": "/ˈevri/",
+   "mean": "每一",
+   "se": "限定词",
+   "lk": [
+    [
+     25,
+     "time adverbial · 时间状语"
+    ]
+   ],
+   "ch": "every year 每年"
+  },
+  "25": {
+   "w": "year,",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/jɪə(r)/",
+   "mean": "年",
+   "se": "时间状语",
+   "lk": [
+    [
+     24,
+     "determiner · 限定词"
+    ],
+    [
+     30,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "every year 每年"
+  },
+  "26": {
+   "w": "my",
+   "pos": "det",
+   "posL": "Possessive determiner · 形容词性物主代词",
+   "ipa": "/maɪ/",
+   "mean": "我的",
+   "se": "限定词",
+   "lk": [
+    [
+     27,
+     "subject · 主语"
+    ]
+   ]
+  },
+  "27": {
+   "w": "family",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/ˈfæməli/",
+   "mean": "家人；家庭",
+   "se": "主语",
+   "lk": [
+    [
+     26,
+     "determiner · 限定词"
+    ],
+    [
+     29,
+     "subject · 主语"
+    ],
+    [
+     30,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "my family and I 我和家人（说到自己和别人，I 放在后面）"
+  },
+  "28": {
+   "w": "and",
+   "pos": "conj",
+   "posL": "Conjunction · 连词",
+   "ipa": "/ənd/",
+   "mean": "和",
+   "se": "连词",
+   "lk": [
+    [
+     27,
+     "subject · 主语"
+    ],
+    [
+     29,
+     "subject · 主语"
+    ]
+   ],
+   "ch": "my family and I 我和家人"
+  },
+  "29": {
+   "w": "I",
+   "pos": "pron",
+   "posL": "Personal Pronoun · 人称代词（主格）",
+   "ipa": "/aɪ/",
+   "mean": "我",
+   "se": "主语",
+   "lk": [
+    [
+     27,
+     "subject · 主语"
+    ],
+    [
+     30,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "my family and I 我和家人（说到自己和别人，I 放在后面）"
+  },
+  "30": {
+   "w": "take",
+   "pos": "verb",
+   "posL": "Verb (Base) · 动词原形",
+   "ipa": "/teɪk/",
+   "mean": "拍（照片）",
+   "se": "谓语",
+   "lk": [
+    [
+     29,
+     "subject · 主语"
+    ],
+    [
+     32,
+     "object · 宾语",
+     "a photo"
+    ]
+   ],
+   "ch": "take a photo 拍照"
+  },
+  "31": {
+   "w": "a",
+   "pos": "det",
+   "posL": "Indefinite Article · 不定冠词",
+   "ipa": "/ə/",
+   "mean": "一张",
+   "se": "冠词",
+   "lk": [
+    [
+     32,
+     "object · 宾语"
+    ]
+   ],
+   "ch": "take a photo 拍照"
+  },
+  "32": {
+   "w": "photo",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/ˈfəʊtəʊ/",
+   "mean": "照片",
+   "se": "宾语",
+   "lk": [
+    [
+     30,
+     "predicate · 谓语"
+    ],
+    [
+     31,
+     "article · 冠词"
+    ]
+   ],
+   "ch": "take a photo 拍照",
+   "wb": "复数 photos"
+  },
+  "33": {
+   "w": "together",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/təˈɡeðə(r)/",
+   "mean": "一起",
+   "se": "方式状语",
+   "lk": [
+    [
+     30,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "34": {
+   "w": "under",
+   "pos": "prep",
+   "posL": "Preposition of Place · 方位介词",
+   "ipa": "/ˈʌndə(r)/",
+   "mean": "在……下面",
+   "se": "介词",
+   "lk": [
+    [
+     37,
+     "object of a preposition · 介词宾语",
+     "the big tree"
+    ],
+    [
+     30,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "under the big tree 在大树下"
+  },
+  "35": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Definite Article · 定冠词",
+   "ipa": "/ðə/",
+   "mean": "那（棵）",
+   "se": "冠词",
+   "lk": [
+    [
+     37,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "36": {
+   "w": "big",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/bɪɡ/",
+   "mean": "大的",
+   "se": "定语",
+   "lk": [
+    [
+     37,
+     "object of a preposition · 介词宾语"
+    ]
+   ],
+   "ch": "the big tree 那棵大树"
+  },
+  "37": {
+   "w": "tree",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/triː/",
+   "mean": "树",
+   "se": "介词宾语",
+   "lk": [
+    [
+     34,
+     "preposition · 介词"
+    ],
+    [
+     36,
+     "attribute · 定语"
+    ],
+    [
+     38,
+     "attribute · 定语",
+     "in our village",
+     "定语"
+    ]
+   ],
+   "ch": "under the big tree 在大树下"
+  },
+  "38": {
+   "w": "in",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/ɪn/",
+   "mean": "在……里",
+   "se": "介词",
+   "lk": [
+    [
+     40,
+     "object of a preposition · 介词宾语",
+     "our village"
+    ],
+    [
+     37,
+     "object of a preposition · 介词宾语"
+    ]
+   ],
+   "ch": "in our village 在我们村里"
+  },
+  "39": {
+   "w": "our",
+   "pos": "det",
+   "posL": "Possessive determiner · 形容词性物主代词",
+   "ipa": "/ˈaʊə(r)/",
+   "mean": "我们的",
+   "se": "限定词",
+   "lk": [
+    [
+     40,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "40": {
+   "w": "village.",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/ˈvɪlɪdʒ/",
+   "mean": "村子；村庄",
+   "se": "介词宾语",
+   "lk": [
+    [
+     38,
+     "preposition · 介词"
+    ],
+    [
+     39,
+     "determiner · 限定词"
+    ]
+   ],
+   "ch": "in our village 在我们村里"
+  },
+  "41": {
+   "w": "I",
+   "pos": "pron",
+   "posL": "Personal Pronoun · 人称代词（主格）",
+   "ipa": "/aɪ/",
+   "mean": "我",
+   "se": "主语",
+   "lk": [
+    [
+     42,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "42": {
+   "w": "like",
+   "pos": "verb",
+   "posL": "Verb (Base) · 动词原形",
+   "ipa": "/laɪk/",
+   "mean": "喜欢",
+   "se": "谓语",
+   "lk": [
+    [
+     41,
+     "subject · 主语"
+    ],
+    [
+     43,
+     "object · 宾语",
+     "taking photos"
+    ]
+   ],
+   "ch": "like doing sth. 喜欢做某事"
+  },
+  "43": {
+   "w": "taking",
+   "pos": "verb",
+   "posL": "Gerund · 动名词（-ing 形式）",
+   "ipa": "/ˈteɪkɪŋ/",
+   "mean": "拍（照）",
+   "se": "宾语",
+   "lk": [
+    [
+     42,
+     "predicate · 谓语"
+    ],
+    [
+     44,
+     "object · 宾语"
+    ]
+   ],
+   "ch": "take photos 拍照",
+   "wb": "take 去掉 e 加 -ing → taking"
+  },
+  "44": {
+   "w": "photos",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 名词复数",
+   "ipa": "/ˈfəʊtəʊz/",
+   "mean": "照片",
+   "se": "宾语",
+   "lk": [
+    [
+     43,
+     "object · 宾语"
+    ]
+   ],
+   "ch": "take photos 拍照",
+   "wb": "photo + -s → photos"
+  },
+  "45": {
+   "w": "because",
+   "pos": "conj",
+   "posL": "Conjunction · 连词",
+   "ipa": "/bɪˈkɒz/",
+   "mean": "因为",
+   "se": "连词",
+   "lk": [
+    [
+     42,
+     "predicate · 谓语"
+    ],
+    [
+     47,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "because 引出原因，回答 Why"
+  },
+  "46": {
+   "w": "they",
+   "pos": "pron",
+   "posL": "Personal Pronoun · 人称代词（主格）",
+   "ipa": "/ðeɪ/",
+   "mean": "它们（指照片）",
+   "se": "主语",
+   "lk": [
+    [
+     44,
+     "referent · 指代对象",
+     "photos"
+    ],
+    [
+     47,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "47": {
+   "w": "help",
+   "pos": "verb",
+   "posL": "Verb (Base) · 动词原形",
+   "ipa": "/help/",
+   "mean": "帮助",
+   "se": "谓语",
+   "lk": [
+    [
+     46,
+     "subject · 主语"
+    ],
+    [
+     48,
+     "object · 宾语"
+    ],
+    [
+     49,
+     "object complement · 宾语补足语"
+    ]
+   ],
+   "ch": "help sb. do sth. 帮助某人做某事"
+  },
+  "48": {
+   "w": "me",
+   "pos": "pron",
+   "posL": "Personal Pronoun · 人称代词（宾格）",
+   "ipa": "/miː/",
+   "mean": "我",
+   "se": "宾语",
+   "lk": [
+    [
+     47,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "help me remember 帮我记住"
+  },
+  "49": {
+   "w": "remember",
+   "pos": "verb",
+   "posL": "Verb (Base) · 动词原形",
+   "ipa": "/rɪˈmembə(r)/",
+   "mean": "记住；想起",
+   "se": "宾语补足语",
+   "lk": [
+    [
+     47,
+     "predicate · 谓语"
+    ],
+    [
+     51,
+     "object · 宾语",
+     "fun times"
+    ]
+   ],
+   "ch": "help me remember 帮我记住"
+  },
+  "50": {
+   "w": "fun",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/fʌn/",
+   "mean": "快乐的；有趣的",
+   "se": "定语",
+   "lk": [
+    [
+     51,
+     "object · 宾语"
+    ]
+   ],
+   "ch": "fun times 快乐的时光"
+  },
+  "51": {
+   "w": "times",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 名词复数",
+   "ipa": "/taɪmz/",
+   "mean": "时光",
+   "se": "宾语",
+   "lk": [
+    [
+     49,
+     "object complement · 宾语补足语"
+    ],
+    [
+     50,
+     "attribute · 定语"
+    ]
+   ],
+   "ch": "fun times 快乐的时光",
+   "wb": "time 当“一段时光、经历”讲时可以用复数 times"
+  },
+  "52": {
+   "w": "with",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/wɪð/",
+   "mean": "和……一起",
+   "se": "介词",
+   "lk": [
+    [
+     51,
+     "object · 宾语",
+     "fun times",
+     "宾语"
+    ],
+    [
+     54,
+     "object of a preposition · 介词宾语",
+     "my family"
+    ]
+   ],
+   "ch": "with my family 和家人一起"
+  },
+  "53": {
+   "w": "my",
+   "pos": "det",
+   "posL": "Possessive determiner · 形容词性物主代词",
+   "ipa": "/maɪ/",
+   "mean": "我的",
+   "se": "限定词",
+   "lk": [
+    [
+     54,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "54": {
+   "w": "family.",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/ˈfæməli/",
+   "mean": "家人",
+   "se": "介词宾语",
+   "lk": [
+    [
+     52,
+     "preposition · 介词"
+    ],
+    [
+     53,
+     "determiner · 限定词"
+    ]
+   ],
+   "ch": "with my family 和家人一起"
+  },
+  "55": {
+   "w": "This",
+   "pos": "det",
+   "posL": "Demonstrative · 指示限定词",
+   "ipa": "/ðɪs/",
+   "mean": "这；今",
+   "se": "限定词",
+   "lk": [
+    [
+     56,
+     "time adverbial · 时间状语"
+    ]
+   ],
+   "ch": "this year 今年"
+  },
+  "56": {
+   "w": "year,",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/jɪə(r)/",
+   "mean": "年",
+   "se": "时间状语",
+   "lk": [
+    [
+     55,
+     "determiner · 限定词"
+    ],
+    [
+     58,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "this year 今年"
+  },
+  "57": {
+   "w": "I",
+   "pos": "pron",
+   "posL": "Personal Pronoun · 人称代词（主格）",
+   "ipa": "/aɪ/",
+   "mean": "我",
+   "se": "主语",
+   "lk": [
+    [
+     58,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "58": {
+   "w": "want",
+   "pos": "verb",
+   "posL": "Verb (Base) · 动词原形",
+   "ipa": "/wɒnt/",
+   "mean": "想要",
+   "se": "谓语",
+   "lk": [
+    [
+     57,
+     "subject · 主语"
+    ],
+    [
+     60,
+     "object · 宾语",
+     "to plant"
+    ]
+   ],
+   "ch": "want to do sth. 想要做某事"
+  },
+  "59": {
+   "w": "to",
+   "pos": "part",
+   "posL": "Infinitive Marker · 不定式符号",
+   "ipa": "/tə/",
+   "mean": "（不定式符号，不单独译）",
+   "se": "不定式",
+   "lk": [
+    [
+     60,
+     "object · 宾语"
+    ]
+   ],
+   "ch": "want to do sth. 想要做某事"
+  },
+  "60": {
+   "w": "plant",
+   "pos": "verb",
+   "posL": "Verb (Base) · 动词原形",
+   "ipa": "/plɑːnt/",
+   "mean": "种；栽",
+   "se": "宾语",
+   "lk": [
+    [
+     58,
+     "predicate · 谓语"
+    ],
+    [
+     63,
+     "object · 宾语",
+     "a small tree"
+    ]
+   ],
+   "ch": "plant a tree 种树",
+   "wb": "plant 作名词是“植物”"
+  },
+  "61": {
+   "w": "a",
+   "pos": "det",
+   "posL": "Indefinite Article · 不定冠词",
+   "ipa": "/ə/",
+   "mean": "一棵",
+   "se": "冠词",
+   "lk": [
+    [
+     63,
+     "object · 宾语"
+    ]
+   ]
+  },
+  "62": {
+   "w": "small",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/smɔːl/",
+   "mean": "小的",
+   "se": "定语",
+   "lk": [
+    [
+     63,
+     "object · 宾语"
+    ]
+   ],
+   "ch": "a small tree 一棵小树"
+  },
+  "63": {
+   "w": "tree",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/triː/",
+   "mean": "树",
+   "se": "宾语",
+   "lk": [
+    [
+     60,
+     "object · 宾语"
+    ],
+    [
+     62,
+     "attribute · 定语"
+    ]
+   ],
+   "ch": "plant a tree 种树"
+  },
+  "64": {
+   "w": "for",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/fə(r)/",
+   "mean": "为了（庆祝）",
+   "se": "介词",
+   "lk": [
+    [
+     60,
+     "object · 宾语"
+    ],
+    [
+     67,
+     "object of a preposition · 介词宾语",
+     "my 14th birthday"
+    ]
+   ],
+   "ch": "for my birthday 为我的生日"
+  },
+  "65": {
+   "w": "my",
+   "pos": "det",
+   "posL": "Possessive determiner · 形容词性物主代词",
+   "ipa": "/maɪ/",
+   "mean": "我的",
+   "se": "限定词",
+   "lk": [
+    [
+     67,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "66": {
+   "w": "14th",
+   "pos": "num",
+   "posL": "Ordinal Number · 序数词",
+   "ipa": "fourteenth /ˌfɔːˈtiːnθ/",
+   "mean": "第十四（个）",
+   "se": "定语",
+   "lk": [
+    [
+     67,
+     "object of a preposition · 介词宾语"
+    ]
+   ],
+   "ch": "my 14th birthday 我的 14 岁生日",
+   "wb": "14 + th → 14th，读 fourteenth；14th birthday 是 14 岁生日，13th June 是 6 月 13 日"
+  },
+  "67": {
+   "w": "birthday.",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/ˈbɜːθdeɪ/",
+   "mean": "生日",
+   "se": "介词宾语",
+   "lk": [
+    [
+     64,
+     "preposition · 介词"
+    ],
+    [
+     66,
+     "attribute · 定语"
+    ]
+   ],
+   "ch": "my 14th birthday 我的 14 岁生日"
+  },
+  "68": {
+   "w": "I’d",
+   "pos": "pron",
+   "posL": "Pronoun + Modal Verb · 代词 + 情态动词（I would 的缩写）",
+   "ipa": "/aɪd/",
+   "mean": "我想（I would）",
+   "se": "主语＋情态动词",
+   "lk": [
+    [
+     69,
+     "predicate · 谓语"
+    ],
+    [
+     71,
+     "object · 宾语",
+     "to watch"
+    ]
+   ],
+   "ch": "would like to do 想要做某事（比 want to 客气）",
+   "wb": "I’d = I would"
+  },
+  "69": {
+   "w": "like",
+   "pos": "verb",
+   "posL": "Verb (Base) · 动词原形",
+   "ipa": "/laɪk/",
+   "mean": "想要（would like）",
+   "se": "谓语",
+   "lk": [
+    [
+     68,
+     "subject + modal verb · 主语＋情态动词"
+    ],
+    [
+     71,
+     "object · 宾语",
+     "to watch"
+    ]
+   ],
+   "ch": "would like to do 想要做某事"
+  },
+  "70": {
+   "w": "to",
+   "pos": "part",
+   "posL": "Infinitive Marker · 不定式符号",
+   "ipa": "/tə/",
+   "mean": "（不定式符号，不单独译）",
+   "se": "不定式",
+   "lk": [
+    [
+     71,
+     "object · 宾语"
+    ]
+   ],
+   "ch": "would like to do 想要做某事"
+  },
+  "71": {
+   "w": "watch",
+   "pos": "verb",
+   "posL": "Verb (Base) · 动词原形",
+   "ipa": "/wɒtʃ/",
+   "mean": "看着",
+   "se": "宾语",
+   "lk": [
+    [
+     69,
+     "predicate · 谓语"
+    ],
+    [
+     72,
+     "object · 宾语"
+    ],
+    [
+     73,
+     "object complement · 宾语补足语"
+    ]
+   ],
+   "ch": "watch sth. grow 看着某物长大"
+  },
+  "72": {
+   "w": "it",
+   "pos": "pron",
+   "posL": "Personal Pronoun · 人称代词（宾格）",
+   "ipa": "/ɪt/",
+   "mean": "它（那棵小树）",
+   "se": "宾语",
+   "lk": [
+    [
+     71,
+     "object · 宾语"
+    ],
+    [
+     63,
+     "referent · 指代对象",
+     "tree"
+    ]
+   ]
+  },
+  "73": {
+   "w": "grow",
+   "pos": "verb",
+   "posL": "Verb (Base) · 动词原形",
+   "ipa": "/ɡrəʊ/",
+   "mean": "生长；长大",
+   "se": "宾语补足语",
+   "lk": [
+    [
+     71,
+     "object · 宾语"
+    ],
+    [
+     72,
+     "object · 宾语"
+    ]
+   ],
+   "ch": "watch it grow 看着它长大",
+   "wb": "过去式 grew"
+  },
+  "74": {
+   "w": "with",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/wɪð/",
+   "mean": "和……一起",
+   "se": "介词",
+   "lk": [
+    [
+     75,
+     "object of a preposition · 介词宾语"
+    ],
+    [
+     73,
+     "object complement · 宾语补足语"
+    ]
+   ],
+   "ch": "grow with me 和我一起长大"
+  },
+  "75": {
+   "w": "me.",
+   "pos": "pron",
+   "posL": "Personal Pronoun · 人称代词（宾格）",
+   "ipa": "/miː/",
+   "mean": "我",
+   "se": "介词宾语",
+   "lk": [
+    [
+     74,
+     "preposition · 介词"
+    ]
+   ],
+   "ch": "grow with me 和我一起长大"
+  },
+  "76": {
+   "w": "When",
+   "pos": "adv",
+   "posL": "Question Word · 疑问副词",
+   "ipa": "/wen/",
+   "mean": "什么时候",
+   "se": "表语",
+   "lk": [
+    [
+     77,
+     "linking verb · 系动词"
+    ],
+    [
+     79,
+     "subject · 主语",
+     "your birthday"
+    ]
+   ],
+   "ch": "When is your birthday? 你的生日是哪天？"
+  },
+  "77": {
+   "w": "is",
+   "pos": "verb",
+   "posL": "Linking Verb · 系动词（be 的第三人称单数）",
+   "ipa": "/ɪz/",
+   "mean": "是",
+   "se": "系动词",
+   "lk": [
+    [
+     79,
+     "subject · 主语",
+     "your birthday"
+    ]
+   ]
+  },
+  "78": {
+   "w": "your",
+   "pos": "det",
+   "posL": "Possessive determiner · 形容词性物主代词",
+   "ipa": "/jɔː(r)/",
+   "mean": "你的",
+   "se": "限定词",
+   "lk": [
+    [
+     79,
+     "subject · 主语"
+    ]
+   ]
+  },
+  "79": {
+   "w": "birthday?",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/ˈbɜːθdeɪ/",
+   "mean": "生日",
+   "se": "主语",
+   "lk": [
+    [
+     78,
+     "determiner · 限定词"
+    ],
+    [
+     77,
+     "linking verb · 系动词"
+    ]
+   ]
+  },
+  "80": {
+   "w": "How",
+   "pos": "adv",
+   "posL": "Question Word · 疑问副词",
+   "ipa": "/haʊ/",
+   "mean": "怎样；如何",
+   "se": "方式状语",
+   "lk": [
+    [
+     83,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "How do you …? 你怎样……？"
+  },
+  "81": {
+   "w": "do",
+   "pos": "aux",
+   "posL": "Auxiliary Verb · 助动词",
+   "ipa": "/duː/",
+   "mean": "（助动词，帮助构成疑问句，不译）",
+   "se": "助动词",
+   "lk": [
+    [
+     82,
+     "subject · 主语"
+    ],
+    [
+     83,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "How do you …? 你怎样……？"
+  },
+  "82": {
+   "w": "you",
+   "pos": "pron",
+   "posL": "Personal Pronoun · 人称代词（主格）",
+   "ipa": "/juː/",
+   "mean": "你",
+   "se": "主语",
+   "lk": [
+    [
+     83,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "83": {
+   "w": "celebrate",
+   "pos": "verb",
+   "posL": "Verb (Base) · 动词原形",
+   "ipa": "/ˈselɪbreɪt/",
+   "mean": "庆祝",
+   "se": "谓语",
+   "lk": [
+    [
+     81,
+     "auxiliary verb · 助动词"
+    ],
+    [
+     82,
+     "subject · 主语"
+    ],
+    [
+     84,
+     "object · 宾语"
+    ]
+   ],
+   "wb": "celebrate → celebration（庆祝，名词；标题 Celebrations 是它的复数）"
+  },
+  "84": {
+   "w": "it?",
+   "pos": "pron",
+   "posL": "Personal Pronoun · 人称代词（宾格）",
+   "ipa": "/ɪt/",
+   "mean": "它（你的生日）",
+   "se": "宾语",
+   "lk": [
+    [
+     83,
+     "predicate · 谓语"
+    ],
+    [
+     79,
+     "referent · 指代对象",
+     "birthday"
+    ]
+   ]
+  }
+ },
+ "p2": {
+  "0": {
+   "w": "It’s",
+   "pos": "pron",
+   "posL": "Pronoun + Verb · 代词 + 系动词（It is 的缩写）",
+   "ipa": "/ɪts/",
+   "mean": "……是（it 不译）",
+   "se": "形式主语＋系动词",
+   "lk": [
+    [
+     3,
+     "predicative · 表语",
+     "a great idea"
+    ],
+    [
+     5,
+     "real subject · 真正的主语",
+     "to plant"
+    ]
+   ],
+   "ch": "It’s a great idea to do …  做……是个好主意",
+   "wb": "It’s = It is；it 只占主语的位置，真正说的是后面的 to plant a tree"
+  },
+  "1": {
+   "w": "a",
+   "pos": "det",
+   "posL": "Indefinite Article · 不定冠词",
+   "ipa": "/ə/",
+   "mean": "一个",
+   "se": "冠词",
+   "lk": [
+    [
+     3,
+     "predicative · 表语"
+    ]
+   ]
+  },
+  "2": {
+   "w": "great",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/ɡreɪt/",
+   "mean": "极好的",
+   "se": "定语",
+   "lk": [
+    [
+     3,
+     "predicative · 表语"
+    ]
+   ],
+   "ch": "a great idea 一个好主意"
+  },
+  "3": {
+   "w": "idea",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/aɪˈdɪə/",
+   "mean": "主意；想法",
+   "se": "表语",
+   "lk": [
+    [
+     0,
+     "formal subject + linking verb · 形式主语＋系动词"
+    ],
+    [
+     2,
+     "attribute · 定语"
+    ]
+   ],
+   "ch": "a great idea 一个好主意"
+  },
+  "4": {
+   "w": "to",
+   "pos": "part",
+   "posL": "Infinitive Marker · 不定式符号",
+   "ipa": "/tə/",
+   "mean": "（不定式符号，不单独译）",
+   "se": "不定式",
+   "lk": [
+    [
+     5,
+     "real subject · 真正的主语"
+    ]
+   ],
+   "ch": "It’s … to do …  做……是……"
+  },
+  "5": {
+   "w": "plant",
+   "pos": "verb",
+   "posL": "Verb (Base) · 动词原形",
+   "ipa": "/plɑːnt/",
+   "mean": "种",
+   "se": "真正的主语",
+   "lk": [
+    [
+     0,
+     "formal subject + linking verb · 形式主语＋系动词"
+    ],
+    [
+     7,
+     "object · 宾语",
+     "a tree"
+    ]
+   ],
+   "ch": "plant a tree 种树"
+  },
+  "6": {
+   "w": "a",
+   "pos": "det",
+   "posL": "Indefinite Article · 不定冠词",
+   "ipa": "/ə/",
+   "mean": "一棵",
+   "se": "冠词",
+   "lk": [
+    [
+     7,
+     "object · 宾语"
+    ]
+   ]
+  },
+  "7": {
+   "w": "tree",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/triː/",
+   "mean": "树",
+   "se": "宾语",
+   "lk": [
+    [
+     5,
+     "real subject · 真正的主语"
+    ]
+   ],
+   "ch": "plant a tree 种树"
+  },
+  "8": {
+   "w": "for",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/fə(r)/",
+   "mean": "为了（庆祝）",
+   "se": "介词",
+   "lk": [
+    [
+     5,
+     "real subject · 真正的主语"
+    ],
+    [
+     10,
+     "object of a preposition · 介词宾语",
+     "your birthday"
+    ]
+   ],
+   "ch": "for your birthday 为你的生日"
+  },
+  "9": {
+   "w": "your",
+   "pos": "det",
+   "posL": "Possessive determiner · 形容词性物主代词",
+   "ipa": "/jɔː(r)/",
+   "mean": "你的（指于小明）",
+   "se": "限定词",
+   "lk": [
+    [
+     10,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "10": {
+   "w": "birthday!",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/ˈbɜːθdeɪ/",
+   "mean": "生日",
+   "se": "介词宾语",
+   "lk": [
+    [
+     8,
+     "preposition · 介词"
+    ],
+    [
+     9,
+     "determiner · 限定词"
+    ]
+   ],
+   "ch": "for your birthday 为你的生日"
+  },
+  "11": {
+   "w": "My",
+   "pos": "det",
+   "posL": "Possessive determiner · 形容词性物主代词",
+   "ipa": "/maɪ/",
+   "mean": "我的",
+   "se": "限定词",
+   "lk": [
+    [
+     12,
+     "subject · 主语"
+    ]
+   ]
+  },
+  "12": {
+   "w": "birthday",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/ˈbɜːθdeɪ/",
+   "mean": "生日",
+   "se": "主语",
+   "lk": [
+    [
+     11,
+     "determiner · 限定词"
+    ],
+    [
+     13,
+     "linking verb · 系动词"
+    ]
+   ]
+  },
+  "13": {
+   "w": "is",
+   "pos": "verb",
+   "posL": "Linking Verb · 系动词（be 的第三人称单数）",
+   "ipa": "/ɪz/",
+   "mean": "是",
+   "se": "系动词",
+   "lk": [
+    [
+     12,
+     "subject · 主语"
+    ],
+    [
+     14,
+     "predicative · 表语",
+     "on 28th July",
+     "表语"
+    ]
+   ]
+  },
+  "14": {
+   "w": "on",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/ɒn/",
+   "mean": "在（某一天）",
+   "se": "介词",
+   "lk": [
+    [
+     12,
+     "subject · 主语"
+    ],
+    [
+     16,
+     "object of a preposition · 介词宾语",
+     "28th July"
+    ]
+   ],
+   "ch": "on 28th July 在 7 月 28 日"
+  },
+  "15": {
+   "w": "28th",
+   "pos": "num",
+   "posL": "Ordinal Number · 序数词",
+   "ipa": "twenty-eighth /ˌtwentiˈeɪtθ/",
+   "mean": "第二十八（28 日）",
+   "se": "定语",
+   "lk": [
+    [
+     14,
+     "preposition · 介词"
+    ]
+   ],
+   "ch": "on 28th July 在 7 月 28 日",
+   "wb": "28 + th → 28th，读 twenty-eighth"
+  },
+  "16": {
+   "w": "July.",
+   "pos": "noun",
+   "posL": "Proper Noun · 专有名词（月份）",
+   "ipa": "/dʒuˈlaɪ/",
+   "mean": "七月",
+   "se": "介词宾语",
+   "lk": [
+    [
+     14,
+     "preposition · 介词"
+    ]
+   ],
+   "ch": "on 28th July 在 7 月 28 日",
+   "wb": "月份名首字母大写"
+  },
+  "17": {
+   "w": "I",
+   "pos": "pron",
+   "posL": "Personal Pronoun · 人称代词（主格）",
+   "ipa": "/aɪ/",
+   "mean": "我（朱迪）",
+   "se": "主语",
+   "lk": [
+    [
+     19,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "18": {
+   "w": "usually",
+   "pos": "adv",
+   "posL": "Adverb of Frequency · 频度副词",
+   "ipa": "/ˈjuːʒuəli/",
+   "mean": "通常",
+   "se": "状语",
+   "lk": [
+    [
+     19,
+     "predicate · 谓语"
+    ]
+   ],
+   "wb": "usual（通常的）+ -ly → usually"
+  },
+  "19": {
+   "w": "have",
+   "pos": "verb",
+   "posL": "Verb (Base) · 动词原形",
+   "ipa": "/hæv/",
+   "mean": "举行；开（派对）",
+   "se": "谓语",
+   "lk": [
+    [
+     17,
+     "subject · 主语"
+    ],
+    [
+     21,
+     "object · 宾语",
+     "a party"
+    ]
+   ],
+   "ch": "have a party 开派对"
+  },
+  "20": {
+   "w": "a",
+   "pos": "det",
+   "posL": "Indefinite Article · 不定冠词",
+   "ipa": "/ə/",
+   "mean": "一个",
+   "se": "冠词",
+   "lk": [
+    [
+     21,
+     "object · 宾语"
+    ]
+   ]
+  },
+  "21": {
+   "w": "party",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/ˈpɑːti/",
+   "mean": "派对；聚会",
+   "se": "宾语",
+   "lk": [
+    [
+     19,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "have a party 开派对",
+   "wb": "复数 parties"
+  },
+  "22": {
+   "w": "with",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/wɪð/",
+   "mean": "和……一起",
+   "se": "介词",
+   "lk": [
+    [
+     19,
+     "predicate · 谓语"
+    ],
+    [
+     24,
+     "object of a preposition · 介词宾语",
+     "my friends"
+    ]
+   ],
+   "ch": "with my friends 和朋友们一起"
+  },
+  "23": {
+   "w": "my",
+   "pos": "det",
+   "posL": "Possessive determiner · 形容词性物主代词",
+   "ipa": "/maɪ/",
+   "mean": "我的",
+   "se": "限定词",
+   "lk": [
+    [
+     24,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "24": {
+   "w": "friends",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 名词复数",
+   "ipa": "/frendz/",
+   "mean": "朋友们",
+   "se": "介词宾语",
+   "lk": [
+    [
+     22,
+     "preposition · 介词"
+    ],
+    [
+     23,
+     "determiner · 限定词"
+    ]
+   ],
+   "wb": "friend + -s → friends"
+  },
+  "25": {
+   "w": "to",
+   "pos": "part",
+   "posL": "Infinitive Marker · 不定式符号",
+   "ipa": "/tə/",
+   "mean": "（不定式符号，这里表示目的）",
+   "se": "不定式",
+   "lk": [
+    [
+     26,
+     "purpose adverbial · 目的状语"
+    ]
+   ],
+   "ch": "to celebrate 为了庆祝"
+  },
+  "26": {
+   "w": "celebrate.",
+   "pos": "verb",
+   "posL": "Verb (Base) · 动词原形",
+   "ipa": "/ˈselɪbreɪt/",
+   "mean": "庆祝",
+   "se": "目的状语",
+   "lk": [
+    [
+     19,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "have a party to celebrate 开个派对来庆祝"
+  },
+  "27": {
+   "w": "My",
+   "pos": "det",
+   "posL": "Possessive determiner · 形容词性物主代词",
+   "ipa": "/maɪ/",
+   "mean": "我的",
+   "se": "限定词",
+   "lk": [
+    [
+     28,
+     "subject · 主语"
+    ]
+   ]
+  },
+  "28": {
+   "w": "mother",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/ˈmʌðə(r)/",
+   "mean": "妈妈；母亲",
+   "se": "主语",
+   "lk": [
+    [
+     27,
+     "determiner · 限定词"
+    ],
+    [
+     30,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "29": {
+   "w": "always",
+   "pos": "adv",
+   "posL": "Adverb of Frequency · 频度副词",
+   "ipa": "/ˈɔːlweɪz/",
+   "mean": "总是",
+   "se": "状语",
+   "lk": [
+    [
+     30,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "30": {
+   "w": "makes",
+   "pos": "verb",
+   "posL": "Verb (3rd Person Singular) · 动词第三人称单数",
+   "ipa": "/meɪks/",
+   "mean": "做；制作",
+   "se": "谓语",
+   "lk": [
+    [
+     28,
+     "subject · 主语"
+    ],
+    [
+     34,
+     "object · 宾语",
+     "cake"
+    ]
+   ],
+   "ch": "make a cake 做蛋糕",
+   "wb": "make + -s（主语 my mother 是第三人称单数）"
+  },
+  "31": {
+   "w": "my",
+   "pos": "det",
+   "posL": "Possessive determiner · 形容词性物主代词",
+   "ipa": "/maɪ/",
+   "mean": "我的",
+   "se": "限定词",
+   "lk": [
+    [
+     34,
+     "object · 宾语"
+    ]
+   ]
+  },
+  "32": {
+   "w": "favourite",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/ˈfeɪvərɪt/",
+   "mean": "最喜欢的",
+   "se": "定语",
+   "lk": [
+    [
+     34,
+     "object · 宾语"
+    ]
+   ],
+   "wb": "英式拼写 favourite，美式拼写 favorite"
+  },
+  "33": {
+   "w": "chocolate",
+   "pos": "noun",
+   "posL": "Noun as Modifier · 名词作定语",
+   "ipa": "/ˈtʃɒklət/",
+   "mean": "巧克力（的）",
+   "se": "定语",
+   "lk": [
+    [
+     34,
+     "object · 宾语"
+    ]
+   ],
+   "ch": "chocolate cake 巧克力蛋糕"
+  },
+  "34": {
+   "w": "cake.",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/keɪk/",
+   "mean": "蛋糕",
+   "se": "宾语",
+   "lk": [
+    [
+     30,
+     "predicate · 谓语"
+    ],
+    [
+     32,
+     "attribute · 定语"
+    ],
+    [
+     33,
+     "attribute · 定语"
+    ]
+   ],
+   "ch": "chocolate cake 巧克力蛋糕"
+  },
+  "35": {
+   "w": "Everyone",
+   "pos": "pron",
+   "posL": "Indefinite Pronoun · 不定代词",
+   "ipa": "/ˈevriwʌn/",
+   "mean": "每个人；大家",
+   "se": "主语",
+   "lk": [
+    [
+     36,
+     "predicate · 谓语"
+    ]
+   ],
+   "wb": "every + one；作主语时动词用单数：Everyone sings"
+  },
+  "36": {
+   "w": "sings",
+   "pos": "verb",
+   "posL": "Verb (3rd Person Singular) · 动词第三人称单数",
+   "ipa": "/sɪŋz/",
+   "mean": "唱",
+   "se": "谓语",
+   "lk": [
+    [
+     35,
+     "subject · 主语"
+    ],
+    [
+     40,
+     "object · 宾语",
+     "the Happy Birthday song"
+    ]
+   ],
+   "ch": "sing a song 唱歌",
+   "wb": "sing + -s（主语 everyone 当单数）"
+  },
+  "37": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Definite Article · 定冠词",
+   "ipa": "/ðə/",
+   "mean": "那首",
+   "se": "冠词",
+   "lk": [
+    [
+     40,
+     "object · 宾语"
+    ]
+   ]
+  },
+  "38": {
+   "w": "“Happy",
+   "pos": "noun",
+   "posL": "Proper Noun (Song Title) · 专有名词（歌名）",
+   "ipa": "/ˈhæpi ˈbɜːθdeɪ/",
+   "mean": "《生日快乐》（歌名）",
+   "se": "定语",
+   "lk": [
+    [
+     40,
+     "object · 宾语"
+    ]
+   ],
+   "ch": "the “Happy Birthday” song 《生日快乐》歌",
+   "wb": "引号里是歌名，像名字一样修饰 song",
+   "grp": [
+    38,
+    39
+   ],
+   "head": "Happy Birthday"
+  },
+  "39": {
+   "w": "Birthday”",
+   "pos": "noun",
+   "posL": "Proper Noun (Song Title) · 专有名词（歌名）",
+   "ipa": "/ˈhæpi ˈbɜːθdeɪ/",
+   "mean": "《生日快乐》（歌名）",
+   "se": "定语",
+   "lk": [
+    [
+     40,
+     "object · 宾语"
+    ]
+   ],
+   "ch": "the “Happy Birthday” song 《生日快乐》歌",
+   "wb": "引号里是歌名，像名字一样修饰 song",
+   "grp": [
+    38,
+    39
+   ],
+   "head": "Happy Birthday"
+  },
+  "40": {
+   "w": "song,",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/sɒŋ/",
+   "mean": "歌",
+   "se": "宾语",
+   "lk": [
+    [
+     36,
+     "predicate · 谓语"
+    ],
+    [
+     38,
+     "attribute · 定语",
+     "Happy Birthday"
+    ]
+   ]
+  },
+  "41": {
+   "w": "and",
+   "pos": "conj",
+   "posL": "Conjunction · 连词",
+   "ipa": "/ənd/",
+   "mean": "并且；然后",
+   "se": "连词",
+   "lk": [
+    [
+     36,
+     "predicate · 谓语"
+    ],
+    [
+     44,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "42": {
+   "w": "then",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/ðen/",
+   "mean": "然后",
+   "se": "时间状语",
+   "lk": [
+    [
+     44,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "and then 然后"
+  },
+  "43": {
+   "w": "I",
+   "pos": "pron",
+   "posL": "Personal Pronoun · 人称代词（主格）",
+   "ipa": "/aɪ/",
+   "mean": "我",
+   "se": "主语",
+   "lk": [
+    [
+     44,
+     "predicate · 谓语"
+    ],
+    [
+     48,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "44": {
+   "w": "make",
+   "pos": "verb",
+   "posL": "Verb (Base) · 动词原形",
+   "ipa": "/meɪk/",
+   "mean": "许（愿）",
+   "se": "谓语",
+   "lk": [
+    [
+     43,
+     "subject · 主语"
+    ],
+    [
+     46,
+     "object · 宾语"
+    ]
+   ],
+   "ch": "make a wish 许愿"
+  },
+  "45": {
+   "w": "a",
+   "pos": "det",
+   "posL": "Indefinite Article · 不定冠词",
+   "ipa": "/ə/",
+   "mean": "一个",
+   "se": "冠词",
+   "lk": [
+    [
+     46,
+     "object · 宾语"
+    ]
+   ],
+   "ch": "make a wish 许愿"
+  },
+  "46": {
+   "w": "wish",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/wɪʃ/",
+   "mean": "愿望",
+   "se": "宾语",
+   "lk": [
+    [
+     44,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "make a wish 许愿",
+   "wb": "wish 也可作动词：I wish … 我希望……"
+  },
+  "47": {
+   "w": "and",
+   "pos": "conj",
+   "posL": "Conjunction · 连词",
+   "ipa": "/ənd/",
+   "mean": "然后；并且",
+   "se": "连词",
+   "lk": [
+    [
+     44,
+     "predicate · 谓语"
+    ],
+    [
+     48,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "48": {
+   "w": "blow",
+   "pos": "verb",
+   "posL": "Verb (Base) · 动词原形",
+   "ipa": "/bləʊ/",
+   "mean": "吹",
+   "se": "谓语",
+   "lk": [
+    [
+     43,
+     "subject · 主语"
+    ],
+    [
+     49,
+     "particle · 小品词"
+    ],
+    [
+     51,
+     "object · 宾语",
+     "the candles"
+    ]
+   ],
+   "ch": "blow out 吹灭",
+   "wb": "过去式 blew"
+  },
+  "49": {
+   "w": "out",
+   "pos": "adv",
+   "posL": "Adverb (Particle) · 副词（小品词）",
+   "ipa": "/aʊt/",
+   "mean": "（吹）灭",
+   "se": "小品词",
+   "lk": [
+    [
+     48,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "blow out 吹灭（out 和 blow 连成一个短语动词，不能省）"
+  },
+  "50": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Definite Article · 定冠词",
+   "ipa": "/ðə/",
+   "mean": "那些",
+   "se": "冠词",
+   "lk": [
+    [
+     51,
+     "object · 宾语"
+    ]
+   ]
+  },
+  "51": {
+   "w": "candles.",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 名词复数",
+   "ipa": "/ˈkændlz/",
+   "mean": "蜡烛",
+   "se": "宾语",
+   "lk": [
+    [
+     48,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "blow out the candles 吹灭蜡烛",
+   "wb": "candle + -s → candles"
+  },
+  "52": {
+   "w": "Next,",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/nekst/",
+   "mean": "接下来；然后",
+   "se": "时间状语",
+   "lk": [
+    [
+     54,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "53": {
+   "w": "we",
+   "pos": "pron",
+   "posL": "Personal Pronoun · 人称代词（主格）",
+   "ipa": "/wiː/",
+   "mean": "我们（派对上的大家）",
+   "se": "主语",
+   "lk": [
+    [
+     54,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "54": {
+   "w": "enjoy",
+   "pos": "verb",
+   "posL": "Verb (Base) · 动词原形",
+   "ipa": "/ɪnˈdʒɔɪ/",
+   "mean": "享用；享受",
+   "se": "谓语",
+   "lk": [
+    [
+     53,
+     "subject · 主语"
+    ],
+    [
+     56,
+     "object · 宾语",
+     "the cake"
+    ]
+   ],
+   "ch": "enjoy the cake 享用蛋糕"
+  },
+  "55": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Definite Article · 定冠词",
+   "ipa": "/ðə/",
+   "mean": "那个（蛋糕）",
+   "se": "冠词",
+   "lk": [
+    [
+     56,
+     "object · 宾语"
+    ]
+   ]
+  },
+  "56": {
+   "w": "cake,",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/keɪk/",
+   "mean": "蛋糕",
+   "se": "宾语",
+   "lk": [
+    [
+     54,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "57": {
+   "w": "and",
+   "pos": "conj",
+   "posL": "Conjunction · 连词",
+   "ipa": "/ənd/",
+   "mean": "并且",
+   "se": "连词",
+   "lk": [
+    [
+     54,
+     "predicate · 谓语"
+    ],
+    [
+     59,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "58": {
+   "w": "I",
+   "pos": "pron",
+   "posL": "Personal Pronoun · 人称代词（主格）",
+   "ipa": "/aɪ/",
+   "mean": "我",
+   "se": "主语",
+   "lk": [
+    [
+     59,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "59": {
+   "w": "open",
+   "pos": "verb",
+   "posL": "Verb (Base) · 动词原形",
+   "ipa": "/ˈəʊpən/",
+   "mean": "打开",
+   "se": "谓语",
+   "lk": [
+    [
+     58,
+     "subject · 主语"
+    ],
+    [
+     62,
+     "object · 宾语",
+     "all my gifts"
+    ]
+   ],
+   "ch": "open gifts 拆礼物"
+  },
+  "60": {
+   "w": "all",
+   "pos": "det",
+   "posL": "Determiner · 限定词",
+   "ipa": "/ɔːl/",
+   "mean": "所有的",
+   "se": "限定词",
+   "lk": [
+    [
+     62,
+     "object · 宾语"
+    ]
+   ],
+   "ch": "all my gifts 我所有的礼物（all 放在 my 前面）"
+  },
+  "61": {
+   "w": "my",
+   "pos": "det",
+   "posL": "Possessive determiner · 形容词性物主代词",
+   "ipa": "/maɪ/",
+   "mean": "我的",
+   "se": "限定词",
+   "lk": [
+    [
+     62,
+     "object · 宾语"
+    ]
+   ]
+  },
+  "62": {
+   "w": "gifts.",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 名词复数",
+   "ipa": "/ɡɪfts/",
+   "mean": "礼物",
+   "se": "宾语",
+   "lk": [
+    [
+     59,
+     "predicate · 谓语"
+    ],
+    [
+     60,
+     "determiner · 限定词"
+    ],
+    [
+     61,
+     "determiner · 限定词"
+    ]
+   ],
+   "wb": "gift + -s → gifts"
+  },
+  "63": {
+   "w": "My",
+   "pos": "det",
+   "posL": "Possessive determiner · 形容词性物主代词",
+   "ipa": "/maɪ/",
+   "mean": "我的",
+   "se": "限定词",
+   "lk": [
+    [
+     64,
+     "subject · 主语"
+    ]
+   ]
+  },
+  "64": {
+   "w": "father",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/ˈfɑːðə(r)/",
+   "mean": "爸爸；父亲",
+   "se": "主语",
+   "lk": [
+    [
+     63,
+     "determiner · 限定词"
+    ],
+    [
+     65,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "65": {
+   "w": "marks",
+   "pos": "verb",
+   "posL": "Verb (3rd Person Singular) · 动词第三人称单数",
+   "ipa": "/mɑːks/",
+   "mean": "标出；做记号",
+   "se": "谓语",
+   "lk": [
+    [
+     64,
+     "subject · 主语"
+    ],
+    [
+     67,
+     "object · 宾语",
+     "my height"
+    ],
+    [
+     68,
+     "place adverbial · 地点状语",
+     "on the door",
+     "地点状语"
+    ]
+   ],
+   "ch": "mark my height 给我量身高、画记号",
+   "wb": "mark + -s（主语 my father 是第三人称单数）；下一句的 marks 是名词“记号”"
+  },
+  "66": {
+   "w": "my",
+   "pos": "det",
+   "posL": "Possessive determiner · 形容词性物主代词",
+   "ipa": "/maɪ/",
+   "mean": "我的",
+   "se": "限定词",
+   "lk": [
+    [
+     67,
+     "object · 宾语"
+    ]
+   ]
+  },
+  "67": {
+   "w": "height",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/haɪt/",
+   "mean": "身高",
+   "se": "宾语",
+   "lk": [
+    [
+     65,
+     "predicate · 谓语"
+    ],
+    [
+     66,
+     "determiner · 限定词"
+    ]
+   ],
+   "wb": "high（高的）→ height（高度），读 /haɪt/"
+  },
+  "68": {
+   "w": "on",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/ɒn/",
+   "mean": "在……上",
+   "se": "介词",
+   "lk": [
+    [
+     65,
+     "predicate · 谓语"
+    ],
+    [
+     70,
+     "object of a preposition · 介词宾语",
+     "the door"
+    ]
+   ],
+   "ch": "on the door 在门上"
+  },
+  "69": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Definite Article · 定冠词",
+   "ipa": "/ðə/",
+   "mean": "那扇",
+   "se": "冠词",
+   "lk": [
+    [
+     70,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "70": {
+   "w": "door",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/dɔː(r)/",
+   "mean": "门",
+   "se": "介词宾语",
+   "lk": [
+    [
+     68,
+     "preposition · 介词"
+    ]
+   ],
+   "ch": "on the door 在门上"
+  },
+  "71": {
+   "w": "every",
+   "pos": "det",
+   "posL": "Determiner · 限定词",
+   "ipa": "/ˈevri/",
+   "mean": "每一",
+   "se": "限定词",
+   "lk": [
+    [
+     72,
+     "time adverbial · 时间状语"
+    ]
+   ],
+   "ch": "every year 每年"
+  },
+  "72": {
+   "w": "year.",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/jɪə(r)/",
+   "mean": "年",
+   "se": "时间状语",
+   "lk": [
+    [
+     71,
+     "determiner · 限定词"
+    ],
+    [
+     65,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "every year 每年"
+  },
+  "73": {
+   "w": "It’s",
+   "pos": "pron",
+   "posL": "Pronoun + Verb · 代词 + 系动词（It is 的缩写）",
+   "ipa": "/ɪts/",
+   "mean": "……是（it 不译）",
+   "se": "形式主语＋系动词",
+   "lk": [
+    [
+     74,
+     "predicative · 表语"
+    ],
+    [
+     76,
+     "real subject · 真正的主语",
+     "to look at"
+    ]
+   ],
+   "ch": "It’s fun to do …  做……很有趣",
+   "wb": "It’s = It is；it 只占主语的位置，真正说的是 to look at the marks"
+  },
+  "74": {
+   "w": "fun",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/fʌn/",
+   "mean": "有趣的",
+   "se": "表语",
+   "lk": [
+    [
+     73,
+     "formal subject + linking verb · 形式主语＋系动词"
+    ]
+   ],
+   "ch": "It’s fun to …  ……很有趣"
+  },
+  "75": {
+   "w": "to",
+   "pos": "part",
+   "posL": "Infinitive Marker · 不定式符号",
+   "ipa": "/tə/",
+   "mean": "（不定式符号，不单独译）",
+   "se": "不定式",
+   "lk": [
+    [
+     76,
+     "real subject · 真正的主语"
+    ]
+   ]
+  },
+  "76": {
+   "w": "look",
+   "pos": "verb",
+   "posL": "Verb (Base) · 动词原形",
+   "ipa": "/lʊk/",
+   "mean": "看",
+   "se": "真正的主语",
+   "lk": [
+    [
+     73,
+     "formal subject + linking verb · 形式主语＋系动词"
+    ],
+    [
+     79,
+     "object of a preposition · 介词宾语",
+     "the marks"
+    ]
+   ],
+   "ch": "look at 看"
+  },
+  "77": {
+   "w": "at",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/ət/",
+   "mean": "（看）向",
+   "se": "介词",
+   "lk": [
+    [
+     76,
+     "real subject · 真正的主语"
+    ],
+    [
+     79,
+     "object of a preposition · 介词宾语",
+     "the marks"
+    ]
+   ],
+   "ch": "look at 看"
+  },
+  "78": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Definite Article · 定冠词",
+   "ipa": "/ðə/",
+   "mean": "那些",
+   "se": "冠词",
+   "lk": [
+    [
+     79,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "79": {
+   "w": "marks",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 名词复数",
+   "ipa": "/mɑːks/",
+   "mean": "记号",
+   "se": "介词宾语",
+   "lk": [
+    [
+     77,
+     "preposition · 介词"
+    ]
+   ],
+   "wb": "mark + -s；上一句的 marks 是动词，这里是名词"
+  },
+  "80": {
+   "w": "later.",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/ˈleɪtə(r)/",
+   "mean": "以后；后来",
+   "se": "时间状语",
+   "lk": [
+    [
+     76,
+     "real subject · 真正的主语"
+    ]
+   ]
+  },
+  "81": {
+   "w": "Next",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/nekst/",
+   "mean": "下一（次）",
+   "se": "定语",
+   "lk": [
+    [
+     82,
+     "time adverbial · 时间状语"
+    ]
+   ],
+   "ch": "next time 下一次"
+  },
+  "82": {
+   "w": "time,",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/taɪm/",
+   "mean": "次",
+   "se": "时间状语",
+   "lk": [
+    [
+     81,
+     "attribute · 定语"
+    ],
+    [
+     85,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "next time 下一次"
+  },
+  "83": {
+   "w": "I",
+   "pos": "pron",
+   "posL": "Personal Pronoun · 人称代词（主格）",
+   "ipa": "/aɪ/",
+   "mean": "我",
+   "se": "主语",
+   "lk": [
+    [
+     85,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "84": {
+   "w": "also",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/ˈɔːlsəʊ/",
+   "mean": "也",
+   "se": "状语",
+   "lk": [
+    [
+     85,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "85": {
+   "w": "want",
+   "pos": "verb",
+   "posL": "Verb (Base) · 动词原形",
+   "ipa": "/wɒnt/",
+   "mean": "想要",
+   "se": "谓语",
+   "lk": [
+    [
+     83,
+     "subject · 主语"
+    ],
+    [
+     87,
+     "object · 宾语",
+     "to do"
+    ]
+   ],
+   "ch": "want to do sth. 想要做某事"
+  },
+  "86": {
+   "w": "to",
+   "pos": "part",
+   "posL": "Infinitive Marker · 不定式符号",
+   "ipa": "/tə/",
+   "mean": "（不定式符号，不单独译）",
+   "se": "不定式",
+   "lk": [
+    [
+     87,
+     "object · 宾语"
+    ]
+   ]
+  },
+  "87": {
+   "w": "do",
+   "pos": "verb",
+   "posL": "Verb (Base) · 动词原形",
+   "ipa": "/duː/",
+   "mean": "做",
+   "se": "宾语",
+   "lk": [
+    [
+     85,
+     "predicate · 谓语"
+    ],
+    [
+     88,
+     "object · 宾语",
+     "something different"
+    ]
+   ],
+   "ch": "do something different 做点不一样的事"
+  },
+  "88": {
+   "w": "something",
+   "pos": "pron",
+   "posL": "Indefinite Pronoun · 不定代词",
+   "ipa": "/ˈsʌmθɪŋ/",
+   "mean": "某件事",
+   "se": "宾语",
+   "lk": [
+    [
+     87,
+     "object · 宾语"
+    ],
+    [
+     89,
+     "attribute · 定语"
+    ]
+   ],
+   "wb": "some + thing；形容词修饰 something 要放在后面：something different"
+  },
+  "89": {
+   "w": "different.",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/ˈdɪfrənt/",
+   "mean": "不同的；不一样的",
+   "se": "定语",
+   "lk": [
+    [
+     88,
+     "object · 宾语"
+    ]
+   ],
+   "ch": "something different 一些不一样的事"
+  },
+  "90": {
+   "w": "Any",
+   "pos": "det",
+   "posL": "Determiner · 限定词",
+   "ipa": "/ˈeni/",
+   "mean": "什么（好主意）",
+   "se": "限定词",
+   "lk": [
+    [
+     92,
+     "object · 宾语"
+    ]
+   ],
+   "ch": "Any good ideas? 有什么好主意吗？"
+  },
+  "91": {
+   "w": "good",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/ɡʊd/",
+   "mean": "好的",
+   "se": "定语",
+   "lk": [
+    [
+     92,
+     "object · 宾语"
+    ]
+   ]
+  },
+  "92": {
+   "w": "ideas?",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 名词复数",
+   "ipa": "/aɪˈdɪəz/",
+   "mean": "主意；想法",
+   "se": "宾语",
+   "lk": [
+    [
+     90,
+     "determiner · 限定词"
+    ],
+    [
+     91,
+     "attribute · 定语"
+    ]
+   ],
+   "ch": "Any good ideas? = Do you have any good ideas?（省略了 Do you have）",
+   "wb": "idea + -s → ideas"
+  }
+ }
+}

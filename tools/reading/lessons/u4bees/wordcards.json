@@ -1,0 +1,4533 @@
+{
+ "p1": {
+  "0": {
+   "w": "Imagine",
+   "pos": "verb",
+   "posL": "Verb (Imperative) · 动词原形（祈使句）",
+   "ipa": "/ɪˈmædʒɪn/",
+   "mean": "想象",
+   "se": "谓语",
+   "lk": [
+    [
+     5,
+     "object clause · 宾语从句",
+     "you go to the supermarket in your area",
+     "宾语从句"
+    ]
+   ],
+   "ch": "imagine (that) … 想象……（后面的句子作宾语）"
+  },
+  "1": {
+   "w": "you",
+   "pos": "pron",
+   "posL": "Subject Pronoun · 主格代词",
+   "ipa": "/juː/",
+   "mean": "你（设想中去超市的人）",
+   "se": "主语",
+   "lk": [
+    [
+     2,
+     "predicate · 谓语"
+    ],
+    [
+     0,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "2": {
+   "w": "go",
+   "pos": "verb",
+   "posL": "Verb (Present Tense) · 动词（一般现在时）",
+   "ipa": "/ɡəʊ/",
+   "mean": "去",
+   "se": "谓语",
+   "lk": [
+    [
+     1,
+     "subject · 主语"
+    ],
+    [
+     5,
+     "place adverbial · 地点状语",
+     "to the supermarket",
+     "地点状语"
+    ]
+   ]
+  },
+  "3": {
+   "w": "to",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/tə/",
+   "mean": "到",
+   "se": "介词",
+   "lk": [
+    [
+     5,
+     "object of a preposition · 介词宾语",
+     "the supermarket",
+     "介词宾语"
+    ],
+    [
+     2,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "go to … 去……"
+  },
+  "4": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Definite Article · 定冠词",
+   "ipa": "/ðə/",
+   "mean": "（特指：你那一带的那家）",
+   "se": "冠词",
+   "lk": [
+    [
+     5,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "5": {
+   "w": "supermarket",
+   "pos": "noun",
+   "posL": "Noun · 可数名词",
+   "ipa": "/ˈsuːpəmɑːkɪt/",
+   "mean": "超市",
+   "se": "介词宾语",
+   "lk": [
+    [
+     3,
+     "preposition · 介词"
+    ],
+    [
+     8,
+     "attribute · 定语",
+     "in your area",
+     "定语"
+    ]
+   ],
+   "wb": "super（超级）+ market（市场）→ supermarket"
+  },
+  "6": {
+   "w": "in",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/ɪn/",
+   "mean": "在……里",
+   "se": "介词",
+   "lk": [
+    [
+     8,
+     "object of a preposition · 介词宾语",
+     "your area",
+     "介词宾语"
+    ],
+    [
+     5,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "7": {
+   "w": "your",
+   "pos": "det",
+   "posL": "Possessive Determiner · 形容词性物主代词",
+   "ipa": "/jɔː/",
+   "mean": "你的",
+   "se": "限定词",
+   "lk": [
+    [
+     8,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "8": {
+   "w": "area,",
+   "pos": "noun",
+   "posL": "Noun · 可数名词",
+   "ipa": "/ˈeəriə/",
+   "mean": "地区；一带",
+   "se": "介词宾语",
+   "lk": [
+    [
+     6,
+     "preposition · 介词"
+    ],
+    [
+     7,
+     "determiner · 限定词"
+    ]
+   ]
+  },
+  "9": {
+   "w": "but",
+   "pos": "conj",
+   "posL": "Coordinating Conjunction · 并列连词（表转折）",
+   "ipa": "/bʌt/",
+   "mean": "但是（去了超市，却几乎什么都没有）",
+   "se": "连词",
+   "lk": [
+    [
+     2,
+     "predicate · 谓语"
+    ],
+    [
+     11,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "10": {
+   "w": "there",
+   "pos": "adv",
+   "posL": "There be · 引导词",
+   "ipa": "/ðeə/",
+   "mean": "（引出“有……”的存在句，本身不译）",
+   "se": "引导词",
+   "lk": [
+    [
+     11,
+     "predicate · 谓语"
+    ],
+    [
+     17,
+     "subject · 主语",
+     "fruits vegetables honey milk eggs or chocolate",
+     "主语"
+    ]
+   ],
+   "ch": "there are / there is … 有……（there be 存在句）"
+  },
+  "11": {
+   "w": "are",
+   "pos": "verb",
+   "posL": "Verb (Present Tense) · be 动词（there be 存在句，一般现在时）",
+   "ipa": "/ɑː/",
+   "mean": "有",
+   "se": "谓语",
+   "lk": [
+    [
+     10,
+     "introductory word · 引导词"
+    ],
+    [
+     17,
+     "subject · 主语",
+     "fruits vegetables honey milk eggs or chocolate",
+     "主语"
+    ]
+   ],
+   "ch": "there are / there is … 有……（there be 存在句）"
+  },
+  "12": {
+   "w": "almost",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/ˈɔːlməʊst/",
+   "mean": "几乎",
+   "se": "状语",
+   "lk": [
+    [
+     13,
+     "determiner · 限定词"
+    ],
+    [
+     17,
+     "subject · 主语",
+     "fruits vegetables honey milk eggs or chocolate",
+     "主语"
+    ]
+   ],
+   "ch": "almost no … 几乎没有……"
+  },
+  "13": {
+   "w": "no",
+   "pos": "det",
+   "posL": "Quantifier · 数量限定词",
+   "ipa": "/nəʊ/",
+   "mean": "没有",
+   "se": "限定词",
+   "lk": [
+    [
+     12,
+     "adverbial · 状语"
+    ],
+    [
+     17,
+     "subject · 主语",
+     "fruits vegetables honey milk eggs or chocolate",
+     "主语"
+    ]
+   ],
+   "ch": "almost no … 几乎没有……"
+  },
+  "14": {
+   "w": "fruits,",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 可数名词复数",
+   "ipa": "/fruːts/",
+   "mean": "水果",
+   "se": "主语",
+   "lk": [
+    [
+     10,
+     "introductory word · 引导词"
+    ],
+    [
+     11,
+     "predicate · 谓语"
+    ],
+    [
+     13,
+     "determiner · 限定词"
+    ]
+   ],
+   "wb": "fruit 泛指“水果”时不可数；说各种水果时可以用 fruits"
+  },
+  "15": {
+   "w": "vegetables,",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 可数名词复数",
+   "ipa": "/ˈvedʒtəblz/",
+   "mean": "蔬菜",
+   "se": "主语",
+   "lk": [
+    [
+     11,
+     "predicate · 谓语"
+    ],
+    [
+     14,
+     "subject · 主语"
+    ]
+   ]
+  },
+  "16": {
+   "w": "honey,",
+   "pos": "noun",
+   "posL": "Noun (Uncountable) · 不可数名词",
+   "ipa": "/ˈhʌni/",
+   "mean": "蜂蜜",
+   "se": "主语",
+   "lk": [
+    [
+     11,
+     "predicate · 谓语"
+    ],
+    [
+     14,
+     "subject · 主语"
+    ]
+   ]
+  },
+  "17": {
+   "w": "milk,",
+   "pos": "noun",
+   "posL": "Noun (Uncountable) · 不可数名词",
+   "ipa": "/mɪlk/",
+   "mean": "牛奶",
+   "se": "主语",
+   "lk": [
+    [
+     11,
+     "predicate · 谓语"
+    ],
+    [
+     14,
+     "subject · 主语"
+    ]
+   ]
+  },
+  "18": {
+   "w": "eggs,",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 可数名词复数",
+   "ipa": "/eɡz/",
+   "mean": "鸡蛋",
+   "se": "主语",
+   "lk": [
+    [
+     11,
+     "predicate · 谓语"
+    ],
+    [
+     14,
+     "subject · 主语"
+    ]
+   ]
+  },
+  "19": {
+   "w": "or",
+   "pos": "conj",
+   "posL": "Coordinating Conjunction · 并列连词",
+   "ipa": "/ɔː/",
+   "mean": "或；也（用在否定里：这些都没有）",
+   "se": "连词",
+   "lk": [
+    [
+     18,
+     "subject · 主语"
+    ],
+    [
+     20,
+     "subject · 主语"
+    ]
+   ],
+   "ch": "no A, B, or C：A、B、C 都没有"
+  },
+  "20": {
+   "w": "chocolate.",
+   "pos": "noun",
+   "posL": "Noun (Uncountable) · 不可数名词",
+   "ipa": "/ˈtʃɒklət/",
+   "mean": "巧克力",
+   "se": "主语",
+   "lk": [
+    [
+     19,
+     "conjunction · 连词"
+    ],
+    [
+     11,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "21": {
+   "w": "How",
+   "pos": "adv",
+   "posL": "Wh-word · 疑问副词",
+   "ipa": "/haʊ/",
+   "mean": "怎样（问感受）",
+   "se": "疑问词",
+   "lk": [
+    [
+     22,
+     "modal verb · 情态动词"
+    ],
+    [
+     23,
+     "subject · 主语"
+    ],
+    [
+     24,
+     "linking verb · 系动词"
+    ]
+   ],
+   "ch": "How would you feel? 你会有什么感觉？"
+  },
+  "22": {
+   "w": "would",
+   "pos": "aux",
+   "posL": "Modal Verb · 情态动词（表示假设）",
+   "ipa": "/wʊd/",
+   "mean": "会（假设真遇到这种情况）",
+   "se": "情态动词",
+   "lk": [
+    [
+     23,
+     "subject · 主语"
+    ],
+    [
+     24,
+     "linking verb · 系动词"
+    ]
+   ]
+  },
+  "23": {
+   "w": "you",
+   "pos": "pron",
+   "posL": "Subject Pronoun · 主格代词",
+   "ipa": "/juː/",
+   "mean": "你（问读者）",
+   "se": "主语",
+   "lk": [
+    [
+     22,
+     "modal verb · 情态动词"
+    ],
+    [
+     24,
+     "linking verb · 系动词"
+    ]
+   ]
+  },
+  "24": {
+   "w": "feel?",
+   "pos": "verb",
+   "posL": "Linking Verb · 系动词原形（跟在 would 后面）",
+   "ipa": "/fiːl/",
+   "mean": "感觉",
+   "se": "系动词",
+   "lk": [
+    [
+     21,
+     "question word · 疑问词"
+    ],
+    [
+     23,
+     "subject · 主语"
+    ],
+    [
+     22,
+     "modal verb · 情态动词"
+    ]
+   ]
+  },
+  "25": {
+   "w": "Disappointed?",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/ˌdɪsəˈpɔɪntɪd/",
+   "mean": "失望的",
+   "se": "表语",
+   "lk": [],
+   "ch": "省略句：(Would you feel) disappointed? 你会失望吗？",
+   "wb": "disappoint（使失望）→ disappointed（人感到失望的）"
+  },
+  "26": {
+   "w": "Angry?",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/ˈæŋɡri/",
+   "mean": "生气的",
+   "se": "表语",
+   "lk": [],
+   "ch": "省略句：(Would you feel) angry? 你会生气吗？"
+  },
+  "27": {
+   "w": "Sad?",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/sæd/",
+   "mean": "难过的",
+   "se": "表语",
+   "lk": [],
+   "ch": "省略句：(Would you feel) sad? 你会难过吗？"
+  },
+  "28": {
+   "w": "At",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/ət/",
+   "mean": "在",
+   "se": "介词",
+   "lk": [
+    [
+     30,
+     "object of a preposition · 介词宾语",
+     "this moment",
+     "介词宾语"
+    ],
+    [
+     32,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "at this moment 此刻；在这一刻"
+  },
+  "29": {
+   "w": "this",
+   "pos": "det",
+   "posL": "Demonstrative Determiner · 指示限定词",
+   "ipa": "/ðɪs/",
+   "mean": "这（一刻）",
+   "se": "限定词",
+   "lk": [
+    [
+     30,
+     "object of a preposition · 介词宾语"
+    ]
+   ],
+   "ch": "at this moment 此刻；在这一刻"
+  },
+  "30": {
+   "w": "moment",
+   "pos": "noun",
+   "posL": "Noun · 可数名词",
+   "ipa": "/ˈməʊmənt/",
+   "mean": "时刻",
+   "se": "介词宾语",
+   "lk": [
+    [
+     28,
+     "preposition · 介词"
+    ],
+    [
+     28,
+     "time adverbial · 时间状语",
+     "At this moment",
+     "时间状语"
+    ]
+   ],
+   "ch": "at this moment 此刻；在这一刻"
+  },
+  "31": {
+   "w": "you",
+   "pos": "pron",
+   "posL": "Subject Pronoun · 主格代词",
+   "ipa": "/juː/",
+   "mean": "你（设想中去超市的人）",
+   "se": "主语",
+   "lk": [
+    [
+     32,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "32": {
+   "w": "realize",
+   "pos": "verb",
+   "posL": "Verb (Present Tense) · 动词（一般现在时）",
+   "ipa": "/ˈriːəlaɪz/",
+   "mean": "意识到",
+   "se": "谓语",
+   "lk": [
+    [
+     31,
+     "subject · 主语"
+    ],
+    [
+     36,
+     "object clause · 宾语从句",
+     "people plants and animals are all connected",
+     "宾语从句"
+    ]
+   ],
+   "ch": "realize (that) … 意识到……（这里省略了 that）",
+   "wb": "英式也拼作 realise"
+  },
+  "33": {
+   "w": "people,",
+   "pos": "noun",
+   "posL": "Noun (Plural Meaning) · 名词（表示复数意义）",
+   "ipa": "/ˈpiːpl/",
+   "mean": "人；人们",
+   "se": "主语",
+   "lk": [
+    [
+     37,
+     "linking verb · 系动词"
+    ],
+    [
+     39,
+     "predicative · 表语"
+    ],
+    [
+     32,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "34": {
+   "w": "plants,",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 可数名词复数",
+   "ipa": "/plɑːnts/",
+   "mean": "植物",
+   "se": "主语",
+   "lk": [
+    [
+     33,
+     "subject · 主语"
+    ],
+    [
+     35,
+     "conjunction · 连词"
+    ],
+    [
+     37,
+     "linking verb · 系动词"
+    ]
+   ]
+  },
+  "35": {
+   "w": "and",
+   "pos": "conj",
+   "posL": "Coordinating Conjunction · 并列连词",
+   "ipa": "/ənd/",
+   "mean": "和",
+   "se": "连词",
+   "lk": [
+    [
+     34,
+     "subject · 主语"
+    ],
+    [
+     36,
+     "subject · 主语"
+    ]
+   ]
+  },
+  "36": {
+   "w": "animals",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 可数名词复数",
+   "ipa": "/ˈænɪmlz/",
+   "mean": "动物",
+   "se": "主语",
+   "lk": [
+    [
+     35,
+     "conjunction · 连词"
+    ],
+    [
+     37,
+     "linking verb · 系动词"
+    ]
+   ]
+  },
+  "37": {
+   "w": "are",
+   "pos": "verb",
+   "posL": "Linking Verb (Present Tense) · 系动词（一般现在时）",
+   "ipa": "/ɑː/",
+   "mean": "是",
+   "se": "系动词",
+   "lk": [
+    [
+     33,
+     "subject · 主语",
+     "people plants and animals",
+     "主语"
+    ],
+    [
+     39,
+     "predicative · 表语"
+    ]
+   ]
+  },
+  "38": {
+   "w": "all",
+   "pos": "pron",
+   "posL": "Pronoun · 代词",
+   "ipa": "/ɔːl/",
+   "mean": "全都（人、植物、动物三者）",
+   "se": "同位语",
+   "lk": [
+    [
+     33,
+     "subject · 主语",
+     "people plants and animals",
+     "主语"
+    ]
+   ]
+  },
+  "39": {
+   "w": "connected.",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/kəˈnektɪd/",
+   "mean": "连在一起的；有联系的",
+   "se": "表语",
+   "lk": [
+    [
+     37,
+     "linking verb · 系动词"
+    ],
+    [
+     33,
+     "subject · 主语",
+     "people plants and animals",
+     "主语"
+    ]
+   ],
+   "ch": "be connected (with / to) … 和……连在一起",
+   "wb": "connect（连接）→ connected（连着的）→ connection（联系）"
+  },
+  "40": {
+   "w": "We",
+   "pos": "pron",
+   "posL": "Subject Pronoun · 主格代词",
+   "ipa": "/wiː/",
+   "mean": "我们（前面提到的人、植物和动物）",
+   "se": "主语",
+   "lk": [
+    [
+     41,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "41": {
+   "w": "need",
+   "pos": "verb",
+   "posL": "Verb (Present Tense) · 动词（一般现在时）",
+   "ipa": "/niːd/",
+   "mean": "需要",
+   "se": "谓语",
+   "lk": [
+    [
+     40,
+     "subject · 主语"
+    ],
+    [
+     43,
+     "object · 宾语",
+     "each other",
+     "宾语"
+    ],
+    [
+     45,
+     "purpose adverbial · 目的状语",
+     "to live",
+     "目的状语"
+    ]
+   ]
+  },
+  "42": {
+   "w": "each",
+   "pos": "pron",
+   "posL": "Reciprocal Pronoun · 相互代词（each other）",
+   "ipa": "/iːtʃ/",
+   "mean": "彼此（each other）",
+   "se": "宾语",
+   "lk": [
+    [
+     43,
+     "object · 宾语",
+     "each other",
+     "宾语"
+    ],
+    [
+     41,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "each other 彼此；互相"
+  },
+  "43": {
+   "w": "other",
+   "pos": "pron",
+   "posL": "Reciprocal Pronoun · 相互代词（each other）",
+   "ipa": "/ˈʌðə/",
+   "mean": "彼此（each other）",
+   "se": "宾语",
+   "lk": [
+    [
+     42,
+     "object · 宾语",
+     "each other",
+     "宾语"
+    ],
+    [
+     41,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "each other 彼此；互相"
+  },
+  "44": {
+   "w": "to",
+   "pos": "part",
+   "posL": "Infinitive Marker · 不定式符号",
+   "ipa": "/tə/",
+   "mean": "（不定式符号，表目的）",
+   "se": "不定式",
+   "lk": [
+    [
+     45,
+     "purpose adverbial · 目的状语",
+     "to live",
+     "目的状语"
+    ]
+   ]
+  },
+  "45": {
+   "w": "live,",
+   "pos": "verb",
+   "posL": "Verb · 动词原形（不定式）",
+   "ipa": "/lɪv/",
+   "mean": "活下去；生存",
+   "se": "目的状语",
+   "lk": [
+    [
+     44,
+     "infinitive · 不定式"
+    ],
+    [
+     41,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "46": {
+   "w": "and",
+   "pos": "conj",
+   "posL": "Coordinating Conjunction · 并列连词",
+   "ipa": "/ənd/",
+   "mean": "而且",
+   "se": "连词",
+   "lk": [
+    [
+     41,
+     "predicate · 谓语"
+    ],
+    [
+     48,
+     "linking verb · 系动词"
+    ]
+   ]
+  },
+  "47": {
+   "w": "bees",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 可数名词复数",
+   "ipa": "/biːz/",
+   "mean": "蜜蜂",
+   "se": "主语",
+   "lk": [
+    [
+     48,
+     "linking verb · 系动词"
+    ],
+    [
+     49,
+     "predicative · 表语",
+     "one of the best examples",
+     "表语"
+    ]
+   ]
+  },
+  "48": {
+   "w": "are",
+   "pos": "verb",
+   "posL": "Linking Verb (Present Tense) · 系动词（一般现在时）",
+   "ipa": "/ɑː/",
+   "mean": "是",
+   "se": "系动词",
+   "lk": [
+    [
+     47,
+     "subject · 主语"
+    ],
+    [
+     49,
+     "predicative · 表语",
+     "one of the best examples",
+     "表语"
+    ]
+   ]
+  },
+  "49": {
+   "w": "one",
+   "pos": "pron",
+   "posL": "Pronoun · 代词（one of … ……之一）",
+   "ipa": "/wʌn/",
+   "mean": "……之一",
+   "se": "表语",
+   "lk": [
+    [
+     50,
+     "preposition · 介词"
+    ],
+    [
+     53,
+     "object of a preposition · 介词宾语",
+     "the best examples",
+     "介词宾语"
+    ]
+   ],
+   "ch": "one of the + 最高级 + 复数名词：最……的……之一"
+  },
+  "50": {
+   "w": "of",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/əv/",
+   "mean": "……之中的",
+   "se": "介词",
+   "lk": [
+    [
+     49,
+     "predicative · 表语"
+    ],
+    [
+     53,
+     "object of a preposition · 介词宾语",
+     "the best examples",
+     "介词宾语"
+    ]
+   ],
+   "ch": "one of the + 最高级 + 复数名词：最……的……之一"
+  },
+  "51": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Definite Article · 定冠词",
+   "ipa": "/ðə/",
+   "mean": "（最高级前面用 the）",
+   "se": "冠词",
+   "lk": [
+    [
+     52,
+     "attribute · 定语"
+    ],
+    [
+     53,
+     "object of a preposition · 介词宾语"
+    ]
+   ],
+   "ch": "one of the + 最高级 + 复数名词：最……的……之一"
+  },
+  "52": {
+   "w": "best",
+   "pos": "adj",
+   "posL": "Adjective (Superlative) · 形容词最高级",
+   "ipa": "/best/",
+   "mean": "最好的",
+   "se": "定语",
+   "lk": [
+    [
+     53,
+     "object of a preposition · 介词宾语"
+    ],
+    [
+     51,
+     "article · 冠词"
+    ]
+   ],
+   "ch": "one of the + 最高级 + 复数名词：最……的……之一",
+   "wb": "good → better → best（不规则变化）"
+  },
+  "53": {
+   "w": "examples",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 可数名词复数",
+   "ipa": "/ɪɡˈzɑːmplz/",
+   "mean": "例子",
+   "se": "介词宾语",
+   "lk": [
+    [
+     50,
+     "preposition · 介词"
+    ],
+    [
+     52,
+     "attribute · 定语"
+    ],
+    [
+     56,
+     "attribute · 定语",
+     "of this connection",
+     "定语"
+    ]
+   ],
+   "ch": "one of the + 最高级 + 复数名词：最……的……之一"
+  },
+  "54": {
+   "w": "of",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/əv/",
+   "mean": "……的",
+   "se": "介词",
+   "lk": [
+    [
+     56,
+     "object of a preposition · 介词宾语",
+     "this connection",
+     "介词宾语"
+    ],
+    [
+     53,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "55": {
+   "w": "this",
+   "pos": "det",
+   "posL": "Demonstrative Determiner · 指示限定词",
+   "ipa": "/ðɪs/",
+   "mean": "这（种）",
+   "se": "限定词",
+   "lk": [
+    [
+     56,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "56": {
+   "w": "connection.",
+   "pos": "noun",
+   "posL": "Noun · 可数名词",
+   "ipa": "/kəˈnekʃn/",
+   "mean": "联系",
+   "se": "介词宾语",
+   "lk": [
+    [
+     54,
+     "preposition · 介词"
+    ],
+    [
+     55,
+     "determiner · 限定词"
+    ]
+   ],
+   "wb": "connect + -ion → connection（名词）"
+  }
+ },
+ "p2": {
+  "0": {
+   "w": "Bees",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 可数名词复数",
+   "ipa": "/biːz/",
+   "mean": "蜜蜂",
+   "se": "主语",
+   "lk": [
+    [
+     1,
+     "linking verb · 系动词"
+    ],
+    [
+     4,
+     "predicative · 表语",
+     "very hard-working animals",
+     "表语"
+    ]
+   ]
+  },
+  "1": {
+   "w": "are",
+   "pos": "verb",
+   "posL": "Linking Verb (Present Tense) · 系动词（一般现在时）",
+   "ipa": "/ɑː/",
+   "mean": "是",
+   "se": "系动词",
+   "lk": [
+    [
+     0,
+     "subject · 主语"
+    ],
+    [
+     4,
+     "predicative · 表语",
+     "very hard-working animals",
+     "表语"
+    ]
+   ]
+  },
+  "2": {
+   "w": "very",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/ˈveri/",
+   "mean": "非常",
+   "se": "状语",
+   "lk": [
+    [
+     3,
+     "attribute · 定语"
+    ]
+   ]
+  },
+  "3": {
+   "w": "hard-working",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/ˌhɑːdˈwɜːkɪŋ/",
+   "mean": "勤劳的；干活努力的",
+   "se": "定语",
+   "lk": [
+    [
+     4,
+     "predicative · 表语"
+    ],
+    [
+     2,
+     "adverbial · 状语"
+    ]
+   ],
+   "wb": "hard（努力地）+ working → hard-working（复合形容词）"
+  },
+  "4": {
+   "w": "animals,",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 可数名词复数",
+   "ipa": "/ˈænɪmlz/",
+   "mean": "动物",
+   "se": "表语",
+   "lk": [
+    [
+     1,
+     "linking verb · 系动词"
+    ],
+    [
+     3,
+     "attribute · 定语"
+    ]
+   ]
+  },
+  "5": {
+   "w": "and",
+   "pos": "conj",
+   "posL": "Coordinating Conjunction · 并列连词",
+   "ipa": "/ənd/",
+   "mean": "而且",
+   "se": "连词",
+   "lk": [
+    [
+     1,
+     "linking verb · 系动词"
+    ],
+    [
+     9,
+     "linking verb · 系动词"
+    ]
+   ]
+  },
+  "6": {
+   "w": "their",
+   "pos": "det",
+   "posL": "Possessive Determiner · 形容词性物主代词",
+   "ipa": "/ðeə/",
+   "mean": "它们的（蜜蜂的）",
+   "se": "限定词",
+   "lk": [
+    [
+     8,
+     "subject · 主语"
+    ],
+    [
+     0,
+     "referent · 指代对象",
+     "Bees",
+     "指代对象"
+    ]
+   ]
+  },
+  "7": {
+   "w": "greatest",
+   "pos": "adj",
+   "posL": "Adjective (Superlative) · 形容词最高级",
+   "ipa": "/ˈɡreɪtɪst/",
+   "mean": "最了不起的",
+   "se": "定语",
+   "lk": [
+    [
+     8,
+     "subject · 主语"
+    ],
+    [
+     6,
+     "determiner · 限定词"
+    ]
+   ],
+   "ch": "their greatest work 它们最了不起的工作",
+   "wb": "great → greater → greatest（单音节词加 -est）"
+  },
+  "8": {
+   "w": "work",
+   "pos": "noun",
+   "posL": "Noun (Uncountable) · 不可数名词",
+   "ipa": "/wɜːk/",
+   "mean": "工作；劳动",
+   "se": "主语",
+   "lk": [
+    [
+     7,
+     "attribute · 定语"
+    ],
+    [
+     9,
+     "linking verb · 系动词"
+    ],
+    [
+     10,
+     "predicative · 表语"
+    ]
+   ]
+  },
+  "9": {
+   "w": "is",
+   "pos": "verb",
+   "posL": "Linking Verb (Present Tense) · 系动词（一般现在时）",
+   "ipa": "/ɪz/",
+   "mean": "是",
+   "se": "系动词",
+   "lk": [
+    [
+     8,
+     "subject · 主语",
+     "their greatest work",
+     "主语"
+    ],
+    [
+     10,
+     "predicative · 表语"
+    ]
+   ]
+  },
+  "10": {
+   "w": "pollination.",
+   "pos": "noun",
+   "posL": "Noun (Uncountable) · 不可数名词",
+   "ipa": "/ˌpɒləˈneɪʃən/",
+   "mean": "传粉；授粉",
+   "se": "表语",
+   "lk": [
+    [
+     9,
+     "linking verb · 系动词"
+    ],
+    [
+     8,
+     "subject · 主语",
+     "their greatest work",
+     "主语"
+    ]
+   ],
+   "wb": "pollen（花粉）→ pollinate（传粉）→ pollination（名词）"
+  },
+  "11": {
+   "w": "On",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/ɒn/",
+   "mean": "在……中",
+   "se": "介词",
+   "lk": [
+    [
+     13,
+     "object of a preposition · 介词宾语",
+     "one trip",
+     "介词宾语"
+    ],
+    [
+     16,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "on one trip 一趟里；出去一趟"
+  },
+  "12": {
+   "w": "one",
+   "pos": "num",
+   "posL": "Numeral · 数词",
+   "ipa": "/wʌn/",
+   "mean": "一（趟）",
+   "se": "定语",
+   "lk": [
+    [
+     13,
+     "object of a preposition · 介词宾语"
+    ]
+   ],
+   "ch": "on one trip 一趟里；出去一趟"
+  },
+  "13": {
+   "w": "trip,",
+   "pos": "noun",
+   "posL": "Noun · 可数名词",
+   "ipa": "/trɪp/",
+   "mean": "（出去一趟的）行程",
+   "se": "介词宾语",
+   "lk": [
+    [
+     11,
+     "preposition · 介词"
+    ],
+    [
+     11,
+     "time adverbial · 时间状语",
+     "On one trip",
+     "时间状语"
+    ]
+   ],
+   "ch": "on one trip 一趟里；出去一趟"
+  },
+  "14": {
+   "w": "they",
+   "pos": "pron",
+   "posL": "Subject Pronoun · 主格代词",
+   "ipa": "/ðeɪ/",
+   "mean": "它们（蜜蜂）",
+   "se": "主语",
+   "lk": [
+    [
+     16,
+     "predicate · 谓语"
+    ],
+    [
+     0,
+     "referent · 指代对象",
+     "Bees",
+     "指代对象"
+    ]
+   ]
+  },
+  "15": {
+   "w": "often",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/ˈɒfn/",
+   "mean": "常常",
+   "se": "状语",
+   "lk": [
+    [
+     16,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "16": {
+   "w": "visit",
+   "pos": "verb",
+   "posL": "Verb (Present Tense) · 动词（一般现在时）",
+   "ipa": "/ˈvɪzɪt/",
+   "mean": "逐朵造访（花朵）",
+   "se": "谓语",
+   "lk": [
+    [
+     14,
+     "subject · 主语"
+    ],
+    [
+     20,
+     "object · 宾语",
+     "50 to 100 flowers",
+     "宾语"
+    ]
+   ]
+  },
+  "17": {
+   "w": "50",
+   "pos": "num",
+   "posL": "Numeral · 数词",
+   "ipa": "/ˈfɪfti/ · fifty",
+   "mean": "五十",
+   "se": "定语",
+   "lk": [
+    [
+     20,
+     "object · 宾语"
+    ],
+    [
+     19,
+     "attribute · 定语"
+    ]
+   ],
+   "ch": "50 to 100 五十到一百"
+  },
+  "18": {
+   "w": "to",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/tə/",
+   "mean": "到（50 到 100）",
+   "se": "介词",
+   "lk": [
+    [
+     17,
+     "attribute · 定语"
+    ],
+    [
+     19,
+     "object of a preposition · 介词宾语"
+    ]
+   ],
+   "ch": "50 to 100 五十到一百"
+  },
+  "19": {
+   "w": "100",
+   "pos": "num",
+   "posL": "Numeral · 数词",
+   "ipa": "/wʌn ˈhʌndrəd/ · one hundred",
+   "mean": "一百",
+   "se": "介词宾语",
+   "lk": [
+    [
+     20,
+     "object · 宾语"
+    ],
+    [
+     17,
+     "attribute · 定语"
+    ]
+   ],
+   "ch": "50 to 100 五十到一百"
+  },
+  "20": {
+   "w": "flowers.",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 可数名词复数",
+   "ipa": "/ˈflaʊəz/",
+   "mean": "花",
+   "se": "宾语",
+   "lk": [
+    [
+     16,
+     "predicate · 谓语"
+    ],
+    [
+     17,
+     "attribute · 定语",
+     "50 to 100",
+     "定语"
+    ]
+   ]
+  },
+  "21": {
+   "w": "As",
+   "pos": "conj",
+   "posL": "Subordinating Conjunction · 从属连词",
+   "ipa": "/əz/",
+   "mean": "当……的时候（两件事同时发生）",
+   "se": "连词",
+   "lk": [
+    [
+     24,
+     "adverbial clause · 状语从句",
+     "As they fly from one flower to another",
+     "状语从句"
+    ],
+    [
+     30,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "22": {
+   "w": "they",
+   "pos": "pron",
+   "posL": "Subject Pronoun · 主格代词",
+   "ipa": "/ðeɪ/",
+   "mean": "它们（蜜蜂）",
+   "se": "主语",
+   "lk": [
+    [
+     23,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "23": {
+   "w": "fly",
+   "pos": "verb",
+   "posL": "Verb (Present Tense) · 动词（一般现在时）",
+   "ipa": "/flaɪ/",
+   "mean": "飞",
+   "se": "谓语",
+   "lk": [
+    [
+     22,
+     "subject · 主语"
+    ],
+    [
+     24,
+     "adverbial · 状语",
+     "from one flower to another",
+     "状语"
+    ]
+   ]
+  },
+  "24": {
+   "w": "from",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/frəm/",
+   "mean": "从",
+   "se": "介词",
+   "lk": [
+    [
+     26,
+     "object of a preposition · 介词宾语",
+     "one flower",
+     "介词宾语"
+    ],
+    [
+     27,
+     "preposition · 介词"
+    ]
+   ],
+   "ch": "from … to … 从……到……"
+  },
+  "25": {
+   "w": "one",
+   "pos": "num",
+   "posL": "Numeral · 数词",
+   "ipa": "/wʌn/",
+   "mean": "一（朵）",
+   "se": "定语",
+   "lk": [
+    [
+     26,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "26": {
+   "w": "flower",
+   "pos": "noun",
+   "posL": "Noun · 可数名词",
+   "ipa": "/ˈflaʊə/",
+   "mean": "花",
+   "se": "介词宾语",
+   "lk": [
+    [
+     24,
+     "preposition · 介词"
+    ],
+    [
+     25,
+     "attribute · 定语"
+    ]
+   ],
+   "ch": "from … to … 从……到……"
+  },
+  "27": {
+   "w": "to",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/tə/",
+   "mean": "到",
+   "se": "介词",
+   "lk": [
+    [
+     28,
+     "object of a preposition · 介词宾语"
+    ],
+    [
+     24,
+     "preposition · 介词"
+    ]
+   ],
+   "ch": "from … to … 从……到……"
+  },
+  "28": {
+   "w": "another,",
+   "pos": "pron",
+   "posL": "Pronoun · 代词",
+   "ipa": "/əˈnʌðə/",
+   "mean": "另一朵（花）",
+   "se": "介词宾语",
+   "lk": [
+    [
+     27,
+     "preposition · 介词"
+    ],
+    [
+     26,
+     "referent · 指代对象",
+     "flower",
+     "指代对象"
+    ]
+   ],
+   "ch": "from … to … 从……到……",
+   "wb": "an + other → another（另一个）"
+  },
+  "29": {
+   "w": "they",
+   "pos": "pron",
+   "posL": "Subject Pronoun · 主格代词",
+   "ipa": "/ðeɪ/",
+   "mean": "它们（蜜蜂）",
+   "se": "主语",
+   "lk": [
+    [
+     30,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "30": {
+   "w": "take",
+   "pos": "verb",
+   "posL": "Verb (Present Tense) · 动词（一般现在时）",
+   "ipa": "/teɪk/",
+   "mean": "带；携带",
+   "se": "谓语",
+   "lk": [
+    [
+     29,
+     "subject · 主语"
+    ],
+    [
+     31,
+     "object · 宾语"
+    ],
+    [
+     32,
+     "adverbial · 状语",
+     "with them",
+     "状语"
+    ]
+   ],
+   "ch": "take … with sb 随身带着……"
+  },
+  "31": {
+   "w": "pollen",
+   "pos": "noun",
+   "posL": "Noun (Uncountable) · 不可数名词",
+   "ipa": "/ˈpɒlən/",
+   "mean": "花粉",
+   "se": "宾语",
+   "lk": [
+    [
+     30,
+     "predicate · 谓语"
+    ]
+   ],
+   "wb": "pollen（花粉）→ pollination（传粉）"
+  },
+  "32": {
+   "w": "with",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/wɪð/",
+   "mean": "和……一起（with them 随它们一起）",
+   "se": "介词",
+   "lk": [
+    [
+     33,
+     "object of a preposition · 介词宾语"
+    ],
+    [
+     30,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "take … with sb 随身带着……"
+  },
+  "33": {
+   "w": "them.",
+   "pos": "pron",
+   "posL": "Object Pronoun · 宾格代词",
+   "ipa": "/ðəm/",
+   "mean": "它们（蜜蜂自己）",
+   "se": "介词宾语",
+   "lk": [
+    [
+     32,
+     "preposition · 介词"
+    ],
+    [
+     29,
+     "referent · 指代对象",
+     "they",
+     "指代对象"
+    ]
+   ]
+  },
+  "34": {
+   "w": "This",
+   "pos": "det",
+   "posL": "Demonstrative Determiner · 指示限定词",
+   "ipa": "/ðɪs/",
+   "mean": "这个",
+   "se": "限定词",
+   "lk": [
+    [
+     35,
+     "subject · 主语"
+    ]
+   ]
+  },
+  "35": {
+   "w": "action",
+   "pos": "noun",
+   "posL": "Noun · 可数名词",
+   "ipa": "/ˈækʃn/",
+   "mean": "行为（带着花粉飞来飞去）",
+   "se": "主语",
+   "lk": [
+    [
+     34,
+     "determiner · 限定词"
+    ],
+    [
+     36,
+     "predicate · 谓语"
+    ]
+   ],
+   "wb": "act（行动）+ -ion → action"
+  },
+  "36": {
+   "w": "helps",
+   "pos": "verb",
+   "posL": "Verb (Present Tense, Third Person Singular) · 动词第三人称单数（一般现在时）",
+   "ipa": "/helps/",
+   "mean": "帮助",
+   "se": "谓语",
+   "lk": [
+    [
+     35,
+     "subject · 主语"
+    ],
+    [
+     37,
+     "object · 宾语"
+    ],
+    [
+     38,
+     "object complement · 宾语补足语"
+    ]
+   ],
+   "ch": "help sb / sth (to) do 帮……做……"
+  },
+  "37": {
+   "w": "plants",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 可数名词复数",
+   "ipa": "/plɑːnts/",
+   "mean": "植物",
+   "se": "宾语",
+   "lk": [
+    [
+     36,
+     "predicate · 谓语"
+    ],
+    [
+     38,
+     "object complement · 宾语补足语"
+    ]
+   ],
+   "ch": "help sb / sth (to) do 帮……做……"
+  },
+  "38": {
+   "w": "grow.",
+   "pos": "verb",
+   "posL": "Verb · 动词原形",
+   "ipa": "/ɡrəʊ/",
+   "mean": "生长",
+   "se": "宾语补足语",
+   "lk": [
+    [
+     36,
+     "predicate · 谓语"
+    ],
+    [
+     37,
+     "object · 宾语"
+    ]
+   ],
+   "ch": "help sb / sth (to) do 帮……做……（这里省略了 to）"
+  },
+  "39": {
+   "w": "In",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/ɪn/",
+   "mean": "（in fact 事实上）",
+   "se": "介词",
+   "lk": [
+    [
+     40,
+     "object of a preposition · 介词宾语"
+    ],
+    [
+     39,
+     "independent element · 独立成分",
+     "In fact",
+     "独立成分"
+    ]
+   ],
+   "ch": "in fact 事实上"
+  },
+  "40": {
+   "w": "fact,",
+   "pos": "noun",
+   "posL": "Noun · 可数名词",
+   "ipa": "/fækt/",
+   "mean": "事实",
+   "se": "介词宾语",
+   "lk": [
+    [
+     39,
+     "preposition · 介词"
+    ],
+    [
+     39,
+     "independent element · 独立成分",
+     "In fact",
+     "独立成分"
+    ]
+   ],
+   "ch": "in fact 事实上"
+  },
+  "41": {
+   "w": "without",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/wɪˈðaʊt/",
+   "mean": "没有（要是没有）",
+   "se": "介词",
+   "lk": [
+    [
+     43,
+     "object of a preposition · 介词宾语",
+     "their work",
+     "介词宾语"
+    ],
+    [
+     41,
+     "adverbial · 状语",
+     "without their work",
+     "状语"
+    ],
+    [
+     55,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "without … 没有……（这里表示条件：要是没有……就……）"
+  },
+  "42": {
+   "w": "their",
+   "pos": "det",
+   "posL": "Possessive Determiner · 形容词性物主代词",
+   "ipa": "/ðeə/",
+   "mean": "它们的（蜜蜂的）",
+   "se": "限定词",
+   "lk": [
+    [
+     43,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "43": {
+   "w": "work,",
+   "pos": "noun",
+   "posL": "Noun (Uncountable) · 不可数名词",
+   "ipa": "/wɜːk/",
+   "mean": "工作；劳动",
+   "se": "介词宾语",
+   "lk": [
+    [
+     41,
+     "preposition · 介词"
+    ],
+    [
+     42,
+     "determiner · 限定词"
+    ]
+   ]
+  },
+  "44": {
+   "w": "about",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/əˈbaʊt/",
+   "mean": "大约",
+   "se": "状语",
+   "lk": [
+    [
+     45,
+     "attribute · 定语"
+    ],
+    [
+     47,
+     "subject · 主语",
+     "about 80 per cent",
+     "主语"
+    ]
+   ]
+  },
+  "45": {
+   "w": "80",
+   "pos": "num",
+   "posL": "Numeral · 数词",
+   "ipa": "/ˈeɪti/ · eighty",
+   "mean": "八十",
+   "se": "定语",
+   "lk": [
+    [
+     47,
+     "subject · 主语",
+     "about 80 per cent",
+     "主语"
+    ]
+   ],
+   "ch": "80 per cent 百分之八十"
+  },
+  "46": {
+   "w": "per",
+   "pos": "noun",
+   "posL": "Noun · 名词（per cent 百分之……）",
+   "ipa": "/pə/",
+   "mean": "（per cent 百分之……）",
+   "se": "主语",
+   "lk": [
+    [
+     45,
+     "attribute · 定语"
+    ],
+    [
+     47,
+     "subject · 主语",
+     "about 80 per cent",
+     "主语"
+    ]
+   ],
+   "ch": "80 per cent 百分之八十",
+   "wb": "英式写成 per cent，美式多写成 percent"
+  },
+  "47": {
+   "w": "cent",
+   "pos": "noun",
+   "posL": "Noun · 名词（per cent 百分之……）",
+   "ipa": "/sent/",
+   "mean": "（per cent 百分之……）",
+   "se": "主语",
+   "lk": [
+    [
+     45,
+     "attribute · 定语"
+    ],
+    [
+     50,
+     "attribute · 定语",
+     "of the plants in the world",
+     "定语"
+    ],
+    [
+     54,
+     "modal verb · 情态动词"
+    ],
+    [
+     55,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "80 per cent 百分之八十"
+  },
+  "48": {
+   "w": "of",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/əv/",
+   "mean": "……当中的",
+   "se": "介词",
+   "lk": [
+    [
+     50,
+     "object of a preposition · 介词宾语",
+     "the plants",
+     "介词宾语"
+    ],
+    [
+     47,
+     "subject · 主语",
+     "about 80 per cent",
+     "主语"
+    ]
+   ],
+   "ch": "80 per cent of … ……的百分之八十"
+  },
+  "49": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Definite Article · 定冠词",
+   "ipa": "/ðə/",
+   "mean": "（特指：世界上的植物）",
+   "se": "冠词",
+   "lk": [
+    [
+     50,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "50": {
+   "w": "plants",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 可数名词复数",
+   "ipa": "/plɑːnts/",
+   "mean": "植物",
+   "se": "介词宾语",
+   "lk": [
+    [
+     48,
+     "preposition · 介词"
+    ],
+    [
+     53,
+     "attribute · 定语",
+     "in the world",
+     "定语"
+    ]
+   ]
+  },
+  "51": {
+   "w": "in",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/ɪn/",
+   "mean": "在……上",
+   "se": "介词",
+   "lk": [
+    [
+     53,
+     "object of a preposition · 介词宾语",
+     "the world",
+     "介词宾语"
+    ],
+    [
+     50,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "52": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Definite Article · 定冠词",
+   "ipa": "/ðə/",
+   "mean": "（特指）",
+   "se": "冠词",
+   "lk": [
+    [
+     53,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "53": {
+   "w": "world",
+   "pos": "noun",
+   "posL": "Noun · 可数名词",
+   "ipa": "/wɜːld/",
+   "mean": "世界",
+   "se": "介词宾语",
+   "lk": [
+    [
+     51,
+     "preposition · 介词"
+    ]
+   ]
+  },
+  "54": {
+   "w": "cannot",
+   "pos": "aux",
+   "posL": "Modal Verb (Negative) · 情态动词否定式",
+   "ipa": "/ˈkænɒt/",
+   "mean": "不能",
+   "se": "情态动词",
+   "lk": [
+    [
+     47,
+     "subject · 主语",
+     "about 80 per cent",
+     "主语"
+    ],
+    [
+     55,
+     "predicate · 谓语"
+    ]
+   ],
+   "wb": "can + not → cannot（连写）"
+  },
+  "55": {
+   "w": "grow.",
+   "pos": "verb",
+   "posL": "Verb · 动词原形",
+   "ipa": "/ɡrəʊ/",
+   "mean": "生长",
+   "se": "谓语",
+   "lk": [
+    [
+     54,
+     "modal verb · 情态动词"
+    ],
+    [
+     47,
+     "subject · 主语",
+     "about 80 per cent",
+     "主语"
+    ]
+   ]
+  },
+  "56": {
+   "w": "For",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/fə/",
+   "mean": "因为",
+   "se": "介词",
+   "lk": [
+    [
+     58,
+     "object of a preposition · 介词宾语",
+     "this reason",
+     "介词宾语"
+    ],
+    [
+     56,
+     "reason adverbial · 原因状语",
+     "For this reason",
+     "原因状语"
+    ]
+   ],
+   "ch": "for this reason 因为这个原因；所以"
+  },
+  "57": {
+   "w": "this",
+   "pos": "det",
+   "posL": "Demonstrative Determiner · 指示限定词",
+   "ipa": "/ðɪs/",
+   "mean": "这个",
+   "se": "限定词",
+   "lk": [
+    [
+     58,
+     "object of a preposition · 介词宾语"
+    ]
+   ],
+   "ch": "for this reason 因为这个原因；所以"
+  },
+  "58": {
+   "w": "reason,",
+   "pos": "noun",
+   "posL": "Noun · 可数名词",
+   "ipa": "/ˈriːzn/",
+   "mean": "原因",
+   "se": "介词宾语",
+   "lk": [
+    [
+     56,
+     "preposition · 介词"
+    ],
+    [
+     57,
+     "determiner · 限定词"
+    ]
+   ],
+   "ch": "for this reason 因为这个原因；所以"
+  },
+  "59": {
+   "w": "many",
+   "pos": "det",
+   "posL": "Quantifier · 数量限定词",
+   "ipa": "/ˈmeni/",
+   "mean": "许多",
+   "se": "定语",
+   "lk": [
+    [
+     60,
+     "subject · 主语"
+    ]
+   ]
+  },
+  "60": {
+   "w": "scientists",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 可数名词复数",
+   "ipa": "/ˈsaɪəntɪsts/",
+   "mean": "科学家",
+   "se": "主语",
+   "lk": [
+    [
+     59,
+     "attribute · 定语"
+    ],
+    [
+     61,
+     "predicate · 谓语"
+    ]
+   ],
+   "wb": "science（科学）→ scientist（科学家，-ist：做……的人）"
+  },
+  "61": {
+   "w": "believe",
+   "pos": "verb",
+   "posL": "Verb (Present Tense) · 动词（一般现在时）",
+   "ipa": "/bɪˈliːv/",
+   "mean": "相信；认为",
+   "se": "谓语",
+   "lk": [
+    [
+     60,
+     "subject · 主语"
+    ],
+    [
+     66,
+     "object clause · 宾语从句",
+     "that bees are the most important animals on this planet",
+     "宾语从句"
+    ]
+   ]
+  },
+  "62": {
+   "w": "that",
+   "pos": "conj",
+   "posL": "Subordinating Conjunction · 从属连词",
+   "ipa": "/ðət/",
+   "mean": "（引出宾语从句，本身不译）",
+   "se": "引导词",
+   "lk": [
+    [
+     61,
+     "predicate · 谓语"
+    ],
+    [
+     66,
+     "object clause · 宾语从句",
+     "that bees are the most important animals on this planet",
+     "宾语从句"
+    ]
+   ]
+  },
+  "63": {
+   "w": "bees",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 可数名词复数",
+   "ipa": "/biːz/",
+   "mean": "蜜蜂",
+   "se": "主语",
+   "lk": [
+    [
+     64,
+     "linking verb · 系动词"
+    ],
+    [
+     68,
+     "predicative · 表语",
+     "the most important animals",
+     "表语"
+    ]
+   ]
+  },
+  "64": {
+   "w": "are",
+   "pos": "verb",
+   "posL": "Linking Verb (Present Tense) · 系动词（一般现在时）",
+   "ipa": "/ɑː/",
+   "mean": "是",
+   "se": "系动词",
+   "lk": [
+    [
+     63,
+     "subject · 主语"
+    ],
+    [
+     68,
+     "predicative · 表语",
+     "the most important animals",
+     "表语"
+    ]
+   ]
+  },
+  "65": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Definite Article · 定冠词",
+   "ipa": "/ðə/",
+   "mean": "（最高级前面用 the）",
+   "se": "冠词",
+   "lk": [
+    [
+     68,
+     "predicative · 表语"
+    ]
+   ],
+   "ch": "the most + 形容词：最……的（most + 多音节形容词构成最高级）"
+  },
+  "66": {
+   "w": "most",
+   "pos": "adv",
+   "posL": "Adverb · 副词（most：构成最高级）",
+   "ipa": "/məʊst/",
+   "mean": "最",
+   "se": "状语",
+   "lk": [
+    [
+     67,
+     "attribute · 定语"
+    ]
+   ],
+   "ch": "the most + 形容词：最……的（most + 多音节形容词构成最高级）",
+   "wb": "important 是多音节词，最高级用 most important，不加 -est"
+  },
+  "67": {
+   "w": "important",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/ɪmˈpɔːtnt/",
+   "mean": "重要的",
+   "se": "定语",
+   "lk": [
+    [
+     68,
+     "predicative · 表语"
+    ],
+    [
+     66,
+     "adverbial · 状语"
+    ]
+   ],
+   "ch": "the most + 形容词：最……的（most + 多音节形容词构成最高级）"
+  },
+  "68": {
+   "w": "animals",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 可数名词复数",
+   "ipa": "/ˈænɪmlz/",
+   "mean": "动物",
+   "se": "表语",
+   "lk": [
+    [
+     64,
+     "linking verb · 系动词"
+    ],
+    [
+     67,
+     "attribute · 定语",
+     "the most important",
+     "定语"
+    ],
+    [
+     71,
+     "attribute · 定语",
+     "on this planet",
+     "定语"
+    ]
+   ],
+   "ch": "the most + 形容词：最……的（most + 多音节形容词构成最高级）"
+  },
+  "69": {
+   "w": "on",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/ɒn/",
+   "mean": "在……上",
+   "se": "介词",
+   "lk": [
+    [
+     71,
+     "object of a preposition · 介词宾语",
+     "this planet",
+     "介词宾语"
+    ],
+    [
+     68,
+     "predicative · 表语"
+    ]
+   ],
+   "ch": "on this planet 在这个星球上（说出比较的范围）"
+  },
+  "70": {
+   "w": "this",
+   "pos": "det",
+   "posL": "Demonstrative Determiner · 指示限定词",
+   "ipa": "/ðɪs/",
+   "mean": "这个",
+   "se": "限定词",
+   "lk": [
+    [
+     71,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "71": {
+   "w": "planet.",
+   "pos": "noun",
+   "posL": "Noun · 可数名词",
+   "ipa": "/ˈplænɪt/",
+   "mean": "星球（这里指地球）",
+   "se": "介词宾语",
+   "lk": [
+    [
+     69,
+     "preposition · 介词"
+    ],
+    [
+     70,
+     "determiner · 限定词"
+    ]
+   ]
+  }
+ },
+ "p3": {
+  "0": {
+   "w": "Bees",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 可数名词复数",
+   "ipa": "/biːz/",
+   "mean": "蜜蜂",
+   "se": "主语",
+   "lk": [
+    [
+     1,
+     "linking verb · 系动词"
+    ],
+    [
+     3,
+     "predicative · 表语",
+     "one of the most interesting animals",
+     "表语"
+    ]
+   ]
+  },
+  "1": {
+   "w": "are",
+   "pos": "verb",
+   "posL": "Linking Verb (Present Tense) · 系动词（一般现在时）",
+   "ipa": "/ɑː/",
+   "mean": "是",
+   "se": "系动词",
+   "lk": [
+    [
+     0,
+     "subject · 主语"
+    ],
+    [
+     3,
+     "predicative · 表语",
+     "one of the most interesting animals",
+     "表语"
+    ]
+   ]
+  },
+  "2": {
+   "w": "also",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/ˈɔːlsəʊ/",
+   "mean": "也",
+   "se": "状语",
+   "lk": [
+    [
+     1,
+     "linking verb · 系动词"
+    ]
+   ]
+  },
+  "3": {
+   "w": "one",
+   "pos": "pron",
+   "posL": "Pronoun · 代词（one of … ……之一）",
+   "ipa": "/wʌn/",
+   "mean": "……之一",
+   "se": "表语",
+   "lk": [
+    [
+     4,
+     "preposition · 介词"
+    ],
+    [
+     8,
+     "object of a preposition · 介词宾语",
+     "the most interesting animals",
+     "介词宾语"
+    ]
+   ],
+   "ch": "one of the + 最高级 + 复数名词：最……的……之一"
+  },
+  "4": {
+   "w": "of",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/əv/",
+   "mean": "……之中的",
+   "se": "介词",
+   "lk": [
+    [
+     3,
+     "predicative · 表语"
+    ],
+    [
+     8,
+     "object of a preposition · 介词宾语",
+     "the most interesting animals",
+     "介词宾语"
+    ]
+   ],
+   "ch": "one of the + 最高级 + 复数名词：最……的……之一"
+  },
+  "5": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Definite Article · 定冠词",
+   "ipa": "/ðə/",
+   "mean": "（最高级前面用 the）",
+   "se": "冠词",
+   "lk": [
+    [
+     8,
+     "object of a preposition · 介词宾语"
+    ]
+   ],
+   "ch": "one of the + 最高级 + 复数名词：最……的……之一"
+  },
+  "6": {
+   "w": "most",
+   "pos": "adv",
+   "posL": "Adverb · 副词（most：构成最高级）",
+   "ipa": "/məʊst/",
+   "mean": "最",
+   "se": "状语",
+   "lk": [
+    [
+     7,
+     "attribute · 定语"
+    ]
+   ],
+   "ch": "one of the + 最高级 + 复数名词：最……的……之一",
+   "wb": "interesting 是多音节词，最高级用 most interesting，不加 -est"
+  },
+  "7": {
+   "w": "interesting",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/ˈɪntrəstɪŋ/",
+   "mean": "有趣的",
+   "se": "定语",
+   "lk": [
+    [
+     8,
+     "object of a preposition · 介词宾语"
+    ],
+    [
+     6,
+     "adverbial · 状语"
+    ]
+   ],
+   "ch": "one of the + 最高级 + 复数名词：最……的……之一",
+   "wb": "interesting → most interesting（在形容词前加 most）"
+  },
+  "8": {
+   "w": "animals",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 可数名词复数",
+   "ipa": "/ˈænɪmlz/",
+   "mean": "动物",
+   "se": "介词宾语",
+   "lk": [
+    [
+     4,
+     "preposition · 介词"
+    ],
+    [
+     7,
+     "attribute · 定语",
+     "the most interesting",
+     "定语"
+    ],
+    [
+     11,
+     "attribute · 定语",
+     "in the world",
+     "定语"
+    ]
+   ],
+   "ch": "one of the + 最高级 + 复数名词：最……的……之一"
+  },
+  "9": {
+   "w": "in",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/ɪn/",
+   "mean": "在……上",
+   "se": "介词",
+   "lk": [
+    [
+     11,
+     "object of a preposition · 介词宾语",
+     "the world",
+     "介词宾语"
+    ],
+    [
+     8,
+     "object of a preposition · 介词宾语"
+    ]
+   ],
+   "ch": "in the world 在世界上（说出比较的范围）"
+  },
+  "10": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Definite Article · 定冠词",
+   "ipa": "/ðə/",
+   "mean": "（特指）",
+   "se": "冠词",
+   "lk": [
+    [
+     11,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "11": {
+   "w": "world.",
+   "pos": "noun",
+   "posL": "Noun · 可数名词",
+   "ipa": "/wɜːld/",
+   "mean": "世界",
+   "se": "介词宾语",
+   "lk": [
+    [
+     9,
+     "preposition · 介词"
+    ]
+   ]
+  },
+  "12": {
+   "w": "For",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/fə/",
+   "mean": "（for example 例如）",
+   "se": "介词",
+   "lk": [
+    [
+     13,
+     "object of a preposition · 介词宾语"
+    ],
+    [
+     12,
+     "independent element · 独立成分",
+     "For example",
+     "独立成分"
+    ]
+   ],
+   "ch": "for example 例如"
+  },
+  "13": {
+   "w": "example,",
+   "pos": "noun",
+   "posL": "Noun · 可数名词",
+   "ipa": "/ɪɡˈzɑːmpl/",
+   "mean": "例子",
+   "se": "介词宾语",
+   "lk": [
+    [
+     12,
+     "preposition · 介词"
+    ],
+    [
+     12,
+     "independent element · 独立成分",
+     "For example",
+     "独立成分"
+    ]
+   ],
+   "ch": "for example 例如"
+  },
+  "14": {
+   "w": "they",
+   "pos": "pron",
+   "posL": "Subject Pronoun · 主格代词",
+   "ipa": "/ðeɪ/",
+   "mean": "它们（蜜蜂）",
+   "se": "主语",
+   "lk": [
+    [
+     15,
+     "predicate · 谓语"
+    ],
+    [
+     0,
+     "referent · 指代对象",
+     "Bees",
+     "指代对象"
+    ]
+   ]
+  },
+  "15": {
+   "w": "work",
+   "pos": "verb",
+   "posL": "Verb (Present Tense) · 动词（一般现在时）",
+   "ipa": "/wɜːk/",
+   "mean": "干活；工作",
+   "se": "谓语",
+   "lk": [
+    [
+     14,
+     "subject · 主语"
+    ],
+    [
+     16,
+     "adverbial · 状语"
+    ],
+    [
+     17,
+     "adverbial · 状语"
+    ],
+    [
+     18,
+     "purpose adverbial · 目的状语",
+     "to make their homes",
+     "目的状语"
+    ]
+   ],
+   "ch": "work hard 努力干活"
+  },
+  "16": {
+   "w": "hard",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/hɑːd/",
+   "mean": "努力地",
+   "se": "状语",
+   "lk": [
+    [
+     15,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "work hard 努力干活"
+  },
+  "17": {
+   "w": "together",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/təˈɡeðə/",
+   "mean": "一起",
+   "se": "状语",
+   "lk": [
+    [
+     15,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "18": {
+   "w": "to",
+   "pos": "part",
+   "posL": "Infinitive Marker · 不定式符号",
+   "ipa": "/tə/",
+   "mean": "（不定式符号，表目的）",
+   "se": "不定式",
+   "lk": [
+    [
+     18,
+     "purpose adverbial · 目的状语",
+     "to make their homes",
+     "目的状语"
+    ]
+   ]
+  },
+  "19": {
+   "w": "make",
+   "pos": "verb",
+   "posL": "Verb · 动词原形（不定式）",
+   "ipa": "/meɪk/",
+   "mean": "建造；做",
+   "se": "目的状语",
+   "lk": [
+    [
+     18,
+     "infinitive · 不定式"
+    ],
+    [
+     21,
+     "object · 宾语",
+     "their homes",
+     "宾语"
+    ]
+   ]
+  },
+  "20": {
+   "w": "their",
+   "pos": "det",
+   "posL": "Possessive Determiner · 形容词性物主代词",
+   "ipa": "/ðeə/",
+   "mean": "它们的",
+   "se": "限定词",
+   "lk": [
+    [
+     21,
+     "object · 宾语"
+    ]
+   ]
+  },
+  "21": {
+   "w": "homes.",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 可数名词复数",
+   "ipa": "/həʊmz/",
+   "mean": "家；住处（这里指蜂巢）",
+   "se": "宾语",
+   "lk": [
+    [
+     19,
+     "purpose adverbial · 目的状语"
+    ],
+    [
+     20,
+     "determiner · 限定词"
+    ]
+   ]
+  },
+  "22": {
+   "w": "In",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/ɪn/",
+   "mean": "（in order to 合起来表示“为了”）",
+   "se": "介词",
+   "lk": [
+    [
+     22,
+     "purpose adverbial · 目的状语",
+     "In order to store honey",
+     "目的状语"
+    ],
+    [
+     28,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "in order to do 为了做……（表示目的）"
+  },
+  "23": {
+   "w": "order",
+   "pos": "noun",
+   "posL": "Noun · 可数名词",
+   "ipa": "/ˈɔːdə/",
+   "mean": "（in order to 合起来表示“为了”）",
+   "se": "介词宾语",
+   "lk": [
+    [
+     22,
+     "purpose adverbial · 目的状语",
+     "In order to store honey",
+     "目的状语"
+    ],
+    [
+     28,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "in order to do 为了做……（表示目的）"
+  },
+  "24": {
+   "w": "to",
+   "pos": "part",
+   "posL": "Infinitive Marker · 不定式符号",
+   "ipa": "/tə/",
+   "mean": "（引出表示目的的 store honey）",
+   "se": "不定式",
+   "lk": [
+    [
+     22,
+     "purpose adverbial · 目的状语",
+     "In order to store honey",
+     "目的状语"
+    ],
+    [
+     28,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "in order to do 为了做……（表示目的）"
+  },
+  "25": {
+   "w": "store",
+   "pos": "verb",
+   "posL": "Verb · 动词原形（不定式）",
+   "ipa": "/stɔː/",
+   "mean": "储存",
+   "se": "目的状语",
+   "lk": [
+    [
+     26,
+     "object · 宾语"
+    ],
+    [
+     28,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "in order to do 为了做……（表示目的）"
+  },
+  "26": {
+   "w": "honey,",
+   "pos": "noun",
+   "posL": "Noun (Uncountable) · 不可数名词",
+   "ipa": "/ˈhʌni/",
+   "mean": "蜂蜜",
+   "se": "宾语",
+   "lk": [
+    [
+     25,
+     "purpose adverbial · 目的状语"
+    ]
+   ]
+  },
+  "27": {
+   "w": "they",
+   "pos": "pron",
+   "posL": "Subject Pronoun · 主格代词",
+   "ipa": "/ðeɪ/",
+   "mean": "它们（蜜蜂）",
+   "se": "主语",
+   "lk": [
+    [
+     28,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "28": {
+   "w": "create",
+   "pos": "verb",
+   "posL": "Verb (Present Tense) · 动词（一般现在时）",
+   "ipa": "/kriˈeɪt/",
+   "mean": "造出；创造",
+   "se": "谓语",
+   "lk": [
+    [
+     27,
+     "subject · 主语"
+    ],
+    [
+     29,
+     "object · 宾语"
+    ],
+    [
+     22,
+     "purpose adverbial · 目的状语",
+     "In order to store honey",
+     "目的状语"
+    ]
+   ]
+  },
+  "29": {
+   "w": "honeycombs.",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 可数名词复数",
+   "ipa": "/ˈhʌnikəʊmz/",
+   "mean": "蜂房（由六边形巢室组成的巢脾）",
+   "se": "宾语",
+   "lk": [
+    [
+     28,
+     "predicate · 谓语"
+    ]
+   ],
+   "wb": "honey（蜂蜜）+ comb（巢脾）→ honeycomb（复合名词）"
+  },
+  "30": {
+   "w": "Another",
+   "pos": "det",
+   "posL": "Demonstrative Determiner · 指示限定词",
+   "ipa": "/əˈnʌðə/",
+   "mean": "另一个",
+   "se": "限定词",
+   "lk": [
+    [
+     32,
+     "subject · 主语"
+    ]
+   ]
+  },
+  "31": {
+   "w": "interesting",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/ˈɪntrəstɪŋ/",
+   "mean": "有趣的",
+   "se": "定语",
+   "lk": [
+    [
+     32,
+     "subject · 主语"
+    ]
+   ]
+  },
+  "32": {
+   "w": "thing",
+   "pos": "noun",
+   "posL": "Noun · 可数名词",
+   "ipa": "/θɪŋ/",
+   "mean": "事情",
+   "se": "主语",
+   "lk": [
+    [
+     30,
+     "determiner · 限定词"
+    ],
+    [
+     31,
+     "attribute · 定语"
+    ],
+    [
+     34,
+     "attribute · 定语",
+     "about bees",
+     "定语"
+    ],
+    [
+     35,
+     "linking verb · 系动词"
+    ],
+    [
+     36,
+     "predicative clause · 表语从句",
+     "how they communicate",
+     "表语从句"
+    ]
+   ]
+  },
+  "33": {
+   "w": "about",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/əˈbaʊt/",
+   "mean": "关于",
+   "se": "介词",
+   "lk": [
+    [
+     34,
+     "object of a preposition · 介词宾语"
+    ],
+    [
+     32,
+     "subject · 主语"
+    ]
+   ]
+  },
+  "34": {
+   "w": "bees",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 可数名词复数",
+   "ipa": "/biːz/",
+   "mean": "蜜蜂",
+   "se": "介词宾语",
+   "lk": [
+    [
+     33,
+     "preposition · 介词"
+    ]
+   ]
+  },
+  "35": {
+   "w": "is",
+   "pos": "verb",
+   "posL": "Linking Verb (Present Tense) · 系动词（一般现在时）",
+   "ipa": "/ɪz/",
+   "mean": "是",
+   "se": "系动词",
+   "lk": [
+    [
+     32,
+     "subject · 主语",
+     "Another interesting thing about bees",
+     "主语"
+    ],
+    [
+     36,
+     "predicative clause · 表语从句",
+     "how they communicate",
+     "表语从句"
+    ]
+   ]
+  },
+  "36": {
+   "w": "how",
+   "pos": "adv",
+   "posL": "Wh-word · 疑问副词",
+   "ipa": "/haʊ/",
+   "mean": "怎样（引出表语从句）",
+   "se": "引导词",
+   "lk": [
+    [
+     35,
+     "linking verb · 系动词"
+    ],
+    [
+     36,
+     "predicative clause · 表语从句",
+     "how they communicate",
+     "表语从句"
+    ]
+   ]
+  },
+  "37": {
+   "w": "they",
+   "pos": "pron",
+   "posL": "Subject Pronoun · 主格代词",
+   "ipa": "/ðeɪ/",
+   "mean": "它们（蜜蜂）",
+   "se": "主语",
+   "lk": [
+    [
+     38,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "38": {
+   "w": "communicate.",
+   "pos": "verb",
+   "posL": "Verb (Present Tense) · 动词（一般现在时）",
+   "ipa": "/kəˈmjuːnɪkeɪt/",
+   "mean": "交流；沟通",
+   "se": "谓语",
+   "lk": [
+    [
+     37,
+     "subject · 主语"
+    ],
+    [
+     36,
+     "predicative clause · 表语从句",
+     "how they communicate",
+     "表语从句"
+    ]
+   ],
+   "wb": "communicate → communication（交流，名词）"
+  },
+  "39": {
+   "w": "When",
+   "pos": "conj",
+   "posL": "Subordinating Conjunction · 从属连词",
+   "ipa": "/wen/",
+   "mean": "当……的时候",
+   "se": "连词",
+   "lk": [
+    [
+     39,
+     "adverbial clause · 状语从句",
+     "When a bee finds new food",
+     "状语从句"
+    ],
+    [
+     46,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "40": {
+   "w": "a",
+   "pos": "det",
+   "posL": "Indefinite Article · 不定冠词",
+   "ipa": "/ə/",
+   "mean": "一（只）",
+   "se": "冠词",
+   "lk": [
+    [
+     41,
+     "subject · 主语"
+    ]
+   ]
+  },
+  "41": {
+   "w": "bee",
+   "pos": "noun",
+   "posL": "Noun · 可数名词",
+   "ipa": "/biː/",
+   "mean": "蜜蜂",
+   "se": "主语",
+   "lk": [
+    [
+     40,
+     "article · 冠词"
+    ],
+    [
+     42,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "42": {
+   "w": "finds",
+   "pos": "verb",
+   "posL": "Verb (Present Tense, Third Person Singular) · 动词第三人称单数（一般现在时）",
+   "ipa": "/faɪndz/",
+   "mean": "找到",
+   "se": "谓语",
+   "lk": [
+    [
+     41,
+     "subject · 主语"
+    ],
+    [
+     44,
+     "object · 宾语",
+     "new food",
+     "宾语"
+    ]
+   ]
+  },
+  "43": {
+   "w": "new",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/njuː/",
+   "mean": "新的",
+   "se": "定语",
+   "lk": [
+    [
+     44,
+     "object · 宾语"
+    ]
+   ]
+  },
+  "44": {
+   "w": "food,",
+   "pos": "noun",
+   "posL": "Noun (Uncountable) · 不可数名词",
+   "ipa": "/fuːd/",
+   "mean": "食物",
+   "se": "宾语",
+   "lk": [
+    [
+     42,
+     "predicate · 谓语"
+    ],
+    [
+     43,
+     "attribute · 定语"
+    ]
+   ]
+  },
+  "45": {
+   "w": "it",
+   "pos": "pron",
+   "posL": "Subject Pronoun · 主格代词",
+   "ipa": "/ɪt/",
+   "mean": "它（找到新食物的那只蜜蜂）",
+   "se": "主语",
+   "lk": [
+    [
+     46,
+     "predicate · 谓语"
+    ],
+    [
+     41,
+     "referent · 指代对象",
+     "a bee",
+     "指代对象"
+    ]
+   ]
+  },
+  "46": {
+   "w": "uses",
+   "pos": "verb",
+   "posL": "Verb (Present Tense, Third Person Singular) · 动词第三人称单数（一般现在时）",
+   "ipa": "/ˈjuːzɪz/",
+   "mean": "用",
+   "se": "谓语",
+   "lk": [
+    [
+     45,
+     "subject · 主语"
+    ],
+    [
+     48,
+     "object · 宾语",
+     "a dance",
+     "宾语"
+    ],
+    [
+     49,
+     "purpose adverbial · 目的状语",
+     "to tell the others",
+     "目的状语"
+    ]
+   ],
+   "ch": "use … to do 用……来做……"
+  },
+  "47": {
+   "w": "a",
+   "pos": "det",
+   "posL": "Indefinite Article · 不定冠词",
+   "ipa": "/ə/",
+   "mean": "一（支）",
+   "se": "冠词",
+   "lk": [
+    [
+     48,
+     "object · 宾语"
+    ]
+   ]
+  },
+  "48": {
+   "w": "dance",
+   "pos": "noun",
+   "posL": "Noun · 可数名词",
+   "ipa": "/dɑːns/",
+   "mean": "舞蹈",
+   "se": "宾语",
+   "lk": [
+    [
+     46,
+     "predicate · 谓语"
+    ],
+    [
+     47,
+     "article · 冠词"
+    ]
+   ],
+   "ch": "use … to do 用……来做……"
+  },
+  "49": {
+   "w": "to",
+   "pos": "part",
+   "posL": "Infinitive Marker · 不定式符号",
+   "ipa": "/tə/",
+   "mean": "（不定式符号，表目的）",
+   "se": "不定式",
+   "lk": [
+    [
+     49,
+     "purpose adverbial · 目的状语",
+     "to tell the others",
+     "目的状语"
+    ]
+   ]
+  },
+  "50": {
+   "w": "tell",
+   "pos": "verb",
+   "posL": "Verb · 动词原形（不定式）",
+   "ipa": "/tel/",
+   "mean": "告诉",
+   "se": "目的状语",
+   "lk": [
+    [
+     52,
+     "indirect object · 间接宾语",
+     "the others",
+     "间接宾语"
+    ],
+    [
+     56,
+     "direct object · 直接宾语",
+     "where and how far away the food is",
+     "直接宾语"
+    ]
+   ],
+   "ch": "tell sb sth 告诉某人某事"
+  },
+  "51": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Definite Article · 定冠词",
+   "ipa": "/ðə/",
+   "mean": "（特指：其余那些蜜蜂）",
+   "se": "冠词",
+   "lk": [
+    [
+     52,
+     "indirect object · 间接宾语"
+    ]
+   ]
+  },
+  "52": {
+   "w": "others",
+   "pos": "pron",
+   "posL": "Indefinite Pronoun · 不定代词",
+   "ipa": "/ˈʌðəz/",
+   "mean": "其他的（蜜蜂）",
+   "se": "间接宾语",
+   "lk": [
+    [
+     50,
+     "purpose adverbial · 目的状语"
+    ],
+    [
+     51,
+     "article · 冠词"
+    ]
+   ],
+   "ch": "tell sb sth 告诉某人某事"
+  },
+  "53": {
+   "w": "where",
+   "pos": "adv",
+   "posL": "Wh-word · 疑问副词",
+   "ipa": "/weə/",
+   "mean": "在哪里（引出宾语从句）",
+   "se": "引导词",
+   "lk": [
+    [
+     56,
+     "object clause · 宾语从句",
+     "where and how far away the food is",
+     "宾语从句"
+    ],
+    [
+     50,
+     "purpose adverbial · 目的状语"
+    ]
+   ]
+  },
+  "54": {
+   "w": "and",
+   "pos": "conj",
+   "posL": "Coordinating Conjunction · 并列连词",
+   "ipa": "/ənd/",
+   "mean": "和",
+   "se": "连词",
+   "lk": [
+    [
+     53,
+     "introductory word · 引导词"
+    ],
+    [
+     55,
+     "introductory word · 引导词"
+    ]
+   ]
+  },
+  "55": {
+   "w": "how",
+   "pos": "adv",
+   "posL": "Wh-word · 疑问副词",
+   "ipa": "/haʊ/",
+   "mean": "（how far away 问距离）多远",
+   "se": "引导词",
+   "lk": [
+    [
+     56,
+     "predicative · 表语"
+    ],
+    [
+     56,
+     "object clause · 宾语从句",
+     "where and how far away the food is",
+     "宾语从句"
+    ]
+   ],
+   "ch": "how far (away) 多远"
+  },
+  "56": {
+   "w": "far",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/fɑː/",
+   "mean": "远",
+   "se": "表语",
+   "lk": [
+    [
+     55,
+     "introductory word · 引导词"
+    ],
+    [
+     60,
+     "linking verb · 系动词"
+    ]
+   ],
+   "ch": "how far (away) 多远"
+  },
+  "57": {
+   "w": "away",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/əˈweɪ/",
+   "mean": "在远处",
+   "se": "表语",
+   "lk": [
+    [
+     56,
+     "predicative · 表语"
+    ],
+    [
+     60,
+     "linking verb · 系动词"
+    ]
+   ],
+   "ch": "far away 很远"
+  },
+  "58": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Definite Article · 定冠词",
+   "ipa": "/ðə/",
+   "mean": "（特指：那份新食物）",
+   "se": "冠词",
+   "lk": [
+    [
+     59,
+     "subject · 主语"
+    ]
+   ]
+  },
+  "59": {
+   "w": "food",
+   "pos": "noun",
+   "posL": "Noun (Uncountable) · 不可数名词",
+   "ipa": "/fuːd/",
+   "mean": "食物",
+   "se": "主语",
+   "lk": [
+    [
+     58,
+     "article · 冠词"
+    ],
+    [
+     60,
+     "linking verb · 系动词"
+    ]
+   ]
+  },
+  "60": {
+   "w": "is.",
+   "pos": "verb",
+   "posL": "Linking Verb (Present Tense) · 系动词（一般现在时）",
+   "ipa": "/ɪz/",
+   "mean": "在；是",
+   "se": "系动词",
+   "lk": [
+    [
+     59,
+     "subject · 主语"
+    ],
+    [
+     55,
+     "predicative · 表语",
+     "how far away",
+     "表语"
+    ]
+   ]
+  }
+ },
+ "p4": {
+  "0": {
+   "w": "Bees",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 可数名词复数",
+   "ipa": "/biːz/",
+   "mean": "蜜蜂",
+   "se": "主语",
+   "lk": [
+    [
+     1,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "1": {
+   "w": "play",
+   "pos": "verb",
+   "posL": "Verb (Present Tense) · 动词（一般现在时）",
+   "ipa": "/pleɪ/",
+   "mean": "起（作用）",
+   "se": "谓语",
+   "lk": [
+    [
+     0,
+     "subject · 主语"
+    ],
+    [
+     4,
+     "object · 宾语",
+     "an important part",
+     "宾语"
+    ],
+    [
+     7,
+     "adverbial · 状语",
+     "in the ecosystem",
+     "状语"
+    ]
+   ],
+   "ch": "play a part in … 在……中起作用（an important part：重要的作用）"
+  },
+  "2": {
+   "w": "an",
+   "pos": "det",
+   "posL": "Indefinite Article · 不定冠词",
+   "ipa": "/ən/",
+   "mean": "一个",
+   "se": "冠词",
+   "lk": [
+    [
+     4,
+     "object · 宾语"
+    ]
+   ],
+   "ch": "play a part in … 在……中起作用（an important part：重要的作用）"
+  },
+  "3": {
+   "w": "important",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/ɪmˈpɔːtnt/",
+   "mean": "重要的",
+   "se": "定语",
+   "lk": [
+    [
+     4,
+     "object · 宾语"
+    ]
+   ],
+   "ch": "play a part in … 在……中起作用（an important part：重要的作用）"
+  },
+  "4": {
+   "w": "part",
+   "pos": "noun",
+   "posL": "Noun · 可数名词",
+   "ipa": "/pɑːt/",
+   "mean": "作用",
+   "se": "宾语",
+   "lk": [
+    [
+     1,
+     "predicate · 谓语"
+    ],
+    [
+     3,
+     "attribute · 定语"
+    ]
+   ],
+   "ch": "play a part in … 在……中起作用（an important part：重要的作用）"
+  },
+  "5": {
+   "w": "in",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/ɪn/",
+   "mean": "在……中",
+   "se": "介词",
+   "lk": [
+    [
+     7,
+     "object of a preposition · 介词宾语",
+     "the ecosystem",
+     "介词宾语"
+    ],
+    [
+     1,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "play a part in … 在……中起作用（an important part：重要的作用）"
+  },
+  "6": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Definite Article · 定冠词",
+   "ipa": "/ðə/",
+   "mean": "（特指）",
+   "se": "冠词",
+   "lk": [
+    [
+     7,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "7": {
+   "w": "ecosystem",
+   "pos": "noun",
+   "posL": "Noun · 可数名词",
+   "ipa": "/ˈiːkəʊsɪstəm/",
+   "mean": "生态系统",
+   "se": "介词宾语",
+   "lk": [
+    [
+     5,
+     "preposition · 介词"
+    ],
+    [
+     10,
+     "attribute · 定语",
+     "of our planet",
+     "定语"
+    ]
+   ],
+   "wb": "eco-（生态）+ system（系统）→ ecosystem"
+  },
+  "8": {
+   "w": "of",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/əv/",
+   "mean": "……的",
+   "se": "介词",
+   "lk": [
+    [
+     10,
+     "object of a preposition · 介词宾语",
+     "our planet",
+     "介词宾语"
+    ],
+    [
+     7,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "9": {
+   "w": "our",
+   "pos": "det",
+   "posL": "Possessive Determiner · 形容词性物主代词",
+   "ipa": "/ˈaʊə/",
+   "mean": "我们的",
+   "se": "限定词",
+   "lk": [
+    [
+     10,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "10": {
+   "w": "planet.",
+   "pos": "noun",
+   "posL": "Noun · 可数名词",
+   "ipa": "/ˈplænɪt/",
+   "mean": "星球（这里指地球）",
+   "se": "介词宾语",
+   "lk": [
+    [
+     8,
+     "preposition · 介词"
+    ],
+    [
+     9,
+     "determiner · 限定词"
+    ]
+   ]
+  },
+  "11": {
+   "w": "However,",
+   "pos": "adv",
+   "posL": "Adverb · 副词（表转折）",
+   "ipa": "/haʊˈevə/",
+   "mean": "然而；可是（转到问题上）",
+   "se": "状语",
+   "lk": [
+    [
+     16,
+     "predicate · 谓语",
+     "is dropping",
+     "谓语"
+    ]
+   ]
+  },
+  "12": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Definite Article · 定冠词",
+   "ipa": "/ðə/",
+   "mean": "（特指）",
+   "se": "冠词",
+   "lk": [
+    [
+     13,
+     "subject · 主语"
+    ]
+   ],
+   "ch": "the number of … ……的数量（作主语时谓语用单数）"
+  },
+  "13": {
+   "w": "number",
+   "pos": "noun",
+   "posL": "Noun · 可数名词",
+   "ipa": "/ˈnʌmbə/",
+   "mean": "数量",
+   "se": "主语",
+   "lk": [
+    [
+     12,
+     "article · 冠词"
+    ],
+    [
+     15,
+     "attribute · 定语",
+     "of bees",
+     "定语"
+    ],
+    [
+     16,
+     "auxiliary verb · 助动词"
+    ],
+    [
+     17,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "the number of … ……的数量（作主语时谓语用单数）"
+  },
+  "14": {
+   "w": "of",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/əv/",
+   "mean": "……的",
+   "se": "介词",
+   "lk": [
+    [
+     15,
+     "object of a preposition · 介词宾语"
+    ],
+    [
+     13,
+     "subject · 主语"
+    ]
+   ],
+   "ch": "the number of … ……的数量（作主语时谓语用单数）"
+  },
+  "15": {
+   "w": "bees",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 可数名词复数",
+   "ipa": "/biːz/",
+   "mean": "蜜蜂",
+   "se": "介词宾语",
+   "lk": [
+    [
+     14,
+     "preposition · 介词"
+    ]
+   ]
+  },
+  "16": {
+   "w": "is",
+   "pos": "aux",
+   "posL": "Auxiliary Verb · 助动词（现在进行时）",
+   "ipa": "/ɪz/",
+   "mean": "（和 dropping 一起构成现在进行时）",
+   "se": "助动词",
+   "lk": [
+    [
+     13,
+     "subject · 主语",
+     "the number of bees",
+     "主语"
+    ],
+    [
+     17,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "is + 动词 -ing：现在进行时（正在……）"
+  },
+  "17": {
+   "w": "dropping,",
+   "pos": "verb",
+   "posL": "Verb (Present Participle) · 现在分词（现在进行时）",
+   "ipa": "/ˈdrɒpɪŋ/",
+   "mean": "下降；减少",
+   "se": "谓语",
+   "lk": [
+    [
+     16,
+     "auxiliary verb · 助动词"
+    ],
+    [
+     13,
+     "subject · 主语",
+     "the number of bees",
+     "主语"
+    ]
+   ],
+   "ch": "is + 动词 -ing：现在进行时（正在……）",
+   "wb": "drop → dropping（双写 p 再加 -ing）"
+  },
+  "18": {
+   "w": "and",
+   "pos": "conj",
+   "posL": "Coordinating Conjunction · 并列连词",
+   "ipa": "/ənd/",
+   "mean": "而且",
+   "se": "连词",
+   "lk": [
+    [
+     17,
+     "predicate · 谓语"
+    ],
+    [
+     20,
+     "linking verb · 系动词"
+    ]
+   ]
+  },
+  "19": {
+   "w": "scientists",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 可数名词复数",
+   "ipa": "/ˈsaɪəntɪsts/",
+   "mean": "科学家",
+   "se": "主语",
+   "lk": [
+    [
+     20,
+     "linking verb · 系动词"
+    ],
+    [
+     21,
+     "predicative · 表语"
+    ]
+   ]
+  },
+  "20": {
+   "w": "are",
+   "pos": "verb",
+   "posL": "Linking Verb (Present Tense) · 系动词（一般现在时）",
+   "ipa": "/ɑː/",
+   "mean": "是",
+   "se": "系动词",
+   "lk": [
+    [
+     19,
+     "subject · 主语"
+    ],
+    [
+     21,
+     "predicative · 表语"
+    ]
+   ]
+  },
+  "21": {
+   "w": "worried.",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/ˈwʌrid/",
+   "mean": "担心的；发愁的",
+   "se": "表语",
+   "lk": [
+    [
+     20,
+     "linking verb · 系动词"
+    ],
+    [
+     19,
+     "subject · 主语"
+    ]
+   ],
+   "wb": "worry（担心）→ worried（人感到担心的）"
+  },
+  "22": {
+   "w": "Bees",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 可数名词复数",
+   "ipa": "/biːz/",
+   "mean": "蜜蜂",
+   "se": "主语",
+   "lk": [
+    [
+     23,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "23": {
+   "w": "need",
+   "pos": "verb",
+   "posL": "Verb (Present Tense) · 动词（一般现在时）",
+   "ipa": "/niːd/",
+   "mean": "需要",
+   "se": "谓语",
+   "lk": [
+    [
+     22,
+     "subject · 主语"
+    ],
+    [
+     25,
+     "object · 宾语",
+     "our help",
+     "宾语"
+    ]
+   ]
+  },
+  "24": {
+   "w": "our",
+   "pos": "det",
+   "posL": "Possessive Determiner · 形容词性物主代词",
+   "ipa": "/ˈaʊə/",
+   "mean": "我们的",
+   "se": "限定词",
+   "lk": [
+    [
+     25,
+     "object · 宾语"
+    ]
+   ]
+  },
+  "25": {
+   "w": "help,",
+   "pos": "noun",
+   "posL": "Noun (Uncountable) · 不可数名词",
+   "ipa": "/help/",
+   "mean": "帮助",
+   "se": "宾语",
+   "lk": [
+    [
+     23,
+     "predicate · 谓语"
+    ],
+    [
+     24,
+     "determiner · 限定词"
+    ]
+   ]
+  },
+  "26": {
+   "w": "and",
+   "pos": "conj",
+   "posL": "Coordinating Conjunction · 并列连词",
+   "ipa": "/ənd/",
+   "mean": "而且",
+   "se": "连词",
+   "lk": [
+    [
+     23,
+     "predicate · 谓语"
+    ],
+    [
+     28,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "27": {
+   "w": "there",
+   "pos": "adv",
+   "posL": "There be · 引导词",
+   "ipa": "/ðeə/",
+   "mean": "（引出“有……”的存在句，本身不译）",
+   "se": "引导词",
+   "lk": [
+    [
+     28,
+     "predicate · 谓语"
+    ],
+    [
+     30,
+     "subject · 主语",
+     "a lot",
+     "主语"
+    ]
+   ],
+   "ch": "there are / there is … 有……（there be 存在句）"
+  },
+  "28": {
+   "w": "is",
+   "pos": "verb",
+   "posL": "Verb (Present Tense) · be 动词（there be 存在句，一般现在时）",
+   "ipa": "/ɪz/",
+   "mean": "有",
+   "se": "谓语",
+   "lk": [
+    [
+     27,
+     "introductory word · 引导词"
+    ],
+    [
+     30,
+     "subject · 主语",
+     "a lot",
+     "主语"
+    ]
+   ],
+   "ch": "there are / there is … 有……（there be 存在句）"
+  },
+  "29": {
+   "w": "a",
+   "pos": "det",
+   "posL": "Indefinite Article · 不定冠词",
+   "ipa": "/ə/",
+   "mean": "（a lot 很多）",
+   "se": "冠词",
+   "lk": [
+    [
+     30,
+     "subject · 主语"
+    ]
+   ],
+   "ch": "a lot 很多（这里指很多事）"
+  },
+  "30": {
+   "w": "lot",
+   "pos": "pron",
+   "posL": "Indefinite Pronoun · 不定代词",
+   "ipa": "/lɒt/",
+   "mean": "很多（事）",
+   "se": "主语",
+   "lk": [
+    [
+     29,
+     "article · 冠词"
+    ],
+    [
+     31,
+     "relative clause · 定语从句",
+     "we can do",
+     "定语从句"
+    ]
+   ],
+   "ch": "a lot 很多（这里指很多事）"
+  },
+  "31": {
+   "w": "we",
+   "pos": "pron",
+   "posL": "Subject Pronoun · 主格代词",
+   "ipa": "/wiː/",
+   "mean": "我们",
+   "se": "主语",
+   "lk": [
+    [
+     32,
+     "modal verb · 情态动词"
+    ],
+    [
+     33,
+     "predicate · 谓语"
+    ],
+    [
+     31,
+     "relative clause · 定语从句",
+     "we can do",
+     "定语从句"
+    ]
+   ]
+  },
+  "32": {
+   "w": "can",
+   "pos": "aux",
+   "posL": "Modal Verb · 情态动词",
+   "ipa": "/kæn/",
+   "mean": "能；可以",
+   "se": "情态动词",
+   "lk": [
+    [
+     31,
+     "subject · 主语"
+    ],
+    [
+     33,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "33": {
+   "w": "do.",
+   "pos": "verb",
+   "posL": "Verb · 动词原形",
+   "ipa": "/duː/",
+   "mean": "做",
+   "se": "谓语",
+   "lk": [
+    [
+     32,
+     "modal verb · 情态动词"
+    ],
+    [
+     30,
+     "antecedent · 先行词",
+     "a lot",
+     "先行词"
+    ]
+   ],
+   "ch": "定语从句 we can do 修饰 a lot，省略了关系词 that"
+  },
+  "34": {
+   "w": "Think",
+   "pos": "verb",
+   "posL": "Verb (Imperative) · 动词原形（祈使句）",
+   "ipa": "/θɪŋk/",
+   "mean": "想；考虑",
+   "se": "谓语",
+   "lk": [
+    [
+     35,
+     "preposition · 介词"
+    ],
+    [
+     36,
+     "object clause · 宾语从句",
+     "what you can do",
+     "宾语从句"
+    ]
+   ],
+   "ch": "think about … 考虑……"
+  },
+  "35": {
+   "w": "about",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/əˈbaʊt/",
+   "mean": "关于",
+   "se": "介词",
+   "lk": [
+    [
+     34,
+     "predicate · 谓语"
+    ],
+    [
+     36,
+     "object clause · 宾语从句",
+     "what you can do",
+     "宾语从句"
+    ]
+   ],
+   "ch": "think about … 考虑……"
+  },
+  "36": {
+   "w": "what",
+   "pos": "pron",
+   "posL": "Wh-word · 疑问代词",
+   "ipa": "/wɒt/",
+   "mean": "什么（指你能做的事）",
+   "se": "宾语",
+   "lk": [
+    [
+     39,
+     "predicate · 谓语"
+    ],
+    [
+     35,
+     "preposition · 介词"
+    ]
+   ]
+  },
+  "37": {
+   "w": "you",
+   "pos": "pron",
+   "posL": "Subject Pronoun · 主格代词",
+   "ipa": "/juː/",
+   "mean": "你（读者）",
+   "se": "主语",
+   "lk": [
+    [
+     38,
+     "modal verb · 情态动词"
+    ],
+    [
+     39,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "38": {
+   "w": "can",
+   "pos": "aux",
+   "posL": "Modal Verb · 情态动词",
+   "ipa": "/kæn/",
+   "mean": "能；可以",
+   "se": "情态动词",
+   "lk": [
+    [
+     37,
+     "subject · 主语"
+    ],
+    [
+     39,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "39": {
+   "w": "do",
+   "pos": "verb",
+   "posL": "Verb · 动词原形",
+   "ipa": "/duː/",
+   "mean": "做",
+   "se": "谓语",
+   "lk": [
+    [
+     38,
+     "modal verb · 情态动词"
+    ],
+    [
+     36,
+     "object · 宾语"
+    ],
+    [
+     44,
+     "purpose adverbial · 目的状语",
+     "to protect one of the most amazing animals on earth",
+     "目的状语"
+    ]
+   ]
+  },
+  "40": {
+   "w": "to",
+   "pos": "part",
+   "posL": "Infinitive Marker · 不定式符号",
+   "ipa": "/tə/",
+   "mean": "（不定式符号，表目的）",
+   "se": "不定式",
+   "lk": [
+    [
+     44,
+     "purpose adverbial · 目的状语",
+     "to protect one of the most amazing animals on earth",
+     "目的状语"
+    ]
+   ]
+  },
+  "41": {
+   "w": "protect",
+   "pos": "verb",
+   "posL": "Verb · 动词原形（不定式）",
+   "ipa": "/prəˈtekt/",
+   "mean": "保护",
+   "se": "目的状语",
+   "lk": [
+    [
+     40,
+     "infinitive · 不定式"
+    ],
+    [
+     42,
+     "object · 宾语",
+     "one of the most amazing animals",
+     "宾语"
+    ]
+   ],
+   "wb": "protect → protection（保护，名词）"
+  },
+  "42": {
+   "w": "one",
+   "pos": "pron",
+   "posL": "Pronoun · 代词（one of … ……之一）",
+   "ipa": "/wʌn/",
+   "mean": "……之一",
+   "se": "宾语",
+   "lk": [
+    [
+     41,
+     "purpose adverbial · 目的状语"
+    ],
+    [
+     47,
+     "object of a preposition · 介词宾语",
+     "the most amazing animals",
+     "介词宾语"
+    ]
+   ],
+   "ch": "one of the + 最高级 + 复数名词：最……的……之一"
+  },
+  "43": {
+   "w": "of",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/əv/",
+   "mean": "……之中的",
+   "se": "介词",
+   "lk": [
+    [
+     42,
+     "object · 宾语"
+    ],
+    [
+     47,
+     "object of a preposition · 介词宾语",
+     "the most amazing animals",
+     "介词宾语"
+    ]
+   ],
+   "ch": "one of the + 最高级 + 复数名词：最……的……之一"
+  },
+  "44": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Definite Article · 定冠词",
+   "ipa": "/ðə/",
+   "mean": "（最高级前面用 the）",
+   "se": "冠词",
+   "lk": [
+    [
+     47,
+     "object of a preposition · 介词宾语"
+    ]
+   ],
+   "ch": "one of the + 最高级 + 复数名词：最……的……之一"
+  },
+  "45": {
+   "w": "most",
+   "pos": "adv",
+   "posL": "Adverb · 副词（most：构成最高级）",
+   "ipa": "/məʊst/",
+   "mean": "最",
+   "se": "状语",
+   "lk": [
+    [
+     46,
+     "attribute · 定语"
+    ]
+   ],
+   "ch": "one of the + 最高级 + 复数名词：最……的……之一",
+   "wb": "amazing 是多音节词，最高级用 most amazing，不加 -est"
+  },
+  "46": {
+   "w": "amazing",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/əˈmeɪzɪŋ/",
+   "mean": "神奇的；令人惊叹的",
+   "se": "定语",
+   "lk": [
+    [
+     47,
+     "object of a preposition · 介词宾语"
+    ],
+    [
+     45,
+     "adverbial · 状语"
+    ]
+   ],
+   "ch": "one of the + 最高级 + 复数名词：最……的……之一",
+   "wb": "amazing → most amazing（在形容词前加 most）"
+  },
+  "47": {
+   "w": "animals",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 可数名词复数",
+   "ipa": "/ˈænɪmlz/",
+   "mean": "动物",
+   "se": "介词宾语",
+   "lk": [
+    [
+     43,
+     "preposition · 介词"
+    ],
+    [
+     46,
+     "attribute · 定语",
+     "the most amazing",
+     "定语"
+    ],
+    [
+     49,
+     "attribute · 定语",
+     "on earth",
+     "定语"
+    ]
+   ],
+   "ch": "one of the + 最高级 + 复数名词：最……的……之一"
+  },
+  "48": {
+   "w": "on",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/ɒn/",
+   "mean": "在……上",
+   "se": "介词",
+   "lk": [
+    [
+     49,
+     "object of a preposition · 介词宾语"
+    ],
+    [
+     47,
+     "object of a preposition · 介词宾语"
+    ]
+   ],
+   "ch": "on earth 在地球上（说出比较的范围）"
+  },
+  "49": {
+   "w": "earth.",
+   "pos": "noun",
+   "posL": "Noun (Uncountable) · 不可数名词",
+   "ipa": "/ɜːθ/",
+   "mean": "地球",
+   "se": "介词宾语",
+   "lk": [
+    [
+     48,
+     "preposition · 介词"
+    ]
+   ],
+   "ch": "on earth 在地球上（earth 前常不加 the）"
+  }
+ }
+}

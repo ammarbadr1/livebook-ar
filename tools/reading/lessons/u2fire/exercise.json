@@ -1,0 +1,92 @@
+{
+ "ideas": [],
+ "tf": [],
+ "notes": [
+  "Living away from their families",
+  "Oil on the stove",
+  "Good news about the game",
+  "The pan was on fire!",
+  "Water or the fire extinguisher?",
+  "Anything but fried chicken"
+ ],
+ "more": [
+  {
+   "type": "match",
+   "no": "1c",
+   "q": "Read the story again. Number the events in the correct order.",
+   "zh": "再读一遍，给这六件事排出先后：把每件事配到它是第几件（1st 第一件 … 6th 第六件）。",
+   "pairs": [
+    [
+     "James followed Allen into the living room.",
+     "2nd",
+     "p3"
+    ],
+    [
+     "James heated some oil on the stove.",
+     "1st",
+     "p2"
+    ],
+    [
+     "James rolled on the ground.",
+     "5th",
+     "p4"
+    ],
+    [
+     "James turned off the stove, but his shirt caught fire.",
+     "4th",
+     "p4"
+    ],
+    [
+     "Allen got the fire extinguisher and put out the fire.",
+     "6th",
+     "p5"
+    ],
+    [
+     "The pan was on fire.",
+     "3rd",
+     "p4"
+    ]
+   ]
+  },
+  {
+   "type": "cloze",
+   "no": "1d",
+   "q": "Read again. Complete the summary of the story using the details in 1c. Then retell the story.",
+   "zh": "用 1c 里的细节把摘要补完整，再复述这个故事。",
+   "items": [
+    [
+     "James lived with his friend Allen in the city. One day, he decided to make a meal. He ___ and prepared some chicken.",
+     "heated some oil on the stove",
+     "p2"
+    ],
+    [
+     "When Allen returned home, James ___ to talk about a football game.",
+     "followed Allen into the living room",
+     "p3"
+    ],
+    [
+     "Suddenly, they smelt smoke and found ___.",
+     "the pan was on fire",
+     "p4"
+    ],
+    [
+     "James rushed to turn off the stove, but his shirt ___.",
+     "caught fire",
+     "p4"
+    ],
+    [
+     "He threw himself to the floor and ___ until the fire was out.",
+     "rolled on the ground",
+     "p4"
+    ],
+    [
+     "Allen quickly ___ and put out the fire. Luckily, James was not badly hurt.",
+     "got the fire extinguisher",
+     "p5"
+    ]
+   ]
+  }
+ ],
+ "no": {},
+ "ex": "课本 1c、1d · 读后练习"
+}

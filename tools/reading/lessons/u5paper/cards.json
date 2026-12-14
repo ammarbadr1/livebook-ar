@@ -1,0 +1,1679 @@
+{
+ "p1": {
+  "can": {
+   "pos": "phr",
+   "role": "主句谓语，提出问题",
+   "scene": "",
+   "links": [
+    [
+     "world",
+     "宾语"
+    ]
+   ]
+  },
+  "world": {
+   "pos": "phr",
+   "role": "宾语：被想象的世界",
+   "scene": "",
+   "links": [
+    [
+     "can",
+     "宾语"
+    ],
+    [
+     "media",
+     "without 的宾语"
+    ]
+   ]
+  },
+  "media": {
+   "pos": "noun",
+   "role": "without 的宾语，三样都是纸做的东西",
+   "scene": "",
+   "links": [
+    [
+     "world",
+     "修饰"
+    ]
+   ]
+  },
+  "allthese": {
+   "pos": "noun",
+   "role": "主语，指上面说的书、报纸和杂志",
+   "scene": "",
+   "links": [
+    [
+     "media",
+     "指代"
+    ],
+    [
+     "depend",
+     "主语"
+    ]
+   ]
+  },
+  "depend": {
+   "pos": "phr",
+   "role": "谓语 · 一般现在时",
+   "scene": "",
+   "links": [
+    [
+     "allthese",
+     "主语"
+    ],
+    [
+     "invention",
+     "宾语"
+    ]
+   ]
+  },
+  "invention": {
+   "pos": "noun",
+   "role": "depend on 的宾语；破折号后点明这项发明是造纸术",
+   "scene": "",
+   "links": [
+    [
+     "depend",
+     "宾语"
+    ],
+    [
+     "it",
+     "被指代"
+    ]
+   ]
+  },
+  "it": {
+   "pos": "pron",
+   "role": "主语，代指造纸术",
+   "scene": "",
+   "links": [
+    [
+     "invention",
+     "指代"
+    ],
+    [
+     "responsible",
+     "主语"
+    ]
+   ]
+  },
+  "morethan": {
+   "pos": "phr",
+   "role": "插入语，作比较",
+   "scene": "",
+   "links": [
+    [
+     "it",
+     "修饰"
+    ]
+   ]
+  },
+  "responsible": {
+   "pos": "phr",
+   "role": "谓语（系动词 + 表语）· 一般过去时",
+   "scene": "",
+   "links": [
+    [
+     "it",
+     "主语"
+    ],
+    [
+     "spread",
+     "宾语"
+    ]
+   ]
+  },
+  "spread": {
+   "pos": "noun",
+   "role": "for 的宾语",
+   "scene": "",
+   "links": [
+    [
+     "responsible",
+     "宾语"
+    ],
+    [
+     "information",
+     "of 的宾语"
+    ]
+   ]
+  },
+  "information": {
+   "pos": "noun",
+   "role": "先行词，被 that 从句修饰",
+   "scene": "",
+   "links": [
+    [
+     "spread",
+     "修饰"
+    ],
+    [
+     "that",
+     "被修饰"
+    ]
+   ]
+  },
+  "that": {
+   "pos": "pron",
+   "role": "关系代词，代指 information，作从句主语",
+   "scene": "",
+   "links": [
+    [
+     "information",
+     "指代"
+    ],
+    [
+     "shaped",
+     "主语"
+    ]
+   ]
+  },
+  "shaped": {
+   "pos": "verb",
+   "role": "从句谓语 · 一般过去时",
+   "scene": "",
+   "links": [
+    [
+     "that",
+     "主语"
+    ],
+    [
+     "modern",
+     "宾语"
+    ]
+   ]
+  },
+  "modern": {
+   "pos": "noun",
+   "role": "shaped 的宾语",
+   "scene": "",
+   "links": [
+    [
+     "shaped",
+     "宾语"
+    ]
+   ]
+  }
+ },
+ "p2": {
+  "inancient": {
+   "pos": "phr",
+   "role": "地点状语",
+   "scene": "",
+   "links": [
+    [
+     "wereused",
+     "修饰"
+    ]
+   ]
+  },
+  "materials": {
+   "pos": "noun",
+   "role": "主语",
+   "scene": "",
+   "links": [
+    [
+     "wereused",
+     "主语"
+    ],
+    [
+     "suchas",
+     "被修饰"
+    ]
+   ]
+  },
+  "wereused": {
+   "pos": "verb",
+   "role": "被动谓语，后接目的状语",
+   "scene": "",
+   "links": [
+    [
+     "materials",
+     "主语"
+    ],
+    [
+     "inancient",
+     "被修饰"
+    ]
+   ]
+  },
+  "suchas": {
+   "pos": "phr",
+   "role": "举例，引出具体材料",
+   "scene": "",
+   "links": [
+    [
+     "materials",
+     "修饰"
+    ],
+    [
+     "bones",
+     "举例"
+    ]
+   ]
+  },
+  "bones": {
+   "pos": "noun",
+   "role": "列举项 ①",
+   "scene": "",
+   "links": [
+    [
+     "suchas",
+     "举例"
+    ],
+    [
+     "bronze",
+     "并列"
+    ]
+   ]
+  },
+  "bronze": {
+   "pos": "noun",
+   "role": "列举项 ②",
+   "scene": "",
+   "links": [
+    [
+     "bones",
+     "并列"
+    ],
+    [
+     "stones",
+     "并列"
+    ]
+   ]
+  },
+  "stones": {
+   "pos": "noun",
+   "role": "列举项 ③",
+   "scene": "",
+   "links": [
+    [
+     "bronze",
+     "并列"
+    ],
+    [
+     "wood",
+     "并列"
+    ]
+   ]
+  },
+  "wood": {
+   "pos": "noun",
+   "role": "列举项 ④",
+   "scene": "",
+   "links": [
+    [
+     "stones",
+     "并列"
+    ],
+    [
+     "bamboo",
+     "并列"
+    ]
+   ]
+  },
+  "bamboo": {
+   "pos": "noun",
+   "role": "列举项 ⑤",
+   "scene": "",
+   "links": [
+    [
+     "wood",
+     "并列"
+    ],
+    [
+     "silk",
+     "并列"
+    ]
+   ]
+  },
+  "silk": {
+   "pos": "noun",
+   "role": "最后一项，even 加强语气",
+   "scene": "",
+   "links": [
+    [
+     "bamboo",
+     "并列"
+    ]
+   ]
+  },
+  "westernhan": {
+   "pos": "phr",
+   "role": "时间状语",
+   "scene": "",
+   "links": [
+    [
+     "therewas",
+     "修饰"
+    ]
+   ]
+  },
+  "therewas": {
+   "pos": "phr",
+   "role": "there be 句型，引出新事物",
+   "scene": "",
+   "links": [
+    [
+     "westernhan",
+     "被修饰"
+    ],
+    [
+     "form",
+     "逻辑主语"
+    ]
+   ]
+  },
+  "form": {
+   "pos": "noun",
+   "role": "there be 句型的主语",
+   "scene": "",
+   "links": [
+    [
+     "therewas",
+     "被引出"
+    ],
+    [
+     "made",
+     "被修饰"
+    ]
+   ]
+  },
+  "made": {
+   "pos": "verb",
+   "role": "过去分词短语作后置定语",
+   "scene": "",
+   "links": [
+    [
+     "form",
+     "修饰"
+    ],
+    [
+     "fibre",
+     "同位"
+    ]
+   ]
+  },
+  "fibre": {
+   "pos": "noun",
+   "role": "同位语，解释 jute 是什么",
+   "scene": "",
+   "links": [
+    [
+     "made",
+     "说明"
+    ],
+    [
+     "that",
+     "被修饰"
+    ]
+   ]
+  },
+  "that": {
+   "pos": "pron",
+   "role": "关系代词，代指 fibre，作从句主语",
+   "scene": "",
+   "links": [
+    [
+     "fibre",
+     "指代"
+    ],
+    [
+     "comes",
+     "主语"
+    ]
+   ]
+  },
+  "comes": {
+   "pos": "verb",
+   "role": "从句谓语 · 一般现在时",
+   "scene": "",
+   "links": [
+    [
+     "that",
+     "主语"
+    ]
+   ]
+  },
+  "however": {
+   "pos": "adv",
+   "role": "转折",
+   "scene": "",
+   "links": [
+    [
+     "either",
+     "转折"
+    ]
+   ]
+  },
+  "allthese": {
+   "pos": "noun",
+   "role": "主语，指前面列出的所有材料",
+   "scene": "",
+   "links": [
+    [
+     "materials",
+     "指代"
+    ],
+    [
+     "either",
+     "主语"
+    ]
+   ]
+  },
+  "either": {
+   "pos": "phr",
+   "role": "系动词 + either … or … 的前半",
+   "scene": "",
+   "links": [
+    [
+     "allthese",
+     "主语"
+    ],
+    [
+     "difficult",
+     "并列"
+    ],
+    [
+     "expensive",
+     "并列"
+    ]
+   ]
+  },
+  "difficult": {
+   "pos": "adj",
+   "role": "表语 ①",
+   "scene": "",
+   "links": [
+    [
+     "either",
+     "表语"
+    ],
+    [
+     "expensive",
+     "并列"
+    ]
+   ]
+  },
+  "expensive": {
+   "pos": "adj",
+   "role": "表语 ②",
+   "scene": "",
+   "links": [
+    [
+     "either",
+     "表语"
+    ],
+    [
+     "difficult",
+     "并列"
+    ]
+   ]
+  }
+ },
+ "p3": {
+  "officer": {
+   "pos": "phr",
+   "role": "as 引出的身份状语",
+   "scene": "",
+   "links": [
+    [
+     "cailun",
+     "修饰"
+    ],
+    [
+     "emperor",
+     "被修饰"
+    ]
+   ]
+  },
+  "emperor": {
+   "pos": "phr",
+   "role": "说明作坊为谁服务",
+   "scene": "",
+   "links": [
+    [
+     "officer",
+     "修饰"
+    ]
+   ]
+  },
+  "dynasty": {
+   "pos": "phr",
+   "role": "时间状语",
+   "scene": "",
+   "links": [
+    [
+     "cailun",
+     "修饰"
+    ]
+   ]
+  },
+  "cailun": {
+   "pos": "noun",
+   "role": "主语",
+   "scene": "",
+   "links": [
+    [
+     "became",
+     "主语"
+    ],
+    [
+     "officer",
+     "被修饰"
+    ],
+    [
+     "cailun2",
+     "同指"
+    ]
+   ]
+  },
+  "became": {
+   "pos": "verb",
+   "role": "谓语",
+   "scene": "",
+   "links": [
+    [
+     "cailun",
+     "主语"
+    ],
+    [
+     "solve",
+     "宾语"
+    ]
+   ]
+  },
+  "solve": {
+   "pos": "phr",
+   "role": "in 的宾语",
+   "scene": "",
+   "links": [
+    [
+     "became",
+     "宾语"
+    ]
+   ]
+  },
+  "methods": {
+   "pos": "noun",
+   "role": "主语",
+   "scene": "",
+   "links": [
+    [
+     "tried",
+     "主语"
+    ],
+    [
+     "none",
+     "被指代"
+    ]
+   ]
+  },
+  "tried": {
+   "pos": "verb",
+   "role": "被动谓语",
+   "scene": "",
+   "links": [
+    [
+     "methods",
+     "主语"
+    ]
+   ]
+  },
+  "but": {
+   "pos": "conj",
+   "role": "转折连词",
+   "scene": "",
+   "links": [
+    [
+     "tried",
+     "连接"
+    ],
+    [
+     "none",
+     "连接"
+    ]
+   ]
+  },
+  "none": {
+   "pos": "phr",
+   "role": "主语，代指各种方法",
+   "scene": "",
+   "links": [
+    [
+     "methods",
+     "指代"
+    ],
+    [
+     "but",
+     "被连接"
+    ]
+   ]
+  },
+  "intime": {
+   "pos": "phr",
+   "role": "时间状语",
+   "scene": "",
+   "links": [
+    [
+     "madeclothes",
+     "修饰"
+    ]
+   ]
+  },
+  "bark": {
+   "pos": "noun",
+   "role": "主语的核心",
+   "scene": "",
+   "links": [
+    [
+     "outer",
+     "被说明"
+    ],
+    [
+     "madeclothes",
+     "主语"
+    ]
+   ]
+  },
+  "outer": {
+   "pos": "noun",
+   "role": "说明 bark 是树的什么部分",
+   "scene": "",
+   "links": [
+    [
+     "bark",
+     "说明"
+    ],
+    [
+     "madeclothes",
+     "主语"
+    ]
+   ]
+  },
+  "madeclothes": {
+   "pos": "verb",
+   "role": "被动谓语",
+   "scene": "",
+   "links": [
+    [
+     "bark",
+     "主语"
+    ],
+    [
+     "intime",
+     "被修饰"
+    ]
+   ]
+  },
+  "experiences": {
+   "pos": "phr",
+   "role": "依据状语",
+   "scene": "",
+   "links": [
+    [
+     "idea",
+     "修饰"
+    ]
+   ]
+  },
+  "cailun2": {
+   "pos": "noun",
+   "role": "主语",
+   "scene": "",
+   "links": [
+    [
+     "idea",
+     "主语"
+    ],
+    [
+     "cailun",
+     "同指"
+    ]
+   ]
+  },
+  "idea": {
+   "pos": "phr",
+   "role": "谓语 + 宾语，后接内容从句",
+   "scene": "",
+   "links": [
+    [
+     "cailun2",
+     "主语"
+    ],
+    [
+     "couldbe",
+     "被说明"
+    ]
+   ]
+  },
+  "bark2": {
+   "pos": "noun",
+   "role": "从句主语之一",
+   "scene": "",
+   "links": [
+    [
+     "plants",
+     "并列"
+    ],
+    [
+     "couldbe",
+     "主语"
+    ]
+   ]
+  },
+  "plants": {
+   "pos": "noun",
+   "role": "从句主语之二",
+   "scene": "",
+   "links": [
+    [
+     "bark2",
+     "并列"
+    ],
+    [
+     "clothes",
+     "并列"
+    ]
+   ]
+  },
+  "clothes": {
+   "pos": "noun",
+   "role": "从句主语之三",
+   "scene": "",
+   "links": [
+    [
+     "plants",
+     "并列"
+    ],
+    [
+     "couldbe",
+     "主语"
+    ]
+   ]
+  },
+  "couldbe": {
+   "pos": "verb",
+   "role": "被动谓语（could be + 过去分词）",
+   "scene": "",
+   "links": [
+    [
+     "bark2",
+     "主语"
+    ],
+    [
+     "plants",
+     "主语"
+    ],
+    [
+     "clothes",
+     "主语"
+    ],
+    [
+     "material",
+     "宾语"
+    ]
+   ]
+  },
+  "material": {
+   "pos": "phr",
+   "role": "目的：要造出的东西",
+   "scene": "",
+   "links": [
+    [
+     "couldbe",
+     "目的"
+    ],
+    [
+     "suitable",
+     "被修饰"
+    ]
+   ]
+  },
+  "suitable": {
+   "pos": "adj",
+   "role": "后置定语",
+   "scene": "",
+   "links": [
+    [
+     "material",
+     "修饰"
+    ]
+   ]
+  }
+ },
+ "p4": {
+  "firststep": {
+   "pos": "phr",
+   "role": "时间状语",
+   "scene": "",
+   "links": [
+    [
+     "mixedboiled",
+     "修饰"
+    ]
+   ]
+  },
+  "ingredients": {
+   "pos": "noun",
+   "role": "主语",
+   "scene": "",
+   "links": [
+    [
+     "mixedboiled",
+     "主语"
+    ],
+    [
+     "thismaterial",
+     "被指代"
+    ]
+   ]
+  },
+  "mixedboiled": {
+   "pos": "verb",
+   "role": "被动谓语（were + 两个过去分词）",
+   "scene": "",
+   "links": [
+    [
+     "ingredients",
+     "主语"
+    ],
+    [
+     "inwater",
+     "被修饰"
+    ]
+   ]
+  },
+  "inwater": {
+   "pos": "phr",
+   "role": "方式/地点状语",
+   "scene": "",
+   "links": [
+    [
+     "mixedboiled",
+     "修饰"
+    ]
+   ]
+  },
+  "then": {
+   "pos": "adv",
+   "role": "顺序词",
+   "scene": "",
+   "links": [
+    [
+     "beaten",
+     "修饰"
+    ]
+   ]
+  },
+  "thismaterial": {
+   "pos": "noun",
+   "role": "主语，指煮好的原料",
+   "scene": "",
+   "links": [
+    [
+     "ingredients",
+     "指代"
+    ],
+    [
+     "beaten",
+     "主语"
+    ]
+   ]
+  },
+  "beaten": {
+   "pos": "verb",
+   "role": "被动谓语",
+   "scene": "",
+   "links": [
+    [
+     "thismaterial",
+     "主语"
+    ],
+    [
+     "mixedagain",
+     "并列"
+    ]
+   ]
+  },
+  "mixedagain": {
+   "pos": "verb",
+   "role": "被动谓语",
+   "scene": "",
+   "links": [
+    [
+     "thismaterial",
+     "主语"
+    ],
+    [
+     "beaten",
+     "并列"
+    ]
+   ]
+  },
+  "next": {
+   "pos": "adv",
+   "role": "顺序词",
+   "scene": "",
+   "links": [
+    [
+     "poured",
+     "修饰"
+    ]
+   ]
+  },
+  "liquid": {
+   "pos": "noun",
+   "role": "主语，指前面得到的混合物",
+   "scene": "",
+   "links": [
+    [
+     "poured",
+     "主语"
+    ],
+    [
+     "thismaterial",
+     "同指"
+    ]
+   ]
+  },
+  "poured": {
+   "pos": "verb",
+   "role": "被动谓语",
+   "scene": "",
+   "links": [
+    [
+     "liquid",
+     "主语"
+    ],
+    [
+     "screen",
+     "介词宾语"
+    ],
+    [
+     "leaving",
+     "被修饰"
+    ]
+   ]
+  },
+  "screen": {
+   "pos": "noun",
+   "role": "over 的宾语",
+   "scene": "",
+   "links": [
+    [
+     "poured",
+     "介词宾语"
+    ]
+   ]
+  },
+  "leaving": {
+   "pos": "phr",
+   "role": "现在分词短语作结果状语",
+   "scene": "",
+   "links": [
+    [
+     "poured",
+     "修饰"
+    ],
+    [
+     "fibre",
+     "宾语"
+    ]
+   ]
+  },
+  "finally": {
+   "pos": "adv",
+   "role": "顺序词",
+   "scene": "",
+   "links": [
+    [
+     "dried",
+     "修饰"
+    ]
+   ]
+  },
+  "fibre": {
+   "pos": "noun",
+   "role": "主语，指上一步留下的纤维",
+   "scene": "",
+   "links": [
+    [
+     "leaving",
+     "指代"
+    ],
+    [
+     "dried",
+     "主语"
+    ]
+   ]
+  },
+  "dried": {
+   "pos": "verb",
+   "role": "被动谓语",
+   "scene": "",
+   "links": [
+    [
+     "fibre",
+     "主语"
+    ],
+    [
+     "toform",
+     "被修饰"
+    ]
+   ]
+  },
+  "toform": {
+   "pos": "phr",
+   "role": "目的状语",
+   "scene": "",
+   "links": [
+    [
+     "dried",
+     "修饰"
+    ]
+   ]
+  },
+  "surprise": {
+   "pos": "phr",
+   "role": "插入状语，表示出乎意料",
+   "scene": "",
+   "links": [
+    [
+     "thispaper",
+     "修饰"
+    ]
+   ]
+  },
+  "thispaper": {
+   "pos": "noun",
+   "role": "主语，指刚做出来的纸",
+   "scene": "",
+   "links": [
+    [
+     "toform",
+     "指代"
+    ],
+    [
+     "soft",
+     "主语"
+    ]
+   ]
+  },
+  "soft": {
+   "pos": "adj",
+   "role": "表语 ①",
+   "scene": "",
+   "links": [
+    [
+     "thispaper",
+     "主语"
+    ],
+    [
+     "easy",
+     "并列"
+    ]
+   ]
+  },
+  "easy": {
+   "pos": "adj",
+   "role": "表语 ②",
+   "scene": "",
+   "links": [
+    [
+     "soft",
+     "并列"
+    ],
+    [
+     "cheap",
+     "并列"
+    ]
+   ]
+  },
+  "cheap": {
+   "pos": "adj",
+   "role": "表语 ③，最重要的一条",
+   "scene": "",
+   "links": [
+    [
+     "easy",
+     "并列"
+    ],
+    [
+     "thispaper",
+     "主语"
+    ]
+   ]
+  },
+  "in105": {
+   "pos": "phr",
+   "role": "时间状语",
+   "scene": "",
+   "links": [
+    [
+     "showed",
+     "修饰"
+    ]
+   ]
+  },
+  "cailun": {
+   "pos": "noun",
+   "role": "主语",
+   "scene": "",
+   "links": [
+    [
+     "showed",
+     "主语"
+    ],
+    [
+     "firststep",
+     "同指"
+    ]
+   ]
+  },
+  "showed": {
+   "pos": "verb",
+   "role": "谓语 · 一般过去时",
+   "scene": "",
+   "links": [
+    [
+     "cailun",
+     "主语"
+    ],
+    [
+     "creation",
+     "宾语"
+    ],
+    [
+     "toemperor",
+     "间接宾语"
+    ]
+   ]
+  },
+  "creation": {
+   "pos": "noun",
+   "role": "宾语，his creation 指他做出的纸",
+   "scene": "",
+   "links": [
+    [
+     "thispaper",
+     "指代"
+    ],
+    [
+     "showed",
+     "宾语"
+    ]
+   ]
+  },
+  "toemperor": {
+   "pos": "phr",
+   "role": "间接宾语",
+   "scene": "",
+   "links": [
+    [
+     "showed",
+     "修饰"
+    ],
+    [
+     "theemperor",
+     "被指代"
+    ]
+   ]
+  },
+  "theemperor": {
+   "pos": "noun",
+   "role": "主语，指上一句的皇帝",
+   "scene": "",
+   "links": [
+    [
+     "toemperor",
+     "同指"
+    ],
+    [
+     "pleased",
+     "主语"
+    ]
+   ]
+  },
+  "pleased": {
+   "pos": "adj",
+   "role": "系表结构",
+   "scene": "",
+   "links": [
+    [
+     "theemperor",
+     "主语"
+    ],
+    [
+     "praised",
+     "并列"
+    ]
+   ]
+  },
+  "praised": {
+   "pos": "verb",
+   "role": "谓语 · 一般过去时",
+   "scene": "",
+   "links": [
+    [
+     "theemperor",
+     "主语"
+    ],
+    [
+     "cailun2",
+     "宾语"
+    ],
+    [
+     "work",
+     "原因"
+    ]
+   ]
+  },
+  "cailun2": {
+   "pos": "noun",
+   "role": "宾语",
+   "scene": "",
+   "links": [
+    [
+     "praised",
+     "宾语"
+    ],
+    [
+     "cailun",
+     "同指"
+    ]
+   ]
+  },
+  "work": {
+   "pos": "phr",
+   "role": "称赞的原因",
+   "scene": "",
+   "links": [
+    [
+     "praised",
+     "修饰"
+    ]
+   ]
+  }
+ },
+ "p5": {
+  "lateron": {
+   "pos": "adv",
+   "role": "时间状语",
+   "scene": "",
+   "links": [
+    [
+     "notonly",
+     "修饰"
+    ]
+   ]
+  },
+  "technique": {
+   "pos": "noun",
+   "role": "主语",
+   "scene": "",
+   "links": [
+    [
+     "notonly",
+     "主语"
+    ],
+    [
+     "butalso",
+     "主语"
+    ],
+    [
+     "it",
+     "被指代"
+    ]
+   ]
+  },
+  "notonly": {
+   "pos": "verb",
+   "role": "谓语 ①（not only）",
+   "scene": "",
+   "links": [
+    [
+     "technique",
+     "主语"
+    ],
+    [
+     "development",
+     "宾语"
+    ],
+    [
+     "butalso",
+     "并列"
+    ]
+   ]
+  },
+  "development": {
+   "pos": "noun",
+   "role": "宾语",
+   "scene": "",
+   "links": [
+    [
+     "notonly",
+     "宾语"
+    ]
+   ]
+  },
+  "butalso": {
+   "pos": "verb",
+   "role": "谓语 ②（but also）",
+   "scene": "",
+   "links": [
+    [
+     "technique",
+     "主语"
+    ],
+    [
+     "civ",
+     "宾语"
+    ],
+    [
+     "notonly",
+     "并列"
+    ]
+   ]
+  },
+  "civ": {
+   "pos": "noun",
+   "role": "宾语",
+   "scene": "",
+   "links": [
+    [
+     "butalso",
+     "宾语"
+    ]
+   ]
+  },
+  "it": {
+   "pos": "pron",
+   "role": "主语，代指造纸技术",
+   "scene": "",
+   "links": [
+    [
+     "technique",
+     "指代"
+    ],
+    [
+     "spread",
+     "主语"
+    ]
+   ]
+  },
+  "spread": {
+   "pos": "verb",
+   "role": "谓语 ①",
+   "scene": "",
+   "links": [
+    [
+     "it",
+     "主语"
+    ],
+    [
+     "neighbours",
+     "介词宾语"
+    ],
+    [
+     "reached",
+     "并列"
+    ]
+   ]
+  },
+  "neighbours": {
+   "pos": "noun",
+   "role": "to 的宾语",
+   "scene": "",
+   "links": [
+    [
+     "spread",
+     "介词宾语"
+    ]
+   ]
+  },
+  "reached": {
+   "pos": "verb",
+   "role": "谓语 ②",
+   "scene": "",
+   "links": [
+    [
+     "it",
+     "主语"
+    ],
+    [
+     "europe",
+     "宾语"
+    ],
+    [
+     "spread",
+     "并列"
+    ]
+   ]
+  },
+  "europe": {
+   "pos": "noun",
+   "role": "宾语",
+   "scene": "",
+   "links": [
+    [
+     "reached",
+     "宾语"
+    ],
+    [
+     "arab",
+     "途径"
+    ]
+   ]
+  },
+  "arab": {
+   "pos": "phr",
+   "role": "传播的途径",
+   "scene": "",
+   "links": [
+    [
+     "reached",
+     "修饰"
+    ],
+    [
+     "europe",
+     "修饰"
+    ]
+   ]
+  },
+  "century": {
+   "pos": "phr",
+   "role": "时间状语",
+   "scene": "",
+   "links": [
+    [
+     "reached",
+     "修饰"
+    ]
+   ]
+  },
+  "when": {
+   "pos": "conj",
+   "role": "引导时间状语从句",
+   "scene": "",
+   "links": [
+    [
+     "cametogether",
+     "被引导"
+    ]
+   ]
+  },
+  "use": {
+   "pos": "noun",
+   "role": "从句主语",
+   "scene": "",
+   "links": [
+    [
+     "cametogether",
+     "主语"
+    ]
+   ]
+  },
+  "cametogether": {
+   "pos": "verb",
+   "role": "从句谓语",
+   "scene": "",
+   "links": [
+    [
+     "use",
+     "主语"
+    ],
+    [
+     "when",
+     "引导"
+    ],
+    [
+     "later",
+     "被修饰"
+    ]
+   ]
+  },
+  "later": {
+   "pos": "phr",
+   "role": "时间状语",
+   "scene": "",
+   "links": [
+    [
+     "cametogether",
+     "修饰"
+    ]
+   ]
+  },
+  "it2": {
+   "pos": "pron",
+   "role": "主语，代指从句里说的“纸和印刷术结合”这件事",
+   "scene": "",
+   "links": [
+    [
+     "cametogether",
+     "指代"
+    ],
+    [
+     "ledto",
+     "主语"
+    ]
+   ]
+  },
+  "ledto": {
+   "pos": "verb",
+   "role": "谓语 · 一般过去时",
+   "scene": "",
+   "links": [
+    [
+     "it2",
+     "主语"
+    ],
+    [
+     "increase",
+     "宾语"
+    ]
+   ]
+  },
+  "increase": {
+   "pos": "noun",
+   "role": "宾语",
+   "scene": "",
+   "links": [
+    [
+     "ledto",
+     "宾语"
+    ],
+    [
+     "number",
+     "被修饰"
+    ],
+    [
+     "this",
+     "被指代"
+    ]
+   ]
+  },
+  "number": {
+   "pos": "phr",
+   "role": "说明什么在增加",
+   "scene": "",
+   "links": [
+    [
+     "increase",
+     "修饰"
+    ]
+   ]
+  },
+  "this": {
+   "pos": "pron",
+   "role": "主语，代指上一句“书的数量迅速增加”",
+   "scene": "",
+   "links": [
+    [
+     "increase",
+     "指代"
+    ],
+    [
+     "resulted",
+     "主语"
+    ]
+   ]
+  },
+  "resulted": {
+   "pos": "verb",
+   "role": "谓语 · 一般过去时",
+   "scene": "",
+   "links": [
+    [
+     "this",
+     "主语"
+    ],
+    [
+     "birth",
+     "宾语"
+    ]
+   ]
+  },
+  "birth": {
+   "pos": "noun",
+   "role": "宾语",
+   "scene": "",
+   "links": [
+    [
+     "resulted",
+     "宾语"
+    ],
+    [
+     "creating",
+     "被修饰"
+    ]
+   ]
+  },
+  "creating": {
+   "pos": "verb",
+   "role": "现在分词短语，表示结果",
+   "scene": "",
+   "links": [
+    [
+     "birth",
+     "修饰"
+    ],
+    [
+     "world",
+     "宾语"
+    ]
+   ]
+  },
+  "world": {
+   "pos": "noun",
+   "role": "creating 的宾语，后带定语从句 we have today",
+   "scene": "",
+   "links": [
+    [
+     "creating",
+     "宾语"
+    ]
+   ]
+  }
+ }
+}

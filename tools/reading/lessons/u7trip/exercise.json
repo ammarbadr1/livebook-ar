@@ -1,0 +1,73 @@
+{
+ "ideas": [],
+ "notes": [
+  "The morning on the farm",
+  "Working on the farm",
+  "What Sam learnt"
+ ],
+ "more": [
+  {
+   "type": "cloze",
+   "no": "1c",
+   "q": "Complete the flow chart of Sam’s day.",
+   "zh": "按顺序补全 Sam 这一天的流程图。",
+   "items": [
+    [
+     "Arrived at the farm → ___ the farm",
+     "Explored",
+     "p1"
+    ],
+    [
+     "Learnt how food goes from the ___ to our tables",
+     "fields",
+     "p1"
+    ],
+    [
+     "Picked ___",
+     "strawberries",
+     "p2"
+    ],
+    [
+     "Cut ___ and leaves from tomato plants",
+     "branches",
+     "p2"
+    ],
+    [
+     "Watered the ___",
+     "plants",
+     "p2"
+    ],
+    [
+     "Took some ___ home; Mum cooked them for dinner → Wrote a diary entry",
+     "vegetables",
+     "p3"
+    ]
+   ],
+   "extra": [
+    "supermarket",
+    "baskets"
+   ]
+  }
+ ],
+ "tf": [
+  [
+   "Sam went on a school trip to a museum.",
+   false,
+   "p1"
+  ],
+  [
+   "It was tiring but great fun.",
+   true,
+   "p1"
+  ],
+  [
+   "Sam learnt that farming is easy.",
+   false,
+   "p3"
+  ]
+ ],
+ "no": {
+  "tf": "1d"
+ },
+ "ex": "课本 1c、1d · 读后练习"
+}

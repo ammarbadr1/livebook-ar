@@ -1,0 +1,53 @@
+node_modules
+dist/
+.DS_Store
+
+# 教材：pdf/<科目>/<版本>/ 里只收章节目录（*.目录树.json）；教材 PDF 版权归出版社，不入库（自己准备，见 README）。由 PDF 生成的书页贴图不入库
+pdf/**
+!pdf/**/
+!pdf/**/*.目录树.json
+public/books/*/hi
+public/books/*/lo
+public/books/*/mid
+tools/*.private.txt
+tools/figures.json
+
+# 本地评审记录（大量带书页的截图）、浏览器调试
+review/
+tools/.browser-ws
+
+# 样子用的课本页渲染图（有版权，不进仓库）
+public/mock/
+
+# pdf.js 的资源：npm run dev / build 前从 node_modules 拷过来
+public/pdfjs/
+
+# 离线版（node tools/build_offline.mjs 生成；部署时随网站提供分科下载）
+dist-offline/
+public/offline.html
+public/offline.zip
+public/offline-*.html
+public/offline-*.zip
+
+# 英语：分段朗读是我们自己合成的，文件多、能重新生成，所以不提交；发布时随网站上线（发布前先从英语的工作目录同步过来，tools/deploy.sh 会查）
+public/audio/yingyu-9s/u6/local/
+public/audio/yingyu-9s/u7/local/
+public/audio/yingyu-9s/u7a/local/
+
+# 单独导出的一课（里面有本机朗读，不提交）
+dist-export/
+tools/export-lesson/assets.gen.js
+public/audio/yingyu-9s/u5paper/local/
+public/audio/yingyu-9s/u8games/local/
+public/audio/yingyu-8s/u2home/local/
+public/audio/yingyu-7s/u7birthday/local/
+public/audio/yingyu-8x/u4peak/local/
+public/audio/yingyu-8x/u7garden/local/
+# 以后的阅读课都放在 <课>/local/ 下：一条盖住，不用每加一课补一行
+public/audio/yingyu-*/*/local/
+# 合成朗读、单词发音时的中间 wav（words.py、wordtts.py 会重新生成）
+tools/reading/lessons/*/tts/
+tools/reading/lessons/*/wtts/
+
+# 首页“交流群”卡片上的个人微信二维码：只放在发布目录里，不进仓库（作者 2026-12-13）；打包时会带进网站和离线版
+public/brand/wechat-qr.png

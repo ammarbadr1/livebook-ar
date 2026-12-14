@@ -1,0 +1,1450 @@
+{
+ "p1": {
+  "imagine": {
+   "pos": "verb",
+   "role": "想象（祈使句）",
+   "scene": "",
+   "links": []
+  },
+  "you": {
+   "pos": "pron",
+   "role": "你（泛指读者）",
+   "scene": "",
+   "links": []
+  },
+  "go": {
+   "pos": "verb",
+   "role": "去",
+   "scene": "",
+   "links": []
+  },
+  "to": {
+   "pos": "prep",
+   "role": "到",
+   "scene": "",
+   "links": []
+  },
+  "the": {
+   "pos": "det",
+   "role": "（特指）",
+   "scene": "",
+   "links": []
+  },
+  "supermarket": {
+   "pos": "noun",
+   "role": "超市",
+   "scene": "",
+   "links": []
+  },
+  "in": {
+   "pos": "prep",
+   "role": "在……里",
+   "scene": "",
+   "links": []
+  },
+  "your": {
+   "pos": "det",
+   "role": "你的",
+   "scene": "",
+   "links": []
+  },
+  "area": {
+   "pos": "noun",
+   "role": "地区；区域",
+   "scene": "",
+   "links": []
+  },
+  "but": {
+   "pos": "conj",
+   "role": "但是",
+   "scene": "",
+   "links": []
+  },
+  "there": {
+   "pos": "pron",
+   "role": "（存在句的引导词）",
+   "scene": "",
+   "links": []
+  },
+  "are": {
+   "pos": "verb",
+   "role": "有（there are）",
+   "scene": "",
+   "links": []
+  },
+  "almost": {
+   "pos": "adv",
+   "role": "几乎",
+   "scene": "",
+   "links": []
+  },
+  "no": {
+   "pos": "det",
+   "role": "没有",
+   "scene": "",
+   "links": []
+  },
+  "fruits": {
+   "pos": "noun",
+   "role": "水果（复数）",
+   "scene": "",
+   "links": []
+  },
+  "vegetables": {
+   "pos": "noun",
+   "role": "蔬菜（复数）",
+   "scene": "",
+   "links": []
+  },
+  "honey": {
+   "pos": "noun",
+   "role": "蜂蜜",
+   "scene": "",
+   "links": []
+  },
+  "milk": {
+   "pos": "noun",
+   "role": "牛奶",
+   "scene": "",
+   "links": []
+  },
+  "eggs": {
+   "pos": "noun",
+   "role": "鸡蛋（复数）",
+   "scene": "",
+   "links": []
+  },
+  "or": {
+   "pos": "conj",
+   "role": "或；也不（用在否定里）",
+   "scene": "",
+   "links": []
+  },
+  "chocolate": {
+   "pos": "noun",
+   "role": "巧克力",
+   "scene": "",
+   "links": []
+  },
+  "how": {
+   "pos": "adv",
+   "role": "怎样",
+   "scene": "",
+   "links": []
+  },
+  "would": {
+   "pos": "verb",
+   "role": "会（假设的情况）",
+   "scene": "",
+   "links": []
+  },
+  "you2": {
+   "pos": "pron",
+   "role": "你（问读者）",
+   "scene": "",
+   "links": []
+  },
+  "feel": {
+   "pos": "verb",
+   "role": "感觉",
+   "scene": "",
+   "links": []
+  },
+  "disappointed": {
+   "pos": "adj",
+   "role": "失望的",
+   "scene": "",
+   "links": []
+  },
+  "angry": {
+   "pos": "adj",
+   "role": "生气的",
+   "scene": "",
+   "links": []
+  },
+  "sad": {
+   "pos": "adj",
+   "role": "难过的",
+   "scene": "",
+   "links": []
+  },
+  "at": {
+   "pos": "prep",
+   "role": "在（at this moment 此刻）",
+   "scene": "",
+   "links": []
+  },
+  "this": {
+   "pos": "det",
+   "role": "这",
+   "scene": "",
+   "links": []
+  },
+  "moment": {
+   "pos": "noun",
+   "role": "时刻",
+   "scene": "",
+   "links": []
+  },
+  "you3": {
+   "pos": "pron",
+   "role": "你（泛指读者）",
+   "scene": "",
+   "links": []
+  },
+  "realize": {
+   "pos": "verb",
+   "role": "意识到",
+   "scene": "",
+   "links": []
+  },
+  "people": {
+   "pos": "noun",
+   "role": "人；人们",
+   "scene": "",
+   "links": []
+  },
+  "plants": {
+   "pos": "noun",
+   "role": "植物（复数）",
+   "scene": "",
+   "links": []
+  },
+  "and": {
+   "pos": "conj",
+   "role": "和",
+   "scene": "",
+   "links": []
+  },
+  "animals": {
+   "pos": "noun",
+   "role": "动物（复数）",
+   "scene": "",
+   "links": []
+  },
+  "are2": {
+   "pos": "verb",
+   "role": "是（系动词）",
+   "scene": "",
+   "links": []
+  },
+  "all": {
+   "pos": "pron",
+   "role": "全都",
+   "scene": "",
+   "links": []
+  },
+  "connected": {
+   "pos": "adj",
+   "role": "连在一起的；有联系的",
+   "scene": "",
+   "links": []
+  },
+  "we": {
+   "pos": "pron",
+   "role": "我们（人、植物、动物）",
+   "scene": "",
+   "links": []
+  },
+  "need": {
+   "pos": "verb",
+   "role": "需要",
+   "scene": "",
+   "links": []
+  },
+  "each": {
+   "pos": "pron",
+   "role": "（each other 彼此）",
+   "scene": "",
+   "links": []
+  },
+  "other": {
+   "pos": "pron",
+   "role": "（each other 彼此）",
+   "scene": "",
+   "links": []
+  },
+  "to2": {
+   "pos": "part",
+   "role": "（不定式符号）",
+   "scene": "",
+   "links": []
+  },
+  "live": {
+   "pos": "verb",
+   "role": "生存；活",
+   "scene": "",
+   "links": []
+  },
+  "and2": {
+   "pos": "conj",
+   "role": "而且",
+   "scene": "",
+   "links": []
+  },
+  "bees": {
+   "pos": "noun",
+   "role": "蜜蜂（复数）",
+   "scene": "",
+   "links": []
+  },
+  "are3": {
+   "pos": "verb",
+   "role": "是（系动词）",
+   "scene": "",
+   "links": []
+  },
+  "one": {
+   "pos": "pron",
+   "role": "（……之中的）一个",
+   "scene": "",
+   "links": []
+  },
+  "of": {
+   "pos": "prep",
+   "role": "……之中的",
+   "scene": "",
+   "links": []
+  },
+  "the2": {
+   "pos": "det",
+   "role": "（最高级前用 the）",
+   "scene": "",
+   "links": []
+  },
+  "best": {
+   "pos": "adj",
+   "role": "最好的（good 的最高级）",
+   "scene": "",
+   "links": []
+  },
+  "examples": {
+   "pos": "noun",
+   "role": "例子（复数）",
+   "scene": "",
+   "links": []
+  },
+  "of2": {
+   "pos": "prep",
+   "role": "……的",
+   "scene": "",
+   "links": []
+  },
+  "this2": {
+   "pos": "det",
+   "role": "这（指上面说的联系）",
+   "scene": "",
+   "links": []
+  },
+  "connection": {
+   "pos": "noun",
+   "role": "联系",
+   "scene": "",
+   "links": []
+  }
+ },
+ "p2": {
+  "bees2": {
+   "pos": "noun",
+   "role": "蜜蜂（复数）",
+   "scene": "",
+   "links": []
+  },
+  "are5": {
+   "pos": "verb",
+   "role": "是（系动词）",
+   "scene": "",
+   "links": []
+  },
+  "very": {
+   "pos": "adv",
+   "role": "非常",
+   "scene": "",
+   "links": []
+  },
+  "hardworking": {
+   "pos": "adj",
+   "role": "勤劳的；努力工作的",
+   "scene": "",
+   "links": []
+  },
+  "animals2": {
+   "pos": "noun",
+   "role": "动物（复数）",
+   "scene": "",
+   "links": []
+  },
+  "and3": {
+   "pos": "conj",
+   "role": "而且",
+   "scene": "",
+   "links": []
+  },
+  "their": {
+   "pos": "det",
+   "role": "它们的（蜜蜂的）",
+   "scene": "",
+   "links": []
+  },
+  "greatest": {
+   "pos": "adj",
+   "role": "最了不起的（great 的最高级）",
+   "scene": "",
+   "links": []
+  },
+  "work": {
+   "pos": "noun",
+   "role": "工作；劳动",
+   "scene": "",
+   "links": []
+  },
+  "is": {
+   "pos": "verb",
+   "role": "是（系动词）",
+   "scene": "",
+   "links": []
+  },
+  "pollination": {
+   "pos": "noun",
+   "role": "传粉；授粉",
+   "scene": "",
+   "links": []
+  },
+  "on": {
+   "pos": "prep",
+   "role": "在……期间（on one trip 一趟里）",
+   "scene": "",
+   "links": []
+  },
+  "one2": {
+   "pos": "num",
+   "role": "一（趟）",
+   "scene": "",
+   "links": []
+  },
+  "trip": {
+   "pos": "noun",
+   "role": "（出去一趟的）行程",
+   "scene": "",
+   "links": []
+  },
+  "they": {
+   "pos": "pron",
+   "role": "它们（蜜蜂）",
+   "scene": "",
+   "links": []
+  },
+  "often": {
+   "pos": "adv",
+   "role": "常常",
+   "scene": "",
+   "links": []
+  },
+  "visit": {
+   "pos": "verb",
+   "role": "逐朵造访（花朵）",
+   "scene": "",
+   "links": []
+  },
+  "fifty": {
+   "pos": "num",
+   "role": "五十",
+   "scene": "",
+   "links": []
+  },
+  "to3": {
+   "pos": "prep",
+   "role": "到（50 to 100 五十到一百）",
+   "scene": "",
+   "links": []
+  },
+  "hundred": {
+   "pos": "num",
+   "role": "一百",
+   "scene": "",
+   "links": []
+  },
+  "flowers": {
+   "pos": "noun",
+   "role": "花（复数）",
+   "scene": "",
+   "links": []
+  },
+  "as": {
+   "pos": "conj",
+   "role": "当……的时候",
+   "scene": "",
+   "links": []
+  },
+  "they2": {
+   "pos": "pron",
+   "role": "它们（蜜蜂）",
+   "scene": "",
+   "links": []
+  },
+  "fly": {
+   "pos": "verb",
+   "role": "飞",
+   "scene": "",
+   "links": []
+  },
+  "from": {
+   "pos": "prep",
+   "role": "从",
+   "scene": "",
+   "links": []
+  },
+  "one3": {
+   "pos": "det",
+   "role": "一（朵）",
+   "scene": "",
+   "links": []
+  },
+  "flower": {
+   "pos": "noun",
+   "role": "花",
+   "scene": "",
+   "links": []
+  },
+  "to4": {
+   "pos": "prep",
+   "role": "到",
+   "scene": "",
+   "links": []
+  },
+  "another": {
+   "pos": "pron",
+   "role": "另一个（另一朵花）",
+   "scene": "",
+   "links": []
+  },
+  "they3": {
+   "pos": "pron",
+   "role": "它们（蜜蜂）",
+   "scene": "",
+   "links": []
+  },
+  "take": {
+   "pos": "verb",
+   "role": "带；携带",
+   "scene": "",
+   "links": []
+  },
+  "pollen": {
+   "pos": "noun",
+   "role": "花粉",
+   "scene": "",
+   "links": []
+  },
+  "with": {
+   "pos": "prep",
+   "role": "带着（take … with … 随身带着）",
+   "scene": "",
+   "links": []
+  },
+  "them": {
+   "pos": "pron",
+   "role": "它们（蜜蜂自己）",
+   "scene": "",
+   "links": []
+  },
+  "thiscap": {
+   "pos": "det",
+   "role": "这个",
+   "scene": "",
+   "links": []
+  },
+  "action": {
+   "pos": "noun",
+   "role": "行为；行动",
+   "scene": "",
+   "links": []
+  },
+  "helps": {
+   "pos": "verb",
+   "role": "帮助（一般现在时，第三人称单数）",
+   "scene": "",
+   "links": []
+  },
+  "plants2": {
+   "pos": "noun",
+   "role": "植物（复数）",
+   "scene": "",
+   "links": []
+  },
+  "grow": {
+   "pos": "verb",
+   "role": "生长",
+   "scene": "",
+   "links": []
+  },
+  "incap": {
+   "pos": "prep",
+   "role": "（in fact 事实上）",
+   "scene": "",
+   "links": []
+  },
+  "fact": {
+   "pos": "noun",
+   "role": "事实（in fact 事实上）",
+   "scene": "",
+   "links": []
+  },
+  "without": {
+   "pos": "prep",
+   "role": "没有",
+   "scene": "",
+   "links": []
+  },
+  "their2": {
+   "pos": "det",
+   "role": "它们的（蜜蜂的）",
+   "scene": "",
+   "links": []
+  },
+  "work2": {
+   "pos": "noun",
+   "role": "工作；劳动",
+   "scene": "",
+   "links": []
+  },
+  "about": {
+   "pos": "adv",
+   "role": "大约",
+   "scene": "",
+   "links": []
+  },
+  "eighty": {
+   "pos": "num",
+   "role": "八十",
+   "scene": "",
+   "links": []
+  },
+  "per": {
+   "pos": "prep",
+   "role": "（per cent 百分之……）",
+   "scene": "",
+   "links": []
+  },
+  "cent": {
+   "pos": "noun",
+   "role": "（per cent 百分之……）",
+   "scene": "",
+   "links": []
+  },
+  "of3": {
+   "pos": "prep",
+   "role": "……的（80 per cent of … ……的百分之八十）",
+   "scene": "",
+   "links": []
+  },
+  "the3": {
+   "pos": "det",
+   "role": "（特指）",
+   "scene": "",
+   "links": []
+  },
+  "plants": {
+   "pos": "noun",
+   "role": "植物（复数）",
+   "scene": "",
+   "links": []
+  },
+  "in2": {
+   "pos": "prep",
+   "role": "在……上",
+   "scene": "",
+   "links": []
+  },
+  "the": {
+   "pos": "det",
+   "role": "（特指）",
+   "scene": "",
+   "links": []
+  },
+  "world": {
+   "pos": "noun",
+   "role": "世界",
+   "scene": "",
+   "links": []
+  },
+  "cannot": {
+   "pos": "verb",
+   "role": "不能",
+   "scene": "",
+   "links": []
+  },
+  "grow2": {
+   "pos": "verb",
+   "role": "生长",
+   "scene": "",
+   "links": []
+  },
+  "for": {
+   "pos": "prep",
+   "role": "（for this reason 因为这个原因）",
+   "scene": "",
+   "links": []
+  },
+  "this3": {
+   "pos": "det",
+   "role": "这个",
+   "scene": "",
+   "links": []
+  },
+  "reason": {
+   "pos": "noun",
+   "role": "原因；理由",
+   "scene": "",
+   "links": []
+  },
+  "many": {
+   "pos": "det",
+   "role": "许多",
+   "scene": "",
+   "links": []
+  },
+  "scientists": {
+   "pos": "noun",
+   "role": "科学家（复数）",
+   "scene": "",
+   "links": []
+  },
+  "believe": {
+   "pos": "verb",
+   "role": "相信；认为",
+   "scene": "",
+   "links": []
+  },
+  "that": {
+   "pos": "conj",
+   "role": "（引出宾语从句）",
+   "scene": "",
+   "links": []
+  },
+  "bees3": {
+   "pos": "noun",
+   "role": "蜜蜂（复数）",
+   "scene": "",
+   "links": []
+  },
+  "are4": {
+   "pos": "verb",
+   "role": "是（系动词）",
+   "scene": "",
+   "links": []
+  },
+  "the4": {
+   "pos": "det",
+   "role": "（最高级前用 the）",
+   "scene": "",
+   "links": []
+  },
+  "most": {
+   "pos": "adv",
+   "role": "最（构成最高级）",
+   "scene": "",
+   "links": []
+  },
+  "important": {
+   "pos": "adj",
+   "role": "重要的",
+   "scene": "",
+   "links": []
+  },
+  "animals3": {
+   "pos": "noun",
+   "role": "动物（复数）",
+   "scene": "",
+   "links": []
+  },
+  "on2": {
+   "pos": "prep",
+   "role": "在……上",
+   "scene": "",
+   "links": []
+  },
+  "this4": {
+   "pos": "det",
+   "role": "这个",
+   "scene": "",
+   "links": []
+  },
+  "planet": {
+   "pos": "noun",
+   "role": "星球（这里指地球）",
+   "scene": "",
+   "links": []
+  }
+ },
+ "p3": {
+  "bees4": {
+   "pos": "noun",
+   "role": "蜜蜂（复数）",
+   "scene": "",
+   "links": []
+  },
+  "are6": {
+   "pos": "verb",
+   "role": "是（系动词）",
+   "scene": "",
+   "links": []
+  },
+  "also": {
+   "pos": "adv",
+   "role": "也",
+   "scene": "",
+   "links": []
+  },
+  "one4": {
+   "pos": "pron",
+   "role": "（……之中的）一个",
+   "scene": "",
+   "links": []
+  },
+  "of4": {
+   "pos": "prep",
+   "role": "……之中的",
+   "scene": "",
+   "links": []
+  },
+  "the5": {
+   "pos": "det",
+   "role": "（最高级前用 the）",
+   "scene": "",
+   "links": []
+  },
+  "most2": {
+   "pos": "adv",
+   "role": "最（构成最高级）",
+   "scene": "",
+   "links": []
+  },
+  "interesting": {
+   "pos": "adj",
+   "role": "有趣的",
+   "scene": "",
+   "links": []
+  },
+  "animals4": {
+   "pos": "noun",
+   "role": "动物（复数）",
+   "scene": "",
+   "links": []
+  },
+  "in3": {
+   "pos": "prep",
+   "role": "在……上",
+   "scene": "",
+   "links": []
+  },
+  "the6": {
+   "pos": "det",
+   "role": "（特指）",
+   "scene": "",
+   "links": []
+  },
+  "world2": {
+   "pos": "noun",
+   "role": "世界",
+   "scene": "",
+   "links": []
+  },
+  "for2": {
+   "pos": "prep",
+   "role": "（for example 例如）",
+   "scene": "",
+   "links": []
+  },
+  "example": {
+   "pos": "noun",
+   "role": "例子（for example 例如）",
+   "scene": "",
+   "links": []
+  },
+  "they4": {
+   "pos": "pron",
+   "role": "它们（蜜蜂）",
+   "scene": "",
+   "links": []
+  },
+  "work3": {
+   "pos": "verb",
+   "role": "工作；干活",
+   "scene": "",
+   "links": []
+  },
+  "hard": {
+   "pos": "adv",
+   "role": "努力地",
+   "scene": "",
+   "links": []
+  },
+  "together": {
+   "pos": "adv",
+   "role": "一起",
+   "scene": "",
+   "links": []
+  },
+  "to5": {
+   "pos": "part",
+   "role": "（不定式符号，表目的）",
+   "scene": "",
+   "links": []
+  },
+  "make": {
+   "pos": "verb",
+   "role": "建造；做",
+   "scene": "",
+   "links": []
+  },
+  "their3": {
+   "pos": "det",
+   "role": "它们的",
+   "scene": "",
+   "links": []
+  },
+  "homes": {
+   "pos": "noun",
+   "role": "家；住处（复数）",
+   "scene": "",
+   "links": []
+  },
+  "in4": {
+   "pos": "prep",
+   "role": "（in order to 为了）",
+   "scene": "",
+   "links": []
+  },
+  "order": {
+   "pos": "noun",
+   "role": "（in order to 为了）",
+   "scene": "",
+   "links": []
+  },
+  "to6": {
+   "pos": "part",
+   "role": "（in order to 为了）",
+   "scene": "",
+   "links": []
+  },
+  "store": {
+   "pos": "verb",
+   "role": "储存",
+   "scene": "",
+   "links": []
+  },
+  "honey2": {
+   "pos": "noun",
+   "role": "蜂蜜",
+   "scene": "",
+   "links": []
+  },
+  "they5": {
+   "pos": "pron",
+   "role": "它们（蜜蜂）",
+   "scene": "",
+   "links": []
+  },
+  "create": {
+   "pos": "verb",
+   "role": "创造；造出",
+   "scene": "",
+   "links": []
+  },
+  "honeycombs": {
+   "pos": "noun",
+   "role": "蜂巢；蜂房（复数）",
+   "scene": "",
+   "links": []
+  },
+  "another2": {
+   "pos": "det",
+   "role": "另一个",
+   "scene": "",
+   "links": []
+  },
+  "interesting2": {
+   "pos": "adj",
+   "role": "有趣的",
+   "scene": "",
+   "links": []
+  },
+  "thing": {
+   "pos": "noun",
+   "role": "事情",
+   "scene": "",
+   "links": []
+  },
+  "about2": {
+   "pos": "prep",
+   "role": "关于",
+   "scene": "",
+   "links": []
+  },
+  "bees5": {
+   "pos": "noun",
+   "role": "蜜蜂（复数）",
+   "scene": "",
+   "links": []
+  },
+  "is2": {
+   "pos": "verb",
+   "role": "是（系动词）",
+   "scene": "",
+   "links": []
+  },
+  "how2": {
+   "pos": "adv",
+   "role": "怎样（引出表语从句）",
+   "scene": "",
+   "links": []
+  },
+  "they6": {
+   "pos": "pron",
+   "role": "它们（蜜蜂）",
+   "scene": "",
+   "links": []
+  },
+  "communicate": {
+   "pos": "verb",
+   "role": "交流；沟通",
+   "scene": "",
+   "links": []
+  },
+  "when": {
+   "pos": "conj",
+   "role": "当……的时候",
+   "scene": "",
+   "links": []
+  },
+  "a": {
+   "pos": "det",
+   "role": "一（只）",
+   "scene": "",
+   "links": []
+  },
+  "bee": {
+   "pos": "noun",
+   "role": "蜜蜂",
+   "scene": "",
+   "links": []
+  },
+  "finds": {
+   "pos": "verb",
+   "role": "找到（一般现在时，第三人称单数）",
+   "scene": "",
+   "links": []
+  },
+  "new": {
+   "pos": "adj",
+   "role": "新的",
+   "scene": "",
+   "links": []
+  },
+  "food": {
+   "pos": "noun",
+   "role": "食物",
+   "scene": "",
+   "links": []
+  },
+  "it": {
+   "pos": "pron",
+   "role": "它（找到食物的那只蜜蜂）",
+   "scene": "",
+   "links": []
+  },
+  "uses": {
+   "pos": "verb",
+   "role": "用（一般现在时，第三人称单数）",
+   "scene": "",
+   "links": []
+  },
+  "a2": {
+   "pos": "det",
+   "role": "一（支）",
+   "scene": "",
+   "links": []
+  },
+  "dance": {
+   "pos": "noun",
+   "role": "舞蹈",
+   "scene": "",
+   "links": []
+  },
+  "to7": {
+   "pos": "part",
+   "role": "（不定式符号，表目的）",
+   "scene": "",
+   "links": []
+  },
+  "tell": {
+   "pos": "verb",
+   "role": "告诉",
+   "scene": "",
+   "links": []
+  },
+  "the7": {
+   "pos": "det",
+   "role": "（特指）",
+   "scene": "",
+   "links": []
+  },
+  "others": {
+   "pos": "pron",
+   "role": "其他的（蜜蜂）",
+   "scene": "",
+   "links": []
+  },
+  "where": {
+   "pos": "adv",
+   "role": "在哪里（引出宾语从句）",
+   "scene": "",
+   "links": []
+  },
+  "and4": {
+   "pos": "conj",
+   "role": "和",
+   "scene": "",
+   "links": []
+  },
+  "how3": {
+   "pos": "adv",
+   "role": "多么（how far 多远）",
+   "scene": "",
+   "links": []
+  },
+  "far": {
+   "pos": "adv",
+   "role": "远（how far away 多远）",
+   "scene": "",
+   "links": []
+  },
+  "away": {
+   "pos": "adv",
+   "role": "离开；在远处",
+   "scene": "",
+   "links": []
+  },
+  "the8": {
+   "pos": "det",
+   "role": "（特指）",
+   "scene": "",
+   "links": []
+  },
+  "food2": {
+   "pos": "noun",
+   "role": "食物",
+   "scene": "",
+   "links": []
+  },
+  "is3": {
+   "pos": "verb",
+   "role": "在（系动词）",
+   "scene": "",
+   "links": []
+  }
+ },
+ "p4": {
+  "bees6": {
+   "pos": "noun",
+   "role": "蜜蜂（复数）",
+   "scene": "",
+   "links": []
+  },
+  "play": {
+   "pos": "verb",
+   "role": "起（作用）；扮演（play a part in 在……中起作用）",
+   "scene": "",
+   "links": []
+  },
+  "an": {
+   "pos": "det",
+   "role": "一个",
+   "scene": "",
+   "links": []
+  },
+  "important2": {
+   "pos": "adj",
+   "role": "重要的",
+   "scene": "",
+   "links": []
+  },
+  "part": {
+   "pos": "noun",
+   "role": "作用；角色（play a part in）",
+   "scene": "",
+   "links": []
+  },
+  "in5": {
+   "pos": "prep",
+   "role": "在……中",
+   "scene": "",
+   "links": []
+  },
+  "the9": {
+   "pos": "det",
+   "role": "（特指）",
+   "scene": "",
+   "links": []
+  },
+  "ecosystem": {
+   "pos": "noun",
+   "role": "生态系统",
+   "scene": "",
+   "links": []
+  },
+  "of5": {
+   "pos": "prep",
+   "role": "……的",
+   "scene": "",
+   "links": []
+  },
+  "our": {
+   "pos": "det",
+   "role": "我们的",
+   "scene": "",
+   "links": []
+  },
+  "planet2": {
+   "pos": "noun",
+   "role": "星球（这里指地球）",
+   "scene": "",
+   "links": []
+  },
+  "however": {
+   "pos": "adv",
+   "role": "然而；可是",
+   "scene": "",
+   "links": []
+  },
+  "the10": {
+   "pos": "det",
+   "role": "（特指）",
+   "scene": "",
+   "links": []
+  },
+  "number": {
+   "pos": "noun",
+   "role": "数量",
+   "scene": "",
+   "links": []
+  },
+  "of6": {
+   "pos": "prep",
+   "role": "……的",
+   "scene": "",
+   "links": []
+  },
+  "bees7": {
+   "pos": "noun",
+   "role": "蜜蜂（复数）",
+   "scene": "",
+   "links": []
+  },
+  "is4": {
+   "pos": "verb",
+   "role": "（助动词，构成现在进行时）",
+   "scene": "",
+   "links": []
+  },
+  "dropping": {
+   "pos": "verb",
+   "role": "下降；减少（现在进行时）",
+   "scene": "",
+   "links": []
+  },
+  "and5": {
+   "pos": "conj",
+   "role": "而且",
+   "scene": "",
+   "links": []
+  },
+  "scientists2": {
+   "pos": "noun",
+   "role": "科学家（复数）",
+   "scene": "",
+   "links": []
+  },
+  "are7": {
+   "pos": "verb",
+   "role": "是（系动词）",
+   "scene": "",
+   "links": []
+  },
+  "worried": {
+   "pos": "adj",
+   "role": "担心的",
+   "scene": "",
+   "links": []
+  },
+  "bees8": {
+   "pos": "noun",
+   "role": "蜜蜂（复数）",
+   "scene": "",
+   "links": []
+  },
+  "need2": {
+   "pos": "verb",
+   "role": "需要",
+   "scene": "",
+   "links": []
+  },
+  "our2": {
+   "pos": "det",
+   "role": "我们的",
+   "scene": "",
+   "links": []
+  },
+  "help": {
+   "pos": "noun",
+   "role": "帮助",
+   "scene": "",
+   "links": []
+  },
+  "and6": {
+   "pos": "conj",
+   "role": "而且",
+   "scene": "",
+   "links": []
+  },
+  "there2": {
+   "pos": "pron",
+   "role": "（存在句的引导词）",
+   "scene": "",
+   "links": []
+  },
+  "is5": {
+   "pos": "verb",
+   "role": "有（there is）",
+   "scene": "",
+   "links": []
+  },
+  "a3": {
+   "pos": "det",
+   "role": "（a lot 很多）",
+   "scene": "",
+   "links": []
+  },
+  "lot": {
+   "pos": "pron",
+   "role": "很多（a lot 很多事）",
+   "scene": "",
+   "links": []
+  },
+  "we2": {
+   "pos": "pron",
+   "role": "我们",
+   "scene": "",
+   "links": []
+  },
+  "can": {
+   "pos": "verb",
+   "role": "能；可以",
+   "scene": "",
+   "links": []
+  },
+  "do": {
+   "pos": "verb",
+   "role": "做",
+   "scene": "",
+   "links": []
+  },
+  "think": {
+   "pos": "verb",
+   "role": "想；思考（祈使句）",
+   "scene": "",
+   "links": []
+  },
+  "about3": {
+   "pos": "prep",
+   "role": "关于（think about 考虑）",
+   "scene": "",
+   "links": []
+  },
+  "what": {
+   "pos": "pron",
+   "role": "什么（引出宾语从句）",
+   "scene": "",
+   "links": []
+  },
+  "you4": {
+   "pos": "pron",
+   "role": "你（读者）",
+   "scene": "",
+   "links": []
+  },
+  "can2": {
+   "pos": "verb",
+   "role": "能；可以",
+   "scene": "",
+   "links": []
+  },
+  "do2": {
+   "pos": "verb",
+   "role": "做",
+   "scene": "",
+   "links": []
+  },
+  "to8": {
+   "pos": "part",
+   "role": "（不定式符号，表目的）",
+   "scene": "",
+   "links": []
+  },
+  "protect": {
+   "pos": "verb",
+   "role": "保护",
+   "scene": "",
+   "links": []
+  },
+  "one5": {
+   "pos": "pron",
+   "role": "（……之中的）一个",
+   "scene": "",
+   "links": []
+  },
+  "of7": {
+   "pos": "prep",
+   "role": "……之中的",
+   "scene": "",
+   "links": []
+  },
+  "the11": {
+   "pos": "det",
+   "role": "（最高级前用 the）",
+   "scene": "",
+   "links": []
+  },
+  "most3": {
+   "pos": "adv",
+   "role": "最（构成最高级）",
+   "scene": "",
+   "links": []
+  },
+  "amazing": {
+   "pos": "adj",
+   "role": "神奇的；令人惊叹的",
+   "scene": "",
+   "links": []
+  },
+  "animals5": {
+   "pos": "noun",
+   "role": "动物（复数）",
+   "scene": "",
+   "links": []
+  },
+  "on3": {
+   "pos": "prep",
+   "role": "在……上",
+   "scene": "",
+   "links": []
+  },
+  "earth": {
+   "pos": "noun",
+   "role": "地球",
+   "scene": "",
+   "links": []
+  }
+ }
+}

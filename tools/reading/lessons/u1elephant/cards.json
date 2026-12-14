@@ -1,0 +1,1114 @@
+{
+ "p1": {
+  "hi": {
+   "pos": "interj",
+   "role": "你好；嗨",
+   "scene": "",
+   "links": []
+  },
+  "im": {
+   "pos": "pron",
+   "role": "我是（I am 的缩写）",
+   "scene": "",
+   "links": []
+  },
+  "malee": {
+   "pos": "noun",
+   "role": "马莉（人名）",
+   "scene": "",
+   "links": []
+  },
+  "and": {
+   "pos": "conj",
+   "role": "和；而且",
+   "scene": "",
+   "links": []
+  },
+  "i": {
+   "pos": "pron",
+   "role": "我",
+   "scene": "",
+   "links": []
+  },
+  "live": {
+   "pos": "verb",
+   "role": "住；居住",
+   "scene": "",
+   "links": []
+  },
+  "in": {
+   "pos": "prep",
+   "role": "在……里",
+   "scene": "",
+   "links": []
+  },
+  "thailand": {
+   "pos": "noun",
+   "role": "泰国",
+   "scene": "",
+   "links": []
+  },
+  "the": {
+   "pos": "det",
+   "role": "（the + 单数名词，泛指这一类）",
+   "scene": "",
+   "links": []
+  },
+  "elephant": {
+   "pos": "noun",
+   "role": "大象",
+   "scene": "",
+   "links": []
+  },
+  "is": {
+   "pos": "verb",
+   "role": "是",
+   "scene": "",
+   "links": []
+  },
+  "my": {
+   "pos": "det",
+   "role": "我的",
+   "scene": "",
+   "links": []
+  },
+  "favourite": {
+   "pos": "adj",
+   "role": "最喜爱的",
+   "scene": "",
+   "links": []
+  },
+  "animal": {
+   "pos": "noun",
+   "role": "动物",
+   "scene": "",
+   "links": []
+  },
+  "i2": {
+   "pos": "pron",
+   "role": "我",
+   "scene": "",
+   "links": []
+  },
+  "love": {
+   "pos": "verb",
+   "role": "喜爱",
+   "scene": "",
+   "links": []
+  },
+  "elephants": {
+   "pos": "noun",
+   "role": "大象（复数）",
+   "scene": "",
+   "links": []
+  },
+  "because": {
+   "pos": "conj",
+   "role": "因为",
+   "scene": "",
+   "links": []
+  },
+  "they": {
+   "pos": "pron",
+   "role": "它们（大象）",
+   "scene": "",
+   "links": []
+  },
+  "are": {
+   "pos": "verb",
+   "role": "是",
+   "scene": "",
+   "links": []
+  },
+  "strong": {
+   "pos": "adj",
+   "role": "强壮的；力气大的",
+   "scene": "",
+   "links": []
+  },
+  "and2": {
+   "pos": "conj",
+   "role": "和",
+   "scene": "",
+   "links": []
+  },
+  "clever": {
+   "pos": "adj",
+   "role": "聪明的",
+   "scene": "",
+   "links": []
+  },
+  "they2": {
+   "pos": "pron",
+   "role": "它们（大象）",
+   "scene": "",
+   "links": []
+  },
+  "are2": {
+   "pos": "verb",
+   "role": "是",
+   "scene": "",
+   "links": []
+  },
+  "also": {
+   "pos": "adv",
+   "role": "也",
+   "scene": "",
+   "links": []
+  },
+  "a": {
+   "pos": "det",
+   "role": "一个",
+   "scene": "",
+   "links": []
+  },
+  "symbol": {
+   "pos": "noun",
+   "role": "象征",
+   "scene": "",
+   "links": []
+  },
+  "of": {
+   "pos": "prep",
+   "role": "……的",
+   "scene": "",
+   "links": []
+  },
+  "good": {
+   "pos": "adj",
+   "role": "好的",
+   "scene": "",
+   "links": []
+  },
+  "luck": {
+   "pos": "noun",
+   "role": "运气",
+   "scene": "",
+   "links": []
+  },
+  "here": {
+   "pos": "adv",
+   "role": "在这里（在泰国）",
+   "scene": "",
+   "links": []
+  },
+  "the2": {
+   "pos": "det",
+   "role": "（the + 单数名词，泛指这一类）",
+   "scene": "",
+   "links": []
+  },
+  "elephant2": {
+   "pos": "noun",
+   "role": "大象",
+   "scene": "",
+   "links": []
+  },
+  "is2": {
+   "pos": "verb",
+   "role": "是",
+   "scene": "",
+   "links": []
+  },
+  "our": {
+   "pos": "det",
+   "role": "我们的",
+   "scene": "",
+   "links": []
+  },
+  "national": {
+   "pos": "adj",
+   "role": "国家的",
+   "scene": "",
+   "links": []
+  },
+  "animal2": {
+   "pos": "noun",
+   "role": "动物",
+   "scene": "",
+   "links": []
+  },
+  "on": {
+   "pos": "prep",
+   "role": "在（某一天）",
+   "scene": "",
+   "links": []
+  },
+  "date": {
+   "pos": "noun",
+   "role": "3 月 13 日",
+   "scene": "",
+   "links": []
+  },
+  "date2": {
+   "pos": "noun",
+   "role": "3 月 13 日",
+   "scene": "",
+   "links": []
+  },
+  "we": {
+   "pos": "pron",
+   "role": "我们（泰国人）",
+   "scene": "",
+   "links": []
+  },
+  "celebrate": {
+   "pos": "verb",
+   "role": "庆祝",
+   "scene": "",
+   "links": []
+  },
+  "ted": {
+   "pos": "noun",
+   "role": "泰国大象日",
+   "scene": "",
+   "links": []
+  }
+ },
+ "p2": {
+  "elephants": {
+   "pos": "noun",
+   "role": "大象（复数）",
+   "scene": "",
+   "links": []
+  },
+  "look": {
+   "pos": "verb",
+   "role": "看起来",
+   "scene": "",
+   "links": []
+  },
+  "very": {
+   "pos": "adv",
+   "role": "非常",
+   "scene": "",
+   "links": []
+  },
+  "different": {
+   "pos": "adj",
+   "role": "不同的",
+   "scene": "",
+   "links": []
+  },
+  "from": {
+   "pos": "prep",
+   "role": "（different from 和……不同）",
+   "scene": "",
+   "links": []
+  },
+  "other": {
+   "pos": "adj",
+   "role": "别的；其他的",
+   "scene": "",
+   "links": []
+  },
+  "animals": {
+   "pos": "noun",
+   "role": "动物（复数）",
+   "scene": "",
+   "links": []
+  },
+  "they": {
+   "pos": "pron",
+   "role": "它们（大象）",
+   "scene": "",
+   "links": []
+  },
+  "are": {
+   "pos": "verb",
+   "role": "是",
+   "scene": "",
+   "links": []
+  },
+  "huge": {
+   "pos": "adj",
+   "role": "巨大的",
+   "scene": "",
+   "links": []
+  },
+  "they2": {
+   "pos": "pron",
+   "role": "它们（大象）",
+   "scene": "",
+   "links": []
+  },
+  "have": {
+   "pos": "verb",
+   "role": "有",
+   "scene": "",
+   "links": []
+  },
+  "large": {
+   "pos": "adj",
+   "role": "大的",
+   "scene": "",
+   "links": []
+  },
+  "ears": {
+   "pos": "noun",
+   "role": "耳朵（复数）",
+   "scene": "",
+   "links": []
+  },
+  "and": {
+   "pos": "conj",
+   "role": "和",
+   "scene": "",
+   "links": []
+  },
+  "long": {
+   "pos": "adj",
+   "role": "长的",
+   "scene": "",
+   "links": []
+  },
+  "trunks": {
+   "pos": "noun",
+   "role": "象鼻（复数）",
+   "scene": "",
+   "links": []
+  },
+  "they3": {
+   "pos": "pron",
+   "role": "它们（大象）",
+   "scene": "",
+   "links": []
+  },
+  "can": {
+   "pos": "verb",
+   "role": "能；会",
+   "scene": "",
+   "links": []
+  },
+  "pick": {
+   "pos": "verb",
+   "role": "（pick up 拿起；举起）",
+   "scene": "",
+   "links": []
+  },
+  "up": {
+   "pos": "adv",
+   "role": "（pick up 拿起；举起）",
+   "scene": "",
+   "links": []
+  },
+  "and2": {
+   "pos": "conj",
+   "role": "和；然后",
+   "scene": "",
+   "links": []
+  },
+  "carry": {
+   "pos": "verb",
+   "role": "搬；拿着走",
+   "scene": "",
+   "links": []
+  },
+  "heavy": {
+   "pos": "adj",
+   "role": "重的",
+   "scene": "",
+   "links": []
+  },
+  "things": {
+   "pos": "noun",
+   "role": "东西（复数）",
+   "scene": "",
+   "links": []
+  },
+  "with": {
+   "pos": "prep",
+   "role": "用",
+   "scene": "",
+   "links": []
+  },
+  "their": {
+   "pos": "det",
+   "role": "它们的",
+   "scene": "",
+   "links": []
+  },
+  "trunks2": {
+   "pos": "noun",
+   "role": "象鼻（复数）",
+   "scene": "",
+   "links": []
+  }
+ },
+ "p3": {
+  "elephants": {
+   "pos": "noun",
+   "role": "大象（复数）",
+   "scene": "",
+   "links": []
+  },
+  "are": {
+   "pos": "verb",
+   "role": "是",
+   "scene": "",
+   "links": []
+  },
+  "like": {
+   "pos": "prep",
+   "role": "像",
+   "scene": "",
+   "links": []
+  },
+  "us": {
+   "pos": "pron",
+   "role": "我们（人）",
+   "scene": "",
+   "links": []
+  },
+  "in": {
+   "pos": "prep",
+   "role": "在（某些方面）",
+   "scene": "",
+   "links": []
+  },
+  "some": {
+   "pos": "det",
+   "role": "一些",
+   "scene": "",
+   "links": []
+  },
+  "ways": {
+   "pos": "noun",
+   "role": "方面（复数）",
+   "scene": "",
+   "links": []
+  },
+  "they": {
+   "pos": "pron",
+   "role": "它们（大象）",
+   "scene": "",
+   "links": []
+  },
+  "are2": {
+   "pos": "verb",
+   "role": "是",
+   "scene": "",
+   "links": []
+  },
+  "very": {
+   "pos": "adv",
+   "role": "非常",
+   "scene": "",
+   "links": []
+  },
+  "playful": {
+   "pos": "adj",
+   "role": "爱嬉戏的；爱玩的",
+   "scene": "",
+   "links": []
+  },
+  "and": {
+   "pos": "conj",
+   "role": "而且",
+   "scene": "",
+   "links": []
+  },
+  "love": {
+   "pos": "verb",
+   "role": "喜爱",
+   "scene": "",
+   "links": []
+  },
+  "to": {
+   "pos": "part",
+   "role": "（不定式符号）",
+   "scene": "",
+   "links": []
+  },
+  "play": {
+   "pos": "verb",
+   "role": "玩",
+   "scene": "",
+   "links": []
+  },
+  "in2": {
+   "pos": "prep",
+   "role": "在……里",
+   "scene": "",
+   "links": []
+  },
+  "the": {
+   "pos": "det",
+   "role": "（特指）",
+   "scene": "",
+   "links": []
+  },
+  "water": {
+   "pos": "noun",
+   "role": "水",
+   "scene": "",
+   "links": []
+  },
+  "they2": {
+   "pos": "pron",
+   "role": "它们（大象）",
+   "scene": "",
+   "links": []
+  },
+  "are3": {
+   "pos": "verb",
+   "role": "是",
+   "scene": "",
+   "links": []
+  },
+  "great": {
+   "pos": "adj",
+   "role": "很棒的",
+   "scene": "",
+   "links": []
+  },
+  "swimmers": {
+   "pos": "noun",
+   "role": "游泳者（复数）",
+   "scene": "",
+   "links": []
+  },
+  "they3": {
+   "pos": "pron",
+   "role": "它们（大象）",
+   "scene": "",
+   "links": []
+  },
+  "are4": {
+   "pos": "verb",
+   "role": "是",
+   "scene": "",
+   "links": []
+  },
+  "also": {
+   "pos": "adv",
+   "role": "也",
+   "scene": "",
+   "links": []
+  },
+  "clever": {
+   "pos": "adj",
+   "role": "聪明的",
+   "scene": "",
+   "links": []
+  },
+  "for": {
+   "pos": "prep",
+   "role": "（for example 例如）",
+   "scene": "",
+   "links": []
+  },
+  "example": {
+   "pos": "noun",
+   "role": "（for example 例如）",
+   "scene": "",
+   "links": []
+  },
+  "they4": {
+   "pos": "pron",
+   "role": "它们（大象）",
+   "scene": "",
+   "links": []
+  },
+  "can": {
+   "pos": "verb",
+   "role": "能",
+   "scene": "",
+   "links": []
+  },
+  "remember": {
+   "pos": "verb",
+   "role": "记得",
+   "scene": "",
+   "links": []
+  },
+  "one": {
+   "pos": "pron",
+   "role": "（one another 互相）",
+   "scene": "",
+   "links": []
+  },
+  "another": {
+   "pos": "pron",
+   "role": "（one another 互相）",
+   "scene": "",
+   "links": []
+  },
+  "and2": {
+   "pos": "conj",
+   "role": "和",
+   "scene": "",
+   "links": []
+  },
+  "places": {
+   "pos": "noun",
+   "role": "地方（复数）",
+   "scene": "",
+   "links": []
+  },
+  "with": {
+   "pos": "prep",
+   "role": "有；带有",
+   "scene": "",
+   "links": []
+  },
+  "food": {
+   "pos": "noun",
+   "role": "食物",
+   "scene": "",
+   "links": []
+  },
+  "and3": {
+   "pos": "conj",
+   "role": "和",
+   "scene": "",
+   "links": []
+  },
+  "water2": {
+   "pos": "noun",
+   "role": "水",
+   "scene": "",
+   "links": []
+  },
+  "after": {
+   "pos": "prep",
+   "role": "在……以后",
+   "scene": "",
+   "links": []
+  },
+  "many": {
+   "pos": "det",
+   "role": "许多",
+   "scene": "",
+   "links": []
+  },
+  "years": {
+   "pos": "noun",
+   "role": "年（复数）",
+   "scene": "",
+   "links": []
+  },
+  "elephants2": {
+   "pos": "noun",
+   "role": "大象（复数）",
+   "scene": "",
+   "links": []
+  },
+  "are5": {
+   "pos": "verb",
+   "role": "是",
+   "scene": "",
+   "links": []
+  },
+  "very2": {
+   "pos": "adv",
+   "role": "非常",
+   "scene": "",
+   "links": []
+  },
+  "kind": {
+   "pos": "adj",
+   "role": "善良的；友好的",
+   "scene": "",
+   "links": []
+  },
+  "too": {
+   "pos": "adv",
+   "role": "也",
+   "scene": "",
+   "links": []
+  },
+  "they5": {
+   "pos": "pron",
+   "role": "它们（大象）",
+   "scene": "",
+   "links": []
+  },
+  "look": {
+   "pos": "verb",
+   "role": "（look after 照顾）",
+   "scene": "",
+   "links": []
+  },
+  "after2": {
+   "pos": "prep",
+   "role": "（look after 照顾）",
+   "scene": "",
+   "links": []
+  },
+  "other": {
+   "pos": "adj",
+   "role": "别的；其他的",
+   "scene": "",
+   "links": []
+  },
+  "elephants3": {
+   "pos": "noun",
+   "role": "大象（复数）",
+   "scene": "",
+   "links": []
+  },
+  "when": {
+   "pos": "conj",
+   "role": "当……的时候",
+   "scene": "",
+   "links": []
+  },
+  "they6": {
+   "pos": "pron",
+   "role": "它们（不舒服的那些大象）",
+   "scene": "",
+   "links": []
+  },
+  "dont": {
+   "pos": "verb",
+   "role": "不（do not 的缩写）",
+   "scene": "",
+   "links": []
+  },
+  "feel": {
+   "pos": "verb",
+   "role": "感觉",
+   "scene": "",
+   "links": []
+  },
+  "well": {
+   "pos": "adj",
+   "role": "身体好的",
+   "scene": "",
+   "links": []
+  },
+  "the2": {
+   "pos": "det",
+   "role": "（特指）",
+   "scene": "",
+   "links": []
+  },
+  "big": {
+   "pos": "adj",
+   "role": "大的",
+   "scene": "",
+   "links": []
+  },
+  "elephants4": {
+   "pos": "noun",
+   "role": "大象（复数）",
+   "scene": "",
+   "links": []
+  },
+  "also2": {
+   "pos": "adv",
+   "role": "也；还",
+   "scene": "",
+   "links": []
+  },
+  "help": {
+   "pos": "verb",
+   "role": "帮助",
+   "scene": "",
+   "links": []
+  },
+  "the3": {
+   "pos": "det",
+   "role": "（特指）",
+   "scene": "",
+   "links": []
+  },
+  "baby": {
+   "pos": "noun",
+   "role": "小的；幼小的（baby 作定语）",
+   "scene": "",
+   "links": []
+  },
+  "ones": {
+   "pos": "pron",
+   "role": "（代替前面的 elephants）",
+   "scene": "",
+   "links": []
+  }
+ },
+ "p4": {
+  "elephants": {
+   "pos": "noun",
+   "role": "大象（复数）",
+   "scene": "",
+   "links": []
+  },
+  "are": {
+   "pos": "verb",
+   "role": "是",
+   "scene": "",
+   "links": []
+  },
+  "an": {
+   "pos": "det",
+   "role": "一个",
+   "scene": "",
+   "links": []
+  },
+  "important": {
+   "pos": "adj",
+   "role": "重要的",
+   "scene": "",
+   "links": []
+  },
+  "part": {
+   "pos": "noun",
+   "role": "部分",
+   "scene": "",
+   "links": []
+  },
+  "of": {
+   "pos": "prep",
+   "role": "……的",
+   "scene": "",
+   "links": []
+  },
+  "thai": {
+   "pos": "adj",
+   "role": "泰国的",
+   "scene": "",
+   "links": []
+  },
+  "life": {
+   "pos": "noun",
+   "role": "生活",
+   "scene": "",
+   "links": []
+  },
+  "and": {
+   "pos": "conj",
+   "role": "和",
+   "scene": "",
+   "links": []
+  },
+  "culture": {
+   "pos": "noun",
+   "role": "文化",
+   "scene": "",
+   "links": []
+  },
+  "however": {
+   "pos": "adv",
+   "role": "然而；不过",
+   "scene": "",
+   "links": []
+  },
+  "they": {
+   "pos": "pron",
+   "role": "它们（大象）",
+   "scene": "",
+   "links": []
+  },
+  "are2": {
+   "pos": "verb",
+   "role": "是；处于",
+   "scene": "",
+   "links": []
+  },
+  "in": {
+   "pos": "prep",
+   "role": "（in danger 处于危险之中）",
+   "scene": "",
+   "links": []
+  },
+  "danger": {
+   "pos": "noun",
+   "role": "危险",
+   "scene": "",
+   "links": []
+  },
+  "they2": {
+   "pos": "pron",
+   "role": "它们（大象）",
+   "scene": "",
+   "links": []
+  },
+  "live": {
+   "pos": "verb",
+   "role": "生活；居住",
+   "scene": "",
+   "links": []
+  },
+  "in2": {
+   "pos": "prep",
+   "role": "在……里",
+   "scene": "",
+   "links": []
+  },
+  "forests": {
+   "pos": "noun",
+   "role": "森林（复数）",
+   "scene": "",
+   "links": []
+  },
+  "but": {
+   "pos": "conj",
+   "role": "但是",
+   "scene": "",
+   "links": []
+  },
+  "people": {
+   "pos": "noun",
+   "role": "人们",
+   "scene": "",
+   "links": []
+  },
+  "cut": {
+   "pos": "verb",
+   "role": "（cut down 砍倒；砍伐）",
+   "scene": "",
+   "links": []
+  },
+  "down": {
+   "pos": "adv",
+   "role": "（cut down 砍倒；砍伐）",
+   "scene": "",
+   "links": []
+  },
+  "too": {
+   "pos": "adv",
+   "role": "太",
+   "scene": "",
+   "links": []
+  },
+  "many": {
+   "pos": "det",
+   "role": "多",
+   "scene": "",
+   "links": []
+  },
+  "trees": {
+   "pos": "noun",
+   "role": "树（复数）",
+   "scene": "",
+   "links": []
+  },
+  "people2": {
+   "pos": "noun",
+   "role": "人们",
+   "scene": "",
+   "links": []
+  },
+  "also": {
+   "pos": "adv",
+   "role": "还；也",
+   "scene": "",
+   "links": []
+  },
+  "kill": {
+   "pos": "verb",
+   "role": "杀死",
+   "scene": "",
+   "links": []
+  },
+  "elephants2": {
+   "pos": "noun",
+   "role": "大象（复数）",
+   "scene": "",
+   "links": []
+  },
+  "for": {
+   "pos": "prep",
+   "role": "为了（得到）",
+   "scene": "",
+   "links": []
+  },
+  "their": {
+   "pos": "det",
+   "role": "它们的",
+   "scene": "",
+   "links": []
+  },
+  "ivory": {
+   "pos": "noun",
+   "role": "象牙",
+   "scene": "",
+   "links": []
+  },
+  "lets": {
+   "pos": "verb",
+   "role": "让我们（Let us 的缩写）",
+   "scene": "",
+   "links": []
+  },
+  "save": {
+   "pos": "verb",
+   "role": "救；保护",
+   "scene": "",
+   "links": []
+  },
+  "the": {
+   "pos": "det",
+   "role": "（特指）",
+   "scene": "",
+   "links": []
+  },
+  "forests2": {
+   "pos": "noun",
+   "role": "森林（复数）",
+   "scene": "",
+   "links": []
+  },
+  "and2": {
+   "pos": "conj",
+   "role": "和",
+   "scene": "",
+   "links": []
+  },
+  "not": {
+   "pos": "adv",
+   "role": "不",
+   "scene": "",
+   "links": []
+  },
+  "buy": {
+   "pos": "verb",
+   "role": "买",
+   "scene": "",
+   "links": []
+  },
+  "things": {
+   "pos": "noun",
+   "role": "东西（复数）",
+   "scene": "",
+   "links": []
+  },
+  "made": {
+   "pos": "verb",
+   "role": "（made of 由……制成的）",
+   "scene": "",
+   "links": []
+  },
+  "of2": {
+   "pos": "prep",
+   "role": "（made of 由……制成的）",
+   "scene": "",
+   "links": []
+  },
+  "ivory2": {
+   "pos": "noun",
+   "role": "象牙",
+   "scene": "",
+   "links": []
+  },
+  "every": {
+   "pos": "det",
+   "role": "每一个",
+   "scene": "",
+   "links": []
+  },
+  "elephant": {
+   "pos": "noun",
+   "role": "大象",
+   "scene": "",
+   "links": []
+  },
+  "counts": {
+   "pos": "verb",
+   "role": "重要；要紧",
+   "scene": "",
+   "links": []
+  }
+ }
+}

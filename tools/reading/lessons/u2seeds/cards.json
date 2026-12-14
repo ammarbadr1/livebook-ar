@@ -1,0 +1,1602 @@
+{
+ "p1": {
+  "on": {
+   "pos": "prep",
+   "role": "在（某一天）",
+   "scene": "",
+   "links": []
+  },
+  "d25": {
+   "pos": "num",
+   "role": "二十五日",
+   "scene": "",
+   "links": []
+  },
+  "sept": {
+   "pos": "noun",
+   "role": "九月",
+   "scene": "",
+   "links": []
+  },
+  "y17": {
+   "pos": "num",
+   "role": "2017 年",
+   "scene": "",
+   "links": []
+  },
+  "the": {
+   "pos": "det",
+   "role": "（特指）",
+   "scene": "",
+   "links": []
+  },
+  "sci": {
+   "pos": "adj",
+   "role": "科学的",
+   "scene": "",
+   "links": []
+  },
+  "world": {
+   "pos": "noun",
+   "role": "界（the scientific world 科学界）",
+   "scene": "",
+   "links": []
+  },
+  "wasP": {
+   "pos": "verb",
+   "role": "（和 shaken 一起构成被动语态）",
+   "scene": "",
+   "links": []
+  },
+  "shaken": {
+   "pos": "verb",
+   "role": "震惊；震动（shake 的过去分词）",
+   "scene": "",
+   "links": []
+  },
+  "by": {
+   "pos": "prep",
+   "role": "被；由",
+   "scene": "",
+   "links": []
+  },
+  "news": {
+   "pos": "noun",
+   "role": "消息",
+   "scene": "",
+   "links": []
+  },
+  "thatN": {
+   "pos": "conj",
+   "role": "（引出消息的内容）",
+   "scene": "",
+   "links": []
+  },
+  "chinese": {
+   "pos": "adj",
+   "role": "中国的",
+   "scene": "",
+   "links": []
+  },
+  "prof": {
+   "pos": "noun",
+   "role": "教授",
+   "scene": "",
+   "links": []
+  },
+  "zy": {
+   "pos": "noun",
+   "role": "钟扬",
+   "scene": "",
+   "links": []
+  },
+  "hadD": {
+   "pos": "verb",
+   "role": "（had died：在消息传来之前已经发生）",
+   "scene": "",
+   "links": []
+  },
+  "died": {
+   "pos": "verb",
+   "role": "去世（die 的过去分词）",
+   "scene": "",
+   "links": []
+  },
+  "in": {
+   "pos": "prep",
+   "role": "在……中",
+   "scene": "",
+   "links": []
+  },
+  "a": {
+   "pos": "det",
+   "role": "一（个、场）",
+   "scene": "",
+   "links": []
+  },
+  "car": {
+   "pos": "noun",
+   "role": "汽车",
+   "scene": "",
+   "links": []
+  },
+  "acc": {
+   "pos": "noun",
+   "role": "事故（car accident 车祸）",
+   "scene": "",
+   "links": []
+  },
+  "wellr": {
+   "pos": "adj",
+   "role": "备受尊敬的",
+   "scene": "",
+   "links": []
+  },
+  "bio": {
+   "pos": "noun",
+   "role": "生物学家",
+   "scene": "",
+   "links": []
+  },
+  "hadS": {
+   "pos": "verb",
+   "role": "（had spent：在去世之前一直）",
+   "scene": "",
+   "links": []
+  },
+  "spent": {
+   "pos": "verb",
+   "role": "度过；花（spend 的过去分词）",
+   "scene": "",
+   "links": []
+  },
+  "his": {
+   "pos": "det",
+   "role": "他的",
+   "scene": "",
+   "links": []
+  },
+  "whole": {
+   "pos": "adj",
+   "role": "整个的",
+   "scene": "",
+   "links": []
+  },
+  "life": {
+   "pos": "noun",
+   "role": "一生",
+   "scene": "",
+   "links": []
+  },
+  "res": {
+   "pos": "verb",
+   "role": "研究",
+   "scene": "",
+   "links": []
+  },
+  "plants": {
+   "pos": "noun",
+   "role": "植物（复数）",
+   "scene": "",
+   "links": []
+  },
+  "and": {
+   "pos": "conj",
+   "role": "和",
+   "scene": "",
+   "links": []
+  },
+  "seeds": {
+   "pos": "noun",
+   "role": "种子（复数）",
+   "scene": "",
+   "links": []
+  },
+  "over": {
+   "pos": "prep",
+   "role": "在……期间（over the years 这些年来）",
+   "scene": "",
+   "links": []
+  },
+  "years": {
+   "pos": "noun",
+   "role": "年（复数）",
+   "scene": "",
+   "links": []
+  },
+  "he": {
+   "pos": "pron",
+   "role": "他",
+   "scene": "",
+   "links": []
+  },
+  "coll": {
+   "pos": "verb",
+   "role": "收集（collect 的过去式）",
+   "scene": "",
+   "links": []
+  },
+  "many": {
+   "pos": "det",
+   "role": "许多",
+   "scene": "",
+   "links": []
+  },
+  "imp": {
+   "pos": "adj",
+   "role": "重要的",
+   "scene": "",
+   "links": []
+  },
+  "for": {
+   "pos": "prep",
+   "role": "为；给",
+   "scene": "",
+   "links": []
+  },
+  "chinas": {
+   "pos": "noun",
+   "role": "中国的（名词所有格）",
+   "scene": "",
+   "links": []
+  },
+  "seedA": {
+   "pos": "noun",
+   "role": "种子（seed bank 种子库）",
+   "scene": "",
+   "links": []
+  },
+  "banks": {
+   "pos": "noun",
+   "role": "库（seed banks 种子库）",
+   "scene": "",
+   "links": []
+  },
+  "these": {
+   "pos": "det",
+   "role": "这些",
+   "scene": "",
+   "links": []
+  },
+  "spec": {
+   "pos": "adj",
+   "role": "特殊的",
+   "scene": "",
+   "links": []
+  },
+  "protect": {
+   "pos": "verb",
+   "role": "保护",
+   "scene": "",
+   "links": []
+  },
+  "all": {
+   "pos": "det",
+   "role": "所有的（all kinds of 各种各样的）",
+   "scene": "",
+   "links": []
+  },
+  "kinds": {
+   "pos": "noun",
+   "role": "种类（复数）",
+   "scene": "",
+   "links": []
+  },
+  "of": {
+   "pos": "prep",
+   "role": "……的",
+   "scene": "",
+   "links": []
+  },
+  "plantA": {
+   "pos": "noun",
+   "role": "植物（作定语）",
+   "scene": "",
+   "links": []
+  },
+  "incl": {
+   "pos": "prep",
+   "role": "包括",
+   "scene": "",
+   "links": []
+  },
+  "ones": {
+   "pos": "pron",
+   "role": "那些（指代前面的 seeds）",
+   "scene": "",
+   "links": []
+  },
+  "we": {
+   "pos": "pron",
+   "role": "我们",
+   "scene": "",
+   "links": []
+  },
+  "need": {
+   "pos": "verb",
+   "role": "需要",
+   "scene": "",
+   "links": []
+  },
+  "forF": {
+   "pos": "prep",
+   "role": "为了；作……用",
+   "scene": "",
+   "links": []
+  },
+  "food": {
+   "pos": "noun",
+   "role": "食物",
+   "scene": "",
+   "links": []
+  },
+  "they": {
+   "pos": "pron",
+   "role": "它们（指种子库）",
+   "scene": "",
+   "links": []
+  },
+  "make": {
+   "pos": "verb",
+   "role": "（make sure 确保）",
+   "scene": "",
+   "links": []
+  },
+  "sure": {
+   "pos": "adj",
+   "role": "（make sure 确保）",
+   "scene": "",
+   "links": []
+  },
+  "thatO": {
+   "pos": "conj",
+   "role": "（引出宾语从句）",
+   "scene": "",
+   "links": []
+  },
+  "do": {
+   "pos": "verb",
+   "role": "（助动词，构成否定）",
+   "scene": "",
+   "links": []
+  },
+  "not": {
+   "pos": "adv",
+   "role": "不",
+   "scene": "",
+   "links": []
+  },
+  "disap": {
+   "pos": "verb",
+   "role": "消失",
+   "scene": "",
+   "links": []
+  },
+  "from": {
+   "pos": "prep",
+   "role": "从",
+   "scene": "",
+   "links": []
+  },
+  "worldE": {
+   "pos": "noun",
+   "role": "世界",
+   "scene": "",
+   "links": []
+  },
+  "forever": {
+   "pos": "adv",
+   "role": "永远",
+   "scene": "",
+   "links": []
+  }
+ },
+ "p2": {
+  "zy": {
+   "pos": "noun",
+   "role": "钟扬",
+   "scene": "",
+   "links": []
+  },
+  "wasB": {
+   "pos": "verb",
+   "role": "（was born 出生）",
+   "scene": "",
+   "links": []
+  },
+  "born": {
+   "pos": "verb",
+   "role": "出生（be born）",
+   "scene": "",
+   "links": []
+  },
+  "inY": {
+   "pos": "prep",
+   "role": "在（某一年）",
+   "scene": "",
+   "links": []
+  },
+  "y64": {
+   "pos": "num",
+   "role": "1964 年",
+   "scene": "",
+   "links": []
+  },
+  "when": {
+   "pos": "conj",
+   "role": "当……的时候",
+   "scene": "",
+   "links": []
+  },
+  "he": {
+   "pos": "pron",
+   "role": "他",
+   "scene": "",
+   "links": []
+  },
+  "wasL": {
+   "pos": "verb",
+   "role": "是（系动词）",
+   "scene": "",
+   "links": []
+  },
+  "young": {
+   "pos": "adj",
+   "role": "年幼的；年轻的",
+   "scene": "",
+   "links": []
+  },
+  "showed": {
+   "pos": "verb",
+   "role": "表现出（show 的过去式）",
+   "scene": "",
+   "links": []
+  },
+  "a": {
+   "pos": "det",
+   "role": "一（个、场）",
+   "scene": "",
+   "links": []
+  },
+  "deep": {
+   "pos": "adj",
+   "role": "深深的",
+   "scene": "",
+   "links": []
+  },
+  "love": {
+   "pos": "noun",
+   "role": "热爱",
+   "scene": "",
+   "links": []
+  },
+  "forL": {
+   "pos": "prep",
+   "role": "对……（love for 对……的热爱）",
+   "scene": "",
+   "links": []
+  },
+  "and": {
+   "pos": "conj",
+   "role": "和",
+   "scene": "",
+   "links": []
+  },
+  "cur": {
+   "pos": "noun",
+   "role": "好奇心",
+   "scene": "",
+   "links": []
+  },
+  "about": {
+   "pos": "prep",
+   "role": "对……（curiosity about 对……的好奇）",
+   "scene": "",
+   "links": []
+  },
+  "the": {
+   "pos": "det",
+   "role": "（特指）",
+   "scene": "",
+   "links": []
+  },
+  "things": {
+   "pos": "noun",
+   "role": "东西；事物（复数）",
+   "scene": "",
+   "links": []
+  },
+  "studied": {
+   "pos": "verb",
+   "role": "学习；研究（study 的过去式）",
+   "scene": "",
+   "links": []
+  },
+  "an": {
+   "pos": "det",
+   "role": "一（个）",
+   "scene": "",
+   "links": []
+  },
+  "exc": {
+   "pos": "adj",
+   "role": "优秀的",
+   "scene": "",
+   "links": []
+  },
+  "student": {
+   "pos": "noun",
+   "role": "学生",
+   "scene": "",
+   "links": []
+  },
+  "enter": {
+   "pos": "verb",
+   "role": "进入（现在分词）",
+   "scene": "",
+   "links": []
+  },
+  "univ": {
+   "pos": "noun",
+   "role": "大学",
+   "scene": "",
+   "links": []
+  },
+  "atA": {
+   "pos": "prep",
+   "role": "在（某个年龄）",
+   "scene": "",
+   "links": []
+  },
+  "early": {
+   "pos": "adj",
+   "role": "早的",
+   "scene": "",
+   "links": []
+  },
+  "age": {
+   "pos": "noun",
+   "role": "年龄",
+   "scene": "",
+   "links": []
+  },
+  "of": {
+   "pos": "prep",
+   "role": "……的",
+   "scene": "",
+   "links": []
+  },
+  "n15": {
+   "pos": "num",
+   "role": "十五（岁）",
+   "scene": "",
+   "links": []
+  },
+  "there": {
+   "pos": "adv",
+   "role": "在那里（指大学）",
+   "scene": "",
+   "links": []
+  },
+  "radio": {
+   "pos": "noun",
+   "role": "无线电",
+   "scene": "",
+   "links": []
+  },
+  "eng": {
+   "pos": "noun",
+   "role": "工程（radio engineering 无线电工程）",
+   "scene": "",
+   "links": []
+  },
+  "later": {
+   "pos": "adv",
+   "role": "后来",
+   "scene": "",
+   "links": []
+  },
+  "became": {
+   "pos": "verb",
+   "role": "变得；成为（become 的过去式）",
+   "scene": "",
+   "links": []
+  },
+  "inter": {
+   "pos": "adj",
+   "role": "感兴趣的",
+   "scene": "",
+   "links": []
+  },
+  "inI": {
+   "pos": "prep",
+   "role": "（be interested in 对……感兴趣）",
+   "scene": "",
+   "links": []
+  },
+  "plants": {
+   "pos": "noun",
+   "role": "植物（复数）",
+   "scene": "",
+   "links": []
+  },
+  "resN": {
+   "pos": "noun",
+   "role": "研究",
+   "scene": "",
+   "links": []
+  },
+  "study": {
+   "pos": "noun",
+   "role": "研究；学习",
+   "scene": "",
+   "links": []
+  },
+  "esp": {
+   "pos": "adv",
+   "role": "尤其是",
+   "scene": "",
+   "links": []
+  },
+  "seeds": {
+   "pos": "noun",
+   "role": "种子（复数）",
+   "scene": "",
+   "links": []
+  },
+  "focus": {
+   "pos": "noun",
+   "role": "重心；焦点",
+   "scene": "",
+   "links": []
+  },
+  "his": {
+   "pos": "det",
+   "role": "他的",
+   "scene": "",
+   "links": []
+  },
+  "life": {
+   "pos": "noun",
+   "role": "一生",
+   "scene": "",
+   "links": []
+  },
+  "after": {
+   "pos": "conj",
+   "role": "在……之后",
+   "scene": "",
+   "links": []
+  },
+  "prof": {
+   "pos": "noun",
+   "role": "教授",
+   "scene": "",
+   "links": []
+  },
+  "atP": {
+   "pos": "prep",
+   "role": "在（某所大学）",
+   "scene": "",
+   "links": []
+  },
+  "fudan": {
+   "pos": "noun",
+   "role": "复旦大学",
+   "scene": "",
+   "links": []
+  }
+ },
+ "p3": {
+  "itF": {
+   "pos": "pron",
+   "role": "（形式主语，指后面的 to include …）",
+   "scene": "",
+   "links": []
+  },
+  "is": {
+   "pos": "verb",
+   "role": "是（系动词）",
+   "scene": "",
+   "links": []
+  },
+  "imp": {
+   "pos": "adj",
+   "role": "重要的",
+   "scene": "",
+   "links": []
+  },
+  "forS": {
+   "pos": "prep",
+   "role": "对……来说",
+   "scene": "",
+   "links": []
+  },
+  "seedA": {
+   "pos": "noun",
+   "role": "种子（seed bank 种子库）",
+   "scene": "",
+   "links": []
+  },
+  "banks": {
+   "pos": "noun",
+   "role": "库（seed banks 种子库）",
+   "scene": "",
+   "links": []
+  },
+  "to": {
+   "pos": "part",
+   "role": "（不定式符号）",
+   "scene": "",
+   "links": []
+  },
+  "incl2": {
+   "pos": "verb",
+   "role": "包含；收入",
+   "scene": "",
+   "links": []
+  },
+  "many": {
+   "pos": "det",
+   "role": "许多",
+   "scene": "",
+   "links": []
+  },
+  "diff": {
+   "pos": "adj",
+   "role": "不同的",
+   "scene": "",
+   "links": []
+  },
+  "kinds": {
+   "pos": "noun",
+   "role": "种类（复数）",
+   "scene": "",
+   "links": []
+  },
+  "of": {
+   "pos": "prep",
+   "role": "……的",
+   "scene": "",
+   "links": []
+  },
+  "seeds": {
+   "pos": "noun",
+   "role": "种子（复数）",
+   "scene": "",
+   "links": []
+  },
+  "when": {
+   "pos": "conj",
+   "role": "当……的时候",
+   "scene": "",
+   "links": []
+  },
+  "zy": {
+   "pos": "noun",
+   "role": "钟扬",
+   "scene": "",
+   "links": []
+  },
+  "disc": {
+   "pos": "verb",
+   "role": "发现（discover 的过去式）",
+   "scene": "",
+   "links": []
+  },
+  "thatO": {
+   "pos": "conj",
+   "role": "（引出宾语从句）",
+   "scene": "",
+   "links": []
+  },
+  "thereB": {
+   "pos": "adv",
+   "role": "（there be 存在句的引导词）",
+   "scene": "",
+   "links": []
+  },
+  "wasT": {
+   "pos": "verb",
+   "role": "有（there was）",
+   "scene": "",
+   "links": []
+  },
+  "not": {
+   "pos": "adv",
+   "role": "不",
+   "scene": "",
+   "links": []
+  },
+  "enough": {
+   "pos": "det",
+   "role": "足够的",
+   "scene": "",
+   "links": []
+  },
+  "resN": {
+   "pos": "noun",
+   "role": "研究",
+   "scene": "",
+   "links": []
+  },
+  "onR": {
+   "pos": "prep",
+   "role": "关于（research on 对……的研究）",
+   "scene": "",
+   "links": []
+  },
+  "the": {
+   "pos": "det",
+   "role": "（特指）",
+   "scene": "",
+   "links": []
+  },
+  "fromX": {
+   "pos": "prep",
+   "role": "来自",
+   "scene": "",
+   "links": []
+  },
+  "xz": {
+   "pos": "noun",
+   "role": "西藏",
+   "scene": "",
+   "links": []
+  },
+  "he": {
+   "pos": "pron",
+   "role": "他",
+   "scene": "",
+   "links": []
+  },
+  "went": {
+   "pos": "verb",
+   "role": "去（go 的过去式）",
+   "scene": "",
+   "links": []
+  },
+  "there2": {
+   "pos": "adv",
+   "role": "到那里（指西藏）",
+   "scene": "",
+   "links": []
+  },
+  "collect": {
+   "pos": "verb",
+   "role": "收集",
+   "scene": "",
+   "links": []
+  },
+  "himself": {
+   "pos": "pron",
+   "role": "他亲自",
+   "scene": "",
+   "links": []
+  },
+  "inY": {
+   "pos": "prep",
+   "role": "在（某一年）",
+   "scene": "",
+   "links": []
+  },
+  "y01": {
+   "pos": "num",
+   "role": "2001 年",
+   "scene": "",
+   "links": []
+  },
+  "began": {
+   "pos": "verb",
+   "role": "开始（begin 的过去式）",
+   "scene": "",
+   "links": []
+  },
+  "his": {
+   "pos": "det",
+   "role": "他的",
+   "scene": "",
+   "links": []
+  },
+  "travels": {
+   "pos": "noun",
+   "role": "旅行；游历",
+   "scene": "",
+   "links": []
+  },
+  "across": {
+   "pos": "prep",
+   "role": "遍及；穿过",
+   "scene": "",
+   "links": []
+  },
+  "itF2": {
+   "pos": "pron",
+   "role": "（形式主语，指后面的 to brave …）",
+   "scene": "",
+   "links": []
+  },
+  "wasL": {
+   "pos": "verb",
+   "role": "是（系动词）",
+   "scene": "",
+   "links": []
+  },
+  "very": {
+   "pos": "adv",
+   "role": "非常",
+   "scene": "",
+   "links": []
+  },
+  "diffi": {
+   "pos": "adj",
+   "role": "困难的",
+   "scene": "",
+   "links": []
+  },
+  "him": {
+   "pos": "pron",
+   "role": "他（宾格）",
+   "scene": "",
+   "links": []
+  },
+  "brave": {
+   "pos": "verb",
+   "role": "勇敢面对；冒着",
+   "scene": "",
+   "links": []
+  },
+  "cold": {
+   "pos": "adj",
+   "role": "寒冷的",
+   "scene": "",
+   "links": []
+  },
+  "weather": {
+   "pos": "noun",
+   "role": "天气",
+   "scene": "",
+   "links": []
+  },
+  "and": {
+   "pos": "conj",
+   "role": "和",
+   "scene": "",
+   "links": []
+  },
+  "great": {
+   "pos": "adj",
+   "role": "很高的；极大的",
+   "scene": "",
+   "links": []
+  },
+  "heights": {
+   "pos": "noun",
+   "role": "高处；高海拔",
+   "scene": "",
+   "links": []
+  },
+  "some": {
+   "pos": "adv",
+   "role": "有时",
+   "scene": "",
+   "links": []
+  },
+  "fell": {
+   "pos": "verb",
+   "role": "变得（fall sick 生病；fall 的过去式）",
+   "scene": "",
+   "links": []
+  },
+  "sick": {
+   "pos": "adj",
+   "role": "生病的",
+   "scene": "",
+   "links": []
+  },
+  "but": {
+   "pos": "conj",
+   "role": "但是",
+   "scene": "",
+   "links": []
+  },
+  "always": {
+   "pos": "adv",
+   "role": "总是",
+   "scene": "",
+   "links": []
+  },
+  "cont": {
+   "pos": "verb",
+   "role": "继续（continue 的过去式）",
+   "scene": "",
+   "links": []
+  },
+  "withC": {
+   "pos": "prep",
+   "role": "（continue with 继续做）",
+   "scene": "",
+   "links": []
+  },
+  "work": {
+   "pos": "noun",
+   "role": "工作",
+   "scene": "",
+   "links": []
+  }
+ },
+ "p4": {
+  "zy": {
+   "pos": "noun",
+   "role": "钟扬",
+   "scene": "",
+   "links": []
+  },
+  "knew": {
+   "pos": "verb",
+   "role": "知道（know 的过去式）",
+   "scene": "",
+   "links": []
+  },
+  "itF3": {
+   "pos": "pron",
+   "role": "（形式主语，指后面的 to include …）",
+   "scene": "",
+   "links": []
+  },
+  "wasL": {
+   "pos": "verb",
+   "role": "是（系动词）",
+   "scene": "",
+   "links": []
+  },
+  "better": {
+   "pos": "adj",
+   "role": "更好的（good 的比较级）",
+   "scene": "",
+   "links": []
+  },
+  "to": {
+   "pos": "part",
+   "role": "（不定式符号）",
+   "scene": "",
+   "links": []
+  },
+  "incl3": {
+   "pos": "verb",
+   "role": "让……参与；包括",
+   "scene": "",
+   "links": []
+  },
+  "more": {
+   "pos": "det",
+   "role": "更多的",
+   "scene": "",
+   "links": []
+  },
+  "people": {
+   "pos": "noun",
+   "role": "人",
+   "scene": "",
+   "links": []
+  },
+  "whenD": {
+   "pos": "conj",
+   "role": "在……时（when doing 做……的时候）",
+   "scene": "",
+   "links": []
+  },
+  "doing": {
+   "pos": "verb",
+   "role": "做",
+   "scene": "",
+   "links": []
+  },
+  "imp": {
+   "pos": "adj",
+   "role": "重要的",
+   "scene": "",
+   "links": []
+  },
+  "work": {
+   "pos": "noun",
+   "role": "工作",
+   "scene": "",
+   "links": []
+  },
+  "he": {
+   "pos": "pron",
+   "role": "他",
+   "scene": "",
+   "links": []
+  },
+  "began": {
+   "pos": "verb",
+   "role": "开始（begin 的过去式）",
+   "scene": "",
+   "links": []
+  },
+  "a": {
+   "pos": "det",
+   "role": "一（个、场）",
+   "scene": "",
+   "links": []
+  },
+  "prog": {
+   "pos": "noun",
+   "role": "项目；计划",
+   "scene": "",
+   "links": []
+  },
+  "find": {
+   "pos": "verb",
+   "role": "找到",
+   "scene": "",
+   "links": []
+  },
+  "and": {
+   "pos": "conj",
+   "role": "和",
+   "scene": "",
+   "links": []
+  },
+  "train": {
+   "pos": "verb",
+   "role": "培训",
+   "scene": "",
+   "links": []
+  },
+  "local": {
+   "pos": "adj",
+   "role": "当地的",
+   "scene": "",
+   "links": []
+  },
+  "students": {
+   "pos": "noun",
+   "role": "学生（复数）",
+   "scene": "",
+   "links": []
+  },
+  "inF": {
+   "pos": "prep",
+   "role": "在……方面",
+   "scene": "",
+   "links": []
+  },
+  "field": {
+   "pos": "noun",
+   "role": "野外（field research 野外调查）",
+   "scene": "",
+   "links": []
+  },
+  "resN": {
+   "pos": "noun",
+   "role": "研究",
+   "scene": "",
+   "links": []
+  },
+  "become": {
+   "pos": "verb",
+   "role": "成为",
+   "scene": "",
+   "links": []
+  },
+  "scientists": {
+   "pos": "noun",
+   "role": "科学家（复数）",
+   "scene": "",
+   "links": []
+  },
+  "together": {
+   "pos": "adv",
+   "role": "一起",
+   "scene": "",
+   "links": []
+  },
+  "his": {
+   "pos": "det",
+   "role": "他的",
+   "scene": "",
+   "links": []
+  },
+  "team": {
+   "pos": "noun",
+   "role": "团队",
+   "scene": "",
+   "links": []
+  },
+  "coll": {
+   "pos": "verb",
+   "role": "收集（collect 的过去式）",
+   "scene": "",
+   "links": []
+  },
+  "moreT": {
+   "pos": "adv",
+   "role": "（more than 超过）",
+   "scene": "",
+   "links": []
+  },
+  "than": {
+   "pos": "prep",
+   "role": "（more than 超过）",
+   "scene": "",
+   "links": []
+  },
+  "n40": {
+   "pos": "num",
+   "role": "四十",
+   "scene": "",
+   "links": []
+  },
+  "million": {
+   "pos": "num",
+   "role": "百万",
+   "scene": "",
+   "links": []
+  },
+  "seeds": {
+   "pos": "noun",
+   "role": "种子（复数）",
+   "scene": "",
+   "links": []
+  },
+  "fromP": {
+   "pos": "prep",
+   "role": "来自",
+   "scene": "",
+   "links": []
+  },
+  "overN": {
+   "pos": "prep",
+   "role": "超过",
+   "scene": "",
+   "links": []
+  },
+  "n1000": {
+   "pos": "num",
+   "role": "一千",
+   "scene": "",
+   "links": []
+  },
+  "types": {
+   "pos": "noun",
+   "role": "种类（复数）",
+   "scene": "",
+   "links": []
+  },
+  "of": {
+   "pos": "prep",
+   "role": "……的",
+   "scene": "",
+   "links": []
+  },
+  "plants": {
+   "pos": "noun",
+   "role": "植物（复数）",
+   "scene": "",
+   "links": []
+  },
+  "their": {
+   "pos": "det",
+   "role": "他们的",
+   "scene": "",
+   "links": []
+  },
+  "hard": {
+   "pos": "adj",
+   "role": "辛苦的；努力的",
+   "scene": "",
+   "links": []
+  },
+  "prov": {
+   "pos": "verb",
+   "role": "提供（provide 的过去式）",
+   "scene": "",
+   "links": []
+  },
+  "the": {
+   "pos": "det",
+   "role": "（特指）",
+   "scene": "",
+   "links": []
+  },
+  "worldE": {
+   "pos": "noun",
+   "role": "世界",
+   "scene": "",
+   "links": []
+  },
+  "withP": {
+   "pos": "prep",
+   "role": "（provide … with … 给……提供……）",
+   "scene": "",
+   "links": []
+  },
+  "lots": {
+   "pos": "pron",
+   "role": "（lots of 许多）",
+   "scene": "",
+   "links": []
+  },
+  "new": {
+   "pos": "adj",
+   "role": "新的",
+   "scene": "",
+   "links": []
+  },
+  "info": {
+   "pos": "noun",
+   "role": "信息",
+   "scene": "",
+   "links": []
+  },
+  "aboutI": {
+   "pos": "prep",
+   "role": "关于",
+   "scene": "",
+   "links": []
+  },
+  "inC": {
+   "pos": "prep",
+   "role": "在",
+   "scene": "",
+   "links": []
+  },
+  "china": {
+   "pos": "noun",
+   "role": "中国",
+   "scene": "",
+   "links": []
+  }
+ },
+ "p5": {
+  "zy": {
+   "pos": "noun",
+   "role": "钟扬",
+   "scene": "",
+   "links": []
+  },
+  "left": {
+   "pos": "verb",
+   "role": "留下（leave 的过去式；leave behind 留下）",
+   "scene": "",
+   "links": []
+  },
+  "behind": {
+   "pos": "adv",
+   "role": "（leave behind 留下）",
+   "scene": "",
+   "links": []
+  },
+  "moreJ": {
+   "pos": "pron",
+   "role": "（more than 不只是）",
+   "scene": "",
+   "links": []
+  },
+  "thanJ": {
+   "pos": "prep",
+   "role": "（more than 不只是）",
+   "scene": "",
+   "links": []
+  },
+  "just": {
+   "pos": "adv",
+   "role": "仅仅",
+   "scene": "",
+   "links": []
+  },
+  "a": {
+   "pos": "det",
+   "role": "一（个、场）",
+   "scene": "",
+   "links": []
+  },
+  "huge": {
+   "pos": "adj",
+   "role": "巨大的",
+   "scene": "",
+   "links": []
+  },
+  "collection": {
+   "pos": "noun",
+   "role": "收藏；收集起来的东西",
+   "scene": "",
+   "links": []
+  },
+  "of": {
+   "pos": "prep",
+   "role": "……的",
+   "scene": "",
+   "links": []
+  },
+  "seeds": {
+   "pos": "noun",
+   "role": "种子（复数）",
+   "scene": "",
+   "links": []
+  },
+  "his": {
+   "pos": "det",
+   "role": "他的",
+   "scene": "",
+   "links": []
+  },
+  "love": {
+   "pos": "noun",
+   "role": "热爱",
+   "scene": "",
+   "links": []
+  },
+  "forL": {
+   "pos": "prep",
+   "role": "对……（love for 对……的热爱）",
+   "scene": "",
+   "links": []
+  },
+  "job": {
+   "pos": "noun",
+   "role": "工作",
+   "scene": "",
+   "links": []
+  },
+  "and": {
+   "pos": "conj",
+   "role": "和",
+   "scene": "",
+   "links": []
+  },
+  "resN": {
+   "pos": "noun",
+   "role": "研究",
+   "scene": "",
+   "links": []
+  },
+  "lives": {
+   "pos": "verb",
+   "role": "（live on 继续存在）",
+   "scene": "",
+   "links": []
+  },
+  "onL": {
+   "pos": "adv",
+   "role": "（live on 继续存在）",
+   "scene": "",
+   "links": []
+  },
+  "inS": {
+   "pos": "prep",
+   "role": "在……身上",
+   "scene": "",
+   "links": []
+  },
+  "students": {
+   "pos": "noun",
+   "role": "学生（复数）",
+   "scene": "",
+   "links": []
+  },
+  "he": {
+   "pos": "pron",
+   "role": "他",
+   "scene": "",
+   "links": []
+  },
+  "once": {
+   "pos": "adv",
+   "role": "曾经",
+   "scene": "",
+   "links": []
+  },
+  "said": {
+   "pos": "verb",
+   "role": "说（say 的过去式）",
+   "scene": "",
+   "links": []
+  },
+  "my": {
+   "pos": "det",
+   "role": "我的",
+   "scene": "",
+   "links": []
+  },
+  "will": {
+   "pos": "verb",
+   "role": "将会",
+   "scene": "",
+   "links": []
+  },
+  "continue": {
+   "pos": "verb",
+   "role": "继续",
+   "scene": "",
+   "links": []
+  },
+  "onRd": {
+   "pos": "prep",
+   "role": "在……上",
+   "scene": "",
+   "links": []
+  },
+  "the": {
+   "pos": "det",
+   "role": "（特指）",
+   "scene": "",
+   "links": []
+  },
+  "road": {
+   "pos": "noun",
+   "role": "道路",
+   "scene": "",
+   "links": []
+  },
+  "sci": {
+   "pos": "adj",
+   "role": "科学的",
+   "scene": "",
+   "links": []
+  },
+  "expl": {
+   "pos": "noun",
+   "role": "探索",
+   "scene": "",
+   "links": []
+  },
+  "we2": {
+   "pos": "pron",
+   "role": "我们（他和团队）",
+   "scene": "",
+   "links": []
+  },
+  "have": {
+   "pos": "verb",
+   "role": "（have collected 现在完成时）",
+   "scene": "",
+   "links": []
+  },
+  "coll2": {
+   "pos": "verb",
+   "role": "收集（collect 的过去分词）",
+   "scene": "",
+   "links": []
+  },
+  "may": {
+   "pos": "verb",
+   "role": "可能",
+   "scene": "",
+   "links": []
+  },
+  "grow": {
+   "pos": "verb",
+   "role": "生长",
+   "scene": "",
+   "links": []
+  },
+  "hundreds": {
+   "pos": "noun",
+   "role": "好几百（hundreds of）",
+   "scene": "",
+   "links": []
+  },
+  "years": {
+   "pos": "noun",
+   "role": "年（复数）",
+   "scene": "",
+   "links": []
+  },
+  "fromN": {
+   "pos": "prep",
+   "role": "（from now 从现在起）",
+   "scene": "",
+   "links": []
+  },
+  "now": {
+   "pos": "adv",
+   "role": "现在",
+   "scene": "",
+   "links": []
+  }
+ }
+}

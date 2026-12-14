@@ -1,0 +1,7508 @@
+{
+ "p1": {
+  "0": {
+   "w": "Good",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/ɡʊd/",
+   "mean": "好的（用于早晨问好）",
+   "se": "定语",
+   "lk": [
+    [
+     1,
+     "greeting · 问候语"
+    ],
+    [
+     2,
+     "vocative · 呼语"
+    ]
+   ],
+   "ch": "Good morning, everyone! 各位早上好！"
+  },
+  "1": {
+   "w": "morning",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/ˈmɔːnɪŋ/",
+   "mean": "早晨；和 good 连用，意为早上好",
+   "se": "问候语",
+   "lk": [
+    [
+     0,
+     "attribute · 定语"
+    ],
+    [
+     2,
+     "vocative · 呼语"
+    ]
+   ],
+   "ch": "Good morning, everyone! 各位早上好！"
+  },
+  "2": {
+   "w": "everyone",
+   "pos": "pron",
+   "posL": "Pronoun · 代词",
+   "ipa": "/ˈevriwʌn/",
+   "mean": "各位，大家（在场的听众）",
+   "se": "呼语",
+   "lk": [
+    [
+     1,
+     "greeting · 问候语"
+    ],
+    [
+     0,
+     "attribute · 定语"
+    ]
+   ],
+   "ch": "Good morning, everyone! 各位早上好！"
+  },
+  "3": {
+   "w": "Today",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/təˈdeɪ/",
+   "mean": "今天",
+   "se": "时间状语",
+   "lk": [
+    [
+     4,
+     "subject + modal verb · 主语＋情态动词"
+    ],
+    [
+     5,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "4": {
+   "w": "I’d",
+   "pos": "pron",
+   "posL": "Pronoun + modal · 代词＋情态动词",
+   "ipa": "/aɪd/",
+   "mean": "我想……（I would 的缩写）",
+   "se": "主语＋情态动词",
+   "lk": [
+    [
+     5,
+     "predicate · 谓语"
+    ],
+    [
+     6,
+     "infinitive · 不定式"
+    ],
+    [
+     7,
+     "object · 宾语"
+    ]
+   ],
+   "ch": "would like to do sth. 想做某事（语气委婉）",
+   "wb": "I would → I’d"
+  },
+  "5": {
+   "w": "like",
+   "pos": "verb",
+   "posL": "Verb · 动词原形",
+   "ipa": "/laɪk/",
+   "mean": "想，愿意（与 would 连用）",
+   "se": "谓语",
+   "lk": [
+    [
+     4,
+     "subject + modal verb · 主语＋情态动词"
+    ],
+    [
+     7,
+     "object · 宾语",
+     "to talk about my favourite sports event",
+     "宾语"
+    ]
+   ],
+   "ch": "would like to do sth. 想做某事（语气委婉）"
+  },
+  "6": {
+   "w": "to",
+   "pos": "part",
+   "posL": "Infinitive marker · 不定式符号",
+   "ipa": "/tə/",
+   "mean": "引出想做的事，后接 talk",
+   "se": "不定式",
+   "lk": [
+    [
+     5,
+     "predicate · 谓语"
+    ],
+    [
+     7,
+     "object · 宾语"
+    ]
+   ],
+   "ch": "would like to do sth. 想做某事（语气委婉）"
+  },
+  "7": {
+   "w": "talk",
+   "pos": "verb",
+   "posL": "Verb · 动词原形",
+   "ipa": "/tɔːk/",
+   "mean": "谈一谈",
+   "se": "宾语",
+   "lk": [
+    [
+     5,
+     "predicate · 谓语"
+    ],
+    [
+     8,
+     "preposition · 介词"
+    ],
+    [
+     12,
+     "object of a preposition · 介词宾语",
+     "my favourite sports event",
+     "介词宾语"
+    ]
+   ],
+   "ch": "talk about sth. 谈论某事"
+  },
+  "8": {
+   "w": "about",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/əˈbaʊt/",
+   "mean": "关于，引出要谈的话题",
+   "se": "介词",
+   "lk": [
+    [
+     7,
+     "object · 宾语"
+    ],
+    [
+     12,
+     "object of a preposition · 介词宾语",
+     "my favourite sports event",
+     "介词宾语"
+    ]
+   ],
+   "ch": "talk about sth. 谈论某事"
+  },
+  "9": {
+   "w": "my",
+   "pos": "det",
+   "posL": "Possessive determiner · 形容词性物主代词",
+   "ipa": "/maɪ/",
+   "mean": "我的（指演讲者最喜欢的赛事）",
+   "se": "限定词",
+   "lk": [
+    [
+     10,
+     "attribute · 定语"
+    ],
+    [
+     11,
+     "attribute · 定语"
+    ],
+    [
+     12,
+     "object of a preposition · 介词宾语"
+    ]
+   ],
+   "ch": "my favourite sports event 我最喜欢的体育赛事"
+  },
+  "10": {
+   "w": "favourite",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/ˈfeɪvərɪt/",
+   "mean": "最喜欢的",
+   "se": "定语",
+   "lk": [
+    [
+     9,
+     "determiner · 限定词"
+    ],
+    [
+     12,
+     "object of a preposition · 介词宾语",
+     "sports event",
+     "介词宾语"
+    ]
+   ],
+   "ch": "my favourite sports event 我最喜欢的体育赛事",
+   "wb": "favour（喜爱）→ favourite（最喜欢的）"
+  },
+  "11": {
+   "w": "sports",
+   "pos": "noun",
+   "posL": "Noun modifier · 名词作定语",
+   "ipa": "/spɔːts/",
+   "mean": "体育的",
+   "se": "定语",
+   "lk": [
+    [
+     10,
+     "attribute · 定语"
+    ],
+    [
+     12,
+     "object of a preposition · 介词宾语"
+    ]
+   ],
+   "ch": "my favourite sports event 我最喜欢的体育赛事"
+  },
+  "12": {
+   "w": "event",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/ɪˈvent/",
+   "mean": "体育赛事",
+   "se": "介词宾语",
+   "lk": [
+    [
+     8,
+     "preposition · 介词"
+    ],
+    [
+     9,
+     "determiner · 限定词"
+    ],
+    [
+     10,
+     "attribute · 定语"
+    ],
+    [
+     11,
+     "attribute · 定语"
+    ]
+   ],
+   "ch": "my favourite sports event 我最喜欢的体育赛事"
+  },
+  "13": {
+   "w": "Actually",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/ˈæktʃuəli/",
+   "mean": "其实（接下来要把说法讲得更准确）",
+   "se": "状语",
+   "lk": [
+    [
+     20,
+     "subject · 主语"
+    ],
+    [
+     21,
+     "predicate · 谓语"
+    ],
+    [
+     23,
+     "object · 宾语",
+     "two events",
+     "宾语"
+    ]
+   ]
+  },
+  "14": {
+   "w": "when",
+   "pos": "conj",
+   "posL": "Conjunction · 连词",
+   "ipa": "/wen/",
+   "mean": "当……的时候",
+   "se": "连词",
+   "lk": [
+    [
+     15,
+     "subject · 主语"
+    ],
+    [
+     16,
+     "predicate · 谓语"
+    ],
+    [
+     21,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "15": {
+   "w": "I",
+   "pos": "pron",
+   "posL": "Pronoun · 代词",
+   "ipa": "/aɪ/",
+   "mean": "我（演讲者）",
+   "se": "主语",
+   "lk": [
+    [
+     14,
+     "conjunction · 连词"
+    ],
+    [
+     16,
+     "predicate · 谓语"
+    ],
+    [
+     18,
+     "object · 宾语",
+     "the word",
+     "宾语"
+    ]
+   ]
+  },
+  "16": {
+   "w": "used",
+   "pos": "verb",
+   "posL": "Past tense · 动词过去式",
+   "ipa": "/juːzd/",
+   "mean": "用了（一个词）",
+   "se": "谓语",
+   "lk": [
+    [
+     15,
+     "subject · 主语"
+    ],
+    [
+     18,
+     "object · 宾语",
+     "the word",
+     "宾语"
+    ],
+    [
+     19,
+     "appositive · 同位语"
+    ]
+   ],
+   "wb": "use → used（过去式，词尾读 /zd/）"
+  },
+  "17": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Definite article · 定冠词",
+   "ipa": "/ðə/",
+   "mean": "这个（下文点明的词）",
+   "se": "冠词",
+   "lk": [
+    [
+     18,
+     "object · 宾语"
+    ],
+    [
+     19,
+     "appositive · 同位语"
+    ]
+   ],
+   "ch": "the word “event” 单词 event"
+  },
+  "18": {
+   "w": "word",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/wɜːd/",
+   "mean": "词，单词",
+   "se": "宾语",
+   "lk": [
+    [
+     16,
+     "predicate · 谓语"
+    ],
+    [
+     17,
+     "article · 冠词"
+    ],
+    [
+     19,
+     "appositive · 同位语"
+    ]
+   ],
+   "ch": "the word “event” 单词 event"
+  },
+  "19": {
+   "w": "event",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/ɪˈvent/",
+   "mean": "“event”这个词（这里指体育赛事）",
+   "se": "同位语",
+   "lk": [
+    [
+     16,
+     "predicate · 谓语"
+    ],
+    [
+     18,
+     "object · 宾语",
+     "the word",
+     "宾语"
+    ]
+   ],
+   "ch": "the word “event” 单词 event"
+  },
+  "20": {
+   "w": "I",
+   "pos": "pron",
+   "posL": "Pronoun · 代词",
+   "ipa": "/aɪ/",
+   "mean": "我（解释自己用词的人）",
+   "se": "主语",
+   "lk": [
+    [
+     21,
+     "predicate · 谓语"
+    ],
+    [
+     23,
+     "object · 宾语",
+     "two events",
+     "宾语"
+    ]
+   ]
+  },
+  "21": {
+   "w": "meant",
+   "pos": "verb",
+   "posL": "Past tense · 动词过去式",
+   "ipa": "/ment/",
+   "mean": "指的是（后面说的两场赛事）",
+   "se": "谓语",
+   "lk": [
+    [
+     20,
+     "subject · 主语"
+    ],
+    [
+     23,
+     "object · 宾语",
+     "two events",
+     "宾语"
+    ]
+   ],
+   "wb": "mean → meant（过去式，元音变为 /e/）"
+  },
+  "22": {
+   "w": "two",
+   "pos": "num",
+   "posL": "Cardinal number · 基数词",
+   "ipa": "/tuː/",
+   "mean": "两场",
+   "se": "定语",
+   "lk": [
+    [
+     21,
+     "predicate · 谓语"
+    ],
+    [
+     23,
+     "object · 宾语"
+    ]
+   ],
+   "ch": "two events 两场赛事"
+  },
+  "23": {
+   "w": "events",
+   "pos": "noun",
+   "posL": "Plural noun · 复数名词",
+   "ipa": "/ɪˈvents/",
+   "mean": "两场赛事，指下文的夏奥会和冬奥会",
+   "se": "宾语",
+   "lk": [
+    [
+     21,
+     "predicate · 谓语"
+    ],
+    [
+     22,
+     "attribute · 定语"
+    ],
+    [
+     27,
+     "appositive · 同位语"
+    ],
+    [
+     32,
+     "appositive · 同位语"
+    ]
+   ],
+   "ch": "two events 两场赛事",
+   "wb": "event + -s → events"
+  },
+  "24": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Definite article · 定冠词",
+   "ipa": "/ðə/",
+   "mean": "那届（2008 年夏奥会）",
+   "se": "冠词",
+   "lk": [
+    [
+     25,
+     "attribute · 定语"
+    ],
+    [
+     26,
+     "attribute · 定语"
+    ],
+    [
+     27,
+     "appositive · 同位语"
+    ]
+   ],
+   "ch": "the 2008 Summer Olympics 2008 年夏季奥运会"
+  },
+  "25": {
+   "w": "2008",
+   "pos": "num",
+   "posL": "Cardinal number · 基数词",
+   "ipa": "two thousand and eight",
+   "mean": "2008 年",
+   "se": "定语",
+   "lk": [
+    [
+     26,
+     "attribute · 定语"
+    ],
+    [
+     27,
+     "appositive · 同位语"
+    ]
+   ],
+   "ch": "the 2008 Summer Olympics 2008 年夏季奥运会"
+  },
+  "26": {
+   "w": "Summer",
+   "pos": "noun",
+   "posL": "Noun modifier · 名词作定语",
+   "ipa": "/ˈsʌmə/",
+   "mean": "夏季（区别于冬季）",
+   "se": "定语",
+   "lk": [
+    [
+     25,
+     "attribute · 定语"
+    ],
+    [
+     27,
+     "appositive · 同位语"
+    ]
+   ],
+   "ch": "the 2008 Summer Olympics 2008 年夏季奥运会"
+  },
+  "27": {
+   "w": "Olympics",
+   "pos": "noun",
+   "posL": "Proper noun · 专有名词",
+   "ipa": "/əˈlɪmpɪks/",
+   "mean": "奥运会（此处指 2008 年夏奥会）",
+   "se": "同位语",
+   "lk": [
+    [
+     23,
+     "object · 宾语"
+    ],
+    [
+     25,
+     "attribute · 定语"
+    ],
+    [
+     26,
+     "attribute · 定语"
+    ]
+   ],
+   "ch": "the 2008 Summer Olympics 2008 年夏季奥运会"
+  },
+  "28": {
+   "w": "and",
+   "pos": "conj",
+   "posL": "Conjunction · 连词",
+   "ipa": "/ænd/",
+   "mean": "和（并列两届奥运会）",
+   "se": "连词",
+   "lk": [
+    [
+     27,
+     "appositive · 同位语",
+     "the 2008 Summer Olympics",
+     "同位语"
+    ],
+    [
+     32,
+     "appositive · 同位语",
+     "the 2022 Winter Olympics",
+     "同位语"
+    ]
+   ]
+  },
+  "29": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Definite article · 定冠词",
+   "ipa": "/ðə/",
+   "mean": "那届（2022 年冬奥会）",
+   "se": "冠词",
+   "lk": [
+    [
+     30,
+     "attribute · 定语"
+    ],
+    [
+     31,
+     "attribute · 定语"
+    ],
+    [
+     32,
+     "appositive · 同位语"
+    ]
+   ],
+   "ch": "the 2022 Winter Olympics 2022 年冬季奥运会"
+  },
+  "30": {
+   "w": "2022",
+   "pos": "num",
+   "posL": "Cardinal number · 基数词",
+   "ipa": "twenty twenty-two",
+   "mean": "2022 年",
+   "se": "定语",
+   "lk": [
+    [
+     31,
+     "attribute · 定语"
+    ],
+    [
+     32,
+     "appositive · 同位语"
+    ]
+   ],
+   "ch": "the 2022 Winter Olympics 2022 年冬季奥运会"
+  },
+  "31": {
+   "w": "Winter",
+   "pos": "noun",
+   "posL": "Noun modifier · 名词作定语",
+   "ipa": "/ˈwɪntə/",
+   "mean": "冬季（区别于夏季）",
+   "se": "定语",
+   "lk": [
+    [
+     30,
+     "attribute · 定语"
+    ],
+    [
+     32,
+     "appositive · 同位语"
+    ]
+   ],
+   "ch": "the 2022 Winter Olympics 2022 年冬季奥运会"
+  },
+  "32": {
+   "w": "Olympics",
+   "pos": "noun",
+   "posL": "Proper noun · 专有名词",
+   "ipa": "/əˈlɪmpɪks/",
+   "mean": "奥运会（此处指 2022 年冬奥会）",
+   "se": "同位语",
+   "lk": [
+    [
+     23,
+     "object · 宾语"
+    ],
+    [
+     30,
+     "attribute · 定语"
+    ],
+    [
+     31,
+     "attribute · 定语"
+    ]
+   ],
+   "ch": "the 2022 Winter Olympics 2022 年冬季奥运会"
+  },
+  "33": {
+   "w": "They",
+   "pos": "pron",
+   "posL": "Pronoun · 代词",
+   "ipa": "/ðeɪ/",
+   "mean": "它们（前文的两届奥运会）",
+   "se": "主语",
+   "lk": [
+    [
+     34,
+     "auxiliary verb · 助动词"
+    ],
+    [
+     35,
+     "predicate · 谓语"
+    ],
+    [
+     23,
+     "referent · 指代对象",
+     "two events",
+     "指代对象"
+    ]
+   ]
+  },
+  "34": {
+   "w": "were",
+   "pos": "aux",
+   "posL": "Auxiliary verb · 助动词",
+   "ipa": "/wɜː/",
+   "mean": "与 held 构成过去时的被动语态，表示两届赛事被举办",
+   "se": "助动词",
+   "lk": [
+    [
+     33,
+     "subject · 主语"
+    ],
+    [
+     35,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "were held in Beijing 在北京举办",
+   "wb": "be → were（与复数主语连用的过去式）"
+  },
+  "35": {
+   "w": "held",
+   "pos": "verb",
+   "posL": "Past participle · 过去分词",
+   "ipa": "/held/",
+   "mean": "举办（赛事）",
+   "se": "谓语",
+   "lk": [
+    [
+     33,
+     "subject · 主语"
+    ],
+    [
+     34,
+     "auxiliary verb · 助动词"
+    ],
+    [
+     36,
+     "preposition · 介词"
+    ],
+    [
+     37,
+     "object of a preposition + article · 介词宾语＋冠词"
+    ]
+   ],
+   "ch": "were held in Beijing 在北京举办",
+   "wb": "hold → held → held（原形、过去式、过去分词）"
+  },
+  "36": {
+   "w": "in",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/ɪn/",
+   "mean": "在（北京），引出举办地点",
+   "se": "介词",
+   "lk": [
+    [
+     35,
+     "predicate · 谓语",
+     "were held",
+     "谓语"
+    ],
+    [
+     37,
+     "object of a preposition + article · 介词宾语＋冠词"
+    ]
+   ],
+   "ch": "in Beijing 在北京"
+  },
+  "37": {
+   "w": "Beijing—the",
+   "pos": "noun",
+   "posL": "Proper noun + article · 地名＋冠词",
+   "ipa": "/ˌbeɪˈdʒɪŋ ðə/",
+   "mean": "北京；破折号后用 the 引出对北京的说明",
+   "se": "介词宾语＋冠词",
+   "lk": [
+    [
+     36,
+     "preposition · 介词"
+    ],
+    [
+     38,
+     "attribute · 定语"
+    ],
+    [
+     39,
+     "appositive · 同位语"
+    ]
+   ],
+   "ch": "in Beijing 在北京"
+  },
+  "38": {
+   "w": "first",
+   "pos": "num",
+   "posL": "Ordinal number · 序数词",
+   "ipa": "/fɜːst/",
+   "mean": "第一座（既办过夏奥会又办过冬奥会的城市）",
+   "se": "定语",
+   "lk": [
+    [
+     39,
+     "appositive · 同位语"
+    ],
+    [
+     40,
+     "adverbial · 状语"
+    ],
+    [
+     42,
+     "attribute · 定语",
+     "to host",
+     "定语"
+    ]
+   ],
+   "ch": "the first city ever to host … 有史以来第一座主办……的城市",
+   "wb": "one → first（序数词）"
+  },
+  "39": {
+   "w": "city",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/ˈsɪti/",
+   "mean": "城市（指前面的北京）",
+   "se": "同位语",
+   "lk": [
+    [
+     37,
+     "object of a preposition + article · 介词宾语＋冠词"
+    ],
+    [
+     38,
+     "attribute · 定语"
+    ],
+    [
+     42,
+     "attribute · 定语",
+     "to host",
+     "定语"
+    ]
+   ],
+   "ch": "the first city ever to host … 有史以来第一座主办……的城市"
+  },
+  "40": {
+   "w": "ever",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/ˈevə/",
+   "mean": "有史以来（修饰 to host 所说的主办经历）",
+   "se": "状语",
+   "lk": [
+    [
+     38,
+     "attribute · 定语"
+    ],
+    [
+     39,
+     "appositive · 同位语"
+    ],
+    [
+     42,
+     "attribute · 定语",
+     "to host",
+     "定语"
+    ]
+   ],
+   "ch": "the first city ever to host … 有史以来第一座主办……的城市"
+  },
+  "41": {
+   "w": "to",
+   "pos": "part",
+   "posL": "Infinitive marker · 不定式符号",
+   "ipa": "/tə/",
+   "mean": "引出说明这座城市做过什么的不定式",
+   "se": "不定式",
+   "lk": [
+    [
+     38,
+     "attribute · 定语"
+    ],
+    [
+     39,
+     "appositive · 同位语"
+    ],
+    [
+     42,
+     "attribute · 定语"
+    ]
+   ],
+   "ch": "the first city ever to host … 有史以来第一座主办……的城市"
+  },
+  "42": {
+   "w": "host",
+   "pos": "verb",
+   "posL": "Verb · 动词原形",
+   "ipa": "/həʊst/",
+   "mean": "主办，承办",
+   "se": "定语",
+   "lk": [
+    [
+     39,
+     "appositive · 同位语"
+    ],
+    [
+     41,
+     "infinitive · 不定式"
+    ],
+    [
+     48,
+     "object · 宾语",
+     "both the Summer and the Winter Olympics",
+     "宾语"
+    ]
+   ],
+   "ch": "the first city ever to host … 有史以来第一座主办……的城市"
+  },
+  "43": {
+   "w": "both",
+   "pos": "conj",
+   "posL": "Correlative conjunction marker · 关联连词标记",
+   "ipa": "/bəʊθ/",
+   "mean": "两者都，夏奥会和冬奥会都包括",
+   "se": "连词",
+   "lk": [
+    [
+     45,
+     "object · 宾语"
+    ],
+    [
+     46,
+     "conjunction · 连词"
+    ],
+    [
+     48,
+     "attribute · 定语"
+    ],
+    [
+     49,
+     "object · 宾语"
+    ]
+   ],
+   "ch": "both … and … ……和……两者都"
+  },
+  "44": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Definite article · 定冠词",
+   "ipa": "/ðə/",
+   "mean": "特指夏季奥运会",
+   "se": "冠词",
+   "lk": [
+    [
+     45,
+     "object · 宾语"
+    ],
+    [
+     49,
+     "object · 宾语"
+    ]
+   ],
+   "ch": "both … and … ……和……两者都"
+  },
+  "45": {
+   "w": "Summer",
+   "pos": "noun",
+   "posL": "Noun modifier · 名词作定语",
+   "ipa": "/ˈsʌmə/",
+   "mean": "夏季奥运会（the Summer 后省略 Olympics）",
+   "se": "宾语",
+   "lk": [
+    [
+     43,
+     "conjunction · 连词"
+    ],
+    [
+     46,
+     "conjunction · 连词"
+    ],
+    [
+     48,
+     "attribute · 定语"
+    ],
+    [
+     49,
+     "object · 宾语",
+     "the Winter Olympics",
+     "宾语"
+    ],
+    [
+     44,
+     "article · 冠词"
+    ]
+   ],
+   "ch": "both … and … ……和……两者都"
+  },
+  "46": {
+   "w": "and",
+   "pos": "conj",
+   "posL": "Conjunction · 连词",
+   "ipa": "/ænd/",
+   "mean": "和，与 both 呼应",
+   "se": "连词",
+   "lk": [
+    [
+     43,
+     "conjunction · 连词"
+    ],
+    [
+     45,
+     "object · 宾语",
+     "the Summer",
+     "宾语"
+    ],
+    [
+     48,
+     "attribute · 定语"
+    ],
+    [
+     49,
+     "object · 宾语",
+     "the Winter Olympics",
+     "宾语"
+    ]
+   ],
+   "ch": "both … and … ……和……两者都"
+  },
+  "47": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Definite article · 定冠词",
+   "ipa": "/ðə/",
+   "mean": "特指冬季奥运会",
+   "se": "冠词",
+   "lk": [
+    [
+     48,
+     "attribute · 定语"
+    ],
+    [
+     49,
+     "object · 宾语"
+    ]
+   ],
+   "ch": "both … and … ……和……两者都"
+  },
+  "48": {
+   "w": "Winter",
+   "pos": "noun",
+   "posL": "Noun modifier · 名词作定语",
+   "ipa": "/ˈwɪntə/",
+   "mean": "冬季",
+   "se": "定语",
+   "lk": [
+    [
+     45,
+     "object · 宾语"
+    ],
+    [
+     49,
+     "object · 宾语"
+    ]
+   ],
+   "ch": "both … and … ……和……两者都"
+  },
+  "49": {
+   "w": "Olympics",
+   "pos": "noun",
+   "posL": "Proper noun · 专有名词",
+   "ipa": "/əˈlɪmpɪks/",
+   "mean": "奥运会",
+   "se": "宾语",
+   "lk": [
+    [
+     42,
+     "attribute · 定语"
+    ],
+    [
+     43,
+     "conjunction · 连词"
+    ],
+    [
+     45,
+     "object · 宾语"
+    ],
+    [
+     48,
+     "attribute · 定语"
+    ]
+   ],
+   "ch": "both … and … ……和……两者都"
+  }
+ },
+ "p2": {
+  "0": {
+   "w": "The",
+   "pos": "det",
+   "posL": "Definite article · 定冠词",
+   "ipa": "/ðə/",
+   "mean": "特指两届中时间最近的那一届",
+   "se": "冠词",
+   "lk": [
+    [
+     1,
+     "adverbial · 状语"
+    ],
+    [
+     2,
+     "subject · 主语"
+    ],
+    [
+     3,
+     "linking verb · 系动词"
+    ]
+   ],
+   "ch": "the most recent 最近的那一届"
+  },
+  "1": {
+   "w": "most",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/məʊst/",
+   "mean": "最（构成 recent 的最高级）",
+   "se": "状语",
+   "lk": [
+    [
+     0,
+     "article · 冠词"
+    ],
+    [
+     2,
+     "subject · 主语"
+    ]
+   ],
+   "ch": "the most recent 最近的那一届"
+  },
+  "2": {
+   "w": "recent",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/ˈriːsənt/",
+   "mean": "最近的（省略了 event）",
+   "se": "主语",
+   "lk": [
+    [
+     0,
+     "article · 冠词"
+    ],
+    [
+     1,
+     "adverbial · 状语"
+    ],
+    [
+     3,
+     "linking verb · 系动词"
+    ]
+   ],
+   "ch": "the most recent 最近的那一届",
+   "wb": "recent → more recent → most recent"
+  },
+  "3": {
+   "w": "was",
+   "pos": "verb",
+   "posL": "Be · be 动词",
+   "ipa": "/wɒz/",
+   "mean": "是，指最近的一届是冬奥会",
+   "se": "系动词",
+   "lk": [
+    [
+     2,
+     "subject · 主语",
+     "The most recent",
+     "主语"
+    ],
+    [
+     7,
+     "predicative · 表语",
+     "the 2022 Winter Olympics",
+     "表语"
+    ]
+   ]
+  },
+  "4": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Definite article · 定冠词",
+   "ipa": "/ðə/",
+   "mean": "那届（2022 年冬奥会）",
+   "se": "冠词",
+   "lk": [
+    [
+     5,
+     "attribute · 定语"
+    ],
+    [
+     6,
+     "attribute · 定语"
+    ],
+    [
+     7,
+     "predicative · 表语"
+    ]
+   ],
+   "ch": "the 2022 Winter Olympics 2022 年冬季奥运会"
+  },
+  "5": {
+   "w": "2022",
+   "pos": "num",
+   "posL": "Cardinal number · 基数词",
+   "ipa": "twenty twenty-two",
+   "mean": "2022 年",
+   "se": "定语",
+   "lk": [
+    [
+     6,
+     "attribute · 定语"
+    ],
+    [
+     7,
+     "predicative · 表语"
+    ]
+   ],
+   "ch": "the 2022 Winter Olympics 2022 年冬季奥运会"
+  },
+  "6": {
+   "w": "Winter",
+   "pos": "noun",
+   "posL": "Noun modifier · 名词作定语",
+   "ipa": "/ˈwɪntə/",
+   "mean": "冬季",
+   "se": "定语",
+   "lk": [
+    [
+     5,
+     "attribute · 定语"
+    ],
+    [
+     7,
+     "predicative · 表语"
+    ]
+   ],
+   "ch": "the 2022 Winter Olympics 2022 年冬季奥运会"
+  },
+  "7": {
+   "w": "Olympics",
+   "pos": "noun",
+   "posL": "Proper noun · 专有名词",
+   "ipa": "/əˈlɪmpɪks/",
+   "mean": "奥运会（此处指冬奥会）",
+   "se": "表语",
+   "lk": [
+    [
+     3,
+     "linking verb · 系动词"
+    ],
+    [
+     5,
+     "attribute · 定语"
+    ],
+    [
+     6,
+     "attribute · 定语"
+    ]
+   ],
+   "ch": "the 2022 Winter Olympics 2022 年冬季奥运会"
+  },
+  "8": {
+   "w": "A",
+   "pos": "det",
+   "posL": "Indefinite article · 不定冠词",
+   "ipa": "/ə/",
+   "mean": "一（和 total of 连用，表示总计）",
+   "se": "冠词",
+   "lk": [
+    [
+     9,
+     "subject · 主语"
+    ],
+    [
+     10,
+     "preposition · 介词"
+    ]
+   ],
+   "ch": "a total of … 总共……"
+  },
+  "9": {
+   "w": "total",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/ˈtəʊtl/",
+   "mean": "总数；a total of 表示总计",
+   "se": "主语",
+   "lk": [
+    [
+     8,
+     "article · 冠词"
+    ],
+    [
+     10,
+     "preposition · 介词"
+    ],
+    [
+     13,
+     "object of a preposition · 介词宾语",
+     "nearly 2,900 athletes",
+     "介词宾语"
+    ]
+   ],
+   "ch": "a total of … 总共……"
+  },
+  "10": {
+   "w": "of",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/əv/",
+   "mean": "引出所统计的运动员及人数",
+   "se": "介词",
+   "lk": [
+    [
+     9,
+     "subject · 主语",
+     "A total",
+     "主语"
+    ],
+    [
+     13,
+     "object of a preposition · 介词宾语",
+     "nearly 2,900 athletes",
+     "介词宾语"
+    ]
+   ],
+   "ch": "a total of … 总共……"
+  },
+  "11": {
+   "w": "nearly",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/ˈnɪəli/",
+   "mean": "将近（略少于 2,900）",
+   "se": "状语",
+   "lk": [
+    [
+     12,
+     "attribute · 定语"
+    ],
+    [
+     13,
+     "object of a preposition · 介词宾语"
+    ]
+   ],
+   "ch": "nearly 2,900 athletes 将近 2,900 名运动员"
+  },
+  "12": {
+   "w": "2,900",
+   "pos": "num",
+   "posL": "Cardinal number · 基数词",
+   "ipa": "two thousand nine hundred",
+   "mean": "两千九百名",
+   "se": "定语",
+   "lk": [
+    [
+     11,
+     "adverbial · 状语"
+    ],
+    [
+     13,
+     "object of a preposition · 介词宾语"
+    ]
+   ],
+   "ch": "nearly 2,900 athletes 将近 2,900 名运动员"
+  },
+  "13": {
+   "w": "athletes",
+   "pos": "noun",
+   "posL": "Plural noun · 复数名词",
+   "ipa": "/ˈæθliːts/",
+   "mean": "运动员",
+   "se": "介词宾语",
+   "lk": [
+    [
+     10,
+     "preposition · 介词"
+    ],
+    [
+     11,
+     "adverbial · 状语"
+    ],
+    [
+     12,
+     "attribute · 定语"
+    ],
+    [
+     14,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "nearly 2,900 athletes 将近 2,900 名运动员",
+   "wb": "athlete + -s → athletes"
+  },
+  "14": {
+   "w": "attended",
+   "pos": "verb",
+   "posL": "Past tense · 动词过去式",
+   "ipa": "/əˈtendɪd/",
+   "mean": "到场参加了冬奥会",
+   "se": "谓语",
+   "lk": [
+    [
+     13,
+     "subject · 主语",
+     "A total of nearly 2,900 athletes",
+     "主语"
+    ],
+    [
+     15,
+     "conjunction · 连词"
+    ],
+    [
+     16,
+     "predicate · 谓语"
+    ]
+   ],
+   "wb": "attend + -ed → attended（词尾读 /ɪd/）"
+  },
+  "15": {
+   "w": "and",
+   "pos": "conj",
+   "posL": "Conjunction · 连词",
+   "ipa": "/ænd/",
+   "mean": "并且（并列参加和参赛两个动作）",
+   "se": "连词",
+   "lk": [
+    [
+     14,
+     "predicate · 谓语"
+    ],
+    [
+     16,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "16": {
+   "w": "competed",
+   "pos": "verb",
+   "posL": "Past tense · 动词过去式",
+   "ipa": "/kəmˈpiːtɪd/",
+   "mean": "参加比赛",
+   "se": "谓语",
+   "lk": [
+    [
+     13,
+     "subject · 主语",
+     "A total of nearly 2,900 athletes",
+     "主语"
+    ],
+    [
+     17,
+     "preposition · 介词"
+    ],
+    [
+     19,
+     "object of a preposition · 介词宾语",
+     "109 events",
+     "介词宾语"
+    ]
+   ],
+   "ch": "compete in … 参加……比赛",
+   "wb": "compete → competed（过去式，词尾读 /ɪd/）"
+  },
+  "17": {
+   "w": "in",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/ɪn/",
+   "mean": "在……项目中参赛",
+   "se": "介词",
+   "lk": [
+    [
+     16,
+     "predicate · 谓语"
+    ],
+    [
+     19,
+     "object of a preposition · 介词宾语",
+     "109 events",
+     "介词宾语"
+    ]
+   ],
+   "ch": "compete in … 参加……比赛"
+  },
+  "18": {
+   "w": "109",
+   "pos": "num",
+   "posL": "Cardinal number · 基数词",
+   "ipa": "one hundred and nine",
+   "mean": "一百零九个",
+   "se": "定语",
+   "lk": [
+    [
+     17,
+     "preposition · 介词"
+    ],
+    [
+     19,
+     "object of a preposition · 介词宾语"
+    ]
+   ],
+   "ch": "109 events 109 个比赛小项"
+  },
+  "19": {
+   "w": "events",
+   "pos": "noun",
+   "posL": "Plural noun · 复数名词",
+   "ipa": "/ɪˈvents/",
+   "mean": "比赛小项（共 109 个）",
+   "se": "介词宾语",
+   "lk": [
+    [
+     17,
+     "preposition · 介词"
+    ],
+    [
+     18,
+     "attribute · 定语"
+    ],
+    [
+     20,
+     "preposition · 介词"
+    ],
+    [
+     24,
+     "object of a preposition · 介词宾语"
+    ]
+   ],
+   "ch": "109 events 109 个比赛小项"
+  },
+  "20": {
+   "w": "in",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/ɪn/",
+   "mean": "分属（七项冬季运动）",
+   "se": "介词",
+   "lk": [
+    [
+     19,
+     "object of a preposition · 介词宾语",
+     "109 events",
+     "介词宾语"
+    ],
+    [
+     24,
+     "object of a preposition · 介词宾语",
+     "seven Olympic winter sports",
+     "介词宾语"
+    ]
+   ],
+   "ch": "in seven Olympic winter sports 分属七个奥运冬季运动大项"
+  },
+  "21": {
+   "w": "seven",
+   "pos": "num",
+   "posL": "Cardinal number · 基数词",
+   "ipa": "/ˈsevn/",
+   "mean": "七项",
+   "se": "定语",
+   "lk": [
+    [
+     22,
+     "attribute · 定语"
+    ],
+    [
+     23,
+     "attribute · 定语"
+    ],
+    [
+     24,
+     "object of a preposition · 介词宾语"
+    ]
+   ],
+   "ch": "in seven Olympic winter sports 分属七个奥运冬季运动大项"
+  },
+  "22": {
+   "w": "Olympic",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/əˈlɪmpɪk/",
+   "mean": "奥运会的",
+   "se": "定语",
+   "lk": [
+    [
+     21,
+     "attribute · 定语"
+    ],
+    [
+     23,
+     "attribute · 定语"
+    ],
+    [
+     24,
+     "object of a preposition · 介词宾语"
+    ]
+   ],
+   "ch": "in seven Olympic winter sports 分属七个奥运冬季运动大项"
+  },
+  "23": {
+   "w": "winter",
+   "pos": "noun",
+   "posL": "Noun modifier · 名词作定语",
+   "ipa": "/ˈwɪntə/",
+   "mean": "冬季的",
+   "se": "定语",
+   "lk": [
+    [
+     21,
+     "attribute · 定语"
+    ],
+    [
+     22,
+     "attribute · 定语"
+    ],
+    [
+     24,
+     "object of a preposition · 介词宾语"
+    ]
+   ],
+   "ch": "in seven Olympic winter sports 分属七个奥运冬季运动大项"
+  },
+  "24": {
+   "w": "sports",
+   "pos": "noun",
+   "posL": "Plural noun · 复数名词",
+   "ipa": "/spɔːts/",
+   "mean": "运动大项（下设各个比赛小项）",
+   "se": "介词宾语",
+   "lk": [
+    [
+     19,
+     "object of a preposition · 介词宾语"
+    ],
+    [
+     20,
+     "preposition · 介词"
+    ],
+    [
+     21,
+     "attribute · 定语"
+    ],
+    [
+     23,
+     "attribute · 定语"
+    ]
+   ],
+   "ch": "in seven Olympic winter sports 分属七个奥运冬季运动大项"
+  },
+  "25": {
+   "w": "There",
+   "pos": "pron",
+   "posL": "Existential there · 存在句形式主语",
+   "ipa": "/ðeə/",
+   "mean": "引出有哪些精彩时刻；本身不表示地点",
+   "se": "引导词",
+   "lk": [
+    [
+     26,
+     "predicate · 谓语"
+    ],
+    [
+     29,
+     "subject · 主语",
+     "many exciting moments",
+     "主语"
+    ]
+   ],
+   "ch": "there were … 当时有……"
+  },
+  "26": {
+   "w": "were",
+   "pos": "verb",
+   "posL": "Be · be 动词",
+   "ipa": "/wɜː/",
+   "mean": "有（与后面的复数 moments 呼应）",
+   "se": "谓语",
+   "lk": [
+    [
+     25,
+     "introductory word · 引导词"
+    ],
+    [
+     29,
+     "subject · 主语",
+     "many exciting moments",
+     "主语"
+    ]
+   ],
+   "ch": "there were … 当时有……"
+  },
+  "27": {
+   "w": "many",
+   "pos": "det",
+   "posL": "Quantifier · 数量限定词",
+   "ipa": "/ˈmeni/",
+   "mean": "许多",
+   "se": "限定词",
+   "lk": [
+    [
+     28,
+     "attribute · 定语"
+    ],
+    [
+     29,
+     "subject · 主语"
+    ]
+   ],
+   "ch": "many exciting moments 许多激动人心的时刻"
+  },
+  "28": {
+   "w": "exciting",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/ɪkˈsaɪtɪŋ/",
+   "mean": "令人激动的",
+   "se": "定语",
+   "lk": [
+    [
+     27,
+     "determiner · 限定词"
+    ],
+    [
+     29,
+     "subject · 主语"
+    ]
+   ],
+   "ch": "many exciting moments 许多激动人心的时刻",
+   "wb": "excite → exciting（令人激动的）"
+  },
+  "29": {
+   "w": "moments",
+   "pos": "noun",
+   "posL": "Plural noun · 复数名词",
+   "ipa": "/ˈməʊmənts/",
+   "mean": "时刻，瞬间",
+   "se": "主语",
+   "lk": [
+    [
+     25,
+     "introductory word · 引导词"
+    ],
+    [
+     26,
+     "predicate · 谓语"
+    ],
+    [
+     27,
+     "determiner · 限定词"
+    ],
+    [
+     28,
+     "attribute · 定语"
+    ]
+   ],
+   "ch": "many exciting moments 许多激动人心的时刻"
+  },
+  "30": {
+   "w": "Nearly",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/ˈnɪəli/",
+   "mean": "几乎（指观众遍及世界各地）",
+   "se": "状语",
+   "lk": [
+    [
+     33,
+     "subject · 主语",
+     "the whole world",
+     "主语"
+    ],
+    [
+     34,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "nearly the whole world 几乎全世界的人"
+  },
+  "31": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Definite article · 定冠词",
+   "ipa": "/ðə/",
+   "mean": "特指整个世界",
+   "se": "冠词",
+   "lk": [
+    [
+     32,
+     "attribute · 定语"
+    ],
+    [
+     33,
+     "subject · 主语"
+    ]
+   ],
+   "ch": "nearly the whole world 几乎全世界的人"
+  },
+  "32": {
+   "w": "whole",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/həʊl/",
+   "mean": "整个的",
+   "se": "定语",
+   "lk": [
+    [
+     31,
+     "article · 冠词"
+    ],
+    [
+     33,
+     "subject · 主语"
+    ]
+   ],
+   "ch": "nearly the whole world 几乎全世界的人"
+  },
+  "33": {
+   "w": "world",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/wɜːld/",
+   "mean": "全世界的人（这里指观众）",
+   "se": "主语",
+   "lk": [
+    [
+     30,
+     "adverbial · 状语"
+    ],
+    [
+     32,
+     "attribute · 定语"
+    ],
+    [
+     34,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "nearly the whole world 几乎全世界的人"
+  },
+  "34": {
+   "w": "watched",
+   "pos": "verb",
+   "posL": "Past tense · 动词过去式",
+   "ipa": "/wɒtʃt/",
+   "mean": "观看了比赛",
+   "se": "谓语",
+   "lk": [
+    [
+     33,
+     "subject · 主语",
+     "the whole world",
+     "主语"
+    ],
+    [
+     38,
+     "object · 宾语",
+     "the fantastic figure skating and ski jumping competitions",
+     "宾语"
+    ]
+   ],
+   "wb": "watch + -ed → watched（词尾读 /t/）"
+  },
+  "35": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Definite article · 定冠词",
+   "ipa": "/ðə/",
+   "mean": "特指下文的两类比赛",
+   "se": "冠词",
+   "lk": [
+    [
+     36,
+     "attribute · 定语"
+    ],
+    [
+     42,
+     "object · 宾语"
+    ]
+   ]
+  },
+  "36": {
+   "w": "fantastic",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/fænˈtæstɪk/",
+   "mean": "精彩极了的",
+   "se": "定语",
+   "lk": [
+    [
+     42,
+     "object · 宾语",
+     "figure skating and ski jumping competitions",
+     "宾语"
+    ]
+   ]
+  },
+  "37": {
+   "w": "figure",
+   "pos": "noun",
+   "posL": "Noun modifier · 名词作定语",
+   "ipa": "/ˈfɪɡə/",
+   "mean": "花样（与 skating 合指花样滑冰）",
+   "se": "定语",
+   "lk": [
+    [
+     38,
+     "attribute · 定语",
+     "figure skating",
+     "定语"
+    ],
+    [
+     42,
+     "object · 宾语"
+    ]
+   ],
+   "ch": "figure skating 花样滑冰"
+  },
+  "38": {
+   "w": "skating",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/ˈskeɪtɪŋ/",
+   "mean": "滑冰（这里是花样滑冰）",
+   "se": "定语",
+   "lk": [
+    [
+     37,
+     "attribute · 定语"
+    ],
+    [
+     39,
+     "conjunction · 连词"
+    ],
+    [
+     42,
+     "object · 宾语"
+    ]
+   ],
+   "ch": "figure skating 花样滑冰",
+   "wb": "skate 去 e 加 -ing → skating"
+  },
+  "39": {
+   "w": "and",
+   "pos": "conj",
+   "posL": "Conjunction · 连词",
+   "ipa": "/ænd/",
+   "mean": "和（连接两个比赛项目）",
+   "se": "连词",
+   "lk": [
+    [
+     38,
+     "attribute · 定语",
+     "figure skating",
+     "定语"
+    ],
+    [
+     41,
+     "attribute · 定语",
+     "ski jumping",
+     "定语"
+    ]
+   ]
+  },
+  "40": {
+   "w": "ski",
+   "pos": "noun",
+   "posL": "Noun modifier · 名词作定语",
+   "ipa": "/skiː/",
+   "mean": "滑雪板；ski jumping 指跳台滑雪",
+   "se": "定语",
+   "lk": [
+    [
+     41,
+     "attribute · 定语"
+    ],
+    [
+     42,
+     "object · 宾语"
+    ]
+   ],
+   "ch": "ski jumping 跳台滑雪"
+  },
+  "41": {
+   "w": "jumping",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/ˈdʒʌmpɪŋ/",
+   "mean": "跳跃（这里是跳台滑雪）",
+   "se": "定语",
+   "lk": [
+    [
+     40,
+     "attribute · 定语"
+    ],
+    [
+     42,
+     "object · 宾语"
+    ]
+   ],
+   "ch": "ski jumping 跳台滑雪",
+   "wb": "jump + -ing → jumping"
+  },
+  "42": {
+   "w": "competitions",
+   "pos": "noun",
+   "posL": "Plural noun · 复数名词",
+   "ipa": "/ˌkɒmpəˈtɪʃənz/",
+   "mean": "比赛（花样滑冰和跳台滑雪）",
+   "se": "宾语",
+   "lk": [
+    [
+     34,
+     "predicate · 谓语"
+    ],
+    [
+     36,
+     "attribute · 定语"
+    ],
+    [
+     38,
+     "attribute · 定语",
+     "figure skating",
+     "定语"
+    ],
+    [
+     41,
+     "attribute · 定语",
+     "ski jumping",
+     "定语"
+    ]
+   ],
+   "wb": "compete（竞赛）→ competition（比赛），复数 competitions"
+  },
+  "43": {
+   "w": "I",
+   "pos": "pron",
+   "posL": "Pronoun · 代词",
+   "ipa": "/aɪ/",
+   "mean": "我（演讲者）",
+   "se": "主语",
+   "lk": [
+    [
+     44,
+     "predicate · 谓语"
+    ],
+    [
+     47,
+     "object · 宾语",
+     "the freestyle skiing",
+     "宾语"
+    ]
+   ]
+  },
+  "44": {
+   "w": "watched",
+   "pos": "verb",
+   "posL": "Past tense · 动词过去式",
+   "ipa": "/wɒtʃt/",
+   "mean": "观看了自由式滑雪",
+   "se": "谓语",
+   "lk": [
+    [
+     43,
+     "subject · 主语"
+    ],
+    [
+     47,
+     "object · 宾语",
+     "the freestyle skiing",
+     "宾语"
+    ]
+   ],
+   "wb": "watch + -ed → watched（词尾读 /t/）"
+  },
+  "45": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Definite article · 定冠词",
+   "ipa": "/ðə/",
+   "mean": "特指这项自由式滑雪比赛",
+   "se": "冠词",
+   "lk": [
+    [
+     46,
+     "attribute · 定语"
+    ],
+    [
+     47,
+     "object · 宾语"
+    ]
+   ],
+   "ch": "freestyle skiing 自由式滑雪"
+  },
+  "46": {
+   "w": "freestyle",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/ˈfriːstaɪl/",
+   "mean": "自由式的",
+   "se": "定语",
+   "lk": [
+    [
+     44,
+     "predicate · 谓语"
+    ],
+    [
+     47,
+     "object · 宾语"
+    ]
+   ],
+   "ch": "freestyle skiing 自由式滑雪",
+   "wb": "free + style → freestyle（自由式）"
+  },
+  "47": {
+   "w": "skiing",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/ˈskiːɪŋ/",
+   "mean": "滑雪（此处指自由式滑雪）",
+   "se": "宾语",
+   "lk": [
+    [
+     44,
+     "predicate · 谓语"
+    ],
+    [
+     45,
+     "article · 冠词"
+    ],
+    [
+     46,
+     "attribute · 定语"
+    ]
+   ],
+   "ch": "freestyle skiing 自由式滑雪",
+   "wb": "ski + -ing → skiing，保留两个 i"
+  },
+  "48": {
+   "w": "and",
+   "pos": "conj",
+   "posL": "Conjunction · 连词",
+   "ipa": "/ænd/",
+   "mean": "而且（从看比赛说到喜欢运动员）",
+   "se": "连词",
+   "lk": [
+    [
+     44,
+     "predicate · 谓语"
+    ],
+    [
+     53,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "49": {
+   "w": "like",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/laɪk/",
+   "mean": "像……一样",
+   "se": "介词",
+   "lk": [
+    [
+     51,
+     "object of a preposition · 介词宾语",
+     "everyone else",
+     "介词宾语"
+    ],
+    [
+     52,
+     "subject · 主语"
+    ],
+    [
+     53,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "like everyone else 像其他人一样"
+  },
+  "50": {
+   "w": "everyone",
+   "pos": "pron",
+   "posL": "Pronoun · 代词",
+   "ipa": "/ˈevriwʌn/",
+   "mean": "每个人；与 else 连用指其他所有人",
+   "se": "介词宾语",
+   "lk": [
+    [
+     49,
+     "preposition · 介词"
+    ],
+    [
+     51,
+     "attribute · 定语"
+    ]
+   ],
+   "ch": "like everyone else 像其他人一样"
+  },
+  "51": {
+   "w": "else",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/els/",
+   "mean": "其他的（放在 everyone 后面）",
+   "se": "定语",
+   "lk": [
+    [
+     49,
+     "preposition · 介词"
+    ],
+    [
+     50,
+     "object of a preposition · 介词宾语"
+    ]
+   ],
+   "ch": "like everyone else 像其他人一样"
+  },
+  "52": {
+   "w": "I",
+   "pos": "pron",
+   "posL": "Pronoun · 代词",
+   "ipa": "/aɪ/",
+   "mean": "我（演讲者）",
+   "se": "主语",
+   "lk": [
+    [
+     51,
+     "adverbial · 状语",
+     "like everyone else",
+     "状语"
+    ],
+    [
+     53,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "53": {
+   "w": "fell",
+   "pos": "verb",
+   "posL": "Past tense · 动词过去式",
+   "ipa": "/fel/",
+   "mean": "开始喜欢上（与 in love with 连用）",
+   "se": "谓语",
+   "lk": [
+    [
+     52,
+     "subject · 主语"
+    ],
+    [
+     55,
+     "prepositional phrase · 介词短语",
+     "in love",
+     "介词短语"
+    ],
+    [
+     56,
+     "preposition · 介词"
+    ],
+    [
+     61,
+     "object of a preposition · 介词宾语"
+    ]
+   ],
+   "ch": "fall in love with … 喜欢上……",
+   "wb": "fall → fell（过去式）"
+  },
+  "54": {
+   "w": "in",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/ɪn/",
+   "mean": "进入喜爱的状态（fell in love 的一部分）",
+   "se": "介词",
+   "lk": [
+    [
+     53,
+     "predicate · 谓语"
+    ],
+    [
+     55,
+     "object of a preposition · 介词宾语"
+    ]
+   ],
+   "ch": "fall in love with … 喜欢上……"
+  },
+  "55": {
+   "w": "love",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/lʌv/",
+   "mean": "喜爱，热爱",
+   "se": "介词宾语",
+   "lk": [
+    [
+     53,
+     "predicate · 谓语"
+    ],
+    [
+     54,
+     "preposition · 介词"
+    ],
+    [
+     56,
+     "preposition · 介词"
+    ],
+    [
+     61,
+     "object of a preposition · 介词宾语"
+    ]
+   ],
+   "ch": "fall in love with … 喜欢上……"
+  },
+  "56": {
+   "w": "with",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/wɪð/",
+   "mean": "引出喜欢上的人",
+   "se": "介词",
+   "lk": [
+    [
+     55,
+     "object of a preposition · 介词宾语",
+     "fell in love",
+     "介词宾语"
+    ],
+    [
+     61,
+     "object of a preposition · 介词宾语",
+     "those brave and talented athletes",
+     "介词宾语"
+    ]
+   ],
+   "ch": "fall in love with … 喜欢上……"
+  },
+  "57": {
+   "w": "those",
+   "pos": "det",
+   "posL": "Demonstrative determiner · 指示限定词",
+   "ipa": "/ðəʊz/",
+   "mean": "那些（运动员）",
+   "se": "限定词",
+   "lk": [
+    [
+     58,
+     "attribute · 定语"
+    ],
+    [
+     60,
+     "attribute · 定语"
+    ],
+    [
+     61,
+     "object of a preposition · 介词宾语"
+    ]
+   ],
+   "ch": "brave and talented athletes 勇敢而有天赋的运动员"
+  },
+  "58": {
+   "w": "brave",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/breɪv/",
+   "mean": "勇敢的",
+   "se": "定语",
+   "lk": [
+    [
+     59,
+     "conjunction · 连词"
+    ],
+    [
+     60,
+     "attribute · 定语"
+    ],
+    [
+     61,
+     "object of a preposition · 介词宾语"
+    ]
+   ],
+   "ch": "brave and talented athletes 勇敢而有天赋的运动员"
+  },
+  "59": {
+   "w": "and",
+   "pos": "conj",
+   "posL": "Conjunction · 连词",
+   "ipa": "/ænd/",
+   "mean": "又（并列运动员的两种品质）",
+   "se": "连词",
+   "lk": [
+    [
+     58,
+     "attribute · 定语"
+    ],
+    [
+     60,
+     "attribute · 定语"
+    ]
+   ],
+   "ch": "brave and talented athletes 勇敢而有天赋的运动员"
+  },
+  "60": {
+   "w": "talented",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/ˈtæləntɪd/",
+   "mean": "有天赋的",
+   "se": "定语",
+   "lk": [
+    [
+     58,
+     "attribute · 定语"
+    ],
+    [
+     59,
+     "conjunction · 连词"
+    ],
+    [
+     61,
+     "object of a preposition · 介词宾语"
+    ]
+   ],
+   "ch": "brave and talented athletes 勇敢而有天赋的运动员",
+   "wb": "talent（天赋）+ -ed → talented（有天赋的）"
+  },
+  "61": {
+   "w": "athletes",
+   "pos": "noun",
+   "posL": "Plural noun · 复数名词",
+   "ipa": "/ˈæθliːts/",
+   "mean": "运动员（演讲者喜爱的选手）",
+   "se": "介词宾语",
+   "lk": [
+    [
+     56,
+     "preposition · 介词"
+    ],
+    [
+     57,
+     "determiner · 限定词"
+    ],
+    [
+     58,
+     "attribute · 定语"
+    ],
+    [
+     60,
+     "attribute · 定语"
+    ]
+   ],
+   "ch": "brave and talented athletes 勇敢而有天赋的运动员",
+   "wb": "athlete + -s → athletes"
+  },
+  "62": {
+   "w": "I",
+   "pos": "pron",
+   "posL": "Pronoun · 代词",
+   "ipa": "/aɪ/",
+   "mean": "我（演讲者）",
+   "se": "主语",
+   "lk": [
+    [
+     63,
+     "adverbial · 状语"
+    ],
+    [
+     64,
+     "linking verb · 系动词"
+    ]
+   ]
+  },
+  "63": {
+   "w": "also",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/ˈɔːlsəʊ/",
+   "mean": "也（还喜欢上了吉祥物）",
+   "se": "状语",
+   "lk": [
+    [
+     62,
+     "subject · 主语"
+    ],
+    [
+     64,
+     "linking verb · 系动词"
+    ]
+   ]
+  },
+  "64": {
+   "w": "became",
+   "pos": "verb",
+   "posL": "Linking verb · 系动词过去式",
+   "ipa": "/bɪˈkeɪm/",
+   "mean": "成了，成为",
+   "se": "系动词",
+   "lk": [
+    [
+     62,
+     "subject · 主语"
+    ],
+    [
+     67,
+     "predicative · 表语",
+     "a huge fan of the mascot",
+     "表语"
+    ]
+   ],
+   "ch": "become a huge fan of … 成为……的铁杆粉丝",
+   "wb": "become → became（过去式）"
+  },
+  "65": {
+   "w": "a",
+   "pos": "det",
+   "posL": "Indefinite article · 不定冠词",
+   "ipa": "/ə/",
+   "mean": "一名（粉丝）",
+   "se": "冠词",
+   "lk": [
+    [
+     66,
+     "attribute · 定语"
+    ],
+    [
+     67,
+     "predicative · 表语"
+    ]
+   ],
+   "ch": "become a huge fan of … 成为……的铁杆粉丝"
+  },
+  "66": {
+   "w": "huge",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/hjuːdʒ/",
+   "mean": "非常热情的，铁杆的（形容粉丝）",
+   "se": "定语",
+   "lk": [
+    [
+     65,
+     "article · 冠词"
+    ],
+    [
+     67,
+     "predicative · 表语"
+    ]
+   ],
+   "ch": "become a huge fan of … 成为……的铁杆粉丝"
+  },
+  "67": {
+   "w": "fan",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/fæn/",
+   "mean": "粉丝，迷",
+   "se": "表语",
+   "lk": [
+    [
+     64,
+     "linking verb · 系动词"
+    ],
+    [
+     66,
+     "attribute · 定语"
+    ],
+    [
+     68,
+     "preposition · 介词"
+    ],
+    [
+     70,
+     "object of a preposition · 介词宾语",
+     "the mascot",
+     "介词宾语"
+    ]
+   ],
+   "ch": "become a huge fan of … 成为……的铁杆粉丝"
+  },
+  "68": {
+   "w": "of",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/əv/",
+   "mean": "引出是谁的粉丝",
+   "se": "介词",
+   "lk": [
+    [
+     67,
+     "predicative · 表语"
+    ],
+    [
+     70,
+     "object of a preposition · 介词宾语",
+     "the mascot",
+     "介词宾语"
+    ]
+   ],
+   "ch": "become a huge fan of … 成为……的铁杆粉丝"
+  },
+  "69": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Definite article · 定冠词",
+   "ipa": "/ðə/",
+   "mean": "特指这届冬奥会的吉祥物",
+   "se": "冠词",
+   "lk": [
+    [
+     70,
+     "object of a preposition · 介词宾语"
+    ],
+    [
+     73,
+     "appositive · 同位语",
+     "Bing Dwen Dwen",
+     "同位语"
+    ]
+   ],
+   "ch": "the mascot, Bing Dwen Dwen 吉祥物冰墩墩"
+  },
+  "70": {
+   "w": "mascot",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/ˈmæskɒt/",
+   "mean": "吉祥物",
+   "se": "介词宾语",
+   "lk": [
+    [
+     68,
+     "preposition · 介词"
+    ],
+    [
+     69,
+     "article · 冠词"
+    ],
+    [
+     73,
+     "appositive · 同位语",
+     "Bing Dwen Dwen",
+     "同位语"
+    ]
+   ],
+   "ch": "the mascot, Bing Dwen Dwen 吉祥物冰墩墩"
+  },
+  "71": {
+   "w": "Bing",
+   "pos": "noun",
+   "posL": "Proper noun · 专有名词",
+   "ipa": "Bīng Dūn Dūn（拼音）",
+   "mean": "冰墩墩（北京冬奥会吉祥物）",
+   "se": "同位语",
+   "lk": [
+    [
+     70,
+     "object of a preposition · 介词宾语",
+     "the mascot",
+     "介词宾语"
+    ]
+   ],
+   "grp": [
+    71,
+    72,
+    73
+   ],
+   "head": "Bing Dwen Dwen"
+  },
+  "72": {
+   "w": "Dwen",
+   "pos": "noun",
+   "posL": "Proper noun · 专有名词",
+   "ipa": "Bīng Dūn Dūn（拼音）",
+   "mean": "冰墩墩（北京冬奥会吉祥物）",
+   "se": "同位语",
+   "lk": [
+    [
+     70,
+     "object of a preposition · 介词宾语",
+     "the mascot",
+     "介词宾语"
+    ]
+   ],
+   "grp": [
+    71,
+    72,
+    73
+   ],
+   "head": "Bing Dwen Dwen"
+  },
+  "73": {
+   "w": "Dwen",
+   "pos": "noun",
+   "posL": "Proper noun · 专有名词",
+   "ipa": "Bīng Dūn Dūn（拼音）",
+   "mean": "冰墩墩（北京冬奥会吉祥物）",
+   "se": "同位语",
+   "lk": [
+    [
+     70,
+     "object of a preposition · 介词宾语",
+     "the mascot",
+     "介词宾语"
+    ]
+   ],
+   "grp": [
+    71,
+    72,
+    73
+   ],
+   "head": "Bing Dwen Dwen"
+  }
+ },
+ "p3": {
+  "0": {
+   "w": "And",
+   "lemma": "and",
+   "pos": "conj",
+   "zh": "而且",
+   "form": "",
+   "posL": "Conjunction · 连词",
+   "roleL": "Linker · 连接上下文",
+   "en": "It moves the speech on from the Winter Games to 2008.",
+   "zh2": "连词“而且、还有”：接着上一段的冬奥会，转到 2008 年的夏奥会。",
+   "lk": [
+    [
+     4,
+     "predicate · 谓语"
+    ]
+   ],
+   "mean": "而且；还有",
+   "se": "连词",
+   "ipa": "/ænd/"
+  },
+  "1": {
+   "w": "we",
+   "lemma": "we",
+   "pos": "pron",
+   "zh": "我们",
+   "form": "",
+   "posL": "Personal Pronoun · 人称代词（主格）",
+   "roleL": "Subject · 主语",
+   "en": "The speaker and everyone listening. She sits at the front corner to watch.",
+   "zh2": "代词“我们”（主语）：演讲的她和听演讲的大家。画面里她坐在左前角看比赛。",
+   "lk": [
+    [
+     2,
+     "modal verb · 情态动词"
+    ],
+    [
+     4,
+     "predicate · 谓语"
+    ]
+   ],
+   "mean": "我们",
+   "se": "主语",
+   "ipa": "/wiː/"
+  },
+  "2": {
+   "w": "shall",
+   "lemma": "shall",
+   "pos": "aux",
+   "zh": "将",
+   "form": "表示将来",
+   "posL": "Auxiliary Verb · 助动词",
+   "roleL": "Predicate · 谓语（助动词部分）",
+   "en": "shall + not + forget: we will not forget.",
+   "zh2": "助动词，和 we 连用构成一般将来时：we shall not forget 我们不会忘记。shall 多和 I / we 连用，语气比 will 更郑重。",
+   "lk": [
+    [
+     1,
+     "subject · 主语"
+    ],
+    [
+     4,
+     "predicate · 谓语"
+    ]
+   ],
+   "mean": "将要（用于 I / we）",
+   "se": "情态动词",
+   "ipa": "/ʃæl/",
+   "ch": "shall not 不会",
+   "wb": "shall not 可以缩写成 shan’t"
+  },
+  "3": {
+   "w": "not",
+   "lemma": "not",
+   "pos": "part",
+   "zh": "不",
+   "form": "",
+   "posL": "Adverb · 副词",
+   "roleL": "Negative · 表示否定",
+   "en": "“shall forget” becomes “shall not forget”.",
+   "zh2": "副词“不”：放在助动词 shall 后面，构成否定 shall not。",
+   "lk": [
+    [
+     2,
+     "modal verb · 情态动词"
+    ],
+    [
+     4,
+     "predicate · 谓语"
+    ]
+   ],
+   "mean": "不",
+   "se": "状语",
+   "ipa": "/nɒt/",
+   "ch": "shall not 不会",
+   "wb": "shall not 可以缩写成 shan’t"
+  },
+  "4": {
+   "w": "forget",
+   "lemma": "forget",
+   "pos": "verb",
+   "zh": "忘记",
+   "form": "",
+   "posL": "Verb (Base) · 动词原形",
+   "roleL": "Predicate · 谓语",
+   "en": "What we will never do: forget these Games.",
+   "zh2": "动词“忘记”：shall not forget 不会忘记，后面接的就是不会忘的东西。",
+   "lk": [
+    [
+     1,
+     "subject · 主语"
+    ],
+    [
+     2,
+     "modal verb · 情态动词"
+    ],
+    [
+     7,
+     "object · 宾语",
+     "achievements"
+    ]
+   ],
+   "mean": "忘记",
+   "se": "谓语",
+   "ipa": "/fəˈɡet/",
+   "ch": "shall not forget 不会忘记"
+  },
+  "5": {
+   "w": "the",
+   "lemma": "the",
+   "pos": "det",
+   "zh": "这些",
+   "form": "",
+   "posL": "Definite Article · 定冠词",
+   "roleL": "Determiner · 限定后面的名词",
+   "en": "These particular achievements.",
+   "zh2": "定冠词“这些”：特指下面要讲的那几项成就。",
+   "lk": [
+    [
+     7,
+     "object · 宾语",
+     "achievements"
+    ]
+   ],
+   "mean": "这些（特指）",
+   "se": "冠词",
+   "ipa": "/ði/"
+  },
+  "6": {
+   "w": "amazing",
+   "lemma": "amazing",
+   "pos": "adj",
+   "zh": "令人惊叹的",
+   "form": "",
+   "posL": "Adjective · 形容词",
+   "roleL": "Attribute · 定语",
+   "en": "So great that it surprises you.",
+   "zh2": "形容词“令人惊叹的”：修饰 achievements。",
+   "lk": [
+    [
+     7,
+     "object · 宾语",
+     "achievements"
+    ]
+   ],
+   "mean": "令人惊叹的",
+   "se": "定语",
+   "ipa": "/əˈmeɪzɪŋ/",
+   "ch": "amazing achievements 令人惊叹的成就",
+   "wb": "amaze（使惊奇）+ -ing → amazing（令人惊叹的）"
+  },
+  "7": {
+   "w": "achievements",
+   "lemma": "achievement",
+   "pos": "noun",
+   "zh": "成就",
+   "form": "名词复数",
+   "posL": "Noun (Plural) · 名词复数",
+   "roleL": "Object · 宾语",
+   "en": "Two empty gold medals float up, waiting to be filled.",
+   "zh2": "名词“成就”（achievement 的复数）：天上浮出两枚空着的金牌，后面每讲完一项就点亮一枚。",
+   "lk": [
+    [
+     4,
+     "predicate · 谓语"
+    ],
+    [
+     6,
+     "attribute · 定语"
+    ],
+    [
+     8,
+     "preposition · 介词"
+    ]
+   ],
+   "mean": "成就",
+   "se": "宾语",
+   "ipa": "/əˈtʃiːvmənts/",
+   "ch": "amazing achievements 令人惊叹的成就",
+   "wb": "achieve（实现）+ -ment → achievement（名词），复数加 -s"
+  },
+  "8": {
+   "w": "in",
+   "lemma": "in",
+   "pos": "prep",
+   "zh": "在……上",
+   "form": "",
+   "posL": "Preposition · 介词",
+   "roleL": "Starts an Attribute · 引出定语",
+   "en": "In which Games: the 2008 Summer Olympics.",
+   "zh2": "介词“在……中”：说明这些成就是在哪届奥运会上取得的。",
+   "lk": [
+    [
+     7,
+     "object · 宾语",
+     "achievements"
+    ],
+    [
+     12,
+     "object of a preposition · 介词宾语",
+     "Olympics"
+    ]
+   ],
+   "mean": "在……中",
+   "se": "介词",
+   "ipa": "/ɪn/",
+   "ch": "in the 2008 Summer Olympics 在 2008 年夏季奥运会上"
+  },
+  "9": {
+   "w": "the",
+   "lemma": "the",
+   "pos": "det",
+   "zh": "那届",
+   "form": "",
+   "posL": "Definite Article · 定冠词",
+   "roleL": "Determiner · 限定后面的名词",
+   "en": "That one Games.",
+   "zh2": "定冠词：特指那一届奥运会。",
+   "lk": [
+    [
+     12,
+     "object of a preposition · 介词宾语",
+     "Olympics"
+    ]
+   ],
+   "mean": "那（特指）",
+   "se": "冠词",
+   "ipa": "/ðə/"
+  },
+  "10": {
+   "w": "2008",
+   "lemma": "2008",
+   "pos": "num",
+   "zh": "2008 年",
+   "form": "",
+   "posL": "Number (Year) · 数词·年份",
+   "roleL": "Attribute · 定语",
+   "en": "The year of the Beijing Summer Games.",
+   "zh2": "年份“2008 年”：作定语，说明是哪一届。",
+   "lk": [
+    [
+     12,
+     "object of a preposition · 介词宾语",
+     "Olympics"
+    ]
+   ],
+   "mean": "2008 年",
+   "se": "定语",
+   "ipa": "two thousand and eight",
+   "ch": "the 2008 Summer Olympics 2008 年夏季奥运会"
+  },
+  "11": {
+   "w": "Summer",
+   "lemma": "Summer",
+   "pos": "noun",
+   "zh": "夏季",
+   "form": "名词作定语",
+   "posL": "Noun as Modifier · 名词作定语",
+   "roleL": "Attribute · 定语",
+   "en": "Summer, not winter: grass and a red running track.",
+   "zh2": "名词“夏季”作定语：夏季奥运会。画面从冰雪换成了草地和红色跑道。",
+   "lk": [
+    [
+     12,
+     "object of a preposition · 介词宾语",
+     "Olympics"
+    ]
+   ],
+   "mean": "夏季（的）",
+   "se": "定语",
+   "ipa": "/ˈsʌmə(r)/",
+   "ch": "Summer Olympics 夏季奥运会"
+  },
+  "12": {
+   "w": "Olympics",
+   "lemma": "Olympics",
+   "pos": "noun",
+   "zh": "奥运会",
+   "form": "",
+   "posL": "Proper Noun · 专有名词",
+   "roleL": "Object of Prep · 介词宾语",
+   "en": "The track rolls out across the whole stage.",
+   "zh2": "专有名词“奥运会”：这里指 2008 年北京夏奥会。跑道从起点一路铺到终点。",
+   "lk": [
+    [
+     8,
+     "preposition · 介词"
+    ],
+    [
+     10,
+     "attribute · 定语"
+    ],
+    [
+     11,
+     "attribute · 定语"
+    ]
+   ],
+   "mean": "奥运会",
+   "se": "介词宾语",
+   "ipa": "/əˈlɪmpɪks/",
+   "ch": "Summer Olympics 夏季奥运会",
+   "wb": "Olympic（奥运会的）+ -s → the Olympics（奥运会）"
+  },
+  "13": {
+   "w": "I",
+   "lemma": "I",
+   "pos": "pron",
+   "zh": "我",
+   "form": "",
+   "posL": "Personal Pronoun · 人称代词（主格）",
+   "roleL": "Subject · 主语",
+   "en": "The speaker herself.",
+   "zh2": "代词“我”（主语）：演讲的她。",
+   "lk": [
+    [
+     14,
+     "predicate · 谓语"
+    ]
+   ],
+   "mean": "我",
+   "se": "主语",
+   "ipa": "/aɪ/"
+  },
+  "14": {
+   "w": "watched",
+   "lemma": "watch",
+   "pos": "verb",
+   "zh": "观看",
+   "form": "watched 是过去式",
+   "posL": "Verb (Past) · 动词过去式",
+   "roleL": "Predicate · 谓语",
+   "en": "She watches with her hands on her cheeks, leaning forward.",
+   "zh2": "过去式动词“观看”（watch 的过去式）：她双手捂脸、身子往前探着看。",
+   "lk": [
+    [
+     13,
+     "subject · 主语"
+    ],
+    [
+     16,
+     "object of a preposition · 介词宾语"
+    ],
+    [
+     17,
+     "conjunction · 连词"
+    ]
+   ],
+   "mean": "观看",
+   "se": "谓语",
+   "ipa": "/wɒtʃt/",
+   "ch": "watch … in wonder 惊奇地看",
+   "wb": "watch + -ed → watched（过去式）"
+  },
+  "15": {
+   "w": "in",
+   "lemma": "in",
+   "pos": "prep",
+   "zh": "带着",
+   "form": "",
+   "posL": "Preposition · 介词",
+   "roleL": "Starts an Adverbial · 引出方式状语",
+   "en": "How she watched: in wonder.",
+   "zh2": "介词：in wonder 意思是“惊奇地”，说明她怎么看。",
+   "lk": [
+    [
+     16,
+     "object of a preposition · 介词宾语"
+    ],
+    [
+     14,
+     "predicate · 谓语"
+    ]
+   ],
+   "mean": "处于（某种状态）",
+   "se": "介词",
+   "ipa": "/ɪn/",
+   "ch": "in wonder 惊奇地"
+  },
+  "16": {
+   "w": "wonder",
+   "lemma": "wonder",
+   "pos": "noun",
+   "zh": "惊奇",
+   "form": "",
+   "posL": "Noun · 名词",
+   "roleL": "Object of Prep · 介词宾语",
+   "en": "She can hardly believe what she sees.",
+   "zh2": "名词“惊奇”：in wonder 惊奇地。画面里她捂着脸。",
+   "lk": [
+    [
+     15,
+     "preposition · 介词"
+    ],
+    [
+     14,
+     "predicate · 谓语"
+    ]
+   ],
+   "mean": "惊奇",
+   "se": "介词宾语",
+   "ipa": "/ˈwʌndə(r)/",
+   "ch": "in wonder 惊奇地",
+   "wb": "wonder + -ful → wonderful（精彩的）"
+  },
+  "17": {
+   "w": "as",
+   "lemma": "as",
+   "pos": "conj",
+   "zh": "当……的时候",
+   "form": "",
+   "posL": "Conjunction · 连词",
+   "roleL": "Clause · 引导时间状语从句",
+   "en": "While she watches, Bolt is running.",
+   "zh2": "连词“当……时”：她看着的同时，博尔特正在跑。",
+   "lk": [
+    [
+     14,
+     "predicate · 谓语"
+    ],
+    [
+     20,
+     "predicate · 谓语"
+    ]
+   ],
+   "mean": "当……时；一边……一边",
+   "se": "连词",
+   "ipa": "/æz/"
+  },
+  "18": {
+   "w": "Usain",
+   "lemma": "Usain",
+   "pos": "noun",
+   "zh": "尤塞恩（名）",
+   "form": "",
+   "posL": "Proper Noun · 专有名词（人名）",
+   "roleL": "Subject · 主语（从句）",
+   "en": "Usain Bolt of Jamaica, yellow and green, lane 4.",
+   "zh2": "人名“尤塞恩·博尔特”（主语）：牙买加短跑运动员，黄背心、绿短裤，跑第 4 道。",
+   "lk": [
+    [
+     20,
+     "predicate · 谓语"
+    ]
+   ],
+   "mean": "尤塞恩·博尔特（牙买加短跑运动员）",
+   "se": "主语",
+   "ipa": "/juːˈseɪn bəʊlt/",
+   "head": "Usain Bolt",
+   "grp": [
+    18,
+    19
+   ]
+  },
+  "19": {
+   "w": "Bolt",
+   "lemma": "Bolt",
+   "pos": "noun",
+   "zh": "博尔特（姓）",
+   "form": "",
+   "posL": "Proper Noun · 专有名词（人名）",
+   "roleL": "Subject · 主语（从句）",
+   "en": "Usain Bolt of Jamaica, yellow and green, lane 4.",
+   "zh2": "人名“尤塞恩·博尔特”（主语）：牙买加短跑运动员，黄背心、绿短裤，跑第 4 道。",
+   "lk": [
+    [
+     20,
+     "predicate · 谓语"
+    ]
+   ],
+   "mean": "尤塞恩·博尔特（牙买加短跑运动员）",
+   "se": "主语",
+   "ipa": "/juːˈseɪn bəʊlt/",
+   "head": "Usain Bolt",
+   "grp": [
+    18,
+    19
+   ]
+  },
+  "20": {
+   "w": "smiled",
+   "lemma": "smile",
+   "pos": "verb",
+   "zh": "笑着（跑）",
+   "form": "smiled 是过去式",
+   "posL": "Verb (Past) · 动词过去式",
+   "roleL": "Predicate · 谓语（从句）",
+   "en": "Twenty metres from the line he turns, smiles and spreads his arms.",
+   "zh2": "过去式动词“微笑”：smiled his way across 意思是“笑着一路跑过”。冲线前他转头笑、张开双臂，提前庆祝。",
+   "lk": [
+    [
+     19,
+     "subject · 主语",
+     "Usain Bolt"
+    ],
+    [
+     22,
+     "object · 宾语"
+    ],
+    [
+     23,
+     "preposition · 介词"
+    ]
+   ],
+   "mean": "微笑；笑着",
+   "se": "谓语",
+   "ipa": "/smaɪld/",
+   "ch": "smile one’s way across … 笑着一路跑过……",
+   "wb": "smile + -d → smiled（过去式）"
+  },
+  "21": {
+   "w": "his",
+   "lemma": "his",
+   "pos": "pron",
+   "zh": "他的",
+   "form": "物主代词",
+   "posL": "Possessive Pronoun · 形容词性物主代词",
+   "roleL": "Attribute · 定语",
+   "en": "Bolt’s own way.",
+   "zh2": "物主代词“他的”：指博尔特。",
+   "lk": [
+    [
+     19,
+     "referent · 指代对象",
+     "Usain Bolt"
+    ],
+    [
+     22,
+     "object · 宾语"
+    ]
+   ],
+   "mean": "他的",
+   "se": "限定词",
+   "ipa": "/hɪz/",
+   "ch": "smile one’s way 笑着一路……"
+  },
+  "22": {
+   "w": "way",
+   "lemma": "way",
+   "pos": "noun",
+   "zh": "路",
+   "form": "smile one’s way 一路笑着",
+   "posL": "Noun · 名词",
+   "roleL": "Object · 宾语（固定搭配）",
+   "en": "His path down the lane: the glowing line behind him.",
+   "zh2": "名词“路”：smile one’s way 笑着一路……。他跑过的那道亮痕就是 his way。",
+   "lk": [
+    [
+     20,
+     "predicate · 谓语"
+    ],
+    [
+     23,
+     "preposition · 介词"
+    ]
+   ],
+   "mean": "路；路线",
+   "se": "宾语",
+   "ipa": "/weɪ/",
+   "ch": "smile one’s way 笑着一路……"
+  },
+  "23": {
+   "w": "across",
+   "lemma": "across",
+   "pos": "prep",
+   "zh": "越过",
+   "form": "",
+   "posL": "Preposition · 空间介词",
+   "roleL": "Starts an Adverbial · 引出地点状语",
+   "en": "From one side of the finish line to the other.",
+   "zh2": "介词“穿过、越过”：亮痕从终点线的这一边穿到那一边。",
+   "lk": [
+    [
+     26,
+     "object of a preposition · 介词宾语",
+     "the finish line"
+    ],
+    [
+     20,
+     "predicate · 谓语"
+    ]
+   ],
+   "mean": "穿过；越过",
+   "se": "介词",
+   "ipa": "/əˈkrɒs/",
+   "ch": "across the finish line 冲过终点线"
+  },
+  "24": {
+   "w": "the",
+   "lemma": "the",
+   "pos": "det",
+   "zh": "这条",
+   "form": "",
+   "posL": "Definite Article · 定冠词",
+   "roleL": "Determiner · 限定后面的名词",
+   "en": "The finish line of this race.",
+   "zh2": "定冠词：特指这场比赛的终点线。",
+   "lk": [
+    [
+     26,
+     "object of a preposition · 介词宾语",
+     "the finish line"
+    ]
+   ],
+   "mean": "那（特指）",
+   "se": "冠词",
+   "ipa": "/ðə/"
+  },
+  "25": {
+   "w": "finish",
+   "lemma": "finish",
+   "pos": "noun",
+   "zh": "终点",
+   "form": "名词作定语",
+   "posL": "Noun as Modifier · 名词作定语",
+   "roleL": "Attribute · 定语",
+   "en": "finish line = the line at the end.",
+   "zh2": "名词作定语：finish line 终点线。",
+   "lk": [
+    [
+     26,
+     "object of a preposition · 介词宾语",
+     "the finish line"
+    ]
+   ],
+   "mean": "终点",
+   "se": "定语",
+   "ipa": "/ˈfɪnɪʃ/",
+   "ch": "finish line 终点线"
+  },
+  "26": {
+   "w": "line",
+   "lemma": "line",
+   "pos": "noun",
+   "zh": "线",
+   "form": "",
+   "posL": "Noun · 名词",
+   "roleL": "Object of Prep · 介词宾语",
+   "en": "The white line with the red tape. The tape breaks as he crosses.",
+   "zh2": "名词“线”：finish line 终点线。白线上拉着红带，他冲过时红带断开。",
+   "lk": [
+    [
+     23,
+     "preposition · 介词"
+    ],
+    [
+     25,
+     "attribute · 定语"
+    ]
+   ],
+   "mean": "线",
+   "se": "介词宾语",
+   "ipa": "/laɪn/",
+   "ch": "finish line 终点线"
+  },
+  "27": {
+   "w": "in",
+   "lemma": "in",
+   "pos": "prep",
+   "zh": "在……比赛中",
+   "form": "",
+   "posL": "Preposition · 介词",
+   "roleL": "Starts an Adverbial · 引出状语",
+   "en": "In which race: the 100 metres.",
+   "zh2": "介词：in the 100 metres 在 100 米比赛中。",
+   "lk": [
+    [
+     30,
+     "object of a preposition · 介词宾语",
+     "the 100 metres"
+    ],
+    [
+     20,
+     "predicate · 谓语"
+    ]
+   ],
+   "mean": "在……中",
+   "se": "介词",
+   "ipa": "/ɪn/",
+   "ch": "in the 100 metres 在 100 米比赛中"
+  },
+  "28": {
+   "w": "the",
+   "lemma": "the",
+   "pos": "det",
+   "zh": "这项",
+   "form": "",
+   "posL": "Definite Article · 定冠词",
+   "roleL": "Determiner · 限定后面的名词",
+   "en": "The 100-metre race.",
+   "zh2": "定冠词：the 100 metres 指 100 米这个项目。",
+   "lk": [
+    [
+     30,
+     "object of a preposition · 介词宾语",
+     "the 100 metres"
+    ]
+   ],
+   "mean": "那（特指）",
+   "se": "冠词",
+   "ipa": "/ðə/"
+  },
+  "29": {
+   "w": "100",
+   "lemma": "100",
+   "pos": "num",
+   "zh": "一百",
+   "form": "",
+   "posL": "Number · 数词",
+   "roleL": "Attribute · 定语",
+   "en": "From the start line to the finish line.",
+   "zh2": "数词“一百”：100 米，就是起跑线到终点线这一整段。",
+   "lk": [
+    [
+     30,
+     "object of a preposition · 介词宾语",
+     "the 100 metres"
+    ]
+   ],
+   "mean": "一百",
+   "se": "定语",
+   "ipa": "one hundred",
+   "ch": "the 100 metres 100 米比赛"
+  },
+  "30": {
+   "w": "metres",
+   "lemma": "metre",
+   "pos": "noun",
+   "zh": "米",
+   "form": "名词复数",
+   "posL": "Noun (Plural) · 名词复数",
+   "roleL": "Object of Prep · 介词宾语",
+   "en": "The whole 100 metres lights up.",
+   "zh2": "名词“米”（metre 的复数）：the 100 metres 这里指 100 米短跑。点它，整段 100 米被扫亮。",
+   "lk": [
+    [
+     27,
+     "preposition · 介词"
+    ],
+    [
+     29,
+     "attribute · 定语"
+    ]
+   ],
+   "mean": "米",
+   "se": "介词宾语",
+   "ipa": "/ˈmiːtəz/",
+   "ch": "the 100 metres 100 米比赛",
+   "wb": "metre + -s → metres（复数）；美式拼写 meter"
+  },
+  "31": {
+   "w": "setting",
+   "lemma": "set",
+   "pos": "verb",
+   "zh": "创造",
+   "form": "setting 是现在分词",
+   "posL": "Verb (-ing) · 现在分词",
+   "roleL": "Adverbial · 伴随状语",
+   "en": "At the same moment he set a new world record.",
+   "zh2": "现在分词“创造”：setting a new world record 作伴随状语，说明冲线的同时创了世界纪录。计时牌停在 9.69 WR，他摆出闪电手势。",
+   "lk": [
+    [
+     20,
+     "predicate · 谓语"
+    ],
+    [
+     35,
+     "object · 宾语",
+     "world record"
+    ]
+   ],
+   "mean": "创造（纪录）",
+   "se": "状语",
+   "ipa": "/ˈsetɪŋ/",
+   "ch": "set a new world record 创造新的世界纪录",
+   "wb": "set + t + -ing → setting（双写 t）；set 的过去式还是 set"
+  },
+  "32": {
+   "w": "a",
+   "lemma": "a",
+   "pos": "det",
+   "zh": "一个",
+   "form": "",
+   "posL": "Indefinite Article · 不定冠词",
+   "roleL": "Determiner · 限定后面的名词",
+   "en": "One new record.",
+   "zh2": "不定冠词“一个”。",
+   "lk": [
+    [
+     35,
+     "object · 宾语",
+     "world record"
+    ]
+   ],
+   "mean": "一（个）",
+   "se": "冠词",
+   "ipa": "/ə/"
+  },
+  "33": {
+   "w": "new",
+   "lemma": "new",
+   "pos": "adj",
+   "zh": "新的",
+   "form": "",
+   "posL": "Adjective · 形容词",
+   "roleL": "Attribute · 定语",
+   "en": "Never done before.",
+   "zh2": "形容词“新的”：修饰 world record。",
+   "lk": [
+    [
+     35,
+     "object · 宾语",
+     "world record"
+    ]
+   ],
+   "mean": "新的",
+   "se": "定语",
+   "ipa": "/njuː/",
+   "ch": "a new world record 一项新的世界纪录"
+  },
+  "34": {
+   "w": "world",
+   "lemma": "world",
+   "pos": "noun",
+   "zh": "世界",
+   "form": "",
+   "posL": "Noun as Modifier · 名词作定语",
+   "roleL": "Attribute · 定语",
+   "en": "The best in the whole world.",
+   "zh2": "名词作定语：world record 世界纪录。",
+   "lk": [
+    [
+     35,
+     "object · 宾语",
+     "world record"
+    ]
+   ],
+   "mean": "世界",
+   "se": "定语",
+   "ipa": "/wɜːld/",
+   "ch": "world record 世界纪录"
+  },
+  "35": {
+   "w": "record",
+   "lemma": "record",
+   "pos": "noun",
+   "zh": "纪录",
+   "form": "",
+   "posL": "Noun · 名词",
+   "roleL": "Object · 宾语（setting 的）",
+   "en": "9.69 seconds. The clock flashes WR.",
+   "zh2": "名词“纪录”：world record 世界纪录。计时牌 9.69 旁边亮起 WR，天上第一枚金牌也亮了。",
+   "lk": [
+    [
+     31,
+     "adverbial · 状语"
+    ],
+    [
+     33,
+     "attribute · 定语"
+    ],
+    [
+     34,
+     "attribute · 定语"
+    ]
+   ],
+   "mean": "纪录",
+   "se": "宾语",
+   "ipa": "/ˈrekɔːd/",
+   "ch": "world record 世界纪录"
+  },
+  "36": {
+   "w": "Then",
+   "lemma": "then",
+   "pos": "adv",
+   "zh": "然后",
+   "form": "",
+   "posL": "Adverb · 副词",
+   "roleL": "Adverbial · 时间状语",
+   "en": "Next: the track rolls away and the shooting range comes forward.",
+   "zh2": "副词“然后”：表示接下来。跑道卷走，射击场推到前面。",
+   "lk": [
+    [
+     38,
+     "predicate · 谓语"
+    ]
+   ],
+   "mean": "然后",
+   "se": "状语",
+   "ipa": "/ðen/"
+  },
+  "37": {
+   "w": "I",
+   "lemma": "I",
+   "pos": "pron",
+   "zh": "我",
+   "form": "",
+   "posL": "Personal Pronoun · 人称代词（主格）",
+   "roleL": "Subject · 主语",
+   "en": "The speaker herself.",
+   "zh2": "代词“我”（主语）。",
+   "lk": [
+    [
+     38,
+     "predicate · 谓语"
+    ]
+   ],
+   "mean": "我",
+   "se": "主语",
+   "ipa": "/aɪ/"
+  },
+  "38": {
+   "w": "watched",
+   "lemma": "watch",
+   "pos": "verb",
+   "zh": "观看",
+   "form": "watched 是过去式",
+   "posL": "Verb (Past) · 动词过去式",
+   "roleL": "Predicate · 谓语",
+   "en": "She turns to watch the shooting.",
+   "zh2": "过去式动词“观看”：她转过来看射击比赛。",
+   "lk": [
+    [
+     37,
+     "subject · 主语"
+    ],
+    [
+     40,
+     "object · 宾语",
+     "drama"
+    ]
+   ],
+   "mean": "观看",
+   "se": "谓语",
+   "ipa": "/wɒtʃt/",
+   "wb": "watch + -ed → watched（过去式）"
+  },
+  "39": {
+   "w": "the",
+   "lemma": "the",
+   "pos": "det",
+   "zh": "这场",
+   "form": "",
+   "posL": "Definite Article · 定冠词",
+   "roleL": "Determiner · 限定后面的名词",
+   "en": "The drama of this final.",
+   "zh2": "定冠词：特指这场决赛的悬念。",
+   "lk": [
+    [
+     40,
+     "object · 宾语",
+     "drama"
+    ]
+   ],
+   "mean": "那（特指）",
+   "se": "冠词",
+   "ipa": "/ðə/"
+  },
+  "40": {
+   "w": "drama",
+   "lemma": "drama",
+   "pos": "noun",
+   "zh": "戏剧性",
+   "form": "",
+   "posL": "Noun · 名词",
+   "roleL": "Object · 宾语",
+   "en": "Her first shot is only 8.7. She drops from 1st to 2nd.",
+   "zh2": "名词“戏剧性、悬念”：第一枪只打 8.7，名次牌上她从第一掉到第二，又一枪枪追回来。",
+   "lk": [
+    [
+     38,
+     "predicate · 谓语"
+    ],
+    [
+     41,
+     "preposition · 介词"
+    ],
+    [
+     44,
+     "object of a preposition · 介词宾语",
+     "the shooting event"
+    ]
+   ],
+   "mean": "戏剧性；悬念",
+   "se": "宾语",
+   "ipa": "/ˈdrɑːmə/",
+   "ch": "the drama of … ……的悬念"
+  },
+  "41": {
+   "w": "of",
+   "lemma": "of",
+   "pos": "prep",
+   "zh": "……的",
+   "form": "",
+   "posL": "Preposition · 介词",
+   "roleL": "Starts an Attribute · 引出定语",
+   "en": "Whose drama? The shooting event’s.",
+   "zh2": "介词“……的”：the drama of the shooting event 射击比赛的悬念，of 短语作后置定语。",
+   "lk": [
+    [
+     40,
+     "object · 宾语",
+     "drama"
+    ],
+    [
+     44,
+     "object of a preposition · 介词宾语",
+     "the shooting event"
+    ]
+   ],
+   "mean": "……的",
+   "se": "介词",
+   "ipa": "/ɒv/",
+   "ch": "the drama of the shooting event 射击比赛的悬念"
+  },
+  "42": {
+   "w": "the",
+   "lemma": "the",
+   "pos": "det",
+   "zh": "这个",
+   "form": "",
+   "posL": "Definite Article · 定冠词",
+   "roleL": "Determiner · 限定后面的名词",
+   "en": "This shooting event.",
+   "zh2": "定冠词：特指这场射击比赛。",
+   "lk": [
+    [
+     44,
+     "object of a preposition · 介词宾语",
+     "the shooting event"
+    ]
+   ],
+   "mean": "那（特指）",
+   "se": "冠词",
+   "ipa": "/ðə/"
+  },
+  "43": {
+   "w": "shooting",
+   "lemma": "shooting",
+   "pos": "noun",
+   "zh": "射击",
+   "form": "名词作定语",
+   "posL": "Noun as Modifier · 名词作定语",
+   "roleL": "Attribute · 定语",
+   "en": "Shooting: a target, a rifle, aiming.",
+   "zh2": "名词作定语“射击”：shooting event 射击比赛。",
+   "lk": [
+    [
+     44,
+     "object of a preposition · 介词宾语",
+     "the shooting event"
+    ]
+   ],
+   "mean": "射击",
+   "se": "定语",
+   "ipa": "/ˈʃuːtɪŋ/",
+   "ch": "shooting event 射击比赛"
+  },
+  "44": {
+   "w": "event",
+   "lemma": "event",
+   "pos": "noun",
+   "zh": "比赛项目",
+   "form": "",
+   "posL": "Noun · 名词",
+   "roleL": "Object of Prep · 介词宾语",
+   "en": "The women’s 50 m rifle final.",
+   "zh2": "名词“比赛项目”：女子 50 米步枪三姿决赛。画面里的靶子、放大的靶面和步枪。",
+   "lk": [
+    [
+     41,
+     "preposition · 介词"
+    ],
+    [
+     43,
+     "attribute · 定语"
+    ]
+   ],
+   "mean": "比赛项目",
+   "se": "介词宾语",
+   "ipa": "/ɪˈvent/",
+   "ch": "shooting event 射击比赛"
+  },
+  "45": {
+   "w": "Du",
+   "lemma": "Du",
+   "pos": "noun",
+   "zh": "杜（姓）",
+   "form": "",
+   "posL": "Proper Noun · 专有名词（人名）",
+   "roleL": "Subject · 主语",
+   "en": "Du Li of China, in her white shooting suit.",
+   "zh2": "人名“杜丽”（主语）：中国射击运动员，穿白色射击服。",
+   "lk": [
+    [
+     47,
+     "predicate · 谓语"
+    ]
+   ],
+   "mean": "杜丽（中国射击运动员）",
+   "se": "主语",
+   "ipa": "Dù Lì（拼音）",
+   "head": "Du Li",
+   "grp": [
+    45,
+    46
+   ]
+  },
+  "46": {
+   "w": "Li",
+   "lemma": "Li",
+   "pos": "noun",
+   "zh": "丽（名）",
+   "form": "",
+   "posL": "Proper Noun · 专有名词（人名）",
+   "roleL": "Subject · 主语",
+   "en": "Du Li of China, in her white shooting suit.",
+   "zh2": "人名“杜丽”（主语）：中国射击运动员，穿白色射击服。",
+   "lk": [
+    [
+     47,
+     "predicate · 谓语"
+    ]
+   ],
+   "mean": "杜丽（中国射击运动员）",
+   "se": "主语",
+   "ipa": "Dù Lì（拼音）",
+   "head": "Du Li",
+   "grp": [
+    45,
+    46
+   ]
+  },
+  "47": {
+   "w": "won",
+   "lemma": "win",
+   "pos": "verb",
+   "zh": "赢得",
+   "form": "won 是过去式",
+   "posL": "Verb (Past) · 动词过去式",
+   "roleL": "Predicate · 谓语",
+   "en": "Last shot 10.8: first place. She lowers the rifle and turns.",
+   "zh2": "过去式动词“赢得”（win 的过去式）：最后一枪 10.8，名次第一，她放下枪转过身。",
+   "lk": [
+    [
+     46,
+     "subject · 主语",
+     "Du Li"
+    ],
+    [
+     52,
+     "object · 宾语",
+     "gold medal"
+    ]
+   ],
+   "mean": "赢得",
+   "se": "谓语",
+   "ipa": "/wʌn/",
+   "ch": "win a gold medal 赢得一枚金牌",
+   "wb": "win 的过去式，不规则：win – won – won"
+  },
+  "48": {
+   "w": "her",
+   "lemma": "her",
+   "pos": "pron",
+   "zh": "她的",
+   "form": "物主代词",
+   "posL": "Possessive Pronoun · 形容词性物主代词",
+   "roleL": "Attribute · 定语",
+   "en": "Du Li’s own medal.",
+   "zh2": "物主代词“她的”：指杜丽。",
+   "lk": [
+    [
+     46,
+     "referent · 指代对象",
+     "Du Li"
+    ],
+    [
+     52,
+     "object · 宾语",
+     "gold medal"
+    ]
+   ],
+   "mean": "她的",
+   "se": "限定词",
+   "ipa": "/hɜː(r)/"
+  },
+  "49": {
+   "w": "second",
+   "lemma": "second",
+   "pos": "adj",
+   "zh": "第二的",
+   "form": "序数词",
+   "posL": "Ordinal Number · 序数词",
+   "roleL": "Attribute · 定语",
+   "en": "Number two: there was one before.",
+   "zh2": "序数词“第二”：说明这是她的第二块。",
+   "lk": [
+    [
+     52,
+     "object · 宾语",
+     "gold medal"
+    ],
+    [
+     55,
+     "attribute · 定语"
+    ]
+   ],
+   "mean": "第二",
+   "se": "定语",
+   "ipa": "/ˈsekənd/",
+   "ch": "her second Olympic gold medal 她的第二枚奥运金牌",
+   "wb": "two → second（序数词）"
+  },
+  "50": {
+   "w": "Olympic",
+   "lemma": "Olympic",
+   "pos": "adj",
+   "zh": "奥运的",
+   "form": "",
+   "posL": "Adjective · 形容词",
+   "roleL": "Attribute · 定语",
+   "en": "From the Olympic Games.",
+   "zh2": "形容词“奥运会的”：修饰 gold medal。",
+   "lk": [
+    [
+     52,
+     "object · 宾语",
+     "gold medal"
+    ]
+   ],
+   "mean": "奥运会的",
+   "se": "定语",
+   "ipa": "/əˈlɪmpɪk/"
+  },
+  "51": {
+   "w": "gold",
+   "lemma": "gold",
+   "pos": "noun",
+   "zh": "金",
+   "form": "gold medal 金牌",
+   "posL": "Noun as Modifier · 名词作定语",
+   "roleL": "Attribute · 定语",
+   "en": "Made of gold.",
+   "zh2": "名词作定语“金”：gold medal 金牌。",
+   "lk": [
+    [
+     52,
+     "object · 宾语",
+     "gold medal"
+    ]
+   ],
+   "mean": "金（质的）",
+   "se": "定语",
+   "ipa": "/ɡəʊld/",
+   "ch": "gold medal 金牌"
+  },
+  "52": {
+   "w": "medal",
+   "lemma": "medal",
+   "pos": "noun",
+   "zh": "奖牌",
+   "form": "",
+   "posL": "Noun · 名词",
+   "roleL": "Object · 宾语",
+   "en": "The gold medal on her chest, and the 2008 one on her timeline.",
+   "zh2": "名词“奖牌”：她胸前的金牌；时间线上 2008 那一格也放进一枚。",
+   "lk": [
+    [
+     47,
+     "predicate · 谓语"
+    ],
+    [
+     49,
+     "attribute · 定语"
+    ],
+    [
+     51,
+     "attribute · 定语"
+    ]
+   ],
+   "mean": "奖牌",
+   "se": "宾语",
+   "ipa": "/ˈmedl/",
+   "ch": "gold medal 金牌"
+  },
+  "53": {
+   "w": "after",
+   "lemma": "after",
+   "pos": "prep",
+   "zh": "在……之后",
+   "form": "",
+   "posL": "Preposition · 介词",
+   "roleL": "Starts an Adverbial · 引出时间状语",
+   "en": "2004 comes first, then 2008.",
+   "zh2": "介词“在……之后”：时间线上 2004 在前，2008 在后。",
+   "lk": [
+    [
+     56,
+     "object of a preposition · 介词宾语",
+     "the first one"
+    ],
+    [
+     52,
+     "object · 宾语",
+     "gold medal"
+    ]
+   ],
+   "mean": "在……之后",
+   "se": "介词",
+   "ipa": "/ˈɑːftə(r)/",
+   "ch": "after the first one in 2004 在 2004 年第一枚之后"
+  },
+  "54": {
+   "w": "the",
+   "lemma": "the",
+   "pos": "det",
+   "zh": "这个",
+   "form": "",
+   "posL": "Definite Article · 定冠词",
+   "roleL": "Determiner · 限定后面的名词",
+   "en": "The first one.",
+   "zh2": "定冠词：the first one 第一块。",
+   "lk": [
+    [
+     56,
+     "object of a preposition · 介词宾语",
+     "the first one"
+    ]
+   ],
+   "mean": "那（特指）",
+   "se": "冠词",
+   "ipa": "/ðə/"
+  },
+  "55": {
+   "w": "first",
+   "lemma": "first",
+   "pos": "adj",
+   "zh": "第一的",
+   "form": "序数词",
+   "posL": "Ordinal Number · 序数词",
+   "roleL": "Attribute · 定语",
+   "en": "Number one.",
+   "zh2": "序数词“第一”：和前面的 second 对应。",
+   "lk": [
+    [
+     56,
+     "object of a preposition · 介词宾语",
+     "the first one"
+    ],
+    [
+     49,
+     "attribute · 定语"
+    ]
+   ],
+   "mean": "第一",
+   "se": "定语",
+   "ipa": "/fɜːst/",
+   "ch": "the first one 第一枚",
+   "wb": "one → first（序数词）"
+  },
+  "56": {
+   "w": "one",
+   "lemma": "one",
+   "pos": "pron",
+   "zh": "那一枚",
+   "form": "代替 gold medal",
+   "posL": "Pronoun · 代词",
+   "roleL": "Object of Prep · 介词宾语",
+   "en": "“one” stands for “gold medal”.",
+   "zh2": "代词“一个”：替代前面的 gold medal，避免重复。",
+   "lk": [
+    [
+     52,
+     "referent · 指代对象",
+     "gold medal"
+    ],
+    [
+     53,
+     "preposition · 介词"
+    ]
+   ],
+   "mean": "一个（这里指 gold medal）",
+   "se": "介词宾语",
+   "ipa": "/wʌn/",
+   "ch": "the first one 第一枚"
+  },
+  "57": {
+   "w": "in",
+   "lemma": "in",
+   "pos": "prep",
+   "zh": "在",
+   "form": "",
+   "posL": "Preposition · 介词",
+   "roleL": "Starts an Attribute · 引出定语",
+   "en": "In which year.",
+   "zh2": "介词“在”：in 2004 在 2004 年。",
+   "lk": [
+    [
+     58,
+     "object of a preposition · 介词宾语"
+    ]
+   ],
+   "mean": "在（某一年）",
+   "se": "介词",
+   "ipa": "/ɪn/",
+   "ch": "in 2004 在 2004 年"
+  },
+  "58": {
+   "w": "2004",
+   "lemma": "2004",
+   "pos": "num",
+   "zh": "2004 年",
+   "form": "",
+   "posL": "Number (Year) · 数词·年份",
+   "roleL": "Object of Prep · 介词宾语",
+   "en": "Athens 2004: her first gold, on the left of the timeline.",
+   "zh2": "年份“2004 年”：她的第一块金牌（雅典奥运会），时间线上左边那一枚。",
+   "lk": [
+    [
+     57,
+     "preposition · 介词"
+    ],
+    [
+     56,
+     "object of a preposition · 介词宾语",
+     "the first one"
+    ]
+   ],
+   "mean": "2004 年",
+   "se": "介词宾语",
+   "ipa": "two thousand and four",
+   "ch": "in 2004 在 2004 年"
+  },
+  "59": {
+   "w": "Both",
+   "lemma": "both",
+   "pos": "pron",
+   "zh": "两者",
+   "form": "",
+   "posL": "Pronoun · 代词",
+   "roleL": "Subject · 主语",
+   "en": "Bolt and Du Li, side by side.",
+   "zh2": "代词“两者都”（主语）：博尔特和杜丽两个人的胜利。",
+   "lk": [
+    [
+     60,
+     "linking verb · 系动词"
+    ]
+   ],
+   "mean": "两者都",
+   "se": "主语",
+   "ipa": "/bəʊθ/"
+  },
+  "60": {
+   "w": "were",
+   "lemma": "be",
+   "pos": "verb",
+   "zh": "是",
+   "form": "were 是 be 的过去式",
+   "posL": "Linking Verb (Past) · 系动词过去式",
+   "roleL": "Predicate · 谓语（系动词）",
+   "en": "It links “Both” to what they were.",
+   "zh2": "系动词“是”（be 的过去式复数形式）：Both were … victories。",
+   "lk": [
+    [
+     59,
+     "subject · 主语"
+    ],
+    [
+     63,
+     "predicative · 表语",
+     "victories"
+    ]
+   ],
+   "mean": "是",
+   "se": "系动词",
+   "ipa": "/wɜː(r)/",
+   "wb": "be 的过去式：I / he was，you / we / they were"
+  },
+  "61": {
+   "w": "dramatic",
+   "lemma": "dramatic",
+   "pos": "adj",
+   "zh": "戏剧性的",
+   "form": "",
+   "posL": "Adjective · 形容词",
+   "roleL": "Attribute · 定语",
+   "en": "Full of surprise and tension.",
+   "zh2": "形容词“戏剧性的”：和 drama 同词根。",
+   "lk": [
+    [
+     63,
+     "predicative · 表语",
+     "victories"
+    ],
+    [
+     40,
+     "word with the same root · 同根词",
+     "drama"
+    ]
+   ],
+   "mean": "戏剧性的",
+   "se": "定语",
+   "ipa": "/drəˈmætɪk/",
+   "ch": "come-from-behind victories 后来居上的胜利",
+   "wb": "drama + -tic → dramatic（形容词）"
+  },
+  "62": {
+   "w": "come-from-behind",
+   "lemma": "come-from-behind",
+   "pos": "adj",
+   "zh": "从落后追上的",
+   "form": "",
+   "posL": "Compound Adjective · 复合形容词",
+   "roleL": "Attribute · 定语",
+   "en": "From behind to first: Bolt was 7th at the start, Du Li 2nd after one shot.",
+   "zh2": "复合形容词“后来居上的”：头顶的名次从后面数到 1st。博尔特起跑反应排第 7，杜丽第一枪后掉到第 2。",
+   "lk": [
+    [
+     63,
+     "predicative · 表语",
+     "victories"
+    ]
+   ],
+   "mean": "后来居上的；逆转的",
+   "se": "定语",
+   "ipa": "/ˌkʌm frəm bɪˈhaɪnd/",
+   "ch": "come-from-behind victories 后来居上的胜利",
+   "wb": "come + from + behind 连成一个复合形容词"
+  },
+  "63": {
+   "w": "victories",
+   "lemma": "victory",
+   "pos": "noun",
+   "zh": "胜利",
+   "form": "名词复数",
+   "posL": "Noun (Plural) · 名词复数",
+   "roleL": "Predicative · 表语",
+   "en": "Both raise their arms.",
+   "zh2": "名词“胜利”（victory 的复数）：两人一起举起双手。",
+   "lk": [
+    [
+     60,
+     "linking verb · 系动词"
+    ],
+    [
+     61,
+     "attribute · 定语"
+    ],
+    [
+     62,
+     "attribute · 定语"
+    ]
+   ],
+   "mean": "胜利",
+   "se": "表语",
+   "ipa": "/ˈvɪktəriz/",
+   "ch": "come-from-behind victories 后来居上的胜利",
+   "wb": "victory → victories（辅音 + y 结尾，变 y 为 i 再加 -es）"
+  }
+ },
+ "p4": {
+  "0": {
+   "w": "Hosting",
+   "pos": "verb",
+   "posL": "Gerund · 动名词",
+   "ipa": "/ˈhəʊstɪŋ/",
+   "mean": "主办（两届奥运会）",
+   "se": "主语",
+   "lk": [
+    [
+     2,
+     "object · 宾语",
+     "two Olympics",
+     "宾语"
+    ],
+    [
+     3,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "host two Olympics 主办两届奥运会",
+   "wb": "host + -ing → hosting；此处整个短语作主语"
+  },
+  "1": {
+   "w": "two",
+   "pos": "num",
+   "posL": "Cardinal number · 基数词",
+   "ipa": "/tuː/",
+   "mean": "两届",
+   "se": "定语",
+   "lk": [
+    [
+     0,
+     "subject · 主语"
+    ],
+    [
+     2,
+     "object · 宾语"
+    ]
+   ],
+   "ch": "host two Olympics 主办两届奥运会"
+  },
+  "2": {
+   "w": "Olympics",
+   "pos": "noun",
+   "posL": "Proper noun · 专有名词",
+   "ipa": "/əˈlɪmpɪks/",
+   "mean": "奥运会",
+   "se": "宾语",
+   "lk": [
+    [
+     0,
+     "subject · 主语"
+    ],
+    [
+     1,
+     "attribute · 定语"
+    ]
+   ],
+   "ch": "host two Olympics 主办两届奥运会"
+  },
+  "3": {
+   "w": "brought",
+   "pos": "verb",
+   "posL": "Past tense · 动词过去式",
+   "ipa": "/brɔːt/",
+   "mean": "给北京带来了",
+   "se": "谓语",
+   "lk": [
+    [
+     2,
+     "subject · 主语",
+     "Hosting two Olympics",
+     "主语"
+    ],
+    [
+     4,
+     "object · 宾语"
+    ],
+    [
+     7,
+     "object · 宾语"
+    ],
+    [
+     9,
+     "prepositional phrase · 介词短语",
+     "to Beijing",
+     "介词短语"
+    ]
+   ],
+   "ch": "bring sth. to sb. 给某人带来某物",
+   "wb": "bring → brought（过去式）"
+  },
+  "4": {
+   "w": "challenges",
+   "pos": "noun",
+   "posL": "Plural noun · 复数名词",
+   "ipa": "/ˈtʃælɪndʒɪz/",
+   "mean": "挑战，主办赛事要克服的困难",
+   "se": "宾语",
+   "lk": [
+    [
+     3,
+     "predicate · 谓语"
+    ],
+    [
+     5,
+     "conjunction · 连词"
+    ],
+    [
+     7,
+     "object · 宾语"
+    ]
+   ]
+  },
+  "5": {
+   "w": "but",
+   "pos": "conj",
+   "posL": "Conjunction · 连词",
+   "ipa": "/bʌt/",
+   "mean": "但是（转向办赛带来的好处）",
+   "se": "连词",
+   "lk": [
+    [
+     4,
+     "object · 宾语"
+    ],
+    [
+     6,
+     "adverbial · 状语"
+    ],
+    [
+     7,
+     "object · 宾语"
+    ]
+   ],
+   "ch": "but also … 但也……"
+  },
+  "6": {
+   "w": "also",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/ˈɔːlsəʊ/",
+   "mean": "也（除了挑战，还有机遇）",
+   "se": "状语",
+   "lk": [
+    [
+     4,
+     "object · 宾语"
+    ],
+    [
+     5,
+     "conjunction · 连词"
+    ],
+    [
+     7,
+     "object · 宾语"
+    ]
+   ],
+   "ch": "but also … 但也……"
+  },
+  "7": {
+   "w": "opportunities",
+   "pos": "noun",
+   "posL": "Plural noun · 复数名词",
+   "ipa": "/ˌɒpəˈtjuːnətiz/",
+   "mean": "机遇，发展的机会",
+   "se": "宾语",
+   "lk": [
+    [
+     3,
+     "predicate · 谓语"
+    ],
+    [
+     4,
+     "object · 宾语"
+    ],
+    [
+     6,
+     "conjunction · 连词",
+     "but also",
+     "连词"
+    ],
+    [
+     9,
+     "prepositional phrase · 介词短语",
+     "to Beijing",
+     "介词短语"
+    ]
+   ],
+   "wb": "opportunity 变 y 为 i 加 -es → opportunities"
+  },
+  "8": {
+   "w": "to",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/tə/",
+   "mean": "给，引出受到影响的城市",
+   "se": "介词",
+   "lk": [
+    [
+     3,
+     "predicate · 谓语"
+    ],
+    [
+     4,
+     "object · 宾语"
+    ],
+    [
+     7,
+     "object · 宾语"
+    ],
+    [
+     9,
+     "object of a preposition · 介词宾语"
+    ]
+   ],
+   "ch": "bring sth. to sb. 给某人带来某物"
+  },
+  "9": {
+   "w": "Beijing",
+   "pos": "noun",
+   "posL": "Proper noun · 专有名词",
+   "ipa": "/ˌbeɪˈdʒɪŋ/",
+   "mean": "北京",
+   "se": "介词宾语",
+   "lk": [
+    [
+     3,
+     "predicate · 谓语"
+    ],
+    [
+     8,
+     "preposition · 介词"
+    ]
+   ],
+   "ch": "bring sth. to sb. 给某人带来某物"
+  },
+  "10": {
+   "w": "Both",
+   "pos": "det",
+   "posL": "Quantifier · 数量限定词",
+   "ipa": "/bəʊθ/",
+   "mean": "两届都（夏奥会和冬奥会）",
+   "se": "限定词",
+   "lk": [
+    [
+     11,
+     "subject · 主语"
+    ],
+    [
+     12,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "both Games 两届奥运会"
+  },
+  "11": {
+   "w": "Games",
+   "pos": "noun",
+   "posL": "Proper noun · 专有名词",
+   "ipa": "/ɡeɪmz/",
+   "mean": "奥运会（上句的两届）",
+   "se": "主语",
+   "lk": [
+    [
+     10,
+     "determiner · 限定词"
+    ],
+    [
+     12,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "both Games 两届奥运会"
+  },
+  "12": {
+   "w": "showed",
+   "pos": "verb",
+   "posL": "Past tense · 动词过去式",
+   "ipa": "/ʃəʊd/",
+   "mean": "展示了",
+   "se": "谓语",
+   "lk": [
+    [
+     11,
+     "subject · 主语",
+     "Both Games",
+     "主语"
+    ],
+    [
+     14,
+     "object · 宾语",
+     "China’s success in its reform and opening-up",
+     "宾语"
+    ]
+   ],
+   "wb": "show → showed（过去式）"
+  },
+  "13": {
+   "w": "China’s",
+   "pos": "noun",
+   "posL": "Possessive noun · 名词所有格",
+   "ipa": "/ˈtʃaɪnəz/",
+   "mean": "中国的",
+   "se": "定语",
+   "lk": [
+    [
+     14,
+     "object · 宾语"
+    ],
+    [
+     16,
+     "determiner · 限定词"
+    ]
+   ],
+   "ch": "success in … 在……方面取得的成功",
+   "wb": "China + ’s → China’s（表示所属）"
+  },
+  "14": {
+   "w": "success",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/səkˈses/",
+   "mean": "成功，指中国改革开放取得的成效",
+   "se": "宾语",
+   "lk": [
+    [
+     12,
+     "predicate · 谓语"
+    ],
+    [
+     13,
+     "attribute · 定语"
+    ],
+    [
+     15,
+     "preposition · 介词"
+    ],
+    [
+     17,
+     "object of a preposition · 介词宾语"
+    ],
+    [
+     19,
+     "object of a preposition · 介词宾语"
+    ]
+   ],
+   "ch": "success in … 在……方面取得的成功"
+  },
+  "15": {
+   "w": "in",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/ɪn/",
+   "mean": "在……方面，说明成功体现在哪些方面",
+   "se": "介词",
+   "lk": [
+    [
+     14,
+     "object · 宾语"
+    ],
+    [
+     17,
+     "object of a preposition · 介词宾语",
+     "its reform",
+     "介词宾语"
+    ],
+    [
+     19,
+     "object of a preposition · 介词宾语"
+    ]
+   ],
+   "ch": "success in … 在……方面取得的成功"
+  },
+  "16": {
+   "w": "its",
+   "pos": "det",
+   "posL": "Possessive determiner · 形容词性物主代词",
+   "ipa": "/ɪts/",
+   "mean": "中国的（指中国自己的改革和开放）",
+   "se": "限定词",
+   "lk": [
+    [
+     13,
+     "attribute · 定语"
+    ],
+    [
+     17,
+     "object of a preposition · 介词宾语"
+    ],
+    [
+     19,
+     "object of a preposition · 介词宾语"
+    ]
+   ],
+   "ch": "reform and opening-up 改革开放"
+  },
+  "17": {
+   "w": "reform",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/rɪˈfɔːm/",
+   "mean": "改革",
+   "se": "介词宾语",
+   "lk": [
+    [
+     15,
+     "preposition · 介词"
+    ],
+    [
+     16,
+     "determiner · 限定词"
+    ],
+    [
+     18,
+     "conjunction · 连词"
+    ],
+    [
+     19,
+     "object of a preposition · 介词宾语"
+    ]
+   ],
+   "ch": "reform and opening-up 改革开放"
+  },
+  "18": {
+   "w": "and",
+   "pos": "conj",
+   "posL": "Conjunction · 连词",
+   "ipa": "/ænd/",
+   "mean": "和（连接改革与开放）",
+   "se": "连词",
+   "lk": [
+    [
+     17,
+     "object of a preposition · 介词宾语"
+    ],
+    [
+     19,
+     "object of a preposition · 介词宾语"
+    ]
+   ],
+   "ch": "reform and opening-up 改革开放"
+  },
+  "19": {
+   "w": "opening-up",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/ˌəʊpənɪŋ ˈʌp/",
+   "mean": "对外开放",
+   "se": "介词宾语",
+   "lk": [
+    [
+     15,
+     "preposition · 介词"
+    ],
+    [
+     16,
+     "determiner · 限定词"
+    ],
+    [
+     17,
+     "object of a preposition · 介词宾语"
+    ],
+    [
+     18,
+     "conjunction · 连词"
+    ]
+   ],
+   "ch": "reform and opening-up 改革开放",
+   "wb": "open up（开放）→ opening-up（名词）"
+  },
+  "20": {
+   "w": "on",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/ɒn/",
+   "mean": "在……舞台上（比喻在国际社会面前）",
+   "se": "介词",
+   "lk": [
+    [
+     12,
+     "predicate · 谓语"
+    ],
+    [
+     23,
+     "object of a preposition · 介词宾语",
+     "the world stage",
+     "介词宾语"
+    ]
+   ],
+   "ch": "on the world stage 在世界舞台上"
+  },
+  "21": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Definite article · 定冠词",
+   "ipa": "/ðə/",
+   "mean": "特指国际舞台",
+   "se": "冠词",
+   "lk": [
+    [
+     22,
+     "attribute · 定语"
+    ],
+    [
+     23,
+     "object of a preposition · 介词宾语"
+    ]
+   ],
+   "ch": "on the world stage 在世界舞台上"
+  },
+  "22": {
+   "w": "world",
+   "pos": "noun",
+   "posL": "Noun modifier · 名词作定语",
+   "ipa": "/wɜːld/",
+   "mean": "世界的，国际的",
+   "se": "定语",
+   "lk": [
+    [
+     20,
+     "preposition · 介词"
+    ],
+    [
+     23,
+     "object of a preposition · 介词宾语"
+    ]
+   ],
+   "ch": "on the world stage 在世界舞台上"
+  },
+  "23": {
+   "w": "stage",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/steɪdʒ/",
+   "mean": "舞台（这里指展示成就的国际舞台）",
+   "se": "介词宾语",
+   "lk": [
+    [
+     12,
+     "predicate · 谓语"
+    ],
+    [
+     20,
+     "preposition · 介词"
+    ],
+    [
+     22,
+     "attribute · 定语"
+    ]
+   ],
+   "ch": "on the world stage 在世界舞台上"
+  },
+  "24": {
+   "w": "China’s",
+   "pos": "noun",
+   "posL": "Possessive noun · 名词所有格",
+   "ipa": "/ˈtʃaɪnəz/",
+   "mean": "中国的",
+   "se": "定语",
+   "lk": [
+    [
+     25,
+     "attribute · 定语"
+    ],
+    [
+     26,
+     "subject · 主语"
+    ]
+   ],
+   "ch": "China’s great achievements 中国的重大成就",
+   "wb": "China + ’s → China’s（表示所属）"
+  },
+  "25": {
+   "w": "great",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/ɡreɪt/",
+   "mean": "重大的，了不起的",
+   "se": "定语",
+   "lk": [
+    [
+     24,
+     "attribute · 定语"
+    ],
+    [
+     26,
+     "subject · 主语"
+    ]
+   ],
+   "ch": "China’s great achievements 中国的重大成就"
+  },
+  "26": {
+   "w": "achievements",
+   "pos": "noun",
+   "posL": "Plural noun · 复数名词",
+   "ipa": "/əˈtʃiːvmənts/",
+   "mean": "已经取得的成就",
+   "se": "主语",
+   "lk": [
+    [
+     24,
+     "attribute · 定语"
+    ],
+    [
+     25,
+     "attribute · 定语"
+    ],
+    [
+     27,
+     "auxiliary verb · 助动词"
+    ],
+    [
+     28,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "China’s great achievements 中国的重大成就",
+   "wb": "achieve + -ment → achievement；复数加 -s"
+  },
+  "27": {
+   "w": "have",
+   "pos": "aux",
+   "posL": "Auxiliary verb · 助动词",
+   "ipa": "/hæv/",
+   "mean": "与 gained 构成现在完成时，表示已经获得",
+   "se": "助动词",
+   "lk": [
+    [
+     26,
+     "subject · 主语"
+    ],
+    [
+     28,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "gain worldwide attention 赢得全世界的关注"
+  },
+  "28": {
+   "w": "gained",
+   "pos": "verb",
+   "posL": "Past participle · 过去分词",
+   "ipa": "/ɡeɪnd/",
+   "mean": "赢得，获得（关注）",
+   "se": "谓语",
+   "lk": [
+    [
+     26,
+     "subject · 主语"
+    ],
+    [
+     27,
+     "auxiliary verb · 助动词"
+    ],
+    [
+     30,
+     "object · 宾语",
+     "worldwide attention",
+     "宾语"
+    ]
+   ],
+   "ch": "gain worldwide attention 赢得全世界的关注",
+   "wb": "gain + -ed → gained（在 have 后用过去分词）"
+  },
+  "29": {
+   "w": "worldwide",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/ˌwɜːldˈwaɪd/",
+   "mean": "来自世界各地的",
+   "se": "定语",
+   "lk": [
+    [
+     28,
+     "predicate · 谓语"
+    ],
+    [
+     30,
+     "object · 宾语"
+    ]
+   ],
+   "ch": "gain worldwide attention 赢得全世界的关注",
+   "wb": "world + wide → worldwide"
+  },
+  "30": {
+   "w": "attention",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/əˈtenʃən/",
+   "mean": "关注，瞩目",
+   "se": "宾语",
+   "lk": [
+    [
+     28,
+     "predicate · 谓语",
+     "have gained",
+     "谓语"
+    ],
+    [
+     29,
+     "attribute · 定语"
+    ]
+   ],
+   "ch": "gain worldwide attention 赢得全世界的关注"
+  },
+  "31": {
+   "w": "In",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/ɪn/",
+   "mean": "在……期间（两届奥运会期间）",
+   "se": "介词",
+   "lk": [
+    [
+     33,
+     "object of a preposition · 介词宾语",
+     "both events",
+     "介词宾语"
+    ],
+    [
+     39,
+     "predicate · 谓语",
+     "helped out",
+     "谓语"
+    ]
+   ],
+   "ch": "in both events 在两届赛事期间"
+  },
+  "32": {
+   "w": "both",
+   "pos": "det",
+   "posL": "Quantifier · 数量限定词",
+   "ipa": "/bəʊθ/",
+   "mean": "两届都",
+   "se": "限定词",
+   "lk": [
+    [
+     31,
+     "preposition · 介词"
+    ],
+    [
+     33,
+     "object of a preposition · 介词宾语"
+    ]
+   ],
+   "ch": "in both events 在两届赛事期间"
+  },
+  "33": {
+   "w": "events",
+   "pos": "noun",
+   "posL": "Plural noun · 复数名词",
+   "ipa": "/ɪˈvents/",
+   "mean": "赛事，指北京举办的两届奥运会",
+   "se": "介词宾语",
+   "lk": [
+    [
+     31,
+     "preposition · 介词"
+    ],
+    [
+     32,
+     "determiner · 限定词"
+    ],
+    [
+     39,
+     "predicate · 谓语",
+     "helped out",
+     "谓语"
+    ]
+   ],
+   "ch": "in both events 在两届赛事期间"
+  },
+  "34": {
+   "w": "many",
+   "pos": "det",
+   "posL": "Quantifier · 数量限定词",
+   "ipa": "/ˈmeni/",
+   "mean": "许多",
+   "se": "限定词",
+   "lk": [
+    [
+     35,
+     "subject · 主语"
+    ],
+    [
+     36,
+     "conjunction · 连词"
+    ],
+    [
+     37,
+     "subject · 主语"
+    ]
+   ]
+  },
+  "35": {
+   "w": "volunteers",
+   "pos": "noun",
+   "posL": "Plural noun · 复数名词",
+   "ipa": "/ˌvɒlənˈtɪəz/",
+   "mean": "志愿者",
+   "se": "主语",
+   "lk": [
+    [
+     34,
+     "determiner · 限定词"
+    ],
+    [
+     36,
+     "conjunction · 连词"
+    ],
+    [
+     37,
+     "subject · 主语"
+    ],
+    [
+     39,
+     "predicate · 谓语",
+     "helped out",
+     "谓语"
+    ]
+   ]
+  },
+  "36": {
+   "w": "and",
+   "pos": "conj",
+   "posL": "Conjunction · 连词",
+   "ipa": "/ænd/",
+   "mean": "和（两类人一起帮忙）",
+   "se": "连词",
+   "lk": [
+    [
+     35,
+     "subject · 主语"
+    ],
+    [
+     37,
+     "subject · 主语"
+    ]
+   ]
+  },
+  "37": {
+   "w": "citizens",
+   "pos": "noun",
+   "posL": "Plural noun · 复数名词",
+   "ipa": "/ˈsɪtɪzənz/",
+   "mean": "市民",
+   "se": "主语",
+   "lk": [
+    [
+     35,
+     "subject · 主语"
+    ],
+    [
+     36,
+     "conjunction · 连词"
+    ],
+    [
+     39,
+     "predicate · 谓语",
+     "helped out",
+     "谓语"
+    ]
+   ]
+  },
+  "38": {
+   "w": "helped",
+   "pos": "verb",
+   "posL": "Past tense · 动词过去式",
+   "ipa": "/helpt/",
+   "mean": "帮了忙，提供了帮助",
+   "se": "谓语",
+   "lk": [
+    [
+     35,
+     "subject · 主语"
+    ],
+    [
+     37,
+     "subject · 主语"
+    ],
+    [
+     39,
+     "particle · 小品词"
+    ]
+   ],
+   "ch": "help out 帮忙，出力",
+   "wb": "help + -ed → helped（词尾读 /t/）"
+  },
+  "39": {
+   "w": "out",
+   "pos": "part",
+   "posL": "Particle · 小品词",
+   "ipa": "/aʊt/",
+   "mean": "与 helped 连用，表示帮忙",
+   "se": "小品词",
+   "lk": [
+    [
+     35,
+     "subject · 主语"
+    ],
+    [
+     37,
+     "subject · 主语"
+    ],
+    [
+     38,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "help out 帮忙，出力"
+  },
+  "40": {
+   "w": "They",
+   "pos": "pron",
+   "posL": "Pronoun · 代词",
+   "ipa": "/ðeɪ/",
+   "mean": "他们（前一句的志愿者和市民）",
+   "se": "主语",
+   "lk": [
+    [
+     41,
+     "predicate · 谓语"
+    ],
+    [
+     43,
+     "manner adverbial · 方式状语",
+     "with pride",
+     "方式状语"
+    ],
+    [
+     37,
+     "referent · 指代对象",
+     "volunteers and citizens",
+     "指代对象"
+    ]
+   ]
+  },
+  "41": {
+   "w": "worked",
+   "pos": "verb",
+   "posL": "Past tense · 动词过去式",
+   "ipa": "/wɜːkt/",
+   "mean": "工作，为来客服务",
+   "se": "谓语",
+   "lk": [
+    [
+     40,
+     "subject · 主语"
+    ],
+    [
+     43,
+     "manner adverbial · 方式状语",
+     "with pride",
+     "方式状语"
+    ],
+    [
+     46,
+     "purpose adverbial · 目的状语",
+     "to make sure",
+     "目的状语"
+    ]
+   ],
+   "ch": "work with pride 自豪地工作"
+  },
+  "42": {
+   "w": "with",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/wɪð/",
+   "mean": "怀着，带着（引出工作时的感受）",
+   "se": "介词",
+   "lk": [
+    [
+     41,
+     "predicate · 谓语"
+    ],
+    [
+     43,
+     "object of a preposition · 介词宾语"
+    ]
+   ],
+   "ch": "work with pride 自豪地工作"
+  },
+  "43": {
+   "w": "pride",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/praɪd/",
+   "mean": "自豪感",
+   "se": "介词宾语",
+   "lk": [
+    [
+     41,
+     "predicate · 谓语"
+    ],
+    [
+     42,
+     "preposition · 介词"
+    ]
+   ],
+   "ch": "work with pride 自豪地工作",
+   "wb": "proud（自豪的）与 pride（自豪感）同源"
+  },
+  "44": {
+   "w": "to",
+   "pos": "part",
+   "posL": "Infinitive marker · 不定式符号",
+   "ipa": "/tə/",
+   "mean": "为了（引出工作的目的）",
+   "se": "不定式",
+   "lk": [
+    [
+     41,
+     "predicate · 谓语"
+    ],
+    [
+     46,
+     "purpose adverbial · 目的状语",
+     "make sure",
+     "目的状语"
+    ]
+   ],
+   "ch": "make sure that … 确保……"
+  },
+  "45": {
+   "w": "make",
+   "pos": "verb",
+   "posL": "Verb · 动词原形",
+   "ipa": "/meɪk/",
+   "mean": "与 sure 连用，表示确保",
+   "se": "目的状语",
+   "lk": [
+    [
+     41,
+     "predicate · 谓语"
+    ],
+    [
+     44,
+     "infinitive · 不定式"
+    ],
+    [
+     46,
+     "purpose adverbial · 目的状语"
+    ],
+    [
+     47,
+     "conjunction · 连词"
+    ]
+   ],
+   "ch": "make sure that … 确保……"
+  },
+  "46": {
+   "w": "sure",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/ʃɔː/",
+   "mean": "有把握的；make sure that 表示确保某事",
+   "se": "目的状语",
+   "lk": [
+    [
+     44,
+     "infinitive · 不定式"
+    ],
+    [
+     45,
+     "purpose adverbial · 目的状语"
+    ],
+    [
+     47,
+     "conjunction · 连词"
+    ],
+    [
+     53,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "make sure that … 确保……"
+  },
+  "47": {
+   "w": "that",
+   "pos": "conj",
+   "posL": "Conjunction · 连词",
+   "ipa": "/ðət/",
+   "mean": "引出要确保的事情，本身不译",
+   "se": "连词",
+   "lk": [
+    [
+     46,
+     "purpose adverbial · 目的状语",
+     "make sure",
+     "目的状语"
+    ],
+    [
+     48,
+     "subject · 主语"
+    ],
+    [
+     53,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "make sure that … 确保……"
+  },
+  "48": {
+   "w": "people",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/ˈpiːpl/",
+   "mean": "人们，指来到北京的各国来客",
+   "se": "主语",
+   "lk": [
+    [
+     47,
+     "conjunction · 连词"
+    ],
+    [
+     52,
+     "attribute · 定语",
+     "from around the world",
+     "定语"
+    ],
+    [
+     53,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "people from around the world 来自世界各地的人"
+  },
+  "49": {
+   "w": "from",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/frɒm/",
+   "mean": "来自，引出来客的出处",
+   "se": "介词",
+   "lk": [
+    [
+     48,
+     "subject · 主语"
+    ],
+    [
+     52,
+     "object of a preposition · 介词宾语",
+     "around the world",
+     "介词宾语"
+    ]
+   ],
+   "ch": "people from around the world 来自世界各地的人"
+  },
+  "50": {
+   "w": "around",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/əˈraʊnd/",
+   "mean": "遍及（世界各地）",
+   "se": "介词",
+   "lk": [
+    [
+     49,
+     "preposition · 介词"
+    ],
+    [
+     52,
+     "object of a preposition · 介词宾语",
+     "the world",
+     "介词宾语"
+    ],
+    [
+     48,
+     "subject · 主语"
+    ]
+   ],
+   "ch": "people from around the world 来自世界各地的人"
+  },
+  "51": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Definite article · 定冠词",
+   "ipa": "/ðə/",
+   "mean": "特指我们生活的这个世界",
+   "se": "冠词",
+   "lk": [
+    [
+     50,
+     "preposition · 介词"
+    ],
+    [
+     52,
+     "object of a preposition · 介词宾语"
+    ]
+   ],
+   "ch": "people from around the world 来自世界各地的人"
+  },
+  "52": {
+   "w": "world",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/wɜːld/",
+   "mean": "世界",
+   "se": "介词宾语",
+   "lk": [
+    [
+     48,
+     "subject · 主语"
+    ],
+    [
+     49,
+     "preposition · 介词"
+    ],
+    [
+     50,
+     "preposition · 介词"
+    ],
+    [
+     51,
+     "article · 冠词"
+    ]
+   ],
+   "ch": "people from around the world 来自世界各地的人"
+  },
+  "53": {
+   "w": "had",
+   "pos": "verb",
+   "posL": "Past tense · 动词过去式",
+   "ipa": "/hæd/",
+   "mean": "度过了（在北京停留的这段时间）",
+   "se": "谓语",
+   "lk": [
+    [
+     48,
+     "subject · 主语"
+    ],
+    [
+     56,
+     "object · 宾语",
+     "a pleasant stay",
+     "宾语"
+    ]
+   ],
+   "ch": "have a pleasant stay 度过一段愉快的时光",
+   "wb": "have → had（过去式）"
+  },
+  "54": {
+   "w": "a",
+   "pos": "det",
+   "posL": "Indefinite article · 不定冠词",
+   "ipa": "/ə/",
+   "mean": "一段（逗留的时间）",
+   "se": "冠词",
+   "lk": [
+    [
+     55,
+     "attribute · 定语"
+    ],
+    [
+     56,
+     "object · 宾语"
+    ]
+   ],
+   "ch": "have a pleasant stay 度过一段愉快的时光"
+  },
+  "55": {
+   "w": "pleasant",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/ˈplezənt/",
+   "mean": "愉快的，舒心的",
+   "se": "定语",
+   "lk": [
+    [
+     53,
+     "predicate · 谓语"
+    ],
+    [
+     54,
+     "article · 冠词"
+    ],
+    [
+     56,
+     "object · 宾语"
+    ]
+   ],
+   "ch": "have a pleasant stay 度过一段愉快的时光"
+  },
+  "56": {
+   "w": "stay",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/steɪ/",
+   "mean": "逗留的这段时光",
+   "se": "宾语",
+   "lk": [
+    [
+     53,
+     "predicate · 谓语"
+    ],
+    [
+     54,
+     "article · 冠词"
+    ],
+    [
+     55,
+     "attribute · 定语"
+    ]
+   ],
+   "ch": "have a pleasant stay 度过一段愉快的时光"
+  }
+ },
+ "p5": {
+  "0": {
+   "w": "Events",
+   "pos": "noun",
+   "posL": "Plural noun · 复数名词",
+   "ipa": "/ɪˈvents/",
+   "mean": "赛事（奥运会就是一例）",
+   "se": "主语",
+   "lk": [
+    [
+     1,
+     "preposition · 介词"
+    ],
+    [
+     4,
+     "object of a preposition · 介词宾语",
+     "the Olympic Games",
+     "介词宾语"
+    ],
+    [
+     5,
+     "predicate · 谓语"
+    ],
+    [
+     10,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "events like the Olympic Games 像奥运会这样的赛事"
+  },
+  "1": {
+   "w": "like",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/laɪk/",
+   "mean": "像……这样的，用奥运会举例",
+   "se": "介词",
+   "lk": [
+    [
+     0,
+     "subject · 主语"
+    ],
+    [
+     4,
+     "object of a preposition · 介词宾语",
+     "the Olympic Games",
+     "介词宾语"
+    ]
+   ],
+   "ch": "events like the Olympic Games 像奥运会这样的赛事"
+  },
+  "2": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Definite article · 定冠词",
+   "ipa": "/ði/",
+   "mean": "特指奥林匹克运动会",
+   "se": "冠词",
+   "lk": [
+    [
+     3,
+     "attribute · 定语"
+    ],
+    [
+     4,
+     "object of a preposition · 介词宾语"
+    ]
+   ],
+   "ch": "events like the Olympic Games 像奥运会这样的赛事"
+  },
+  "3": {
+   "w": "Olympic",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/əˈlɪmpɪk/",
+   "mean": "奥林匹克的",
+   "se": "定语",
+   "lk": [
+    [
+     1,
+     "preposition · 介词"
+    ],
+    [
+     4,
+     "object of a preposition · 介词宾语"
+    ]
+   ],
+   "ch": "events like the Olympic Games 像奥运会这样的赛事"
+  },
+  "4": {
+   "w": "Games",
+   "pos": "noun",
+   "posL": "Proper noun · 专有名词",
+   "ipa": "/ɡeɪmz/",
+   "mean": "运动会（这里是奥运会）",
+   "se": "介词宾语",
+   "lk": [
+    [
+     0,
+     "subject · 主语"
+    ],
+    [
+     1,
+     "preposition · 介词"
+    ],
+    [
+     3,
+     "attribute · 定语"
+    ]
+   ],
+   "ch": "events like the Olympic Games 像奥运会这样的赛事"
+  },
+  "5": {
+   "w": "build",
+   "pos": "verb",
+   "posL": "Verb · 动词原形",
+   "ipa": "/bɪld/",
+   "mean": "架起（沟通的桥梁）",
+   "se": "谓语",
+   "lk": [
+    [
+     0,
+     "subject · 主语"
+    ],
+    [
+     6,
+     "object · 宾语"
+    ],
+    [
+     8,
+     "attribute · 定语",
+     "between countries",
+     "定语"
+    ]
+   ],
+   "ch": "build bridges between countries 在国家之间架起沟通的桥梁"
+  },
+  "6": {
+   "w": "bridges",
+   "pos": "noun",
+   "posL": "Plural noun · 复数名词",
+   "ipa": "/ˈbrɪdʒɪz/",
+   "mean": "桥梁，比喻国家之间的联系",
+   "se": "宾语",
+   "lk": [
+    [
+     5,
+     "predicate · 谓语"
+    ],
+    [
+     8,
+     "attribute · 定语",
+     "between countries",
+     "定语"
+    ]
+   ],
+   "ch": "build bridges between countries 在国家之间架起沟通的桥梁",
+   "wb": "bridge + -s → bridges（词尾读 /ɪz/）"
+  },
+  "7": {
+   "w": "between",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/bɪˈtwiːn/",
+   "mean": "在……之间（桥梁连接各国）",
+   "se": "介词",
+   "lk": [
+    [
+     6,
+     "object · 宾语"
+    ],
+    [
+     8,
+     "object of a preposition · 介词宾语"
+    ]
+   ],
+   "ch": "build bridges between countries 在国家之间架起沟通的桥梁"
+  },
+  "8": {
+   "w": "countries",
+   "pos": "noun",
+   "posL": "Plural noun · 复数名词",
+   "ipa": "/ˈkʌntriz/",
+   "mean": "国家",
+   "se": "介词宾语",
+   "lk": [
+    [
+     6,
+     "object · 宾语"
+    ],
+    [
+     7,
+     "preposition · 介词"
+    ]
+   ],
+   "ch": "build bridges between countries 在国家之间架起沟通的桥梁",
+   "wb": "country 变 y 为 i 加 -es → countries"
+  },
+  "9": {
+   "w": "and",
+   "pos": "conj",
+   "posL": "Conjunction · 连词",
+   "ipa": "/ænd/",
+   "mean": "并且（并列架桥和建立友谊）",
+   "se": "连词",
+   "lk": [
+    [
+     6,
+     "predicate · 谓语",
+     "build bridges between countries",
+     "谓语"
+    ],
+    [
+     11,
+     "predicate · 谓语",
+     "form friendships between people",
+     "谓语"
+    ]
+   ]
+  },
+  "10": {
+   "w": "form",
+   "pos": "verb",
+   "posL": "Verb · 动词原形",
+   "ipa": "/fɔːm/",
+   "mean": "建立，促成（友谊）",
+   "se": "谓语",
+   "lk": [
+    [
+     0,
+     "subject · 主语"
+    ],
+    [
+     11,
+     "object · 宾语"
+    ],
+    [
+     13,
+     "attribute · 定语",
+     "between people",
+     "定语"
+    ]
+   ],
+   "ch": "form friendships between people 促成人与人之间的友谊"
+  },
+  "11": {
+   "w": "friendships",
+   "pos": "noun",
+   "posL": "Plural noun · 复数名词",
+   "ipa": "/ˈfrendʃɪps/",
+   "mean": "友谊",
+   "se": "宾语",
+   "lk": [
+    [
+     10,
+     "predicate · 谓语"
+    ],
+    [
+     13,
+     "attribute · 定语",
+     "between people",
+     "定语"
+    ]
+   ],
+   "ch": "form friendships between people 促成人与人之间的友谊",
+   "wb": "friend + -ship → friendship（友谊），复数加 -s"
+  },
+  "12": {
+   "w": "between",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/bɪˈtwiːn/",
+   "mean": "在……之间（人与人结下友谊）",
+   "se": "介词",
+   "lk": [
+    [
+     11,
+     "object · 宾语"
+    ],
+    [
+     13,
+     "object of a preposition · 介词宾语"
+    ]
+   ],
+   "ch": "form friendships between people 促成人与人之间的友谊"
+  },
+  "13": {
+   "w": "people",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/ˈpiːpl/",
+   "mean": "人们，指建立友谊的双方",
+   "se": "介词宾语",
+   "lk": [
+    [
+     11,
+     "object · 宾语"
+    ],
+    [
+     12,
+     "preposition · 介词"
+    ]
+   ],
+   "ch": "form friendships between people 促成人与人之间的友谊"
+  },
+  "14": {
+   "w": "The",
+   "pos": "det",
+   "posL": "Definite article · 定冠词",
+   "ipa": "/ðə/",
+   "mean": "特指奥运会的宗旨",
+   "se": "冠词",
+   "lk": [
+    [
+     15,
+     "subject · 主语"
+    ],
+    [
+     18,
+     "attribute · 定语",
+     "of the Olympics",
+     "定语"
+    ]
+   ],
+   "ch": "the purpose of … is to … ……的宗旨是……"
+  },
+  "15": {
+   "w": "purpose",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/ˈpɜːpəs/",
+   "mean": "宗旨，举办奥运会要达到的目的",
+   "se": "主语",
+   "lk": [
+    [
+     14,
+     "article · 冠词"
+    ],
+    [
+     18,
+     "attribute · 定语",
+     "of the Olympics",
+     "定语"
+    ],
+    [
+     19,
+     "linking verb · 系动词"
+    ]
+   ],
+   "ch": "the purpose of … is to … ……的宗旨是……"
+  },
+  "16": {
+   "w": "of",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/əv/",
+   "mean": "……的，说明是谁的宗旨",
+   "se": "介词",
+   "lk": [
+    [
+     15,
+     "subject · 主语"
+    ],
+    [
+     18,
+     "object of a preposition · 介词宾语",
+     "the Olympics",
+     "介词宾语"
+    ]
+   ],
+   "ch": "the purpose of … is to … ……的宗旨是……"
+  },
+  "17": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Definite article · 定冠词",
+   "ipa": "/ði/",
+   "mean": "特指奥运会",
+   "se": "冠词",
+   "lk": [
+    [
+     16,
+     "preposition · 介词"
+    ],
+    [
+     18,
+     "object of a preposition · 介词宾语"
+    ]
+   ],
+   "ch": "the purpose of … is to … ……的宗旨是……"
+  },
+  "18": {
+   "w": "Olympics",
+   "pos": "noun",
+   "posL": "Proper noun · 专有名词",
+   "ipa": "/əˈlɪmpɪks/",
+   "mean": "奥运会",
+   "se": "介词宾语",
+   "lk": [
+    [
+     15,
+     "subject · 主语"
+    ],
+    [
+     16,
+     "preposition · 介词"
+    ],
+    [
+     17,
+     "article · 冠词"
+    ]
+   ],
+   "ch": "the purpose of … is to … ……的宗旨是……"
+  },
+  "19": {
+   "w": "is",
+   "pos": "verb",
+   "posL": "Be · be 动词",
+   "ipa": "/ɪz/",
+   "mean": "是（后面分三项说明宗旨）",
+   "se": "系动词",
+   "lk": [
+    [
+     15,
+     "subject · 主语",
+     "The purpose of the Olympics",
+     "主语"
+    ],
+    [
+     22,
+     "predicative · 表语",
+     "to build relationships between people",
+     "表语"
+    ],
+    [
+     26,
+     "predicative · 表语",
+     "to celebrate the Olympic spirit",
+     "表语"
+    ],
+    [
+     32,
+     "predicative · 表语",
+     "to bring people together",
+     "表语"
+    ]
+   ],
+   "ch": "the purpose of … is to … ……的宗旨是……"
+  },
+  "20": {
+   "w": "to",
+   "pos": "part",
+   "posL": "Infinitive marker · 不定式符号",
+   "ipa": "/tə/",
+   "mean": "引出宗旨的第一项：建立联系",
+   "se": "不定式",
+   "lk": [
+    [
+     19,
+     "linking verb · 系动词"
+    ],
+    [
+     21,
+     "predicative · 表语"
+    ],
+    [
+     22,
+     "object · 宾语"
+    ]
+   ],
+   "ch": "build relationships between people 建立人与人之间的联系"
+  },
+  "21": {
+   "w": "build",
+   "pos": "verb",
+   "posL": "Verb · 动词原形",
+   "ipa": "/bɪld/",
+   "mean": "建立（人与人之间的联系）",
+   "se": "表语",
+   "lk": [
+    [
+     19,
+     "linking verb · 系动词"
+    ],
+    [
+     20,
+     "infinitive · 不定式"
+    ],
+    [
+     22,
+     "object · 宾语"
+    ],
+    [
+     24,
+     "attribute · 定语",
+     "between people",
+     "定语"
+    ]
+   ],
+   "ch": "build relationships between people 建立人与人之间的联系"
+  },
+  "22": {
+   "w": "relationships",
+   "pos": "noun",
+   "posL": "Plural noun · 复数名词",
+   "ipa": "/rɪˈleɪʃənʃɪps/",
+   "mean": "联系，关系",
+   "se": "宾语",
+   "lk": [
+    [
+     21,
+     "predicative · 表语"
+    ],
+    [
+     24,
+     "attribute · 定语",
+     "between people",
+     "定语"
+    ]
+   ],
+   "ch": "build relationships between people 建立人与人之间的联系",
+   "wb": "relation + -ship → relationship（关系），复数加 -s"
+  },
+  "23": {
+   "w": "between",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/bɪˈtwiːn/",
+   "mean": "在……之间（联系的双方是人）",
+   "se": "介词",
+   "lk": [
+    [
+     22,
+     "object · 宾语"
+    ],
+    [
+     24,
+     "object of a preposition · 介词宾语"
+    ]
+   ],
+   "ch": "build relationships between people 建立人与人之间的联系"
+  },
+  "24": {
+   "w": "people",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/ˈpiːpl/",
+   "mean": "人们，指建立联系的各方",
+   "se": "介词宾语",
+   "lk": [
+    [
+     22,
+     "object · 宾语"
+    ],
+    [
+     23,
+     "preposition · 介词"
+    ]
+   ],
+   "ch": "build relationships between people 建立人与人之间的联系"
+  },
+  "25": {
+   "w": "to",
+   "pos": "part",
+   "posL": "Infinitive marker · 不定式符号",
+   "ipa": "/tə/",
+   "mean": "引出宗旨的第二项：弘扬精神",
+   "se": "不定式",
+   "lk": [
+    [
+     19,
+     "linking verb · 系动词"
+    ],
+    [
+     26,
+     "predicative · 表语"
+    ],
+    [
+     29,
+     "object · 宾语",
+     "the Olympic spirit",
+     "宾语"
+    ]
+   ],
+   "ch": "celebrate the Olympic spirit 弘扬奥林匹克精神"
+  },
+  "26": {
+   "w": "celebrate",
+   "pos": "verb",
+   "posL": "Verb · 动词原形",
+   "ipa": "/ˈselɪbreɪt/",
+   "mean": "颂扬，弘扬（奥林匹克精神）",
+   "se": "表语",
+   "lk": [
+    [
+     19,
+     "linking verb · 系动词"
+    ],
+    [
+     25,
+     "infinitive · 不定式"
+    ],
+    [
+     29,
+     "object · 宾语",
+     "the Olympic spirit",
+     "宾语"
+    ]
+   ],
+   "ch": "celebrate the Olympic spirit 弘扬奥林匹克精神"
+  },
+  "27": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Definite article · 定冠词",
+   "ipa": "/ði/",
+   "mean": "特指奥林匹克精神",
+   "se": "冠词",
+   "lk": [
+    [
+     28,
+     "attribute · 定语"
+    ],
+    [
+     29,
+     "object · 宾语"
+    ]
+   ],
+   "ch": "celebrate the Olympic spirit 弘扬奥林匹克精神"
+  },
+  "28": {
+   "w": "Olympic",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/əˈlɪmpɪk/",
+   "mean": "奥林匹克的",
+   "se": "定语",
+   "lk": [
+    [
+     26,
+     "predicative · 表语"
+    ],
+    [
+     29,
+     "object · 宾语"
+    ]
+   ],
+   "ch": "celebrate the Olympic spirit 弘扬奥林匹克精神"
+  },
+  "29": {
+   "w": "spirit",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/ˈspɪrɪt/",
+   "mean": "精神（奥林匹克精神）",
+   "se": "宾语",
+   "lk": [
+    [
+     26,
+     "predicative · 表语"
+    ],
+    [
+     27,
+     "article · 冠词"
+    ],
+    [
+     28,
+     "attribute · 定语"
+    ]
+   ],
+   "ch": "celebrate the Olympic spirit 弘扬奥林匹克精神"
+  },
+  "30": {
+   "w": "and",
+   "pos": "conj",
+   "posL": "Conjunction · 连词",
+   "ipa": "/ænd/",
+   "mean": "以及（接入第三项目的）",
+   "se": "连词",
+   "lk": [
+    [
+     21,
+     "predicative · 表语"
+    ],
+    [
+     26,
+     "predicative · 表语"
+    ],
+    [
+     32,
+     "predicative · 表语",
+     "to bring",
+     "表语"
+    ]
+   ]
+  },
+  "31": {
+   "w": "to",
+   "pos": "part",
+   "posL": "Infinitive marker · 不定式符号",
+   "ipa": "/tə/",
+   "mean": "引出宗旨的第三项：让人们团结起来",
+   "se": "不定式",
+   "lk": [
+    [
+     19,
+     "linking verb · 系动词"
+    ],
+    [
+     32,
+     "predicative · 表语"
+    ],
+    [
+     33,
+     "object · 宾语"
+    ],
+    [
+     34,
+     "object complement · 宾语补足语"
+    ]
+   ],
+   "ch": "bring people together 让人们团结起来"
+  },
+  "32": {
+   "w": "bring",
+   "pos": "verb",
+   "posL": "Verb · 动词原形",
+   "ipa": "/brɪŋ/",
+   "mean": "使……聚在一起",
+   "se": "表语",
+   "lk": [
+    [
+     31,
+     "infinitive · 不定式"
+    ],
+    [
+     33,
+     "object · 宾语"
+    ],
+    [
+     34,
+     "object complement · 宾语补足语"
+    ]
+   ],
+   "ch": "bring people together 让人们团结起来"
+  },
+  "33": {
+   "w": "people",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/ˈpiːpl/",
+   "mean": "人们（奥运会让人们相聚）",
+   "se": "宾语",
+   "lk": [
+    [
+     32,
+     "predicative · 表语"
+    ],
+    [
+     34,
+     "object complement · 宾语补足语"
+    ]
+   ],
+   "ch": "bring people together 让人们团结起来"
+  },
+  "34": {
+   "w": "together",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/təˈɡeðə/",
+   "mean": "在一起，团结起来",
+   "se": "宾语补足语",
+   "lk": [
+    [
+     32,
+     "predicative · 表语"
+    ],
+    [
+     33,
+     "object · 宾语"
+    ]
+   ],
+   "ch": "bring people together 让人们团结起来"
+  },
+  "35": {
+   "w": "for",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/fə/",
+   "mean": "为了，说明团结起来的目的",
+   "se": "介词",
+   "lk": [
+    [
+     34,
+     "predicative · 表语",
+     "bring people together",
+     "表语"
+    ],
+    [
+     36,
+     "object of a preposition · 介词宾语"
+    ],
+    [
+     38,
+     "object of a preposition · 介词宾语"
+    ]
+   ],
+   "ch": "for peace and harmony 为了和平与和谐"
+  },
+  "36": {
+   "w": "peace",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/piːs/",
+   "mean": "和平",
+   "se": "介词宾语",
+   "lk": [
+    [
+     35,
+     "preposition · 介词"
+    ],
+    [
+     37,
+     "conjunction · 连词"
+    ],
+    [
+     38,
+     "object of a preposition · 介词宾语"
+    ]
+   ],
+   "ch": "for peace and harmony 为了和平与和谐"
+  },
+  "37": {
+   "w": "and",
+   "pos": "conj",
+   "posL": "Conjunction · 连词",
+   "ipa": "/ænd/",
+   "mean": "与（并列两种共同追求）",
+   "se": "连词",
+   "lk": [
+    [
+     36,
+     "object of a preposition · 介词宾语"
+    ],
+    [
+     38,
+     "object of a preposition · 介词宾语"
+    ]
+   ],
+   "ch": "for peace and harmony 为了和平与和谐"
+  },
+  "38": {
+   "w": "harmony",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/ˈhɑːməni/",
+   "mean": "和谐，和睦相处",
+   "se": "介词宾语",
+   "lk": [
+    [
+     35,
+     "preposition · 介词"
+    ],
+    [
+     36,
+     "object of a preposition · 介词宾语"
+    ],
+    [
+     37,
+     "conjunction · 连词"
+    ]
+   ],
+   "ch": "for peace and harmony 为了和平与和谐"
+  },
+  "39": {
+   "w": "This",
+   "pos": "pron",
+   "posL": "Demonstrative pronoun · 指示代词",
+   "ipa": "/ðɪs/",
+   "mean": "这一点（指上句所说的奥运会宗旨）",
+   "se": "主语",
+   "lk": [
+    [
+     40,
+     "auxiliary verb · 助动词"
+    ],
+    [
+     41,
+     "predicate · 谓语"
+    ],
+    [
+     42,
+     "preposition · 介词"
+    ]
+   ]
+  },
+  "40": {
+   "w": "is",
+   "pos": "aux",
+   "posL": "Auxiliary verb · 助动词",
+   "ipa": "/ɪz/",
+   "mean": "与 shown 构成被动语态",
+   "se": "助动词",
+   "lk": [
+    [
+     39,
+     "subject · 主语"
+    ],
+    [
+     41,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "be shown in … 体现在……中"
+  },
+  "41": {
+   "w": "shown",
+   "pos": "verb",
+   "posL": "Past participle · 过去分词",
+   "ipa": "/ʃəʊn/",
+   "mean": "体现出来（体现在两条口号里）",
+   "se": "谓语",
+   "lk": [
+    [
+     39,
+     "subject · 主语"
+    ],
+    [
+     40,
+     "auxiliary verb · 助动词"
+    ],
+    [
+     42,
+     "preposition · 介词"
+    ],
+    [
+     45,
+     "object of a preposition · 介词宾语"
+    ],
+    [
+     56,
+     "object of a preposition · 介词宾语"
+    ]
+   ],
+   "ch": "be shown in … 体现在……中",
+   "wb": "show → showed → shown（原形、过去式、过去分词）"
+  },
+  "42": {
+   "w": "in",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/ɪn/",
+   "mean": "在……中，说明宗旨体现在哪里",
+   "se": "介词",
+   "lk": [
+    [
+     41,
+     "predicate · 谓语",
+     "is shown",
+     "谓语"
+    ],
+    [
+     43,
+     "conjunction · 连词"
+    ],
+    [
+     45,
+     "object of a preposition · 介词宾语"
+    ],
+    [
+     56,
+     "object of a preposition · 介词宾语"
+    ]
+   ],
+   "ch": "be shown in … 体现在……中"
+  },
+  "43": {
+   "w": "both",
+   "pos": "conj",
+   "posL": "Correlative conjunction marker · 关联连词标记",
+   "ipa": "/bəʊθ/",
+   "mean": "两者都（两条口号都体现这一宗旨）",
+   "se": "连词",
+   "lk": [
+    [
+     45,
+     "object of a preposition · 介词宾语"
+    ],
+    [
+     54,
+     "conjunction · 连词"
+    ],
+    [
+     56,
+     "object of a preposition · 介词宾语"
+    ]
+   ],
+   "ch": "both … and … ……和……两者都"
+  },
+  "44": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Definite article · 定冠词",
+   "ipa": "/ðə/",
+   "mean": "特指 2008 年奥运会的口号",
+   "se": "冠词",
+   "lk": [
+    [
+     45,
+     "object of a preposition · 介词宾语"
+    ],
+    [
+     49,
+     "attribute · 定语",
+     "of the 2008 Olympics",
+     "定语"
+    ]
+   ],
+   "ch": "the motto of the 2008 Olympics 2008 年奥运会的口号"
+  },
+  "45": {
+   "w": "motto",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/ˈmɒtəʊ/",
+   "mean": "口号，指同一个世界，同一个梦想",
+   "se": "介词宾语",
+   "lk": [
+    [
+     42,
+     "preposition · 介词"
+    ],
+    [
+     49,
+     "attribute · 定语",
+     "of the 2008 Olympics",
+     "定语"
+    ],
+    [
+     53,
+     "appositive · 同位语",
+     "One World One Dream",
+     "同位语"
+    ]
+   ],
+   "ch": "the motto of the 2008 Olympics 2008 年奥运会的口号"
+  },
+  "46": {
+   "w": "of",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/əv/",
+   "mean": "……的（这条口号属于哪一届）",
+   "se": "介词",
+   "lk": [
+    [
+     45,
+     "object of a preposition · 介词宾语"
+    ],
+    [
+     49,
+     "object of a preposition · 介词宾语",
+     "the 2008 Olympics",
+     "介词宾语"
+    ]
+   ],
+   "ch": "the motto of the 2008 Olympics 2008 年奥运会的口号"
+  },
+  "47": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Definite article · 定冠词",
+   "ipa": "/ðə/",
+   "mean": "那届（2008 年奥运会）",
+   "se": "冠词",
+   "lk": [
+    [
+     48,
+     "attribute · 定语"
+    ],
+    [
+     49,
+     "object of a preposition · 介词宾语"
+    ]
+   ],
+   "ch": "the motto of the 2008 Olympics 2008 年奥运会的口号"
+  },
+  "48": {
+   "w": "2008",
+   "pos": "num",
+   "posL": "Cardinal number · 基数词",
+   "ipa": "two thousand and eight",
+   "mean": "2008 年",
+   "se": "定语",
+   "lk": [
+    [
+     45,
+     "object of a preposition · 介词宾语"
+    ],
+    [
+     49,
+     "object of a preposition · 介词宾语"
+    ]
+   ],
+   "ch": "the motto of the 2008 Olympics 2008 年奥运会的口号"
+  },
+  "49": {
+   "w": "Olympics",
+   "pos": "noun",
+   "posL": "Proper noun · 专有名词",
+   "ipa": "/əˈlɪmpɪks/",
+   "mean": "奥运会（2008 年的这一届）",
+   "se": "介词宾语",
+   "lk": [
+    [
+     45,
+     "object of a preposition · 介词宾语"
+    ],
+    [
+     46,
+     "preposition · 介词"
+    ],
+    [
+     48,
+     "attribute · 定语"
+    ]
+   ],
+   "ch": "the motto of the 2008 Olympics 2008 年奥运会的口号"
+  },
+  "50": {
+   "w": "One",
+   "pos": "num",
+   "posL": "Cardinal number · 基数词",
+   "ipa": "/wʌn/",
+   "mean": "同一个（世界）",
+   "se": "定语",
+   "lk": [
+    [
+     45,
+     "object of a preposition · 介词宾语"
+    ],
+    [
+     51,
+     "appositive · 同位语"
+    ],
+    [
+     52,
+     "attribute · 定语"
+    ]
+   ],
+   "ch": "One World, One Dream 同一个世界，同一个梦想"
+  },
+  "51": {
+   "w": "World",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/wɜːld/",
+   "mean": "世界",
+   "se": "同位语",
+   "lk": [
+    [
+     45,
+     "object of a preposition · 介词宾语"
+    ],
+    [
+     50,
+     "attribute · 定语"
+    ],
+    [
+     53,
+     "appositive · 同位语"
+    ]
+   ],
+   "ch": "One World, One Dream 同一个世界，同一个梦想"
+  },
+  "52": {
+   "w": "One",
+   "pos": "num",
+   "posL": "Cardinal number · 基数词",
+   "ipa": "/wʌn/",
+   "mean": "同一个（梦想）",
+   "se": "定语",
+   "lk": [
+    [
+     50,
+     "attribute · 定语"
+    ],
+    [
+     53,
+     "appositive · 同位语"
+    ]
+   ],
+   "ch": "One World, One Dream 同一个世界，同一个梦想"
+  },
+  "53": {
+   "w": "Dream",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/driːm/",
+   "mean": "梦想",
+   "se": "同位语",
+   "lk": [
+    [
+     45,
+     "object of a preposition · 介词宾语"
+    ],
+    [
+     51,
+     "appositive · 同位语"
+    ],
+    [
+     52,
+     "attribute · 定语"
+    ]
+   ],
+   "ch": "One World, One Dream 同一个世界，同一个梦想"
+  },
+  "54": {
+   "w": "and",
+   "pos": "conj",
+   "posL": "Conjunction · 连词",
+   "ipa": "/ænd/",
+   "mean": "和，与 both 呼应，引出第二条口号",
+   "se": "连词",
+   "lk": [
+    [
+     43,
+     "conjunction · 连词"
+    ],
+    [
+     45,
+     "object of a preposition · 介词宾语"
+    ],
+    [
+     56,
+     "object of a preposition · 介词宾语"
+    ]
+   ],
+   "ch": "both … and … ……和……两者都"
+  },
+  "55": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Definite article · 定冠词",
+   "ipa": "/ðə/",
+   "mean": "特指 2022 年奥运会的口号",
+   "se": "冠词",
+   "lk": [
+    [
+     56,
+     "object of a preposition · 介词宾语"
+    ],
+    [
+     60,
+     "attribute · 定语",
+     "of the 2022 Olympics",
+     "定语"
+    ]
+   ],
+   "ch": "the motto of the 2022 Olympics 2022 年奥运会的口号"
+  },
+  "56": {
+   "w": "motto",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/ˈmɒtəʊ/",
+   "mean": "口号，指一起向未来",
+   "se": "介词宾语",
+   "lk": [
+    [
+     42,
+     "preposition · 介词"
+    ],
+    [
+     60,
+     "attribute · 定语",
+     "of the 2022 Olympics",
+     "定语"
+    ],
+    [
+     65,
+     "appositive · 同位语",
+     "Together for a Shared Future",
+     "同位语"
+    ]
+   ],
+   "ch": "the motto of the 2022 Olympics 2022 年奥运会的口号"
+  },
+  "57": {
+   "w": "of",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/əv/",
+   "mean": "……的（这条口号属于哪一届）",
+   "se": "介词",
+   "lk": [
+    [
+     56,
+     "object of a preposition · 介词宾语"
+    ],
+    [
+     60,
+     "object of a preposition · 介词宾语",
+     "the 2022 Olympics",
+     "介词宾语"
+    ]
+   ],
+   "ch": "the motto of the 2022 Olympics 2022 年奥运会的口号"
+  },
+  "58": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Definite article · 定冠词",
+   "ipa": "/ðə/",
+   "mean": "那届（2022 年奥运会）",
+   "se": "冠词",
+   "lk": [
+    [
+     59,
+     "attribute · 定语"
+    ],
+    [
+     60,
+     "object of a preposition · 介词宾语"
+    ]
+   ],
+   "ch": "the motto of the 2022 Olympics 2022 年奥运会的口号"
+  },
+  "59": {
+   "w": "2022",
+   "pos": "num",
+   "posL": "Cardinal number · 基数词",
+   "ipa": "twenty twenty-two",
+   "mean": "2022 年",
+   "se": "定语",
+   "lk": [
+    [
+     56,
+     "object of a preposition · 介词宾语"
+    ],
+    [
+     60,
+     "object of a preposition · 介词宾语"
+    ]
+   ],
+   "ch": "the motto of the 2022 Olympics 2022 年奥运会的口号"
+  },
+  "60": {
+   "w": "Olympics",
+   "pos": "noun",
+   "posL": "Proper noun · 专有名词",
+   "ipa": "/əˈlɪmpɪks/",
+   "mean": "奥运会（2022 年的这一届）",
+   "se": "介词宾语",
+   "lk": [
+    [
+     56,
+     "object of a preposition · 介词宾语"
+    ],
+    [
+     57,
+     "preposition · 介词"
+    ],
+    [
+     59,
+     "attribute · 定语"
+    ]
+   ],
+   "ch": "the motto of the 2022 Olympics 2022 年奥运会的口号"
+  },
+  "61": {
+   "w": "Together",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/təˈɡeðə/",
+   "mean": "共同、一起（口号 Together for a Shared Future 的开头）",
+   "se": "状语",
+   "lk": [
+    [
+     56,
+     "object of a preposition · 介词宾语"
+    ],
+    [
+     62,
+     "preposition · 介词"
+    ],
+    [
+     65,
+     "object of a preposition · 介词宾语",
+     "a Shared Future",
+     "介词宾语"
+    ]
+   ],
+   "ch": "Together for a Shared Future 一起向未来"
+  },
+  "62": {
+   "w": "for",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/fə/",
+   "mean": "为了（一个共同的未来）",
+   "se": "介词",
+   "lk": [
+    [
+     61,
+     "adverbial · 状语"
+    ],
+    [
+     65,
+     "object of a preposition · 介词宾语",
+     "a Shared Future",
+     "介词宾语"
+    ]
+   ],
+   "ch": "Together for a Shared Future 一起向未来"
+  },
+  "63": {
+   "w": "a",
+   "pos": "det",
+   "posL": "Indefinite article · 不定冠词",
+   "ipa": "/ə/",
+   "mean": "一个（共同的未来）",
+   "se": "冠词",
+   "lk": [
+    [
+     64,
+     "attribute · 定语"
+    ],
+    [
+     65,
+     "object of a preposition · 介词宾语"
+    ]
+   ],
+   "ch": "Together for a Shared Future 一起向未来"
+  },
+  "64": {
+   "w": "Shared",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/ʃeəd/",
+   "mean": "共同的，大家共享的",
+   "se": "定语",
+   "lk": [
+    [
+     62,
+     "preposition · 介词"
+    ],
+    [
+     65,
+     "object of a preposition · 介词宾语"
+    ]
+   ],
+   "ch": "Together for a Shared Future 一起向未来",
+   "wb": "share → shared（过去分词作定语）"
+  },
+  "65": {
+   "w": "Future",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/ˈfjuːtʃə/",
+   "mean": "未来",
+   "se": "介词宾语",
+   "lk": [
+    [
+     62,
+     "preposition · 介词"
+    ],
+    [
+     63,
+     "article · 冠词"
+    ],
+    [
+     64,
+     "attribute · 定语"
+    ]
+   ],
+   "ch": "Together for a Shared Future 一起向未来"
+  },
+  "66": {
+   "w": "These",
+   "pos": "det",
+   "posL": "Demonstrative determiner · 指示限定词",
+   "ipa": "/ðiːz/",
+   "mean": "这些（前面提到的两条口号）",
+   "se": "限定词",
+   "lk": [
+    [
+     67,
+     "subject · 主语"
+    ],
+    [
+     68,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "these mottos 这两条口号"
+  },
+  "67": {
+   "w": "mottos",
+   "pos": "noun",
+   "posL": "Plural noun · 复数名词",
+   "ipa": "/ˈmɒtəʊz/",
+   "mean": "口号（前面引用的两条）",
+   "se": "主语",
+   "lk": [
+    [
+     66,
+     "determiner · 限定词"
+    ],
+    [
+     68,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "these mottos 这两条口号",
+   "wb": "motto → mottos（复数，也可写作 mottoes）"
+  },
+  "68": {
+   "w": "touch",
+   "pos": "verb",
+   "posL": "Verb · 动词原形",
+   "ipa": "/tʌtʃ/",
+   "mean": "打动，使……感动",
+   "se": "谓语",
+   "lk": [
+    [
+     67,
+     "subject · 主语",
+     "These mottos",
+     "主语"
+    ],
+    [
+     70,
+     "object · 宾语",
+     "my heart",
+     "宾语"
+    ],
+    [
+     72,
+     "adverbial · 状语",
+     "quite deeply",
+     "状语"
+    ]
+   ],
+   "ch": "touch one’s heart 打动某人的心"
+  },
+  "69": {
+   "w": "my",
+   "pos": "det",
+   "posL": "Possessive determiner · 形容词性物主代词",
+   "ipa": "/maɪ/",
+   "mean": "我的（演讲者的）",
+   "se": "限定词",
+   "lk": [
+    [
+     68,
+     "predicate · 谓语"
+    ],
+    [
+     70,
+     "object · 宾语"
+    ]
+   ],
+   "ch": "touch one’s heart 打动某人的心"
+  },
+  "70": {
+   "w": "heart",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/hɑːt/",
+   "mean": "内心，感情",
+   "se": "宾语",
+   "lk": [
+    [
+     68,
+     "predicate · 谓语"
+    ],
+    [
+     69,
+     "determiner · 限定词"
+    ],
+    [
+     72,
+     "adverbial · 状语",
+     "quite deeply",
+     "状语"
+    ]
+   ],
+   "ch": "touch one’s heart 打动某人的心"
+  },
+  "71": {
+   "w": "quite",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/kwaɪt/",
+   "mean": "相当，很（说明程度）",
+   "se": "状语",
+   "lk": [
+    [
+     68,
+     "predicate · 谓语"
+    ],
+    [
+     72,
+     "adverbial · 状语"
+    ]
+   ],
+   "ch": "quite deeply 相当深地"
+  },
+  "72": {
+   "w": "deeply",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/ˈdiːpli/",
+   "mean": "深深地（指感动的程度）",
+   "se": "状语",
+   "lk": [
+    [
+     68,
+     "predicate · 谓语"
+    ],
+    [
+     70,
+     "object · 宾语"
+    ],
+    [
+     71,
+     "adverbial · 状语"
+    ]
+   ],
+   "ch": "quite deeply 相当深地",
+   "wb": "deep + -ly → deeply"
+  },
+  "73": {
+   "w": "as",
+   "pos": "conj",
+   "posL": "Conjunction · 连词",
+   "ipa": "/æz/",
+   "mean": "正如……一样（演讲者相信听众同样受到触动）",
+   "se": "连词",
+   "lk": [
+    [
+     68,
+     "predicate · 谓语"
+    ],
+    [
+     74,
+     "subject + linking verb · 主语＋系动词"
+    ],
+    [
+     75,
+     "predicative · 表语"
+    ]
+   ]
+  },
+  "74": {
+   "w": "I’m",
+   "pos": "pron",
+   "posL": "Pronoun + be · 代词＋系动词",
+   "ipa": "/aɪm/",
+   "mean": "我……（I am 的缩写，I’m sure 表示我确信）",
+   "se": "主语＋系动词",
+   "lk": [
+    [
+     73,
+     "conjunction · 连词"
+    ],
+    [
+     75,
+     "predicative · 表语"
+    ]
+   ],
+   "ch": "I’m sure … 我相信……",
+   "wb": "I am → I’m"
+  },
+  "75": {
+   "w": "sure",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/ʃɔː/",
+   "mean": "确信的，有把握的",
+   "se": "表语",
+   "lk": [
+    [
+     74,
+     "subject + linking verb · 主语＋系动词"
+    ],
+    [
+     76,
+     "subject · 主语"
+    ],
+    [
+     77,
+     "predicate · 谓语"
+    ],
+    [
+     78,
+     "object · 宾语"
+    ]
+   ],
+   "ch": "I’m sure … 我相信……"
+  },
+  "76": {
+   "w": "they",
+   "pos": "pron",
+   "posL": "Pronoun · 代词",
+   "ipa": "/ðeɪ/",
+   "mean": "它们，指前面两条奥运口号",
+   "se": "主语",
+   "lk": [
+    [
+     67,
+     "subject · 主语",
+     "These mottos",
+     "主语"
+    ],
+    [
+     77,
+     "predicate · 谓语"
+    ],
+    [
+     78,
+     "object · 宾语"
+    ]
+   ]
+  },
+  "77": {
+   "w": "touch",
+   "pos": "verb",
+   "posL": "Verb · 动词原形",
+   "ipa": "/tʌtʃ/",
+   "mean": "打动（听众的心）",
+   "se": "谓语",
+   "lk": [
+    [
+     76,
+     "subject · 主语"
+    ],
+    [
+     78,
+     "object · 宾语"
+    ]
+   ],
+   "ch": "touch one’s heart 打动某人的心"
+  },
+  "78": {
+   "w": "yours",
+   "pos": "pron",
+   "posL": "Possessive pronoun · 名词性物主代词",
+   "ipa": "/jɔːz/",
+   "mean": "你们的心（your heart / your hearts）",
+   "se": "宾语",
+   "lk": [
+    [
+     70,
+     "object · 宾语",
+     "my heart",
+     "宾语"
+    ],
+    [
+     76,
+     "subject · 主语"
+    ],
+    [
+     77,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "touch one’s heart 打动某人的心",
+   "wb": "your + 名词可用 yours 代替；这里指 your hearts"
+  },
+  "79": {
+   "w": "Thank",
+   "pos": "verb",
+   "posL": "Verb · 动词原形",
+   "ipa": "/θæŋk/",
+   "mean": "感谢（演讲结尾向听众致谢）",
+   "se": "谓语",
+   "lk": [
+    [
+     80,
+     "object · 宾语"
+    ],
+    [
+     82,
+     "reason adverbial · 原因状语",
+     "for listening",
+     "原因状语"
+    ]
+   ],
+   "ch": "thank sb. for doing sth. 感谢某人做了某事"
+  },
+  "80": {
+   "w": "you",
+   "pos": "pron",
+   "posL": "Pronoun · 代词",
+   "ipa": "/juː/",
+   "mean": "你们（正在听演讲的人）",
+   "se": "宾语",
+   "lk": [
+    [
+     79,
+     "predicate · 谓语"
+    ],
+    [
+     82,
+     "reason adverbial · 原因状语",
+     "for listening",
+     "原因状语"
+    ]
+   ],
+   "ch": "thank sb. for doing sth. 感谢某人做了某事"
+  },
+  "81": {
+   "w": "for",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/fə/",
+   "mean": "因为，说明感谢对方什么",
+   "se": "介词",
+   "lk": [
+    [
+     79,
+     "predicate · 谓语"
+    ],
+    [
+     80,
+     "object · 宾语"
+    ],
+    [
+     82,
+     "object of a preposition · 介词宾语"
+    ]
+   ],
+   "ch": "thank sb. for doing sth. 感谢某人做了某事"
+  },
+  "82": {
+   "w": "listening",
+   "pos": "verb",
+   "posL": "Gerund · 动名词",
+   "ipa": "/ˈlɪsənɪŋ/",
+   "mean": "聆听这次演讲",
+   "se": "介词宾语",
+   "lk": [
+    [
+     80,
+     "predicate · 谓语",
+     "Thank you",
+     "谓语"
+    ],
+    [
+     81,
+     "preposition · 介词"
+    ]
+   ],
+   "ch": "thank sb. for doing sth. 感谢某人做了某事",
+   "wb": "listen + -ing → listening（动名词）"
+  }
+ }
+}

@@ -1,0 +1,2335 @@
+{
+ "p1": {
+  "when": {
+   "pos": "conj",
+   "role": "引导时间状语从句",
+   "scene": "夜里烛光沙龙的一角，年轻的肖邦在琴边弹着。",
+   "links": [
+    [
+     "schumann",
+     "从句主语"
+    ],
+    [
+     "heard",
+     "从句谓语"
+    ]
+   ]
+  },
+  "great": {
+   "pos": "noun",
+   "role": "说明舒曼的身份，与 Robert Schumann 一起作 heard 的主语",
+   "scene": "舒曼和两位绅士一起走进沙龙。",
+   "links": [
+    [
+     "schumann",
+     "同位，指同一个人"
+    ]
+   ]
+  },
+  "schumann": {
+   "pos": "noun",
+   "role": "与前面的 the great composer 一起作时间状语从句的主语",
+   "scene": "舒曼身上亮起光圈，成了被追踪的人。",
+   "links": [
+    [
+     "great",
+     "同位（称谓）"
+    ],
+    [
+     "heard",
+     "谓语"
+    ],
+    [
+     "said",
+     "被指代"
+    ]
+   ]
+  },
+  "first": {
+   "pos": "adv",
+   "role": "状语（修饰 heard）",
+   "scene": "",
+   "links": [
+    [
+     "heard",
+     "修饰"
+    ]
+   ]
+  },
+  "heard": {
+   "pos": "verb",
+   "role": "谓语 · 一般过去时",
+   "scene": "舒曼往琴边走近一步，侧着头听。",
+   "links": [
+    [
+     "schumann",
+     "主语"
+    ],
+    [
+     "work",
+     "宾语"
+    ],
+    [
+     "first",
+     "时间状语"
+    ]
+   ]
+  },
+  "work": {
+   "pos": "noun",
+   "role": "宾语（heard 的宾语）",
+   "scene": "这部作品对应到弹琴的肖邦，他身上亮起标记。",
+   "links": [
+    [
+     "heard",
+     "谓语"
+    ],
+    [
+     "which",
+     "被指代"
+    ]
+   ]
+  },
+  "which": {
+   "pos": "pron",
+   "role": "引导定语从句，在从句中作主语",
+   "scene": "",
+   "links": [
+    [
+     "work",
+     "指代"
+    ],
+    [
+     "written",
+     "谓语"
+    ]
+   ]
+  },
+  "written": {
+   "pos": "verb",
+   "role": "was written 是定语从句的谓语，用一般过去时的被动语态。by 引出写这部作品的人",
+   "scene": "",
+   "links": [
+    [
+     "which",
+     "主语"
+    ],
+    [
+     "young",
+     "动作的执行者（by 后）"
+    ]
+   ]
+  },
+  "young": {
+   "pos": "noun",
+   "role": "作 by 的宾语，指出这部作品是谁写的",
+   "scene": "光回到弹琴的年轻肖邦身上。",
+   "links": [
+    [
+     "written",
+     "谓语（被动）"
+    ],
+    [
+     "work",
+     "被写出的作品"
+    ]
+   ]
+  },
+  "said": {
+   "pos": "phr",
+   "role": "he 指舒曼，是主句的主语。said 是谓语，用一般过去时",
+   "scene": "舒曼转过身，对两位绅士说话。",
+   "links": [
+    [
+     "schumann",
+     "指代"
+    ],
+    [
+     "hatsoff",
+     "引出的呼吁"
+    ],
+    [
+     "genius",
+     "引出的赞叹"
+    ]
+   ]
+  },
+  "hatsoff": {
+   "pos": "phr",
+   "role": "直接引语中的省略表达，号召在场的人脱帽致敬",
+   "scene": "舒曼和两位绅士一起脱帽。",
+   "links": [
+    [
+     "gentlemen",
+     "呼语"
+    ],
+    [
+     "said",
+     "引出这句引语的动词"
+    ]
+   ]
+  },
+  "gentlemen": {
+   "pos": "noun",
+   "role": "呼语（称呼对方）",
+   "scene": "三个人脱完帽，转回面向钢琴。",
+   "links": [
+    [
+     "hatsoff",
+     "所在的祈使句"
+    ]
+   ]
+  },
+  "genius": {
+   "pos": "noun",
+   "role": "直接引语里的省略句，指肖邦",
+   "scene": "吊灯全亮，光落到肖邦身上。",
+   "links": [
+    [
+     "young",
+     "被称为天才的人"
+    ],
+    [
+     "hatsoff",
+     "同属舒曼的直接引语"
+    ]
+   ]
+  }
+ },
+ "p2": {
+  "frederic": {
+   "pos": "noun",
+   "role": "主语",
+   "scene": "舞台上他在弹琴，台下三位绅士面向舞台。",
+   "links": [
+    [
+     "years",
+     "生卒年说明"
+    ],
+    [
+     "considered",
+     "谓语"
+    ],
+    [
+     "lifetime",
+     "his 指肖邦"
+    ],
+    [
+     "he",
+     "两处 he 都指肖邦"
+    ],
+    [
+     "also",
+     "He 指肖邦"
+    ]
+   ]
+  },
+  "years": {
+   "pos": "num",
+   "role": "括号中的补充说明，交代肖邦的生卒年",
+   "scene": "",
+   "links": [
+    [
+     "frederic",
+     "补充说明其生卒年"
+    ]
+   ]
+  },
+  "considered": {
+   "pos": "verb",
+   "role": "谓语 · 一般现在时被动",
+   "scene": "",
+   "links": [
+    [
+     "frederic",
+     "主语"
+    ],
+    [
+     "greatest",
+     "主语补足语"
+    ]
+   ]
+  },
+  "greatest": {
+   "pos": "noun",
+   "role": "主语补足语（is considered 后）",
+   "scene": "他身上亮起金色光，称号升起来。",
+   "links": [
+    [
+     "considered",
+     "与此谓语连用，说明肖邦的身份"
+    ],
+    [
+     "history",
+     "比较的范围"
+    ]
+   ]
+  },
+  "history": {
+   "pos": "phr",
+   "role": "介词短语，说明“最伟大的音乐家”的比较范围",
+   "scene": "",
+   "links": [
+    [
+     "greatest",
+     "限定比较范围"
+    ]
+   ]
+  },
+  "during": {
+   "pos": "prep",
+   "role": "引导时间状语",
+   "scene": "",
+   "links": [
+    [
+     "lifetime",
+     "宾语"
+    ],
+    [
+     "celebrated",
+     "被限定的谓语"
+    ]
+   ]
+  },
+  "lifetime": {
+   "pos": "noun",
+   "role": "作 during 的宾语。his 指肖邦",
+   "scene": "",
+   "links": [
+    [
+     "during",
+     "介词"
+    ],
+    [
+     "frederic",
+     "指代"
+    ]
+   ]
+  },
+  "he": {
+   "pos": "pron",
+   "role": "两处 he 都指肖邦，分别作主句和让步状语从句的主语",
+   "scene": "",
+   "links": [
+    [
+     "frederic",
+     "指代"
+    ],
+    [
+     "celebrated",
+     "第一处 he 的谓语"
+    ],
+    [
+     "only",
+     "第二处 he 的谓语"
+    ]
+   ]
+  },
+  "celebrated": {
+   "pos": "verb",
+   "role": "was celebrated 是一般过去时的被动谓语。as 引出肖邦被誉为什么",
+   "scene": "台下三位绅士鼓掌。",
+   "links": [
+    [
+     "he",
+     "主语"
+    ],
+    [
+     "pianists",
+     "as 的宾语"
+    ]
+   ]
+  },
+  "pianists": {
+   "pos": "noun",
+   "role": "作介词 as 的宾语，说明肖邦被誉为什么",
+   "scene": "肖邦身上升起“钢琴家”的标记。",
+   "links": [
+    [
+     "celebrated",
+     "谓语"
+    ]
+   ]
+  },
+  "eventhough": {
+   "pos": "conj",
+   "role": "引导让步状语从句",
+   "scene": "鼓掌停下，灯光暗下来，台口的蜡烛开始点亮。",
+   "links": [
+    [
+     "only",
+     "从句谓语"
+    ],
+    [
+     "he",
+     "从句主语"
+    ]
+   ]
+  },
+  "only": {
+   "pos": "verb",
+   "role": "从句谓语 · 一般过去时（only 修饰 gave）",
+   "scene": "",
+   "links": [
+    [
+     "he",
+     "主语"
+    ],
+    [
+     "concerts",
+     "宾语"
+    ],
+    [
+     "eventhough",
+     "引导词"
+    ]
+   ]
+  },
+  "concerts": {
+   "pos": "noun",
+   "role": "宾语（gave 的宾语）",
+   "scene": "台口三十支蜡烛，一支支点亮。",
+   "links": [
+    [
+     "only",
+     "谓语"
+    ]
+   ]
+  },
+  "also": {
+   "pos": "phr",
+   "role": "He 指肖邦，是主语。was 是系动词，also 表示“也”",
+   "scene": "舞台灯光转回暖色的烛光。",
+   "links": [
+    [
+     "frederic",
+     "指代"
+    ],
+    [
+     "gifted",
+     "表语"
+    ]
+   ]
+  },
+  "gifted": {
+   "pos": "noun",
+   "role": "表语",
+   "scene": "",
+   "links": [
+    [
+     "also",
+     "主语和系动词所在的短语"
+    ],
+    [
+     "who",
+     "被指代"
+    ]
+   ]
+  },
+  "who": {
+   "pos": "pron",
+   "role": "引导定语从句，在从句中作主语",
+   "scene": "乐谱一页页从琴里飞出来。",
+   "links": [
+    [
+     "gifted",
+     "指代"
+    ],
+    [
+     "leftbehind",
+     "谓语"
+    ]
+   ]
+  },
+  "leftbehind": {
+   "pos": "verb",
+   "role": "从句谓语 · 一般过去时",
+   "scene": "谱页一页页飞出，绕着往上叠。",
+   "links": [
+    [
+     "who",
+     "主语"
+    ],
+    [
+     "works",
+     "宾语"
+    ]
+   ]
+  },
+  "works": {
+   "pos": "noun",
+   "role": "宾语（left behind 的宾语）",
+   "scene": "谱页叠成一座慢慢转的高塔。",
+   "links": [
+    [
+     "leftbehind",
+     "谓语"
+    ]
+   ]
+  }
+ },
+ "p3": {
+  "chopin": {
+   "pos": "noun",
+   "role": "主语",
+   "scene": "地图铺开，小肖邦站在村口的路上。",
+   "links": [
+    [
+     "born",
+     "谓语"
+    ],
+    [
+     "he",
+     "被指代"
+    ]
+   ]
+  },
+  "born": {
+   "pos": "verb",
+   "role": "谓语 · 一般过去时被动",
+   "scene": "",
+   "links": [
+    [
+     "chopin",
+     "主语"
+    ],
+    [
+     "village",
+     "地点状语"
+    ]
+   ]
+  },
+  "village": {
+   "pos": "phr",
+   "role": "整个 in a village in Poland 作地点状语。in Poland 说明村子在哪里",
+   "scene": "地图上的村子亮起标记。",
+   "links": [
+    [
+     "born",
+     "被修饰的谓语"
+    ]
+   ]
+  },
+  "he": {
+   "pos": "pron",
+   "role": "主语",
+   "scene": "",
+   "links": [
+    [
+     "chopin",
+     "指代"
+    ]
+   ]
+  },
+  "attend": {
+   "pos": "verb",
+   "role": "谓语 · 一般过去时否定",
+   "scene": "",
+   "links": [
+    [
+     "he",
+     "主语"
+    ],
+    [
+     "school",
+     "宾语"
+    ],
+    [
+     "until",
+     "时间限定"
+    ]
+   ]
+  },
+  "school": {
+   "pos": "noun",
+   "role": "宾语",
+   "scene": "路延伸到音乐学校，他长大一点。",
+   "links": [
+    [
+     "attend",
+     "谓语"
+    ]
+   ]
+  },
+  "until": {
+   "pos": "phr",
+   "role": "until 引导时间状语从句，与前面的否定连用，表示肖邦直到 16 岁才上音乐学校",
+   "scene": "",
+   "links": [
+    [
+     "attend",
+     "限定上音乐学校的时间"
+    ],
+    [
+     "he",
+     "从句主语"
+    ]
+   ]
+  },
+  "but": {
+   "pos": "conj",
+   "role": "并列连词，连接共用主语 He 的两个谓语，表示转折",
+   "scene": "",
+   "links": [
+    [
+     "attend",
+     "前一个谓语"
+    ],
+    [
+     "outdid",
+     "后一个谓语"
+    ]
+   ]
+  },
+  "soon": {
+   "pos": "adv",
+   "role": "状语（修饰 outdid）",
+   "scene": "",
+   "links": [
+    [
+     "outdid",
+     "修饰"
+    ]
+   ]
+  },
+  "outdid": {
+   "pos": "verb",
+   "role": "与 didn’t attend 共用主语 He。outdid 是谓语，his teachers 是宾语，his 指肖邦",
+   "scene": "老师出现，他一下比老师还高。",
+   "links": [
+    [
+     "he",
+     "主语"
+    ],
+    [
+     "soon",
+     "时间状语"
+    ],
+    [
+     "chopin",
+     "指代"
+    ]
+   ]
+  },
+  "parents": {
+   "pos": "noun",
+   "role": "His parents 作主语，His 指肖邦",
+   "scene": "老师退场，路通向维也纳。",
+   "links": [
+    [
+     "sent",
+     "谓语"
+    ],
+    [
+     "chopin",
+     "指代"
+    ]
+   ]
+  },
+  "sent": {
+   "pos": "verb",
+   "role": "sent 是一般过去时的谓语，him 是宾语，指肖邦。to 引出目的地",
+   "scene": "小肖邦沿路走向维也纳。",
+   "links": [
+    [
+     "parents",
+     "主语"
+    ],
+    [
+     "vienna",
+     "to 的宾语"
+    ],
+    [
+     "y1829",
+     "时间状语"
+    ],
+    [
+     "chopin",
+     "指代"
+    ]
+   ]
+  },
+  "vienna": {
+   "pos": "noun",
+   "role": "to 的宾语（地点）",
+   "scene": "维也纳亮起标记。",
+   "links": [
+    [
+     "sent",
+     "谓语"
+    ]
+   ]
+  },
+  "y1829": {
+   "pos": "phr",
+   "role": "时间状语",
+   "scene": "",
+   "links": [
+    [
+     "sent",
+     "被修饰的谓语"
+    ]
+   ]
+  },
+  "widen": {
+   "pos": "verb",
+   "role": "不定式，作目的状语",
+   "scene": "一圈波纹在维也纳荡开。",
+   "links": [
+    [
+     "experience",
+     "宾语"
+    ],
+    [
+     "sent",
+     "被说明的谓语"
+    ]
+   ]
+  },
+  "experience": {
+   "pos": "noun",
+   "role": "作 widen 的宾语，his 指肖邦",
+   "scene": "",
+   "links": [
+    [
+     "widen",
+     "后接本短语作宾语的动词"
+    ],
+    [
+     "chopin",
+     "指代"
+    ]
+   ]
+  },
+  "by1832": {
+   "pos": "phr",
+   "role": "时间状语（by + 时间，配过去完成时）",
+   "scene": "巴黎升起来，他走向巴黎。",
+   "links": [
+    [
+     "madeway",
+     "被限定的谓语"
+    ]
+   ]
+  },
+  "madeway": {
+   "pos": "verb",
+   "role": "had made his way to 表示“已经前往”，用过去完成时。his 与主语 he 都指肖邦",
+   "scene": "他沿路一路走到巴黎。",
+   "links": [
+    [
+     "he",
+     "主语"
+    ],
+    [
+     "paris",
+     "to 的宾语"
+    ],
+    [
+     "by1832",
+     "时间状语"
+    ],
+    [
+     "chopin",
+     "指代"
+    ]
+   ]
+  },
+  "paris": {
+   "pos": "noun",
+   "role": "to 的宾语（地点）",
+   "scene": "巴黎亮起标记。",
+   "links": [
+    [
+     "city",
+     "同位语"
+    ],
+    [
+     "madeway",
+     "谓语"
+    ]
+   ]
+  },
+  "city": {
+   "pos": "noun",
+   "role": "同位语（说明 Paris）",
+   "scene": "",
+   "links": [
+    [
+     "paris",
+     "the city 说明的地名"
+    ],
+    [
+     "that",
+     "被指代"
+    ]
+   ]
+  },
+  "that": {
+   "pos": "pron",
+   "role": "引导定语从句，在从句中作 call 的宾语",
+   "scene": "巴黎亮起暖光，镜头拉开看整张地图。",
+   "links": [
+    [
+     "city",
+     "指代"
+    ],
+    [
+     "callhome",
+     "谓语"
+    ]
+   ]
+  },
+  "callhome": {
+   "pos": "verb",
+   "role": "would call 是从句的谓语，表示过去将来。that 代替城市作宾语，home 是宾语补足语",
+   "scene": "",
+   "links": [
+    [
+     "he",
+     "主语"
+    ],
+    [
+     "that",
+     "宾语"
+    ],
+    [
+     "rest",
+     "时间状语"
+    ]
+   ]
+  },
+  "rest": {
+   "pos": "phr",
+   "role": "作时间状语，指肖邦的余生。his 指肖邦",
+   "scene": "",
+   "links": [
+    [
+     "callhome",
+     "被修饰的谓语"
+    ],
+    [
+     "chopin",
+     "指代"
+    ]
+   ]
+  }
+ },
+ "p4": {
+  "chopin": {
+   "pos": "noun",
+   "role": "主语",
+   "scene": "白天的琴房，他坐在琴前自己弹。",
+   "links": [
+    [
+     "was",
+     "系动词"
+    ],
+    [
+     "he",
+     "被指代"
+    ]
+   ]
+  },
+  "was": {
+   "pos": "verb",
+   "role": "系动词 · 一般过去时",
+   "scene": "",
+   "links": [
+    [
+     "chopin",
+     "主语"
+    ],
+    [
+     "pianist",
+     "第一个表语"
+    ],
+    [
+     "teacher",
+     "第二个表语"
+    ]
+   ]
+  },
+  "notonly": {
+   "pos": "conj",
+   "role": "关联连词，连接并列的两个表语",
+   "scene": "他从琴凳起身，站到琴边。",
+   "links": [
+    [
+     "pianist",
+     "并列项 1"
+    ],
+    [
+     "teacher",
+     "并列项 2"
+    ]
+   ]
+  },
+  "pianist": {
+   "pos": "noun",
+   "role": "表语（not only 后）",
+   "scene": "他坐在琴前弹着。",
+   "links": [
+    [
+     "teacher",
+     "并列"
+    ],
+    [
+     "notonly",
+     "关联连词"
+    ]
+   ]
+  },
+  "teacher": {
+   "pos": "noun",
+   "role": "表语（but also 后）",
+   "scene": "他站到琴边，坐着的学生与他面对面。",
+   "links": [
+    [
+     "pianist",
+     "并列"
+    ],
+    [
+     "notonly",
+     "关联连词"
+    ]
+   ]
+  },
+  "he": {
+   "pos": "pron",
+   "role": "主语",
+   "scene": "",
+   "links": [
+    [
+     "chopin",
+     "指代"
+    ],
+    [
+     "told",
+     "谓语"
+    ]
+   ]
+  },
+  "told": {
+   "pos": "verb",
+   "role": "谓语 · 一般过去时（often 修饰）",
+   "scene": "",
+   "links": [
+    [
+     "he",
+     "主语"
+    ],
+    [
+     "students",
+     "间接宾语"
+    ],
+    [
+     "soul",
+     "直接引语的第一句"
+    ],
+    [
+     "feel",
+     "直接引语的第二句"
+    ]
+   ]
+  },
+  "students": {
+   "pos": "noun",
+   "role": "作 told 的间接宾语，指听话的学生。his 指肖邦",
+   "scene": "坐着的学生亮起标记。",
+   "links": [
+    [
+     "told",
+     "谓语"
+    ],
+    [
+     "chopin",
+     "指代"
+    ]
+   ]
+  },
+  "soul": {
+   "pos": "phr",
+   "role": "第一句直接引语，作 told 的直接宾语。祈使句的意思是“全身心投入演奏”。your 指学生，it 指演奏",
+   "scene": "一团暖光从学生胸口流进琴里。",
+   "links": [
+    [
+     "told",
+     "引出这句话的动词"
+    ],
+    [
+     "students",
+     "指代"
+    ],
+    [
+     "feel",
+     "下一句的 Play 点明 it 指的活动"
+    ]
+   ]
+  },
+  "feel": {
+   "pos": "phr",
+   "role": "第二句直接引语，也是祈使句。the way you feel 说明演奏方式，其中 you 作 feel 的主语，指学生",
+   "scene": "学生跟着琴声摆动。",
+   "links": [
+    [
+     "told",
+     "引出这句话的动词"
+    ],
+    [
+     "soul",
+     "同属肖邦的叮嘱"
+    ],
+    [
+     "students",
+     "指代"
+    ]
+   ]
+  },
+  "this": {
+   "pos": "pron",
+   "role": "主语",
+   "scene": "今天的乐手出现，也这样演奏。",
+   "links": [
+    [
+     "soul",
+     "指代"
+    ],
+    [
+     "feel",
+     "指代"
+    ],
+    [
+     "advice",
+     "表语（对应）"
+    ]
+   ]
+  },
+  "is": {
+   "pos": "verb",
+   "role": "系动词 · 一般现在时",
+   "scene": "",
+   "links": [
+    [
+     "this",
+     "主语"
+    ],
+    [
+     "advice",
+     "表语"
+    ]
+   ]
+  },
+  "advice": {
+   "pos": "noun",
+   "role": "表语",
+   "scene": "",
+   "links": [
+    [
+     "this",
+     "主语"
+    ],
+    [
+     "that",
+     "被指代"
+    ]
+   ]
+  },
+  "that": {
+   "pos": "pron",
+   "role": "引导定语从句，在从句中作主语",
+   "scene": "",
+   "links": [
+    [
+     "advice",
+     "指代"
+    ],
+    [
+     "followed",
+     "谓语"
+    ]
+   ]
+  },
+  "followed": {
+   "pos": "verb",
+   "role": "is still followed 是定语从句的谓语，用一般现在时的被动语态。by 引出遵循建议的人",
+   "scene": "",
+   "links": [
+    [
+     "that",
+     "主语"
+    ],
+    [
+     "musicians",
+     "动作的执行者（by 后）"
+    ]
+   ]
+  },
+  "musicians": {
+   "pos": "noun",
+   "role": "musicians 作 by 的宾语，指出谁遵循这条建议。today 表示“如今”",
+   "scene": "今天的乐手被点亮，也这样演奏。",
+   "links": [
+    [
+     "followed",
+     "谓语（被动）"
+    ]
+   ]
+  }
+ },
+ "p6": {
+  "music": {
+   "pos": "noun",
+   "role": "His music 作主语，His 指肖邦",
+   "scene": "",
+   "links": [
+    [
+     "chopin",
+     "指代"
+    ],
+    [
+     "helped",
+     "谓语"
+    ]
+   ]
+  },
+  "also": {
+   "pos": "adv",
+   "role": "状语（修饰 helped）",
+   "scene": "",
+   "links": [
+    [
+     "helped",
+     "修饰"
+    ]
+   ]
+  },
+  "helped": {
+   "pos": "verb",
+   "role": "谓语 · 一般过去时",
+   "scene": "",
+   "links": [
+    [
+     "music",
+     "主语"
+    ],
+    [
+     "build",
+     "接在 helped 后的不定式"
+    ],
+    [
+     "also",
+     "状语"
+    ]
+   ]
+  },
+  "build": {
+   "pos": "phr",
+   "role": "build a nation 是接在 helped 后面、省略 to 的不定式。a nation 作 build 的宾语",
+   "scene": "地上铺开一张纸地图。",
+   "links": [
+    [
+     "helped",
+     "后接 build 的动词"
+    ],
+    [
+     "which",
+     "指回 a nation 的关系代词"
+    ]
+   ]
+  },
+  "which": {
+   "pos": "pron",
+   "role": "引导定语从句并作从句主语，指 build a nation 中的 a nation",
+   "scene": "地图撕成三块，被拉开。",
+   "links": [
+    [
+     "build",
+     "指代"
+    ],
+    [
+     "divided",
+     "谓语"
+    ]
+   ]
+  },
+  "divided": {
+   "pos": "verb",
+   "role": "was divided up 是定语从句的被动谓语，用一般过去时。by 引出瓜分波兰的国家",
+   "scene": "地图撕成三块，各染上别国的颜色。",
+   "links": [
+    [
+     "which",
+     "主语"
+    ],
+    [
+     "others",
+     "动作的执行者（by 后）"
+    ]
+   ]
+  },
+  "others": {
+   "pos": "noun",
+   "role": "by 的宾语（动作的执行者）",
+   "scene": "三块分别染上别国的颜色。",
+   "links": [
+    [
+     "divided",
+     "谓语（被动）"
+    ]
+   ]
+  },
+  "using": {
+   "pos": "phr",
+   "role": "方式状语（By doing）",
+   "scene": "站在裂缝中间的人拉起琴、跳起来。",
+   "links": [
+    [
+     "folk",
+     "宾语"
+    ],
+    [
+     "seemed",
+     "被修饰的谓语"
+    ]
+   ]
+  },
+  "folk": {
+   "pos": "noun",
+   "role": "using 的宾语",
+   "scene": "拉琴的人和跳舞的一对亮起标记。",
+   "links": [
+    [
+     "using",
+     "后接 Polish folk music 的动词"
+    ]
+   ]
+  },
+  "chopin": {
+   "pos": "noun",
+   "role": "主语",
+   "scene": "",
+   "links": [
+    [
+     "seemed",
+     "谓语"
+    ],
+    [
+     "music",
+     "被指代（His）"
+    ]
+   ]
+  },
+  "seemed": {
+   "pos": "verb",
+   "role": "seemed 是一般过去时，后接 to be saying，意思是“似乎正在说”",
+   "scene": "",
+   "links": [
+    [
+     "chopin",
+     "主语"
+    ],
+    [
+     "using",
+     "方式状语"
+    ],
+    [
+     "world",
+     "说话的对象"
+    ],
+    [
+     "we",
+     "saying 引出的直接引语"
+    ]
+   ]
+  },
+  "world": {
+   "pos": "phr",
+   "role": "介词短语，作状语（说话的对象）",
+   "scene": "",
+   "links": [
+    [
+     "seemed",
+     "说明 saying 的对象"
+    ]
+   ]
+  },
+  "we": {
+   "pos": "phr",
+   "role": "两处 We 都指包括肖邦在内的波兰人。We 是主语，are 是系动词",
+   "scene": "",
+   "links": [
+    [
+     "polishpeople",
+     "指代"
+    ],
+    [
+     "hispeople",
+     "同指波兰人"
+    ],
+    [
+     "country",
+     "第一处的表语"
+    ],
+    [
+     "people",
+     "第二处的表语"
+    ]
+   ]
+  },
+  "country": {
+   "pos": "noun",
+   "role": "作第一处 are 的表语。our 对应引语中的 We，指波兰人自己的国家",
+   "scene": "地图往回合。",
+   "links": [
+    [
+     "we",
+     "指代"
+    ],
+    [
+     "with",
+     "引出修饰 country 的短语"
+    ]
+   ]
+  },
+  "with": {
+   "pos": "prep",
+   "role": "引导介词短语，作后置定语（修饰 country）",
+   "scene": "",
+   "links": [
+    [
+     "country",
+     "整个 with 短语修饰的名词"
+    ],
+    [
+     "culture",
+     "宾语"
+    ]
+   ]
+  },
+  "culture": {
+   "pos": "noun",
+   "role": "作 with 的宾语。our 对应引语中的 We，指波兰人自己的文化",
+   "scene": "",
+   "links": [
+    [
+     "with",
+     "介词"
+    ],
+    [
+     "country",
+     "整个 with 短语修饰的名词"
+    ],
+    [
+     "we",
+     "指代"
+    ]
+   ]
+  },
+  "people": {
+   "pos": "noun",
+   "role": "作第二处 are 的表语。our 对应 We，our own people 指波兰人是一个独立的民族",
+   "scene": "地图又合拢一些。",
+   "links": [
+    [
+     "we",
+     "指代"
+    ],
+    [
+     "hispeople",
+     "同指波兰人"
+    ]
+   ]
+  },
+  "chopinsmusic": {
+   "pos": "noun",
+   "role": "作 encouraged 和 helped 的共同主语",
+   "scene": "肖邦身上发光，琴声响起。",
+   "links": [
+    [
+     "encouraged",
+     "第一个并列谓语"
+    ],
+    [
+     "them",
+     "第二个并列谓语 helped 所在的短语"
+    ],
+    [
+     "chopin",
+     "音乐的创作者"
+    ]
+   ]
+  },
+  "encouraged": {
+   "pos": "verb",
+   "role": "谓语 · 一般过去时",
+   "scene": "",
+   "links": [
+    [
+     "chopinsmusic",
+     "主语"
+    ],
+    [
+     "hispeople",
+     "宾语"
+    ],
+    [
+     "and",
+     "并列连词"
+    ]
+   ]
+  },
+  "hispeople": {
+   "pos": "noun",
+   "role": "作 encouraged 的宾语。his 指肖邦，整个短语指肖邦的波兰同胞",
+   "scene": "人群亮起标记。",
+   "links": [
+    [
+     "encouraged",
+     "谓语"
+    ],
+    [
+     "chopin",
+     "指代"
+    ],
+    [
+     "them",
+     "被指代"
+    ]
+   ]
+  },
+  "and": {
+   "pos": "conj",
+   "role": "并列连词，连接 encouraged 和 helped",
+   "scene": "",
+   "links": [
+    [
+     "encouraged",
+     "并列项 1"
+    ],
+    [
+     "them",
+     "并列项 2（helped them）"
+    ]
+   ]
+  },
+  "them": {
+   "pos": "phr",
+   "role": "谓语 helped + 宾语 them（指他的同胞）",
+   "scene": "",
+   "links": [
+    [
+     "hispeople",
+     "指代"
+    ],
+    [
+     "keepgoing",
+     "宾语补足语"
+    ],
+    [
+     "and",
+     "连接 encouraged 和 helped 的连词"
+    ]
+   ]
+  },
+  "keepgoing": {
+   "pos": "phr",
+   "role": "宾语补足语（help sb (to) do，省略 to）",
+   "scene": "天暗下来，他们还在跳舞。",
+   "links": [
+    [
+     "them",
+     "them 是 keep going 的逻辑主语"
+    ],
+    [
+     "through",
+     "引出经历的那段时间"
+    ]
+   ]
+  },
+  "through": {
+   "pos": "prep",
+   "role": "介词，through years of difficulty 说明他们在多年的困难中一直坚持",
+   "scene": "天暗下来。",
+   "links": [
+    [
+     "keepgoing",
+     "整个介词短语修饰的动作"
+    ],
+    [
+     "difficulty",
+     "宾语"
+    ]
+   ]
+  },
+  "difficulty": {
+   "pos": "noun",
+   "role": "through 的宾语",
+   "scene": "天暗下来，人们仍在跳。",
+   "links": [
+    [
+     "through",
+     "引导词"
+    ]
+   ]
+  },
+  "today": {
+   "pos": "adv",
+   "role": "时间状语",
+   "scene": "地图合成一整块，颜色回来、亮起来。",
+   "links": [
+    [
+     "thinkof",
+     "修饰"
+    ]
+   ]
+  },
+  "polishpeople": {
+   "pos": "noun",
+   "role": "主语",
+   "scene": "波兰人群亮起标记。",
+   "links": [
+    [
+     "thinkof",
+     "谓语"
+    ],
+    [
+     "we",
+     "被指代"
+    ]
+   ]
+  },
+  "proudly": {
+   "pos": "adv",
+   "role": "状语（修饰 think of）",
+   "scene": "",
+   "links": [
+    [
+     "thinkof",
+     "修饰"
+    ]
+   ]
+  },
+  "thinkof": {
+   "pos": "phr",
+   "role": "谓语 · 一般现在时（think of … as …）",
+   "scene": "",
+   "links": [
+    [
+     "polishpeople",
+     "主语"
+    ],
+    [
+     "poland",
+     "宾语"
+    ],
+    [
+     "countryof",
+     "as 的宾语，说明人们把波兰看作什么"
+    ]
+   ]
+  },
+  "poland": {
+   "pos": "noun",
+   "role": "think of 的宾语",
+   "scene": "",
+   "links": [
+    [
+     "thinkof",
+     "谓语"
+    ],
+    [
+     "countryof",
+     "对 Poland 的补充说明"
+    ]
+   ]
+  },
+  "countryof": {
+   "pos": "noun",
+   "role": "作 as 的宾语，整个 as 短语补充说明 Poland 被看作什么",
+   "scene": "肖邦身上发光，“肖邦的国度”亮起来。",
+   "links": [
+    [
+     "thinkof",
+     "think of … as 结构"
+    ],
+    [
+     "poland",
+     "被补充说明的宾语"
+    ]
+   ]
+  }
+ },
+ "p7": {
+  "when": {
+   "pos": "conj",
+   "role": "引导时间状语从句",
+   "scene": "黄昏的广场上，他还在弹琴。",
+   "links": [
+    [
+     "chopin",
+     "从句主语"
+    ],
+    [
+     "died",
+     "从句谓语"
+    ]
+   ]
+  },
+  "chopin": {
+   "pos": "noun",
+   "role": "从句主语",
+   "scene": "",
+   "links": [
+    [
+     "died",
+     "谓语"
+    ],
+    [
+     "attend",
+     "his funeral 中的 his 指肖邦"
+    ],
+    [
+     "his",
+     "被指代"
+    ]
+   ]
+  },
+  "died": {
+   "pos": "verb",
+   "role": "从句谓语 · 一般过去时",
+   "scene": "弹琴的人消失，琴盖慢慢合上。",
+   "links": [
+    [
+     "chopin",
+     "主语"
+    ],
+    [
+     "at39",
+     "时间状语"
+    ]
+   ]
+  },
+  "at39": {
+   "pos": "phr",
+   "role": "时间状语（年龄）",
+   "scene": "玛德莲教堂立起来。",
+   "links": [
+    [
+     "died",
+     "修饰"
+    ]
+   ]
+  },
+  "thousands": {
+   "pos": "noun",
+   "role": "主句主语",
+   "scene": "送葬的人一身黑，从右边走来。",
+   "links": [
+    [
+     "travelled",
+     "谓语"
+    ]
+   ]
+  },
+  "travelled": {
+   "pos": "verb",
+   "role": "谓语 · 一般过去时",
+   "scene": "人们走到教堂前停下。",
+   "links": [
+    [
+     "thousands",
+     "主语"
+    ],
+    [
+     "attend",
+     "目的状语"
+    ]
+   ]
+  },
+  "attend": {
+   "pos": "phr",
+   "role": "不定式作目的状语，说明人们为什么赶来。his 指肖邦",
+   "scene": "",
+   "links": [
+    [
+     "travelled",
+     "说明出行的目的"
+    ],
+    [
+     "thousands",
+     "参加葬礼的人"
+    ],
+    [
+     "chopin",
+     "指代"
+    ]
+   ]
+  },
+  "today": {
+   "pos": "adv",
+   "role": "时间状语",
+   "scene": "天亮了，教堂沉下去，衣服有了颜色，转向钢琴。",
+   "links": [
+    [
+     "still",
+     "修饰"
+    ]
+   ]
+  },
+  "aroundworld": {
+   "pos": "noun",
+   "role": "主语",
+   "scene": "人群亮起标记。",
+   "links": [
+    [
+     "still",
+     "谓语"
+    ]
+   ]
+  },
+  "still": {
+   "pos": "verb",
+   "role": "谓语 · 一般现在时（still 修饰）",
+   "scene": "琴盖打开，琴声又响起来。",
+   "links": [
+    [
+     "aroundworld",
+     "主语"
+    ],
+    [
+     "moving",
+     "宾语"
+    ]
+   ]
+  },
+  "his": {
+   "pos": "det",
+   "role": "物主限定词，指肖邦，作 music 的定语",
+   "scene": "",
+   "links": [
+    [
+     "chopin",
+     "指代"
+    ],
+    [
+     "moving",
+     "限定其中的 music"
+    ]
+   ]
+  },
+  "moving": {
+   "pos": "noun",
+   "role": "宾语（listen to 的宾语）",
+   "scene": "肖邦身上亮起光。",
+   "links": [
+    [
+     "still",
+     "listen to 所在的短语"
+    ],
+    [
+     "his",
+     "物主限定词"
+    ],
+    [
+     "it",
+     "被指代"
+    ]
+   ]
+  },
+  "it": {
+   "pos": "phr",
+   "role": "It 是主语，指肖邦的音乐。is 是后面四个并列过去分词共用的被动助动词",
+   "scene": "",
+   "links": [
+    [
+     "moving",
+     "指代"
+    ],
+    [
+     "studied",
+     "第一个过去分词"
+    ],
+    [
+     "played",
+     "第二个过去分词"
+    ],
+    [
+     "heard",
+     "第三个过去分词"
+    ],
+    [
+     "loved",
+     "第四个过去分词"
+    ]
+   ]
+  },
+  "studied": {
+   "pos": "verb",
+   "role": "studied 是第一个并列的过去分词，与 is 构成一般现在时的被动谓语",
+   "scene": "音乐学校立起来。",
+   "links": [
+    [
+     "it",
+     "共用的主语和被动助动词"
+    ],
+    [
+     "played",
+     "下一个并列项"
+    ]
+   ]
+  },
+  "played": {
+   "pos": "verb",
+   "role": "played 是第二个并列的过去分词，与 is 构成一般现在时的被动谓语",
+   "scene": "有人坐到琴前弹起来。",
+   "links": [
+    [
+     "it",
+     "共用的主语和被动助动词"
+    ],
+    [
+     "studied",
+     "上一个并列项"
+    ]
+   ]
+  },
+  "heard": {
+   "pos": "verb",
+   "role": "heard 是第三个并列的过去分词，与 is 构成一般现在时的被动谓语",
+   "scene": "一台电视立起来。",
+   "links": [
+    [
+     "it",
+     "共用的主语和被动助动词"
+    ],
+    [
+     "played",
+     "上一个并列项"
+    ]
+   ]
+  },
+  "and": {
+   "pos": "conj",
+   "role": "连接四个并列的过去分词短语，放在最后一项 loved 前",
+   "scene": "",
+   "links": [
+    [
+     "studied",
+     "第一项"
+    ],
+    [
+     "played",
+     "第二项"
+    ],
+    [
+     "heard",
+     "第三项"
+    ],
+    [
+     "loved",
+     "第四项"
+    ]
+   ]
+  },
+  "loved": {
+   "pos": "verb",
+   "role": "loved 是第四个并列的过去分词，与 is 构成被动谓语。young and old 放在 listeners 后，说明听众有老有少",
+   "scene": "一老一小出现，转向钢琴。",
+   "links": [
+    [
+     "it",
+     "共用的主语和被动助动词"
+    ],
+    [
+     "and",
+     "并列连词"
+    ]
+   ]
+  }
+ },
+ "p5": {
+  "polish": {
+   "pos": "adj",
+   "role": "定语（修饰 folk music）",
+   "scene": "地面从书中间铺开，村舍和椴树长起来。",
+   "links": [
+    [
+     "folkmusic",
+     "修饰"
+    ]
+   ]
+  },
+  "folkmusic": {
+   "pos": "noun",
+   "role": "第一句作主语；第三句作 of 的宾语",
+   "scene": "拉琴的人走进来，跳舞的一对转着进来。",
+   "links": [
+    [
+     "polish",
+     "定语"
+    ],
+    [
+     "was",
+     "第一句的系动词"
+    ],
+    [
+     "of",
+     "第三句中引出本短语的介词"
+    ],
+    [
+     "it",
+     "被指代"
+    ]
+   ]
+  },
+  "was": {
+   "pos": "verb",
+   "role": "系动词 · 一般过去时",
+   "scene": "",
+   "links": [
+    [
+     "folkmusic",
+     "主语"
+    ],
+    [
+     "kind",
+     "与 music 一起作表语"
+    ]
+   ]
+  },
+  "kind": {
+   "pos": "phr",
+   "role": "a kind of 与 music 一起作表语，kind 表示“种类”",
+   "scene": "旁边出现别的音乐，这只是其中一种。",
+   "links": [
+    [
+     "was",
+     "系动词"
+    ],
+    [
+     "music",
+     "of 的宾语"
+    ]
+   ]
+  },
+  "music": {
+   "pos": "noun",
+   "role": "第一句中作 a kind of 里的 of 的宾语，是 that 的先行词。第二句中是 Chopin’s music 的中心词，整个词组作 of 的宾语",
+   "scene": "",
+   "links": [
+    [
+     "kind",
+     "第一句含 of 的短语"
+    ],
+    [
+     "that",
+     "被指代"
+    ],
+    [
+     "of",
+     "第二句中引出 Chopin’s music 的介词"
+    ],
+    [
+     "chopins",
+     "第二句中修饰 music 的所有格"
+    ]
+   ]
+  },
+  "that": {
+   "pos": "pron",
+   "role": "引导定语从句，在从句中作 looked down on 的宾语",
+   "scene": "",
+   "links": [
+    [
+     "music",
+     "指代"
+    ],
+    [
+     "lookdownon",
+     "谓语"
+    ]
+   ]
+  },
+  "some": {
+   "pos": "det",
+   "role": "定语（修饰 people）",
+   "scene": "庄园升起来，三个人走上阳台。",
+   "links": [
+    [
+     "people",
+     "限定"
+    ]
+   ]
+  },
+  "people": {
+   "pos": "noun",
+   "role": "第一句中 some people 作从句主语。第三句中 people 作 caused 的宾语，也是 see 的动作发出者",
+   "scene": "",
+   "links": [
+    [
+     "some",
+     "第一处的限定词"
+    ],
+    [
+     "lookdownon",
+     "第一处的谓语"
+    ],
+    [
+     "caused",
+     "第二处是其宾语"
+    ],
+    [
+     "see",
+     "第二处的人发出这个动作"
+    ]
+   ]
+  },
+  "lookdownon": {
+   "pos": "verb",
+   "role": "从句谓语 · 一般过去时",
+   "scene": "他们扶着栏杆往下看，目光落到乐手身上。",
+   "links": [
+    [
+     "people",
+     "主语"
+    ],
+    [
+     "that",
+     "宾语"
+    ],
+    [
+     "atthetime",
+     "时间状语"
+    ]
+   ]
+  },
+  "atthetime": {
+   "pos": "phr",
+   "role": "时间状语",
+   "scene": "",
+   "links": [
+    [
+     "lookdownon",
+     "修饰"
+    ]
+   ]
+  },
+  "it": {
+   "pos": "pron",
+   "role": "主语（it was seen / it became）；第三句作 see 的宾语",
+   "scene": "",
+   "links": [
+    [
+     "folkmusic",
+     "指代"
+    ],
+    [
+     "seenas",
+     "第一处的谓语"
+    ],
+    [
+     "became",
+     "第二处的谓语"
+    ],
+    [
+     "see",
+     "第三处是其宾语"
+    ]
+   ]
+  },
+  "seenas": {
+   "pos": "verb",
+   "role": "was seen 是一般过去时的被动谓语，as 后说明人们当时怎样看待民间音乐",
+   "scene": "天色暗下去，人们灰下去、停住。",
+   "links": [
+    [
+     "it",
+     "主语"
+    ],
+    [
+     "simple",
+     "as 后并列的评价"
+    ],
+    [
+     "common",
+     "as 后并列的评价"
+    ]
+   ]
+  },
+  "too": {
+   "pos": "adv",
+   "role": "状语（修饰 simple）",
+   "scene": "",
+   "links": [
+    [
+     "simple",
+     "修饰"
+    ]
+   ]
+  },
+  "simple": {
+   "pos": "adj",
+   "role": "as 后的补足语",
+   "scene": "",
+   "links": [
+    [
+     "too",
+     "程度副词"
+    ],
+    [
+     "common",
+     "并列"
+    ],
+    [
+     "seenas",
+     "引出这项评价的结构"
+    ]
+   ]
+  },
+  "and": {
+   "pos": "conj",
+   "role": "并列连词，连接 simple 与 common",
+   "scene": "",
+   "links": [
+    [
+     "simple",
+     "并列项 1"
+    ],
+    [
+     "common",
+     "并列项 2"
+    ]
+   ]
+  },
+  "common": {
+   "pos": "adj",
+   "role": "as 后的补足语（与 simple 并列）",
+   "scene": "",
+   "links": [
+    [
+     "simple",
+     "并列"
+    ],
+    [
+     "and",
+     "并列连词"
+    ]
+   ]
+  },
+  "but": {
+   "pos": "conj",
+   "role": "并列连词，表转折",
+   "scene": "村子沉回地里，长出沙龙，烛光亮起。",
+   "links": [
+    [
+     "became",
+     "后一分句的谓语"
+    ]
+   ]
+  },
+  "became": {
+   "pos": "verb",
+   "role": "谓语 · 一般过去时（系动词）",
+   "scene": "钢琴和肖邦升起来，他弹起来。",
+   "links": [
+    [
+     "it",
+     "主语"
+    ],
+    [
+     "characteristic",
+     "表语"
+    ]
+   ]
+  },
+  "an": {
+   "pos": "det",
+   "role": "不定冠词，限定以 characteristic 为中心的名词短语",
+   "scene": "",
+   "links": [
+    [
+     "characteristic",
+     "限定"
+    ]
+   ]
+  },
+  "important": {
+   "pos": "adj",
+   "role": "定语（修饰 characteristic）",
+   "scene": "",
+   "links": [
+    [
+     "characteristic",
+     "修饰"
+    ]
+   ]
+  },
+  "characteristic": {
+   "pos": "noun",
+   "role": "表语",
+   "scene": "跳舞的人在他的光里跟着琴声跳。",
+   "links": [
+    [
+     "became",
+     "系动词"
+    ],
+    [
+     "important",
+     "定语"
+    ],
+    [
+     "of",
+     "引出后置定语"
+    ]
+   ]
+  },
+  "of": {
+   "pos": "prep",
+   "role": "第二句的 of 短语修饰 characteristic，说明是什么的特点。第三句的 of 短语修饰 use，说明运用了什么",
+   "scene": "",
+   "links": [
+    [
+     "characteristic",
+     "第二句修饰的名词"
+    ],
+    [
+     "music",
+     "第二句介词宾语的中心词"
+    ],
+    [
+     "use",
+     "第三句修饰的名词"
+    ],
+    [
+     "folkmusic",
+     "第三句介词宾语的中心词"
+    ]
+   ]
+  },
+  "chopins": {
+   "pos": "noun",
+   "role": "所有格，作定语（修饰 music）",
+   "scene": "",
+   "links": [
+    [
+     "music",
+     "修饰"
+    ],
+    [
+     "his",
+     "被指代"
+    ]
+   ]
+  },
+  "his": {
+   "pos": "det",
+   "role": "定语（他的），指肖邦",
+   "scene": "钢琴声更强。",
+   "links": [
+    [
+     "chopins",
+     "指代"
+    ],
+    [
+     "use",
+     "限定"
+    ]
+   ]
+  },
+  "use": {
+   "pos": "noun",
+   "role": "主语（名词，运用）",
+   "scene": "",
+   "links": [
+    [
+     "his",
+     "物主限定词"
+    ],
+    [
+     "caused",
+     "谓语"
+    ],
+    [
+     "of",
+     "引出运用的对象"
+    ]
+   ]
+  },
+  "caused": {
+   "pos": "verb",
+   "role": "caused 是一般过去时的谓语。cause sb to do sth 表示“使某人做某事”，to 引出宾语补足语",
+   "scene": "钢琴推出一圈波纹。",
+   "links": [
+    [
+     "use",
+     "主语"
+    ],
+    [
+     "people",
+     "宾语"
+    ],
+    [
+     "see",
+     "宾语补足语"
+    ]
+   ]
+  },
+  "see": {
+   "pos": "verb",
+   "role": "宾语补足语（to see … as …）",
+   "scene": "目光变成往上看。",
+   "links": [
+    [
+     "people",
+     "逻辑主语"
+    ],
+    [
+     "it",
+     "宾语"
+    ],
+    [
+     "artform",
+     "as 后的补足语"
+    ]
+   ]
+  },
+  "a": {
+   "pos": "det",
+   "role": "不定冠词，限定以 art form 为中心的名词短语",
+   "scene": "",
+   "links": [
+    [
+     "artform",
+     "限定"
+    ]
+   ]
+  },
+  "valuable": {
+   "pos": "adj",
+   "role": "定语（修饰 art form）",
+   "scene": "整个场景亮成金色。",
+   "links": [
+    [
+     "artform",
+     "修饰"
+    ]
+   ]
+  },
+  "artform": {
+   "pos": "noun",
+   "role": "作 as 的宾语，说明人们把波兰民间音乐看作什么",
+   "scene": "",
+   "links": [
+    [
+     "see",
+     "与 as 连用的动词"
+    ],
+    [
+     "valuable",
+     "定语"
+    ]
+   ]
+  }
+ }
+}

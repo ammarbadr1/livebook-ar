@@ -1,0 +1,40 @@
+{
+ "ideas": [],
+ "tf": [],
+ "notes": ["Morning at home", "Lessons in the morning", "Lunch, hockey and home", "Evening at home"],
+ "more": [
+  {
+   "type": "match",
+   "no": "1c",
+   "q": "Read again and complete the timetable with Timo’s activities.",
+   "zh": "再读一遍，把时间和 Timo 那时做的事连起来。",
+   "pairs": [
+    ["7:40 a.m.", "get up", "p1"],
+    ["9:00 a.m.", "school begins", "p2"],
+    ["12:00 p.m.", "have lunch", "p3"],
+    ["12:30 p.m.", "the afternoon lessons begin", "p3"],
+    ["2:15 p.m.", "the afternoon lessons finish", "p3"],
+    ["after school", "go to his ice hockey club", "p3"],
+    ["4:00 p.m.", "get home", "p3"],
+    ["6:00 p.m.", "have dinner", "p4"],
+    ["after dinner", "read with his parents for an hour", "p4"],
+    ["9:30 p.m.", "go to bed", "p4"]
+   ]
+  },
+  {
+   "type": "cloze",
+   "no": "1d",
+   "q": "Read again and answer the questions.",
+   "zh": "再读一遍，用课文里的词把答句补完整。",
+   "items": [
+    ["What lessons does Timo have every Tuesday morning? — One ___ lesson and two home economics lessons.", "Finnish", "p2"],
+    ["How long is each lesson at his school? — Each lesson is ___ minutes long.", "45", "p2"],
+    ["What club does Timo go to? — He goes to his ___ club.", "ice hockey", "p3"],
+    ["How does he make good use of his time? — After dinner, he reads with his parents for ___.", "an hour", "p4"]
+   ],
+   "extra": ["10", "music"]
+  }
+ ],
+ "no": {"tf": "1d"},
+ "ex": "课本 1c、1d · 读后练习"
+}

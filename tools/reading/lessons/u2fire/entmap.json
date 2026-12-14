@@ -1,0 +1,1869 @@
+{
+ "p1": {
+  "words": {
+   "0": {
+    "ent": "james",
+    "focus": 1,
+    "scene": ""
+   },
+   "1": {
+    "ent": "both",
+    "focus": 8,
+    "scene": "",
+    "play": false
+   },
+   "2": {
+    "ent": "james",
+    "focus": 4,
+    "scene": "",
+    "ground": "city"
+   },
+   "3": {
+    "ent": "city",
+    "focus": 4,
+    "scene": ""
+   },
+   "4": {
+    "ent": "city",
+    "focus": 4,
+    "scene": ""
+   },
+   "5": {
+    "ent": "james",
+    "focus": 8,
+    "scene": "",
+    "ground": "allen"
+   },
+   "6": {
+    "ent": "jamesRef",
+    "focus": 8,
+    "scene": "",
+    "ground": "allen"
+   },
+   "7": {
+    "ent": "allenRef",
+    "focus": 8,
+    "scene": ""
+   },
+   "8": {
+    "ent": "allen",
+    "focus": 8,
+    "scene": ""
+   },
+   "9": {
+    "ent": "",
+    "focus": 13,
+    "scene": "",
+    "play": false,
+    "card": "It was their first time …：这是他们第一次……，说的是一种经历，画面里没有单独的东西。"
+   },
+   "10": {
+    "ent": "",
+    "focus": 13,
+    "scene": "",
+    "play": false,
+    "card": "It was their first time …：这是他们第一次……，说的是一种经历，画面里没有单独的东西。"
+   },
+   "11": {
+    "ent": "both",
+    "focus": 13,
+    "scene": ""
+   },
+   "12": {
+    "ent": "",
+    "focus": 13,
+    "scene": "",
+    "card": "It was their first time …：这是他们第一次……，说的是一种经历，画面里没有单独的东西。"
+   },
+   "13": {
+    "ent": "",
+    "focus": 13,
+    "scene": "",
+    "card": "It was their first time …：这是他们第一次……，说的是一种经历，画面里没有单独的东西。"
+   },
+   "14": {
+    "ent": "",
+    "focus": 18,
+    "scene": "",
+    "play": false,
+    "card": "living away from their families：离开家人生活，说的是他们的处境。"
+   },
+   "15": {
+    "ent": "",
+    "focus": 18,
+    "scene": "",
+    "card": "living away from their families：离开家人生活，说的是他们的处境。"
+   },
+   "16": {
+    "ent": "",
+    "focus": 18,
+    "scene": "",
+    "card": "living away from their families：离开家人生活，说的是他们的处境。"
+   },
+   "18": {
+    "ent": "",
+    "focus": 18,
+    "scene": "",
+    "card": "living away from their families：离开家人生活，说的是他们的处境。"
+   },
+   "17": {
+    "ent": "both",
+    "focus": 18,
+    "scene": ""
+   },
+   "19": {
+    "ent": "",
+    "focus": 28,
+    "scene": "",
+    "card": "and 连着前后两句。"
+   },
+   "20": {
+    "ent": "both",
+    "focus": 20,
+    "scene": ""
+   },
+   "21": {
+    "ent": "both",
+    "focus": 28,
+    "scene": "",
+    "play": false
+   },
+   "22": {
+    "ent": "selves",
+    "focus": 28,
+    "scene": "",
+    "play": false
+   },
+   "23": {
+    "ent": "things",
+    "focus": 28,
+    "scene": ""
+   },
+   "24": {
+    "ent": "",
+    "focus": 28,
+    "scene": "",
+    "play": false
+   },
+   "25": {
+    "ent": "things",
+    "focus": 28,
+    "scene": "",
+    "play": false
+   },
+   "26": {
+    "ent": "things",
+    "focus": 28,
+    "scene": ""
+   },
+   "27": {
+    "ent": "things",
+    "focus": 28,
+    "scene": ""
+   },
+   "28": {
+    "ent": "selves",
+    "focus": 28,
+    "scene": ""
+   }
+  },
+  "pins": {
+   "james": "James",
+   "allen": "Allen",
+   "city": "city"
+  },
+  "pick": [
+   "james",
+   "allen",
+   "city"
+  ]
+ },
+ "p2": {
+  "words": {
+   "0": {
+    "ent": "",
+    "focus": 1,
+    "scene": "",
+    "card": "One Saturday 交代时间。"
+   },
+   "1": {
+    "ent": "",
+    "focus": 1,
+    "scene": "",
+    "card": "One Saturday 交代时间。"
+   },
+   "2": {
+    "ent": "james",
+    "focus": 2,
+    "scene": ""
+   },
+   "3": {
+    "ent": "james",
+    "focus": 7,
+    "scene": "",
+    "play": false
+   },
+   "4": {
+    "ent": "",
+    "focus": 7,
+    "scene": "",
+    "play": false
+   },
+   "5": {
+    "ent": "chicken",
+    "focus": 7,
+    "scene": "",
+    "play": false
+   },
+   "6": {
+    "ent": "chicken",
+    "focus": 7,
+    "scene": ""
+   },
+   "7": {
+    "ent": "chicken",
+    "focus": 7,
+    "scene": ""
+   },
+   "8": {
+    "ent": "",
+    "focus": 14,
+    "scene": "",
+    "card": "First 和后面的 Then 排出先后。"
+   },
+   "9": {
+    "ent": "james",
+    "focus": 9,
+    "scene": ""
+   },
+   "10": {
+    "ent": "oilPour",
+    "focus": 14,
+    "scene": "",
+    "play": 8
+   },
+   "11": {
+    "ent": "oil",
+    "focus": 14,
+    "scene": ""
+   },
+   "12": {
+    "ent": "oil",
+    "focus": 14,
+    "scene": "",
+    "ground": "pan"
+   },
+   "13": {
+    "ent": "pan",
+    "focus": 14,
+    "scene": ""
+   },
+   "14": {
+    "ent": "pan",
+    "focus": 14,
+    "scene": ""
+   },
+   "15": {
+    "ent": "",
+    "focus": 20,
+    "scene": "",
+    "card": "Then：倒完油以后。"
+   },
+   "16": {
+    "ent": "james",
+    "focus": 16,
+    "scene": ""
+   },
+   "17": {
+    "ent": "jStove",
+    "focus": 17,
+    "scene": "",
+    "play": 17,
+    "viz": "beforeBeat",
+    "before": 21
+   },
+   "18": {
+    "ent": "burner",
+    "focus": 18,
+    "scene": "",
+    "play": false,
+    "viz": "beforeBeat",
+    "before": 21
+   },
+   "19": {
+    "ent": "stove",
+    "focus": 20,
+    "scene": "",
+    "viz": "beforeBeat",
+    "before": 21
+   },
+   "20": {
+    "ent": "stove",
+    "focus": 20,
+    "scene": "",
+    "viz": "beforeBeat",
+    "before": 21
+   },
+   "21": {
+    "ent": "",
+    "focus": 26,
+    "scene": "",
+    "card": "and 连着两个动作：打开炉灶、让油自己热。"
+   },
+   "22": {
+    "ent": "leavingOil",
+    "focus": 24,
+    "scene": "",
+    "play": 22,
+    "viz": "beforeBeat",
+    "before": 27
+   },
+   "23": {
+    "ent": "oil",
+    "focus": 26,
+    "scene": ""
+   },
+   "24": {
+    "ent": "oil",
+    "focus": 26,
+    "scene": ""
+   },
+   "25": {
+    "ent": "",
+    "focus": 26,
+    "scene": "",
+    "play": false,
+    "card": "to heat 和 heat 一起作宾语补足语。"
+   },
+   "26": {
+    "ent": "oil",
+    "focus": 26,
+    "scene": "",
+    "play": false
+   },
+   "27": {
+    "ent": "whileCooking",
+    "focus": 31,
+    "scene": ""
+   },
+   "28": {
+    "ent": "james",
+    "focus": 28,
+    "scene": ""
+   },
+   "29": {
+    "ent": "jChicken",
+    "focus": 31,
+    "scene": "",
+    "play": 27
+   },
+   "30": {
+    "ent": "chicken",
+    "focus": 31,
+    "scene": ""
+   },
+   "31": {
+    "ent": "chicken",
+    "focus": 31,
+    "scene": ""
+   },
+   "32": {
+    "ent": "",
+    "focus": 33,
+    "scene": "",
+    "card": "Just then：就在他处理鸡肉的时候。"
+   },
+   "33": {
+    "ent": "",
+    "focus": 33,
+    "scene": "",
+    "card": "Just then：就在他处理鸡肉的时候。"
+   },
+   "34": {
+    "ent": "james",
+    "focus": 34,
+    "scene": ""
+   },
+   "35": {
+    "ent": "james",
+    "focus": 39,
+    "scene": "",
+    "play": 34
+   },
+   "36": {
+    "ent": "door",
+    "focus": 39,
+    "scene": ""
+   },
+   "37": {
+    "ent": "door",
+    "focus": 39,
+    "scene": ""
+   },
+   "38": {
+    "ent": "door",
+    "focus": 39,
+    "scene": ""
+   },
+   "39": {
+    "ent": "door",
+    "focus": 39,
+    "scene": "",
+    "play": 36
+   },
+   "40": {
+    "ent": "allen",
+    "focus": 46,
+    "scene": "",
+    "ground": "door",
+    "play": 36
+   },
+   "41": {
+    "ent": "allen",
+    "focus": 46,
+    "scene": "",
+    "ground": "door"
+   },
+   "42": {
+    "ent": "allen",
+    "focus": 46,
+    "scene": ""
+   },
+   "43": {
+    "ent": "allen",
+    "focus": 46,
+    "scene": ""
+   },
+   "44": {
+    "ent": "allen",
+    "focus": 46,
+    "scene": ""
+   },
+   "45": {
+    "ent": "allen",
+    "focus": 45,
+    "scene": ""
+   },
+   "46": {
+    "ent": "allen",
+    "focus": 46,
+    "scene": "",
+    "play": 43
+   }
+  },
+  "pins": {
+   "james": "James",
+   "pan": "pan",
+   "stove": "stove",
+   "chicken": "chicken",
+   "oil": "oil",
+   "door": "door",
+   "allen": "Allen"
+  },
+  "pick": [
+   "james",
+   "pan",
+   "stove",
+   "chicken",
+   "oil",
+   "door",
+   "allen"
+  ]
+ },
+ "p3": {
+  "words": {
+   "0": {
+    "ent": "allen",
+    "focus": 5,
+    "scene": "",
+    "play": false
+   },
+   "1": {
+    "ent": "allen",
+    "focus": 1,
+    "scene": "",
+    "play": false
+   },
+   "2": {
+    "ent": "allen",
+    "focus": 2,
+    "scene": ""
+   },
+   "3": {
+    "ent": "allen",
+    "focus": 5,
+    "scene": "",
+    "play": 0
+   },
+   "4": {
+    "ent": "allen",
+    "focus": 5,
+    "scene": "",
+    "play": false
+   },
+   "5": {
+    "ent": "allen",
+    "focus": 5,
+    "scene": ""
+   },
+   "6": {
+    "ent": "allen",
+    "focus": 7,
+    "scene": ""
+   },
+   "7": {
+    "ent": "allen",
+    "focus": 7,
+    "scene": "",
+    "play": false
+   },
+   "8": {
+    "ent": "james",
+    "focus": 9,
+    "scene": "",
+    "play": false
+   },
+   "9": {
+    "ent": "james",
+    "focus": 9,
+    "scene": ""
+   },
+   "10": {
+    "ent": "james",
+    "focus": 10,
+    "scene": ""
+   },
+   "11": {
+    "ent": "james",
+    "focus": 16,
+    "scene": "",
+    "ground": "allen",
+    "play": 10
+   },
+   "12": {
+    "ent": "allen",
+    "focus": 16,
+    "scene": ""
+   },
+   "13": {
+    "ent": "both",
+    "focus": 16,
+    "scene": "",
+    "ground": "living"
+   },
+   "14": {
+    "ent": "living",
+    "focus": 16,
+    "scene": ""
+   },
+   "15": {
+    "ent": "living",
+    "focus": 16,
+    "scene": ""
+   },
+   "16": {
+    "ent": "living",
+    "focus": 16,
+    "scene": ""
+   },
+   "17": {
+    "ent": "james",
+    "focus": 17,
+    "scene": ""
+   },
+   "18": {
+    "ent": "james",
+    "focus": 25,
+    "scene": "",
+    "play": false
+   },
+   "19": {
+    "ent": "",
+    "focus": 25,
+    "scene": "",
+    "play": false,
+    "card": "to 是不定式符号。"
+   },
+   "20": {
+    "ent": "james",
+    "focus": 25,
+    "scene": "",
+    "play": false
+   },
+   "21": {
+    "ent": "allen",
+    "focus": 25,
+    "scene": ""
+   },
+   "22": {
+    "ent": "allen",
+    "focus": 25,
+    "scene": ""
+   },
+   "23": {
+    "ent": "allen",
+    "focus": 25,
+    "scene": ""
+   },
+   "24": {
+    "ent": "allen",
+    "focus": 25,
+    "scene": ""
+   },
+   "25": {
+    "ent": "allen",
+    "focus": 25,
+    "scene": ""
+   },
+   "26": {
+    "ent": "allen",
+    "focus": 29,
+    "scene": ""
+   },
+   "27": {
+    "ent": "allen",
+    "focus": 27,
+    "scene": ""
+   },
+   "28": {
+    "ent": "allen",
+    "focus": 29,
+    "scene": "",
+    "play": 26,
+    "viz": "beforeBeat",
+    "before": 31
+   },
+   "29": {
+    "ent": "allen",
+    "focus": 29,
+    "scene": "",
+    "play": false,
+    "viz": "beforeBeat",
+    "before": 31
+   },
+   "30": {
+    "ent": "",
+    "focus": 32,
+    "scene": ""
+   },
+   "31": {
+    "ent": "allen",
+    "focus": 32,
+    "scene": "",
+    "play": 30
+   },
+   "32": {
+    "ent": "allen",
+    "focus": 32,
+    "scene": ""
+   }
+  },
+  "pins": {
+   "james": "James",
+   "allen": "Allen",
+   "living": "living room"
+  },
+  "pick": [
+   "james",
+   "allen",
+   "living"
+  ]
+ },
+ "p4": {
+  "words": {
+   "0": {
+    "ent": "allen",
+    "focus": 5,
+    "scene": ""
+   },
+   "1": {
+    "ent": "",
+    "focus": 5,
+    "scene": "",
+    "play": false,
+    "card": "do 帮着构成问句。"
+   },
+   "2": {
+    "ent": "jamesRef",
+    "focus": 5,
+    "scene": ""
+   },
+   "3": {
+    "ent": "jamesRef",
+    "focus": 5,
+    "scene": "",
+    "ground": "allen",
+    "play": false
+   },
+   "4": {
+    "ent": "panOil",
+    "focus": 5,
+    "scene": ""
+   },
+   "5": {
+    "ent": "panOil",
+    "focus": 5,
+    "scene": "",
+    "play": false
+   },
+   "6": {
+    "ent": "james",
+    "focus": 7,
+    "scene": ""
+   },
+   "7": {
+    "ent": "james",
+    "focus": 7,
+    "scene": ""
+   },
+   "8": {
+    "ent": "both",
+    "focus": 14,
+    "scene": ""
+   },
+   "9": {
+    "ent": "both",
+    "focus": 14,
+    "scene": ""
+   },
+   "10": {
+    "ent": "both",
+    "focus": 14,
+    "scene": "",
+    "play": 8
+   },
+   "11": {
+    "ent": "both",
+    "focus": 14,
+    "scene": ""
+   },
+   "12": {
+    "ent": "both",
+    "focus": 14,
+    "scene": "",
+    "ground": "kitchen"
+   },
+   "13": {
+    "ent": "kitchen",
+    "focus": 14,
+    "scene": ""
+   },
+   "14": {
+    "ent": "kitchen",
+    "focus": 14,
+    "scene": ""
+   },
+   "15": {
+    "ent": "pan",
+    "focus": 19,
+    "scene": ""
+   },
+   "16": {
+    "ent": "pan",
+    "focus": 19,
+    "scene": ""
+   },
+   "17": {
+    "ent": "pan",
+    "focus": 19,
+    "scene": "",
+    "play": false
+   },
+   "18": {
+    "ent": "flames",
+    "focus": 19,
+    "scene": "",
+    "ground": "pan"
+   },
+   "19": {
+    "ent": "flames",
+    "focus": 19,
+    "scene": ""
+   },
+   "20": {
+    "ent": "flames",
+    "focus": 26,
+    "scene": ""
+   },
+   "21": {
+    "ent": "flames",
+    "focus": 26,
+    "scene": ""
+   },
+   "22": {
+    "ent": "flames",
+    "focus": 26,
+    "scene": "",
+    "play": false
+   },
+   "23": {
+    "ent": "flames",
+    "focus": 26,
+    "scene": "",
+    "play": 20
+   },
+   "24": {
+    "ent": "flames",
+    "focus": 26,
+    "scene": ""
+   },
+   "25": {
+    "ent": "",
+    "focus": 26,
+    "scene": "",
+    "card": "空气看不见，往上蹿的是火苗。"
+   },
+   "26": {
+    "ent": "",
+    "focus": 26,
+    "scene": "",
+    "card": "空气看不见，往上蹿的是火苗。"
+   },
+   "27": {
+    "ent": "james",
+    "focus": 29,
+    "scene": ""
+   },
+   "28": {
+    "ent": "james",
+    "focus": 29,
+    "scene": ""
+   },
+   "29": {
+    "ent": "james",
+    "focus": 29,
+    "scene": ""
+   },
+   "30": {
+    "ent": "james",
+    "focus": 30,
+    "scene": ""
+   },
+   "31": {
+    "ent": "jStove",
+    "focus": 36,
+    "scene": "",
+    "play": 30
+   },
+   "32": {
+    "ent": "jStove",
+    "focus": 36,
+    "scene": "",
+    "play": false
+   },
+   "33": {
+    "ent": "stove",
+    "focus": 36,
+    "scene": ""
+   },
+   "34": {
+    "ent": "stove",
+    "focus": 36,
+    "scene": ""
+   },
+   "35": {
+    "ent": "james",
+    "focus": 36,
+    "scene": ""
+   },
+   "36": {
+    "ent": "james",
+    "focus": 36,
+    "scene": ""
+   },
+   "37": {
+    "ent": "",
+    "focus": 44,
+    "scene": "",
+    "card": "But 引出意外：关了火，可人离锅太近。"
+   },
+   "38": {
+    "ent": "james",
+    "focus": 44,
+    "scene": "",
+    "viz": "beforeBeat",
+    "before": 45
+   },
+   "39": {
+    "ent": "james",
+    "focus": 44,
+    "scene": "",
+    "play": false,
+    "viz": "beforeBeat",
+    "before": 45
+   },
+   "40": {
+    "ent": "jPan",
+    "focus": 41,
+    "scene": "",
+    "viz": "beforeBeat",
+    "before": 45
+   },
+   "41": {
+    "ent": "jPan",
+    "focus": 41,
+    "scene": "",
+    "viz": "beforeBeat",
+    "before": 45
+   },
+   "42": {
+    "ent": "james",
+    "focus": 42,
+    "scene": "",
+    "ground": "pan",
+    "viz": "beforeBeat",
+    "before": 45
+   },
+   "43": {
+    "ent": "pan",
+    "focus": 44,
+    "scene": "",
+    "viz": "beforeBeat",
+    "before": 45
+   },
+   "44": {
+    "ent": "pan",
+    "focus": 44,
+    "scene": "",
+    "viz": "beforeBeat",
+    "before": 45
+   },
+   "45": {
+    "ent": "jShirtFire",
+    "focus": 51,
+    "scene": ""
+   },
+   "46": {
+    "ent": "shirtFire",
+    "focus": 51,
+    "scene": ""
+   },
+   "47": {
+    "ent": "shirtFire",
+    "focus": 51,
+    "scene": ""
+   },
+   "48": {
+    "ent": "shirtFire",
+    "focus": 51,
+    "scene": "",
+    "play": 46
+   },
+   "49": {
+    "ent": "shirtFire",
+    "focus": 51,
+    "scene": "",
+    "ground": "shirt"
+   },
+   "50": {
+    "ent": "jamesRef",
+    "focus": 51,
+    "scene": "",
+    "ground": "shirt"
+   },
+   "51": {
+    "ent": "shirt",
+    "focus": 51,
+    "scene": ""
+   },
+   "52": {
+    "ent": "james",
+    "focus": 52,
+    "scene": ""
+   },
+   "53": {
+    "ent": "james",
+    "focus": 54,
+    "scene": "",
+    "play": 52,
+    "viz": "beforeBeat",
+    "before": 56
+   },
+   "54": {
+    "ent": "james",
+    "focus": 54,
+    "scene": "",
+    "play": false,
+    "viz": "beforeBeat",
+    "before": 56
+   },
+   "55": {
+    "ent": "",
+    "focus": 60,
+    "scene": "",
+    "card": "and 连着大叫和扑倒两个动作。"
+   },
+   "56": {
+    "ent": "james",
+    "focus": 60,
+    "scene": "",
+    "play": 56
+   },
+   "57": {
+    "ent": "james",
+    "focus": 60,
+    "scene": ""
+   },
+   "58": {
+    "ent": "james",
+    "focus": 60,
+    "scene": "",
+    "ground": "floor"
+   },
+   "59": {
+    "ent": "floor",
+    "focus": 60,
+    "scene": ""
+   },
+   "60": {
+    "ent": "floor",
+    "focus": 60,
+    "scene": ""
+   },
+   "61": {
+    "ent": "james",
+    "focus": 61,
+    "scene": ""
+   },
+   "62": {
+    "ent": "james",
+    "focus": 68,
+    "scene": "",
+    "play": 65
+   },
+   "63": {
+    "ent": "james",
+    "focus": 68,
+    "scene": "",
+    "play": false
+   },
+   "64": {
+    "ent": "shirtFire",
+    "focus": 65,
+    "scene": "",
+    "viz": "beforeBeat",
+    "before": 66
+   },
+   "65": {
+    "ent": "shirtFire",
+    "focus": 65,
+    "scene": "",
+    "viz": "beforeBeat",
+    "before": 66
+   },
+   "66": {
+    "ent": "james",
+    "focus": 67,
+    "scene": "",
+    "play": 66
+   },
+   "67": {
+    "ent": "james",
+    "focus": 67,
+    "scene": "",
+    "play": 66
+   },
+   "68": {
+    "ent": "james",
+    "focus": 70,
+    "scene": "",
+    "ground": "floor"
+   },
+   "69": {
+    "ent": "floor",
+    "focus": 70,
+    "scene": ""
+   },
+   "70": {
+    "ent": "floor",
+    "focus": 70,
+    "scene": ""
+   },
+   "71": {
+    "ent": "",
+    "focus": 76,
+    "scene": "",
+    "card": "but：他身上的火灭了，锅里的火还在烧。"
+   },
+   "72": {
+    "ent": "pan",
+    "focus": 76,
+    "scene": ""
+   },
+   "73": {
+    "ent": "pan",
+    "focus": 76,
+    "scene": ""
+   },
+   "74": {
+    "ent": "flames",
+    "focus": 76,
+    "scene": "",
+    "play": false
+   },
+   "75": {
+    "ent": "flames",
+    "focus": 76,
+    "scene": ""
+   },
+   "76": {
+    "ent": "flames",
+    "focus": 76,
+    "scene": "",
+    "play": false
+   }
+  },
+  "pins": {
+   "james": "James",
+   "allen": "Allen",
+   "pan": "pan",
+   "flames": "flames",
+   "stove": "stove",
+   "shirt": "shirt",
+   "floor": "floor",
+   "kitchen": "kitchen"
+  },
+  "pick": [
+   "james",
+   "pan",
+   "flames",
+   "shirt",
+   "floor",
+   "stove",
+   "kitchen"
+  ]
+ },
+ "p5": {
+  "words": {
+   "0": {
+    "ent": "james",
+    "focus": 4,
+    "scene": "",
+    "play": false
+   },
+   "1": {
+    "ent": "",
+    "focus": 4,
+    "scene": "",
+    "card": "喊取水和想到用水时，水龙头都关着，没有水流。"
+   },
+   "2": {
+    "ent": "james",
+    "focus": 4,
+    "scene": ""
+   },
+   "3": {
+    "ent": "james",
+    "focus": 4,
+    "scene": ""
+   },
+   "4": {
+    "ent": "james",
+    "focus": 4,
+    "scene": "",
+    "play": 0
+   },
+   "5": {
+    "ent": "allen",
+    "focus": 5,
+    "scene": ""
+   },
+   "6": {
+    "ent": "aTap",
+    "focus": 10,
+    "scene": "",
+    "play": false,
+    "viz": "beforeBeat",
+    "before": 11
+   },
+   "7": {
+    "ent": "aTap",
+    "focus": 10,
+    "scene": "",
+    "play": false,
+    "viz": "beforeBeat",
+    "before": 11
+   },
+   "8": {
+    "ent": "",
+    "focus": 10,
+    "scene": "",
+    "play": false,
+    "viz": "beforeBeat",
+    "before": 11
+   },
+   "9": {
+    "ent": "aTap",
+    "focus": 9,
+    "scene": "",
+    "play": false,
+    "viz": "beforeBeat",
+    "before": 11
+   },
+   "10": {
+    "ent": "tap",
+    "focus": 10,
+    "scene": "",
+    "viz": "beforeBeat",
+    "before": 11
+   },
+   "11": {
+    "ent": "allen",
+    "focus": 14,
+    "scene": ""
+   },
+   "12": {
+    "ent": "allen",
+    "focus": 14,
+    "scene": ""
+   },
+   "13": {
+    "ent": "allen",
+    "focus": 14,
+    "scene": "",
+    "play": 11
+   },
+   "14": {
+    "ent": "allen",
+    "focus": 14,
+    "scene": ""
+   },
+   "15": {
+    "ent": "",
+    "focus": 26,
+    "scene": "",
+    "card": "thanks to 引出他为什么知道：在学校上过急救和安全课。课不在画面里。"
+   },
+   "16": {
+    "ent": "",
+    "focus": 26,
+    "scene": "",
+    "card": "thanks to 引出他为什么知道：在学校上过急救和安全课。课不在画面里。"
+   },
+   "17": {
+    "ent": "",
+    "focus": 26,
+    "scene": "",
+    "card": "thanks to 引出他为什么知道：在学校上过急救和安全课。课不在画面里。"
+   },
+   "18": {
+    "ent": "",
+    "focus": 26,
+    "scene": "",
+    "card": "thanks to 引出他为什么知道：在学校上过急救和安全课。课不在画面里。"
+   },
+   "19": {
+    "ent": "",
+    "focus": 26,
+    "scene": "",
+    "card": "thanks to 引出他为什么知道：在学校上过急救和安全课。课不在画面里。"
+   },
+   "20": {
+    "ent": "",
+    "focus": 26,
+    "scene": "",
+    "card": "thanks to 引出他为什么知道：在学校上过急救和安全课。课不在画面里。"
+   },
+   "21": {
+    "ent": "",
+    "focus": 26,
+    "scene": "",
+    "card": "thanks to 引出他为什么知道：在学校上过急救和安全课。课不在画面里。"
+   },
+   "22": {
+    "ent": "",
+    "focus": 26,
+    "scene": "",
+    "card": "thanks to 引出他为什么知道：在学校上过急救和安全课。课不在画面里。"
+   },
+   "23": {
+    "ent": "allen",
+    "focus": 26,
+    "scene": ""
+   },
+   "24": {
+    "ent": "",
+    "focus": 26,
+    "scene": "",
+    "play": false,
+    "card": "he took at school 是修饰 classes 的定语从句，说的是以前的事。"
+   },
+   "25": {
+    "ent": "",
+    "focus": 26,
+    "scene": "",
+    "card": "he took at school 是修饰 classes 的定语从句，说的是以前的事。"
+   },
+   "26": {
+    "ent": "",
+    "focus": 26,
+    "scene": "",
+    "card": "he took at school 是修饰 classes 的定语从句，说的是以前的事。"
+   },
+   "27": {
+    "ent": "allen",
+    "focus": 28,
+    "scene": ""
+   },
+   "28": {
+    "ent": "allen",
+    "focus": 36,
+    "scene": "",
+    "play": false
+   },
+   "29": {
+    "ent": "",
+    "focus": 36,
+    "scene": "",
+    "card": "that 引出他知道的内容。"
+   },
+   "30": {
+    "ent": "",
+    "focus": 36,
+    "scene": "",
+    "card": "喊取水和想到用水时，水龙头都关着，没有水流。"
+   },
+   "31": {
+    "ent": "",
+    "focus": 36,
+    "scene": "",
+    "play": false,
+    "card": "这是艾伦想到的道理：水会让油火更糟。画面里不演把水泼上去。"
+   },
+   "32": {
+    "ent": "",
+    "focus": 36,
+    "scene": "",
+    "play": false,
+    "card": "这是艾伦想到的道理：水会让油火更糟。画面里不演把水泼上去。"
+   },
+   "33": {
+    "ent": "flames",
+    "focus": 36,
+    "scene": ""
+   },
+   "34": {
+    "ent": "flames",
+    "focus": 36,
+    "scene": ""
+   },
+   "35": {
+    "ent": "",
+    "focus": 36,
+    "scene": "",
+    "card": "much worse：糟得多。这是艾伦想到的后果，没有发生。"
+   },
+   "36": {
+    "ent": "",
+    "focus": 36,
+    "scene": "",
+    "card": "much worse：糟得多。这是艾伦想到的后果，没有发生。"
+   },
+   "37": {
+    "ent": "ext",
+    "focus": 37,
+    "scene": "",
+    "ground": "tap",
+    "play": 37,
+    "viz": "beforeBeat",
+    "before": 39
+   },
+   "38": {
+    "ent": "allen",
+    "focus": 38,
+    "scene": ""
+   },
+   "39": {
+    "ent": "aExt",
+    "focus": 39,
+    "scene": "",
+    "play": 39
+   },
+   "40": {
+    "ent": "",
+    "focus": 44,
+    "scene": "",
+    "play": false,
+    "card": "to 是不定式符号。"
+   },
+   "41": {
+    "ent": "aExt",
+    "focus": 44,
+    "scene": "",
+    "play": 39
+   },
+   "42": {
+    "ent": "ext",
+    "focus": 44,
+    "scene": ""
+   },
+   "43": {
+    "ent": "ext",
+    "focus": 44,
+    "scene": ""
+   },
+   "44": {
+    "ent": "ext",
+    "focus": 44,
+    "scene": ""
+   },
+   "45": {
+    "ent": "pan",
+    "focus": 55,
+    "scene": ""
+   },
+   "46": {
+    "ent": "pan",
+    "focus": 55,
+    "scene": ""
+   },
+   "47": {
+    "ent": "flames",
+    "focus": 48,
+    "scene": "",
+    "viz": "beforeBeat",
+    "before": 53
+   },
+   "48": {
+    "ent": "flames",
+    "focus": 48,
+    "scene": "",
+    "viz": "beforeBeat",
+    "before": 53
+   },
+   "49": {
+    "ent": "flames",
+    "focus": 49,
+    "scene": "",
+    "ground": "pan",
+    "viz": "beforeBeat",
+    "before": 53
+   },
+   "50": {
+    "ent": "pan",
+    "focus": 52,
+    "scene": "",
+    "play": false,
+    "viz": "beforeBeat",
+    "before": 53
+   },
+   "51": {
+    "ent": "pan",
+    "focus": 52,
+    "scene": "",
+    "play": false,
+    "viz": "beforeBeat",
+    "before": 53
+   },
+   "52": {
+    "ent": "pan",
+    "focus": 52,
+    "scene": "",
+    "play": false,
+    "viz": "beforeBeat",
+    "before": 53
+   },
+   "53": {
+    "ent": "pan",
+    "focus": 55,
+    "scene": "",
+    "play": false
+   },
+   "54": {
+    "ent": "pan",
+    "focus": 55,
+    "scene": "",
+    "play": 45
+   },
+   "55": {
+    "ent": "pan",
+    "focus": 55,
+    "scene": "",
+    "play": false
+   }
+  },
+  "pins": {
+   "allen": "Allen",
+   "ext": "fire extinguisher",
+   "pan": "pan",
+   "flames": "fire"
+  },
+  "pick": [
+   "allen",
+   "pan",
+   "ext",
+   "flames"
+  ]
+ },
+ "p6": {
+  "words": {
+   "0": {
+    "ent": "allen",
+    "focus": 2,
+    "scene": "",
+    "play": false
+   },
+   "1": {
+    "ent": "jamesRef",
+    "focus": 2,
+    "scene": ""
+   },
+   "2": {
+    "ent": "jamesRef",
+    "focus": 2,
+    "scene": ""
+   },
+   "3": {
+    "ent": "allen",
+    "focus": 6,
+    "scene": ""
+   },
+   "4": {
+    "ent": "allen",
+    "focus": 6,
+    "scene": "",
+    "play": 0
+   },
+   "5": {
+    "ent": "allenRef",
+    "focus": 6,
+    "scene": "",
+    "ground": "james"
+   },
+   "6": {
+    "ent": "jamesRef",
+    "focus": 6,
+    "scene": ""
+   },
+   "7": {
+    "ent": "jamesRef",
+    "focus": 9,
+    "scene": ""
+   },
+   "8": {
+    "ent": "jamesRef",
+    "focus": 9,
+    "scene": "",
+    "play": false
+   },
+   "9": {
+    "ent": "jamesRef",
+    "focus": 9,
+    "scene": ""
+   },
+   "10": {
+    "ent": "james",
+    "focus": 11,
+    "scene": ""
+   },
+   "11": {
+    "ent": "james",
+    "focus": 11,
+    "scene": "",
+    "play": false
+   },
+   "12": {
+    "ent": "",
+    "focus": 20,
+    "scene": "",
+    "play": false,
+    "card": "It 是形式主语，真正的主语是 that 从句。"
+   },
+   "13": {
+    "ent": "",
+    "focus": 20,
+    "scene": "",
+    "play": false,
+    "card": "It 是形式主语，真正的主语是 that 从句。"
+   },
+   "14": {
+    "ent": "shirt",
+    "focus": 20,
+    "scene": ""
+   },
+   "15": {
+    "ent": "",
+    "focus": 20,
+    "scene": "",
+    "card": "that 引出真正的主语。"
+   },
+   "16": {
+    "ent": "jamesRef",
+    "focus": 20,
+    "scene": "",
+    "ground": "shirt"
+   },
+   "17": {
+    "ent": "shirt",
+    "focus": 20,
+    "scene": ""
+   },
+   "18": {
+    "ent": "shirt",
+    "focus": 20,
+    "scene": "",
+    "play": false
+   },
+   "19": {
+    "ent": "shirt",
+    "focus": 20,
+    "scene": ""
+   },
+   "20": {
+    "ent": "shirt",
+    "focus": 20,
+    "scene": ""
+   },
+   "21": {
+    "ent": "jamesRef",
+    "focus": 24,
+    "scene": "",
+    "ground": "arm"
+   },
+   "22": {
+    "ent": "arm",
+    "focus": 24,
+    "scene": ""
+   },
+   "23": {
+    "ent": "arm",
+    "focus": 24,
+    "scene": "",
+    "play": false
+   },
+   "24": {
+    "ent": "arm",
+    "focus": 24,
+    "scene": ""
+   },
+   "25": {
+    "ent": "",
+    "focus": 30,
+    "scene": "",
+    "card": "but：手臂红了，可是不太疼。"
+   },
+   "26": {
+    "ent": "arm",
+    "focus": 30,
+    "scene": ""
+   },
+   "27": {
+    "ent": "",
+    "focus": 30,
+    "scene": "",
+    "play": false,
+    "card": "didn’t 帮着构成否定。"
+   },
+   "28": {
+    "ent": "arm",
+    "focus": 30,
+    "scene": "",
+    "play": false
+   },
+   "29": {
+    "ent": "arm",
+    "focus": 30,
+    "scene": ""
+   },
+   "30": {
+    "ent": "arm",
+    "focus": 30,
+    "scene": ""
+   },
+   "31": {
+    "ent": "james",
+    "focus": 36,
+    "scene": ""
+   },
+   "32": {
+    "ent": "both",
+    "focus": 36,
+    "scene": ""
+   },
+   "33": {
+    "ent": "james",
+    "focus": 36,
+    "scene": "",
+    "play": false
+   },
+   "34": {
+    "ent": "",
+    "focus": 36,
+    "scene": "",
+    "play": false,
+    "card": "eat out tonight：今晚出去吃，是他们的打算，还没发生。"
+   },
+   "35": {
+    "ent": "",
+    "focus": 36,
+    "scene": "",
+    "card": "eat out tonight：今晚出去吃，是他们的打算，还没发生。"
+   },
+   "36": {
+    "ent": "",
+    "focus": 36,
+    "scene": "",
+    "card": "eat out tonight：今晚出去吃，是他们的打算，还没发生。"
+   },
+   "37": {
+    "ent": "james",
+    "focus": 38,
+    "scene": ""
+   },
+   "38": {
+    "ent": "james",
+    "focus": 46,
+    "scene": "",
+    "play": false
+   },
+   "39": {
+    "ent": "jWater",
+    "focus": 46,
+    "scene": ""
+   },
+   "40": {
+    "ent": "james",
+    "focus": 46,
+    "scene": ""
+   },
+   "41": {
+    "ent": "jWater",
+    "focus": 46,
+    "scene": "",
+    "play": 39
+   },
+   "42": {
+    "ent": "water",
+    "focus": 46,
+    "scene": ""
+   },
+   "43": {
+    "ent": "water",
+    "focus": 46,
+    "scene": ""
+   },
+   "44": {
+    "ent": "water",
+    "focus": 46,
+    "scene": "",
+    "ground": "arm"
+   },
+   "45": {
+    "ent": "jamesRef",
+    "focus": 46,
+    "scene": "",
+    "ground": "arm"
+   },
+   "46": {
+    "ent": "arm",
+    "focus": 46,
+    "scene": ""
+   },
+   "47": {
+    "ent": "allen",
+    "focus": 51,
+    "scene": ""
+   },
+   "48": {
+    "ent": "both",
+    "focus": 51,
+    "scene": ""
+   },
+   "49": {
+    "ent": "allen",
+    "focus": 51,
+    "scene": "",
+    "play": false
+   },
+   "50": {
+    "ent": "",
+    "focus": 51,
+    "scene": "",
+    "play": false,
+    "card": "do that 指出去吃饭这个打算。"
+   },
+   "51": {
+    "ent": "",
+    "focus": 51,
+    "scene": "",
+    "card": "do that 指出去吃饭这个打算。"
+   },
+   "52": {
+    "ent": "allen",
+    "focus": 55,
+    "scene": ""
+   },
+   "53": {
+    "ent": "",
+    "focus": 55,
+    "scene": "",
+    "play": false,
+    "card": "do 帮着构成问句。"
+   },
+   "54": {
+    "ent": "james",
+    "focus": 55,
+    "scene": ""
+   },
+   "55": {
+    "ent": "jamesRef",
+    "focus": 55,
+    "scene": "",
+    "ground": "allen",
+    "play": false
+   },
+   "56": {
+    "ent": "james",
+    "focus": 62,
+    "scene": ""
+   },
+   "57": {
+    "ent": "chicken",
+    "focus": 59,
+    "scene": ""
+   },
+   "58": {
+    "ent": "chicken",
+    "focus": 59,
+    "scene": ""
+   },
+   "59": {
+    "ent": "chicken",
+    "focus": 59,
+    "scene": ""
+   },
+   "60": {
+    "ent": "james",
+    "focus": 62,
+    "scene": ""
+   },
+   "61": {
+    "ent": "james",
+    "focus": 62,
+    "scene": "",
+    "play": false
+   },
+   "62": {
+    "ent": "james",
+    "focus": 62,
+    "scene": ""
+   }
+  },
+  "pins": {
+   "james": "James",
+   "allen": "Allen",
+   "arm": "arm",
+   "water": "water",
+   "shirt": "shirt",
+   "chicken": "chicken"
+  },
+  "pick": [
+   "james",
+   "allen",
+   "arm",
+   "water",
+   "shirt",
+   "chicken"
+  ]
+ }
+}

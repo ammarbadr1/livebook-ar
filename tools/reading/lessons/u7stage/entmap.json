@@ -1,0 +1,1608 @@
+{
+ "p1": {
+  "words": {
+   "0": {
+    "ent": "",
+    "focus": 0
+   },
+   "1": {
+    "ent": "schumann",
+    "focus": 5
+   },
+   "2": {
+    "ent": "schumann",
+    "focus": 5
+   },
+   "3": {
+    "ent": "schumann",
+    "focus": 5
+   },
+   "4": {
+    "ent": "schumann",
+    "focus": 5
+   },
+   "5": {
+    "ent": "schumann",
+    "focus": 5
+   },
+   "6": {
+    "ent": "",
+    "focus": 6
+   },
+   "7": {
+    "ent": "schumann",
+    "focus": 8,
+    "play": 7
+   },
+   "8": {
+    "ent": "",
+    "focus": 8
+   },
+   "9": {
+    "ent": "",
+    "focus": 9
+   },
+   "10": {
+    "ent": "",
+    "focus": 10
+   },
+   "11": {
+    "ent": "",
+    "focus": 11
+   },
+   "12": {
+    "ent": "",
+    "focus": 12,
+    "play": false
+   },
+   "13": {
+    "ent": "chopin",
+    "focus": 15,
+    "play": false,
+    "ground": ""
+   },
+   "14": {
+    "ent": "chopin",
+    "focus": 15
+   },
+   "15": {
+    "ent": "chopin",
+    "focus": 15
+   },
+   "16": {
+    "ent": "schumann",
+    "focus": 16
+   },
+   "17": {
+    "ent": "schumann",
+    "focus": 17,
+    "play": 16
+   },
+   "18": {
+    "ent": "hats",
+    "focus": 19
+   },
+   "19": {
+    "ent": "hats",
+    "focus": 19,
+    "play": 18
+   },
+   "20": {
+    "ent": "gents",
+    "focus": 20
+   },
+   "21": {
+    "ent": "chopin",
+    "focus": 22
+   },
+   "22": {
+    "ent": "chopin",
+    "focus": 22
+   }
+  },
+  "pins": {
+   "schumann": "Robert Schumann",
+   "chopin": "Chopin",
+   "gents": "gentlemen",
+   "hats": "Hats"
+  },
+  "pick": [
+   "schumann",
+   "chopin",
+   "gents",
+   "hats"
+  ]
+ },
+ "p2": {
+  "words": {
+   "0": {
+    "ent": "chopin",
+    "focus": 1
+   },
+   "1": {
+    "ent": "chopin",
+    "focus": 1
+   },
+   "2": {
+    "ent": "",
+    "focus": 2
+   },
+   "3": {
+    "ent": "",
+    "focus": 3
+   },
+   "4": {
+    "ent": "",
+    "focus": 4,
+    "play": false
+   },
+   "5": {
+    "ent": "chopin",
+    "focus": 9
+   },
+   "6": {
+    "ent": "",
+    "focus": 6,
+    "play": false,
+    "ground": ""
+   },
+   "7": {
+    "ent": "chopin",
+    "focus": 9
+   },
+   "8": {
+    "ent": "chopin",
+    "focus": 9
+   },
+   "9": {
+    "ent": "chopin",
+    "focus": 9
+   },
+   "10": {
+    "ent": "",
+    "focus": 10,
+    "play": false,
+    "ground": ""
+   },
+   "11": {
+    "ent": "",
+    "focus": 11
+   },
+   "12": {
+    "ent": "",
+    "focus": 12,
+    "play": false,
+    "ground": ""
+   },
+   "13": {
+    "ent": "",
+    "focus": 13
+   },
+   "14": {
+    "ent": "",
+    "focus": 14
+   },
+   "15": {
+    "ent": "",
+    "focus": 15
+   },
+   "16": {
+    "ent": "chopin",
+    "focus": 16
+   },
+   "17": {
+    "ent": "",
+    "focus": 17
+   },
+   "18": {
+    "ent": "audience",
+    "focus": 20,
+    "play": 18
+   },
+   "19": {
+    "ent": "chopin",
+    "focus": 25,
+    "play": false,
+    "ground": ""
+   },
+   "20": {
+    "ent": "chopin",
+    "focus": 25
+   },
+   "21": {
+    "ent": "chopin",
+    "focus": 25,
+    "play": false,
+    "ground": ""
+   },
+   "22": {
+    "ent": "",
+    "focus": 22
+   },
+   "23": {
+    "ent": "",
+    "focus": 23
+   },
+   "24": {
+    "ent": "chopin",
+    "focus": 25
+   },
+   "25": {
+    "ent": "chopin",
+    "focus": 25
+   },
+   "26": {
+    "ent": "",
+    "focus": 26
+   },
+   "27": {
+    "ent": "",
+    "focus": 27
+   },
+   "28": {
+    "ent": "chopin",
+    "focus": 28
+   },
+   "29": {
+    "ent": "candles",
+    "focus": 33
+   },
+   "30": {
+    "ent": "chopin",
+    "focus": 30,
+    "play": false
+   },
+   "31": {
+    "ent": "candles",
+    "focus": 33
+   },
+   "32": {
+    "ent": "candles",
+    "focus": 33
+   },
+   "33": {
+    "ent": "candles",
+    "focus": 33
+   },
+   "34": {
+    "ent": "chopin",
+    "focus": 39
+   },
+   "35": {
+    "ent": "",
+    "focus": 35,
+    "play": false
+   },
+   "36": {
+    "ent": "",
+    "focus": 36
+   },
+   "37": {
+    "ent": "chopin",
+    "focus": 39
+   },
+   "38": {
+    "ent": "chopin",
+    "focus": 39
+   },
+   "39": {
+    "ent": "chopin",
+    "focus": 39
+   },
+   "40": {
+    "ent": "chopin",
+    "focus": 40
+   },
+   "41": {
+    "ent": "tower",
+    "focus": 47,
+    "play": 40
+   },
+   "42": {
+    "ent": "tower",
+    "focus": 47,
+    "play": 40
+   },
+   "43": {
+    "ent": "tower",
+    "focus": 47
+   },
+   "44": {
+    "ent": "tower",
+    "focus": 47,
+    "play": false,
+    "ground": ""
+   },
+   "45": {
+    "ent": "tower",
+    "focus": 47
+   },
+   "46": {
+    "ent": "tower",
+    "focus": 47
+   },
+   "47": {
+    "ent": "tower",
+    "focus": 47
+   }
+  },
+  "pins": {
+   "chopin": "Frédéric Chopin",
+   "tower": "works"
+  },
+  "pick": [
+   "chopin",
+   "tower"
+  ]
+ },
+ "p3": {
+  "words": {
+   "0": {
+    "ent": "kid",
+    "focus": 2
+   },
+   "1": {
+    "ent": "",
+    "focus": 1
+   },
+   "2": {
+    "ent": "kid",
+    "focus": 2,
+    "play": false
+   },
+   "3": {
+    "ent": "kid",
+    "focus": 5,
+    "play": false,
+    "ground": "village"
+   },
+   "4": {
+    "ent": "village",
+    "focus": 5
+   },
+   "5": {
+    "ent": "village",
+    "focus": 5
+   },
+   "6": {
+    "ent": "village",
+    "focus": 6,
+    "play": false,
+    "ground": ""
+   },
+   "7": {
+    "ent": "",
+    "focus": 7
+   },
+   "8": {
+    "ent": "kid",
+    "focus": 10
+   },
+   "9": {
+    "ent": "",
+    "focus": 9
+   },
+   "10": {
+    "ent": "kid",
+    "focus": 12,
+    "play": 8
+   },
+   "11": {
+    "ent": "school",
+    "focus": 12
+   },
+   "12": {
+    "ent": "school",
+    "focus": 12
+   },
+   "13": {
+    "ent": "",
+    "focus": 13
+   },
+   "14": {
+    "ent": "kid",
+    "focus": 14
+   },
+   "15": {
+    "ent": "",
+    "focus": 15,
+    "play": false
+   },
+   "16": {
+    "ent": "",
+    "focus": 16
+   },
+   "17": {
+    "ent": "",
+    "focus": 17
+   },
+   "18": {
+    "ent": "",
+    "focus": 18
+   },
+   "19": {
+    "ent": "kid",
+    "focus": 21,
+    "play": 19
+   },
+   "20": {
+    "ent": "teacher",
+    "focus": 21
+   },
+   "21": {
+    "ent": "teacher",
+    "focus": 21
+   },
+   "22": {
+    "ent": "",
+    "focus": 22
+   },
+   "23": {
+    "ent": "",
+    "focus": 23
+   },
+   "24": {
+    "ent": "kid",
+    "focus": 27,
+    "play": 22
+   },
+   "25": {
+    "ent": "kid",
+    "focus": 27
+   },
+   "26": {
+    "ent": "kid",
+    "focus": 27,
+    "play": 22,
+    "ground": "vienna"
+   },
+   "27": {
+    "ent": "vienna",
+    "focus": 27
+   },
+   "28": {
+    "ent": "",
+    "focus": 28,
+    "play": false,
+    "ground": ""
+   },
+   "29": {
+    "ent": "",
+    "focus": 29
+   },
+   "30": {
+    "ent": "",
+    "focus": 30
+   },
+   "31": {
+    "ent": "",
+    "focus": 33,
+    "play": 30
+   },
+   "32": {
+    "ent": "",
+    "focus": 32
+   },
+   "33": {
+    "ent": "",
+    "focus": 33
+   },
+   "34": {
+    "ent": "",
+    "focus": 34
+   },
+   "35": {
+    "ent": "",
+    "focus": 35,
+    "play": false,
+    "ground": ""
+   },
+   "36": {
+    "ent": "",
+    "focus": 36
+   },
+   "37": {
+    "ent": "kid",
+    "focus": 39
+   },
+   "38": {
+    "ent": "",
+    "focus": 38
+   },
+   "39": {
+    "ent": "kid",
+    "focus": 43,
+    "play": 35
+   },
+   "40": {
+    "ent": "road",
+    "focus": 43
+   },
+   "41": {
+    "ent": "road",
+    "focus": 43
+   },
+   "42": {
+    "ent": "kid",
+    "focus": 43,
+    "play": 35,
+    "ground": "paris"
+   },
+   "43": {
+    "ent": "paris",
+    "focus": 46
+   },
+   "44": {
+    "ent": "paris",
+    "focus": 46
+   },
+   "45": {
+    "ent": "paris",
+    "focus": 46
+   },
+   "46": {
+    "ent": "paris",
+    "focus": 46
+   },
+   "47": {
+    "ent": "kid",
+    "focus": 47
+   },
+   "48": {
+    "ent": "",
+    "focus": 48
+   },
+   "49": {
+    "ent": "paris",
+    "focus": 50,
+    "play": false
+   },
+   "50": {
+    "ent": "paris",
+    "focus": 50
+   },
+   "51": {
+    "ent": "",
+    "focus": 51,
+    "play": false,
+    "ground": ""
+   },
+   "52": {
+    "ent": "",
+    "focus": 52
+   },
+   "53": {
+    "ent": "",
+    "focus": 53
+   },
+   "54": {
+    "ent": "",
+    "focus": 54,
+    "play": false,
+    "ground": ""
+   },
+   "55": {
+    "ent": "",
+    "focus": 55
+   },
+   "56": {
+    "ent": "",
+    "focus": 56
+   }
+  },
+  "pins": {
+   "kid": "Chopin",
+   "village": "village",
+   "school": "school",
+   "teacher": "teachers",
+   "vienna": "Vienna",
+   "paris": "Paris"
+  },
+  "pick": [
+   "kid",
+   "village",
+   "school",
+   "teacher",
+   "vienna",
+   "paris"
+  ]
+ },
+ "p4": {
+  "words": {
+   "0": {
+    "ent": "chopin",
+    "focus": 6
+   },
+   "1": {
+    "ent": "",
+    "focus": 1,
+    "play": false
+   },
+   "2": {
+    "ent": "",
+    "focus": 2
+   },
+   "3": {
+    "ent": "",
+    "focus": 3
+   },
+   "4": {
+    "ent": "chopin",
+    "focus": 6
+   },
+   "5": {
+    "ent": "chopin",
+    "focus": 6
+   },
+   "6": {
+    "ent": "chopin",
+    "focus": 6
+   },
+   "7": {
+    "ent": "",
+    "focus": 7
+   },
+   "8": {
+    "ent": "",
+    "focus": 8
+   },
+   "9": {
+    "ent": "chopin",
+    "focus": 12
+   },
+   "10": {
+    "ent": "chopin",
+    "focus": 12
+   },
+   "11": {
+    "ent": "piano",
+    "focus": 11
+   },
+   "12": {
+    "ent": "chopin",
+    "focus": 12
+   },
+   "13": {
+    "ent": "chopin",
+    "focus": 15
+   },
+   "14": {
+    "ent": "",
+    "focus": 14
+   },
+   "15": {
+    "ent": "chopin",
+    "focus": 15,
+    "play": false
+   },
+   "16": {
+    "ent": "student",
+    "focus": 17
+   },
+   "17": {
+    "ent": "student",
+    "focus": 17
+   },
+   "18": {
+    "ent": "student",
+    "focus": 23,
+    "play": 18
+   },
+   "19": {
+    "ent": "",
+    "focus": 19
+   },
+   "20": {
+    "ent": "student",
+    "focus": 21
+   },
+   "21": {
+    "ent": "student",
+    "focus": 21
+   },
+   "22": {
+    "ent": "student",
+    "focus": 23,
+    "play": 18,
+    "ground": "piano"
+   },
+   "23": {
+    "ent": "piano",
+    "focus": 23
+   },
+   "24": {
+    "ent": "student",
+    "focus": 26,
+    "play": 24
+   },
+   "25": {
+    "ent": "",
+    "focus": 25
+   },
+   "26": {
+    "ent": "",
+    "focus": 26
+   },
+   "27": {
+    "ent": "student",
+    "focus": 28
+   },
+   "28": {
+    "ent": "student",
+    "focus": 28,
+    "play": false
+   },
+   "29": {
+    "ent": "",
+    "focus": 29
+   },
+   "30": {
+    "ent": "",
+    "focus": 30,
+    "play": false
+   },
+   "31": {
+    "ent": "",
+    "focus": 31
+   },
+   "32": {
+    "ent": "",
+    "focus": 32
+   },
+   "33": {
+    "ent": "",
+    "focus": 33
+   },
+   "34": {
+    "ent": "",
+    "focus": 34
+   },
+   "35": {
+    "ent": "musicians",
+    "focus": 37,
+    "play": 29
+   },
+   "36": {
+    "ent": "musicians",
+    "focus": 37,
+    "play": false,
+    "ground": ""
+   },
+   "37": {
+    "ent": "musicians",
+    "focus": 37
+   },
+   "38": {
+    "ent": "",
+    "focus": 38
+   }
+  },
+  "pins": {
+   "chopin": "Chopin",
+   "student": "students",
+   "piano": "piano",
+   "musicians": "musicians"
+  },
+  "pick": [
+   "chopin",
+   "student",
+   "piano",
+   "musicians"
+  ]
+ },
+ "p5": {
+  "words": {
+   "0": {
+    "ent": "folk",
+    "focus": 4
+   },
+   "1": {
+    "ent": "folk",
+    "focus": 4
+   },
+   "2": {
+    "ent": "folk",
+    "focus": 4
+   },
+   "3": {
+    "ent": "",
+    "focus": 3,
+    "play": false
+   },
+   "4": {
+    "ent": "folk",
+    "focus": 7
+   },
+   "5": {
+    "ent": "folk",
+    "focus": 7
+   },
+   "6": {
+    "ent": "",
+    "focus": 6,
+    "play": false,
+    "ground": ""
+   },
+   "7": {
+    "ent": "folk",
+    "focus": 8
+   },
+   "8": {
+    "ent": "folk",
+    "focus": 8
+   },
+   "9": {
+    "ent": "nobles",
+    "focus": 10
+   },
+   "10": {
+    "ent": "nobles",
+    "focus": 10
+   },
+   "11": {
+    "ent": "nobles",
+    "focus": 13,
+    "play": 11
+   },
+   "12": {
+    "ent": "nobles",
+    "focus": 13,
+    "play": 11
+   },
+   "13": {
+    "ent": "nobles",
+    "focus": 13,
+    "play": 11,
+    "ground": "folk"
+   },
+   "14": {
+    "ent": "",
+    "focus": 14,
+    "play": false,
+    "ground": ""
+   },
+   "15": {
+    "ent": "",
+    "focus": 15
+   },
+   "16": {
+    "ent": "",
+    "focus": 16
+   },
+   "17": {
+    "ent": "",
+    "focus": 17
+   },
+   "18": {
+    "ent": "folk",
+    "focus": 21,
+    "play": 18
+   },
+   "19": {
+    "ent": "folk",
+    "focus": 21,
+    "play": false,
+    "ground": ""
+   },
+   "20": {
+    "ent": "folk",
+    "focus": 23
+   },
+   "21": {
+    "ent": "folk",
+    "focus": 23
+   },
+   "22": {
+    "ent": "",
+    "focus": 22
+   },
+   "23": {
+    "ent": "folk",
+    "focus": 23
+   },
+   "24": {
+    "ent": "",
+    "focus": 24
+   },
+   "25": {
+    "ent": "folk",
+    "focus": 26
+   },
+   "26": {
+    "ent": "folk",
+    "focus": 31,
+    "play": 26
+   },
+   "27": {
+    "ent": "folk",
+    "focus": 31
+   },
+   "28": {
+    "ent": "folk",
+    "focus": 31
+   },
+   "29": {
+    "ent": "folk",
+    "focus": 31
+   },
+   "30": {
+    "ent": "folk",
+    "focus": 32,
+    "play": false,
+    "ground": ""
+   },
+   "31": {
+    "ent": "chopin",
+    "focus": 31
+   },
+   "32": {
+    "ent": "piano",
+    "focus": 32
+   },
+   "33": {
+    "ent": "chopin",
+    "focus": 34
+   },
+   "34": {
+    "ent": "chopin",
+    "focus": 34
+   },
+   "35": {
+    "ent": "folk",
+    "focus": 38,
+    "play": false,
+    "ground": ""
+   },
+   "36": {
+    "ent": "folk",
+    "focus": 38
+   },
+   "37": {
+    "ent": "folk",
+    "focus": 38
+   },
+   "38": {
+    "ent": "folk",
+    "focus": 38
+   },
+   "39": {
+    "ent": "folk",
+    "focus": 44,
+    "play": 39
+   },
+   "40": {
+    "ent": "nobles",
+    "focus": 42
+   },
+   "41": {
+    "ent": "",
+    "focus": 41
+   },
+   "42": {
+    "ent": "nobles",
+    "focus": 45,
+    "play": 42
+   },
+   "43": {
+    "ent": "folk",
+    "focus": 43
+   },
+   "44": {
+    "ent": "folk",
+    "focus": 48,
+    "play": false,
+    "ground": ""
+   },
+   "45": {
+    "ent": "folk",
+    "focus": 48
+   },
+   "46": {
+    "ent": "folk",
+    "focus": 48
+   },
+   "47": {
+    "ent": "folk",
+    "focus": 48
+   },
+   "48": {
+    "ent": "folk",
+    "focus": 48
+   }
+  },
+  "pins": {
+   "nobles": "people",
+   "chopin": "Chopin"
+  },
+  "pick": [
+   "nobles",
+   "chopin"
+  ]
+ },
+ "p6": {
+  "words": {
+   "0": {
+    "ent": "piano",
+    "focus": 2
+   },
+   "1": {
+    "ent": "piano",
+    "focus": 2
+   },
+   "2": {
+    "ent": "",
+    "focus": 2
+   },
+   "3": {
+    "ent": "",
+    "focus": 3,
+    "play": false
+   },
+   "4": {
+    "ent": "map",
+    "focus": 7,
+    "play": false
+   },
+   "5": {
+    "ent": "map",
+    "focus": 7
+   },
+   "6": {
+    "ent": "map",
+    "focus": 7
+   },
+   "7": {
+    "ent": "map",
+    "focus": 7
+   },
+   "8": {
+    "ent": "",
+    "focus": 8
+   },
+   "9": {
+    "ent": "pieces",
+    "focus": 13,
+    "play": 8
+   },
+   "10": {
+    "ent": "pieces",
+    "focus": 13,
+    "play": 8
+   },
+   "11": {
+    "ent": "",
+    "focus": 11,
+    "play": false,
+    "ground": ""
+   },
+   "12": {
+    "ent": "",
+    "focus": 12
+   },
+   "13": {
+    "ent": "",
+    "focus": 13
+   },
+   "14": {
+    "ent": "folk",
+    "focus": 18,
+    "play": false,
+    "ground": ""
+   },
+   "15": {
+    "ent": "folk",
+    "focus": 18,
+    "play": 14
+   },
+   "16": {
+    "ent": "folk",
+    "focus": 18
+   },
+   "17": {
+    "ent": "folk",
+    "focus": 18
+   },
+   "18": {
+    "ent": "folk",
+    "focus": 18
+   },
+   "19": {
+    "ent": "chopin",
+    "focus": 19
+   },
+   "20": {
+    "ent": "",
+    "focus": 20,
+    "play": false
+   },
+   "21": {
+    "ent": "",
+    "focus": 21
+   },
+   "22": {
+    "ent": "",
+    "focus": 22
+   },
+   "23": {
+    "ent": "",
+    "focus": 23,
+    "play": false
+   },
+   "24": {
+    "ent": "",
+    "focus": 24,
+    "play": false,
+    "ground": ""
+   },
+   "25": {
+    "ent": "",
+    "focus": 25
+   },
+   "26": {
+    "ent": "",
+    "focus": 26
+   },
+   "27": {
+    "ent": "folk",
+    "focus": 30
+   },
+   "28": {
+    "ent": "",
+    "focus": 28,
+    "play": false
+   },
+   "29": {
+    "ent": "map",
+    "focus": 31
+   },
+   "30": {
+    "ent": "map",
+    "focus": 31
+   },
+   "31": {
+    "ent": "map",
+    "focus": 31
+   },
+   "32": {
+    "ent": "folk",
+    "focus": 35,
+    "play": false,
+    "ground": ""
+   },
+   "33": {
+    "ent": "folk",
+    "focus": 35
+   },
+   "34": {
+    "ent": "folk",
+    "focus": 35
+   },
+   "35": {
+    "ent": "folk",
+    "focus": 35
+   },
+   "36": {
+    "ent": "folk",
+    "focus": 40
+   },
+   "37": {
+    "ent": "",
+    "focus": 37,
+    "play": false
+   },
+   "38": {
+    "ent": "folk",
+    "focus": 40
+   },
+   "39": {
+    "ent": "folk",
+    "focus": 40
+   },
+   "40": {
+    "ent": "folk",
+    "focus": 40
+   },
+   "41": {
+    "ent": "chopin",
+    "focus": 41
+   },
+   "42": {
+    "ent": "piano",
+    "focus": 42
+   },
+   "43": {
+    "ent": "",
+    "focus": 43,
+    "play": false
+   },
+   "44": {
+    "ent": "folk",
+    "focus": 45
+   },
+   "45": {
+    "ent": "folk",
+    "focus": 45
+   },
+   "46": {
+    "ent": "",
+    "focus": 46
+   },
+   "47": {
+    "ent": "",
+    "focus": 47,
+    "play": false
+   },
+   "48": {
+    "ent": "folk",
+    "focus": 50
+   },
+   "49": {
+    "ent": "folk",
+    "focus": 54,
+    "play": 47
+   },
+   "50": {
+    "ent": "folk",
+    "focus": 54,
+    "play": 47
+   },
+   "51": {
+    "ent": "folk",
+    "focus": 54,
+    "play": 47,
+    "ground": ""
+   },
+   "52": {
+    "ent": "",
+    "focus": 52
+   },
+   "53": {
+    "ent": "",
+    "focus": 53,
+    "play": false,
+    "ground": ""
+   },
+   "54": {
+    "ent": "",
+    "focus": 54
+   },
+   "55": {
+    "ent": "",
+    "focus": 55
+   },
+   "56": {
+    "ent": "folk",
+    "focus": 58
+   },
+   "57": {
+    "ent": "folk",
+    "focus": 58
+   },
+   "58": {
+    "ent": "folk",
+    "focus": 58
+   },
+   "59": {
+    "ent": "",
+    "focus": 59
+   },
+   "60": {
+    "ent": "map",
+    "focus": 65,
+    "play": false
+   },
+   "61": {
+    "ent": "map",
+    "focus": 62,
+    "play": false,
+    "ground": ""
+   },
+   "62": {
+    "ent": "map",
+    "focus": 62
+   },
+   "63": {
+    "ent": "map",
+    "focus": 65,
+    "play": false,
+    "ground": ""
+   },
+   "64": {
+    "ent": "map",
+    "focus": 65
+   },
+   "65": {
+    "ent": "map",
+    "focus": 65
+   },
+   "66": {
+    "ent": "chopin",
+    "focus": 67,
+    "play": false,
+    "ground": ""
+   },
+   "67": {
+    "ent": "chopin",
+    "focus": 67
+   }
+  },
+  "pins": {
+   "map": "Poland",
+   "folk": "people",
+   "chopin": "Chopin"
+  },
+  "pick": [
+   "map",
+   "folk",
+   "chopin"
+  ]
+ },
+ "p7": {
+  "words": {
+   "0": {
+    "ent": "",
+    "focus": 0
+   },
+   "1": {
+    "ent": "",
+    "focus": 1
+   },
+   "2": {
+    "ent": "piano",
+    "focus": 5,
+    "play": 2
+   },
+   "3": {
+    "ent": "",
+    "focus": 3,
+    "play": false,
+    "ground": ""
+   },
+   "4": {
+    "ent": "",
+    "focus": 4
+   },
+   "5": {
+    "ent": "",
+    "focus": 5
+   },
+   "6": {
+    "ent": "",
+    "focus": 6,
+    "play": false,
+    "ground": ""
+   },
+   "7": {
+    "ent": "",
+    "focus": 7
+   },
+   "8": {
+    "ent": "mourners",
+    "focus": 12
+   },
+   "9": {
+    "ent": "mourners",
+    "focus": 12,
+    "play": false,
+    "ground": ""
+   },
+   "10": {
+    "ent": "mourners",
+    "focus": 12
+   },
+   "11": {
+    "ent": "mourners",
+    "focus": 15,
+    "play": 8
+   },
+   "12": {
+    "ent": "mourners",
+    "focus": 15,
+    "play": 8,
+    "ground": ""
+   },
+   "13": {
+    "ent": "",
+    "focus": 13
+   },
+   "14": {
+    "ent": "",
+    "focus": 14
+   },
+   "15": {
+    "ent": "",
+    "focus": 15
+   },
+   "16": {
+    "ent": "mourners",
+    "focus": 18,
+    "play": 8
+   },
+   "17": {
+    "ent": "mourners",
+    "focus": 18
+   },
+   "18": {
+    "ent": "mourners",
+    "focus": 18
+   },
+   "19": {
+    "ent": "",
+    "focus": 19
+   },
+   "20": {
+    "ent": "mourners",
+    "focus": 22
+   },
+   "21": {
+    "ent": "mourners",
+    "focus": 21,
+    "play": false,
+    "ground": ""
+   },
+   "22": {
+    "ent": "",
+    "focus": 22
+   },
+   "23": {
+    "ent": "",
+    "focus": 23
+   },
+   "24": {
+    "ent": "",
+    "focus": 24
+   },
+   "25": {
+    "ent": "mourners",
+    "focus": 26,
+    "play": false
+   },
+   "26": {
+    "ent": "mourners",
+    "focus": 28,
+    "play": false,
+    "ground": "piano"
+   },
+   "27": {
+    "ent": "piano",
+    "focus": 32
+   },
+   "28": {
+    "ent": "",
+    "focus": 28
+   },
+   "29": {
+    "ent": "",
+    "focus": 29
+   },
+   "30": {
+    "ent": "",
+    "focus": 30
+   },
+   "31": {
+    "ent": "",
+    "focus": 31
+   },
+   "32": {
+    "ent": "piano",
+    "focus": 32
+   },
+   "33": {
+    "ent": "piano",
+    "focus": 33
+   },
+   "34": {
+    "ent": "",
+    "focus": 34
+   },
+   "35": {
+    "ent": "school",
+    "focus": 38,
+    "play": false
+   },
+   "36": {
+    "ent": "",
+    "focus": 38,
+    "play": false,
+    "ground": "school"
+   },
+   "37": {
+    "ent": "school",
+    "focus": 38
+   },
+   "38": {
+    "ent": "school",
+    "focus": 38
+   },
+   "39": {
+    "ent": "pianist",
+    "focus": 41,
+    "play": 39
+   },
+   "40": {
+    "ent": "pianist",
+    "focus": 41,
+    "play": false,
+    "ground": ""
+   },
+   "41": {
+    "ent": "pianist",
+    "focus": 41
+   },
+   "42": {
+    "ent": "",
+    "focus": 42,
+    "play": false
+   },
+   "43": {
+    "ent": "",
+    "focus": 43,
+    "play": false,
+    "ground": ""
+   },
+   "44": {
+    "ent": "",
+    "focus": 44
+   },
+   "45": {
+    "ent": "",
+    "focus": 45
+   },
+   "46": {
+    "ent": "",
+    "focus": 47,
+    "play": false,
+    "ground": "tv"
+   },
+   "47": {
+    "ent": "tv",
+    "focus": 47
+   },
+   "48": {
+    "ent": "",
+    "focus": 48
+   },
+   "49": {
+    "ent": "young",
+    "focus": 52,
+    "play": false
+   },
+   "50": {
+    "ent": "",
+    "focus": 52,
+    "play": false,
+    "ground": ""
+   },
+   "51": {
+    "ent": "young",
+    "focus": 52
+   },
+   "52": {
+    "ent": "young",
+    "focus": 52
+   },
+   "53": {
+    "ent": "",
+    "focus": 53
+   },
+   "54": {
+    "ent": "old",
+    "focus": 54
+   }
+  },
+  "pins": {
+   "mourners": "people",
+   "school": "schools",
+   "pianist": "pianists",
+   "tv": "TV",
+   "young": "listeners"
+  },
+  "pick": [
+   "mourners",
+   "school",
+   "pianist",
+   "tv",
+   "young"
+  ]
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "ideas": [],
+ "tf": [],
+ "notes": ["Curious about the stars", "Voyager 1 is still far from a star", "Hard for humans", "Hope for the future"],
+ "more": [
+  {
+   "type": "match",
+   "no": "1c",
+   "q": "Read again and match each paragraph with its main idea.",
+   "zh": "再读一遍，把每一段和它的大意配对。",
+   "pairs": [
+    ["Paragraph 1", "Humans have long been curious about the stars.", "p1"],
+    ["Paragraph 2", "No spacecraft has travelled close to a star.", "p2"],
+    ["Paragraph 3", "Long distance space travel is difficult for humans.", "p3"],
+    ["Paragraph 4", "In the future, it may be possible to visit a star.", "p4"]
+   ]
+  },
+  {
+   "type": "cloze",
+   "no": "1d",
+   "q": "Complete the mind map with the information from the text.",
+   "zh": "用课文里的词把思维导图补完整。",
+   "items": [
+    ["Human Imagination: Humans looked up at the stars and ___ what they were like.", "wondered", "p1"],
+    ["Human Imagination: People learnt the ___ about stars as science and technology developed.", "truth", "p1"],
+    ["Achievement: Voyager 1 was launched in ___.", "1977", "p2"],
+    ["Achievement: Voyager 1 carried a special ___.", "record", "p2"],
+    ["Challenge: Even a journey to the planet Mars will take around ___ months.", "six to nine", "p3"],
+    ["Challenge: Astronauts may face health and ___ problems.", "safety", "p3"],
+    ["Expectation: Astronauts can ___ during their journey.", "sleep", "p4"],
+    ["Expectation: We can ___ much faster spacecraft.", "develop", "p4"]
+   ],
+   "extra": []
+  }
+ ],
+ "no": {},
+ "ex": "课本 1c、1d · 读后练习"
+}

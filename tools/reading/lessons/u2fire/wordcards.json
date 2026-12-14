@@ -1,0 +1,5523 @@
+{
+ "p1": {
+  "0": {
+   "w": "James",
+   "pos": "noun",
+   "posL": "Proper Noun (Name) · 专有名词（人名）",
+   "ipa": "/dʒeɪmz/",
+   "mean": "詹姆斯",
+   "se": "主语",
+   "lk": [
+    [
+     1,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "1": {
+   "w": "lived",
+   "pos": "verb",
+   "posL": "Verb (Past Tense) · 动词过去式（一般过去时）",
+   "ipa": "/lɪvd/",
+   "mean": "居住；生活",
+   "se": "谓语",
+   "lk": [
+    [
+     0,
+     "subject · 主语"
+    ],
+    [
+     4,
+     "place adverbial · 地点状语",
+     "in the city",
+     "地点状语"
+    ],
+    [
+     8,
+     "adverbial · 状语",
+     "with his friend Allen",
+     "状语"
+    ]
+   ],
+   "ch": "live with sb. 和某人住在一起",
+   "wb": "live → lived"
+  },
+  "2": {
+   "w": "in",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/ɪn/",
+   "mean": "在……里",
+   "se": "介词",
+   "lk": [
+    [
+     4,
+     "object of a preposition · 介词宾语"
+    ],
+    [
+     1,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "in the city 在城市里"
+  },
+  "3": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Definite Article · 定冠词",
+   "ipa": "/ðə/",
+   "mean": "这（座）",
+   "se": "冠词",
+   "lk": [
+    [
+     4,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "4": {
+   "w": "city",
+   "pos": "noun",
+   "posL": "Noun · 可数名词",
+   "ipa": "/ˈsɪti/",
+   "mean": "城市",
+   "se": "介词宾语",
+   "lk": [
+    [
+     2,
+     "preposition · 介词"
+    ]
+   ],
+   "ch": "in the city 在城市里"
+  },
+  "5": {
+   "w": "with",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/wɪð/",
+   "mean": "和……一起",
+   "se": "介词",
+   "lk": [
+    [
+     8,
+     "object of a preposition · 介词宾语",
+     "his friend Allen",
+     "介词宾语"
+    ],
+    [
+     1,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "live with sb. 和某人住在一起"
+  },
+  "6": {
+   "w": "his",
+   "pos": "det",
+   "posL": "Possessive Determiner · 形容词性物主代词",
+   "ipa": "/hɪz/",
+   "mean": "他的（詹姆斯的）",
+   "se": "限定词",
+   "lk": [
+    [
+     7,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "7": {
+   "w": "friend",
+   "pos": "noun",
+   "posL": "Noun · 可数名词",
+   "ipa": "/frend/",
+   "mean": "朋友",
+   "se": "介词宾语",
+   "lk": [
+    [
+     5,
+     "preposition · 介词"
+    ],
+    [
+     6,
+     "determiner · 限定词"
+    ],
+    [
+     8,
+     "appositive · 同位语"
+    ]
+   ]
+  },
+  "8": {
+   "w": "Allen.",
+   "pos": "noun",
+   "posL": "Proper Noun (Name) · 专有名词（人名）",
+   "ipa": "/ˈælən/",
+   "mean": "艾伦",
+   "se": "同位语",
+   "lk": [
+    [
+     7,
+     "object of a preposition · 介词宾语"
+    ]
+   ],
+   "wb": "his friend Allen：Allen 就是“他的朋友”，两者是同一个人"
+  },
+  "9": {
+   "w": "It",
+   "pos": "pron",
+   "posL": "Pronoun · 代词 it",
+   "ipa": "/ɪt/",
+   "mean": "这（指当时的情况）",
+   "se": "主语",
+   "lk": [
+    [
+     10,
+     "linking verb · 系动词"
+    ],
+    [
+     13,
+     "predicative · 表语",
+     "their first time",
+     "表语"
+    ]
+   ]
+  },
+  "10": {
+   "w": "was",
+   "pos": "verb",
+   "posL": "Linking Verb (Past Tense) · 系动词过去式（一般过去时）",
+   "ipa": "/wəz/",
+   "mean": "是",
+   "se": "系动词",
+   "lk": [
+    [
+     9,
+     "subject · 主语"
+    ],
+    [
+     13,
+     "predicative · 表语",
+     "their first time",
+     "表语"
+    ]
+   ],
+   "wb": "is → was"
+  },
+  "11": {
+   "w": "their",
+   "pos": "det",
+   "posL": "Possessive Determiner · 形容词性物主代词",
+   "ipa": "/ðeə/",
+   "mean": "他们的",
+   "se": "限定词",
+   "lk": [
+    [
+     13,
+     "predicative · 表语"
+    ]
+   ]
+  },
+  "12": {
+   "w": "first",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/fɜːst/",
+   "mean": "第一（次）的",
+   "se": "定语",
+   "lk": [
+    [
+     13,
+     "predicative · 表语"
+    ]
+   ],
+   "ch": "one’s first time doing sth. 某人第一次做某事"
+  },
+  "13": {
+   "w": "time",
+   "pos": "noun",
+   "posL": "Noun · 可数名词",
+   "ipa": "/taɪm/",
+   "mean": "次；回",
+   "se": "表语",
+   "lk": [
+    [
+     10,
+     "linking verb · 系动词"
+    ],
+    [
+     12,
+     "attribute · 定语"
+    ],
+    [
+     18,
+     "attribute · 定语",
+     "living away from their families",
+     "定语"
+    ]
+   ],
+   "ch": "one’s first time doing sth. 某人第一次做某事"
+  },
+  "14": {
+   "w": "living",
+   "pos": "verb",
+   "posL": "Present Participle · 现在分词（-ing 形式）",
+   "ipa": "/ˈlɪvɪŋ/",
+   "mean": "生活；居住",
+   "se": "定语",
+   "lk": [
+    [
+     13,
+     "predicative · 表语"
+    ],
+    [
+     18,
+     "adverbial · 状语",
+     "away from their families",
+     "状语"
+    ]
+   ],
+   "ch": "one’s first time doing sth. 某人第一次做某事",
+   "wb": "live → living（去 e 加 -ing）"
+  },
+  "15": {
+   "w": "away",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/əˈweɪ/",
+   "mean": "离开；不在一起",
+   "se": "状语",
+   "lk": [
+    [
+     14,
+     "attribute · 定语"
+    ],
+    [
+     16,
+     "preposition · 介词"
+    ]
+   ],
+   "ch": "away from … 离开……；远离……"
+  },
+  "16": {
+   "w": "from",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/frəm/",
+   "mean": "从；离",
+   "se": "介词",
+   "lk": [
+    [
+     18,
+     "object of a preposition · 介词宾语"
+    ],
+    [
+     15,
+     "adverbial · 状语"
+    ]
+   ],
+   "ch": "away from … 离开……；远离……"
+  },
+  "17": {
+   "w": "their",
+   "pos": "det",
+   "posL": "Possessive Determiner · 形容词性物主代词",
+   "ipa": "/ðeə/",
+   "mean": "他们的",
+   "se": "限定词",
+   "lk": [
+    [
+     18,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "18": {
+   "w": "families,",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 可数名词复数",
+   "ipa": "/ˈfæməliz/",
+   "mean": "家人",
+   "se": "介词宾语",
+   "lk": [
+    [
+     16,
+     "preposition · 介词"
+    ],
+    [
+     17,
+     "determiner · 限定词"
+    ]
+   ],
+   "wb": "family → families（y 变 i 加 -es）"
+  },
+  "19": {
+   "w": "and",
+   "pos": "conj",
+   "posL": "Coordinating Conjunction · 并列连词",
+   "ipa": "/ənd/",
+   "mean": "而且",
+   "se": "连词",
+   "lk": [
+    [
+     10,
+     "linking verb · 系动词"
+    ],
+    [
+     21,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "20": {
+   "w": "they",
+   "pos": "pron",
+   "posL": "Subject Pronoun · 主格代词",
+   "ipa": "/ðeɪ/",
+   "mean": "他们（詹姆斯和艾伦）",
+   "se": "主语",
+   "lk": [
+    [
+     21,
+     "predicate · 谓语"
+    ],
+    [
+     28,
+     "appositive · 同位语"
+    ]
+   ]
+  },
+  "21": {
+   "w": "enjoyed",
+   "pos": "verb",
+   "posL": "Verb (Past Tense) · 动词过去式（一般过去时）",
+   "ipa": "/ɪnˈdʒɔɪd/",
+   "mean": "喜欢；乐于",
+   "se": "谓语",
+   "lk": [
+    [
+     20,
+     "subject · 主语"
+    ],
+    [
+     27,
+     "object · 宾语",
+     "learning how to do many things",
+     "宾语"
+    ]
+   ],
+   "ch": "enjoy doing sth. 喜欢做某事",
+   "wb": "enjoy → enjoyed"
+  },
+  "22": {
+   "w": "learning",
+   "pos": "verb",
+   "posL": "Gerund · 动名词（-ing 形式）",
+   "ipa": "/ˈlɜːnɪŋ/",
+   "mean": "学习",
+   "se": "宾语",
+   "lk": [
+    [
+     21,
+     "predicate · 谓语"
+    ],
+    [
+     27,
+     "object · 宾语",
+     "how to do many things",
+     "宾语"
+    ]
+   ],
+   "ch": "learn how to do sth. 学习怎么做某事",
+   "wb": "learn → learning"
+  },
+  "23": {
+   "w": "how",
+   "pos": "adv",
+   "posL": "Question Word · 疑问副词",
+   "ipa": "/haʊ/",
+   "mean": "怎样；如何",
+   "se": "疑问词",
+   "lk": [
+    [
+     25,
+     "infinitive · 不定式"
+    ],
+    [
+     27,
+     "object · 宾语",
+     "how to do many things",
+     "宾语"
+    ]
+   ],
+   "ch": "how to do sth. 怎样做某事"
+  },
+  "24": {
+   "w": "to",
+   "pos": "part",
+   "posL": "Infinitive Marker · 不定式符号",
+   "ipa": "/tə/",
+   "mean": "（不定式符号）",
+   "se": "不定式",
+   "lk": [
+    [
+     25,
+     "infinitive · 不定式",
+     "to do",
+     "不定式"
+    ]
+   ],
+   "ch": "how to do sth. 怎样做某事"
+  },
+  "25": {
+   "w": "do",
+   "pos": "verb",
+   "posL": "Verb · 动词原形",
+   "ipa": "/duː/",
+   "mean": "做",
+   "se": "不定式",
+   "lk": [
+    [
+     23,
+     "question word · 疑问词"
+    ],
+    [
+     27,
+     "object · 宾语"
+    ]
+   ],
+   "ch": "how to do sth. 怎样做某事"
+  },
+  "26": {
+   "w": "many",
+   "pos": "det",
+   "posL": "Quantifier · 数量限定词",
+   "ipa": "/ˈmeni/",
+   "mean": "许多",
+   "se": "限定词",
+   "lk": [
+    [
+     27,
+     "object · 宾语"
+    ]
+   ]
+  },
+  "27": {
+   "w": "things",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 可数名词复数",
+   "ipa": "/θɪŋz/",
+   "mean": "事情",
+   "se": "宾语",
+   "lk": [
+    [
+     25,
+     "infinitive · 不定式"
+    ],
+    [
+     26,
+     "determiner · 限定词"
+    ]
+   ],
+   "wb": "thing → things"
+  },
+  "28": {
+   "w": "themselves.",
+   "pos": "pron",
+   "posL": "Reflexive Pronoun · 反身代词",
+   "ipa": "/ðəmˈselvz/",
+   "mean": "他们自己",
+   "se": "同位语",
+   "lk": [
+    [
+     20,
+     "referent · 指代对象",
+     "they"
+    ],
+    [
+     25,
+     "infinitive · 不定式"
+    ]
+   ],
+   "ch": "反身代词的强调用法：do things themselves 自己做事，强调没靠别人。去掉 themselves 句子照样完整（对比第 4 段 threw himself：himself 作宾语，不能去掉）",
+   "wb": "them + selves → themselves"
+  }
+ },
+ "p2": {
+  "0": {
+   "w": "One",
+   "pos": "det",
+   "posL": "Determiner · 限定词",
+   "ipa": "/wʌn/",
+   "mean": "某一（个）",
+   "se": "限定词",
+   "lk": [
+    [
+     1,
+     "time adverbial · 时间状语"
+    ]
+   ],
+   "ch": "one Saturday 某个星期六"
+  },
+  "1": {
+   "w": "Saturday,",
+   "pos": "noun",
+   "posL": "Noun · 可数名词",
+   "ipa": "/ˈsætədeɪ/",
+   "mean": "星期六",
+   "se": "时间状语",
+   "lk": [
+    [
+     0,
+     "determiner · 限定词"
+    ],
+    [
+     3,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "one Saturday 某个星期六"
+  },
+  "2": {
+   "w": "James",
+   "pos": "noun",
+   "posL": "Proper Noun (Name) · 专有名词（人名）",
+   "ipa": "/dʒeɪmz/",
+   "mean": "詹姆斯",
+   "se": "主语",
+   "lk": [
+    [
+     3,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "3": {
+   "w": "decided",
+   "pos": "verb",
+   "posL": "Verb (Past Tense) · 动词过去式（一般过去时）",
+   "ipa": "/dɪˈsaɪdɪd/",
+   "mean": "决定",
+   "se": "谓语",
+   "lk": [
+    [
+     2,
+     "subject · 主语"
+    ],
+    [
+     7,
+     "object · 宾语",
+     "to make fried chicken",
+     "宾语"
+    ]
+   ],
+   "ch": "decide to do sth. 决定做某事",
+   "wb": "decide → decided"
+  },
+  "4": {
+   "w": "to",
+   "pos": "part",
+   "posL": "Infinitive Marker · 不定式符号",
+   "ipa": "/tə/",
+   "mean": "（不定式符号）",
+   "se": "不定式",
+   "lk": [
+    [
+     7,
+     "infinitive · 不定式",
+     "to make fried chicken",
+     "宾语"
+    ]
+   ],
+   "ch": "decide to do sth. 决定做某事"
+  },
+  "5": {
+   "w": "make",
+   "pos": "verb",
+   "posL": "Verb · 动词原形",
+   "ipa": "/meɪk/",
+   "mean": "做（饭菜）",
+   "se": "宾语",
+   "lk": [
+    [
+     3,
+     "predicate · 谓语"
+    ],
+    [
+     7,
+     "object · 宾语"
+    ]
+   ],
+   "ch": "make fried chicken 做炸鸡"
+  },
+  "6": {
+   "w": "fried",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/fraɪd/",
+   "mean": "油炸的",
+   "se": "定语",
+   "lk": [
+    [
+     7,
+     "object · 宾语"
+    ]
+   ],
+   "ch": "fried chicken 炸鸡",
+   "wb": "fry → fried（y 变 i 加 -ed）"
+  },
+  "7": {
+   "w": "chicken.",
+   "pos": "noun",
+   "posL": "Noun (Uncountable) · 不可数名词",
+   "ipa": "/ˈtʃɪkɪn/",
+   "mean": "鸡肉",
+   "se": "宾语",
+   "lk": [
+    [
+     5,
+     "object · 宾语"
+    ],
+    [
+     6,
+     "attribute · 定语"
+    ]
+   ],
+   "ch": "fried chicken 炸鸡"
+  },
+  "8": {
+   "w": "First,",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/fɜːst/",
+   "mean": "首先；先",
+   "se": "状语",
+   "lk": [
+    [
+     10,
+     "predicate · 谓语"
+    ],
+    [
+     15,
+     "adverbial · 状语"
+    ]
+   ],
+   "ch": "First … Then … 先……然后……"
+  },
+  "9": {
+   "w": "he",
+   "pos": "pron",
+   "posL": "Subject Pronoun · 主格代词",
+   "ipa": "/hiː/",
+   "mean": "他（詹姆斯）",
+   "se": "主语",
+   "lk": [
+    [
+     10,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "10": {
+   "w": "poured",
+   "pos": "verb",
+   "posL": "Verb (Past Tense) · 动词过去式（一般过去时）",
+   "ipa": "/pɔːd/",
+   "mean": "倒",
+   "se": "谓语",
+   "lk": [
+    [
+     9,
+     "subject · 主语"
+    ],
+    [
+     11,
+     "object · 宾语"
+    ],
+    [
+     14,
+     "place adverbial · 地点状语",
+     "into a pan",
+     "地点状语"
+    ]
+   ],
+   "ch": "pour … into … 把……倒进……",
+   "wb": "pour → poured"
+  },
+  "11": {
+   "w": "oil",
+   "pos": "noun",
+   "posL": "Noun (Uncountable) · 不可数名词",
+   "ipa": "/ɔɪl/",
+   "mean": "油",
+   "se": "宾语",
+   "lk": [
+    [
+     10,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "pour … into … 把……倒进……"
+  },
+  "12": {
+   "w": "into",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/ˈɪntə/",
+   "mean": "进入……里",
+   "se": "介词",
+   "lk": [
+    [
+     14,
+     "object of a preposition · 介词宾语"
+    ],
+    [
+     10,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "pour … into … 把……倒进……"
+  },
+  "13": {
+   "w": "a",
+   "pos": "det",
+   "posL": "Indefinite Article · 不定冠词",
+   "ipa": "/ə/",
+   "mean": "一（口）",
+   "se": "冠词",
+   "lk": [
+    [
+     14,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "14": {
+   "w": "pan.",
+   "pos": "noun",
+   "posL": "Noun · 可数名词",
+   "ipa": "/pæn/",
+   "mean": "平底锅",
+   "se": "介词宾语",
+   "lk": [
+    [
+     12,
+     "preposition · 介词"
+    ],
+    [
+     13,
+     "article · 冠词"
+    ]
+   ]
+  },
+  "15": {
+   "w": "Then",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/ðen/",
+   "mean": "然后",
+   "se": "状语",
+   "lk": [
+    [
+     17,
+     "predicate · 谓语"
+    ],
+    [
+     8,
+     "adverbial · 状语"
+    ]
+   ],
+   "ch": "First … Then … 先……然后……"
+  },
+  "16": {
+   "w": "he",
+   "pos": "pron",
+   "posL": "Subject Pronoun · 主格代词",
+   "ipa": "/hiː/",
+   "mean": "他（詹姆斯）",
+   "se": "主语",
+   "lk": [
+    [
+     17,
+     "predicate · 谓语"
+    ],
+    [
+     22,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "17": {
+   "w": "turned",
+   "pos": "verb",
+   "posL": "Verb (Past Tense) · 动词过去式（一般过去时）",
+   "ipa": "/tɜːnd/",
+   "mean": "打开（炉灶）",
+   "se": "谓语",
+   "lk": [
+    [
+     16,
+     "subject · 主语"
+    ],
+    [
+     18,
+     "particle · 小品词"
+    ],
+    [
+     20,
+     "object · 宾语",
+     "the stove",
+     "宾语"
+    ]
+   ],
+   "ch": "turn on 打开（炉灶、电器）",
+   "wb": "turn → turned"
+  },
+  "18": {
+   "w": "on",
+   "pos": "adv",
+   "posL": "Adverb Particle · 副词小品词（和动词连成短语动词）",
+   "ipa": "/ɒn/",
+   "mean": "（turn on 打开）",
+   "se": "小品词",
+   "lk": [
+    [
+     17,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "turn on 打开（炉灶、电器）"
+  },
+  "19": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Definite Article · 定冠词",
+   "ipa": "/ðə/",
+   "mean": "那个",
+   "se": "冠词",
+   "lk": [
+    [
+     20,
+     "object · 宾语"
+    ]
+   ]
+  },
+  "20": {
+   "w": "stove",
+   "pos": "noun",
+   "posL": "Noun · 可数名词",
+   "ipa": "/stəʊv/",
+   "mean": "炉灶",
+   "se": "宾语",
+   "lk": [
+    [
+     17,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "turn on the stove 打开炉灶"
+  },
+  "21": {
+   "w": "and",
+   "pos": "conj",
+   "posL": "Coordinating Conjunction · 并列连词",
+   "ipa": "/ənd/",
+   "mean": "并且",
+   "se": "连词",
+   "lk": [
+    [
+     17,
+     "predicate · 谓语"
+    ],
+    [
+     22,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "turned on … and left …：and 连着他做的两件事（两个并列谓语）"
+  },
+  "22": {
+   "w": "left",
+   "pos": "verb",
+   "posL": "Verb (Past Tense) · 动词过去式（一般过去时）",
+   "ipa": "/left/",
+   "mean": "让（某物）保持；留下",
+   "se": "谓语",
+   "lk": [
+    [
+     16,
+     "subject · 主语"
+    ],
+    [
+     24,
+     "object · 宾语",
+     "the oil",
+     "宾语"
+    ],
+    [
+     26,
+     "object complement · 宾语补足语",
+     "to heat",
+     "宾语补足语"
+    ]
+   ],
+   "ch": "leave sth. to do 让某物自己去……（人不在旁边管着）",
+   "wb": "leave → left"
+  },
+  "23": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Definite Article · 定冠词",
+   "ipa": "/ði/",
+   "mean": "（特指刚倒入锅里的油）",
+   "se": "冠词",
+   "lk": [
+    [
+     24,
+     "object · 宾语"
+    ]
+   ]
+  },
+  "24": {
+   "w": "oil",
+   "pos": "noun",
+   "posL": "Noun (Uncountable) · 不可数名词",
+   "ipa": "/ɔɪl/",
+   "mean": "油",
+   "se": "宾语",
+   "lk": [
+    [
+     22,
+     "predicate · 谓语"
+    ],
+    [
+     26,
+     "object complement · 宾语补足语",
+     "to heat",
+     "宾语补足语"
+    ]
+   ],
+   "ch": "leave sth. to do 让某物自己去……"
+  },
+  "25": {
+   "w": "to",
+   "pos": "part",
+   "posL": "Infinitive Marker · 不定式符号",
+   "ipa": "/tə/",
+   "mean": "（不定式符号）",
+   "se": "不定式",
+   "lk": [
+    [
+     26,
+     "infinitive · 不定式",
+     "to heat",
+     "宾语补足语"
+    ]
+   ],
+   "ch": "leave sth. to do 让某物自己去……"
+  },
+  "26": {
+   "w": "heat",
+   "pos": "verb",
+   "posL": "Verb · 动词原形",
+   "ipa": "/hiːt/",
+   "mean": "变热",
+   "se": "宾语补足语",
+   "lk": [
+    [
+     22,
+     "predicate · 谓语"
+    ],
+    [
+     24,
+     "object · 宾语"
+    ]
+   ],
+   "ch": "leave sth. to do 让某物自己去……"
+  },
+  "27": {
+   "w": "while",
+   "pos": "conj",
+   "posL": "Subordinating Conjunction · 从属连词",
+   "ipa": "/waɪl/",
+   "mean": "在……的同时",
+   "se": "连词",
+   "lk": [
+    [
+     22,
+     "predicate · 谓语"
+    ],
+    [
+     31,
+     "adverbial clause · 状语从句",
+     "while he prepared the chicken",
+     "时间状语"
+    ]
+   ],
+   "ch": "while + 句子：在……的同时（两件事一起进行）"
+  },
+  "28": {
+   "w": "he",
+   "pos": "pron",
+   "posL": "Subject Pronoun · 主格代词",
+   "ipa": "/hiː/",
+   "mean": "他（詹姆斯）",
+   "se": "主语",
+   "lk": [
+    [
+     29,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "29": {
+   "w": "prepared",
+   "pos": "verb",
+   "posL": "Verb (Past Tense) · 动词过去式（一般过去时）",
+   "ipa": "/prɪˈpeəd/",
+   "mean": "准备；处理（食材）",
+   "se": "谓语",
+   "lk": [
+    [
+     28,
+     "subject · 主语"
+    ],
+    [
+     31,
+     "object · 宾语",
+     "the chicken",
+     "宾语"
+    ]
+   ],
+   "wb": "prepare → prepared"
+  },
+  "30": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Definite Article · 定冠词",
+   "ipa": "/ðə/",
+   "mean": "（特指他要处理的鸡肉）",
+   "se": "冠词",
+   "lk": [
+    [
+     31,
+     "object · 宾语"
+    ]
+   ]
+  },
+  "31": {
+   "w": "chicken.",
+   "pos": "noun",
+   "posL": "Noun (Uncountable) · 不可数名词",
+   "ipa": "/ˈtʃɪkɪn/",
+   "mean": "鸡肉",
+   "se": "宾语",
+   "lk": [
+    [
+     29,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "32": {
+   "w": "Just",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/dʒʌst/",
+   "mean": "正好",
+   "se": "状语",
+   "lk": [
+    [
+     33,
+     "time adverbial · 时间状语"
+    ]
+   ],
+   "ch": "just then 就在那时"
+  },
+  "33": {
+   "w": "then,",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/ðen/",
+   "mean": "那时",
+   "se": "时间状语",
+   "lk": [
+    [
+     32,
+     "adverbial · 状语"
+    ],
+    [
+     35,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "just then 就在那时"
+  },
+  "34": {
+   "w": "he",
+   "pos": "pron",
+   "posL": "Subject Pronoun · 主格代词",
+   "ipa": "/hiː/",
+   "mean": "他（詹姆斯）",
+   "se": "主语",
+   "lk": [
+    [
+     35,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "35": {
+   "w": "heard",
+   "pos": "verb",
+   "posL": "Verb (Past Tense) · 动词过去式（一般过去时）",
+   "ipa": "/hɜːd/",
+   "mean": "听到",
+   "se": "谓语",
+   "lk": [
+    [
+     34,
+     "subject · 主语"
+    ],
+    [
+     38,
+     "object · 宾语",
+     "the front door",
+     "宾语"
+    ],
+    [
+     39,
+     "object complement · 宾语补足语"
+    ]
+   ],
+   "ch": "hear sth. do 听到……（做了某个动作）",
+   "wb": "hear → heard"
+  },
+  "36": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Definite Article · 定冠词",
+   "ipa": "/ðə/",
+   "mean": "那扇",
+   "se": "冠词",
+   "lk": [
+    [
+     38,
+     "object · 宾语"
+    ]
+   ]
+  },
+  "37": {
+   "w": "front",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/frʌnt/",
+   "mean": "前面的",
+   "se": "定语",
+   "lk": [
+    [
+     38,
+     "object · 宾语"
+    ]
+   ],
+   "ch": "front door 前门（家里通往外面的门）"
+  },
+  "38": {
+   "w": "door",
+   "pos": "noun",
+   "posL": "Noun · 可数名词",
+   "ipa": "/dɔː/",
+   "mean": "门",
+   "se": "宾语",
+   "lk": [
+    [
+     35,
+     "predicate · 谓语"
+    ],
+    [
+     37,
+     "attribute · 定语"
+    ],
+    [
+     39,
+     "object complement · 宾语补足语"
+    ]
+   ],
+   "ch": "front door 前门（家里通往外面的门）"
+  },
+  "39": {
+   "w": "open,",
+   "pos": "verb",
+   "posL": "Verb · 动词原形",
+   "ipa": "/ˈəʊpən/",
+   "mean": "打开",
+   "se": "宾语补足语",
+   "lk": [
+    [
+     35,
+     "predicate · 谓语"
+    ],
+    [
+     38,
+     "object · 宾语"
+    ]
+   ],
+   "ch": "hear sth. do 听到……（做了某个动作）"
+  },
+  "40": {
+   "w": "followed",
+   "pos": "verb",
+   "posL": "Past Participle · 过去分词",
+   "ipa": "/ˈfɒləʊd/",
+   "mean": "紧接着（后面跟着）",
+   "se": "状语",
+   "lk": [
+    [
+     41,
+     "preposition · 介词"
+    ],
+    [
+     43,
+     "object of a preposition · 介词宾语",
+     "the sound of Allen singing",
+     "介词宾语"
+    ]
+   ],
+   "ch": "be followed by … 后面紧跟着……（门一开，歌声跟着传来）",
+   "wb": "follow → followed"
+  },
+  "41": {
+   "w": "by",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/baɪ/",
+   "mean": "被；由",
+   "se": "介词",
+   "lk": [
+    [
+     43,
+     "object of a preposition · 介词宾语",
+     "the sound of Allen singing",
+     "介词宾语"
+    ],
+    [
+     40,
+     "adverbial · 状语"
+    ]
+   ],
+   "ch": "be followed by … 后面紧跟着……"
+  },
+  "42": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Definite Article · 定冠词",
+   "ipa": "/ðə/",
+   "mean": "那个",
+   "se": "冠词",
+   "lk": [
+    [
+     43,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "43": {
+   "w": "sound",
+   "pos": "noun",
+   "posL": "Noun · 可数名词",
+   "ipa": "/saʊnd/",
+   "mean": "声音",
+   "se": "介词宾语",
+   "lk": [
+    [
+     41,
+     "preposition · 介词"
+    ],
+    [
+     46,
+     "attribute · 定语",
+     "of Allen singing",
+     "定语"
+    ]
+   ]
+  },
+  "44": {
+   "w": "of",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/əv/",
+   "mean": "……的",
+   "se": "介词",
+   "lk": [
+    [
+     46,
+     "object of a preposition · 介词宾语",
+     "Allen singing",
+     "介词宾语"
+    ],
+    [
+     43,
+     "object of a preposition · 介词宾语"
+    ]
+   ],
+   "ch": "the sound of … ……的声音"
+  },
+  "45": {
+   "w": "Allen",
+   "pos": "noun",
+   "posL": "Proper Noun (Name) · 专有名词（人名）",
+   "ipa": "/ˈælən/",
+   "mean": "艾伦",
+   "se": "主语",
+   "lk": [
+    [
+     46,
+     "object of a preposition · 介词宾语",
+     "Allen singing",
+     "介词宾语"
+    ]
+   ],
+   "wb": "Allen singing：Allen 是 singing 的动作发出者"
+  },
+  "46": {
+   "w": "singing.",
+   "pos": "verb",
+   "posL": "Gerund · 动名词（-ing 形式）",
+   "ipa": "/ˈsɪŋɪŋ/",
+   "mean": "唱歌",
+   "se": "介词宾语",
+   "lk": [
+    [
+     44,
+     "preposition · 介词"
+    ],
+    [
+     45,
+     "subject · 主语"
+    ]
+   ],
+   "wb": "sing → singing"
+  }
+ },
+ "p3": {
+  "0": {
+   "w": "“Guess",
+   "pos": "verb",
+   "posL": "Verb (Imperative) · 动词原形（祈使句）",
+   "ipa": "/ɡes/",
+   "mean": "猜",
+   "se": "谓语",
+   "lk": [
+    [
+     1,
+     "object · 宾语"
+    ]
+   ],
+   "ch": "Guess what! 你猜怎么着！（要说好消息时用）"
+  },
+  "1": {
+   "w": "what,”",
+   "pos": "pron",
+   "posL": "Question Word · 疑问代词",
+   "ipa": "/wɒt/",
+   "mean": "什么",
+   "se": "宾语",
+   "lk": [
+    [
+     0,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "Guess what! 你猜怎么着！（要说好消息时用）"
+  },
+  "2": {
+   "w": "Allen",
+   "pos": "noun",
+   "posL": "Proper Noun (Name) · 专有名词（人名）",
+   "ipa": "/ˈælən/",
+   "mean": "艾伦",
+   "se": "主语",
+   "lk": [
+    [
+     3,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "3": {
+   "w": "called",
+   "pos": "verb",
+   "posL": "Verb (Past Tense) · 动词过去式（一般过去时）",
+   "ipa": "/kɔːld/",
+   "mean": "喊",
+   "se": "谓语",
+   "lk": [
+    [
+     2,
+     "subject · 主语"
+    ],
+    [
+     4,
+     "particle · 小品词"
+    ],
+    [
+     5,
+     "manner adverbial · 方式状语"
+    ],
+    [
+     1,
+     "direct speech · 直接引语",
+     "Guess what",
+     "直接引语"
+    ]
+   ],
+   "ch": "call out 大声喊",
+   "wb": "call → called"
+  },
+  "4": {
+   "w": "out",
+   "pos": "adv",
+   "posL": "Adverb Particle · 副词小品词（和动词连成短语动词）",
+   "ipa": "/aʊt/",
+   "mean": "（call out 大声喊）",
+   "se": "小品词",
+   "lk": [
+    [
+     3,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "call out 大声喊"
+  },
+  "5": {
+   "w": "happily.",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/ˈhæpɪli/",
+   "mean": "高兴地",
+   "se": "方式状语",
+   "lk": [
+    [
+     3,
+     "predicate · 谓语"
+    ]
+   ],
+   "wb": "happy → happily（y 变 i 加 -ly）"
+  },
+  "6": {
+   "w": "“We",
+   "pos": "pron",
+   "posL": "Subject Pronoun · 主格代词",
+   "ipa": "/wiː/",
+   "mean": "我们（艾伦这一方）",
+   "se": "主语",
+   "lk": [
+    [
+     7,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "7": {
+   "w": "won!”",
+   "pos": "verb",
+   "posL": "Verb (Past Tense) · 动词过去式（一般过去时）",
+   "ipa": "/wʌn/",
+   "mean": "赢了",
+   "se": "谓语",
+   "lk": [
+    [
+     6,
+     "subject · 主语"
+    ]
+   ],
+   "wb": "win → won"
+  },
+  "8": {
+   "w": "“No",
+   "pos": "det",
+   "posL": "Determiner · 限定词",
+   "ipa": "/nəʊ/",
+   "mean": "（No way! 不会吧！）",
+   "se": "感叹语",
+   "lk": [
+    [
+     9,
+     "exclamation · 感叹语",
+     "No way",
+     "感叹语"
+    ]
+   ],
+   "ch": "No way! 不会吧！（表示惊讶、不敢相信）"
+  },
+  "9": {
+   "w": "way!”",
+   "pos": "noun",
+   "posL": "Noun · 可数名词",
+   "ipa": "/weɪ/",
+   "mean": "（No way! 不会吧！）",
+   "se": "感叹语",
+   "lk": [
+    [
+     8,
+     "exclamation · 感叹语"
+    ]
+   ],
+   "ch": "No way! 不会吧！（表示惊讶、不敢相信）"
+  },
+  "10": {
+   "w": "James",
+   "pos": "noun",
+   "posL": "Proper Noun (Name) · 专有名词（人名）",
+   "ipa": "/dʒeɪmz/",
+   "mean": "詹姆斯",
+   "se": "主语",
+   "lk": [
+    [
+     11,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "11": {
+   "w": "followed",
+   "pos": "verb",
+   "posL": "Verb (Past Tense) · 动词过去式（一般过去时）",
+   "ipa": "/ˈfɒləʊd/",
+   "mean": "跟着；跟随",
+   "se": "谓语",
+   "lk": [
+    [
+     10,
+     "subject · 主语"
+    ],
+    [
+     12,
+     "object · 宾语"
+    ],
+    [
+     16,
+     "place adverbial · 地点状语",
+     "into the living room",
+     "地点状语"
+    ]
+   ],
+   "ch": "follow sb. into … 跟着某人进入……（他在前，你在后）",
+   "wb": "follow → followed"
+  },
+  "12": {
+   "w": "him",
+   "pos": "pron",
+   "posL": "Object Pronoun · 宾格代词",
+   "ipa": "/hɪm/",
+   "mean": "他（艾伦）",
+   "se": "宾语",
+   "lk": [
+    [
+     11,
+     "predicate · 谓语"
+    ],
+    [
+     2,
+     "referent · 指代对象",
+     "Allen"
+    ]
+   ]
+  },
+  "13": {
+   "w": "into",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/ˈɪntə/",
+   "mean": "进入",
+   "se": "介词",
+   "lk": [
+    [
+     16,
+     "object of a preposition · 介词宾语",
+     "the living room",
+     "介词宾语"
+    ],
+    [
+     11,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "14": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Definite Article · 定冠词",
+   "ipa": "/ðə/",
+   "mean": "那个",
+   "se": "冠词",
+   "lk": [
+    [
+     16,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "15": {
+   "w": "living",
+   "pos": "noun",
+   "posL": "Noun as Modifier · 名词作定语",
+   "ipa": "/ˈlɪvɪŋ/",
+   "mean": "起居",
+   "se": "定语",
+   "lk": [
+    [
+     16,
+     "object of a preposition · 介词宾语"
+    ]
+   ],
+   "ch": "living room 客厅"
+  },
+  "16": {
+   "w": "room.",
+   "pos": "noun",
+   "posL": "Noun · 可数名词",
+   "ipa": "/ruːm/",
+   "mean": "房间",
+   "se": "介词宾语",
+   "lk": [
+    [
+     13,
+     "preposition · 介词"
+    ],
+    [
+     15,
+     "attribute · 定语"
+    ]
+   ],
+   "ch": "living room 客厅"
+  },
+  "17": {
+   "w": "He",
+   "pos": "pron",
+   "posL": "Subject Pronoun · 主格代词",
+   "ipa": "/hiː/",
+   "mean": "他（詹姆斯）",
+   "se": "主语",
+   "lk": [
+    [
+     18,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "18": {
+   "w": "wanted",
+   "pos": "verb",
+   "posL": "Verb (Past Tense) · 动词过去式（一般过去时）",
+   "ipa": "/ˈwɒntɪd/",
+   "mean": "想要",
+   "se": "谓语",
+   "lk": [
+    [
+     17,
+     "subject · 主语"
+    ],
+    [
+     20,
+     "object · 宾语",
+     "to hear all about the football game",
+     "宾语"
+    ]
+   ],
+   "ch": "want to do sth. 想要做某事",
+   "wb": "want → wanted"
+  },
+  "19": {
+   "w": "to",
+   "pos": "part",
+   "posL": "Infinitive Marker · 不定式符号",
+   "ipa": "/tə/",
+   "mean": "（不定式符号）",
+   "se": "不定式",
+   "lk": [
+    [
+     20,
+     "infinitive · 不定式",
+     "to hear all about the football game",
+     "宾语"
+    ]
+   ],
+   "ch": "want to do sth. 想要做某事"
+  },
+  "20": {
+   "w": "hear",
+   "pos": "verb",
+   "posL": "Verb · 动词原形",
+   "ipa": "/hɪə/",
+   "mean": "听（说）",
+   "se": "宾语",
+   "lk": [
+    [
+     18,
+     "predicate · 谓语"
+    ],
+    [
+     21,
+     "object · 宾语"
+    ]
+   ],
+   "ch": "hear about … 听说……的事"
+  },
+  "21": {
+   "w": "all",
+   "pos": "pron",
+   "posL": "Pronoun · 代词",
+   "ipa": "/ɔːl/",
+   "mean": "全部（情况）",
+   "se": "宾语",
+   "lk": [
+    [
+     20,
+     "object · 宾语"
+    ],
+    [
+     25,
+     "attribute · 定语",
+     "about the football game",
+     "定语"
+    ]
+   ],
+   "ch": "hear all about … 听……的全部经过"
+  },
+  "22": {
+   "w": "about",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/əˈbaʊt/",
+   "mean": "关于",
+   "se": "介词",
+   "lk": [
+    [
+     25,
+     "object of a preposition · 介词宾语",
+     "the football game",
+     "介词宾语"
+    ],
+    [
+     21,
+     "object · 宾语"
+    ]
+   ],
+   "ch": "hear about … 听说……的事"
+  },
+  "23": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Definite Article · 定冠词",
+   "ipa": "/ðə/",
+   "mean": "那场",
+   "se": "冠词",
+   "lk": [
+    [
+     25,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "24": {
+   "w": "football",
+   "pos": "noun",
+   "posL": "Noun as Modifier · 名词作定语",
+   "ipa": "/ˈfʊtbɔːl/",
+   "mean": "足球",
+   "se": "定语",
+   "lk": [
+    [
+     25,
+     "object of a preposition · 介词宾语"
+    ]
+   ],
+   "ch": "football game 足球比赛"
+  },
+  "25": {
+   "w": "game!",
+   "pos": "noun",
+   "posL": "Noun · 可数名词",
+   "ipa": "/ɡeɪm/",
+   "mean": "比赛",
+   "se": "介词宾语",
+   "lk": [
+    [
+     22,
+     "preposition · 介词"
+    ],
+    [
+     24,
+     "attribute · 定语"
+    ]
+   ],
+   "ch": "football game 足球比赛"
+  },
+  "26": {
+   "w": "Suddenly,",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/ˈsʌdənli/",
+   "mean": "突然",
+   "se": "状语",
+   "lk": [
+    [
+     28,
+     "predicate · 谓语"
+    ],
+    [
+     31,
+     "predicate · 谓语"
+    ]
+   ],
+   "wb": "sudden + -ly → suddenly"
+  },
+  "27": {
+   "w": "Allen",
+   "pos": "noun",
+   "posL": "Proper Noun (Name) · 专有名词（人名）",
+   "ipa": "/ˈælən/",
+   "mean": "艾伦",
+   "se": "主语",
+   "lk": [
+    [
+     28,
+     "predicate · 谓语"
+    ],
+    [
+     31,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "28": {
+   "w": "stopped",
+   "pos": "verb",
+   "posL": "Verb (Past Tense) · 动词过去式（一般过去时）",
+   "ipa": "/stɒpt/",
+   "mean": "停止",
+   "se": "谓语",
+   "lk": [
+    [
+     27,
+     "subject · 主语"
+    ],
+    [
+     29,
+     "object · 宾语"
+    ]
+   ],
+   "ch": "stop doing sth. 停下正在做的事",
+   "wb": "stop → stopped（双写 p 加 -ed）"
+  },
+  "29": {
+   "w": "talking",
+   "pos": "verb",
+   "posL": "Gerund · 动名词（-ing 形式）",
+   "ipa": "/ˈtɔːkɪŋ/",
+   "mean": "说话",
+   "se": "宾语",
+   "lk": [
+    [
+     28,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "stop doing sth. 停下正在做的事",
+   "wb": "talk → talking"
+  },
+  "30": {
+   "w": "and",
+   "pos": "conj",
+   "posL": "Coordinating Conjunction · 并列连词",
+   "ipa": "/ənd/",
+   "mean": "并且",
+   "se": "连词",
+   "lk": [
+    [
+     28,
+     "predicate · 谓语"
+    ],
+    [
+     31,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "31": {
+   "w": "looked",
+   "pos": "verb",
+   "posL": "Verb (Past Tense) · 动词过去式（一般过去时）",
+   "ipa": "/lʊkt/",
+   "mean": "看",
+   "se": "谓语",
+   "lk": [
+    [
+     27,
+     "subject · 主语"
+    ],
+    [
+     32,
+     "adverbial · 状语"
+    ]
+   ],
+   "ch": "look up 抬头看",
+   "wb": "look → looked"
+  },
+  "32": {
+   "w": "up.",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/ʌp/",
+   "mean": "向上",
+   "se": "状语",
+   "lk": [
+    [
+     31,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "look up 抬头看"
+  }
+ },
+ "p4": {
+  "0": {
+   "w": "“Hey,",
+   "pos": "interj",
+   "posL": "Interjection · 感叹词",
+   "ipa": "/heɪ/",
+   "mean": "嘿",
+   "se": "感叹语",
+   "lk": [],
+   "ch": "Hey 嘿（叫对方注意）"
+  },
+  "1": {
+   "w": "do",
+   "pos": "aux",
+   "posL": "Auxiliary Verb · 助动词（一般现在时）",
+   "ipa": "/duː/",
+   "mean": "（一般现在时问句的助动词，本身不译）",
+   "se": "助动词",
+   "lk": [
+    [
+     2,
+     "subject · 主语"
+    ],
+    [
+     3,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "Do you …? 你……吗？"
+  },
+  "2": {
+   "w": "you",
+   "pos": "pron",
+   "posL": "Subject Pronoun · 主格代词",
+   "ipa": "/juː/",
+   "mean": "你（詹姆斯）",
+   "se": "主语",
+   "lk": [
+    [
+     1,
+     "auxiliary verb · 助动词"
+    ],
+    [
+     3,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "3": {
+   "w": "smell",
+   "pos": "verb",
+   "posL": "Verb · 动词原形",
+   "ipa": "/smel/",
+   "mean": "闻到",
+   "se": "谓语",
+   "lk": [
+    [
+     2,
+     "subject · 主语"
+    ],
+    [
+     4,
+     "object · 宾语"
+    ],
+    [
+     5,
+     "object complement · 宾语补足语"
+    ]
+   ],
+   "ch": "smell sth. doing 闻到……正在……",
+   "wb": "smell 在问句里用原形，跟在 do 后面"
+  },
+  "4": {
+   "w": "something",
+   "pos": "pron",
+   "posL": "Indefinite Pronoun · 不定代词",
+   "ipa": "/ˈsʌmθɪŋ/",
+   "mean": "某个东西",
+   "se": "宾语",
+   "lk": [
+    [
+     3,
+     "predicate · 谓语"
+    ],
+    [
+     5,
+     "object complement · 宾语补足语"
+    ]
+   ],
+   "ch": "smell something burning 闻到有东西烧糊了"
+  },
+  "5": {
+   "w": "burning?”",
+   "pos": "verb",
+   "posL": "Present Participle · 现在分词（-ing 形式）",
+   "ipa": "/ˈbɜːnɪŋ/",
+   "mean": "正在烧（糊）",
+   "se": "宾语补足语",
+   "lk": [
+    [
+     3,
+     "predicate · 谓语"
+    ],
+    [
+     4,
+     "object · 宾语"
+    ]
+   ],
+   "ch": "smell something burning 闻到有东西烧糊了",
+   "wb": "burn → burning"
+  },
+  "6": {
+   "w": "“Oh",
+   "pos": "interj",
+   "posL": "Interjection · 感叹词",
+   "ipa": "/əʊ/",
+   "mean": "哦",
+   "se": "感叹语",
+   "lk": [
+    [
+     7,
+     "exclamation · 感叹语",
+     "Oh no",
+     "感叹语"
+    ]
+   ],
+   "ch": "Oh no! 哎呀，糟了！"
+  },
+  "7": {
+   "w": "no!”",
+   "pos": "interj",
+   "posL": "Interjection · 感叹词",
+   "ipa": "/nəʊ/",
+   "mean": "不（Oh no! 糟了）",
+   "se": "感叹语",
+   "lk": [
+    [
+     6,
+     "exclamation · 感叹语"
+    ]
+   ],
+   "ch": "Oh no! 哎呀，糟了！"
+  },
+  "8": {
+   "w": "They",
+   "pos": "pron",
+   "posL": "Subject Pronoun · 主格代词",
+   "ipa": "/ðeɪ/",
+   "mean": "他们（两个人）",
+   "se": "主语",
+   "lk": [
+    [
+     9,
+     "appositive · 同位语"
+    ],
+    [
+     10,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "9": {
+   "w": "both",
+   "pos": "pron",
+   "posL": "Pronoun · 代词",
+   "ipa": "/bəʊθ/",
+   "mean": "两个都",
+   "se": "同位语",
+   "lk": [
+    [
+     8,
+     "subject · 主语"
+    ]
+   ],
+   "ch": "they both 他们俩都"
+  },
+  "10": {
+   "w": "rushed",
+   "pos": "verb",
+   "posL": "Verb (Past Tense) · 动词过去式（一般过去时）",
+   "ipa": "/rʌʃt/",
+   "mean": "冲；赶紧去",
+   "se": "谓语",
+   "lk": [
+    [
+     8,
+     "subject · 主语"
+    ],
+    [
+     11,
+     "adverbial · 状语"
+    ],
+    [
+     14,
+     "place adverbial · 地点状语",
+     "into the kitchen",
+     "地点状语"
+    ]
+   ],
+   "ch": "rush back into … 冲回……",
+   "wb": "rush → rushed"
+  },
+  "11": {
+   "w": "back",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/bæk/",
+   "mean": "回",
+   "se": "状语",
+   "lk": [
+    [
+     10,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "rush back into … 冲回……"
+  },
+  "12": {
+   "w": "into",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/ˈɪntə/",
+   "mean": "进入",
+   "se": "介词",
+   "lk": [
+    [
+     14,
+     "object of a preposition · 介词宾语"
+    ],
+    [
+     10,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "13": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Definite Article · 定冠词",
+   "ipa": "/ðə/",
+   "mean": "那个",
+   "se": "冠词",
+   "lk": [
+    [
+     14,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "14": {
+   "w": "kitchen.",
+   "pos": "noun",
+   "posL": "Noun · 可数名词",
+   "ipa": "/ˈkɪtʃɪn/",
+   "mean": "厨房",
+   "se": "介词宾语",
+   "lk": [
+    [
+     12,
+     "preposition · 介词"
+    ]
+   ]
+  },
+  "15": {
+   "w": "The",
+   "pos": "det",
+   "posL": "Definite Article · 定冠词",
+   "ipa": "/ðə/",
+   "mean": "那口",
+   "se": "冠词",
+   "lk": [
+    [
+     16,
+     "subject · 主语"
+    ]
+   ]
+  },
+  "16": {
+   "w": "pan",
+   "pos": "noun",
+   "posL": "Noun · 可数名词",
+   "ipa": "/pæn/",
+   "mean": "平底锅",
+   "se": "主语",
+   "lk": [
+    [
+     17,
+     "linking verb · 系动词"
+    ],
+    [
+     19,
+     "predicative · 表语",
+     "on fire",
+     "表语"
+    ]
+   ]
+  },
+  "17": {
+   "w": "was",
+   "pos": "verb",
+   "posL": "Linking Verb (Past Tense) · 系动词过去式（一般过去时）",
+   "ipa": "/wɒz/",
+   "mean": "处于（着火状态）",
+   "se": "系动词",
+   "lk": [
+    [
+     16,
+     "subject · 主语"
+    ],
+    [
+     19,
+     "predicative · 表语",
+     "on fire",
+     "表语"
+    ]
+   ],
+   "wb": "is → was"
+  },
+  "18": {
+   "w": "on",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/ɒn/",
+   "mean": "（on fire 着火）",
+   "se": "介词",
+   "lk": [
+    [
+     19,
+     "object of a preposition · 介词宾语"
+    ],
+    [
+     17,
+     "linking verb · 系动词"
+    ]
+   ],
+   "ch": "on fire 着火（正在燃烧）"
+  },
+  "19": {
+   "w": "fire!",
+   "pos": "noun",
+   "posL": "Noun (Uncountable) · 不可数名词",
+   "ipa": "/ˈfaɪə/",
+   "mean": "火",
+   "se": "介词宾语",
+   "lk": [
+    [
+     18,
+     "preposition · 介词"
+    ]
+   ],
+   "ch": "on fire 着火（正在燃烧）"
+  },
+  "20": {
+   "w": "Large",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/lɑːdʒ/",
+   "mean": "大的",
+   "se": "定语",
+   "lk": [
+    [
+     21,
+     "subject · 主语"
+    ]
+   ]
+  },
+  "21": {
+   "w": "flames",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 可数名词复数",
+   "ipa": "/fleɪmz/",
+   "mean": "火苗；火焰",
+   "se": "主语",
+   "lk": [
+    [
+     20,
+     "attribute · 定语"
+    ],
+    [
+     23,
+     "predicate · 谓语",
+     "were jumping",
+     "谓语"
+    ]
+   ],
+   "wb": "flame → flames"
+  },
+  "22": {
+   "w": "were",
+   "pos": "aux",
+   "posL": "Auxiliary Verb · 助动词（一般过去时）",
+   "ipa": "/wə/",
+   "mean": "（过去进行时的助动词，本身不译）",
+   "se": "助动词",
+   "lk": [
+    [
+     21,
+     "subject · 主语"
+    ],
+    [
+     23,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "were / was + -ing：过去进行时，说那一刻正在发生的事"
+  },
+  "23": {
+   "w": "jumping",
+   "pos": "verb",
+   "posL": "Present Participle · 现在分词（-ing 形式）",
+   "ipa": "/ˈdʒʌmpɪŋ/",
+   "mean": "跳；往上蹿",
+   "se": "谓语",
+   "lk": [
+    [
+     22,
+     "auxiliary verb · 助动词"
+    ],
+    [
+     21,
+     "subject · 主语"
+    ],
+    [
+     26,
+     "place adverbial · 地点状语",
+     "into the air",
+     "地点状语"
+    ]
+   ],
+   "ch": "were / was + -ing：过去进行时，说那一刻正在发生的事",
+   "wb": "jump → jumping"
+  },
+  "24": {
+   "w": "into",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/ˈɪntə/",
+   "mean": "进入",
+   "se": "介词",
+   "lk": [
+    [
+     26,
+     "object of a preposition · 介词宾语"
+    ],
+    [
+     23,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "jump into the air 往空中蹿"
+  },
+  "25": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Definite Article · 定冠词",
+   "ipa": "/ði/",
+   "mean": "（特指）",
+   "se": "冠词",
+   "lk": [
+    [
+     26,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "26": {
+   "w": "air.",
+   "pos": "noun",
+   "posL": "Noun (Uncountable) · 不可数名词",
+   "ipa": "/eə/",
+   "mean": "空中",
+   "se": "介词宾语",
+   "lk": [
+    [
+     24,
+     "preposition · 介词"
+    ]
+   ],
+   "ch": "jump into the air 往空中蹿"
+  },
+  "27": {
+   "w": "In",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/ɪn/",
+   "mean": "处在（某种状态中）",
+   "se": "介词",
+   "lk": [
+    [
+     29,
+     "object of a preposition · 介词宾语"
+    ],
+    [
+     31,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "in a panic 惊慌之中"
+  },
+  "28": {
+   "w": "a",
+   "pos": "det",
+   "posL": "Indefinite Article · 不定冠词",
+   "ipa": "/ə/",
+   "mean": "一（阵）",
+   "se": "冠词",
+   "lk": [
+    [
+     29,
+     "object of a preposition · 介词宾语"
+    ]
+   ],
+   "ch": "in a panic 惊慌之中"
+  },
+  "29": {
+   "w": "panic,",
+   "pos": "noun",
+   "posL": "Noun · 可数名词",
+   "ipa": "/ˈpænɪk/",
+   "mean": "惊慌",
+   "se": "介词宾语",
+   "lk": [
+    [
+     27,
+     "preposition · 介词"
+    ]
+   ],
+   "ch": "in a panic 惊慌之中"
+  },
+  "30": {
+   "w": "James",
+   "pos": "noun",
+   "posL": "Proper Noun (Name) · 专有名词（人名）",
+   "ipa": "/dʒeɪmz/",
+   "mean": "詹姆斯",
+   "se": "主语",
+   "lk": [
+    [
+     31,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "31": {
+   "w": "turned",
+   "pos": "verb",
+   "posL": "Verb (Past Tense) · 动词过去式（一般过去时）",
+   "ipa": "/tɜːnd/",
+   "mean": "关掉（炉灶）",
+   "se": "谓语",
+   "lk": [
+    [
+     30,
+     "subject · 主语"
+    ],
+    [
+     32,
+     "particle · 小品词"
+    ],
+    [
+     34,
+     "object · 宾语",
+     "the stove",
+     "宾语"
+    ],
+    [
+     36,
+     "time adverbial · 时间状语",
+     "at once",
+     "时间状语"
+    ]
+   ],
+   "ch": "turn off 关掉（炉灶、电器）",
+   "wb": "turn → turned"
+  },
+  "32": {
+   "w": "off",
+   "pos": "adv",
+   "posL": "Adverb Particle · 副词小品词（和动词连成短语动词）",
+   "ipa": "/ɒf/",
+   "mean": "（turn off 关掉）",
+   "se": "小品词",
+   "lk": [
+    [
+     31,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "turn off 关掉（炉灶、电器）"
+  },
+  "33": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Definite Article · 定冠词",
+   "ipa": "/ðə/",
+   "mean": "那个",
+   "se": "冠词",
+   "lk": [
+    [
+     34,
+     "object · 宾语"
+    ]
+   ]
+  },
+  "34": {
+   "w": "stove",
+   "pos": "noun",
+   "posL": "Noun · 可数名词",
+   "ipa": "/stəʊv/",
+   "mean": "炉灶",
+   "se": "宾语",
+   "lk": [
+    [
+     31,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "turn off the stove 关掉炉灶"
+  },
+  "35": {
+   "w": "at",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/ət/",
+   "mean": "（at once 立刻）",
+   "se": "介词",
+   "lk": [
+    [
+     36,
+     "object of a preposition · 介词宾语"
+    ],
+    [
+     31,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "at once 立刻；马上"
+  },
+  "36": {
+   "w": "once.",
+   "pos": "noun",
+   "posL": "Noun · 可数名词",
+   "ipa": "/wʌns/",
+   "mean": "（at once 立刻）",
+   "se": "介词宾语",
+   "lk": [
+    [
+     35,
+     "preposition · 介词"
+    ]
+   ],
+   "ch": "at once 立刻；马上"
+  },
+  "37": {
+   "w": "But",
+   "pos": "conj",
+   "posL": "Coordinating Conjunction · 并列连词（表转折）",
+   "ipa": "/bʌt/",
+   "mean": "但是",
+   "se": "连词",
+   "lk": [
+    [
+     31,
+     "predicate · 谓语"
+    ],
+    [
+     39,
+     "linking verb · 系动词"
+    ]
+   ]
+  },
+  "38": {
+   "w": "he",
+   "pos": "pron",
+   "posL": "Subject Pronoun · 主格代词",
+   "ipa": "/hiː/",
+   "mean": "他（詹姆斯）",
+   "se": "主语",
+   "lk": [
+    [
+     39,
+     "linking verb · 系动词"
+    ]
+   ]
+  },
+  "39": {
+   "w": "was",
+   "pos": "verb",
+   "posL": "Linking Verb (Past Tense) · 系动词过去式（一般过去时）",
+   "ipa": "/wɒz/",
+   "mean": "是",
+   "se": "系动词",
+   "lk": [
+    [
+     38,
+     "subject · 主语"
+    ],
+    [
+     41,
+     "predicative · 表语",
+     "so close",
+     "表语"
+    ]
+   ],
+   "wb": "is → was"
+  },
+  "40": {
+   "w": "so",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/səʊ/",
+   "mean": "那么；如此",
+   "se": "状语",
+   "lk": [
+    [
+     41,
+     "predicative · 表语"
+    ],
+    [
+     45,
+     "conjunction · 连词"
+    ]
+   ],
+   "ch": "so … that … 如此……以至于……（that 后面说结果）"
+  },
+  "41": {
+   "w": "close",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/kləʊs/",
+   "mean": "近的",
+   "se": "表语",
+   "lk": [
+    [
+     39,
+     "linking verb · 系动词"
+    ],
+    [
+     40,
+     "adverbial · 状语"
+    ],
+    [
+     44,
+     "adverbial · 状语",
+     "to the pan",
+     "状语"
+    ]
+   ],
+   "ch": "be close to … 离……很近"
+  },
+  "42": {
+   "w": "to",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/tə/",
+   "mean": "离；到",
+   "se": "介词",
+   "lk": [
+    [
+     44,
+     "object of a preposition · 介词宾语"
+    ],
+    [
+     41,
+     "predicative · 表语"
+    ]
+   ],
+   "ch": "be close to … 离……很近"
+  },
+  "43": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Definite Article · 定冠词",
+   "ipa": "/ðə/",
+   "mean": "那口",
+   "se": "冠词",
+   "lk": [
+    [
+     44,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "44": {
+   "w": "pan",
+   "pos": "noun",
+   "posL": "Noun · 可数名词",
+   "ipa": "/pæn/",
+   "mean": "平底锅",
+   "se": "介词宾语",
+   "lk": [
+    [
+     42,
+     "preposition · 介词"
+    ]
+   ]
+  },
+  "45": {
+   "w": "that",
+   "pos": "conj",
+   "posL": "Subordinating Conjunction · 从属连词",
+   "ipa": "/ðət/",
+   "mean": "（引出结果，本身不译）",
+   "se": "连词",
+   "lk": [
+    [
+     40,
+     "adverbial · 状语"
+    ],
+    [
+     48,
+     "adverbial clause · 状语从句",
+     "that a flame jumped onto his shirt",
+     "状语从句"
+    ]
+   ],
+   "ch": "so … that … 如此……以至于……（that 后面说结果）"
+  },
+  "46": {
+   "w": "a",
+   "pos": "det",
+   "posL": "Indefinite Article · 不定冠词",
+   "ipa": "/ə/",
+   "mean": "一（朵）",
+   "se": "冠词",
+   "lk": [
+    [
+     47,
+     "subject · 主语"
+    ]
+   ]
+  },
+  "47": {
+   "w": "flame",
+   "pos": "noun",
+   "posL": "Noun · 可数名词",
+   "ipa": "/fleɪm/",
+   "mean": "火苗",
+   "se": "主语",
+   "lk": [
+    [
+     46,
+     "article · 冠词"
+    ],
+    [
+     48,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "48": {
+   "w": "jumped",
+   "pos": "verb",
+   "posL": "Verb (Past Tense) · 动词过去式（一般过去时）",
+   "ipa": "/dʒʌmpt/",
+   "mean": "跳",
+   "se": "谓语",
+   "lk": [
+    [
+     47,
+     "subject · 主语"
+    ],
+    [
+     51,
+     "place adverbial · 地点状语",
+     "onto his shirt",
+     "地点状语"
+    ]
+   ],
+   "ch": "jump onto … 跳到……上",
+   "wb": "jump → jumped"
+  },
+  "49": {
+   "w": "onto",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/ˈɒntə/",
+   "mean": "到……上",
+   "se": "介词",
+   "lk": [
+    [
+     51,
+     "object of a preposition · 介词宾语"
+    ],
+    [
+     48,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "jump onto … 跳到……上"
+  },
+  "50": {
+   "w": "his",
+   "pos": "det",
+   "posL": "Possessive Determiner · 形容词性物主代词",
+   "ipa": "/hɪz/",
+   "mean": "他的（詹姆斯的）",
+   "se": "限定词",
+   "lk": [
+    [
+     51,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "51": {
+   "w": "shirt.",
+   "pos": "noun",
+   "posL": "Noun · 可数名词",
+   "ipa": "/ʃɜːt/",
+   "mean": "衬衫",
+   "se": "介词宾语",
+   "lk": [
+    [
+     49,
+     "preposition · 介词"
+    ],
+    [
+     50,
+     "determiner · 限定词"
+    ]
+   ]
+  },
+  "52": {
+   "w": "James",
+   "pos": "noun",
+   "posL": "Proper Noun (Name) · 专有名词（人名）",
+   "ipa": "/dʒeɪmz/",
+   "mean": "詹姆斯",
+   "se": "主语",
+   "lk": [
+    [
+     53,
+     "predicate · 谓语"
+    ],
+    [
+     56,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "53": {
+   "w": "cried",
+   "pos": "verb",
+   "posL": "Verb (Past Tense) · 动词过去式（一般过去时）",
+   "ipa": "/kraɪd/",
+   "mean": "大叫",
+   "se": "谓语",
+   "lk": [
+    [
+     52,
+     "subject · 主语"
+    ],
+    [
+     54,
+     "particle · 小品词"
+    ]
+   ],
+   "ch": "cry out 大叫一声",
+   "wb": "cry → cried（y 变 i 加 -ed）"
+  },
+  "54": {
+   "w": "out",
+   "pos": "adv",
+   "posL": "Adverb Particle · 副词小品词（和动词连成短语动词）",
+   "ipa": "/aʊt/",
+   "mean": "（cry out 大叫）",
+   "se": "小品词",
+   "lk": [
+    [
+     53,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "cry out 大叫一声"
+  },
+  "55": {
+   "w": "and",
+   "pos": "conj",
+   "posL": "Coordinating Conjunction · 并列连词",
+   "ipa": "/ənd/",
+   "mean": "然后",
+   "se": "连词",
+   "lk": [
+    [
+     53,
+     "predicate · 谓语"
+    ],
+    [
+     56,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "56": {
+   "w": "threw",
+   "pos": "verb",
+   "posL": "Verb (Past Tense) · 动词过去式（一般过去时）",
+   "ipa": "/θruː/",
+   "mean": "猛地扑（threw himself to the floor 扑倒在地）",
+   "se": "谓语",
+   "lk": [
+    [
+     52,
+     "subject · 主语"
+    ],
+    [
+     57,
+     "object · 宾语"
+    ],
+    [
+     60,
+     "place adverbial · 地点状语",
+     "to the floor",
+     "地点状语"
+    ]
+   ],
+   "ch": "throw oneself to the floor 扑倒在地",
+   "wb": "throw → threw"
+  },
+  "57": {
+   "w": "himself",
+   "pos": "pron",
+   "posL": "Reflexive Pronoun · 反身代词",
+   "ipa": "/hɪmˈself/",
+   "mean": "他自己",
+   "se": "宾语",
+   "lk": [
+    [
+     56,
+     "predicate · 谓语"
+    ],
+    [
+     52,
+     "referent · 指代对象",
+     "James"
+    ]
+   ],
+   "ch": "反身代词作宾语：throw oneself to the floor 扑倒在地。himself 指回主语 James，作 threw 的宾语；去掉就失去了“自己扑倒”的意思（对比第 1 段 do things themselves：只是强调）",
+   "wb": "him + self → himself"
+  },
+  "58": {
+   "w": "to",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/tə/",
+   "mean": "到",
+   "se": "介词",
+   "lk": [
+    [
+     60,
+     "object of a preposition · 介词宾语"
+    ],
+    [
+     56,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "throw oneself to the floor 扑倒在地"
+  },
+  "59": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Definite Article · 定冠词",
+   "ipa": "/ðə/",
+   "mean": "（特指）",
+   "se": "冠词",
+   "lk": [
+    [
+     60,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "60": {
+   "w": "floor.",
+   "pos": "noun",
+   "posL": "Noun · 可数名词",
+   "ipa": "/flɔː/",
+   "mean": "地板",
+   "se": "介词宾语",
+   "lk": [
+    [
+     58,
+     "preposition · 介词"
+    ]
+   ],
+   "ch": "throw oneself to the floor 扑倒在地"
+  },
+  "61": {
+   "w": "He",
+   "pos": "pron",
+   "posL": "Subject Pronoun · 主格代词",
+   "ipa": "/hiː/",
+   "mean": "他（詹姆斯）",
+   "se": "主语",
+   "lk": [
+    [
+     62,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "62": {
+   "w": "put",
+   "pos": "verb",
+   "posL": "Verb (Past Tense) · 动词过去式（一般过去时）",
+   "ipa": "/pʊt/",
+   "mean": "扑灭",
+   "se": "谓语",
+   "lk": [
+    [
+     61,
+     "subject · 主语"
+    ],
+    [
+     63,
+     "particle · 小品词"
+    ],
+    [
+     65,
+     "object · 宾语",
+     "the fire",
+     "宾语"
+    ],
+    [
+     70,
+     "manner adverbial · 方式状语",
+     "by rolling on the ground",
+     "方式状语"
+    ]
+   ],
+   "ch": "put out 扑灭（火）",
+   "wb": "put → put（过去式和原形一样）"
+  },
+  "63": {
+   "w": "out",
+   "pos": "adv",
+   "posL": "Adverb Particle · 副词小品词（和动词连成短语动词）",
+   "ipa": "/aʊt/",
+   "mean": "（put out 扑灭）",
+   "se": "小品词",
+   "lk": [
+    [
+     62,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "put out 扑灭（火）"
+  },
+  "64": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Definite Article · 定冠词",
+   "ipa": "/ðə/",
+   "mean": "那（团）",
+   "se": "冠词",
+   "lk": [
+    [
+     65,
+     "object · 宾语"
+    ]
+   ]
+  },
+  "65": {
+   "w": "fire",
+   "pos": "noun",
+   "posL": "Noun (Uncountable) · 不可数名词",
+   "ipa": "/ˈfaɪə/",
+   "mean": "火（衬衫上的火）",
+   "se": "宾语",
+   "lk": [
+    [
+     62,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "put out the fire 把火扑灭"
+  },
+  "66": {
+   "w": "by",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/baɪ/",
+   "mean": "通过；靠",
+   "se": "介词",
+   "lk": [
+    [
+     70,
+     "object of a preposition · 介词宾语",
+     "rolling on the ground",
+     "介词宾语"
+    ],
+    [
+     62,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "by doing sth. 靠做某事（说明用什么办法）"
+  },
+  "67": {
+   "w": "rolling",
+   "pos": "verb",
+   "posL": "Gerund · 动名词（-ing 形式）",
+   "ipa": "/ˈrəʊlɪŋ/",
+   "mean": "打滚",
+   "se": "介词宾语",
+   "lk": [
+    [
+     66,
+     "preposition · 介词"
+    ],
+    [
+     70,
+     "place adverbial · 地点状语",
+     "on the ground",
+     "地点状语"
+    ]
+   ],
+   "ch": "by doing sth. 靠做某事；roll on the ground 在地上打滚",
+   "wb": "roll → rolling"
+  },
+  "68": {
+   "w": "on",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/ɒn/",
+   "mean": "在……上",
+   "se": "介词",
+   "lk": [
+    [
+     70,
+     "object of a preposition · 介词宾语"
+    ],
+    [
+     67,
+     "object of a preposition · 介词宾语"
+    ]
+   ],
+   "ch": "roll on the ground 在地上打滚"
+  },
+  "69": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Definite Article · 定冠词",
+   "ipa": "/ðə/",
+   "mean": "（特指）",
+   "se": "冠词",
+   "lk": [
+    [
+     70,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "70": {
+   "w": "ground,",
+   "pos": "noun",
+   "posL": "Noun · 可数名词",
+   "ipa": "/ɡraʊnd/",
+   "mean": "地面",
+   "se": "介词宾语",
+   "lk": [
+    [
+     68,
+     "preposition · 介词"
+    ]
+   ],
+   "ch": "roll on the ground 在地上打滚"
+  },
+  "71": {
+   "w": "but",
+   "pos": "conj",
+   "posL": "Coordinating Conjunction · 并列连词（表转折）",
+   "ipa": "/bʌt/",
+   "mean": "但是",
+   "se": "连词",
+   "lk": [
+    [
+     62,
+     "predicate · 谓语"
+    ],
+    [
+     74,
+     "auxiliary verb · 助动词"
+    ]
+   ]
+  },
+  "72": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Definite Article · 定冠词",
+   "ipa": "/ðə/",
+   "mean": "那口",
+   "se": "冠词",
+   "lk": [
+    [
+     73,
+     "subject · 主语"
+    ]
+   ]
+  },
+  "73": {
+   "w": "pan",
+   "pos": "noun",
+   "posL": "Noun · 可数名词",
+   "ipa": "/pæn/",
+   "mean": "平底锅",
+   "se": "主语",
+   "lk": [
+    [
+     76,
+     "predicate · 谓语",
+     "was still burning",
+     "谓语"
+    ]
+   ]
+  },
+  "74": {
+   "w": "was",
+   "pos": "aux",
+   "posL": "Auxiliary Verb · 助动词（一般过去时）",
+   "ipa": "/wəz/",
+   "mean": "（过去进行时的助动词，本身不译）",
+   "se": "助动词",
+   "lk": [
+    [
+     73,
+     "subject · 主语"
+    ],
+    [
+     76,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "were / was + -ing：过去进行时，说那一刻正在发生的事"
+  },
+  "75": {
+   "w": "still",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/stɪl/",
+   "mean": "仍然；还",
+   "se": "状语",
+   "lk": [
+    [
+     76,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "76": {
+   "w": "burning!",
+   "pos": "verb",
+   "posL": "Present Participle · 现在分词（-ing 形式）",
+   "ipa": "/ˈbɜːnɪŋ/",
+   "mean": "燃烧",
+   "se": "谓语",
+   "lk": [
+    [
+     74,
+     "auxiliary verb · 助动词"
+    ],
+    [
+     73,
+     "subject · 主语"
+    ],
+    [
+     75,
+     "adverbial · 状语"
+    ]
+   ],
+   "ch": "was still burning 还在烧（过去进行时）",
+   "wb": "burn → burning"
+  }
+ },
+ "p5": {
+  "0": {
+   "w": "“Get",
+   "pos": "verb",
+   "posL": "Verb (Imperative) · 动词原形（祈使句）",
+   "ipa": "/ɡet/",
+   "mean": "去拿；取",
+   "se": "谓语",
+   "lk": [
+    [
+     1,
+     "object · 宾语"
+    ],
+    [
+     2,
+     "adverbial · 状语"
+    ]
+   ],
+   "ch": "get water 去取水"
+  },
+  "1": {
+   "w": "water,",
+   "pos": "noun",
+   "posL": "Noun (Uncountable) · 不可数名词",
+   "ipa": "/ˈwɔːtə/",
+   "mean": "水",
+   "se": "宾语",
+   "lk": [
+    [
+     0,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "get water 去取水"
+  },
+  "2": {
+   "w": "quick!”",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/kwɪk/",
+   "mean": "快",
+   "se": "状语",
+   "lk": [
+    [
+     0,
+     "predicate · 谓语"
+    ]
+   ],
+   "wb": "口语里 quick 可以当副词用，意思和 quickly 一样"
+  },
+  "3": {
+   "w": "he",
+   "pos": "pron",
+   "posL": "Subject Pronoun · 主格代词",
+   "ipa": "/hiː/",
+   "mean": "他（詹姆斯）",
+   "se": "主语",
+   "lk": [
+    [
+     4,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "4": {
+   "w": "shouted.",
+   "pos": "verb",
+   "posL": "Verb (Past Tense) · 动词过去式（一般过去时）",
+   "ipa": "/ˈʃaʊtɪd/",
+   "mean": "喊",
+   "se": "谓语",
+   "lk": [
+    [
+     3,
+     "subject · 主语"
+    ],
+    [
+     2,
+     "direct speech · 直接引语",
+     "Get water quick",
+     "直接引语"
+    ]
+   ],
+   "wb": "shout → shouted"
+  },
+  "5": {
+   "w": "Allen",
+   "pos": "noun",
+   "posL": "Proper Noun (Name) · 专有名词（人名）",
+   "ipa": "/ˈælən/",
+   "mean": "艾伦",
+   "se": "主语",
+   "lk": [
+    [
+     9,
+     "predicate · 谓语",
+     "was about to do",
+     "谓语"
+    ]
+   ]
+  },
+  "6": {
+   "w": "was",
+   "pos": "verb",
+   "posL": "Linking Verb (Past Tense) · 系动词过去式（一般过去时）",
+   "ipa": "/wəz/",
+   "mean": "（be about to 正要）",
+   "se": "系动词",
+   "lk": [
+    [
+     5,
+     "subject · 主语"
+    ],
+    [
+     9,
+     "predicate · 谓语",
+     "was about to do",
+     "谓语"
+    ]
+   ],
+   "ch": "be about to do sth. 正要做某事（整个短语作谓语）",
+   "wb": "is → was"
+  },
+  "7": {
+   "w": "about",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/əˈbaʊt/",
+   "mean": "即将（be about to 正要）",
+   "se": "表语",
+   "lk": [
+    [
+     9,
+     "predicate · 谓语",
+     "was about to do",
+     "谓语"
+    ]
+   ],
+   "ch": "be about to do sth. 正要做某事（整个短语作谓语）"
+  },
+  "8": {
+   "w": "to",
+   "pos": "part",
+   "posL": "Infinitive Marker · 不定式符号",
+   "ipa": "/tə/",
+   "mean": "（不定式符号）",
+   "se": "不定式",
+   "lk": [
+    [
+     9,
+     "predicate · 谓语",
+     "was about to do",
+     "谓语"
+    ]
+   ],
+   "ch": "be about to do sth. 正要做某事（整个短语作谓语）"
+  },
+  "9": {
+   "w": "do",
+   "pos": "verb",
+   "posL": "Verb · 动词原形",
+   "ipa": "/duː/",
+   "mean": "做（指去取水）",
+   "se": "不定式",
+   "lk": [
+    [
+     5,
+     "subject · 主语"
+    ],
+    [
+     10,
+     "manner adverbial · 方式状语"
+    ]
+   ],
+   "ch": "be about to do sth. 正要做某事；do so 这样做"
+  },
+  "10": {
+   "w": "so",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/səʊ/",
+   "mean": "这样（指去取水）",
+   "se": "方式状语",
+   "lk": [
+    [
+     9,
+     "predicate · 谓语"
+    ],
+    [
+     1,
+     "referent · 指代对象",
+     "Get water"
+    ]
+   ],
+   "ch": "do so 这样做（代替前面说过的事）"
+  },
+  "11": {
+   "w": "when",
+   "pos": "conj",
+   "posL": "Subordinating Conjunction · 从属连词",
+   "ipa": "/wen/",
+   "mean": "这时（突然）",
+   "se": "连词",
+   "lk": [
+    [
+     9,
+     "predicate · 谓语",
+     "was about to do",
+     "谓语"
+    ],
+    [
+     14,
+     "adverbial clause · 状语从句",
+     "when he stopped short",
+     "状语从句"
+    ]
+   ],
+   "ch": "be about to do … when … 正要……这时（突然）……"
+  },
+  "12": {
+   "w": "he",
+   "pos": "pron",
+   "posL": "Subject Pronoun · 主格代词",
+   "ipa": "/hiː/",
+   "mean": "他（艾伦）",
+   "se": "主语",
+   "lk": [
+    [
+     13,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "13": {
+   "w": "stopped",
+   "pos": "verb",
+   "posL": "Verb (Past Tense) · 动词过去式（一般过去时）",
+   "ipa": "/stɒpt/",
+   "mean": "停住",
+   "se": "谓语",
+   "lk": [
+    [
+     12,
+     "subject · 主语"
+    ],
+    [
+     14,
+     "adverbial · 状语"
+    ]
+   ],
+   "ch": "stop short 猛地停住",
+   "wb": "stop → stopped（双写 p 加 -ed）"
+  },
+  "14": {
+   "w": "short.",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/ʃɔːt/",
+   "mean": "突然地（stop short 猛地停住）",
+   "se": "状语",
+   "lk": [
+    [
+     13,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "stop short 猛地停住"
+  },
+  "15": {
+   "w": "Thanks",
+   "pos": "prep",
+   "posL": "Part of a Preposition · 复合介词的一部分",
+   "ipa": "/θæŋks/",
+   "mean": "多亏（thanks to）",
+   "se": "介词",
+   "lk": [
+    [
+     16,
+     "preposition · 介词"
+    ],
+    [
+     18,
+     "reason adverbial · 原因状语",
+     "Thanks to the first aid and safety classes",
+     "原因状语"
+    ]
+   ],
+   "ch": "thanks to … 多亏了……；由于……"
+  },
+  "16": {
+   "w": "to",
+   "pos": "prep",
+   "posL": "Part of a Preposition · 复合介词的一部分",
+   "ipa": "/tə/",
+   "mean": "（thanks to 多亏）",
+   "se": "介词",
+   "lk": [
+    [
+     15,
+     "preposition · 介词"
+    ],
+    [
+     22,
+     "object of a preposition · 介词宾语",
+     "the first aid and safety classes",
+     "介词宾语"
+    ]
+   ],
+   "ch": "thanks to … 多亏了……；由于……"
+  },
+  "17": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Definite Article · 定冠词",
+   "ipa": "/ðə/",
+   "mean": "那些",
+   "se": "冠词",
+   "lk": [
+    [
+     22,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "18": {
+   "w": "first",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/fɜːst/",
+   "mean": "（first aid 急救）",
+   "se": "定语",
+   "lk": [
+    [
+     22,
+     "object of a preposition · 介词宾语"
+    ]
+   ],
+   "ch": "first aid 急救"
+  },
+  "19": {
+   "w": "aid",
+   "pos": "noun",
+   "posL": "Noun (Uncountable) · 不可数名词",
+   "ipa": "/eɪd/",
+   "mean": "救助（first aid 急救）",
+   "se": "定语",
+   "lk": [
+    [
+     22,
+     "object of a preposition · 介词宾语"
+    ]
+   ],
+   "ch": "first aid 急救"
+  },
+  "20": {
+   "w": "and",
+   "pos": "conj",
+   "posL": "Coordinating Conjunction · 并列连词",
+   "ipa": "/ənd/",
+   "mean": "和",
+   "se": "连词",
+   "lk": [
+    [
+     19,
+     "attribute · 定语",
+     "first aid",
+     "定语"
+    ],
+    [
+     21,
+     "attribute · 定语"
+    ]
+   ]
+  },
+  "21": {
+   "w": "safety",
+   "pos": "noun",
+   "posL": "Noun as Modifier · 名词作定语",
+   "ipa": "/ˈseɪfti/",
+   "mean": "安全",
+   "se": "定语",
+   "lk": [
+    [
+     22,
+     "object of a preposition · 介词宾语"
+    ]
+   ],
+   "ch": "safety class 安全课",
+   "wb": "safe + -ty → safety"
+  },
+  "22": {
+   "w": "classes",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 可数名词复数",
+   "ipa": "/ˈklɑːsɪz/",
+   "mean": "课",
+   "se": "介词宾语",
+   "lk": [
+    [
+     16,
+     "preposition · 介词"
+    ],
+    [
+     19,
+     "attribute · 定语",
+     "first aid",
+     "定语"
+    ],
+    [
+     21,
+     "attribute · 定语"
+    ],
+    [
+     26,
+     "relative clause · 定语从句",
+     "he took at school",
+     "定语从句"
+    ]
+   ],
+   "ch": "take a class 上课",
+   "wb": "class → classes"
+  },
+  "23": {
+   "w": "he",
+   "pos": "pron",
+   "posL": "Subject Pronoun · 主格代词",
+   "ipa": "/hiː/",
+   "mean": "他（艾伦）",
+   "se": "主语",
+   "lk": [
+    [
+     24,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "24": {
+   "w": "took",
+   "pos": "verb",
+   "posL": "Verb (Past Tense) · 动词过去式（一般过去时）",
+   "ipa": "/tʊk/",
+   "mean": "上（课）",
+   "se": "谓语",
+   "lk": [
+    [
+     23,
+     "subject · 主语"
+    ],
+    [
+     22,
+     "antecedent · 先行词",
+     "classes"
+    ],
+    [
+     26,
+     "place adverbial · 地点状语",
+     "at school",
+     "地点状语"
+    ]
+   ],
+   "ch": "take a class 上课；he took at school 前面省略了 that，修饰 classes",
+   "wb": "take → took"
+  },
+  "25": {
+   "w": "at",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/ət/",
+   "mean": "在",
+   "se": "介词",
+   "lk": [
+    [
+     26,
+     "object of a preposition · 介词宾语"
+    ],
+    [
+     24,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "at school 在学校"
+  },
+  "26": {
+   "w": "school,",
+   "pos": "noun",
+   "posL": "Noun · 可数名词",
+   "ipa": "/skuːl/",
+   "mean": "学校",
+   "se": "介词宾语",
+   "lk": [
+    [
+     25,
+     "preposition · 介词"
+    ]
+   ],
+   "ch": "at school 在学校"
+  },
+  "27": {
+   "w": "he",
+   "pos": "pron",
+   "posL": "Subject Pronoun · 主格代词",
+   "ipa": "/hiː/",
+   "mean": "他（艾伦）",
+   "se": "主语",
+   "lk": [
+    [
+     28,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "28": {
+   "w": "knew",
+   "pos": "verb",
+   "posL": "Verb (Past Tense) · 动词过去式（一般过去时）",
+   "ipa": "/njuː/",
+   "mean": "知道",
+   "se": "谓语",
+   "lk": [
+    [
+     27,
+     "subject · 主语"
+    ],
+    [
+     32,
+     "object clause · 宾语从句",
+     "that water could make oil fires much worse",
+     "宾语从句"
+    ]
+   ],
+   "wb": "know → knew"
+  },
+  "29": {
+   "w": "that",
+   "pos": "conj",
+   "posL": "Subordinating Conjunction · 从属连词",
+   "ipa": "/ðət/",
+   "mean": "（引出宾语从句，本身不译）",
+   "se": "连词",
+   "lk": [
+    [
+     28,
+     "predicate · 谓语"
+    ],
+    [
+     32,
+     "object clause · 宾语从句",
+     "that water could make oil fires much worse",
+     "宾语从句"
+    ]
+   ]
+  },
+  "30": {
+   "w": "water",
+   "pos": "noun",
+   "posL": "Noun (Uncountable) · 不可数名词",
+   "ipa": "/ˈwɔːtə/",
+   "mean": "水",
+   "se": "主语",
+   "lk": [
+    [
+     31,
+     "modal verb · 情态动词"
+    ],
+    [
+     32,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "31": {
+   "w": "could",
+   "pos": "aux",
+   "posL": "Modal Verb (Past) · 情态动词（can 的过去式，表示可能）",
+   "ipa": "/kʊd/",
+   "mean": "会；可能",
+   "se": "情态动词",
+   "lk": [
+    [
+     30,
+     "subject · 主语"
+    ],
+    [
+     32,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "主句 knew 是过去时，宾语从句里 can 也变成 could"
+  },
+  "32": {
+   "w": "make",
+   "pos": "verb",
+   "posL": "Verb · 动词原形",
+   "ipa": "/meɪk/",
+   "mean": "使",
+   "se": "谓语",
+   "lk": [
+    [
+     30,
+     "subject · 主语"
+    ],
+    [
+     34,
+     "object · 宾语",
+     "oil fires",
+     "宾语"
+    ],
+    [
+     36,
+     "object complement · 宾语补足语",
+     "much worse",
+     "宾语补足语"
+    ]
+   ],
+   "ch": "make + 宾语 + 形容词：使……变得……"
+  },
+  "33": {
+   "w": "oil",
+   "pos": "noun",
+   "posL": "Noun as Modifier · 名词作定语",
+   "ipa": "/ɔɪl/",
+   "mean": "油",
+   "se": "定语",
+   "lk": [
+    [
+     34,
+     "object · 宾语"
+    ]
+   ],
+   "ch": "oil fire 油火（油烧起来的火）"
+  },
+  "34": {
+   "w": "fires",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 可数名词复数",
+   "ipa": "/ˈfaɪəz/",
+   "mean": "火；火灾",
+   "se": "宾语",
+   "lk": [
+    [
+     32,
+     "predicate · 谓语"
+    ],
+    [
+     33,
+     "attribute · 定语"
+    ],
+    [
+     36,
+     "object complement · 宾语补足语",
+     "much worse",
+     "宾语补足语"
+    ]
+   ],
+   "ch": "oil fire 油火（油烧起来的火）",
+   "wb": "fire → fires"
+  },
+  "35": {
+   "w": "much",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/mʌtʃ/",
+   "mean": "……得多",
+   "se": "状语",
+   "lk": [
+    [
+     36,
+     "object complement · 宾语补足语"
+    ]
+   ],
+   "ch": "much + 比较级：……得多"
+  },
+  "36": {
+   "w": "worse!",
+   "pos": "adj",
+   "posL": "Adjective (Comparative) · 形容词比较级",
+   "ipa": "/wɜːs/",
+   "mean": "更糟的",
+   "se": "宾语补足语",
+   "lk": [
+    [
+     32,
+     "predicate · 谓语"
+    ],
+    [
+     34,
+     "object · 宾语"
+    ],
+    [
+     35,
+     "adverbial · 状语"
+    ]
+   ],
+   "ch": "make + 宾语 + 形容词：使……变得……",
+   "wb": "bad → worse → worst"
+  },
+  "37": {
+   "w": "Instead,",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/ɪnˈsted/",
+   "mean": "改为（去拿灭火器）",
+   "se": "状语",
+   "lk": [
+    [
+     39,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "instead 代替；改为——不去接水，改去拿灭火器"
+  },
+  "38": {
+   "w": "he",
+   "pos": "pron",
+   "posL": "Subject Pronoun · 主格代词",
+   "ipa": "/hiː/",
+   "mean": "他（艾伦）",
+   "se": "主语",
+   "lk": [
+    [
+     39,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "39": {
+   "w": "rushed",
+   "pos": "verb",
+   "posL": "Verb (Past Tense) · 动词过去式（一般过去时）",
+   "ipa": "/rʌʃt/",
+   "mean": "冲；赶紧去",
+   "se": "谓语",
+   "lk": [
+    [
+     38,
+     "subject · 主语"
+    ],
+    [
+     44,
+     "purpose adverbial · 目的状语",
+     "to get the fire extinguisher",
+     "目的状语"
+    ]
+   ],
+   "ch": "rush to do sth. 赶紧去做某事",
+   "wb": "rush → rushed"
+  },
+  "40": {
+   "w": "to",
+   "pos": "part",
+   "posL": "Infinitive Marker · 不定式符号",
+   "ipa": "/tə/",
+   "mean": "（不定式符号）",
+   "se": "不定式",
+   "lk": [
+    [
+     44,
+     "infinitive · 不定式",
+     "to get the fire extinguisher",
+     "目的状语"
+    ]
+   ],
+   "ch": "rush to do sth. 赶紧去做某事"
+  },
+  "41": {
+   "w": "get",
+   "pos": "verb",
+   "posL": "Verb · 动词原形",
+   "ipa": "/ɡet/",
+   "mean": "拿；取",
+   "se": "目的状语",
+   "lk": [
+    [
+     39,
+     "predicate · 谓语"
+    ],
+    [
+     44,
+     "object · 宾语",
+     "the fire extinguisher",
+     "宾语"
+    ]
+   ],
+   "ch": "get the fire extinguisher 去拿灭火器"
+  },
+  "42": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Definite Article · 定冠词",
+   "ipa": "/ðə/",
+   "mean": "那个",
+   "se": "冠词",
+   "lk": [
+    [
+     44,
+     "object · 宾语"
+    ]
+   ]
+  },
+  "43": {
+   "w": "fire",
+   "pos": "noun",
+   "posL": "Noun as Modifier · 名词作定语",
+   "ipa": "/ˈfaɪə/",
+   "mean": "火",
+   "se": "定语",
+   "lk": [
+    [
+     44,
+     "object · 宾语"
+    ]
+   ],
+   "ch": "fire extinguisher 灭火器"
+  },
+  "44": {
+   "w": "extinguisher.",
+   "pos": "noun",
+   "posL": "Noun · 可数名词",
+   "ipa": "/ɪkˈstɪŋɡwɪʃə/",
+   "mean": "灭火器",
+   "se": "宾语",
+   "lk": [
+    [
+     41,
+     "purpose adverbial · 目的状语"
+    ],
+    [
+     43,
+     "attribute · 定语"
+    ]
+   ],
+   "ch": "fire extinguisher 灭火器",
+   "wb": "extinguish（熄灭）+ -er → extinguisher"
+  },
+  "45": {
+   "w": "In",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/ɪn/",
+   "mean": "在……之内",
+   "se": "介词",
+   "lk": [
+    [
+     46,
+     "object of a preposition · 介词宾语"
+    ],
+    [
+     54,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "in seconds 几秒钟之内"
+  },
+  "46": {
+   "w": "seconds,",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 可数名词复数",
+   "ipa": "/ˈsekəndz/",
+   "mean": "秒",
+   "se": "介词宾语",
+   "lk": [
+    [
+     45,
+     "preposition · 介词"
+    ]
+   ],
+   "ch": "in seconds 几秒钟之内",
+   "wb": "second → seconds"
+  },
+  "47": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Definite Article · 定冠词",
+   "ipa": "/ðə/",
+   "mean": "那（团）",
+   "se": "冠词",
+   "lk": [
+    [
+     48,
+     "subject · 主语"
+    ]
+   ]
+  },
+  "48": {
+   "w": "fire",
+   "pos": "noun",
+   "posL": "Noun (Uncountable) · 不可数名词",
+   "ipa": "/ˈfaɪə/",
+   "mean": "火",
+   "se": "主语",
+   "lk": [
+    [
+     52,
+     "attribute · 定语",
+     "in the burning pan",
+     "定语"
+    ],
+    [
+     55,
+     "predicate · 谓语",
+     "was put out",
+     "谓语"
+    ]
+   ]
+  },
+  "49": {
+   "w": "in",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/ɪn/",
+   "mean": "在……里",
+   "se": "介词",
+   "lk": [
+    [
+     52,
+     "object of a preposition · 介词宾语"
+    ],
+    [
+     48,
+     "subject · 主语"
+    ]
+   ]
+  },
+  "50": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Definite Article · 定冠词",
+   "ipa": "/ðə/",
+   "mean": "那口",
+   "se": "冠词",
+   "lk": [
+    [
+     52,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "51": {
+   "w": "burning",
+   "pos": "verb",
+   "posL": "Present Participle · 现在分词（-ing 形式）",
+   "ipa": "/ˈbɜːnɪŋ/",
+   "mean": "正在燃烧的",
+   "se": "定语",
+   "lk": [
+    [
+     52,
+     "object of a preposition · 介词宾语"
+    ]
+   ],
+   "wb": "burn → burning（-ing 形式作定语）"
+  },
+  "52": {
+   "w": "pan",
+   "pos": "noun",
+   "posL": "Noun · 可数名词",
+   "ipa": "/pæn/",
+   "mean": "平底锅",
+   "se": "介词宾语",
+   "lk": [
+    [
+     49,
+     "preposition · 介词"
+    ],
+    [
+     51,
+     "attribute · 定语"
+    ]
+   ]
+  },
+  "53": {
+   "w": "was",
+   "pos": "aux",
+   "posL": "Auxiliary Verb · 助动词（一般过去时）",
+   "ipa": "/wəz/",
+   "mean": "（被动语态的助动词，本身不译）",
+   "se": "助动词",
+   "lk": [
+    [
+     48,
+     "subject · 主语"
+    ],
+    [
+     54,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "was + 过去分词：一般过去时的被动（火“被”扑灭）"
+  },
+  "54": {
+   "w": "put",
+   "pos": "verb",
+   "posL": "Past Participle · 过去分词",
+   "ipa": "/pʊt/",
+   "mean": "扑灭（put out 的过去分词）",
+   "se": "谓语",
+   "lk": [
+    [
+     53,
+     "auxiliary verb · 助动词"
+    ],
+    [
+     55,
+     "particle · 小品词"
+    ],
+    [
+     48,
+     "subject · 主语"
+    ]
+   ],
+   "ch": "be put out 被扑灭",
+   "wb": "put → put → put"
+  },
+  "55": {
+   "w": "out.",
+   "pos": "adv",
+   "posL": "Adverb Particle · 副词小品词（和动词连成短语动词）",
+   "ipa": "/aʊt/",
+   "mean": "（put out 扑灭）",
+   "se": "小品词",
+   "lk": [
+    [
+     54,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "be put out 被扑灭"
+  }
+ },
+ "p6": {
+  "0": {
+   "w": "“Are",
+   "pos": "verb",
+   "posL": "Linking Verb (Present Tense) · 系动词（一般现在时）",
+   "ipa": "/ɑː/",
+   "mean": "是",
+   "se": "系动词",
+   "lk": [
+    [
+     1,
+     "subject · 主语"
+    ],
+    [
+     2,
+     "predicative · 表语"
+    ]
+   ],
+   "ch": "Are you OK? 你没事吧？"
+  },
+  "1": {
+   "w": "you",
+   "pos": "pron",
+   "posL": "Subject Pronoun · 主格代词",
+   "ipa": "/juː/",
+   "mean": "你（詹姆斯）",
+   "se": "主语",
+   "lk": [
+    [
+     0,
+     "linking verb · 系动词"
+    ],
+    [
+     2,
+     "predicative · 表语"
+    ]
+   ]
+  },
+  "2": {
+   "w": "OK?”",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/ˌəʊˈkeɪ/",
+   "mean": "没事的；好的",
+   "se": "表语",
+   "lk": [
+    [
+     0,
+     "linking verb · 系动词"
+    ]
+   ],
+   "ch": "Are you OK? 你没事吧？"
+  },
+  "3": {
+   "w": "Allen",
+   "pos": "noun",
+   "posL": "Proper Noun (Name) · 专有名词（人名）",
+   "ipa": "/ˈælən/",
+   "mean": "艾伦",
+   "se": "主语",
+   "lk": [
+    [
+     4,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "4": {
+   "w": "asked",
+   "pos": "verb",
+   "posL": "Verb (Past Tense) · 动词过去式（一般过去时）",
+   "ipa": "/ɑːskt/",
+   "mean": "问",
+   "se": "谓语",
+   "lk": [
+    [
+     3,
+     "subject · 主语"
+    ],
+    [
+     6,
+     "object · 宾语",
+     "his friend",
+     "宾语"
+    ],
+    [
+     2,
+     "direct speech · 直接引语",
+     "Are you OK",
+     "直接引语"
+    ]
+   ],
+   "wb": "ask → asked"
+  },
+  "5": {
+   "w": "his",
+   "pos": "det",
+   "posL": "Possessive Determiner · 形容词性物主代词",
+   "ipa": "/hɪz/",
+   "mean": "他的（艾伦的）",
+   "se": "限定词",
+   "lk": [
+    [
+     6,
+     "object · 宾语"
+    ]
+   ]
+  },
+  "6": {
+   "w": "friend.",
+   "pos": "noun",
+   "posL": "Noun · 可数名词",
+   "ipa": "/frend/",
+   "mean": "朋友（詹姆斯）",
+   "se": "宾语",
+   "lk": [
+    [
+     4,
+     "predicate · 谓语"
+    ],
+    [
+     5,
+     "determiner · 限定词"
+    ]
+   ]
+  },
+  "7": {
+   "w": "“I",
+   "pos": "pron",
+   "posL": "Subject Pronoun · 主格代词",
+   "ipa": "/aɪ/",
+   "mean": "我（詹姆斯）",
+   "se": "主语",
+   "lk": [
+    [
+     8,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "8": {
+   "w": "think",
+   "pos": "verb",
+   "posL": "Verb (Present Tense) · 动词（一般现在时）",
+   "ipa": "/θɪŋk/",
+   "mean": "认为；觉得",
+   "se": "谓语",
+   "lk": [
+    [
+     7,
+     "subject · 主语"
+    ],
+    [
+     9,
+     "object · 宾语"
+    ]
+   ],
+   "ch": "I think so. 我想是吧（我觉得没事）"
+  },
+  "9": {
+   "w": "so,”",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/səʊ/",
+   "mean": "这样（指“没事”）",
+   "se": "宾语",
+   "lk": [
+    [
+     8,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "I think so. 我想是吧（我觉得没事）"
+  },
+  "10": {
+   "w": "James",
+   "pos": "noun",
+   "posL": "Proper Noun (Name) · 专有名词（人名）",
+   "ipa": "/dʒeɪmz/",
+   "mean": "詹姆斯",
+   "se": "主语",
+   "lk": [
+    [
+     11,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "11": {
+   "w": "said.",
+   "pos": "verb",
+   "posL": "Verb (Past Tense) · 动词过去式（一般过去时）",
+   "ipa": "/sed/",
+   "mean": "说",
+   "se": "谓语",
+   "lk": [
+    [
+     10,
+     "subject · 主语"
+    ],
+    [
+     9,
+     "direct speech · 直接引语",
+     "I think so",
+     "直接引语"
+    ]
+   ],
+   "wb": "say → said"
+  },
+  "12": {
+   "w": "It",
+   "pos": "pron",
+   "posL": "Pronoun · 代词 it（形式主语）",
+   "ipa": "/ɪt/",
+   "mean": "（形式主语，本身不译）",
+   "se": "形式主语",
+   "lk": [
+    [
+     13,
+     "linking verb · 系动词"
+    ],
+    [
+     20,
+     "real subject · 真正的主语",
+     "that his shirt wasn’t too thin",
+     "真正的主语"
+    ]
+   ],
+   "ch": "It was lucky that … ……真是幸运"
+  },
+  "13": {
+   "w": "was",
+   "pos": "verb",
+   "posL": "Linking Verb (Past Tense) · 系动词过去式（一般过去时）",
+   "ipa": "/wəz/",
+   "mean": "是",
+   "se": "系动词",
+   "lk": [
+    [
+     12,
+     "formal subject · 形式主语"
+    ],
+    [
+     14,
+     "predicative · 表语"
+    ]
+   ],
+   "ch": "It was lucky that … ……真是幸运"
+  },
+  "14": {
+   "w": "lucky",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/ˈlʌki/",
+   "mean": "幸运的",
+   "se": "表语",
+   "lk": [
+    [
+     13,
+     "linking verb · 系动词"
+    ]
+   ],
+   "ch": "It was lucky that … ……真是幸运",
+   "wb": "luck + -y → lucky"
+  },
+  "15": {
+   "w": "that",
+   "pos": "conj",
+   "posL": "Subordinating Conjunction · 从属连词",
+   "ipa": "/ðət/",
+   "mean": "（引出真正的主语，本身不译）",
+   "se": "连词",
+   "lk": [
+    [
+     12,
+     "formal subject · 形式主语"
+    ],
+    [
+     20,
+     "real subject · 真正的主语",
+     "that his shirt wasn’t too thin",
+     "真正的主语"
+    ]
+   ],
+   "ch": "It was lucky that … ……真是幸运"
+  },
+  "16": {
+   "w": "his",
+   "pos": "det",
+   "posL": "Possessive Determiner · 形容词性物主代词",
+   "ipa": "/hɪz/",
+   "mean": "他的（詹姆斯的）",
+   "se": "限定词",
+   "lk": [
+    [
+     17,
+     "subject · 主语"
+    ]
+   ]
+  },
+  "17": {
+   "w": "shirt",
+   "pos": "noun",
+   "posL": "Noun · 可数名词",
+   "ipa": "/ʃɜːt/",
+   "mean": "衬衫",
+   "se": "主语",
+   "lk": [
+    [
+     18,
+     "linking verb · 系动词"
+    ],
+    [
+     20,
+     "predicative · 表语",
+     "too thin",
+     "表语"
+    ]
+   ]
+  },
+  "18": {
+   "w": "wasn’t",
+   "pos": "verb",
+   "posL": "Linking Verb (Past, Negative) · was not 的缩写（一般过去时）",
+   "ipa": "/ˈwɒznt/",
+   "mean": "不是",
+   "se": "系动词",
+   "lk": [
+    [
+     17,
+     "subject · 主语"
+    ],
+    [
+     20,
+     "predicative · 表语",
+     "too thin",
+     "表语"
+    ]
+   ],
+   "ch": "not too … 不太……",
+   "wb": "was not → wasn’t"
+  },
+  "19": {
+   "w": "too",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/tuː/",
+   "mean": "太",
+   "se": "状语",
+   "lk": [
+    [
+     20,
+     "predicative · 表语"
+    ]
+   ],
+   "ch": "not too … 不太……"
+  },
+  "20": {
+   "w": "thin!",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/θɪn/",
+   "mean": "薄的",
+   "se": "表语",
+   "lk": [
+    [
+     18,
+     "linking verb · 系动词"
+    ],
+    [
+     19,
+     "adverbial · 状语"
+    ]
+   ],
+   "ch": "not too … 不太……"
+  },
+  "21": {
+   "w": "His",
+   "pos": "det",
+   "posL": "Possessive Determiner · 形容词性物主代词",
+   "ipa": "/hɪz/",
+   "mean": "他的（詹姆斯的）",
+   "se": "限定词",
+   "lk": [
+    [
+     22,
+     "subject · 主语"
+    ]
+   ]
+  },
+  "22": {
+   "w": "arm",
+   "pos": "noun",
+   "posL": "Noun · 可数名词",
+   "ipa": "/ɑːm/",
+   "mean": "手臂",
+   "se": "主语",
+   "lk": [
+    [
+     23,
+     "linking verb · 系动词"
+    ],
+    [
+     24,
+     "predicative · 表语"
+    ]
+   ]
+  },
+  "23": {
+   "w": "was",
+   "pos": "verb",
+   "posL": "Linking Verb (Past Tense) · 系动词过去式（一般过去时）",
+   "ipa": "/wəz/",
+   "mean": "是",
+   "se": "系动词",
+   "lk": [
+    [
+     22,
+     "subject · 主语"
+    ],
+    [
+     24,
+     "predicative · 表语"
+    ]
+   ]
+  },
+  "24": {
+   "w": "red,",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/red/",
+   "mean": "红的",
+   "se": "表语",
+   "lk": [
+    [
+     23,
+     "linking verb · 系动词"
+    ]
+   ]
+  },
+  "25": {
+   "w": "but",
+   "pos": "conj",
+   "posL": "Coordinating Conjunction · 并列连词（表转折）",
+   "ipa": "/bʌt/",
+   "mean": "但是",
+   "se": "连词",
+   "lk": [
+    [
+     23,
+     "linking verb · 系动词"
+    ],
+    [
+     28,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "26": {
+   "w": "it",
+   "pos": "pron",
+   "posL": "Pronoun · 代词 it",
+   "ipa": "/ɪt/",
+   "mean": "它（手臂）",
+   "se": "主语",
+   "lk": [
+    [
+     28,
+     "predicate · 谓语",
+     "didn’t hurt",
+     "谓语"
+    ],
+    [
+     22,
+     "referent · 指代对象",
+     "His arm"
+    ]
+   ]
+  },
+  "27": {
+   "w": "didn’t",
+   "pos": "aux",
+   "posL": "Auxiliary Verb (Negative) · did not 的缩写（一般过去时）",
+   "ipa": "/ˈdɪdnt/",
+   "mean": "（一般过去时的否定，本身不译）",
+   "se": "助动词",
+   "lk": [
+    [
+     26,
+     "subject · 主语"
+    ],
+    [
+     28,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "didn’t + 动词原形：一般过去时的否定",
+   "wb": "did not → didn’t"
+  },
+  "28": {
+   "w": "hurt",
+   "pos": "verb",
+   "posL": "Verb · 动词原形",
+   "ipa": "/hɜːt/",
+   "mean": "疼",
+   "se": "谓语",
+   "lk": [
+    [
+     26,
+     "subject · 主语"
+    ],
+    [
+     27,
+     "auxiliary verb · 助动词"
+    ],
+    [
+     30,
+     "adverbial · 状语",
+     "very much",
+     "状语"
+    ]
+   ],
+   "ch": "not … very much 不太……"
+  },
+  "29": {
+   "w": "very",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/ˈveri/",
+   "mean": "非常",
+   "se": "状语",
+   "lk": [
+    [
+     30,
+     "adverbial · 状语"
+    ]
+   ],
+   "ch": "not … very much 不太……"
+  },
+  "30": {
+   "w": "much.",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/mʌtʃ/",
+   "mean": "很；非常",
+   "se": "状语",
+   "lk": [
+    [
+     28,
+     "predicate · 谓语"
+    ],
+    [
+     29,
+     "adverbial · 状语"
+    ]
+   ],
+   "ch": "not … very much 不太……"
+  },
+  "31": {
+   "w": "“Maybe",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/ˈmeɪbi/",
+   "mean": "也许",
+   "se": "状语",
+   "lk": [
+    [
+     33,
+     "modal verb · 情态动词"
+    ]
+   ],
+   "ch": "Maybe we should … 也许我们该……（提建议）"
+  },
+  "32": {
+   "w": "we",
+   "pos": "pron",
+   "posL": "Subject Pronoun · 主格代词",
+   "ipa": "/wiː/",
+   "mean": "我们（詹姆斯和艾伦）",
+   "se": "主语",
+   "lk": [
+    [
+     33,
+     "modal verb · 情态动词"
+    ],
+    [
+     34,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "33": {
+   "w": "should",
+   "pos": "aux",
+   "posL": "Modal Verb · 情态动词（提建议）",
+   "ipa": "/ʃʊd/",
+   "mean": "应该（提建议）",
+   "se": "情态动词",
+   "lk": [
+    [
+     32,
+     "subject · 主语"
+    ],
+    [
+     34,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "should + 动词原形：提建议（我们应该……）。James 用 should 提出“出去吃”，Allen 用 could 应下来"
+  },
+  "34": {
+   "w": "eat",
+   "pos": "verb",
+   "posL": "Verb · 动词原形",
+   "ipa": "/iːt/",
+   "mean": "吃",
+   "se": "谓语",
+   "lk": [
+    [
+     33,
+     "modal verb · 情态动词"
+    ],
+    [
+     35,
+     "particle · 小品词"
+    ],
+    [
+     36,
+     "time adverbial · 时间状语"
+    ]
+   ],
+   "ch": "eat out 出去吃饭（在外面吃）"
+  },
+  "35": {
+   "w": "out",
+   "pos": "adv",
+   "posL": "Adverb Particle · 副词小品词（和动词连成短语动词）",
+   "ipa": "/aʊt/",
+   "mean": "（eat out 出去吃饭）",
+   "se": "小品词",
+   "lk": [
+    [
+     34,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "eat out 出去吃饭（在外面吃）"
+  },
+  "36": {
+   "w": "tonight,”",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/təˈnaɪt/",
+   "mean": "今晚",
+   "se": "时间状语",
+   "lk": [
+    [
+     34,
+     "predicate · 谓语"
+    ]
+   ],
+   "wb": "to + night → tonight"
+  },
+  "37": {
+   "w": "James",
+   "pos": "noun",
+   "posL": "Proper Noun (Name) · 专有名词（人名）",
+   "ipa": "/dʒeɪmz/",
+   "mean": "詹姆斯",
+   "se": "主语",
+   "lk": [
+    [
+     38,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "38": {
+   "w": "said",
+   "pos": "verb",
+   "posL": "Verb (Past Tense) · 动词过去式（一般过去时）",
+   "ipa": "/sed/",
+   "mean": "说",
+   "se": "谓语",
+   "lk": [
+    [
+     37,
+     "subject · 主语"
+    ],
+    [
+     36,
+     "direct speech · 直接引语",
+     "Maybe we should eat out tonight",
+     "直接引语"
+    ],
+    [
+     41,
+     "adverbial clause · 状语从句",
+     "as he ran cool water over his arm",
+     "时间状语"
+    ]
+   ],
+   "wb": "say → said"
+  },
+  "39": {
+   "w": "as",
+   "pos": "conj",
+   "posL": "Subordinating Conjunction · 从属连词",
+   "ipa": "/æz/",
+   "mean": "一边……（同时）",
+   "se": "连词",
+   "lk": [
+    [
+     38,
+     "predicate · 谓语"
+    ],
+    [
+     41,
+     "adverbial clause · 状语从句",
+     "as he ran cool water over his arm",
+     "时间状语"
+    ]
+   ],
+   "ch": "as + 句子：一边……一边……（两件事同时）"
+  },
+  "40": {
+   "w": "he",
+   "pos": "pron",
+   "posL": "Subject Pronoun · 主格代词",
+   "ipa": "/hiː/",
+   "mean": "他（詹姆斯）",
+   "se": "主语",
+   "lk": [
+    [
+     41,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "41": {
+   "w": "ran",
+   "pos": "verb",
+   "posL": "Verb (Past Tense) · 动词过去式（一般过去时）",
+   "ipa": "/ræn/",
+   "mean": "让（水）流",
+   "se": "谓语",
+   "lk": [
+    [
+     40,
+     "subject · 主语"
+    ],
+    [
+     43,
+     "object · 宾语",
+     "cool water",
+     "宾语"
+    ],
+    [
+     46,
+     "place adverbial · 地点状语",
+     "over his arm",
+     "地点状语"
+    ]
+   ],
+   "ch": "run water over … 用水冲……",
+   "wb": "run → ran"
+  },
+  "42": {
+   "w": "cool",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/kuːl/",
+   "mean": "凉的",
+   "se": "定语",
+   "lk": [
+    [
+     43,
+     "object · 宾语"
+    ]
+   ],
+   "ch": "cool water 凉水"
+  },
+  "43": {
+   "w": "water",
+   "pos": "noun",
+   "posL": "Noun (Uncountable) · 不可数名词",
+   "ipa": "/ˈwɔːtə/",
+   "mean": "水",
+   "se": "宾语",
+   "lk": [
+    [
+     41,
+     "predicate · 谓语"
+    ],
+    [
+     42,
+     "attribute · 定语"
+    ]
+   ],
+   "ch": "cool water 凉水"
+  },
+  "44": {
+   "w": "over",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/ˈəʊvə/",
+   "mean": "在……上（流过）",
+   "se": "介词",
+   "lk": [
+    [
+     46,
+     "object of a preposition · 介词宾语",
+     "his arm",
+     "介词宾语"
+    ],
+    [
+     41,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "run water over … 用水冲……"
+  },
+  "45": {
+   "w": "his",
+   "pos": "det",
+   "posL": "Possessive Determiner · 形容词性物主代词",
+   "ipa": "/hɪz/",
+   "mean": "他的（詹姆斯的）",
+   "se": "限定词",
+   "lk": [
+    [
+     46,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "46": {
+   "w": "arm.",
+   "pos": "noun",
+   "posL": "Noun · 可数名词",
+   "ipa": "/ɑːm/",
+   "mean": "手臂",
+   "se": "介词宾语",
+   "lk": [
+    [
+     44,
+     "preposition · 介词"
+    ],
+    [
+     45,
+     "determiner · 限定词"
+    ]
+   ]
+  },
+  "47": {
+   "w": "“Sure,",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/ʃɔː/",
+   "mean": "当然；好啊",
+   "se": "独立成分",
+   "lk": [],
+   "ch": "Sure. 好啊（答应对方）"
+  },
+  "48": {
+   "w": "we",
+   "pos": "pron",
+   "posL": "Subject Pronoun · 主格代词",
+   "ipa": "/wiː/",
+   "mean": "我们（詹姆斯和艾伦）",
+   "se": "主语",
+   "lk": [
+    [
+     49,
+     "modal verb · 情态动词"
+    ],
+    [
+     50,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "49": {
+   "w": "could",
+   "pos": "aux",
+   "posL": "Modal Verb · 情态动词（委婉地表示可以）",
+   "ipa": "/kʊd/",
+   "mean": "可以（委婉）",
+   "se": "情态动词",
+   "lk": [
+    [
+     48,
+     "subject · 主语"
+    ],
+    [
+     50,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "could + 动词原形：委婉地说“可以这样做”，这里不表示过去。Allen 用它应下 James 用 should 提的建议"
+  },
+  "50": {
+   "w": "do",
+   "pos": "verb",
+   "posL": "Verb · 动词原形",
+   "ipa": "/duː/",
+   "mean": "做",
+   "se": "谓语",
+   "lk": [
+    [
+     49,
+     "modal verb · 情态动词"
+    ],
+    [
+     51,
+     "object · 宾语"
+    ]
+   ]
+  },
+  "51": {
+   "w": "that.",
+   "pos": "pron",
+   "posL": "Demonstrative Pronoun · 指示代词",
+   "ipa": "/ðæt/",
+   "mean": "那（指出去吃饭）",
+   "se": "宾语",
+   "lk": [
+    [
+     50,
+     "predicate · 谓语"
+    ],
+    [
+     35,
+     "referent · 指代对象",
+     "eat out"
+    ]
+   ]
+  },
+  "52": {
+   "w": "What",
+   "pos": "pron",
+   "posL": "Question Word · 疑问代词",
+   "ipa": "/wɒt/",
+   "mean": "什么",
+   "se": "宾语",
+   "lk": [
+    [
+     55,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "What do you want? 你想吃什么？"
+  },
+  "53": {
+   "w": "do",
+   "pos": "aux",
+   "posL": "Auxiliary Verb · 助动词（一般现在时）",
+   "ipa": "/duː/",
+   "mean": "（一般现在时问句的助动词，本身不译）",
+   "se": "助动词",
+   "lk": [
+    [
+     54,
+     "subject · 主语"
+    ],
+    [
+     55,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "54": {
+   "w": "you",
+   "pos": "pron",
+   "posL": "Subject Pronoun · 主格代词",
+   "ipa": "/juː/",
+   "mean": "你（詹姆斯）",
+   "se": "主语",
+   "lk": [
+    [
+     53,
+     "auxiliary verb · 助动词"
+    ],
+    [
+     55,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "55": {
+   "w": "want?”",
+   "pos": "verb",
+   "posL": "Verb (Present Tense) · 动词（一般现在时）",
+   "ipa": "/wɒnt/",
+   "mean": "想要",
+   "se": "谓语",
+   "lk": [
+    [
+     54,
+     "subject · 主语"
+    ],
+    [
+     52,
+     "object · 宾语"
+    ]
+   ],
+   "ch": "What do you want? 你想吃什么？"
+  },
+  "56": {
+   "w": "“Anything",
+   "pos": "pron",
+   "posL": "Indefinite Pronoun · 不定代词",
+   "ipa": "/ˈeniθɪŋ/",
+   "mean": "什么吃的都行",
+   "se": "宾语",
+   "lk": [
+    [
+     59,
+     "object of a preposition · 介词宾语",
+     "fried chicken",
+     "介词宾语"
+    ]
+   ],
+   "ch": "Anything but fried chicken. 我想吃什么都行，唯独不想吃炸鸡。"
+  },
+  "57": {
+   "w": "but",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/bət/",
+   "mean": "除了",
+   "se": "介词",
+   "lk": [
+    [
+     59,
+     "object of a preposition · 介词宾语",
+     "fried chicken",
+     "介词宾语"
+    ],
+    [
+     56,
+     "object · 宾语"
+    ]
+   ],
+   "ch": "anything but … 除了……什么都行"
+  },
+  "58": {
+   "w": "fried",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/fraɪd/",
+   "mean": "油炸的",
+   "se": "定语",
+   "lk": [
+    [
+     59,
+     "object of a preposition · 介词宾语"
+    ]
+   ],
+   "ch": "fried chicken 炸鸡"
+  },
+  "59": {
+   "w": "chicken,”",
+   "pos": "noun",
+   "posL": "Noun (Uncountable) · 不可数名词",
+   "ipa": "/ˈtʃɪkɪn/",
+   "mean": "鸡肉",
+   "se": "介词宾语",
+   "lk": [
+    [
+     57,
+     "preposition · 介词"
+    ],
+    [
+     58,
+     "attribute · 定语"
+    ]
+   ],
+   "ch": "fried chicken 炸鸡"
+  },
+  "60": {
+   "w": "he",
+   "pos": "pron",
+   "posL": "Subject Pronoun · 主格代词",
+   "ipa": "/hiː/",
+   "mean": "他（詹姆斯）",
+   "se": "主语",
+   "lk": [
+    [
+     61,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "61": {
+   "w": "said",
+   "pos": "verb",
+   "posL": "Verb (Past Tense) · 动词过去式（一般过去时）",
+   "ipa": "/sed/",
+   "mean": "说",
+   "se": "谓语",
+   "lk": [
+    [
+     60,
+     "subject · 主语"
+    ],
+    [
+     62,
+     "manner adverbial · 方式状语"
+    ],
+    [
+     59,
+     "direct speech · 直接引语",
+     "Anything but fried chicken",
+     "直接引语"
+    ]
+   ],
+   "wb": "say → said"
+  },
+  "62": {
+   "w": "sadly.",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/ˈsædli/",
+   "mean": "难过地",
+   "se": "方式状语",
+   "lk": [
+    [
+     61,
+     "predicate · 谓语"
+    ]
+   ],
+   "wb": "sad + -ly → sadly"
+  }
+ }
+}

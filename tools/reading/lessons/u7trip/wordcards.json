@@ -1,0 +1,3292 @@
+{
+ "p1": {
+  "0": {
+   "w": "Today",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/təˈdeɪ/",
+   "mean": "今天",
+   "se": "时间状语",
+   "lk": [
+    [
+     2,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "1": {
+   "w": "we",
+   "pos": "pron",
+   "posL": "Personal Pronoun · 人称代词（主格）",
+   "ipa": "/wiː/",
+   "mean": "我们",
+   "se": "主语",
+   "lk": [
+    [
+     2,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "2": {
+   "w": "went",
+   "pos": "verb",
+   "posL": "Verb (Past) · 动词过去式",
+   "ipa": "/went/",
+   "mean": "去",
+   "se": "谓语",
+   "lk": [
+    [
+     1,
+     "subject · 主语"
+    ],
+    [
+     4,
+     "object of a preposition · 介词宾语",
+     "a school trip",
+     "介词宾语"
+    ]
+   ],
+   "ch": "go on a school trip 去参加学校组织的出游",
+   "wb": "go 的过去式（不规则）"
+  },
+  "3": {
+   "w": "on",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/ɒn/",
+   "mean": "参加（一次活动）",
+   "se": "介词",
+   "lk": [
+    [
+     2,
+     "predicate · 谓语"
+    ],
+    [
+     6,
+     "object of a preposition · 介词宾语"
+    ]
+   ],
+   "ch": "go on a trip 去出游"
+  },
+  "4": {
+   "w": "a",
+   "pos": "det",
+   "posL": "Article · 冠词",
+   "ipa": "/ə/",
+   "mean": "一（次）",
+   "se": "冠词",
+   "lk": [
+    [
+     6,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "5": {
+   "w": "school",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/skuːl/",
+   "mean": "学校（的）",
+   "se": "定语",
+   "lk": [
+    [
+     6,
+     "object of a preposition · 介词宾语"
+    ]
+   ],
+   "ch": "school trip 学校组织的出游"
+  },
+  "6": {
+   "w": "trip",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/trɪp/",
+   "mean": "出游、短途旅行",
+   "se": "介词宾语",
+   "lk": [
+    [
+     3,
+     "preposition · 介词"
+    ],
+    [
+     5,
+     "attribute · 定语"
+    ]
+   ],
+   "ch": "go on a school trip"
+  },
+  "7": {
+   "w": "to",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/tə/",
+   "mean": "到、去",
+   "se": "介词",
+   "lk": [
+    [
+     6,
+     "object of a preposition · 介词宾语"
+    ],
+    [
+     9,
+     "object of a preposition · 介词宾语"
+    ]
+   ],
+   "ch": "a trip to + 地点 去某地的出游"
+  },
+  "8": {
+   "w": "a",
+   "pos": "det",
+   "posL": "Article · 冠词",
+   "ipa": "/ə/",
+   "mean": "一（个）",
+   "se": "冠词",
+   "lk": [
+    [
+     9,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "9": {
+   "w": "farm!",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/fɑːm/",
+   "mean": "农场",
+   "se": "介词宾语",
+   "lk": [
+    [
+     7,
+     "preposition · 介词"
+    ]
+   ]
+  },
+  "10": {
+   "w": "It",
+   "pos": "pron",
+   "posL": "Personal Pronoun · 人称代词（主格）",
+   "ipa": "/ɪt/",
+   "mean": "它（指这次出游）",
+   "se": "主语",
+   "lk": [
+    [
+     11,
+     "linking verb · 系动词"
+    ]
+   ]
+  },
+  "11": {
+   "w": "was",
+   "pos": "verb",
+   "posL": "Verb (Past) · 系动词过去式",
+   "ipa": "/wɒz/",
+   "mean": "是",
+   "se": "系动词",
+   "lk": [
+    [
+     10,
+     "subject · 主语"
+    ],
+    [
+     12,
+     "predicative · 表语"
+    ],
+    [
+     14,
+     "predicative · 表语",
+     "great fun",
+     "表语"
+    ]
+   ],
+   "wb": "is 的过去式"
+  },
+  "12": {
+   "w": "tiring",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/ˈtaɪərɪŋ/",
+   "mean": "累人的",
+   "se": "表语",
+   "lk": [
+    [
+     11,
+     "linking verb · 系动词"
+    ],
+    [
+     13,
+     "conjunction · 连词"
+    ]
+   ],
+   "wb": "tiring 说事情让人累；tired 说人感到累"
+  },
+  "13": {
+   "w": "but",
+   "pos": "conj",
+   "posL": "Conjunction · 连词",
+   "ipa": "/bʌt/",
+   "mean": "但是",
+   "se": "连词",
+   "lk": [
+    [
+     12,
+     "predicative · 表语"
+    ],
+    [
+     15,
+     "predicative · 表语"
+    ]
+   ],
+   "wb": "前后意思相反：累 ↔ 好玩"
+  },
+  "14": {
+   "w": "great",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/ɡreɪt/",
+   "mean": "非常的、极大的",
+   "se": "定语",
+   "lk": [
+    [
+     15,
+     "predicative · 表语"
+    ]
+   ],
+   "ch": "great fun 非常有趣"
+  },
+  "15": {
+   "w": "fun!",
+   "pos": "noun",
+   "posL": "Noun (Uncountable) · 不可数名词",
+   "ipa": "/fʌn/",
+   "mean": "乐趣、有趣的事",
+   "se": "表语",
+   "lk": [
+    [
+     11,
+     "linking verb · 系动词"
+    ],
+    [
+     14,
+     "attribute · 定语"
+    ]
+   ],
+   "ch": "great fun 非常有趣",
+   "wb": "fun 是不可数名词，不说 a fun"
+  },
+  "16": {
+   "w": "In",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/ɪn/",
+   "mean": "在（上午）",
+   "se": "介词",
+   "lk": [
+    [
+     18,
+     "object of a preposition · 介词宾语"
+    ]
+   ],
+   "ch": "in the morning 在上午"
+  },
+  "17": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Article · 冠词",
+   "ipa": "/ðə/",
+   "mean": "（特指）这个",
+   "se": "冠词",
+   "lk": [
+    [
+     18,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "18": {
+   "w": "morning,",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/ˈmɔːnɪŋ/",
+   "mean": "上午、早上",
+   "se": "介词宾语",
+   "lk": [
+    [
+     16,
+     "preposition · 介词"
+    ]
+   ],
+   "ch": "in the morning"
+  },
+  "19": {
+   "w": "we",
+   "pos": "pron",
+   "posL": "Personal Pronoun · 人称代词（主格）",
+   "ipa": "/wiː/",
+   "mean": "我们",
+   "se": "主语",
+   "lk": [
+    [
+     20,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "20": {
+   "w": "explored",
+   "pos": "verb",
+   "posL": "Verb (Past) · 动词过去式",
+   "ipa": "/ɪkˈsplɔːd/",
+   "mean": "探索、到处看看",
+   "se": "谓语",
+   "lk": [
+    [
+     19,
+     "subject · 主语"
+    ],
+    [
+     21,
+     "object · 宾语",
+     "the farm",
+     "宾语"
+    ]
+   ],
+   "wb": "explore 的过去式"
+  },
+  "21": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Article · 冠词",
+   "ipa": "/ðə/",
+   "mean": "这个",
+   "se": "冠词",
+   "lk": [
+    [
+     22,
+     "object · 宾语"
+    ]
+   ]
+  },
+  "22": {
+   "w": "farm.",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/fɑːm/",
+   "mean": "农场",
+   "se": "宾语",
+   "lk": [
+    [
+     20,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "23": {
+   "w": "There",
+   "pos": "adv",
+   "posL": "Adverb · 副词（there be 句型的引导词）",
+   "ipa": "/ðeə/",
+   "mean": "（there be）有",
+   "se": "引导词",
+   "lk": [
+    [
+     24,
+     "predicate · 谓语"
+    ],
+    [
+     25,
+     "subject · 主语",
+     "large tents",
+     "主语"
+    ]
+   ],
+   "ch": "there were … 有……（there be 的过去时）",
+   "wb": "there be 句型：There 只起引导作用，真正的主语是后面的 large tents"
+  },
+  "24": {
+   "w": "were",
+   "pos": "verb",
+   "posL": "Verb (Past) · be 动词过去式（复数）",
+   "ipa": "/wɜː/",
+   "mean": "有（there were）",
+   "se": "谓语",
+   "lk": [
+    [
+     23,
+     "introductory word · 引导词"
+    ],
+    [
+     26,
+     "subject · 主语"
+    ]
+   ],
+   "wb": "are 的过去式；tents 是复数，用 were"
+  },
+  "25": {
+   "w": "large",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/lɑːdʒ/",
+   "mean": "大的",
+   "se": "定语",
+   "lk": [
+    [
+     26,
+     "subject · 主语"
+    ]
+   ]
+  },
+  "26": {
+   "w": "tents",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 名词复数",
+   "ipa": "/tents/",
+   "mean": "大棚",
+   "se": "主语",
+   "lk": [
+    [
+     23,
+     "introductory word · 引导词"
+    ],
+    [
+     27,
+     "preposition · 介词"
+    ]
+   ],
+   "wb": "tent 原义帐篷，这里指种菜的塑料大棚"
+  },
+  "27": {
+   "w": "with",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/wɪð/",
+   "mean": "带有、种着",
+   "se": "介词",
+   "lk": [
+    [
+     26,
+     "subject · 主语"
+    ],
+    [
+     28,
+     "object of a preposition · 介词宾语"
+    ]
+   ],
+   "ch": "tents with tomatoes 种着番茄的大棚"
+  },
+  "28": {
+   "w": "tomatoes,",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 名词复数",
+   "ipa": "/təˈmɑːtəʊz/",
+   "mean": "番茄",
+   "se": "介词宾语",
+   "lk": [
+    [
+     27,
+     "preposition · 介词"
+    ]
+   ],
+   "wb": "tomato 的复数加 -es"
+  },
+  "29": {
+   "w": "cucumbers,",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 名词复数",
+   "ipa": "/ˈkjuːkʌmbəz/",
+   "mean": "黄瓜",
+   "se": "介词宾语",
+   "lk": [
+    [
+     27,
+     "preposition · 介词"
+    ]
+   ]
+  },
+  "30": {
+   "w": "and",
+   "pos": "conj",
+   "posL": "Conjunction · 连词",
+   "ipa": "/ənd/",
+   "mean": "和",
+   "se": "连词",
+   "lk": [
+    [
+     29,
+     "object of a preposition · 介词宾语"
+    ],
+    [
+     33,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "31": {
+   "w": "many",
+   "pos": "det",
+   "posL": "Determiner · 限定词",
+   "ipa": "/ˈmeni/",
+   "mean": "许多",
+   "se": "限定词",
+   "lk": [
+    [
+     33,
+     "object of a preposition · 介词宾语"
+    ]
+   ],
+   "ch": "many other … 许多别的……"
+  },
+  "32": {
+   "w": "other",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/ˈʌðə/",
+   "mean": "别的、其他的",
+   "se": "定语",
+   "lk": [
+    [
+     33,
+     "object of a preposition · 介词宾语"
+    ]
+   ],
+   "ch": "many other … 许多别的……"
+  },
+  "33": {
+   "w": "fruits",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 名词复数",
+   "ipa": "/fruːts/",
+   "mean": "水果",
+   "se": "介词宾语",
+   "lk": [
+    [
+     27,
+     "preposition · 介词"
+    ],
+    [
+     35,
+     "object of a preposition · 介词宾语"
+    ]
+   ],
+   "ch": "fruits and vegetables 水果和蔬菜"
+  },
+  "34": {
+   "w": "and",
+   "pos": "conj",
+   "posL": "Conjunction · 连词",
+   "ipa": "/ənd/",
+   "mean": "和",
+   "se": "连词",
+   "lk": [
+    [
+     33,
+     "object of a preposition · 介词宾语"
+    ],
+    [
+     35,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "35": {
+   "w": "vegetables.",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 名词复数",
+   "ipa": "/ˈvedʒtəblz/",
+   "mean": "蔬菜",
+   "se": "介词宾语",
+   "lk": [
+    [
+     27,
+     "preposition · 介词"
+    ],
+    [
+     33,
+     "object of a preposition · 介词宾语"
+    ]
+   ],
+   "ch": "fruits and vegetables 水果和蔬菜"
+  },
+  "36": {
+   "w": "The",
+   "pos": "det",
+   "posL": "Article · 冠词",
+   "ipa": "/ðə/",
+   "mean": "那位",
+   "se": "冠词",
+   "lk": [
+    [
+     37,
+     "subject · 主语"
+    ]
+   ]
+  },
+  "37": {
+   "w": "farmer",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/ˈfɑːmə/",
+   "mean": "农场主",
+   "se": "主语",
+   "lk": [
+    [
+     38,
+     "predicate · 谓语"
+    ]
+   ],
+   "wb": "farm 农场 + -er 人"
+  },
+  "38": {
+   "w": "told",
+   "pos": "verb",
+   "posL": "Verb (Past) · 动词过去式",
+   "ipa": "/təʊld/",
+   "mean": "给……讲、告诉",
+   "se": "谓语",
+   "lk": [
+    [
+     37,
+     "subject · 主语"
+    ],
+    [
+     39,
+     "object · 宾语"
+    ],
+    [
+     40,
+     "preposition · 介词"
+    ]
+   ],
+   "ch": "tell sb about sth 给某人讲某事",
+   "wb": "tell 的过去式（不规则）"
+  },
+  "39": {
+   "w": "us",
+   "pos": "pron",
+   "posL": "Personal Pronoun · 人称代词（宾格）",
+   "ipa": "/ʌs/",
+   "mean": "我们",
+   "se": "宾语",
+   "lk": [
+    [
+     38,
+     "predicate · 谓语"
+    ]
+   ],
+   "wb": "we 的宾格"
+  },
+  "40": {
+   "w": "about",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/əˈbaʊt/",
+   "mean": "关于",
+   "se": "介词",
+   "lk": [
+    [
+     38,
+     "predicate · 谓语"
+    ],
+    [
+     41,
+     "object clause · 宾语从句"
+    ]
+   ],
+   "ch": "tell sb about sth"
+  },
+  "41": {
+   "w": "how",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/haʊ/",
+   "mean": "怎样、如何",
+   "se": "方式状语",
+   "lk": [
+    [
+     40,
+     "preposition · 介词"
+    ],
+    [
+     46,
+     "predicate · 谓语"
+    ]
+   ],
+   "wb": "how 引导 about 后面的宾语从句"
+  },
+  "42": {
+   "w": "these",
+   "pos": "det",
+   "posL": "Determiner · 指示代词",
+   "ipa": "/ðiːz/",
+   "mean": "这些",
+   "se": "限定词",
+   "lk": [
+    [
+     43,
+     "subject · 主语"
+    ]
+   ]
+  },
+  "43": {
+   "w": "fruits",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 名词复数",
+   "ipa": "/fruːts/",
+   "mean": "水果",
+   "se": "主语",
+   "lk": [
+    [
+     46,
+     "predicate · 谓语"
+    ],
+    [
+     45,
+     "subject · 主语"
+    ]
+   ],
+   "ch": "fruits and vegetables"
+  },
+  "44": {
+   "w": "and",
+   "pos": "conj",
+   "posL": "Conjunction · 连词",
+   "ipa": "/ənd/",
+   "mean": "和",
+   "se": "连词",
+   "lk": [
+    [
+     43,
+     "subject · 主语"
+    ],
+    [
+     45,
+     "subject · 主语"
+    ]
+   ]
+  },
+  "45": {
+   "w": "vegetables",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 名词复数",
+   "ipa": "/ˈvedʒtəblz/",
+   "mean": "蔬菜",
+   "se": "主语",
+   "lk": [
+    [
+     46,
+     "predicate · 谓语"
+    ],
+    [
+     43,
+     "subject · 主语"
+    ]
+   ],
+   "ch": "fruits and vegetables"
+  },
+  "46": {
+   "w": "go",
+   "pos": "verb",
+   "posL": "Verb (Present) · 动词（一般现在时）",
+   "ipa": "/ɡəʊ/",
+   "mean": "走、来到",
+   "se": "谓语",
+   "lk": [
+    [
+     43,
+     "subject · 主语"
+    ],
+    [
+     47,
+     "preposition · 介词"
+    ],
+    [
+     50,
+     "preposition · 介词"
+    ]
+   ],
+   "ch": "go from … to … 从……到……",
+   "wb": "说一直如此的事，用一般现在时"
+  },
+  "47": {
+   "w": "from",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/frəm/",
+   "mean": "从",
+   "se": "介词",
+   "lk": [
+    [
+     46,
+     "predicate · 谓语"
+    ],
+    [
+     49,
+     "object of a preposition · 介词宾语"
+    ]
+   ],
+   "ch": "from … to … 从……到……"
+  },
+  "48": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Article · 冠词",
+   "ipa": "/ðə/",
+   "mean": "（特指）",
+   "se": "冠词",
+   "lk": [
+    [
+     49,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "49": {
+   "w": "fields",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 名词复数",
+   "ipa": "/fiːldz/",
+   "mean": "田地",
+   "se": "介词宾语",
+   "lk": [
+    [
+     47,
+     "preposition · 介词"
+    ]
+   ]
+  },
+  "50": {
+   "w": "to",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/tə/",
+   "mean": "到",
+   "se": "介词",
+   "lk": [
+    [
+     46,
+     "predicate · 谓语"
+    ],
+    [
+     52,
+     "object of a preposition · 介词宾语"
+    ]
+   ],
+   "ch": "from … to … 从……到……"
+  },
+  "51": {
+   "w": "our",
+   "pos": "det",
+   "posL": "Determiner · 物主代词",
+   "ipa": "/ˈaʊə/",
+   "mean": "我们的",
+   "se": "限定词",
+   "lk": [
+    [
+     52,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "52": {
+   "w": "tables.",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 名词复数",
+   "ipa": "/ˈteɪblz/",
+   "mean": "餐桌",
+   "se": "介词宾语",
+   "lk": [
+    [
+     50,
+     "preposition · 介词"
+    ]
+   ],
+   "wb": "这里 table 指吃饭的桌子"
+  },
+  "53": {
+   "w": "I",
+   "pos": "pron",
+   "posL": "Personal Pronoun · 人称代词（主格）",
+   "ipa": "/aɪ/",
+   "mean": "我（Sam）",
+   "se": "主语",
+   "lk": [
+    [
+     54,
+     "linking verb · 系动词"
+    ]
+   ]
+  },
+  "54": {
+   "w": "was",
+   "pos": "verb",
+   "posL": "Verb (Past) · 系动词过去式",
+   "ipa": "/wɒz/",
+   "mean": "是、感到",
+   "se": "系动词",
+   "lk": [
+    [
+     53,
+     "subject · 主语"
+    ],
+    [
+     56,
+     "predicative · 表语"
+    ]
+   ],
+   "wb": "am 的过去式"
+  },
+  "55": {
+   "w": "very",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/ˈveri/",
+   "mean": "非常",
+   "se": "状语",
+   "lk": [
+    [
+     56,
+     "predicative · 表语"
+    ]
+   ]
+  },
+  "56": {
+   "w": "interested",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/ˈɪntrəstɪd/",
+   "mean": "感兴趣的",
+   "se": "表语",
+   "lk": [
+    [
+     54,
+     "linking verb · 系动词"
+    ],
+    [
+     57,
+     "conjunction · 连词"
+    ]
+   ],
+   "ch": "be interested in 对……感兴趣",
+   "wb": "-ed 说人的感受；interesting 说事情有趣"
+  },
+  "57": {
+   "w": "because",
+   "pos": "conj",
+   "posL": "Conjunction · 连词",
+   "ipa": "/bɪˈkɒz/",
+   "mean": "因为",
+   "se": "连词",
+   "lk": [
+    [
+     56,
+     "predicative · 表语"
+    ],
+    [
+     61,
+     "predicate · 谓语"
+    ]
+   ],
+   "wb": "because 后面说原因"
+  },
+  "58": {
+   "w": "I",
+   "pos": "pron",
+   "posL": "Personal Pronoun · 人称代词（主格）",
+   "ipa": "/aɪ/",
+   "mean": "我",
+   "se": "主语",
+   "lk": [
+    [
+     61,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "59": {
+   "w": "usually",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/ˈjuːʒuəli/",
+   "mean": "通常、平常",
+   "se": "状语",
+   "lk": [
+    [
+     61,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "60": {
+   "w": "only",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/ˈəʊnli/",
+   "mean": "只、仅仅",
+   "se": "状语",
+   "lk": [
+    [
+     63,
+     "place adverbial · 地点状语",
+     "in the supermarket",
+     "地点状语"
+    ]
+   ]
+  },
+  "61": {
+   "w": "see",
+   "pos": "verb",
+   "posL": "Verb (Present) · 动词（一般现在时）",
+   "ipa": "/siː/",
+   "mean": "看见",
+   "se": "谓语",
+   "lk": [
+    [
+     58,
+     "subject · 主语"
+    ],
+    [
+     62,
+     "object · 宾语"
+    ]
+   ],
+   "wb": "说平常的习惯，用一般现在时"
+  },
+  "62": {
+   "w": "them",
+   "pos": "pron",
+   "posL": "Personal Pronoun · 人称代词（宾格）",
+   "ipa": "/ðəm/",
+   "mean": "它们（指水果和蔬菜）",
+   "se": "宾语",
+   "lk": [
+    [
+     61,
+     "predicate · 谓语"
+    ],
+    [
+     43,
+     "referent · 指代对象",
+     "fruits and vegetables"
+    ]
+   ],
+   "wb": "they 的宾格"
+  },
+  "63": {
+   "w": "in",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/ɪn/",
+   "mean": "在……里",
+   "se": "介词",
+   "lk": [
+    [
+     65,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "64": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Article · 冠词",
+   "ipa": "/ðə/",
+   "mean": "（特指）",
+   "se": "冠词",
+   "lk": [
+    [
+     65,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "65": {
+   "w": "supermarket.",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/ˈsuːpəmɑːkɪt/",
+   "mean": "超市",
+   "se": "介词宾语",
+   "lk": [
+    [
+     63,
+     "preposition · 介词"
+    ]
+   ],
+   "wb": "super 超级 + market 市场"
+  }
+ },
+ "p2": {
+  "0": {
+   "w": "Then",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/ðen/",
+   "mean": "然后",
+   "se": "状语",
+   "lk": [
+    [
+     2,
+     "predicate · 谓语"
+    ]
+   ],
+   "wb": "表示先后：接着上一段的事"
+  },
+  "1": {
+   "w": "we",
+   "pos": "pron",
+   "posL": "Personal Pronoun · 人称代词（主格）",
+   "ipa": "/wiː/",
+   "mean": "我们",
+   "se": "主语",
+   "lk": [
+    [
+     2,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "2": {
+   "w": "got",
+   "pos": "verb",
+   "posL": "Verb (Past) · 动词过去式",
+   "ipa": "/ɡɒt/",
+   "mean": "开始（做）",
+   "se": "谓语",
+   "lk": [
+    [
+     1,
+     "subject · 主语"
+    ],
+    [
+     5,
+     "object of a preposition · 介词宾语"
+    ]
+   ],
+   "ch": "get straight to work 马上动手干活",
+   "wb": "get 的过去式（不规则）"
+  },
+  "3": {
+   "w": "straight",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/streɪt/",
+   "mean": "马上、直接",
+   "se": "状语",
+   "lk": [
+    [
+     2,
+     "predicate · 谓语"
+    ]
+   ],
+   "ch": "get straight to work"
+  },
+  "4": {
+   "w": "to",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/tə/",
+   "mean": "（开始）做",
+   "se": "介词",
+   "lk": [
+    [
+     2,
+     "predicate · 谓语"
+    ],
+    [
+     5,
+     "object of a preposition · 介词宾语"
+    ]
+   ],
+   "ch": "get to work 开始干活"
+  },
+  "5": {
+   "w": "work!",
+   "pos": "noun",
+   "posL": "Noun (Uncountable) · 不可数名词",
+   "ipa": "/wɜːk/",
+   "mean": "活儿、工作",
+   "se": "介词宾语",
+   "lk": [
+    [
+     4,
+     "preposition · 介词"
+    ]
+   ],
+   "ch": "get to work 开始干活"
+  },
+  "6": {
+   "w": "First,",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/fɜːst/",
+   "mean": "首先",
+   "se": "状语",
+   "lk": [
+    [
+     8,
+     "predicate · 谓语"
+    ]
+   ],
+   "wb": "表示先后：第一件事"
+  },
+  "7": {
+   "w": "we",
+   "pos": "pron",
+   "posL": "Personal Pronoun · 人称代词（主格）",
+   "ipa": "/wiː/",
+   "mean": "我们",
+   "se": "主语",
+   "lk": [
+    [
+     8,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "8": {
+   "w": "picked",
+   "pos": "verb",
+   "posL": "Verb (Past) · 动词过去式",
+   "ipa": "/pɪkt/",
+   "mean": "摘",
+   "se": "谓语",
+   "lk": [
+    [
+     7,
+     "subject · 主语"
+    ],
+    [
+     10,
+     "object · 宾语"
+    ]
+   ],
+   "wb": "pick 的过去式；-ed 读 /t/"
+  },
+  "9": {
+   "w": "some",
+   "pos": "det",
+   "posL": "Determiner · 限定词",
+   "ipa": "/səm/",
+   "mean": "一些",
+   "se": "限定词",
+   "lk": [
+    [
+     10,
+     "object · 宾语"
+    ]
+   ]
+  },
+  "10": {
+   "w": "strawberries.",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 名词复数",
+   "ipa": "/ˈstrɔːbəriz/",
+   "mean": "草莓",
+   "se": "宾语",
+   "lk": [
+    [
+     8,
+     "predicate · 谓语"
+    ]
+   ],
+   "wb": "strawberry：y 变 i 加 -es"
+  },
+  "11": {
+   "w": "The",
+   "pos": "det",
+   "posL": "Article · 冠词",
+   "ipa": "/ðə/",
+   "mean": "这（活儿）",
+   "se": "冠词",
+   "lk": [
+    [
+     12,
+     "subject · 主语"
+    ]
+   ]
+  },
+  "12": {
+   "w": "work",
+   "pos": "noun",
+   "posL": "Noun (Uncountable) · 不可数名词",
+   "ipa": "/wɜːk/",
+   "mean": "活儿",
+   "se": "主语",
+   "lk": [
+    [
+     13,
+     "linking verb · 系动词"
+    ]
+   ]
+  },
+  "13": {
+   "w": "seemed",
+   "pos": "verb",
+   "posL": "Verb (Past) · 系动词过去式",
+   "ipa": "/siːmd/",
+   "mean": "看起来",
+   "se": "系动词",
+   "lk": [
+    [
+     12,
+     "subject · 主语"
+    ],
+    [
+     14,
+     "predicative · 表语"
+    ]
+   ],
+   "ch": "seem + 形容词 看起来……",
+   "wb": "seem 的过去式"
+  },
+  "14": {
+   "w": "easy,",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/ˈiːzi/",
+   "mean": "容易的",
+   "se": "表语",
+   "lk": [
+    [
+     13,
+     "linking verb · 系动词"
+    ],
+    [
+     15,
+     "conjunction · 连词"
+    ]
+   ]
+  },
+  "15": {
+   "w": "but",
+   "pos": "conj",
+   "posL": "Conjunction · 连词",
+   "ipa": "/bʌt/",
+   "mean": "但是",
+   "se": "连词",
+   "lk": [
+    [
+     14,
+     "predicative · 表语"
+    ],
+    [
+     17,
+     "predicate · 谓语"
+    ]
+   ],
+   "wb": "前后意思相反：看着容易 ↔ 其实费时间"
+  },
+  "16": {
+   "w": "it",
+   "pos": "pron",
+   "posL": "Personal Pronoun · 人称代词（主格）",
+   "ipa": "/ɪt/",
+   "mean": "（形式主语，指后面的 to get it right）",
+   "se": "形式主语",
+   "lk": [
+    [
+     17,
+     "predicate · 谓语"
+    ],
+    [
+     19,
+     "real subject · 真正的主语",
+     "to get it right",
+     "真正的主语"
+    ]
+   ],
+   "wb": "it takes time to do sth：it 先占主语的位置"
+  },
+  "17": {
+   "w": "took",
+   "pos": "verb",
+   "posL": "Verb (Past) · 动词过去式",
+   "ipa": "/tʊk/",
+   "mean": "花费（时间）",
+   "se": "谓语",
+   "lk": [
+    [
+     16,
+     "formal subject · 形式主语"
+    ],
+    [
+     18,
+     "object · 宾语"
+    ]
+   ],
+   "ch": "it takes time to do sth 做某事要花时间",
+   "wb": "take 的过去式（不规则）"
+  },
+  "18": {
+   "w": "time",
+   "pos": "noun",
+   "posL": "Noun (Uncountable) · 不可数名词",
+   "ipa": "/taɪm/",
+   "mean": "时间",
+   "se": "宾语",
+   "lk": [
+    [
+     17,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "19": {
+   "w": "to",
+   "pos": "prep",
+   "posL": "Infinitive Marker · 不定式符号",
+   "ipa": "/tə/",
+   "mean": "（不定式符号）",
+   "se": "不定式",
+   "lk": [
+    [
+     20,
+     "real subject · 真正的主语"
+    ]
+   ]
+  },
+  "20": {
+   "w": "get",
+   "pos": "verb",
+   "posL": "Verb (Base) · 动词原形",
+   "ipa": "/ɡet/",
+   "mean": "使（变得）",
+   "se": "真正的主语",
+   "lk": [
+    [
+     16,
+     "formal subject · 形式主语"
+    ],
+    [
+     21,
+     "object · 宾语"
+    ],
+    [
+     22,
+     "object complement · 宾语补足语"
+    ],
+    [
+     19,
+     "real subject · 真正的主语",
+     "to get it right",
+     "真正的主语"
+    ]
+   ],
+   "ch": "get it right 把它做对"
+  },
+  "21": {
+   "w": "it",
+   "pos": "pron",
+   "posL": "Personal Pronoun · 人称代词（宾格）",
+   "ipa": "/ɪt/",
+   "mean": "它（这活儿）",
+   "se": "宾语",
+   "lk": [
+    [
+     20,
+     "real subject · 真正的主语"
+    ]
+   ]
+  },
+  "22": {
+   "w": "right.",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/raɪt/",
+   "mean": "对的、正确的",
+   "se": "宾语补足语",
+   "lk": [
+    [
+     20,
+     "real subject · 真正的主语"
+    ],
+    [
+     21,
+     "object · 宾语"
+    ]
+   ],
+   "ch": "get it right 把它做对"
+  },
+  "23": {
+   "w": "Slowly,",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/ˈsləʊli/",
+   "mean": "慢慢地",
+   "se": "方式状语",
+   "lk": [
+    [
+     25,
+     "predicate · 谓语"
+    ]
+   ],
+   "wb": "slow + -ly"
+  },
+  "24": {
+   "w": "we",
+   "pos": "pron",
+   "posL": "Personal Pronoun · 人称代词（主格）",
+   "ipa": "/wiː/",
+   "mean": "我们",
+   "se": "主语",
+   "lk": [
+    [
+     25,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "25": {
+   "w": "filled",
+   "pos": "verb",
+   "posL": "Verb (Past) · 动词过去式",
+   "ipa": "/fɪld/",
+   "mean": "装满",
+   "se": "谓语",
+   "lk": [
+    [
+     24,
+     "subject · 主语"
+    ],
+    [
+     26,
+     "object · 宾语",
+     "many baskets",
+     "宾语"
+    ]
+   ],
+   "wb": "fill 的过去式"
+  },
+  "26": {
+   "w": "many",
+   "pos": "det",
+   "posL": "Determiner · 限定词",
+   "ipa": "/ˈmeni/",
+   "mean": "许多",
+   "se": "限定词",
+   "lk": [
+    [
+     27,
+     "object · 宾语"
+    ]
+   ]
+  },
+  "27": {
+   "w": "baskets.",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 名词复数",
+   "ipa": "/ˈbɑːskɪts/",
+   "mean": "篮子",
+   "se": "宾语",
+   "lk": [
+    [
+     25,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "28": {
+   "w": "In",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/ɪn/",
+   "mean": "在（下午）",
+   "se": "介词",
+   "lk": [
+    [
+     30,
+     "object of a preposition · 介词宾语"
+    ]
+   ],
+   "ch": "in the afternoon 在下午"
+  },
+  "29": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Article · 冠词",
+   "ipa": "/ði/",
+   "mean": "（特指）",
+   "se": "冠词",
+   "lk": [
+    [
+     30,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "30": {
+   "w": "afternoon,",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/ˌɑːftəˈnuːn/",
+   "mean": "下午",
+   "se": "介词宾语",
+   "lk": [
+    [
+     28,
+     "preposition · 介词"
+    ]
+   ],
+   "wb": "after 在……之后 + noon 中午"
+  },
+  "31": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Article · 冠词",
+   "ipa": "/ðə/",
+   "mean": "那位",
+   "se": "冠词",
+   "lk": [
+    [
+     32,
+     "subject · 主语"
+    ]
+   ]
+  },
+  "32": {
+   "w": "farmer",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/ˈfɑːmə/",
+   "mean": "农场主",
+   "se": "主语",
+   "lk": [
+    [
+     33,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "33": {
+   "w": "taught",
+   "pos": "verb",
+   "posL": "Verb (Past) · 动词过去式",
+   "ipa": "/tɔːt/",
+   "mean": "教",
+   "se": "谓语",
+   "lk": [
+    [
+     32,
+     "subject · 主语"
+    ],
+    [
+     34,
+     "indirect object · 间接宾语"
+    ],
+    [
+     35,
+     "direct object · 直接宾语",
+     "how to cut",
+     "直接宾语"
+    ]
+   ],
+   "ch": "teach sb how to do sth 教某人怎样做某事",
+   "wb": "teach 的过去式（不规则）"
+  },
+  "34": {
+   "w": "us",
+   "pos": "pron",
+   "posL": "Personal Pronoun · 人称代词（宾格）",
+   "ipa": "/ʌs/",
+   "mean": "我们",
+   "se": "间接宾语",
+   "lk": [
+    [
+     33,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "35": {
+   "w": "how",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/haʊ/",
+   "mean": "怎样",
+   "se": "方式状语",
+   "lk": [
+    [
+     33,
+     "predicate · 谓语"
+    ],
+    [
+     37,
+     "direct object · 直接宾语"
+    ]
+   ],
+   "ch": "how to + 动词原形 怎样做"
+  },
+  "36": {
+   "w": "to",
+   "pos": "prep",
+   "posL": "Infinitive Marker · 不定式符号",
+   "ipa": "/tə/",
+   "mean": "（不定式符号）",
+   "se": "不定式",
+   "lk": [
+    [
+     37,
+     "direct object · 直接宾语"
+    ]
+   ]
+  },
+  "37": {
+   "w": "cut",
+   "pos": "verb",
+   "posL": "Verb (Base) · 动词原形",
+   "ipa": "/kʌt/",
+   "mean": "剪",
+   "se": "直接宾语",
+   "lk": [
+    [
+     35,
+     "manner adverbial · 方式状语"
+    ],
+    [
+     38,
+     "object · 宾语",
+     "branches and leaves",
+     "宾语"
+    ],
+    [
+     35,
+     "direct object · 直接宾语",
+     "how to cut",
+     "直接宾语"
+    ]
+   ],
+   "ch": "cut … from … 从……上剪下",
+   "wb": "cut 原形、过去式都是 cut"
+  },
+  "38": {
+   "w": "branches",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 名词复数",
+   "ipa": "/ˈbrɑːntʃɪz/",
+   "mean": "枝条",
+   "se": "宾语",
+   "lk": [
+    [
+     37,
+     "direct object · 直接宾语"
+    ],
+    [
+     40,
+     "object · 宾语"
+    ]
+   ]
+  },
+  "39": {
+   "w": "and",
+   "pos": "conj",
+   "posL": "Conjunction · 连词",
+   "ipa": "/ənd/",
+   "mean": "和",
+   "se": "连词",
+   "lk": [
+    [
+     38,
+     "object · 宾语"
+    ],
+    [
+     40,
+     "object · 宾语"
+    ]
+   ]
+  },
+  "40": {
+   "w": "leaves",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 名词复数",
+   "ipa": "/liːvz/",
+   "mean": "叶子",
+   "se": "宾语",
+   "lk": [
+    [
+     37,
+     "direct object · 直接宾语"
+    ],
+    [
+     38,
+     "object · 宾语"
+    ]
+   ],
+   "wb": "leaf 的复数：f 变 v 加 -es"
+  },
+  "41": {
+   "w": "from",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/frəm/",
+   "mean": "从……上",
+   "se": "介词",
+   "lk": [
+    [
+     37,
+     "direct object · 直接宾语"
+    ],
+    [
+     42,
+     "object of a preposition · 介词宾语",
+     "tomato plants",
+     "介词宾语"
+    ]
+   ],
+   "ch": "cut … from … 从……上剪下"
+  },
+  "42": {
+   "w": "tomato",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/təˈmɑːtəʊ/",
+   "mean": "番茄（的）",
+   "se": "定语",
+   "lk": [
+    [
+     43,
+     "object of a preposition · 介词宾语"
+    ]
+   ],
+   "ch": "tomato plants 番茄植株"
+  },
+  "43": {
+   "w": "plants.",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 名词复数",
+   "ipa": "/plɑːnts/",
+   "mean": "植株、植物",
+   "se": "介词宾语",
+   "lk": [
+    [
+     41,
+     "preposition · 介词"
+    ],
+    [
+     42,
+     "attribute · 定语"
+    ]
+   ]
+  },
+  "44": {
+   "w": "This",
+   "pos": "pron",
+   "posL": "Demonstrative Pronoun · 指示代词",
+   "ipa": "/ðɪs/",
+   "mean": "这（指剪掉枝叶这件事）",
+   "se": "主语",
+   "lk": [
+    [
+     45,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "45": {
+   "w": "helps",
+   "pos": "verb",
+   "posL": "Verb (3rd sg) · 动词第三人称单数",
+   "ipa": "/helps/",
+   "mean": "帮助",
+   "se": "谓语",
+   "lk": [
+    [
+     44,
+     "subject · 主语"
+    ],
+    [
+     46,
+     "object · 宾语"
+    ],
+    [
+     47,
+     "object complement · 宾语补足语",
+     "to grow",
+     "宾语补足语"
+    ]
+   ],
+   "ch": "help sth (to) do 帮助……做",
+   "wb": "主语 This 是单数，动词加 -s"
+  },
+  "46": {
+   "w": "them",
+   "pos": "pron",
+   "posL": "Personal Pronoun · 人称代词（宾格）",
+   "ipa": "/ðəm/",
+   "mean": "它们（番茄植株）",
+   "se": "宾语",
+   "lk": [
+    [
+     45,
+     "predicate · 谓语"
+    ],
+    [
+     42,
+     "referent · 指代对象",
+     "tomato plants"
+    ]
+   ]
+  },
+  "47": {
+   "w": "to",
+   "pos": "prep",
+   "posL": "Infinitive Marker · 不定式符号",
+   "ipa": "/tə/",
+   "mean": "（不定式符号）",
+   "se": "不定式",
+   "lk": [
+    [
+     48,
+     "object complement · 宾语补足语"
+    ]
+   ]
+  },
+  "48": {
+   "w": "grow",
+   "pos": "verb",
+   "posL": "Verb (Base) · 动词原形",
+   "ipa": "/ɡrəʊ/",
+   "mean": "长出、结出",
+   "se": "宾语补足语",
+   "lk": [
+    [
+     45,
+     "predicate · 谓语"
+    ],
+    [
+     49,
+     "object · 宾语",
+     "more fruit",
+     "宾语"
+    ]
+   ]
+  },
+  "49": {
+   "w": "more",
+   "pos": "adj",
+   "posL": "Adjective (Comparative) · 形容词比较级",
+   "ipa": "/mɔː/",
+   "mean": "更多的",
+   "se": "限定词",
+   "lk": [
+    [
+     50,
+     "object · 宾语"
+    ]
+   ],
+   "wb": "many / much 的比较级"
+  },
+  "50": {
+   "w": "fruit.",
+   "pos": "noun",
+   "posL": "Noun (Uncountable) · 不可数名词",
+   "ipa": "/fruːt/",
+   "mean": "果实",
+   "se": "宾语",
+   "lk": [
+    [
+     48,
+     "object complement · 宾语补足语"
+    ]
+   ],
+   "wb": "泛指果实时不可数，不加 -s"
+  },
+  "51": {
+   "w": "Finally,",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/ˈfaɪnəli/",
+   "mean": "最后",
+   "se": "状语",
+   "lk": [
+    [
+     53,
+     "predicate · 谓语"
+    ]
+   ],
+   "wb": "表示先后：最后一件事"
+  },
+  "52": {
+   "w": "we",
+   "pos": "pron",
+   "posL": "Personal Pronoun · 人称代词（主格）",
+   "ipa": "/wiː/",
+   "mean": "我们",
+   "se": "主语",
+   "lk": [
+    [
+     53,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "53": {
+   "w": "watered",
+   "pos": "verb",
+   "posL": "Verb (Past) · 动词过去式",
+   "ipa": "/ˈwɔːtəd/",
+   "mean": "给……浇水",
+   "se": "谓语",
+   "lk": [
+    [
+     52,
+     "subject · 主语"
+    ],
+    [
+     54,
+     "object · 宾语",
+     "the plants",
+     "宾语"
+    ]
+   ],
+   "wb": "water 作动词是“浇水”；过去式加 -ed"
+  },
+  "54": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Article · 冠词",
+   "ipa": "/ðə/",
+   "mean": "这些",
+   "se": "冠词",
+   "lk": [
+    [
+     55,
+     "object · 宾语"
+    ]
+   ]
+  },
+  "55": {
+   "w": "plants.",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 名词复数",
+   "ipa": "/plɑːnts/",
+   "mean": "植物",
+   "se": "宾语",
+   "lk": [
+    [
+     53,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "56": {
+   "w": "Plants",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 名词复数",
+   "ipa": "/plɑːnts/",
+   "mean": "植物（泛指）",
+   "se": "主语",
+   "lk": [
+    [
+     57,
+     "predicate · 谓语"
+    ]
+   ],
+   "wb": "不加 the：泛指所有植物"
+  },
+  "57": {
+   "w": "need",
+   "pos": "verb",
+   "posL": "Verb (Present) · 动词（一般现在时）",
+   "ipa": "/niːd/",
+   "mean": "需要",
+   "se": "谓语",
+   "lk": [
+    [
+     56,
+     "subject · 主语"
+    ],
+    [
+     58,
+     "object · 宾语",
+     "so much work",
+     "宾语"
+    ]
+   ],
+   "wb": "说普遍的道理，用一般现在时"
+  },
+  "58": {
+   "w": "so",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/səʊ/",
+   "mean": "这么、如此",
+   "se": "状语",
+   "lk": [
+    [
+     59,
+     "determiner · 限定词"
+    ]
+   ],
+   "ch": "so much 这么多"
+  },
+  "59": {
+   "w": "much",
+   "pos": "det",
+   "posL": "Determiner · 限定词",
+   "ipa": "/mʌtʃ/",
+   "mean": "许多（修饰不可数名词）",
+   "se": "限定词",
+   "lk": [
+    [
+     60,
+     "object · 宾语"
+    ]
+   ],
+   "ch": "so much work 这么多活儿"
+  },
+  "60": {
+   "w": "work!",
+   "pos": "noun",
+   "posL": "Noun (Uncountable) · 不可数名词",
+   "ipa": "/wɜːk/",
+   "mean": "活儿",
+   "se": "宾语",
+   "lk": [
+    [
+     57,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "61": {
+   "w": "It",
+   "pos": "pron",
+   "posL": "Personal Pronoun · 人称代词（主格）",
+   "ipa": "/ɪt/",
+   "mean": "它（指这些活）",
+   "se": "主语",
+   "lk": [
+    [
+     62,
+     "linking verb · 系动词"
+    ]
+   ]
+  },
+  "62": {
+   "w": "was",
+   "pos": "verb",
+   "posL": "Verb (Past) · 系动词过去式",
+   "ipa": "/wɒz/",
+   "mean": "是",
+   "se": "系动词",
+   "lk": [
+    [
+     61,
+     "subject · 主语"
+    ],
+    [
+     63,
+     "predicative · 表语"
+    ]
+   ],
+   "wb": "is 的过去式"
+  },
+  "63": {
+   "w": "tiring,",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/ˈtaɪərɪŋ/",
+   "mean": "累人的",
+   "se": "表语",
+   "lk": [
+    [
+     62,
+     "linking verb · 系动词"
+    ],
+    [
+     64,
+     "conjunction · 连词"
+    ]
+   ]
+  },
+  "64": {
+   "w": "but",
+   "pos": "conj",
+   "posL": "Conjunction · 连词",
+   "ipa": "/bʌt/",
+   "mean": "但是",
+   "se": "连词",
+   "lk": [
+    [
+     63,
+     "predicative · 表语"
+    ],
+    [
+     66,
+     "predicate · 谓语"
+    ]
+   ],
+   "wb": "前后意思相反：累 ↔ 喜欢"
+  },
+  "65": {
+   "w": "I",
+   "pos": "pron",
+   "posL": "Personal Pronoun · 人称代词（主格）",
+   "ipa": "/aɪ/",
+   "mean": "我（Sam）",
+   "se": "主语",
+   "lk": [
+    [
+     66,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "66": {
+   "w": "enjoyed",
+   "pos": "verb",
+   "posL": "Verb (Past) · 动词过去式",
+   "ipa": "/ɪnˈdʒɔɪd/",
+   "mean": "喜欢、享受",
+   "se": "谓语",
+   "lk": [
+    [
+     65,
+     "subject · 主语"
+    ],
+    [
+     67,
+     "object · 宾语"
+    ]
+   ],
+   "ch": "enjoy doing sth 喜欢做某事",
+   "wb": "enjoy 后面接动词 -ing"
+  },
+  "67": {
+   "w": "working",
+   "pos": "noun",
+   "posL": "Verb (-ing) · 动名词",
+   "ipa": "/ˈwɜːkɪŋ/",
+   "mean": "干活、劳动",
+   "se": "宾语",
+   "lk": [
+    [
+     66,
+     "predicate · 谓语"
+    ],
+    [
+     68,
+     "preposition · 介词"
+    ]
+   ]
+  },
+  "68": {
+   "w": "with",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/wɪð/",
+   "mean": "用",
+   "se": "介词",
+   "lk": [
+    [
+     67,
+     "gerund · 动名词"
+    ],
+    [
+     70,
+     "object of a preposition · 介词宾语"
+    ]
+   ],
+   "ch": "with one’s hands 用手"
+  },
+  "69": {
+   "w": "my",
+   "pos": "det",
+   "posL": "Determiner · 物主代词",
+   "ipa": "/maɪ/",
+   "mean": "我的",
+   "se": "限定词",
+   "lk": [
+    [
+     70,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "70": {
+   "w": "hands.",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 名词复数",
+   "ipa": "/hændz/",
+   "mean": "手",
+   "se": "介词宾语",
+   "lk": [
+    [
+     68,
+     "preposition · 介词"
+    ]
+   ]
+  }
+ },
+ "p3": {
+  "0": {
+   "w": "One",
+   "pos": "num",
+   "posL": "Number · 数词",
+   "ipa": "/wʌn/",
+   "mean": "一（件）",
+   "se": "定语",
+   "lk": [
+    [
+     1,
+     "independent element · 独立成分"
+    ]
+   ]
+  },
+  "1": {
+   "w": "thing",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/θɪŋ/",
+   "mean": "事情",
+   "se": "独立成分",
+   "lk": [
+    [
+     3,
+     "predicate · 谓语"
+    ],
+    [
+     5,
+     "appositive · 同位语"
+    ]
+   ],
+   "wb": "后面省略了 that：One thing (that) I learnt today"
+  },
+  "2": {
+   "w": "I",
+   "pos": "pron",
+   "posL": "Personal Pronoun · 人称代词（主格）",
+   "ipa": "/aɪ/",
+   "mean": "我（Sam）",
+   "se": "主语",
+   "lk": [
+    [
+     3,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "3": {
+   "w": "learnt",
+   "pos": "verb",
+   "posL": "Verb (Past) · 动词过去式",
+   "ipa": "/lɜːnt/",
+   "mean": "学到",
+   "se": "谓语",
+   "lk": [
+    [
+     2,
+     "subject · 主语"
+    ],
+    [
+     1,
+     "antecedent · 先行词"
+    ]
+   ],
+   "wb": "learn 的过去式，英式常写 learnt"
+  },
+  "4": {
+   "w": "today:",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/təˈdeɪ/",
+   "mean": "今天",
+   "se": "时间状语",
+   "lk": [
+    [
+     3,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "5": {
+   "w": "Farming",
+   "pos": "noun",
+   "posL": "Verb (-ing) · 动名词",
+   "ipa": "/ˈfɑːmɪŋ/",
+   "mean": "种地、务农",
+   "se": "主语",
+   "lk": [
+    [
+     6,
+     "linking verb · 系动词"
+    ]
+   ],
+   "wb": "farm + -ing：种地这件事"
+  },
+  "6": {
+   "w": "isn’t",
+   "pos": "verb",
+   "posL": "Verb · 系动词否定（is not）",
+   "ipa": "/ˈɪznt/",
+   "mean": "不是",
+   "se": "系动词",
+   "lk": [
+    [
+     5,
+     "subject · 主语"
+    ],
+    [
+     7,
+     "predicative · 表语"
+    ]
+   ],
+   "wb": "is not 的缩写；说普遍的道理，用一般现在时"
+  },
+  "7": {
+   "w": "easy!",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/ˈiːzi/",
+   "mean": "容易的",
+   "se": "表语",
+   "lk": [
+    [
+     6,
+     "linking verb · 系动词"
+    ]
+   ]
+  },
+  "8": {
+   "w": "It",
+   "pos": "pron",
+   "posL": "Personal Pronoun · 人称代词（主格）",
+   "ipa": "/ɪt/",
+   "mean": "这（指学到的这件事）",
+   "se": "主语",
+   "lk": [
+    [
+     9,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "9": {
+   "w": "made",
+   "pos": "verb",
+   "posL": "Verb (Past) · 动词过去式",
+   "ipa": "/meɪd/",
+   "mean": "使、让",
+   "se": "谓语",
+   "lk": [
+    [
+     8,
+     "subject · 主语"
+    ],
+    [
+     10,
+     "object · 宾语"
+    ],
+    [
+     11,
+     "object complement · 宾语补足语"
+    ]
+   ],
+   "ch": "make sb do sth 让某人做某事（do 前不加 to）",
+   "wb": "make 的过去式（不规则）"
+  },
+  "10": {
+   "w": "me",
+   "pos": "pron",
+   "posL": "Personal Pronoun · 人称代词（宾格）",
+   "ipa": "/miː/",
+   "mean": "我",
+   "se": "宾语",
+   "lk": [
+    [
+     9,
+     "predicate · 谓语"
+    ]
+   ],
+   "wb": "I 的宾格"
+  },
+  "11": {
+   "w": "think",
+   "pos": "verb",
+   "posL": "Verb (Base) · 动词原形",
+   "ipa": "/θɪŋk/",
+   "mean": "想（起）",
+   "se": "宾语补足语",
+   "lk": [
+    [
+     9,
+     "predicate · 谓语"
+    ],
+    [
+     12,
+     "preposition · 介词"
+    ]
+   ],
+   "ch": "think of 想起"
+  },
+  "12": {
+   "w": "of",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/əv/",
+   "mean": "（想）起",
+   "se": "介词",
+   "lk": [
+    [
+     11,
+     "object complement · 宾语补足语"
+    ],
+    [
+     14,
+     "object of a preposition · 介词宾语"
+    ]
+   ],
+   "ch": "think of 想起"
+  },
+  "13": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Article · 冠词",
+   "ipa": "/ðə/",
+   "mean": "那句",
+   "se": "冠词",
+   "lk": [
+    [
+     14,
+     "object of a preposition · 介词宾语"
+    ]
+   ]
+  },
+  "14": {
+   "w": "saying,",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/ˈseɪɪŋ/",
+   "mean": "俗话、谚语",
+   "se": "介词宾语",
+   "lk": [
+    [
+     12,
+     "preposition · 介词"
+    ],
+    [
+     15,
+     "appositive · 同位语",
+     "Every grain comes from hard work",
+     "同位语"
+    ]
+   ]
+  },
+  "15": {
+   "w": "“Every",
+   "pos": "det",
+   "posL": "Determiner · 限定词",
+   "ipa": "/ˈevri/",
+   "mean": "每一",
+   "se": "限定词",
+   "lk": [
+    [
+     16,
+     "subject · 主语"
+    ]
+   ],
+   "wb": "every + 单数名词，动词用单数"
+  },
+  "16": {
+   "w": "grain",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/ɡreɪn/",
+   "mean": "一粒粮食",
+   "se": "主语",
+   "lk": [
+    [
+     17,
+     "predicate · 谓语"
+    ]
+   ],
+   "wb": "这句是“粒粒皆辛苦”的意思"
+  },
+  "17": {
+   "w": "comes",
+   "pos": "verb",
+   "posL": "Verb (3rd sg) · 动词第三人称单数",
+   "ipa": "/kʌmz/",
+   "mean": "来自",
+   "se": "谓语",
+   "lk": [
+    [
+     16,
+     "subject · 主语"
+    ],
+    [
+     18,
+     "preposition · 介词"
+    ]
+   ],
+   "ch": "come from 来自"
+  },
+  "18": {
+   "w": "from",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/frəm/",
+   "mean": "来自",
+   "se": "介词",
+   "lk": [
+    [
+     17,
+     "predicate · 谓语"
+    ],
+    [
+     19,
+     "object of a preposition · 介词宾语",
+     "hard work",
+     "介词宾语"
+    ]
+   ],
+   "ch": "come from 来自"
+  },
+  "19": {
+   "w": "hard",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/hɑːd/",
+   "mean": "辛苦的、努力的",
+   "se": "定语",
+   "lk": [
+    [
+     20,
+     "object of a preposition · 介词宾语"
+    ]
+   ],
+   "ch": "hard work 辛勤劳动"
+  },
+  "20": {
+   "w": "work.”",
+   "pos": "noun",
+   "posL": "Noun (Uncountable) · 不可数名词",
+   "ipa": "/wɜːk/",
+   "mean": "劳动",
+   "se": "介词宾语",
+   "lk": [
+    [
+     18,
+     "preposition · 介词"
+    ]
+   ]
+  },
+  "21": {
+   "w": "The",
+   "pos": "det",
+   "posL": "Article · 冠词",
+   "ipa": "/ðə/",
+   "mean": "那位",
+   "se": "冠词",
+   "lk": [
+    [
+     22,
+     "subject · 主语"
+    ]
+   ]
+  },
+  "22": {
+   "w": "farmer",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/ˈfɑːmə/",
+   "mean": "农场主",
+   "se": "主语",
+   "lk": [
+    [
+     23,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "23": {
+   "w": "let",
+   "pos": "verb",
+   "posL": "Verb (Past) · 动词过去式",
+   "ipa": "/let/",
+   "mean": "让、允许",
+   "se": "谓语",
+   "lk": [
+    [
+     22,
+     "subject · 主语"
+    ],
+    [
+     24,
+     "object · 宾语"
+    ],
+    [
+     25,
+     "object complement · 宾语补足语"
+    ]
+   ],
+   "ch": "let sb do sth 让某人做某事（do 前不加 to）",
+   "wb": "let 的原形、过去式都是 let"
+  },
+  "24": {
+   "w": "us",
+   "pos": "pron",
+   "posL": "Personal Pronoun · 人称代词（宾格）",
+   "ipa": "/ʌs/",
+   "mean": "我们",
+   "se": "宾语",
+   "lk": [
+    [
+     23,
+     "predicate · 谓语"
+    ]
+   ]
+  },
+  "25": {
+   "w": "take",
+   "pos": "verb",
+   "posL": "Verb (Base) · 动词原形",
+   "ipa": "/teɪk/",
+   "mean": "带、拿",
+   "se": "宾语补足语",
+   "lk": [
+    [
+     23,
+     "predicate · 谓语"
+    ],
+    [
+     26,
+     "object · 宾语",
+     "some vegetables",
+     "宾语"
+    ],
+    [
+     28,
+     "place adverbial · 地点状语"
+    ]
+   ],
+   "ch": "take sth home 把东西带回家"
+  },
+  "26": {
+   "w": "some",
+   "pos": "det",
+   "posL": "Determiner · 限定词",
+   "ipa": "/səm/",
+   "mean": "一些",
+   "se": "限定词",
+   "lk": [
+    [
+     27,
+     "object · 宾语"
+    ]
+   ]
+  },
+  "27": {
+   "w": "vegetables",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 名词复数",
+   "ipa": "/ˈvedʒtəblz/",
+   "mean": "蔬菜",
+   "se": "宾语",
+   "lk": [
+    [
+     25,
+     "object complement · 宾语补足语"
+    ]
+   ]
+  },
+  "28": {
+   "w": "home.",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/həʊm/",
+   "mean": "回家、到家",
+   "se": "地点状语",
+   "lk": [
+    [
+     25,
+     "object complement · 宾语补足语"
+    ]
+   ],
+   "ch": "take sth home 把东西带回家",
+   "wb": "这里 home 是副词，前面不加 to"
+  },
+  "29": {
+   "w": "My",
+   "pos": "det",
+   "posL": "Determiner · 物主代词",
+   "ipa": "/maɪ/",
+   "mean": "我的",
+   "se": "限定词",
+   "lk": [
+    [
+     30,
+     "subject · 主语"
+    ]
+   ]
+  },
+  "30": {
+   "w": "mum",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/mʌm/",
+   "mean": "妈妈",
+   "se": "主语",
+   "lk": [
+    [
+     31,
+     "predicate · 谓语"
+    ]
+   ],
+   "wb": "英式写 mum，美式写 mom"
+  },
+  "31": {
+   "w": "cooked",
+   "pos": "verb",
+   "posL": "Verb (Past) · 动词过去式",
+   "ipa": "/kʊkt/",
+   "mean": "做（饭菜）",
+   "se": "谓语",
+   "lk": [
+    [
+     30,
+     "subject · 主语"
+    ],
+    [
+     32,
+     "object · 宾语"
+    ]
+   ],
+   "wb": "cook 的过去式；-ed 读 /t/"
+  },
+  "32": {
+   "w": "some",
+   "pos": "pron",
+   "posL": "Pronoun · 不定代词",
+   "ipa": "/sʌm/",
+   "mean": "一些（指带回家的菜）",
+   "se": "宾语",
+   "lk": [
+    [
+     31,
+     "predicate · 谓语"
+    ],
+    [
+     27,
+     "referent · 指代对象"
+    ]
+   ]
+  },
+  "33": {
+   "w": "for",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/fə/",
+   "mean": "作为（一顿饭）",
+   "se": "介词",
+   "lk": [
+    [
+     34,
+     "object of a preposition · 介词宾语"
+    ]
+   ],
+   "ch": "for dinner 当晚饭"
+  },
+  "34": {
+   "w": "dinner,",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/ˈdɪnə/",
+   "mean": "晚饭",
+   "se": "介词宾语",
+   "lk": [
+    [
+     33,
+     "preposition · 介词"
+    ]
+   ]
+  },
+  "35": {
+   "w": "and",
+   "pos": "conj",
+   "posL": "Conjunction · 连词",
+   "ipa": "/ənd/",
+   "mean": "而且",
+   "se": "连词",
+   "lk": [
+    [
+     31,
+     "predicate · 谓语"
+    ],
+    [
+     37,
+     "linking verb · 系动词"
+    ]
+   ]
+  },
+  "36": {
+   "w": "they",
+   "pos": "pron",
+   "posL": "Personal Pronoun · 人称代词（主格）",
+   "ipa": "/ðeɪ/",
+   "mean": "它们（妈妈做的这些菜）",
+   "se": "主语",
+   "lk": [
+    [
+     37,
+     "linking verb · 系动词"
+    ],
+    [
+     32,
+     "referent · 指代对象"
+    ]
+   ]
+  },
+  "37": {
+   "w": "were",
+   "pos": "verb",
+   "posL": "Verb (Past) · 系动词过去式",
+   "ipa": "/wɜː/",
+   "mean": "是",
+   "se": "系动词",
+   "lk": [
+    [
+     36,
+     "subject · 主语"
+    ],
+    [
+     38,
+     "predicative · 表语"
+    ],
+    [
+     40,
+     "predicative · 表语"
+    ]
+   ],
+   "wb": "are 的过去式"
+  },
+  "38": {
+   "w": "fresh",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/freʃ/",
+   "mean": "新鲜的",
+   "se": "表语",
+   "lk": [
+    [
+     37,
+     "linking verb · 系动词"
+    ],
+    [
+     40,
+     "predicative · 表语"
+    ]
+   ]
+  },
+  "39": {
+   "w": "and",
+   "pos": "conj",
+   "posL": "Conjunction · 连词",
+   "ipa": "/ənd/",
+   "mean": "又……又……",
+   "se": "连词",
+   "lk": [
+    [
+     38,
+     "predicative · 表语"
+    ],
+    [
+     40,
+     "predicative · 表语"
+    ]
+   ]
+  },
+  "40": {
+   "w": "delicious!",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/dɪˈlɪʃəs/",
+   "mean": "美味的、好吃的",
+   "se": "表语",
+   "lk": [
+    [
+     37,
+     "linking verb · 系动词"
+    ],
+    [
+     38,
+     "predicative · 表语"
+    ]
+   ]
+  },
+  "41": {
+   "w": "They",
+   "pos": "pron",
+   "posL": "Personal Pronoun · 人称代词（主格）",
+   "ipa": "/ðeɪ/",
+   "mean": "它们（带回家、妈妈做的这些菜）",
+   "se": "主语",
+   "lk": [
+    [
+     43,
+     "linking verb · 系动词"
+    ]
+   ]
+  },
+  "42": {
+   "w": "certainly",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/ˈsɜːtnli/",
+   "mean": "确实、一定",
+   "se": "状语",
+   "lk": [
+    [
+     43,
+     "linking verb · 系动词"
+    ]
+   ]
+  },
+  "43": {
+   "w": "taste",
+   "pos": "verb",
+   "posL": "Verb (Present) · 系动词（一般现在时）",
+   "ipa": "/teɪst/",
+   "mean": "尝起来",
+   "se": "系动词",
+   "lk": [
+    [
+     41,
+     "subject · 主语"
+    ],
+    [
+     44,
+     "predicative · 表语"
+    ]
+   ],
+   "ch": "taste + 形容词 尝起来……",
+   "wb": "说普遍的道理，用一般现在时"
+  },
+  "44": {
+   "w": "better",
+   "pos": "adj",
+   "posL": "Adjective (Comparative) · 形容词比较级",
+   "ipa": "/ˈbetə/",
+   "mean": "更好（吃）",
+   "se": "表语",
+   "lk": [
+    [
+     43,
+     "linking verb · 系动词"
+    ],
+    [
+     45,
+     "conjunction · 连词"
+    ]
+   ],
+   "wb": "good 的比较级（不规则）"
+  },
+  "45": {
+   "w": "when",
+   "pos": "conj",
+   "posL": "Conjunction · 连词",
+   "ipa": "/wen/",
+   "mean": "当……的时候",
+   "se": "连词",
+   "lk": [
+    [
+     43,
+     "linking verb · 系动词"
+    ],
+    [
+     47,
+     "predicate · 谓语"
+    ]
+   ],
+   "wb": "when 引导时间状语从句"
+  },
+  "46": {
+   "w": "you",
+   "pos": "pron",
+   "posL": "Personal Pronoun · 人称代词（主格）",
+   "ipa": "/juː/",
+   "mean": "你（泛指任何人）",
+   "se": "主语",
+   "lk": [
+    [
+     47,
+     "predicate · 谓语"
+    ]
+   ],
+   "wb": "这里 you 不专指读者，泛指“人们”"
+  },
+  "47": {
+   "w": "work",
+   "pos": "verb",
+   "posL": "Verb (Present) · 动词（一般现在时）",
+   "ipa": "/wɜːk/",
+   "mean": "干活、付出劳动",
+   "se": "谓语",
+   "lk": [
+    [
+     46,
+     "subject · 主语"
+    ],
+    [
+     48,
+     "preposition · 介词"
+    ]
+   ],
+   "ch": "work for sth 为……而劳动"
+  },
+  "48": {
+   "w": "for",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/fə/",
+   "mean": "为了",
+   "se": "介词",
+   "lk": [
+    [
+     47,
+     "predicate · 谓语"
+    ],
+    [
+     49,
+     "object of a preposition · 介词宾语"
+    ]
+   ],
+   "ch": "work for sth 为……而劳动"
+  },
+  "49": {
+   "w": "them!",
+   "pos": "pron",
+   "posL": "Personal Pronoun · 人称代词（宾格）",
+   "ipa": "/ðəm/",
+   "mean": "它们（这些菜）",
+   "se": "介词宾语",
+   "lk": [
+    [
+     48,
+     "preposition · 介词"
+    ],
+    [
+     41,
+     "referent · 指代对象"
+    ]
+   ]
+  },
+  "50": {
+   "w": "Today",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/təˈdeɪ/",
+   "mean": "今天",
+   "se": "主语",
+   "lk": [
+    [
+     51,
+     "linking verb · 系动词"
+    ]
+   ],
+   "wb": "这里 today 是名词，作主语"
+  },
+  "51": {
+   "w": "was",
+   "pos": "verb",
+   "posL": "Verb (Past) · 系动词过去式",
+   "ipa": "/wɒz/",
+   "mean": "是",
+   "se": "系动词",
+   "lk": [
+    [
+     50,
+     "subject · 主语"
+    ],
+    [
+     53,
+     "predicative · 表语",
+     "a day to remember",
+     "表语"
+    ]
+   ],
+   "wb": "is 的过去式"
+  },
+  "52": {
+   "w": "really",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/ˈrɪəli/",
+   "mean": "真的",
+   "se": "状语",
+   "lk": [
+    [
+     51,
+     "linking verb · 系动词"
+    ]
+   ]
+  },
+  "53": {
+   "w": "a",
+   "pos": "det",
+   "posL": "Article · 冠词",
+   "ipa": "/ə/",
+   "mean": "一（天）",
+   "se": "冠词",
+   "lk": [
+    [
+     54,
+     "predicative · 表语"
+    ]
+   ]
+  },
+  "54": {
+   "w": "day",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/deɪ/",
+   "mean": "一天",
+   "se": "表语",
+   "lk": [
+    [
+     51,
+     "linking verb · 系动词"
+    ],
+    [
+     55,
+     "attribute · 定语",
+     "to remember",
+     "定语"
+    ]
+   ],
+   "ch": "a day to remember 值得纪念的一天"
+  },
+  "55": {
+   "w": "to",
+   "pos": "prep",
+   "posL": "Infinitive Marker · 不定式符号",
+   "ipa": "/tə/",
+   "mean": "（不定式符号）",
+   "se": "不定式",
+   "lk": [
+    [
+     56,
+     "attribute · 定语"
+    ]
+   ]
+  },
+  "56": {
+   "w": "remember.",
+   "pos": "verb",
+   "posL": "Verb (Base) · 动词原形",
+   "ipa": "/rɪˈmembə/",
+   "mean": "记住、纪念",
+   "se": "定语",
+   "lk": [
+    [
+     54,
+     "predicative · 表语"
+    ]
+   ],
+   "ch": "a day to remember 值得纪念的一天",
+   "wb": "to remember 放在名词后面作定语"
+  }
+ }
+}

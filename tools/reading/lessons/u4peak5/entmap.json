@@ -1,0 +1,1644 @@
+{
+ "p1": {
+  "words": {
+   "0": {
+    "ent": "",
+    "focus": 2,
+    "scene": ""
+   },
+   "1": {
+    "ent": "",
+    "focus": 2,
+    "scene": ""
+   },
+   "2": {
+    "ent": "",
+    "focus": 2,
+    "scene": ""
+   },
+   "3": {
+    "ent": "mountain",
+    "focus": 4,
+    "scene": ""
+   },
+   "4": {
+    "ent": "mountain",
+    "focus": 4,
+    "scene": ""
+   },
+   "5": {
+    "ent": "",
+    "focus": 13,
+    "scene": "",
+    "play": false
+   },
+   "6": {
+    "ent": "wonder",
+    "focus": 13,
+    "scene": ""
+   },
+   "7": {
+    "ent": "wonder",
+    "focus": 13,
+    "scene": ""
+   },
+   "8": {
+    "ent": "wonder",
+    "focus": 13,
+    "scene": ""
+   },
+   "9": {
+    "ent": "wonder",
+    "focus": 13,
+    "scene": ""
+   },
+   "10": {
+    "ent": "wonder",
+    "focus": 13,
+    "scene": ""
+   },
+   "11": {
+    "ent": "wonder",
+    "focus": 13,
+    "scene": ""
+   },
+   "12": {
+    "ent": "wonder",
+    "focus": 13,
+    "scene": ""
+   },
+   "13": {
+    "ent": "wonder",
+    "focus": 13,
+    "scene": ""
+   },
+   "14": {
+    "ent": "",
+    "focus": 19,
+    "scene": ""
+   },
+   "15": {
+    "ent": "summit",
+    "focus": 19,
+    "scene": ""
+   },
+   "16": {
+    "ent": "summit",
+    "focus": 19,
+    "scene": ""
+   },
+   "17": {
+    "ent": "summit",
+    "focus": 19,
+    "scene": ""
+   },
+   "18": {
+    "ent": "",
+    "focus": 19,
+    "scene": ""
+   },
+   "19": {
+    "ent": "",
+    "focus": 19,
+    "scene": ""
+   },
+   "20": {
+    "ent": "you",
+    "focus": 20,
+    "scene": ""
+   },
+   "21": {
+    "ent": "",
+    "focus": 30,
+    "scene": ""
+   },
+   "22": {
+    "ent": "you",
+    "focus": 30,
+    "scene": "",
+    "play": false
+   },
+   "23": {
+    "ent": "",
+    "focus": 30,
+    "scene": ""
+   },
+   "24": {
+    "ent": "you",
+    "focus": 30,
+    "scene": ""
+   },
+   "25": {
+    "ent": "",
+    "focus": 30,
+    "scene": "",
+    "play": false
+   },
+   "26": {
+    "ent": "you",
+    "focus": 30,
+    "scene": ""
+   },
+   "27": {
+    "ent": "",
+    "focus": 30,
+    "scene": ""
+   },
+   "28": {
+    "ent": "you",
+    "focus": 30,
+    "scene": "",
+    "play": 28
+   },
+   "29": {
+    "ent": "",
+    "focus": 30,
+    "scene": ""
+   },
+   "30": {
+    "ent": "",
+    "focus": 30,
+    "scene": ""
+   },
+   "31": {
+    "ent": "",
+    "focus": 35,
+    "scene": ""
+   },
+   "32": {
+    "ent": "",
+    "focus": 35,
+    "scene": ""
+   },
+   "33": {
+    "ent": "best",
+    "focus": 35,
+    "scene": ""
+   },
+   "34": {
+    "ent": "best",
+    "focus": 35,
+    "scene": ""
+   },
+   "35": {
+    "ent": "best",
+    "focus": 35,
+    "scene": ""
+   },
+   "36": {
+    "ent": "best",
+    "focus": 38,
+    "scene": "",
+    "play": 36
+   },
+   "37": {
+    "ent": "summit",
+    "focus": 38,
+    "scene": ""
+   },
+   "38": {
+    "ent": "summit",
+    "focus": 38,
+    "scene": ""
+   },
+   "39": {
+    "ent": "",
+    "focus": 49,
+    "scene": ""
+   },
+   "40": {
+    "ent": "",
+    "focus": 49,
+    "scene": ""
+   },
+   "42": {
+    "ent": "",
+    "focus": 49,
+    "scene": ""
+   },
+   "43": {
+    "ent": "",
+    "focus": 49,
+    "scene": ""
+   },
+   "41": {
+    "ent": "",
+    "focus": 49,
+    "scene": "",
+    "play": false
+   },
+   "44": {
+    "ent": "best",
+    "focus": 49,
+    "scene": ""
+   },
+   "45": {
+    "ent": "best",
+    "focus": 49,
+    "scene": "",
+    "play": 45
+   },
+   "46": {
+    "ent": "",
+    "focus": 49,
+    "scene": ""
+   },
+   "47": {
+    "ent": "",
+    "focus": 49,
+    "scene": ""
+   },
+   "48": {
+    "ent": "",
+    "focus": 49,
+    "scene": ""
+   },
+   "49": {
+    "ent": "",
+    "focus": 49,
+    "scene": ""
+   },
+   "50": {
+    "ent": "mountain",
+    "focus": 52,
+    "scene": ""
+   },
+   "51": {
+    "ent": "mountain",
+    "focus": 52,
+    "scene": ""
+   },
+   "52": {
+    "ent": "mountain",
+    "focus": 52,
+    "scene": ""
+   },
+   "53": {
+    "ent": "thermo",
+    "focus": 58,
+    "scene": ""
+   },
+   "54": {
+    "ent": "",
+    "focus": 58,
+    "scene": ""
+   },
+   "56": {
+    "ent": "",
+    "focus": 58,
+    "scene": ""
+   },
+   "55": {
+    "ent": "thermo",
+    "focus": 58,
+    "scene": "",
+    "play": 55
+   },
+   "57": {
+    "ent": "thermo",
+    "focus": 58,
+    "scene": ""
+   },
+   "58": {
+    "ent": "thermo",
+    "focus": 58,
+    "scene": ""
+   },
+   "59": {
+    "ent": "ledge2",
+    "focus": 59,
+    "scene": ""
+   },
+   "60": {
+    "ent": "",
+    "focus": 70,
+    "scene": ""
+   },
+   "61": {
+    "ent": "",
+    "focus": 70,
+    "scene": ""
+   },
+   "63": {
+    "ent": "",
+    "focus": 70,
+    "scene": ""
+   },
+   "62": {
+    "ent": "ledge2",
+    "focus": 63,
+    "scene": "",
+    "play": false
+   },
+   "64": {
+    "ent": "thin",
+    "focus": 64,
+    "scene": ""
+   },
+   "65": {
+    "ent": "thin",
+    "focus": 64,
+    "scene": ""
+   },
+   "66": {
+    "ent": "mountain",
+    "focus": 67,
+    "scene": ""
+   },
+   "67": {
+    "ent": "mountain",
+    "focus": 67,
+    "scene": ""
+   },
+   "68": {
+    "ent": "",
+    "focus": 70,
+    "scene": ""
+   },
+   "69": {
+    "ent": "",
+    "focus": 70,
+    "scene": ""
+   },
+   "70": {
+    "ent": "",
+    "focus": 70,
+    "scene": ""
+   }
+  },
+  "pins": {
+   "mountain": "Mount Qomolangma",
+   "summit": "the top",
+   "thermo": "–30 degrees",
+   "you": "you",
+   "best": "the best climbers",
+   "ledge2": "climbers"
+  },
+  "pick": [
+   "you",
+   "best",
+   "ledge2",
+   "thermo"
+  ]
+ },
+ "p2": {
+  "words": {
+   "0": {
+    "ent": "prints",
+    "focus": 1,
+    "scene": ""
+   },
+   "1": {
+    "ent": "prints",
+    "focus": 1,
+    "scene": ""
+   },
+   "2": {
+    "ent": "prints",
+    "focus": 9,
+    "scene": ""
+   },
+   "3": {
+    "ent": "prints",
+    "focus": 9,
+    "scene": ""
+   },
+   "4": {
+    "ent": "",
+    "focus": 9,
+    "scene": "",
+    "play": false
+   },
+   "5": {
+    "ent": "",
+    "focus": 9,
+    "scene": ""
+   },
+   "6": {
+    "ent": "",
+    "focus": 9,
+    "scene": ""
+   },
+   "7": {
+    "ent": "prints",
+    "focus": 9,
+    "scene": "",
+    "play": false
+   },
+   "8": {
+    "ent": "summit",
+    "focus": 9,
+    "scene": ""
+   },
+   "9": {
+    "ent": "summit",
+    "focus": 9,
+    "scene": ""
+   },
+   "10": {
+    "ent": "",
+    "focus": 15,
+    "scene": ""
+   },
+   "12": {
+    "ent": "",
+    "focus": 15,
+    "scene": ""
+   },
+   "11": {
+    "ent": "mountain",
+    "focus": 15,
+    "scene": ""
+   },
+   "13": {
+    "ent": "mountain",
+    "focus": 15,
+    "scene": ""
+   },
+   "14": {
+    "ent": "mountain",
+    "focus": 15,
+    "scene": ""
+   },
+   "15": {
+    "ent": "mountain",
+    "focus": 15,
+    "scene": ""
+   },
+   "16": {
+    "ent": "",
+    "focus": 24,
+    "scene": ""
+   },
+   "17": {
+    "ent": "",
+    "focus": 24,
+    "scene": ""
+   },
+   "18": {
+    "ent": "",
+    "focus": 24,
+    "scene": ""
+   },
+   "19": {
+    "ent": "road",
+    "focus": 24,
+    "scene": "",
+    "play": false
+   },
+   "20": {
+    "ent": "road",
+    "focus": 24,
+    "scene": ""
+   },
+   "21": {
+    "ent": "road",
+    "focus": 24,
+    "scene": ""
+   },
+   "22": {
+    "ent": "road",
+    "focus": 24,
+    "scene": ""
+   },
+   "23": {
+    "ent": "road",
+    "focus": 24,
+    "scene": ""
+   },
+   "24": {
+    "ent": "road",
+    "focus": 24,
+    "scene": ""
+   },
+   "25": {
+    "ent": "",
+    "focus": 29,
+    "scene": ""
+   },
+   "26": {
+    "ent": "team",
+    "focus": 29,
+    "scene": ""
+   },
+   "27": {
+    "ent": "team",
+    "focus": 29,
+    "scene": ""
+   },
+   "28": {
+    "ent": "team",
+    "focus": 29,
+    "scene": ""
+   },
+   "29": {
+    "ent": "team",
+    "focus": 29,
+    "scene": ""
+   },
+   "30": {
+    "ent": "",
+    "focus": 31,
+    "scene": "",
+    "play": false
+   },
+   "31": {
+    "ent": "axeman",
+    "focus": 31,
+    "scene": "",
+    "play": false
+   },
+   "32": {
+    "ent": "",
+    "focus": 35,
+    "scene": ""
+   },
+   "33": {
+    "ent": "team",
+    "focus": 35,
+    "scene": "",
+    "play": 33
+   },
+   "34": {
+    "ent": "team",
+    "focus": 35,
+    "scene": ""
+   },
+   "35": {
+    "ent": "team",
+    "focus": 35,
+    "scene": ""
+   }
+  },
+  "pins": {
+   "mountain": "Qomolangma",
+   "road": "the “Death Road”",
+   "team": "a Chinese climbing team",
+   "summit": "the top",
+   "prints": "no one"
+  },
+  "pick": [
+   "team",
+   "summit"
+  ]
+ },
+ "p3": {
+  "words": {
+   "0": {
+    "ent": "",
+    "focus": 3,
+    "scene": ""
+   },
+   "1": {
+    "ent": "",
+    "focus": 3,
+    "scene": ""
+   },
+   "2": {
+    "ent": "",
+    "focus": 3,
+    "scene": ""
+   },
+   "3": {
+    "ent": "",
+    "focus": 3,
+    "scene": ""
+   },
+   "4": {
+    "ent": "climbers",
+    "focus": 13,
+    "scene": ""
+   },
+   "5": {
+    "ent": "liu",
+    "focus": 13,
+    "scene": ""
+   },
+   "6": {
+    "ent": "liu",
+    "focus": 13,
+    "scene": ""
+   },
+   "7": {
+    "ent": "wang",
+    "focus": 13,
+    "scene": ""
+   },
+   "8": {
+    "ent": "wang",
+    "focus": 13,
+    "scene": ""
+   },
+   "9": {
+    "ent": "qu",
+    "focus": 13,
+    "scene": ""
+   },
+   "10": {
+    "ent": "qu",
+    "focus": 13,
+    "scene": ""
+   },
+   "11": {
+    "ent": "",
+    "focus": 13,
+    "scene": ""
+   },
+   "12": {
+    "ent": "gongbu",
+    "focus": 13,
+    "scene": ""
+   },
+   "13": {
+    "ent": "climbers",
+    "focus": 14,
+    "scene": "",
+    "play": 13
+   },
+   "14": {
+    "ent": "climbers",
+    "focus": 14,
+    "scene": "",
+    "play": 13
+   },
+   "15": {
+    "ent": "step",
+    "focus": 17,
+    "scene": ""
+   },
+   "16": {
+    "ent": "step",
+    "focus": 17,
+    "scene": ""
+   },
+   "17": {
+    "ent": "step",
+    "focus": 17,
+    "scene": ""
+   },
+   "18": {
+    "ent": "step",
+    "focus": 24,
+    "scene": ""
+   },
+   "19": {
+    "ent": "step",
+    "focus": 24,
+    "scene": "",
+    "play": false
+   },
+   "20": {
+    "ent": "step",
+    "focus": 24,
+    "scene": ""
+   },
+   "21": {
+    "ent": "step",
+    "focus": 24,
+    "scene": ""
+   },
+   "22": {
+    "ent": "step",
+    "focus": 24,
+    "scene": ""
+   },
+   "23": {
+    "ent": "step",
+    "focus": 24,
+    "scene": ""
+   },
+   "24": {
+    "ent": "step",
+    "focus": 24,
+    "scene": ""
+   },
+   "25": {
+    "ent": "",
+    "focus": 26,
+    "scene": ""
+   },
+   "26": {
+    "ent": "",
+    "focus": 26,
+    "scene": "",
+    "play": false
+   },
+   "27": {
+    "ent": "step",
+    "focus": 30,
+    "scene": ""
+   },
+   "28": {
+    "ent": "step",
+    "focus": 30,
+    "scene": "",
+    "play": false
+   },
+   "29": {
+    "ent": "step",
+    "focus": 30,
+    "scene": ""
+   },
+   "30": {
+    "ent": "step",
+    "focus": 30,
+    "scene": ""
+   },
+   "31": {
+    "ent": "",
+    "focus": 37,
+    "scene": ""
+   },
+   "32": {
+    "ent": "birds",
+    "focus": 37,
+    "scene": ""
+   },
+   "33": {
+    "ent": "birds",
+    "focus": 37,
+    "scene": ""
+   },
+   "34": {
+    "ent": "birds",
+    "focus": 37,
+    "scene": ""
+   },
+   "35": {
+    "ent": "birds",
+    "focus": 37,
+    "scene": ""
+   },
+   "36": {
+    "ent": "birds",
+    "focus": 37,
+    "scene": "",
+    "play": 32
+   },
+   "37": {
+    "ent": "step",
+    "focus": 37,
+    "scene": ""
+   },
+   "38": {
+    "ent": "liu",
+    "focus": 39,
+    "scene": ""
+   },
+   "39": {
+    "ent": "liu",
+    "focus": 46,
+    "scene": "",
+    "play": 38
+   },
+   "40": {
+    "ent": "liu",
+    "focus": 41,
+    "scene": ""
+   },
+   "41": {
+    "ent": "mates",
+    "focus": 41,
+    "scene": ""
+   },
+   "42": {
+    "ent": "",
+    "focus": 46,
+    "scene": ""
+   },
+   "43": {
+    "ent": "qu",
+    "focus": 46,
+    "scene": "",
+    "play": 43
+   },
+   "44": {
+    "ent": "qu",
+    "focus": 46,
+    "scene": "",
+    "play": 43
+   },
+   "45": {
+    "ent": "shoulders",
+    "focus": 46,
+    "scene": ""
+   },
+   "46": {
+    "ent": "shoulders",
+    "focus": 46,
+    "scene": ""
+   },
+   "47": {
+    "ent": "qu",
+    "focus": 54,
+    "scene": "",
+    "play": 47
+   },
+   "48": {
+    "ent": "qu",
+    "focus": 54,
+    "scene": "",
+    "play": 47
+   },
+   "49": {
+    "ent": "qu",
+    "focus": 54,
+    "scene": "",
+    "play": 47
+   },
+   "50": {
+    "ent": "climbers",
+    "focus": 54,
+    "scene": ""
+   },
+   "51": {
+    "ent": "climbers",
+    "focus": 54,
+    "scene": ""
+   },
+   "52": {
+    "ent": "climbers",
+    "focus": 62,
+    "scene": "",
+    "play": 52
+   },
+   "53": {
+    "ent": "climbers",
+    "focus": 62,
+    "scene": "",
+    "play": 52
+   },
+   "54": {
+    "ent": "climbers",
+    "focus": 62,
+    "scene": "",
+    "play": 52
+   },
+   "55": {
+    "ent": "",
+    "focus": 62,
+    "scene": ""
+   },
+   "56": {
+    "ent": "climbers",
+    "focus": 62,
+    "scene": ""
+   },
+   "57": {
+    "ent": "climbers",
+    "focus": 62,
+    "scene": "",
+    "play": 57
+   },
+   "58": {
+    "ent": "",
+    "focus": 62,
+    "scene": "",
+    "play": false
+   },
+   "59": {
+    "ent": "step",
+    "focus": 62,
+    "scene": ""
+   },
+   "60": {
+    "ent": "step",
+    "focus": 62,
+    "scene": ""
+   },
+   "61": {
+    "ent": "step",
+    "focus": 62,
+    "scene": ""
+   },
+   "62": {
+    "ent": "step",
+    "focus": 62,
+    "scene": ""
+   },
+   "63": {
+    "ent": "",
+    "focus": 68,
+    "scene": ""
+   },
+   "64": {
+    "ent": "",
+    "focus": 68,
+    "scene": ""
+   },
+   "65": {
+    "ent": "",
+    "focus": 68,
+    "scene": ""
+   },
+   "66": {
+    "ent": "",
+    "focus": 68,
+    "scene": ""
+   },
+   "67": {
+    "ent": "",
+    "focus": 68,
+    "scene": ""
+   },
+   "68": {
+    "ent": "",
+    "focus": 68,
+    "scene": ""
+   },
+   "69": {
+    "ent": "flag",
+    "focus": 72,
+    "scene": ""
+   },
+   "70": {
+    "ent": "flag",
+    "focus": 72,
+    "scene": ""
+   },
+   "71": {
+    "ent": "flag",
+    "focus": 72,
+    "scene": ""
+   },
+   "72": {
+    "ent": "flag",
+    "focus": 72,
+    "scene": ""
+   },
+   "73": {
+    "ent": "flag",
+    "focus": 73,
+    "scene": "",
+    "play": 73
+   },
+   "74": {
+    "ent": "flag",
+    "focus": 78,
+    "scene": ""
+   },
+   "75": {
+    "ent": "mountain",
+    "focus": 78,
+    "scene": ""
+   },
+   "76": {
+    "ent": "mountain",
+    "focus": 78,
+    "scene": ""
+   },
+   "77": {
+    "ent": "mountain",
+    "focus": 78,
+    "scene": ""
+   },
+   "78": {
+    "ent": "mountain",
+    "focus": 78,
+    "scene": ""
+   },
+   "79": {
+    "ent": "",
+    "focus": 82,
+    "scene": ""
+   },
+   "80": {
+    "ent": "",
+    "focus": 82,
+    "scene": ""
+   },
+   "81": {
+    "ent": "",
+    "focus": 82,
+    "scene": ""
+   },
+   "82": {
+    "ent": "",
+    "focus": 82,
+    "scene": ""
+   }
+  },
+  "pins": {
+   "step": "the Second Step",
+   "liu": "Liu Lianman",
+   "qu": "Qu Yinhua",
+   "wang": "Wang Fuzhou",
+   "gongbu": "Gongbu",
+   "birds": "birds",
+   "flag": "the Chinese national flag",
+   "mountain": "the world’s highest mountain"
+  },
+  "pick": [
+   "liu",
+   "qu",
+   "wang",
+   "gongbu",
+   "step",
+   "birds",
+   "flag"
+  ]
+ },
+ "p4": {
+  "words": {
+   "0": {
+    "ent": "",
+    "focus": 1,
+    "scene": ""
+   },
+   "1": {
+    "ent": "",
+    "focus": 1,
+    "scene": ""
+   },
+   "2": {
+    "ent": "t75",
+    "focus": 4,
+    "scene": ""
+   },
+   "3": {
+    "ent": "t75",
+    "focus": 4,
+    "scene": ""
+   },
+   "4": {
+    "ent": "t75",
+    "focus": 4,
+    "scene": ""
+   },
+   "5": {
+    "ent": "t75",
+    "focus": 8,
+    "scene": "",
+    "play": 5
+   },
+   "6": {
+    "ent": "",
+    "focus": 8,
+    "scene": ""
+   },
+   "7": {
+    "ent": "summit",
+    "focus": 8,
+    "scene": ""
+   },
+   "8": {
+    "ent": "summit",
+    "focus": 8,
+    "scene": ""
+   },
+   "9": {
+    "ent": "",
+    "focus": 10,
+    "scene": ""
+   },
+   "10": {
+    "ent": "mountain",
+    "focus": 10,
+    "scene": ""
+   },
+   "11": {
+    "ent": "beacon",
+    "focus": 13,
+    "scene": ""
+   },
+   "12": {
+    "ent": "beacon",
+    "focus": 13,
+    "scene": ""
+   },
+   "13": {
+    "ent": "beacon",
+    "focus": 13,
+    "scene": ""
+   },
+   "14": {
+    "ent": "",
+    "focus": 16,
+    "scene": ""
+   },
+   "15": {
+    "ent": "",
+    "focus": 16,
+    "scene": ""
+   },
+   "16": {
+    "ent": "carriers",
+    "focus": 16,
+    "scene": ""
+   },
+   "17": {
+    "ent": "carriers",
+    "focus": 23,
+    "scene": "",
+    "play": 17
+   },
+   "18": {
+    "ent": "ladder",
+    "focus": 23,
+    "scene": ""
+   },
+   "19": {
+    "ent": "ladder",
+    "focus": 23,
+    "scene": ""
+   },
+   "20": {
+    "ent": "",
+    "focus": 23,
+    "scene": ""
+   },
+   "21": {
+    "ent": "step",
+    "focus": 23,
+    "scene": ""
+   },
+   "22": {
+    "ent": "step",
+    "focus": 23,
+    "scene": ""
+   },
+   "23": {
+    "ent": "step",
+    "focus": 23,
+    "scene": ""
+   },
+   "24": {
+    "ent": "",
+    "focus": 25,
+    "scene": ""
+   },
+   "25": {
+    "ent": "",
+    "focus": 25,
+    "scene": ""
+   },
+   "26": {
+    "ent": "users",
+    "focus": 28,
+    "scene": ""
+   },
+   "27": {
+    "ent": "users",
+    "focus": 28,
+    "scene": ""
+   },
+   "28": {
+    "ent": "users",
+    "focus": 28,
+    "scene": ""
+   },
+   "29": {
+    "ent": "",
+    "focus": 32,
+    "scene": ""
+   },
+   "30": {
+    "ent": "mountain",
+    "focus": 32,
+    "scene": ""
+   },
+   "31": {
+    "ent": "mountain",
+    "focus": 32,
+    "scene": ""
+   },
+   "32": {
+    "ent": "mountain",
+    "focus": 32,
+    "scene": ""
+   },
+   "33": {
+    "ent": "users",
+    "focus": 36,
+    "scene": "",
+    "play": 33
+   },
+   "34": {
+    "ent": "ladder",
+    "focus": 36,
+    "scene": ""
+   },
+   "35": {
+    "ent": "ladder",
+    "focus": 36,
+    "scene": ""
+   },
+   "36": {
+    "ent": "ladder",
+    "focus": 36,
+    "scene": ""
+   },
+   "37": {
+    "ent": "",
+    "focus": 40,
+    "scene": ""
+   },
+   "38": {
+    "ent": "users",
+    "focus": 40,
+    "scene": "",
+    "play": 38
+   },
+   "39": {
+    "ent": "summit",
+    "focus": 40,
+    "scene": ""
+   },
+   "40": {
+    "ent": "summit",
+    "focus": 40,
+    "scene": ""
+   },
+   "41": {
+    "ent": "fast",
+    "focus": 42,
+    "scene": ""
+   },
+   "42": {
+    "ent": "fast",
+    "focus": 42,
+    "scene": ""
+   },
+   "43": {
+    "ent": "",
+    "focus": 44,
+    "scene": ""
+   },
+   "44": {
+    "ent": "",
+    "focus": 44,
+    "scene": ""
+   },
+   "45": {
+    "ent": "t20",
+    "focus": 48,
+    "scene": ""
+   },
+   "46": {
+    "ent": "t20",
+    "focus": 48,
+    "scene": ""
+   },
+   "47": {
+    "ent": "t20",
+    "focus": 48,
+    "scene": ""
+   },
+   "48": {
+    "ent": "t20",
+    "focus": 48,
+    "scene": ""
+   },
+   "49": {
+    "ent": "t20",
+    "focus": 51,
+    "scene": "",
+    "play": 49
+   },
+   "50": {
+    "ent": "",
+    "focus": 51,
+    "scene": ""
+   },
+   "51": {
+    "ent": "mountain",
+    "focus": 51,
+    "scene": ""
+   },
+   "52": {
+    "ent": "",
+    "focus": 53,
+    "scene": ""
+   },
+   "53": {
+    "ent": "beacon",
+    "focus": 53,
+    "scene": "",
+    "play": 53
+   },
+   "54": {
+    "ent": "mountain",
+    "focus": 56,
+    "scene": ""
+   },
+   "55": {
+    "ent": "summit",
+    "focus": 56,
+    "scene": ""
+   },
+   "56": {
+    "ent": "summit",
+    "focus": 56,
+    "scene": ""
+   }
+  },
+  "pins": {
+   "mountain": "Qomolangma",
+   "step": "the Second Step",
+   "ladder": "Chinese Ladder",
+   "t75": "another Chinese team",
+   "carriers": "they",
+   "users": "climbers",
+   "t20": "a Chinese research team",
+   "summit": "the top"
+  },
+  "pick": [
+   "t20",
+   "users",
+   "ladder",
+   "step",
+   "summit"
+  ]
+ },
+ "p5": {
+  "words": {
+   "0": {
+    "ent": "",
+    "focus": 3,
+    "scene": ""
+   },
+   "1": {
+    "ent": "mountain",
+    "focus": 3,
+    "scene": ""
+   },
+   "2": {
+    "ent": "",
+    "focus": 3,
+    "scene": "",
+    "play": false
+   },
+   "3": {
+    "ent": "mountain",
+    "focus": 3,
+    "scene": ""
+   },
+   "4": {
+    "ent": "top2",
+    "focus": 5,
+    "scene": ""
+   },
+   "5": {
+    "ent": "top2",
+    "focus": 5,
+    "scene": ""
+   },
+   "6": {
+    "ent": "top2",
+    "focus": 9,
+    "scene": "",
+    "play": 6
+   },
+   "7": {
+    "ent": "summit",
+    "focus": 9,
+    "scene": ""
+   },
+   "8": {
+    "ent": "summit",
+    "focus": 9,
+    "scene": ""
+   },
+   "9": {
+    "ent": "top2",
+    "focus": 9,
+    "scene": ""
+   },
+   "10": {
+    "ent": "",
+    "focus": 12,
+    "scene": ""
+   },
+   "11": {
+    "ent": "fail3",
+    "focus": 12,
+    "scene": ""
+   },
+   "12": {
+    "ent": "fail3",
+    "focus": 12,
+    "scene": "",
+    "play": 12
+   },
+   "13": {
+    "ent": "",
+    "focus": 15,
+    "scene": ""
+   },
+   "14": {
+    "ent": "",
+    "focus": 15,
+    "scene": ""
+   },
+   "15": {
+    "ent": "risker",
+    "focus": 15,
+    "scene": ""
+   },
+   "16": {
+    "ent": "",
+    "focus": 21,
+    "scene": ""
+   },
+   "17": {
+    "ent": "risker",
+    "focus": 21,
+    "scene": "",
+    "play": false
+   },
+   "18": {
+    "ent": "risker",
+    "focus": 21,
+    "scene": ""
+   },
+   "19": {
+    "ent": "risker",
+    "focus": 21,
+    "scene": ""
+   },
+   "20": {
+    "ent": "",
+    "focus": 21,
+    "scene": ""
+   },
+   "21": {
+    "ent": "risker",
+    "focus": 21,
+    "scene": "",
+    "play": 21
+   },
+   "22": {
+    "ent": "mountain",
+    "focus": 27,
+    "scene": ""
+   },
+   "23": {
+    "ent": "mountain",
+    "focus": 27,
+    "scene": ""
+   },
+   "24": {
+    "ent": "mountain",
+    "focus": 27,
+    "scene": ""
+   },
+   "25": {
+    "ent": "mountain",
+    "focus": 27,
+    "scene": ""
+   },
+   "26": {
+    "ent": "mountain",
+    "focus": 27,
+    "scene": ""
+   },
+   "27": {
+    "ent": "mountain",
+    "focus": 27,
+    "scene": ""
+   },
+   "28": {
+    "ent": "",
+    "focus": 37,
+    "scene": ""
+   },
+   "29": {
+    "ent": "",
+    "focus": 37,
+    "scene": "",
+    "play": false
+   },
+   "30": {
+    "ent": "",
+    "focus": 37,
+    "scene": ""
+   },
+   "31": {
+    "ent": "risker",
+    "focus": 37,
+    "scene": ""
+   },
+   "32": {
+    "ent": "risker",
+    "focus": 37,
+    "scene": ""
+   },
+   "33": {
+    "ent": "risker",
+    "focus": 37,
+    "scene": ""
+   },
+   "34": {
+    "ent": "risker",
+    "focus": 37,
+    "scene": ""
+   },
+   "35": {
+    "ent": "",
+    "focus": 37,
+    "scene": ""
+   },
+   "36": {
+    "ent": "",
+    "focus": 37,
+    "scene": ""
+   },
+   "37": {
+    "ent": "",
+    "focus": 37,
+    "scene": ""
+   },
+   "38": {
+    "ent": "",
+    "focus": 44,
+    "scene": ""
+   },
+   "39": {
+    "ent": "",
+    "focus": 44,
+    "scene": ""
+   },
+   "40": {
+    "ent": "mallory",
+    "focus": 44,
+    "scene": ""
+   },
+   "41": {
+    "ent": "mallory",
+    "focus": 44,
+    "scene": ""
+   },
+   "42": {
+    "ent": "mallory",
+    "focus": 44,
+    "scene": ""
+   },
+   "43": {
+    "ent": "mallory",
+    "focus": 44,
+    "scene": ""
+   },
+   "44": {
+    "ent": "mallory",
+    "focus": 44,
+    "scene": ""
+   },
+   "45": {
+    "ent": "mallory",
+    "focus": 46,
+    "scene": "",
+    "play": false
+   },
+   "46": {
+    "ent": "",
+    "focus": 46,
+    "scene": ""
+   },
+   "47": {
+    "ent": "mountain",
+    "focus": 52,
+    "scene": ""
+   },
+   "48": {
+    "ent": "",
+    "focus": 52,
+    "scene": "",
+    "play": false
+   },
+   "49": {
+    "ent": "",
+    "focus": 52,
+    "scene": ""
+   },
+   "50": {
+    "ent": "summit",
+    "focus": 52,
+    "scene": ""
+   },
+   "51": {
+    "ent": "summit",
+    "focus": 52,
+    "scene": ""
+   },
+   "52": {
+    "ent": "summit",
+    "focus": 52,
+    "scene": ""
+   }
+  },
+  "pins": {
+   "mountain": "Qomolangma",
+   "summit": "the top",
+   "mallory": "George Mallory",
+   "top2": "some climbers",
+   "fail3": "many",
+   "risker": "people"
+  },
+  "pick": [
+   "top2",
+   "fail3",
+   "risker",
+   "mallory"
+  ]
+ }
+}

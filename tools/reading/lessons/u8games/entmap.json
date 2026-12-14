@@ -1,0 +1,1800 @@
+{
+ "p1": {
+  "words": {
+   "0": {
+    "ent": "girl",
+    "focus": 2,
+    "play": 0
+   },
+   "1": {
+    "ent": "girl",
+    "focus": 2,
+    "play": 0
+   },
+   "2": {
+    "ent": "",
+    "focus": 2,
+    "play": false
+   },
+   "3": {
+    "ent": "",
+    "focus": 3,
+    "play": false
+   },
+   "4": {
+    "ent": "girl",
+    "focus": 4,
+    "play": false
+   },
+   "5": {
+    "ent": "",
+    "focus": 6,
+    "play": false
+   },
+   "6": {
+    "ent": "",
+    "focus": 6,
+    "play": false
+   },
+   "7": {
+    "ent": "girl",
+    "focus": 7,
+    "play": 3
+   },
+   "8": {
+    "ent": "girl",
+    "focus": 12,
+    "play": false,
+    "ground": "rings"
+   },
+   "9": {
+    "ent": "rings",
+    "focus": 12,
+    "play": false
+   },
+   "10": {
+    "ent": "rings",
+    "focus": 12,
+    "play": false
+   },
+   "11": {
+    "ent": "rings",
+    "focus": 12,
+    "play": false
+   },
+   "12": {
+    "ent": "rings",
+    "focus": 12,
+    "play": 9
+   },
+   "13": {
+    "ent": "",
+    "focus": 14,
+    "play": false
+   },
+   "14": {
+    "ent": "",
+    "focus": 14,
+    "play": false
+   },
+   "15": {
+    "ent": "girl",
+    "focus": 16,
+    "play": false
+   },
+   "16": {
+    "ent": "",
+    "focus": 19,
+    "play": false
+   },
+   "17": {
+    "ent": "",
+    "focus": 19,
+    "play": false
+   },
+   "18": {
+    "ent": "",
+    "focus": 19,
+    "play": false
+   },
+   "19": {
+    "ent": "",
+    "focus": 19,
+    "play": false
+   },
+   "20": {
+    "ent": "girl",
+    "focus": 21,
+    "play": false
+   },
+   "21": {
+    "ent": "",
+    "focus": 21,
+    "play": false
+   },
+   "22": {
+    "ent": "both",
+    "focus": 32,
+    "play": 24
+   },
+   "23": {
+    "ent": "both",
+    "focus": 32,
+    "play": 24
+   },
+   "24": {
+    "ent": "y2008",
+    "focus": 27,
+    "play": false
+   },
+   "25": {
+    "ent": "y2008",
+    "focus": 27,
+    "play": false
+   },
+   "26": {
+    "ent": "y2008",
+    "focus": 27,
+    "play": false
+   },
+   "27": {
+    "ent": "y2008",
+    "focus": 27,
+    "play": false
+   },
+   "28": {
+    "ent": "",
+    "focus": 28,
+    "play": false
+   },
+   "29": {
+    "ent": "y2022",
+    "focus": 32,
+    "play": false
+   },
+   "30": {
+    "ent": "y2022",
+    "focus": 32,
+    "play": false
+   },
+   "31": {
+    "ent": "y2022",
+    "focus": 32,
+    "play": false
+   },
+   "32": {
+    "ent": "y2022",
+    "focus": 32,
+    "play": false
+   },
+   "33": {
+    "ent": "both",
+    "focus": 35,
+    "play": false
+   },
+   "34": {
+    "ent": "",
+    "focus": 35,
+    "play": false
+   },
+   "35": {
+    "ent": "nest",
+    "focus": 35,
+    "play": 34
+   },
+   "36": {
+    "ent": "both",
+    "focus": 37,
+    "play": false,
+    "ground": "beijing"
+   },
+   "37": {
+    "ent": "beijing",
+    "focus": 37,
+    "play": false
+   },
+   "38": {
+    "ent": "first",
+    "focus": 39,
+    "play": 38
+   },
+   "39": {
+    "ent": "beijing",
+    "focus": 39,
+    "play": false
+   },
+   "40": {
+    "ent": "first",
+    "focus": 40,
+    "play": false
+   },
+   "41": {
+    "ent": "",
+    "focus": 42,
+    "play": false
+   },
+   "42": {
+    "ent": "seasons",
+    "focus": 49,
+    "play": 43
+   },
+   "43": {
+    "ent": "seasons",
+    "focus": 49,
+    "play": 43
+   },
+   "44": {
+    "ent": "y2008",
+    "focus": 49,
+    "play": false
+   },
+   "45": {
+    "ent": "y2008",
+    "focus": 49,
+    "play": false
+   },
+   "46": {
+    "ent": "",
+    "focus": 46,
+    "play": false
+   },
+   "47": {
+    "ent": "y2022",
+    "focus": 49,
+    "play": false
+   },
+   "48": {
+    "ent": "y2022",
+    "focus": 49,
+    "play": false
+   },
+   "49": {
+    "ent": "seasons",
+    "focus": 49,
+    "play": false
+   }
+  },
+  "pins": {
+   "girl": "I",
+   "rings": "event",
+   "y2008": "2008 Olympics",
+   "y2022": "2022 Olympics"
+  },
+  "pick": [
+   "girl",
+   "rings",
+   "y2008",
+   "y2022"
+  ]
+ },
+ "p2": {
+  "words": {
+   "0": {
+    "ent": "winter",
+    "focus": 7,
+    "play": false
+   },
+   "1": {
+    "ent": "winter",
+    "focus": 7,
+    "play": false
+   },
+   "2": {
+    "ent": "winter",
+    "focus": 7,
+    "play": false
+   },
+   "3": {
+    "ent": "winter",
+    "focus": 7,
+    "play": false
+   },
+   "4": {
+    "ent": "winter",
+    "focus": 7,
+    "play": false
+   },
+   "5": {
+    "ent": "winter",
+    "focus": 7,
+    "play": false
+   },
+   "6": {
+    "ent": "winter",
+    "focus": 7,
+    "play": false
+   },
+   "7": {
+    "ent": "winter",
+    "focus": 7,
+    "play": false
+   },
+   "8": {
+    "ent": "board",
+    "focus": 13,
+    "play": false
+   },
+   "9": {
+    "ent": "board",
+    "focus": 13,
+    "play": false
+   },
+   "10": {
+    "ent": "board",
+    "focus": 13,
+    "play": false,
+    "ground": "athletes"
+   },
+   "11": {
+    "ent": "board",
+    "focus": 13,
+    "play": 9
+   },
+   "12": {
+    "ent": "board",
+    "focus": 13,
+    "play": 9
+   },
+   "13": {
+    "ent": "athletes",
+    "focus": 14,
+    "play": false
+   },
+   "14": {
+    "ent": "queue",
+    "focus": 14,
+    "play": 9
+   },
+   "15": {
+    "ent": "",
+    "focus": 15,
+    "play": false
+   },
+   "16": {
+    "ent": "skater",
+    "focus": 17,
+    "play": 16
+   },
+   "17": {
+    "ent": "athletes",
+    "focus": 19,
+    "play": false,
+    "ground": "board"
+   },
+   "18": {
+    "ent": "board",
+    "focus": 19,
+    "play": 18
+   },
+   "19": {
+    "ent": "board",
+    "focus": 19,
+    "play": 18
+   },
+   "20": {
+    "ent": "board",
+    "focus": 24,
+    "play": false,
+    "ground": ""
+   },
+   "21": {
+    "ent": "board",
+    "focus": 24,
+    "play": 21
+   },
+   "22": {
+    "ent": "board",
+    "focus": 24,
+    "play": false
+   },
+   "23": {
+    "ent": "board",
+    "focus": 24,
+    "play": false
+   },
+   "24": {
+    "ent": "board",
+    "focus": 24,
+    "play": 21
+   },
+   "25": {
+    "ent": "",
+    "focus": 26,
+    "play": false
+   },
+   "26": {
+    "ent": "",
+    "focus": 26,
+    "play": false
+   },
+   "27": {
+    "ent": "",
+    "focus": 29,
+    "play": false
+   },
+   "28": {
+    "ent": "",
+    "focus": 29,
+    "play": false
+   },
+   "29": {
+    "ent": "",
+    "focus": 29,
+    "play": false
+   },
+   "30": {
+    "ent": "world",
+    "focus": 33,
+    "play": false
+   },
+   "31": {
+    "ent": "world",
+    "focus": 33,
+    "play": false
+   },
+   "32": {
+    "ent": "world",
+    "focus": 33,
+    "play": false
+   },
+   "33": {
+    "ent": "world",
+    "focus": 33,
+    "play": false
+   },
+   "34": {
+    "ent": "world",
+    "focus": 34,
+    "play": 30
+   },
+   "35": {
+    "ent": "contests",
+    "focus": 41,
+    "play": false
+   },
+   "36": {
+    "ent": "contests",
+    "focus": 41,
+    "play": false
+   },
+   "37": {
+    "ent": "skating",
+    "focus": 38,
+    "play": 37
+   },
+   "38": {
+    "ent": "skating",
+    "focus": 38,
+    "play": 37
+   },
+   "39": {
+    "ent": "",
+    "focus": 39,
+    "play": false
+   },
+   "40": {
+    "ent": "jumping",
+    "focus": 41,
+    "play": 40
+   },
+   "41": {
+    "ent": "jumping",
+    "focus": 41,
+    "play": 40
+   },
+   "42": {
+    "ent": "contests",
+    "focus": 42,
+    "play": false
+   },
+   "43": {
+    "ent": "girl",
+    "focus": 43,
+    "play": false
+   },
+   "44": {
+    "ent": "girl",
+    "focus": 47,
+    "play": false
+   },
+   "45": {
+    "ent": "freestyle",
+    "focus": 47,
+    "play": false
+   },
+   "46": {
+    "ent": "freestyle",
+    "focus": 47,
+    "play": 45
+   },
+   "47": {
+    "ent": "freestyle",
+    "focus": 47,
+    "play": 45
+   },
+   "48": {
+    "ent": "",
+    "focus": 51,
+    "play": false
+   },
+   "49": {
+    "ent": "",
+    "focus": 51,
+    "play": false,
+    "ground": ""
+   },
+   "50": {
+    "ent": "",
+    "focus": 51,
+    "play": false
+   },
+   "51": {
+    "ent": "",
+    "focus": 51,
+    "play": false
+   },
+   "52": {
+    "ent": "girl",
+    "focus": 52,
+    "play": false
+   },
+   "53": {
+    "ent": "girl",
+    "focus": 55,
+    "play": 53
+   },
+   "54": {
+    "ent": "girl",
+    "focus": 55,
+    "play": 53,
+    "ground": "hearts"
+   },
+   "55": {
+    "ent": "hearts",
+    "focus": 55,
+    "play": 53
+   },
+   "56": {
+    "ent": "girl",
+    "focus": 56,
+    "play": 53,
+    "ground": "athletes"
+   },
+   "57": {
+    "ent": "athletes",
+    "focus": 61,
+    "play": false
+   },
+   "58": {
+    "ent": "athletes",
+    "focus": 61,
+    "play": false
+   },
+   "59": {
+    "ent": "",
+    "focus": 59,
+    "play": false
+   },
+   "60": {
+    "ent": "athletes",
+    "focus": 61,
+    "play": false
+   },
+   "61": {
+    "ent": "athletes",
+    "focus": 61,
+    "play": false
+   },
+   "62": {
+    "ent": "girl",
+    "focus": 62,
+    "play": false
+   },
+   "63": {
+    "ent": "",
+    "focus": 63,
+    "play": false
+   },
+   "64": {
+    "ent": "girl",
+    "focus": 65,
+    "play": 62
+   },
+   "65": {
+    "ent": "girl",
+    "focus": 67,
+    "play": false
+   },
+   "66": {
+    "ent": "girl",
+    "focus": 67,
+    "play": false
+   },
+   "67": {
+    "ent": "girl",
+    "focus": 67,
+    "play": false
+   },
+   "68": {
+    "ent": "girl",
+    "focus": 70,
+    "play": false,
+    "ground": "mascot"
+   },
+   "69": {
+    "ent": "mascot",
+    "focus": 70,
+    "play": false
+   },
+   "70": {
+    "ent": "mascot",
+    "focus": 73,
+    "play": 69
+   },
+   "71": {
+    "ent": "mascot",
+    "focus": 73,
+    "play": 69
+   },
+   "72": {
+    "ent": "mascot",
+    "focus": 73,
+    "play": 69
+   },
+   "73": {
+    "ent": "mascot",
+    "focus": 73,
+    "play": 69
+   }
+  },
+  "pins": {
+   "girl": "I",
+   "skating": "skating",
+   "jumping": "jumping",
+   "freestyle": "freestyle",
+   "world": "world",
+   "mascot": "Bing Dwen Dwen"
+  },
+  "pick": [
+   "girl",
+   "skating",
+   "jumping",
+   "freestyle",
+   "world",
+   "mascot"
+  ]
+ },
+ "p3": {
+  "words": {
+   "0": {
+    "ent": "",
+    "focus": 0,
+    "scene": ""
+   },
+   "1": {
+    "ent": "girl",
+    "focus": 4,
+    "scene": ""
+   },
+   "2": {
+    "ent": "girl",
+    "focus": 4,
+    "scene": "",
+    "play": false
+   },
+   "3": {
+    "ent": "girl",
+    "focus": 4,
+    "scene": ""
+   },
+   "4": {
+    "ent": "girl",
+    "focus": 4,
+    "scene": "",
+    "play": false
+   },
+   "5": {
+    "ent": "ach3",
+    "focus": 7,
+    "scene": ""
+   },
+   "6": {
+    "ent": "ach3",
+    "focus": 7,
+    "scene": ""
+   },
+   "7": {
+    "ent": "ach3",
+    "focus": 7,
+    "scene": ""
+   },
+   "8": {
+    "ent": "summer",
+    "focus": 12,
+    "scene": ""
+   },
+   "9": {
+    "ent": "summer",
+    "focus": 12,
+    "scene": ""
+   },
+   "10": {
+    "ent": "summer",
+    "focus": 12,
+    "scene": ""
+   },
+   "11": {
+    "ent": "summer",
+    "focus": 12,
+    "scene": ""
+   },
+   "12": {
+    "ent": "summer",
+    "focus": 12,
+    "scene": ""
+   },
+   "13": {
+    "ent": "girl",
+    "focus": 16,
+    "scene": ""
+   },
+   "14": {
+    "ent": "girl",
+    "focus": 16,
+    "scene": "",
+    "play": 13
+   },
+   "15": {
+    "ent": "girl",
+    "focus": 16,
+    "scene": ""
+   },
+   "16": {
+    "ent": "girl",
+    "focus": 16,
+    "scene": ""
+   },
+   "17": {
+    "ent": "watchBolt",
+    "focus": 17,
+    "scene": ""
+   },
+   "18": {
+    "ent": "bolt",
+    "focus": 19,
+    "scene": ""
+   },
+   "19": {
+    "ent": "bolt",
+    "focus": 19,
+    "scene": ""
+   },
+   "20": {
+    "ent": "bolt",
+    "focus": 20,
+    "scene": "",
+    "play": 17
+   },
+   "21": {
+    "ent": "bolt",
+    "focus": 26,
+    "scene": ""
+   },
+   "22": {
+    "ent": "trail",
+    "focus": 22,
+    "scene": ""
+   },
+   "23": {
+    "ent": "trail",
+    "focus": 22,
+    "scene": "",
+    "play": 23,
+    "viz": "across"
+   },
+   "24": {
+    "ent": "line",
+    "focus": 22,
+    "scene": ""
+   },
+   "25": {
+    "ent": "line",
+    "focus": 22,
+    "scene": ""
+   },
+   "26": {
+    "ent": "line",
+    "focus": 22,
+    "scene": ""
+   },
+   "27": {
+    "ent": "track",
+    "focus": 27,
+    "scene": "",
+    "viz": "metres"
+   },
+   "28": {
+    "ent": "track",
+    "focus": 27,
+    "scene": "",
+    "viz": "metres"
+   },
+   "29": {
+    "ent": "track",
+    "focus": 27,
+    "scene": "",
+    "viz": "metres"
+   },
+   "30": {
+    "ent": "track",
+    "focus": 27,
+    "scene": "",
+    "viz": "metres"
+   },
+   "31": {
+    "ent": "bolt",
+    "focus": 33,
+    "scene": "",
+    "play": 31
+   },
+   "32": {
+    "ent": "record",
+    "focus": 33,
+    "scene": ""
+   },
+   "33": {
+    "ent": "record",
+    "focus": 33,
+    "scene": ""
+   },
+   "34": {
+    "ent": "record",
+    "focus": 33,
+    "scene": ""
+   },
+   "35": {
+    "ent": "record",
+    "focus": 33,
+    "scene": ""
+   },
+   "36": {
+    "ent": "shooting",
+    "focus": 40,
+    "scene": ""
+   },
+   "37": {
+    "ent": "girl",
+    "focus": 40,
+    "scene": ""
+   },
+   "38": {
+    "ent": "girl",
+    "focus": 40,
+    "scene": "",
+    "play": 36
+   },
+   "39": {
+    "ent": "drama",
+    "focus": 44,
+    "scene": ""
+   },
+   "40": {
+    "ent": "drama",
+    "focus": 44,
+    "scene": "",
+    "play": 40
+   },
+   "41": {
+    "ent": "shooting",
+    "focus": 41,
+    "scene": ""
+   },
+   "42": {
+    "ent": "shooting",
+    "focus": 41,
+    "scene": ""
+   },
+   "43": {
+    "ent": "shooting",
+    "focus": 41,
+    "scene": ""
+   },
+   "44": {
+    "ent": "shooting",
+    "focus": 41,
+    "scene": ""
+   },
+   "45": {
+    "ent": "duli",
+    "focus": 48,
+    "scene": ""
+   },
+   "46": {
+    "ent": "duli",
+    "focus": 48,
+    "scene": ""
+   },
+   "47": {
+    "ent": "duli",
+    "focus": 48,
+    "scene": "",
+    "play": 45
+   },
+   "48": {
+    "ent": "duli",
+    "focus": 50,
+    "scene": ""
+   },
+   "49": {
+    "ent": "medal",
+    "focus": 52,
+    "scene": ""
+   },
+   "50": {
+    "ent": "medal",
+    "focus": 52,
+    "scene": ""
+   },
+   "51": {
+    "ent": "medal",
+    "focus": 52,
+    "scene": ""
+   },
+   "52": {
+    "ent": "medal",
+    "focus": 52,
+    "scene": ""
+   },
+   "53": {
+    "ent": "medal",
+    "focus": 58,
+    "scene": "",
+    "play": 53,
+    "viz": "after",
+    "ground": "m2004"
+   },
+   "54": {
+    "ent": "m2004",
+    "focus": 58,
+    "scene": ""
+   },
+   "55": {
+    "ent": "m2004",
+    "focus": 58,
+    "scene": ""
+   },
+   "56": {
+    "ent": "m2004",
+    "focus": 58,
+    "scene": ""
+   },
+   "57": {
+    "ent": "m2004",
+    "focus": 58,
+    "scene": "",
+    "viz": "in2004"
+   },
+   "58": {
+    "ent": "m2004",
+    "focus": 58,
+    "scene": ""
+   },
+   "59": {
+    "ent": "champs",
+    "focus": 59,
+    "scene": ""
+   },
+   "60": {
+    "ent": "champs",
+    "focus": 61,
+    "scene": "",
+    "play": false
+   },
+   "61": {
+    "ent": "cfb",
+    "focus": 63,
+    "scene": ""
+   },
+   "62": {
+    "ent": "cfb",
+    "focus": 63,
+    "scene": "",
+    "play": 61
+   },
+   "63": {
+    "ent": "champs",
+    "focus": 63,
+    "scene": "",
+    "play": 63
+   }
+  },
+  "pins": {
+   "girl": "I · watched in wonder",
+   "ach3": "achievements",
+   "summer": "2008 Summer Olympics",
+   "bolt": "Usain Bolt · smiled",
+   "trail": "his way across",
+   "line": "finish line",
+   "track": "100 metres",
+   "record": "world record · 9.69",
+   "shooting": "shooting event",
+   "drama": "the drama · rank",
+   "duli": "Du Li · won",
+   "medal": "second gold medal · 2008",
+   "after": "after",
+   "m2004": "the first one · 2004",
+   "champs": "both · victories",
+   "cfb": "come-from-behind",
+   "watchBolt": "as · at the same time"
+  },
+  "pick": [
+   "girl",
+   "bolt",
+   "duli",
+   "line",
+   "track",
+   "record",
+   "ach3",
+   "medal",
+   "m2004",
+   "shooting"
+  ]
+ },
+ "p4": {
+  "words": {
+   "0": {
+    "ent": "both",
+    "focus": 2,
+    "play": 0
+   },
+   "1": {
+    "ent": "both",
+    "focus": 2,
+    "play": false
+   },
+   "2": {
+    "ent": "both",
+    "focus": 2,
+    "play": false
+   },
+   "3": {
+    "ent": "cranes",
+    "focus": 4,
+    "play": 3
+   },
+   "4": {
+    "ent": "cranes",
+    "focus": 4,
+    "play": 3
+   },
+   "5": {
+    "ent": "",
+    "focus": 6,
+    "play": false
+   },
+   "6": {
+    "ent": "",
+    "focus": 6,
+    "play": false
+   },
+   "7": {
+    "ent": "towers",
+    "focus": 9,
+    "play": 7
+   },
+   "8": {
+    "ent": "",
+    "focus": 9,
+    "play": false,
+    "ground": ""
+   },
+   "9": {
+    "ent": "beijing",
+    "focus": 9,
+    "play": false
+   },
+   "10": {
+    "ent": "both",
+    "focus": 11,
+    "play": false
+   },
+   "11": {
+    "ent": "both",
+    "focus": 11,
+    "play": false
+   },
+   "12": {
+    "ent": "cnflag",
+    "focus": 17,
+    "play": 13
+   },
+   "13": {
+    "ent": "cnflag",
+    "focus": 17,
+    "play": false
+   },
+   "14": {
+    "ent": "cnflag",
+    "focus": 17,
+    "play": 13
+   },
+   "15": {
+    "ent": "",
+    "focus": 17,
+    "play": false,
+    "ground": ""
+   },
+   "16": {
+    "ent": "",
+    "focus": 17,
+    "play": false
+   },
+   "17": {
+    "ent": "",
+    "focus": 19,
+    "play": false
+   },
+   "18": {
+    "ent": "",
+    "focus": 19,
+    "play": false
+   },
+   "19": {
+    "ent": "",
+    "focus": 19,
+    "play": false
+   },
+   "20": {
+    "ent": "achieve",
+    "focus": 23,
+    "play": false,
+    "ground": "stage"
+   },
+   "21": {
+    "ent": "stage",
+    "focus": 23,
+    "play": false
+   },
+   "22": {
+    "ent": "flags",
+    "focus": 23,
+    "play": false
+   },
+   "23": {
+    "ent": "stage",
+    "focus": 23,
+    "play": false
+   },
+   "24": {
+    "ent": "cnflag",
+    "focus": 26,
+    "play": false
+   },
+   "25": {
+    "ent": "achieve",
+    "focus": 26,
+    "play": false
+   },
+   "26": {
+    "ent": "achieve",
+    "focus": 26,
+    "play": false
+   },
+   "27": {
+    "ent": "",
+    "focus": 28,
+    "play": false
+   },
+   "28": {
+    "ent": "flags",
+    "focus": 30,
+    "play": 28
+   },
+   "29": {
+    "ent": "flags",
+    "focus": 30,
+    "play": 28
+   },
+   "30": {
+    "ent": "flags",
+    "focus": 30,
+    "play": 28
+   },
+   "31": {
+    "ent": "helpers",
+    "focus": 38,
+    "play": false,
+    "ground": "both"
+   },
+   "32": {
+    "ent": "both",
+    "focus": 33,
+    "play": false
+   },
+   "33": {
+    "ent": "both",
+    "focus": 33,
+    "play": false
+   },
+   "34": {
+    "ent": "volunteers",
+    "focus": 35,
+    "play": false
+   },
+   "35": {
+    "ent": "volunteers",
+    "focus": 35,
+    "play": false
+   },
+   "36": {
+    "ent": "",
+    "focus": 36,
+    "play": false
+   },
+   "37": {
+    "ent": "citizens",
+    "focus": 37,
+    "play": false
+   },
+   "38": {
+    "ent": "helpers",
+    "focus": 39,
+    "play": 38
+   },
+   "39": {
+    "ent": "helpers",
+    "focus": 39,
+    "play": 38
+   },
+   "40": {
+    "ent": "helpers",
+    "focus": 41,
+    "play": false
+   },
+   "41": {
+    "ent": "helpers",
+    "focus": 43,
+    "play": false
+   },
+   "42": {
+    "ent": "helpers",
+    "focus": 43,
+    "play": false,
+    "ground": "badges"
+   },
+   "43": {
+    "ent": "badges",
+    "focus": 43,
+    "play": false
+   },
+   "44": {
+    "ent": "",
+    "focus": 47,
+    "play": false
+   },
+   "45": {
+    "ent": "",
+    "focus": 47,
+    "play": false
+   },
+   "46": {
+    "ent": "",
+    "focus": 47,
+    "play": false
+   },
+   "47": {
+    "ent": "",
+    "focus": 47,
+    "play": false
+   },
+   "48": {
+    "ent": "guests",
+    "focus": 52,
+    "play": false
+   },
+   "49": {
+    "ent": "guests",
+    "focus": 52,
+    "play": false,
+    "ground": "flags"
+   },
+   "50": {
+    "ent": "guests",
+    "focus": 52,
+    "play": false,
+    "ground": "flags"
+   },
+   "51": {
+    "ent": "flags",
+    "focus": 52,
+    "play": false
+   },
+   "52": {
+    "ent": "flags",
+    "focus": 52,
+    "play": false
+   },
+   "53": {
+    "ent": "guests",
+    "focus": 56,
+    "play": false
+   },
+   "54": {
+    "ent": "guests",
+    "focus": 56,
+    "play": false
+   },
+   "55": {
+    "ent": "guests",
+    "focus": 56,
+    "play": 53
+   },
+   "56": {
+    "ent": "guests",
+    "focus": 56,
+    "play": 53
+   }
+  },
+  "pins": {
+   "volunteers": "volunteers",
+   "citizens": "citizens",
+   "guests": "people"
+  },
+  "pick": [
+   "volunteers",
+   "citizens",
+   "guests",
+   "cnflag"
+  ]
+ },
+ "p5": {
+  "words": {
+   "0": {
+    "ent": "caul",
+    "focus": 4,
+    "play": false
+   },
+   "1": {
+    "ent": "caul",
+    "focus": 4,
+    "play": false,
+    "ground": ""
+   },
+   "2": {
+    "ent": "caul",
+    "focus": 4,
+    "play": false
+   },
+   "3": {
+    "ent": "caul",
+    "focus": 4,
+    "play": false
+   },
+   "4": {
+    "ent": "caul",
+    "focus": 4,
+    "play": false
+   },
+   "5": {
+    "ent": "bridge",
+    "focus": 8,
+    "play": 5
+   },
+   "6": {
+    "ent": "bridge",
+    "focus": 8,
+    "play": 5
+   },
+   "7": {
+    "ent": "bridge",
+    "focus": 8,
+    "play": 5,
+    "ground": "countries"
+   },
+   "8": {
+    "ent": "countries",
+    "focus": 8,
+    "play": false
+   },
+   "9": {
+    "ent": "",
+    "focus": 9,
+    "play": false
+   },
+   "10": {
+    "ent": "friends",
+    "focus": 13,
+    "play": 10
+   },
+   "11": {
+    "ent": "friends",
+    "focus": 13,
+    "play": 10
+   },
+   "12": {
+    "ent": "friends",
+    "focus": 13,
+    "play": 10,
+    "ground": ""
+   },
+   "13": {
+    "ent": "friends",
+    "focus": 13,
+    "play": false
+   },
+   "14": {
+    "ent": "",
+    "focus": 15,
+    "play": false
+   },
+   "15": {
+    "ent": "",
+    "focus": 15,
+    "play": false
+   },
+   "16": {
+    "ent": "caul",
+    "focus": 18,
+    "play": false,
+    "ground": ""
+   },
+   "17": {
+    "ent": "caul",
+    "focus": 18,
+    "play": false
+   },
+   "18": {
+    "ent": "caul",
+    "focus": 18,
+    "play": false
+   },
+   "19": {
+    "ent": "",
+    "focus": 20,
+    "play": false
+   },
+   "20": {
+    "ent": "",
+    "focus": 20,
+    "play": false
+   },
+   "21": {
+    "ent": "joining",
+    "focus": 24,
+    "play": 21
+   },
+   "22": {
+    "ent": "joining",
+    "focus": 24,
+    "play": 21
+   },
+   "23": {
+    "ent": "joining",
+    "focus": 24,
+    "play": 21,
+    "ground": ""
+   },
+   "24": {
+    "ent": "joining",
+    "focus": 24,
+    "play": false
+   },
+   "25": {
+    "ent": "",
+    "focus": 26,
+    "play": false
+   },
+   "26": {
+    "ent": "caul",
+    "focus": 28,
+    "play": 26
+   },
+   "27": {
+    "ent": "caul",
+    "focus": 29,
+    "play": false
+   },
+   "28": {
+    "ent": "caul",
+    "focus": 29,
+    "play": false
+   },
+   "29": {
+    "ent": "caul",
+    "focus": 29,
+    "play": 26
+   },
+   "30": {
+    "ent": "",
+    "focus": 31,
+    "play": false
+   },
+   "31": {
+    "ent": "",
+    "focus": 31,
+    "play": false
+   },
+   "32": {
+    "ent": "people",
+    "focus": 36,
+    "play": 32
+   },
+   "33": {
+    "ent": "people",
+    "focus": 36,
+    "play": false
+   },
+   "34": {
+    "ent": "people",
+    "focus": 36,
+    "play": 32
+   },
+   "35": {
+    "ent": "people",
+    "focus": 38,
+    "play": false,
+    "ground": "doves"
+   },
+   "36": {
+    "ent": "doves",
+    "focus": 38,
+    "play": 36
+   },
+   "37": {
+    "ent": "",
+    "focus": 37,
+    "play": false
+   },
+   "38": {
+    "ent": "people",
+    "focus": 38,
+    "play": 38
+   },
+   "39": {
+    "ent": "",
+    "focus": 39,
+    "play": false
+   },
+   "40": {
+    "ent": "",
+    "focus": 41,
+    "play": false
+   },
+   "41": {
+    "ent": "mottos",
+    "focus": 60,
+    "play": 45
+   },
+   "42": {
+    "ent": "mottos",
+    "focus": 60,
+    "play": false,
+    "ground": ""
+   },
+   "43": {
+    "ent": "mottos",
+    "focus": 60,
+    "play": false
+   },
+   "44": {
+    "ent": "motto1",
+    "focus": 49,
+    "play": false
+   },
+   "45": {
+    "ent": "motto1",
+    "focus": 49,
+    "play": false
+   },
+   "46": {
+    "ent": "motto1",
+    "focus": 49,
+    "play": false,
+    "ground": ""
+   },
+   "47": {
+    "ent": "motto1",
+    "focus": 53,
+    "play": false
+   },
+   "48": {
+    "ent": "motto1",
+    "focus": 53,
+    "play": false
+   },
+   "49": {
+    "ent": "motto1",
+    "focus": 53,
+    "play": false
+   },
+   "50": {
+    "ent": "motto1",
+    "focus": 53,
+    "play": false
+   },
+   "51": {
+    "ent": "motto1",
+    "focus": 53,
+    "play": false
+   },
+   "52": {
+    "ent": "motto1",
+    "focus": 53,
+    "play": false
+   },
+   "53": {
+    "ent": "motto1",
+    "focus": 53,
+    "play": false
+   },
+   "54": {
+    "ent": "",
+    "focus": 54,
+    "play": false
+   },
+   "55": {
+    "ent": "motto2",
+    "focus": 60,
+    "play": false
+   },
+   "56": {
+    "ent": "motto2",
+    "focus": 60,
+    "play": false
+   },
+   "57": {
+    "ent": "motto2",
+    "focus": 60,
+    "play": false,
+    "ground": ""
+   },
+   "58": {
+    "ent": "motto2",
+    "focus": 65,
+    "play": false
+   },
+   "59": {
+    "ent": "motto2",
+    "focus": 65,
+    "play": false
+   },
+   "60": {
+    "ent": "motto2",
+    "focus": 65,
+    "play": false
+   },
+   "61": {
+    "ent": "motto2",
+    "focus": 65,
+    "play": false
+   },
+   "62": {
+    "ent": "",
+    "focus": 65,
+    "play": false,
+    "ground": ""
+   },
+   "63": {
+    "ent": "motto2",
+    "focus": 65,
+    "play": false
+   },
+   "64": {
+    "ent": "motto2",
+    "focus": 65,
+    "play": false
+   },
+   "65": {
+    "ent": "motto2",
+    "focus": 65,
+    "play": false
+   },
+   "66": {
+    "ent": "mottos",
+    "focus": 67,
+    "play": false
+   },
+   "67": {
+    "ent": "mottos",
+    "focus": 67,
+    "play": false
+   },
+   "68": {
+    "ent": "heart",
+    "focus": 70,
+    "play": 68
+   },
+   "69": {
+    "ent": "heart",
+    "focus": 70,
+    "play": false
+   },
+   "70": {
+    "ent": "heart",
+    "focus": 70,
+    "play": false
+   },
+   "71": {
+    "ent": "heart",
+    "focus": 72,
+    "play": false
+   },
+   "72": {
+    "ent": "heart",
+    "focus": 72,
+    "play": false
+   },
+   "73": {
+    "ent": "",
+    "focus": 73,
+    "play": false
+   },
+   "74": {
+    "ent": "girl",
+    "focus": 75,
+    "play": false
+   },
+   "75": {
+    "ent": "",
+    "focus": 75,
+    "play": false
+   },
+   "76": {
+    "ent": "mottos",
+    "focus": 77,
+    "play": false
+   },
+   "77": {
+    "ent": "hearts",
+    "focus": 77,
+    "play": 74
+   },
+   "78": {
+    "ent": "",
+    "focus": 77,
+    "play": false
+   },
+   "79": {
+    "ent": "girl",
+    "focus": 82,
+    "play": 79
+   },
+   "80": {
+    "ent": "",
+    "focus": 82,
+    "play": false
+   },
+   "81": {
+    "ent": "",
+    "focus": 82,
+    "play": false,
+    "ground": ""
+   },
+   "82": {
+    "ent": "",
+    "focus": 82,
+    "play": false
+   }
+  },
+  "pins": {
+   "bridge": "bridges",
+   "countries": "countries",
+   "people": "people",
+   "motto1": "motto",
+   "motto2": "motto",
+   "heart": "heart",
+   "friends": "people",
+   "joining": "people"
+  },
+  "pick": [
+   "bridge",
+   "countries",
+   "people",
+   "motto1",
+   "motto2",
+   "heart",
+   "friends",
+   "joining"
+  ]
+ }
+}

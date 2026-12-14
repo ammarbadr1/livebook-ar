@@ -1,0 +1,5028 @@
+{
+ "p1": {
+  "0": {
+   "w": "To",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/tə/",
+   "mean": "对……来说",
+   "se": "介词",
+   "lk": [
+    [
+     2,
+     "object of prep · 介词宾语",
+     "most people"
+    ]
+   ],
+   "ch": "to most people 对大多数人来说"
+  },
+  "1": {
+   "w": "most",
+   "pos": "det",
+   "posL": "Determiner · 限定词",
+   "ipa": "/məʊst/",
+   "mean": "大多数的",
+   "se": "定语",
+   "lk": [
+    [
+     2,
+     "noun · 名词"
+    ]
+   ],
+   "ch": "most people 大多数人"
+  },
+  "2": {
+   "w": "people,",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 名词复数",
+   "ipa": "/ˈpiːpl/",
+   "mean": "人们",
+   "se": "介词宾语",
+   "lk": [
+    [
+     0,
+     "preposition · 介词"
+    ]
+   ],
+   "wb": "person 的复数（不规则）"
+  },
+  "3": {
+   "w": "Mount",
+   "pos": "noun",
+   "posL": "Proper Noun (Name) · 专有名词（山名）",
+   "ipa": "/maʊnt ˈtʃəʊməʊˌlɑːŋmə/",
+   "mean": "珠穆朗玛峰",
+   "se": "主语",
+   "lk": [
+    [
+     5,
+     "linking verb · 谓语"
+    ],
+    [
+     6,
+     "complement · 表语",
+     "one of the greatest wonders"
+    ]
+   ],
+   "wb": "Mount + 山名 = ……山（峰），首字母大写",
+   "grp": [
+    3,
+    4
+   ],
+   "head": "Mount Qomolangma"
+  },
+  "4": {
+   "w": "Qomolangma",
+   "pos": "noun",
+   "posL": "Proper Noun (Name) · 专有名词（山名）",
+   "ipa": "/maʊnt ˈtʃəʊməʊˌlɑːŋmə/",
+   "mean": "珠穆朗玛峰",
+   "se": "主语",
+   "lk": [
+    [
+     5,
+     "linking verb · 谓语"
+    ],
+    [
+     6,
+     "complement · 表语",
+     "one of the greatest wonders"
+    ]
+   ],
+   "wb": "Mount + 山名 = ……山（峰），首字母大写",
+   "grp": [
+    3,
+    4
+   ],
+   "head": "Mount Qomolangma"
+  },
+  "5": {
+   "w": "is",
+   "pos": "verb",
+   "posL": "Linking Verb · 系动词",
+   "ipa": "/ɪz/",
+   "mean": "是",
+   "se": "谓语",
+   "lk": [
+    [
+     4,
+     "subject · 主语",
+     "Mount Qomolangma"
+    ],
+    [
+     6,
+     "complement · 表语",
+     "one of the greatest wonders"
+    ]
+   ]
+  },
+  "6": {
+   "w": "one",
+   "pos": "pron",
+   "posL": "Pronoun · 代词",
+   "ipa": "/wʌn/",
+   "mean": "（……之）一",
+   "se": "表语",
+   "lk": [
+    [
+     10,
+     "noun · 名词"
+    ]
+   ],
+   "ch": "one of + the + 最高级 + 复数名词 最……的……之一"
+  },
+  "7": {
+   "w": "of",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/əv/",
+   "mean": "……当中的",
+   "se": "介词",
+   "lk": [
+    [
+     10,
+     "object of prep · 介词宾语",
+     "the greatest wonders"
+    ]
+   ],
+   "ch": "one of …… ……之一"
+  },
+  "8": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Article · 冠词",
+   "ipa": "/ðə/",
+   "mean": "（最高级前面用 the）",
+   "se": "限定词",
+   "lk": [
+    [
+     9,
+     "superlative · 定语"
+    ]
+   ],
+   "ch": "the + 最高级"
+  },
+  "9": {
+   "w": "greatest",
+   "pos": "adj",
+   "posL": "Adjective (Superlative) · 形容词最高级",
+   "ipa": "/ˈɡreɪtɪst/",
+   "mean": "最了不起的；最伟大的",
+   "se": "定语",
+   "lk": [
+    [
+     10,
+     "noun · 名词"
+    ]
+   ],
+   "ch": "the greatest wonders 最了不起的奇观",
+   "wb": "great → greater → greatest"
+  },
+  "10": {
+   "w": "wonders",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 名词复数",
+   "ipa": "/ˈwʌndəz/",
+   "mean": "奇观",
+   "se": "介词宾语",
+   "lk": [
+    [
+     9,
+     "adjective · 定语"
+    ],
+    [
+     7,
+     "preposition · 介词"
+    ]
+   ],
+   "wb": "wonder 的复数；wonder 作动词是“想知道”"
+  },
+  "11": {
+   "w": "of",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/əv/",
+   "mean": "……的",
+   "se": "介词",
+   "lk": [
+    [
+     13,
+     "object of prep · 介词宾语",
+     "the world"
+    ]
+   ],
+   "ch": "of the world 世界上的"
+  },
+  "12": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Article · 冠词",
+   "ipa": "/ðə/",
+   "mean": "（特指）这；那",
+   "se": "限定词",
+   "lk": [
+    [
+     13,
+     "noun · 名词"
+    ]
+   ]
+  },
+  "13": {
+   "w": "world.",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/wɜːld/",
+   "mean": "世界",
+   "se": "介词宾语",
+   "lk": [
+    [
+     11,
+     "preposition · 介词"
+    ]
+   ],
+   "ch": "the wonders of the world 世界奇观"
+  },
+  "14": {
+   "w": "On",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/ɒn/",
+   "mean": "在……上",
+   "se": "介词",
+   "lk": [
+    [
+     17,
+     "object of prep · 介词宾语",
+     "the highest place"
+    ]
+   ]
+  },
+  "15": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Article · 冠词",
+   "ipa": "/ðə/",
+   "mean": "（最高级前面用 the）",
+   "se": "限定词",
+   "lk": [
+    [
+     16,
+     "superlative · 定语"
+    ]
+   ],
+   "ch": "the + 最高级"
+  },
+  "16": {
+   "w": "highest",
+   "pos": "adj",
+   "posL": "Adjective (Superlative) · 形容词最高级",
+   "ipa": "/ˈhaɪɪst/",
+   "mean": "最高的",
+   "se": "定语",
+   "lk": [
+    [
+     17,
+     "noun · 名词"
+    ]
+   ],
+   "ch": "the highest place 最高的地方",
+   "wb": "high → higher → highest"
+  },
+  "17": {
+   "w": "place",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/pleɪs/",
+   "mean": "地方",
+   "se": "介词宾语",
+   "lk": [
+    [
+     16,
+     "adjective · 定语"
+    ],
+    [
+     14,
+     "preposition · 介词"
+    ]
+   ]
+  },
+  "18": {
+   "w": "on",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/ɒn/",
+   "mean": "在（地球）上",
+   "se": "介词",
+   "lk": [
+    [
+     19,
+     "object of prep · 介词宾语"
+    ]
+   ],
+   "ch": "on earth 在地球上；在世界上"
+  },
+  "19": {
+   "w": "earth,",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/ɜːθ/",
+   "mean": "地球",
+   "se": "介词宾语",
+   "lk": [
+    [
+     18,
+     "preposition · 介词"
+    ]
+   ],
+   "ch": "on earth 在地球上"
+  },
+  "20": {
+   "w": "you",
+   "pos": "pron",
+   "posL": "Pronoun · 代词",
+   "ipa": "/juː/",
+   "mean": "你（泛指任何一个人）",
+   "se": "主语",
+   "lk": [
+    [
+     22,
+     "verb · 谓语",
+     "will feel"
+    ]
+   ]
+  },
+  "21": {
+   "w": "will",
+   "pos": "verb",
+   "posL": "Auxiliary Verb · 助动词",
+   "ipa": "/wɪl/",
+   "mean": "将会",
+   "se": "助动词",
+   "lk": [
+    [
+     22,
+     "verb · 谓语"
+    ]
+   ],
+   "ch": "will + 动词原形：将会……"
+  },
+  "22": {
+   "w": "feel",
+   "pos": "verb",
+   "posL": "Verb (Base) · 动词原形",
+   "ipa": "/fiːl/",
+   "mean": "感觉；觉得",
+   "se": "谓语",
+   "lk": [
+    [
+     20,
+     "subject · 主语"
+    ],
+    [
+     23,
+     "conjunction · 连词"
+    ]
+   ],
+   "ch": "feel like 觉得好像"
+  },
+  "23": {
+   "w": "like",
+   "pos": "conj",
+   "posL": "Conjunction · 连词",
+   "ipa": "/laɪk/",
+   "mean": "好像；仿佛",
+   "se": "连词",
+   "lk": [
+    [
+     22,
+     "verb · 谓语"
+    ],
+    [
+     30,
+     "clause · 表语从句",
+     "you are able to touch the sky"
+    ]
+   ],
+   "ch": "feel like + 句子 觉得好像……"
+  },
+  "24": {
+   "w": "you",
+   "pos": "pron",
+   "posL": "Pronoun · 代词",
+   "ipa": "/juː/",
+   "mean": "你（泛指）",
+   "se": "主语",
+   "lk": [
+    [
+     25,
+     "linking verb · 谓语",
+     "are able to"
+    ]
+   ]
+  },
+  "25": {
+   "w": "are",
+   "pos": "verb",
+   "posL": "Linking Verb · 系动词",
+   "ipa": "/ɑː/",
+   "mean": "是",
+   "se": "谓语",
+   "lk": [
+    [
+     24,
+     "subject · 主语"
+    ],
+    [
+     26,
+     "adjective · 谓语"
+    ]
+   ],
+   "ch": "be able to do 能够做"
+  },
+  "26": {
+   "w": "able",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/ˈeɪbl/",
+   "mean": "能够的",
+   "se": "谓语",
+   "lk": [
+    [
+     25,
+     "linking verb · 谓语"
+    ],
+    [
+     28,
+     "verb · 谓语"
+    ]
+   ],
+   "ch": "be able to do 能够做（和 can 意思相近）"
+  },
+  "27": {
+   "w": "to",
+   "pos": "det",
+   "posL": "Infinitive Marker · 不定式符号",
+   "ipa": "/tə/",
+   "mean": "（不定式符号，后面跟动词原形）",
+   "se": "不定式符号",
+   "lk": [
+    [
+     28,
+     "verb · 动词原形"
+    ]
+   ]
+  },
+  "28": {
+   "w": "touch",
+   "pos": "verb",
+   "posL": "Verb (Base) · 动词原形",
+   "ipa": "/tʌtʃ/",
+   "mean": "触摸；摸到",
+   "se": "谓语",
+   "lk": [
+    [
+     26,
+     "be able to · 谓语"
+    ],
+    [
+     30,
+     "object · 宾语",
+     "the sky"
+    ]
+   ],
+   "ch": "touch the sky 摸到天"
+  },
+  "29": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Article · 冠词",
+   "ipa": "/ðə/",
+   "mean": "（特指）这；那",
+   "se": "限定词",
+   "lk": [
+    [
+     30,
+     "noun · 名词"
+    ]
+   ]
+  },
+  "30": {
+   "w": "sky.",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/skaɪ/",
+   "mean": "天空",
+   "se": "宾语",
+   "lk": [
+    [
+     28,
+     "verb · 谓语"
+    ]
+   ]
+  },
+  "31": {
+   "w": "But",
+   "pos": "conj",
+   "posL": "Conjunction · 连词",
+   "ipa": "/bʌt/",
+   "mean": "但是",
+   "se": "连词",
+   "lk": [
+    [
+     36,
+     "verb · 谓语"
+    ]
+   ]
+  },
+  "32": {
+   "w": "only",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/ˈəʊnli/",
+   "mean": "只有；仅仅",
+   "se": "状语",
+   "lk": [
+    [
+     35,
+     "noun · 主语",
+     "the best climbers"
+    ]
+   ],
+   "ch": "only + 名词：只有……"
+  },
+  "33": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Article · 冠词",
+   "ipa": "/ðə/",
+   "mean": "（最高级前面用 the）",
+   "se": "限定词",
+   "lk": [
+    [
+     34,
+     "superlative · 定语"
+    ]
+   ],
+   "ch": "the + 最高级"
+  },
+  "34": {
+   "w": "best",
+   "pos": "adj",
+   "posL": "Adjective (Superlative) · 形容词最高级",
+   "ipa": "/best/",
+   "mean": "最好的；最优秀的",
+   "se": "定语",
+   "lk": [
+    [
+     35,
+     "noun · 名词"
+    ]
+   ],
+   "ch": "the best climbers 最优秀的登山者",
+   "wb": "good → better → best（不规则）"
+  },
+  "35": {
+   "w": "climbers",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 名词复数",
+   "ipa": "/ˈklaɪməz/",
+   "mean": "登山者",
+   "se": "主语",
+   "lk": [
+    [
+     34,
+     "adjective · 定语"
+    ],
+    [
+     36,
+     "verb · 谓语"
+    ]
+   ],
+   "wb": "climb（攀登）+ -er（人）→ climber，b 不发音"
+  },
+  "36": {
+   "w": "reach",
+   "pos": "verb",
+   "posL": "Verb (Base) · 动词原形",
+   "ipa": "/riːtʃ/",
+   "mean": "到达",
+   "se": "谓语",
+   "lk": [
+    [
+     35,
+     "subject · 主语"
+    ],
+    [
+     38,
+     "object · 宾语",
+     "the top"
+    ]
+   ],
+   "ch": "reach the top 到达顶峰"
+  },
+  "37": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Article · 冠词",
+   "ipa": "/ðə/",
+   "mean": "（特指）这；那",
+   "se": "限定词",
+   "lk": [
+    [
+     38,
+     "noun · 名词"
+    ]
+   ]
+  },
+  "38": {
+   "w": "top,",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/tɒp/",
+   "mean": "顶部；顶峰",
+   "se": "宾语",
+   "lk": [
+    [
+     36,
+     "verb · 谓语"
+    ]
+   ],
+   "ch": "the top of …… ……的顶部"
+  },
+  "39": {
+   "w": "and",
+   "pos": "conj",
+   "posL": "Conjunction · 连词",
+   "ipa": "/ənd/",
+   "mean": "而且",
+   "se": "连词",
+   "lk": [
+    [
+     41,
+     "linking verb · 谓语"
+    ]
+   ]
+  },
+  "40": {
+   "w": "that",
+   "pos": "pron",
+   "posL": "Pronoun · 代词",
+   "ipa": "/ðæt/",
+   "mean": "那（指“登顶”这件事）",
+   "se": "主语",
+   "lk": [
+    [
+     41,
+     "linking verb · 谓语"
+    ]
+   ]
+  },
+  "41": {
+   "w": "is",
+   "pos": "verb",
+   "posL": "Linking Verb · 系动词",
+   "ipa": "/ɪz/",
+   "mean": "是",
+   "se": "谓语",
+   "lk": [
+    [
+     40,
+     "subject · 主语"
+    ],
+    [
+     43,
+     "conjunction · 连词"
+    ]
+   ]
+  },
+  "42": {
+   "w": "only",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/ˈəʊnli/",
+   "mean": "只；仅仅",
+   "se": "状语",
+   "lk": [
+    [
+     43,
+     "conjunction · 连词"
+    ]
+   ],
+   "ch": "only if 只有在……的时候"
+  },
+  "43": {
+   "w": "if",
+   "pos": "conj",
+   "posL": "Conjunction · 连词",
+   "ipa": "/ɪf/",
+   "mean": "如果",
+   "se": "连词",
+   "lk": [
+    [
+     45,
+     "verb · 谓语"
+    ]
+   ],
+   "ch": "only if 只有……才"
+  },
+  "44": {
+   "w": "they",
+   "pos": "pron",
+   "posL": "Pronoun · 代词",
+   "ipa": "/ðeɪ/",
+   "mean": "他们（指最优秀的登山者）",
+   "se": "主语",
+   "lk": [
+    [
+     35,
+     "refers to · 指代",
+     "the best climbers"
+    ],
+    [
+     45,
+     "verb · 谓语"
+    ]
+   ]
+  },
+  "45": {
+   "w": "survive",
+   "pos": "verb",
+   "posL": "Verb (Base) · 动词原形",
+   "ipa": "/səˈvaɪv/",
+   "mean": "挺过；在……中活下来",
+   "se": "谓语",
+   "lk": [
+    [
+     44,
+     "subject · 主语"
+    ],
+    [
+     48,
+     "object · 宾语",
+     "the terrible conditions"
+    ]
+   ],
+   "wb": "survive 后面直接接宾语：survive the conditions"
+  },
+  "46": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Article · 冠词",
+   "ipa": "/ðə/",
+   "mean": "（特指）这；那",
+   "se": "限定词",
+   "lk": [
+    [
+     48,
+     "noun · 名词",
+     "terrible conditions"
+    ]
+   ]
+  },
+  "47": {
+   "w": "terrible",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/ˈterəbl/",
+   "mean": "恶劣的；糟糕的",
+   "se": "定语",
+   "lk": [
+    [
+     48,
+     "noun · 名词"
+    ]
+   ]
+  },
+  "48": {
+   "w": "conditions",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 名词复数",
+   "ipa": "/kənˈdɪʃnz/",
+   "mean": "环境；条件",
+   "se": "宾语",
+   "lk": [
+    [
+     47,
+     "adjective · 定语"
+    ],
+    [
+     45,
+     "verb · 谓语"
+    ]
+   ],
+   "wb": "condition 的复数；指“环境”时常用复数"
+  },
+  "49": {
+   "w": "first.",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/fɜːst/",
+   "mean": "首先；先",
+   "se": "状语",
+   "lk": [
+    [
+     45,
+     "verb · 谓语"
+    ]
+   ]
+  },
+  "50": {
+   "w": "On",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/ɒn/",
+   "mean": "在……上",
+   "se": "介词",
+   "lk": [
+    [
+     52,
+     "object of prep · 介词宾语",
+     "the mountain"
+    ]
+   ]
+  },
+  "51": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Article · 冠词",
+   "ipa": "/ðə/",
+   "mean": "（特指）这；那",
+   "se": "限定词",
+   "lk": [
+    [
+     52,
+     "noun · 名词"
+    ]
+   ]
+  },
+  "52": {
+   "w": "mountain,",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/ˈmaʊntən/",
+   "mean": "山",
+   "se": "介词宾语",
+   "lk": [
+    [
+     50,
+     "preposition · 介词"
+    ]
+   ]
+  },
+  "53": {
+   "w": "temperatures",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 名词复数",
+   "ipa": "/ˈtemprətʃəz/",
+   "mean": "气温",
+   "se": "主语",
+   "lk": [
+    [
+     55,
+     "verb · 谓语",
+     "can fall"
+    ]
+   ],
+   "wb": "temperature 的复数"
+  },
+  "54": {
+   "w": "can",
+   "pos": "verb",
+   "posL": "Modal Verb · 情态动词",
+   "ipa": "/kæn/",
+   "mean": "可能（会）",
+   "se": "情态动词",
+   "lk": [
+    [
+     55,
+     "verb · 谓语"
+    ]
+   ],
+   "ch": "can 表示可能性"
+  },
+  "55": {
+   "w": "fall",
+   "pos": "verb",
+   "posL": "Verb (Base) · 动词原形",
+   "ipa": "/fɔːl/",
+   "mean": "下降；降低",
+   "se": "谓语",
+   "lk": [
+    [
+     53,
+     "subject · 主语"
+    ],
+    [
+     56,
+     "preposition · 介词"
+    ]
+   ],
+   "ch": "fall to …… 降到……"
+  },
+  "56": {
+   "w": "to",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/tə/",
+   "mean": "到（某个数）",
+   "se": "介词",
+   "lk": [
+    [
+     58,
+     "object of prep · 介词宾语",
+     "–30 degrees"
+    ]
+   ],
+   "ch": "fall to –30 degrees 降到零下 30 度"
+  },
+  "57": {
+   "w": "–30",
+   "pos": "num",
+   "posL": "Number · 数词",
+   "ipa": "minus thirty /ˈmaɪnəs ˈθɜːti/",
+   "mean": "零下 30",
+   "se": "定语",
+   "lk": [
+    [
+     58,
+     "noun · 名词"
+    ]
+   ],
+   "wb": "“–” 读作 minus（负；零下）"
+  },
+  "58": {
+   "w": "degrees.",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 名词复数",
+   "ipa": "/dɪˈɡriːz/",
+   "mean": "度（温度单位）",
+   "se": "介词宾语",
+   "lk": [
+    [
+     57,
+     "number · 定语"
+    ],
+    [
+     56,
+     "preposition · 介词"
+    ]
+   ],
+   "wb": "degree 的复数"
+  },
+  "59": {
+   "w": "Climbers",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 名词复数",
+   "ipa": "/ˈklaɪməz/",
+   "mean": "登山者",
+   "se": "主语",
+   "lk": [
+    [
+     62,
+     "verb · 谓语",
+     "must also deal with"
+    ]
+   ]
+  },
+  "60": {
+   "w": "must",
+   "pos": "verb",
+   "posL": "Modal Verb · 情态动词",
+   "ipa": "/mʌst/",
+   "mean": "必须",
+   "se": "情态动词",
+   "lk": [
+    [
+     62,
+     "verb · 谓语"
+    ]
+   ],
+   "ch": "must + 动词原形"
+  },
+  "61": {
+   "w": "also",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/ˈɔːlsəʊ/",
+   "mean": "也；还",
+   "se": "状语",
+   "lk": [
+    [
+     62,
+     "verb · 谓语"
+    ]
+   ]
+  },
+  "62": {
+   "w": "deal",
+   "pos": "verb",
+   "posL": "Verb (Base) · 动词原形",
+   "ipa": "/diːl/",
+   "mean": "应付；对付",
+   "se": "谓语",
+   "lk": [
+    [
+     59,
+     "subject · 主语"
+    ],
+    [
+     63,
+     "preposition · 介词"
+    ]
+   ],
+   "ch": "deal with 应付；处理"
+  },
+  "63": {
+   "w": "with",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/wɪð/",
+   "mean": "（deal with 里的介词）",
+   "se": "介词",
+   "lk": [
+    [
+     65,
+     "object of prep · 宾语",
+     "thin air"
+    ],
+    [
+     62,
+     "verb · 谓语"
+    ]
+   ],
+   "ch": "deal with 应付；处理"
+  },
+  "64": {
+   "w": "thin",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/θɪn/",
+   "mean": "稀薄的",
+   "se": "定语",
+   "lk": [
+    [
+     65,
+     "noun · 名词"
+    ]
+   ],
+   "ch": "thin air 稀薄的空气"
+  },
+  "65": {
+   "w": "air,",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/eə/",
+   "mean": "空气",
+   "se": "宾语",
+   "lk": [
+    [
+     64,
+     "adjective · 定语"
+    ],
+    [
+     63,
+     "deal with · 谓语"
+    ]
+   ],
+   "ch": "thin air 稀薄的空气"
+  },
+  "66": {
+   "w": "high",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/haɪ/",
+   "mean": "高的",
+   "se": "定语",
+   "lk": [
+    [
+     67,
+     "noun · 名词"
+    ]
+   ]
+  },
+  "67": {
+   "w": "cliffs,",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 名词复数",
+   "ipa": "/klɪfs/",
+   "mean": "悬崖；峭壁",
+   "se": "宾语",
+   "lk": [
+    [
+     66,
+     "adjective · 定语"
+    ],
+    [
+     63,
+     "deal with · 谓语"
+    ]
+   ],
+   "wb": "cliff 的复数"
+  },
+  "68": {
+   "w": "and",
+   "pos": "conj",
+   "posL": "Conjunction · 连词",
+   "ipa": "/ənd/",
+   "mean": "和",
+   "se": "连词",
+   "lk": [
+    [
+     70,
+     "noun · 宾语",
+     "changeable weather"
+    ]
+   ]
+  },
+  "69": {
+   "w": "changeable",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/ˈtʃeɪndʒəbl/",
+   "mean": "多变的；常变的",
+   "se": "定语",
+   "lk": [
+    [
+     70,
+     "noun · 名词"
+    ]
+   ],
+   "wb": "change（变）+ -able（能……的）→ changeable"
+  },
+  "70": {
+   "w": "weather.",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/ˈweðə/",
+   "mean": "天气",
+   "se": "宾语",
+   "lk": [
+    [
+     69,
+     "adjective · 定语"
+    ],
+    [
+     63,
+     "deal with · 谓语"
+    ]
+   ]
+  }
+ },
+ "p2": {
+  "0": {
+   "w": "Before",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/bɪˈfɔː/",
+   "mean": "在……以前",
+   "se": "介词",
+   "lk": [
+    [
+     1,
+     "object of prep · 介词宾语"
+    ]
+   ],
+   "ch": "before 1960 1960 年以前"
+  },
+  "1": {
+   "w": "1960,",
+   "pos": "num",
+   "posL": "Number · 数词",
+   "ipa": "nineteen sixty /ˌnaɪntiːn ˈsɪksti/",
+   "mean": "1960 年",
+   "se": "介词宾语",
+   "lk": [
+    [
+     0,
+     "preposition · 介词"
+    ]
+   ],
+   "wb": "年份两位两位读：19 / 60"
+  },
+  "2": {
+   "w": "no",
+   "pos": "det",
+   "posL": "Determiner · 限定词",
+   "ipa": "/nəʊ/",
+   "mean": "没有（一个）",
+   "se": "定语",
+   "lk": [
+    [
+     3,
+     "pronoun · 主语"
+    ]
+   ],
+   "ch": "no one 没有人"
+  },
+  "3": {
+   "w": "one",
+   "pos": "pron",
+   "posL": "Pronoun · 代词",
+   "ipa": "/wʌn/",
+   "mean": "人（no one 没有人）",
+   "se": "主语",
+   "lk": [
+    [
+     2,
+     "determiner · 定语"
+    ],
+    [
+     4,
+     "linking verb · 谓语",
+     "was able to"
+    ]
+   ],
+   "ch": "no one 没有人（谓语用单数 was）"
+  },
+  "4": {
+   "w": "was",
+   "pos": "verb",
+   "posL": "Linking Verb (Past) · 系动词过去式",
+   "ipa": "/wɒz/",
+   "mean": "是（过去式）",
+   "se": "谓语",
+   "lk": [
+    [
+     3,
+     "subject · 主语"
+    ],
+    [
+     5,
+     "adjective · 谓语"
+    ]
+   ],
+   "ch": "was able to 过去能够"
+  },
+  "5": {
+   "w": "able",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/ˈeɪbl/",
+   "mean": "能够的",
+   "se": "谓语",
+   "lk": [
+    [
+     4,
+     "linking verb · 谓语"
+    ],
+    [
+     7,
+     "verb · 谓语"
+    ]
+   ],
+   "ch": "be able to do 能够做"
+  },
+  "6": {
+   "w": "to",
+   "pos": "det",
+   "posL": "Infinitive Marker · 不定式符号",
+   "ipa": "/tə/",
+   "mean": "（不定式符号，后面跟动词原形）",
+   "se": "不定式符号",
+   "lk": [
+    [
+     7,
+     "verb · 动词原形"
+    ]
+   ]
+  },
+  "7": {
+   "w": "reach",
+   "pos": "verb",
+   "posL": "Verb (Base) · 动词原形",
+   "ipa": "/riːtʃ/",
+   "mean": "到达",
+   "se": "谓语",
+   "lk": [
+    [
+     5,
+     "be able to · 谓语"
+    ],
+    [
+     9,
+     "object · 宾语",
+     "the top"
+    ]
+   ],
+   "ch": "reach the top of …… 登上……的顶"
+  },
+  "8": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Article · 冠词",
+   "ipa": "/ðə/",
+   "mean": "（特指）这；那",
+   "se": "限定词",
+   "lk": [
+    [
+     9,
+     "noun · 名词"
+    ]
+   ]
+  },
+  "9": {
+   "w": "top",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/tɒp/",
+   "mean": "顶部；顶峰",
+   "se": "宾语",
+   "lk": [
+    [
+     7,
+     "verb · 谓语"
+    ],
+    [
+     11,
+     "of-phrase · 定语",
+     "of Qomolangma"
+    ]
+   ]
+  },
+  "10": {
+   "w": "of",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/əv/",
+   "mean": "……的",
+   "se": "介词",
+   "lk": [
+    [
+     11,
+     "object of prep · 介词宾语"
+    ]
+   ],
+   "ch": "the top of Qomolangma 珠峰顶"
+  },
+  "11": {
+   "w": "Qomolangma",
+   "pos": "noun",
+   "posL": "Proper Noun · 专有名词（山名）",
+   "ipa": "/ˈtʃəʊməʊˌlɑːŋmə/",
+   "mean": "珠穆朗玛峰",
+   "se": "介词宾语",
+   "lk": [
+    [
+     10,
+     "preposition · 介词"
+    ]
+   ]
+  },
+  "12": {
+   "w": "from",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/frɒm/",
+   "mean": "从",
+   "se": "介词",
+   "lk": [
+    [
+     15,
+     "object of prep · 介词宾语",
+     "the northern side"
+    ]
+   ]
+  },
+  "13": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Article · 冠词",
+   "ipa": "/ðə/",
+   "mean": "（特指）这；那",
+   "se": "限定词",
+   "lk": [
+    [
+     15,
+     "noun · 名词",
+     "northern side"
+    ]
+   ]
+  },
+  "14": {
+   "w": "northern",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/ˈnɔːðən/",
+   "mean": "北边的",
+   "se": "定语",
+   "lk": [
+    [
+     15,
+     "noun · 名词"
+    ]
+   ],
+   "ch": "the northern side 北侧（北坡）",
+   "wb": "north（北）+ -ern → northern；反义词 southern"
+  },
+  "15": {
+   "w": "side.",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/saɪd/",
+   "mean": "一侧；一面",
+   "se": "介词宾语",
+   "lk": [
+    [
+     14,
+     "adjective · 定语"
+    ],
+    [
+     12,
+     "preposition · 介词"
+    ]
+   ]
+  },
+  "16": {
+   "w": "Mountain",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/ˈmaʊntən/",
+   "mean": "山（mountain climbers 登山者）",
+   "se": "定语",
+   "lk": [
+    [
+     17,
+     "noun · 名词"
+    ]
+   ],
+   "ch": "mountain climbers 登山者"
+  },
+  "17": {
+   "w": "climbers",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 名词复数",
+   "ipa": "/ˈklaɪməz/",
+   "mean": "登山者",
+   "se": "主语",
+   "lk": [
+    [
+     16,
+     "noun · 定语"
+    ],
+    [
+     19,
+     "verb · 谓语"
+    ]
+   ]
+  },
+  "18": {
+   "w": "even",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/ˈiːvn/",
+   "mean": "甚至",
+   "se": "状语",
+   "lk": [
+    [
+     19,
+     "verb · 谓语"
+    ]
+   ]
+  },
+  "19": {
+   "w": "called",
+   "pos": "verb",
+   "posL": "Verb (Past) · 动词过去式",
+   "ipa": "/kɔːld/",
+   "mean": "把……叫作",
+   "se": "谓语",
+   "lk": [
+    [
+     17,
+     "subject · 主语"
+    ],
+    [
+     21,
+     "object · 宾语",
+     "that way"
+    ],
+    [
+     24,
+     "object complement · 宾语补足语",
+     "the Death Road"
+    ]
+   ],
+   "ch": "call sb./sth. + 名字 把……叫作……",
+   "wb": "call 的过去式"
+  },
+  "20": {
+   "w": "that",
+   "pos": "det",
+   "posL": "Determiner · 限定词",
+   "ipa": "/ðæt/",
+   "mean": "那（条）",
+   "se": "定语",
+   "lk": [
+    [
+     21,
+     "noun · 名词"
+    ]
+   ]
+  },
+  "21": {
+   "w": "way",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/weɪ/",
+   "mean": "路；路线",
+   "se": "宾语",
+   "lk": [
+    [
+     20,
+     "determiner · 定语"
+    ],
+    [
+     19,
+     "verb · 谓语"
+    ]
+   ]
+  },
+  "22": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Article · 冠词",
+   "ipa": "/ðə/",
+   "mean": "（特指）这；那",
+   "se": "限定词",
+   "lk": [
+    [
+     24,
+     "noun · 名词",
+     "Death Road"
+    ]
+   ]
+  },
+  "23": {
+   "w": "“Death",
+   "pos": "noun",
+   "posL": "Proper Noun (Name) · 专有名词（路的名字）",
+   "ipa": "/deθ rəʊd/",
+   "mean": "“死亡之路”",
+   "se": "宾语补足语",
+   "lk": [
+    [
+     21,
+     "object · 宾语",
+     "that way"
+    ],
+    [
+     19,
+     "verb · 谓语"
+    ]
+   ],
+   "wb": "death（死亡）是 die 的名词；引号里是人们给这条路起的名字",
+   "grp": [
+    23,
+    24
+   ],
+   "head": "“Death Road”"
+  },
+  "24": {
+   "w": "Road”,",
+   "pos": "noun",
+   "posL": "Proper Noun (Name) · 专有名词（路的名字）",
+   "ipa": "/deθ rəʊd/",
+   "mean": "“死亡之路”",
+   "se": "宾语补足语",
+   "lk": [
+    [
+     21,
+     "object · 宾语",
+     "that way"
+    ],
+    [
+     19,
+     "verb · 谓语"
+    ]
+   ],
+   "wb": "death（死亡）是 die 的名词；引号里是人们给这条路起的名字",
+   "grp": [
+    23,
+    24
+   ],
+   "head": "“Death Road”"
+  },
+  "25": {
+   "w": "but",
+   "pos": "conj",
+   "posL": "Conjunction · 连词",
+   "ipa": "/bʌt/",
+   "mean": "但是",
+   "se": "连词",
+   "lk": [
+    [
+     30,
+     "linking verb · 谓语",
+     "was determined"
+    ]
+   ]
+  },
+  "26": {
+   "w": "a",
+   "pos": "det",
+   "posL": "Article · 冠词",
+   "ipa": "/ə/",
+   "mean": "一（个、支、架）",
+   "se": "限定词",
+   "lk": [
+    [
+     29,
+     "noun · 名词"
+    ]
+   ]
+  },
+  "27": {
+   "w": "Chinese",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/ˌtʃaɪˈniːz/",
+   "mean": "中国的",
+   "se": "定语",
+   "lk": [
+    [
+     29,
+     "noun · 名词"
+    ]
+   ]
+  },
+  "28": {
+   "w": "climbing",
+   "pos": "noun",
+   "posL": "Verb (-ing, Gerund) · 动名词",
+   "ipa": "/ˈklaɪmɪŋ/",
+   "mean": "登山（的）",
+   "se": "定语",
+   "lk": [
+    [
+     29,
+     "noun · 名词"
+    ]
+   ],
+   "ch": "a climbing team 一支登山队"
+  },
+  "29": {
+   "w": "team",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/tiːm/",
+   "mean": "队；团队",
+   "se": "主语",
+   "lk": [
+    [
+     27,
+     "adjective · 定语"
+    ],
+    [
+     30,
+     "linking verb · 谓语"
+    ]
+   ]
+  },
+  "30": {
+   "w": "was",
+   "pos": "verb",
+   "posL": "Linking Verb (Past) · 系动词过去式",
+   "ipa": "/wɒz/",
+   "mean": "是（过去式）",
+   "se": "谓语",
+   "lk": [
+    [
+     29,
+     "subject · 主语"
+    ],
+    [
+     31,
+     "adjective · 表语"
+    ]
+   ],
+   "ch": "be determined to do 下定决心做"
+  },
+  "31": {
+   "w": "determined",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/dɪˈtɜːmɪnd/",
+   "mean": "有决心的；坚决的",
+   "se": "表语",
+   "lk": [
+    [
+     30,
+     "linking verb · 谓语"
+    ],
+    [
+     33,
+     "infinitive · 补充说明",
+     "to make"
+    ]
+   ],
+   "ch": "be determined to do 下定决心做"
+  },
+  "32": {
+   "w": "to",
+   "pos": "det",
+   "posL": "Infinitive Marker · 不定式符号",
+   "ipa": "/tə/",
+   "mean": "（不定式符号，后面跟动词原形）",
+   "se": "不定式符号",
+   "lk": [
+    [
+     33,
+     "verb · 动词原形"
+    ]
+   ]
+  },
+  "33": {
+   "w": "make",
+   "pos": "verb",
+   "posL": "Verb (Base) · 动词原形",
+   "ipa": "/meɪk/",
+   "mean": "做；进行",
+   "se": "状语",
+   "lk": [
+    [
+     31,
+     "adjective · 表语"
+    ],
+    [
+     35,
+     "object · 宾语",
+     "the climb"
+    ]
+   ],
+   "ch": "make the climb 去攀登"
+  },
+  "34": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Article · 冠词",
+   "ipa": "/ðə/",
+   "mean": "（特指）这；那",
+   "se": "限定词",
+   "lk": [
+    [
+     35,
+     "noun · 名词"
+    ]
+   ]
+  },
+  "35": {
+   "w": "climb.",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/klaɪm/",
+   "mean": "攀登",
+   "se": "宾语",
+   "lk": [
+    [
+     33,
+     "verb · 动词"
+    ]
+   ],
+   "ch": "make the climb 去攀登",
+   "wb": "climb 作名词是“攀登（这件事）”"
+  }
+ },
+ "p3": {
+  "0": {
+   "w": "On",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/ɒn/",
+   "mean": "在（某一天）",
+   "se": "介词",
+   "lk": [
+    [
+     2,
+     "object of prep · 介词宾语",
+     "24 May"
+    ]
+   ],
+   "ch": "on + 具体日期：on 24 May 1960"
+  },
+  "1": {
+   "w": "24",
+   "pos": "num",
+   "posL": "Ordinal Number · 序数词",
+   "ipa": "the twenty-fourth /ˌtwentiˈfɔːθ/",
+   "mean": "24 日",
+   "se": "定语",
+   "lk": [
+    [
+     2,
+     "noun · 名词"
+    ]
+   ],
+   "wb": "写作 24，读作 the twenty-fourth；英式写法日在前、月在后"
+  },
+  "2": {
+   "w": "May",
+   "pos": "noun",
+   "posL": "Proper Noun · 专有名词（月份）",
+   "ipa": "/meɪ/",
+   "mean": "五月",
+   "se": "介词宾语",
+   "lk": [
+    [
+     0,
+     "preposition · 介词"
+    ]
+   ],
+   "ch": "on 24 May 1960"
+  },
+  "3": {
+   "w": "1960,",
+   "pos": "num",
+   "posL": "Number · 数词",
+   "ipa": "nineteen sixty /ˌnaɪntiːn ˈsɪksti/",
+   "mean": "1960 年",
+   "se": "定语",
+   "lk": [
+    [
+     2,
+     "noun · 名词"
+    ]
+   ],
+   "wb": "年份两位两位读"
+  },
+  "4": {
+   "w": "climbers",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 名词复数",
+   "ipa": "/ˈklaɪməz/",
+   "mean": "登山队员",
+   "se": "主语",
+   "lk": [
+    [
+     6,
+     "name · 同位语",
+     "Liu Lianman"
+    ],
+    [
+     13,
+     "verb · 谓语"
+    ]
+   ],
+   "ch": "climbers + 人名：后面的名字说明是哪几位"
+  },
+  "5": {
+   "w": "Liu",
+   "pos": "noun",
+   "posL": "Proper Noun (Name) · 专有名词（人名）",
+   "ipa": "Liú Liánmǎn",
+   "mean": "刘连满",
+   "se": "主语（同位语）",
+   "lk": [
+    [
+     4,
+     "noun · 主语"
+    ],
+    [
+     13,
+     "verb · 谓语"
+    ]
+   ],
+   "wb": "中国人名用拼音，姓在前",
+   "grp": [
+    5,
+    6
+   ],
+   "head": "Liu Lianman"
+  },
+  "6": {
+   "w": "Lianman,",
+   "pos": "noun",
+   "posL": "Proper Noun (Name) · 专有名词（人名）",
+   "ipa": "Liú Liánmǎn",
+   "mean": "刘连满",
+   "se": "主语（同位语）",
+   "lk": [
+    [
+     4,
+     "noun · 主语"
+    ],
+    [
+     13,
+     "verb · 谓语"
+    ]
+   ],
+   "wb": "中国人名用拼音，姓在前",
+   "grp": [
+    5,
+    6
+   ],
+   "head": "Liu Lianman"
+  },
+  "7": {
+   "w": "Wang",
+   "pos": "noun",
+   "posL": "Proper Noun (Name) · 专有名词（人名）",
+   "ipa": "Wáng Fùzhōu",
+   "mean": "王富洲",
+   "se": "主语（同位语）",
+   "lk": [
+    [
+     4,
+     "noun · 主语"
+    ],
+    [
+     13,
+     "verb · 谓语"
+    ]
+   ],
+   "wb": "中国人名用拼音，姓在前",
+   "grp": [
+    7,
+    8
+   ],
+   "head": "Wang Fuzhou"
+  },
+  "8": {
+   "w": "Fuzhou,",
+   "pos": "noun",
+   "posL": "Proper Noun (Name) · 专有名词（人名）",
+   "ipa": "Wáng Fùzhōu",
+   "mean": "王富洲",
+   "se": "主语（同位语）",
+   "lk": [
+    [
+     4,
+     "noun · 主语"
+    ],
+    [
+     13,
+     "verb · 谓语"
+    ]
+   ],
+   "wb": "中国人名用拼音，姓在前",
+   "grp": [
+    7,
+    8
+   ],
+   "head": "Wang Fuzhou"
+  },
+  "9": {
+   "w": "Qu",
+   "pos": "noun",
+   "posL": "Proper Noun (Name) · 专有名词（人名）",
+   "ipa": "Qū Yínhuá",
+   "mean": "屈银华",
+   "se": "主语（同位语）",
+   "lk": [
+    [
+     4,
+     "noun · 主语"
+    ],
+    [
+     13,
+     "verb · 谓语"
+    ]
+   ],
+   "wb": "中国人名用拼音，姓在前",
+   "grp": [
+    9,
+    10
+   ],
+   "head": "Qu Yinhua"
+  },
+  "10": {
+   "w": "Yinhua,",
+   "pos": "noun",
+   "posL": "Proper Noun (Name) · 专有名词（人名）",
+   "ipa": "Qū Yínhuá",
+   "mean": "屈银华",
+   "se": "主语（同位语）",
+   "lk": [
+    [
+     4,
+     "noun · 主语"
+    ],
+    [
+     13,
+     "verb · 谓语"
+    ]
+   ],
+   "wb": "中国人名用拼音，姓在前",
+   "grp": [
+    9,
+    10
+   ],
+   "head": "Qu Yinhua"
+  },
+  "11": {
+   "w": "and",
+   "pos": "conj",
+   "posL": "Conjunction · 连词",
+   "ipa": "/ənd/",
+   "mean": "和",
+   "se": "连词",
+   "lk": [
+    [
+     12,
+     "name · 主语"
+    ]
+   ],
+   "ch": "A, B, C, and D：最后一个前面用 and"
+  },
+  "12": {
+   "w": "Gongbu",
+   "pos": "noun",
+   "posL": "Proper Noun (Name) · 专有名词（人名）",
+   "ipa": "Gòngbù",
+   "mean": "贡布（藏族队员）",
+   "se": "主语（同位语）",
+   "lk": [
+    [
+     4,
+     "noun · 主语"
+    ],
+    [
+     13,
+     "verb · 谓语"
+    ]
+   ],
+   "wb": "藏族名字只有一个词"
+  },
+  "13": {
+   "w": "arrived",
+   "pos": "verb",
+   "posL": "Verb (Past) · 动词过去式",
+   "ipa": "/əˈraɪvd/",
+   "mean": "到达",
+   "se": "谓语",
+   "lk": [
+    [
+     4,
+     "subject · 主语"
+    ],
+    [
+     14,
+     "preposition · 介词"
+    ]
+   ],
+   "ch": "arrive at + 较小的地点 到达……",
+   "wb": "arrive 的过去式"
+  },
+  "14": {
+   "w": "at",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/ət/",
+   "mean": "（到达）……",
+   "se": "介词",
+   "lk": [
+    [
+     17,
+     "object of prep · 介词宾语",
+     "the Second Step"
+    ]
+   ],
+   "ch": "arrive at 到达"
+  },
+  "15": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Article · 冠词",
+   "ipa": "/ðə/",
+   "mean": "（特指）这；那",
+   "se": "限定词",
+   "lk": [
+    [
+     17,
+     "noun · 名词",
+     "Second Step"
+    ]
+   ]
+  },
+  "16": {
+   "w": "Second",
+   "pos": "noun",
+   "posL": "Proper Noun (Place) · 专有名词（地名）",
+   "ipa": "/ˈsekənd step/",
+   "mean": "第二台阶（珠峰北坡近顶处的一道岩壁）",
+   "se": "介词宾语",
+   "lk": [
+    [
+     14,
+     "preposition · 介词"
+    ]
+   ],
+   "wb": "second（第二）+ step（台阶）；首字母大写，是地名",
+   "grp": [
+    16,
+    17
+   ],
+   "head": "Second Step"
+  },
+  "17": {
+   "w": "Step.",
+   "pos": "noun",
+   "posL": "Proper Noun (Place) · 专有名词（地名）",
+   "ipa": "/ˈsekənd step/",
+   "mean": "第二台阶（珠峰北坡近顶处的一道岩壁）",
+   "se": "介词宾语",
+   "lk": [
+    [
+     14,
+     "preposition · 介词"
+    ]
+   ],
+   "wb": "second（第二）+ step（台阶）；首字母大写，是地名",
+   "grp": [
+    16,
+    17
+   ],
+   "head": "Second Step"
+  },
+  "18": {
+   "w": "It",
+   "pos": "pron",
+   "posL": "Pronoun · 代词",
+   "ipa": "/ɪt/",
+   "mean": "它（指第二台阶）",
+   "se": "主语",
+   "lk": [
+    [
+     17,
+     "refers to · 指代",
+     "Second Step"
+    ],
+    [
+     19,
+     "linking verb · 谓语"
+    ]
+   ]
+  },
+  "19": {
+   "w": "was",
+   "pos": "verb",
+   "posL": "Linking Verb (Past) · 系动词过去式",
+   "ipa": "/wɒz/",
+   "mean": "是；在（过去式）",
+   "se": "谓语",
+   "lk": [
+    [
+     18,
+     "subject · 主语"
+    ],
+    [
+     21,
+     "complement · 表语",
+     "8,600 metres"
+    ]
+   ]
+  },
+  "20": {
+   "w": "8,600",
+   "pos": "num",
+   "posL": "Number · 数词",
+   "ipa": "eight thousand six hundred",
+   "mean": "8600",
+   "se": "定语",
+   "lk": [
+    [
+     21,
+     "noun · 名词"
+    ]
+   ],
+   "wb": "逗号把千位隔开：8,600 读作 eight thousand six hundred"
+  },
+  "21": {
+   "w": "metres",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 名词复数",
+   "ipa": "/ˈmiːtəz/",
+   "mean": "米",
+   "se": "表语",
+   "lk": [
+    [
+     20,
+     "number · 定语"
+    ],
+    [
+     19,
+     "linking verb · 谓语"
+    ]
+   ],
+   "wb": "metre 的复数（英式拼写；美式 meter）"
+  },
+  "22": {
+   "w": "above",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/əˈbʌv/",
+   "mean": "在……以上；高于",
+   "se": "介词",
+   "lk": [
+    [
+     24,
+     "object of prep · 介词宾语",
+     "sea level"
+    ]
+   ],
+   "ch": "above sea level 海拔（高出海平面）"
+  },
+  "23": {
+   "w": "sea",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/siː/",
+   "mean": "海（sea level 海平面）",
+   "se": "定语",
+   "lk": [
+    [
+     24,
+     "noun · 名词"
+    ]
+   ],
+   "ch": "sea level 海平面"
+  },
+  "24": {
+   "w": "level.",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/ˈlevl/",
+   "mean": "高度；水平面",
+   "se": "介词宾语",
+   "lk": [
+    [
+     23,
+     "noun · 定语"
+    ],
+    [
+     22,
+     "preposition · 介词"
+    ]
+   ],
+   "ch": "sea level 海平面"
+  },
+  "25": {
+   "w": "People",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 名词复数",
+   "ipa": "/ˈpiːpl/",
+   "mean": "人们",
+   "se": "主语",
+   "lk": [
+    [
+     26,
+     "verb · 谓语"
+    ]
+   ]
+  },
+  "26": {
+   "w": "said",
+   "pos": "verb",
+   "posL": "Verb (Past) · 动词过去式",
+   "ipa": "/sed/",
+   "mean": "说",
+   "se": "谓语",
+   "lk": [
+    [
+     25,
+     "subject · 主语"
+    ],
+    [
+     30,
+     "object clause · 宾语从句",
+     "it was so high"
+    ]
+   ],
+   "wb": "say 的过去式（不规则）"
+  },
+  "27": {
+   "w": "it",
+   "pos": "pron",
+   "posL": "Pronoun · 代词",
+   "ipa": "/ɪt/",
+   "mean": "它（指第二台阶）",
+   "se": "主语（从句）",
+   "lk": [
+    [
+     28,
+     "linking verb · 谓语"
+    ]
+   ]
+  },
+  "28": {
+   "w": "was",
+   "pos": "verb",
+   "posL": "Linking Verb (Past) · 系动词过去式",
+   "ipa": "/wɒz/",
+   "mean": "是（过去式）",
+   "se": "谓语（从句）",
+   "lk": [
+    [
+     27,
+     "subject · 主语"
+    ],
+    [
+     30,
+     "adjective · 表语"
+    ]
+   ]
+  },
+  "29": {
+   "w": "so",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/səʊ/",
+   "mean": "如此；那么",
+   "se": "状语",
+   "lk": [
+    [
+     30,
+     "adjective · 表语"
+    ],
+    [
+     31,
+     "conjunction · 连词"
+    ]
+   ],
+   "ch": "so + 形容词 + that …… 如此……以至于……"
+  },
+  "30": {
+   "w": "high",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/haɪ/",
+   "mean": "高的",
+   "se": "表语（从句）",
+   "lk": [
+    [
+     29,
+     "adverb · 状语"
+    ],
+    [
+     28,
+     "linking verb · 谓语"
+    ]
+   ],
+   "ch": "so high that …… 高得……"
+  },
+  "31": {
+   "w": "that",
+   "pos": "conj",
+   "posL": "Conjunction · 连词",
+   "ipa": "/ðæt/",
+   "mean": "以至于（so … that …）",
+   "se": "连词",
+   "lk": [
+    [
+     29,
+     "so · 状语"
+    ],
+    [
+     36,
+     "verb · 谓语",
+     "could not reach"
+    ]
+   ],
+   "ch": "so … that … 如此……以至于……"
+  },
+  "32": {
+   "w": "even",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/ˈiːvn/",
+   "mean": "甚至；连",
+   "se": "状语",
+   "lk": [
+    [
+     33,
+     "noun · 主语"
+    ]
+   ],
+   "ch": "even birds 连鸟都"
+  },
+  "33": {
+   "w": "birds",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 名词复数",
+   "ipa": "/bɜːdz/",
+   "mean": "鸟",
+   "se": "主语",
+   "lk": [
+    [
+     32,
+     "adverb · 状语"
+    ],
+    [
+     36,
+     "verb · 谓语",
+     "could not reach"
+    ]
+   ],
+   "wb": "bird 的复数"
+  },
+  "34": {
+   "w": "could",
+   "pos": "verb",
+   "posL": "Modal Verb · 情态动词",
+   "ipa": "/kʊd/",
+   "mean": "能（can 的过去式）",
+   "se": "情态动词",
+   "lk": [
+    [
+     36,
+     "verb · 谓语"
+    ]
+   ],
+   "ch": "could not 不能"
+  },
+  "35": {
+   "w": "not",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/nɒt/",
+   "mean": "不",
+   "se": "状语",
+   "lk": [
+    [
+     34,
+     "modal · 情态动词"
+    ]
+   ]
+  },
+  "36": {
+   "w": "reach",
+   "pos": "verb",
+   "posL": "Verb (Base) · 动词原形",
+   "ipa": "/riːtʃ/",
+   "mean": "到达；够到",
+   "se": "谓语",
+   "lk": [
+    [
+     33,
+     "subject · 主语"
+    ],
+    [
+     37,
+     "object · 宾语"
+    ]
+   ],
+   "ch": "could not reach it 飞不到那里"
+  },
+  "37": {
+   "w": "it.",
+   "pos": "pron",
+   "posL": "Pronoun · 代词",
+   "ipa": "/ɪt/",
+   "mean": "它（指第二台阶）",
+   "se": "宾语",
+   "lk": [
+    [
+     36,
+     "verb · 谓语"
+    ]
+   ]
+  },
+  "38": {
+   "w": "Liu",
+   "pos": "noun",
+   "posL": "Proper Noun (Name) · 专有名词（人名）",
+   "ipa": "Liú",
+   "mean": "刘（刘连满）",
+   "se": "主语",
+   "lk": [
+    [
+     39,
+     "verb · 谓语"
+    ]
+   ],
+   "wb": "只说姓，指前面的 Liu Lianman"
+  },
+  "39": {
+   "w": "allowed",
+   "pos": "verb",
+   "posL": "Verb (Past) · 动词过去式",
+   "ipa": "/əˈlaʊd/",
+   "mean": "让；允许",
+   "se": "谓语",
+   "lk": [
+    [
+     38,
+     "subject · 主语"
+    ],
+    [
+     41,
+     "object · 宾语",
+     "his teammates"
+    ],
+    [
+     43,
+     "object complement · 宾语补足语",
+     "to step"
+    ]
+   ],
+   "ch": "allow sb. to do 让某人做",
+   "wb": "allow 的过去式"
+  },
+  "40": {
+   "w": "his",
+   "pos": "pron",
+   "posL": "Possessive Pronoun · 形容词性物主代词",
+   "ipa": "/hɪz/",
+   "mean": "他的",
+   "se": "定语",
+   "lk": [
+    [
+     41,
+     "noun · 名词"
+    ]
+   ]
+  },
+  "41": {
+   "w": "teammates",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 名词复数",
+   "ipa": "/ˈtiːmmeɪts/",
+   "mean": "队友",
+   "se": "宾语",
+   "lk": [
+    [
+     40,
+     "possessive · 定语"
+    ],
+    [
+     39,
+     "verb · 谓语"
+    ]
+   ],
+   "wb": "team（队）+ mate（伙伴）→ teammate"
+  },
+  "42": {
+   "w": "to",
+   "pos": "det",
+   "posL": "Infinitive Marker · 不定式符号",
+   "ipa": "/tə/",
+   "mean": "（不定式符号，后面跟动词原形）",
+   "se": "不定式符号",
+   "lk": [
+    [
+     43,
+     "verb · 动词原形"
+    ]
+   ]
+  },
+  "43": {
+   "w": "step",
+   "pos": "verb",
+   "posL": "Verb (Base) · 动词原形",
+   "ipa": "/step/",
+   "mean": "踩；迈步",
+   "se": "宾语补足语",
+   "lk": [
+    [
+     39,
+     "allowed · 谓语"
+    ],
+    [
+     44,
+     "preposition · 介词"
+    ]
+   ],
+   "ch": "step on …… 踩在……上"
+  },
+  "44": {
+   "w": "on",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/ɒn/",
+   "mean": "在……上",
+   "se": "介词",
+   "lk": [
+    [
+     46,
+     "object of prep · 介词宾语",
+     "his shoulders"
+    ]
+   ],
+   "ch": "step on 踩在……上"
+  },
+  "45": {
+   "w": "his",
+   "pos": "pron",
+   "posL": "Possessive Pronoun · 形容词性物主代词",
+   "ipa": "/hɪz/",
+   "mean": "他的（刘连满的）",
+   "se": "定语",
+   "lk": [
+    [
+     46,
+     "noun · 名词"
+    ]
+   ]
+  },
+  "46": {
+   "w": "shoulders.",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 名词复数",
+   "ipa": "/ˈʃəʊldəz/",
+   "mean": "肩膀",
+   "se": "介词宾语",
+   "lk": [
+    [
+     45,
+     "possessive · 定语"
+    ],
+    [
+     44,
+     "preposition · 介词"
+    ]
+   ],
+   "wb": "shoulder 的复数"
+  },
+  "47": {
+   "w": "Bit",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/bɪt/",
+   "mean": "一点儿",
+   "se": "状语",
+   "lk": [
+    [
+     52,
+     "verb · 谓语"
+    ]
+   ],
+   "ch": "bit by bit 一点一点地；逐渐地"
+  },
+  "48": {
+   "w": "by",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/baɪ/",
+   "mean": "（bit by bit 中间的介词）",
+   "se": "状语",
+   "lk": [
+    [
+     52,
+     "verb · 谓语"
+    ]
+   ],
+   "ch": "bit by bit 一点一点地"
+  },
+  "49": {
+   "w": "bit,",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/bɪt/",
+   "mean": "一点儿",
+   "se": "状语",
+   "lk": [
+    [
+     52,
+     "verb · 谓语"
+    ]
+   ],
+   "ch": "bit by bit 一点一点地"
+  },
+  "50": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Article · 冠词",
+   "ipa": "/ðə/",
+   "mean": "（特指）这；那",
+   "se": "限定词",
+   "lk": [
+    [
+     51,
+     "noun · 名词"
+    ]
+   ]
+  },
+  "51": {
+   "w": "climbers",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 名词复数",
+   "ipa": "/ˈklaɪməz/",
+   "mean": "登山队员",
+   "se": "主语",
+   "lk": [
+    [
+     52,
+     "verb · 谓语"
+    ]
+   ]
+  },
+  "52": {
+   "w": "pulled",
+   "pos": "verb",
+   "posL": "Verb (Past) · 动词过去式",
+   "ipa": "/pʊld/",
+   "mean": "拉",
+   "se": "谓语",
+   "lk": [
+    [
+     51,
+     "subject · 主语"
+    ],
+    [
+     53,
+     "object · 宾语"
+    ],
+    [
+     54,
+     "particle · 小品词"
+    ]
+   ],
+   "ch": "pull oneself up 把自己拉上去",
+   "wb": "pull 的过去式"
+  },
+  "53": {
+   "w": "themselves",
+   "pos": "pron",
+   "posL": "Reflexive Pronoun · 反身代词",
+   "ipa": "/ðəmˈselvz/",
+   "mean": "他们自己",
+   "se": "宾语",
+   "lk": [
+    [
+     52,
+     "verb · 谓语"
+    ]
+   ],
+   "wb": "them + selves → themselves"
+  },
+  "54": {
+   "w": "up,",
+   "pos": "adv",
+   "posL": "Adverb (Particle) · 副词（小品词）",
+   "ipa": "/ʌp/",
+   "mean": "向上",
+   "se": "小品词",
+   "lk": [
+    [
+     52,
+     "verb · 谓语"
+    ]
+   ],
+   "ch": "pull … up 把……拉上去"
+  },
+  "55": {
+   "w": "and",
+   "pos": "conj",
+   "posL": "Conjunction · 连词",
+   "ipa": "/ənd/",
+   "mean": "然后；而且",
+   "se": "连词",
+   "lk": [
+    [
+     57,
+     "verb · 谓语"
+    ]
+   ]
+  },
+  "56": {
+   "w": "they",
+   "pos": "pron",
+   "posL": "Pronoun · 代词",
+   "ipa": "/ðeɪ/",
+   "mean": "他们（四名队员）",
+   "se": "主语",
+   "lk": [
+    [
+     57,
+     "verb · 谓语"
+    ]
+   ]
+  },
+  "57": {
+   "w": "made",
+   "pos": "verb",
+   "posL": "Verb (Past) · 动词过去式",
+   "ipa": "/meɪd/",
+   "mean": "（make it）成功做到",
+   "se": "谓语",
+   "lk": [
+    [
+     56,
+     "subject · 主语"
+    ],
+    [
+     58,
+     "object · 宾语"
+    ],
+    [
+     59,
+     "preposition · 介词"
+    ]
+   ],
+   "ch": "make it past …… 成功越过……",
+   "wb": "make 的过去式"
+  },
+  "58": {
+   "w": "it",
+   "pos": "pron",
+   "posL": "Pronoun · 代词",
+   "ipa": "/ɪt/",
+   "mean": "（make it 里的 it，不译）",
+   "se": "宾语",
+   "lk": [
+    [
+     57,
+     "verb · 谓语"
+    ]
+   ],
+   "ch": "make it 做成；成功到达"
+  },
+  "59": {
+   "w": "past",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/pɑːst/",
+   "mean": "经过；越过",
+   "se": "介词",
+   "lk": [
+    [
+     62,
+     "object of prep · 介词宾语",
+     "the Second Step"
+    ]
+   ],
+   "ch": "make it past 成功越过"
+  },
+  "60": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Article · 冠词",
+   "ipa": "/ðə/",
+   "mean": "（特指）这；那",
+   "se": "限定词",
+   "lk": [
+    [
+     62,
+     "noun · 名词",
+     "Second Step"
+    ]
+   ]
+  },
+  "61": {
+   "w": "Second",
+   "pos": "noun",
+   "posL": "Proper Noun (Place) · 专有名词（地名）",
+   "ipa": "/ˈsekənd step/",
+   "mean": "第二台阶",
+   "se": "介词宾语",
+   "lk": [
+    [
+     59,
+     "preposition · 介词"
+    ]
+   ],
+   "grp": [
+    61,
+    62
+   ],
+   "head": "Second Step"
+  },
+  "62": {
+   "w": "Step.",
+   "pos": "noun",
+   "posL": "Proper Noun (Place) · 专有名词（地名）",
+   "ipa": "/ˈsekənd step/",
+   "mean": "第二台阶",
+   "se": "介词宾语",
+   "lk": [
+    [
+     59,
+     "preposition · 介词"
+    ]
+   ],
+   "grp": [
+    61,
+    62
+   ],
+   "head": "Second Step"
+  },
+  "63": {
+   "w": "At",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/ət/",
+   "mean": "在（几点钟）",
+   "se": "介词",
+   "lk": [
+    [
+     64,
+     "object of prep · 介词宾语",
+     "4:20"
+    ]
+   ],
+   "ch": "at + 钟点：at 4:20 a.m."
+  },
+  "64": {
+   "w": "4:20",
+   "pos": "num",
+   "posL": "Number · 数词",
+   "ipa": "four twenty",
+   "mean": "4 点 20 分",
+   "se": "介词宾语",
+   "lk": [
+    [
+     63,
+     "preposition · 介词"
+    ],
+    [
+     65,
+     "adverb · 定语"
+    ]
+   ],
+   "wb": "4:20 读作 four twenty"
+  },
+  "65": {
+   "w": "a.m.",
+   "pos": "adv",
+   "posL": "Abbreviation · 缩写（时间的后置修饰）",
+   "ipa": "/ˌeɪ ˈem/",
+   "mean": "上午；凌晨（午夜到中午）",
+   "se": "定语",
+   "lk": [
+    [
+     64,
+     "time · 介词宾语"
+    ]
+   ],
+   "wb": "a.m. 是拉丁文 ante meridiem 的缩写；下午是 p.m."
+  },
+  "66": {
+   "w": "on",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/ɒn/",
+   "mean": "在（某一天）",
+   "se": "介词",
+   "lk": [
+    [
+     68,
+     "object of prep · 介词宾语",
+     "25 May"
+    ]
+   ]
+  },
+  "67": {
+   "w": "25",
+   "pos": "num",
+   "posL": "Ordinal Number · 序数词",
+   "ipa": "the twenty-fifth /ˌtwentiˈfɪfθ/",
+   "mean": "25 日",
+   "se": "定语",
+   "lk": [
+    [
+     68,
+     "noun · 名词"
+    ]
+   ],
+   "wb": "写作 25，读作 the twenty-fifth"
+  },
+  "68": {
+   "w": "May,",
+   "pos": "noun",
+   "posL": "Proper Noun · 专有名词（月份）",
+   "ipa": "/meɪ/",
+   "mean": "五月",
+   "se": "介词宾语",
+   "lk": [
+    [
+     66,
+     "preposition · 介词"
+    ]
+   ]
+  },
+  "69": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Article · 冠词",
+   "ipa": "/ðə/",
+   "mean": "（特指）这；那",
+   "se": "限定词",
+   "lk": [
+    [
+     72,
+     "noun · 名词"
+    ]
+   ]
+  },
+  "70": {
+   "w": "Chinese",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/ˌtʃaɪˈniːz/",
+   "mean": "中国的",
+   "se": "定语",
+   "lk": [
+    [
+     72,
+     "noun · 名词"
+    ]
+   ]
+  },
+  "71": {
+   "w": "national",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/ˈnæʃnəl/",
+   "mean": "国家的",
+   "se": "定语",
+   "lk": [
+    [
+     72,
+     "noun · 名词"
+    ]
+   ],
+   "ch": "national flag 国旗",
+   "wb": "nation（国家）+ -al → national"
+  },
+  "72": {
+   "w": "flag",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/flæɡ/",
+   "mean": "旗",
+   "se": "主语",
+   "lk": [
+    [
+     71,
+     "adjective · 定语"
+    ],
+    [
+     73,
+     "verb · 谓语"
+    ]
+   ],
+   "ch": "the national flag 国旗"
+  },
+  "73": {
+   "w": "flew",
+   "pos": "verb",
+   "posL": "Verb (Past) · 动词过去式",
+   "ipa": "/fluː/",
+   "mean": "飘扬",
+   "se": "谓语",
+   "lk": [
+    [
+     72,
+     "subject · 主语"
+    ],
+    [
+     74,
+     "preposition · 介词"
+    ]
+   ],
+   "wb": "fly 的过去式（不规则：fly → flew → flown）"
+  },
+  "74": {
+   "w": "above",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/əˈbʌv/",
+   "mean": "在……上方",
+   "se": "介词",
+   "lk": [
+    [
+     78,
+     "object of prep · 介词宾语",
+     "the world’s highest mountain"
+    ]
+   ]
+  },
+  "75": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Article · 冠词",
+   "ipa": "/ðə/",
+   "mean": "（特指）这；那",
+   "se": "限定词",
+   "lk": [
+    [
+     76,
+     "noun · 名词"
+    ]
+   ]
+  },
+  "76": {
+   "w": "world’s",
+   "pos": "noun",
+   "posL": "Noun (Possessive) · 名词所有格",
+   "ipa": "/wɜːldz/",
+   "mean": "世界的",
+   "se": "定语",
+   "lk": [
+    [
+     78,
+     "noun · 名词"
+    ]
+   ],
+   "wb": "world + ’s → world’s（……的）"
+  },
+  "77": {
+   "w": "highest",
+   "pos": "adj",
+   "posL": "Adjective (Superlative) · 形容词最高级",
+   "ipa": "/ˈhaɪɪst/",
+   "mean": "最高的",
+   "se": "定语",
+   "lk": [
+    [
+     78,
+     "noun · 名词"
+    ]
+   ],
+   "ch": "the world’s highest mountain 世界最高峰",
+   "wb": "high → higher → highest"
+  },
+  "78": {
+   "w": "mountain",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/ˈmaʊntən/",
+   "mean": "山",
+   "se": "介词宾语",
+   "lk": [
+    [
+     77,
+     "adjective · 定语"
+    ],
+    [
+     74,
+     "preposition · 介词"
+    ]
+   ]
+  },
+  "79": {
+   "w": "for",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/fɔː/",
+   "mean": "（for the first time 里的介词）",
+   "se": "介词",
+   "lk": [
+    [
+     82,
+     "object of prep · 介词宾语",
+     "the first time"
+    ]
+   ],
+   "ch": "for the first time 第一次"
+  },
+  "80": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Article · 冠词",
+   "ipa": "/ðə/",
+   "mean": "（特指）这；那",
+   "se": "限定词",
+   "lk": [
+    [
+     82,
+     "noun · 名词",
+     "first time"
+    ]
+   ]
+  },
+  "81": {
+   "w": "first",
+   "pos": "num",
+   "posL": "Ordinal Number · 序数词",
+   "ipa": "/fɜːst/",
+   "mean": "第一",
+   "se": "定语",
+   "lk": [
+    [
+     82,
+     "noun · 名词"
+    ]
+   ],
+   "ch": "for the first time 第一次"
+  },
+  "82": {
+   "w": "time.",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/taɪm/",
+   "mean": "次",
+   "se": "介词宾语",
+   "lk": [
+    [
+     81,
+     "ordinal · 定语"
+    ],
+    [
+     79,
+     "preposition · 介词"
+    ]
+   ],
+   "ch": "for the first time 第一次"
+  }
+ },
+ "p4": {
+  "0": {
+   "w": "In",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/ɪn/",
+   "mean": "在（某一年）",
+   "se": "介词",
+   "lk": [
+    [
+     1,
+     "object of prep · 介词宾语"
+    ]
+   ],
+   "ch": "in + 年份：in 1975"
+  },
+  "1": {
+   "w": "1975,",
+   "pos": "num",
+   "posL": "Number · 数词",
+   "ipa": "nineteen seventy-five",
+   "mean": "1975 年",
+   "se": "介词宾语",
+   "lk": [
+    [
+     0,
+     "preposition · 介词"
+    ]
+   ]
+  },
+  "2": {
+   "w": "another",
+   "pos": "det",
+   "posL": "Determiner · 限定词",
+   "ipa": "/əˈnʌðə/",
+   "mean": "另一（支）",
+   "se": "定语",
+   "lk": [
+    [
+     4,
+     "noun · 名词"
+    ]
+   ],
+   "wb": "an + other → another，后面跟单数名词"
+  },
+  "3": {
+   "w": "Chinese",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/ˌtʃaɪˈniːz/",
+   "mean": "中国的",
+   "se": "定语",
+   "lk": [
+    [
+     4,
+     "noun · 名词"
+    ]
+   ]
+  },
+  "4": {
+   "w": "team",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/tiːm/",
+   "mean": "队伍",
+   "se": "主语",
+   "lk": [
+    [
+     2,
+     "determiner · 定语"
+    ],
+    [
+     5,
+     "verb · 谓语"
+    ]
+   ]
+  },
+  "5": {
+   "w": "climbed",
+   "pos": "verb",
+   "posL": "Verb (Past) · 动词过去式",
+   "ipa": "/klaɪmd/",
+   "mean": "攀登；爬",
+   "se": "谓语",
+   "lk": [
+    [
+     4,
+     "subject · 主语"
+    ],
+    [
+     6,
+     "preposition · 介词"
+    ]
+   ],
+   "ch": "climb to the top of …… 登上……的顶",
+   "wb": "climb + -ed"
+  },
+  "6": {
+   "w": "to",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/tə/",
+   "mean": "到",
+   "se": "介词",
+   "lk": [
+    [
+     8,
+     "object of prep · 介词宾语",
+     "the top"
+    ]
+   ]
+  },
+  "7": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Article · 冠词",
+   "ipa": "/ðə/",
+   "mean": "（特指）这；那",
+   "se": "限定词",
+   "lk": [
+    [
+     8,
+     "noun · 名词"
+    ]
+   ]
+  },
+  "8": {
+   "w": "top",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/tɒp/",
+   "mean": "顶部；顶峰",
+   "se": "介词宾语",
+   "lk": [
+    [
+     6,
+     "preposition · 介词"
+    ],
+    [
+     10,
+     "of-phrase · 定语",
+     "of Qomolangma"
+    ]
+   ]
+  },
+  "9": {
+   "w": "of",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/əv/",
+   "mean": "……的",
+   "se": "介词",
+   "lk": [
+    [
+     10,
+     "object of prep · 介词宾语"
+    ]
+   ]
+  },
+  "10": {
+   "w": "Qomolangma",
+   "pos": "noun",
+   "posL": "Proper Noun · 专有名词（山名）",
+   "ipa": "/ˈtʃəʊməʊˌlɑːŋmə/",
+   "mean": "珠穆朗玛峰",
+   "se": "介词宾语",
+   "lk": [
+    [
+     9,
+     "preposition · 介词"
+    ]
+   ]
+  },
+  "11": {
+   "w": "to",
+   "pos": "det",
+   "posL": "Infinitive Marker · 不定式符号",
+   "ipa": "/tə/",
+   "mean": "（不定式符号，后面跟动词原形）",
+   "se": "不定式符号",
+   "lk": [
+    [
+     12,
+     "verb · 动词原形"
+    ]
+   ]
+  },
+  "12": {
+   "w": "do",
+   "pos": "verb",
+   "posL": "Verb (Base) · 动词原形",
+   "ipa": "/duː/",
+   "mean": "做",
+   "se": "目的状语",
+   "lk": [
+    [
+     5,
+     "verb · 谓语"
+    ],
+    [
+     13,
+     "object · 宾语"
+    ]
+   ],
+   "ch": "do research 做研究"
+  },
+  "13": {
+   "w": "research.",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/rɪˈsɜːtʃ/",
+   "mean": "研究",
+   "se": "宾语",
+   "lk": [
+    [
+     12,
+     "verb · 动词"
+    ]
+   ],
+   "ch": "do research 做研究（research 不可数）"
+  },
+  "14": {
+   "w": "This",
+   "pos": "det",
+   "posL": "Determiner · 限定词",
+   "ipa": "/ðɪs/",
+   "mean": "这（一）",
+   "se": "定语",
+   "lk": [
+    [
+     15,
+     "noun · 名词"
+    ]
+   ]
+  },
+  "15": {
+   "w": "time,",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/taɪm/",
+   "mean": "次",
+   "se": "状语",
+   "lk": [
+    [
+     14,
+     "determiner · 定语"
+    ],
+    [
+     17,
+     "verb · 谓语"
+    ]
+   ],
+   "ch": "this time 这一次"
+  },
+  "16": {
+   "w": "they",
+   "pos": "pron",
+   "posL": "Pronoun · 代词",
+   "ipa": "/ðeɪ/",
+   "mean": "他们（1975 年的队伍）",
+   "se": "主语",
+   "lk": [
+    [
+     4,
+     "refers to · 指代",
+     "team"
+    ],
+    [
+     17,
+     "verb · 谓语"
+    ]
+   ]
+  },
+  "17": {
+   "w": "brought",
+   "pos": "verb",
+   "posL": "Verb (Past) · 动词过去式",
+   "ipa": "/brɔːt/",
+   "mean": "带来",
+   "se": "谓语",
+   "lk": [
+    [
+     16,
+     "subject · 主语"
+    ],
+    [
+     19,
+     "object · 宾语",
+     "a ladder"
+    ],
+    [
+     20,
+     "preposition · 介词"
+    ]
+   ],
+   "ch": "bring sth. to …… 把……带到……",
+   "wb": "bring 的过去式（不规则：bring → brought）"
+  },
+  "18": {
+   "w": "a",
+   "pos": "det",
+   "posL": "Article · 冠词",
+   "ipa": "/ə/",
+   "mean": "一（个、支、架）",
+   "se": "限定词",
+   "lk": [
+    [
+     19,
+     "noun · 名词"
+    ]
+   ]
+  },
+  "19": {
+   "w": "ladder",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/ˈlædə/",
+   "mean": "梯子",
+   "se": "宾语",
+   "lk": [
+    [
+     18,
+     "article · 限定词"
+    ],
+    [
+     17,
+     "verb · 谓语"
+    ]
+   ]
+  },
+  "20": {
+   "w": "to",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/tə/",
+   "mean": "到",
+   "se": "介词",
+   "lk": [
+    [
+     23,
+     "object of prep · 介词宾语",
+     "the Second Step"
+    ]
+   ],
+   "ch": "bring … to … 带到……"
+  },
+  "21": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Article · 冠词",
+   "ipa": "/ðə/",
+   "mean": "（特指）这；那",
+   "se": "限定词",
+   "lk": [
+    [
+     23,
+     "noun · 名词",
+     "Second Step"
+    ]
+   ]
+  },
+  "22": {
+   "w": "Second",
+   "pos": "noun",
+   "posL": "Proper Noun (Place) · 专有名词（地名）",
+   "ipa": "/ˈsekənd step/",
+   "mean": "第二台阶",
+   "se": "介词宾语",
+   "lk": [
+    [
+     20,
+     "preposition · 介词"
+    ]
+   ],
+   "grp": [
+    22,
+    23
+   ],
+   "head": "Second Step"
+  },
+  "23": {
+   "w": "Step.",
+   "pos": "noun",
+   "posL": "Proper Noun (Place) · 专有名词（地名）",
+   "ipa": "/ˈsekənd step/",
+   "mean": "第二台阶",
+   "se": "介词宾语",
+   "lk": [
+    [
+     20,
+     "preposition · 介词"
+    ]
+   ],
+   "grp": [
+    22,
+    23
+   ],
+   "head": "Second Step"
+  },
+  "24": {
+   "w": "Until",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/ənˈtɪl/",
+   "mean": "直到……（为止）",
+   "se": "介词",
+   "lk": [
+    [
+     25,
+     "object of prep · 介词宾语"
+    ]
+   ],
+   "ch": "until 2007 一直到 2007 年"
+  },
+  "25": {
+   "w": "2007,",
+   "pos": "num",
+   "posL": "Number · 数词",
+   "ipa": "two thousand and seven",
+   "mean": "2007 年",
+   "se": "介词宾语",
+   "lk": [
+    [
+     24,
+     "preposition · 介词"
+    ]
+   ],
+   "wb": "2000 年以后的年份常读 two thousand and …"
+  },
+  "26": {
+   "w": "almost",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/ˈɔːlməʊst/",
+   "mean": "几乎；差不多",
+   "se": "状语",
+   "lk": [
+    [
+     27,
+     "determiner · 定语"
+    ]
+   ],
+   "ch": "almost all 几乎所有的"
+  },
+  "27": {
+   "w": "all",
+   "pos": "det",
+   "posL": "Determiner · 限定词",
+   "ipa": "/ɔːl/",
+   "mean": "所有的",
+   "se": "定语",
+   "lk": [
+    [
+     28,
+     "noun · 名词"
+    ]
+   ]
+  },
+  "28": {
+   "w": "climbers",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 名词复数",
+   "ipa": "/ˈklaɪməz/",
+   "mean": "登山者",
+   "se": "主语",
+   "lk": [
+    [
+     27,
+     "determiner · 定语"
+    ],
+    [
+     33,
+     "verb · 谓语"
+    ]
+   ]
+  },
+  "29": {
+   "w": "from",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/frɒm/",
+   "mean": "来自；从",
+   "se": "介词",
+   "lk": [
+    [
+     32,
+     "object of prep · 介词宾语",
+     "the northern side"
+    ],
+    [
+     28,
+     "noun · 主语"
+    ]
+   ],
+   "ch": "climbers from the northern side 从北坡登山的人"
+  },
+  "30": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Article · 冠词",
+   "ipa": "/ðə/",
+   "mean": "（特指）这；那",
+   "se": "限定词",
+   "lk": [
+    [
+     32,
+     "noun · 名词",
+     "northern side"
+    ]
+   ]
+  },
+  "31": {
+   "w": "northern",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/ˈnɔːðən/",
+   "mean": "北边的",
+   "se": "定语",
+   "lk": [
+    [
+     32,
+     "noun · 名词"
+    ]
+   ]
+  },
+  "32": {
+   "w": "side",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/saɪd/",
+   "mean": "一侧；一面",
+   "se": "介词宾语",
+   "lk": [
+    [
+     31,
+     "adjective · 定语"
+    ],
+    [
+     29,
+     "preposition · 介词"
+    ]
+   ]
+  },
+  "33": {
+   "w": "used",
+   "pos": "verb",
+   "posL": "Verb (Past) · 动词过去式",
+   "ipa": "/juːzd/",
+   "mean": "使用",
+   "se": "谓语",
+   "lk": [
+    [
+     28,
+     "subject · 主语"
+    ],
+    [
+     36,
+     "object · 宾语",
+     "Chinese Ladder"
+    ]
+   ],
+   "ch": "use sth. to do 用……来做",
+   "wb": "use + -d"
+  },
+  "34": {
+   "w": "this",
+   "pos": "det",
+   "posL": "Determiner · 限定词",
+   "ipa": "/ðɪs/",
+   "mean": "这（架）",
+   "se": "定语",
+   "lk": [
+    [
+     36,
+     "noun · 名词",
+     "Chinese Ladder"
+    ]
+   ]
+  },
+  "35": {
+   "w": "“Chinese",
+   "pos": "noun",
+   "posL": "Proper Noun (Name) · 专有名词（梯子的名字）",
+   "ipa": "/ˌtʃaɪˈniːz ˈlædə/",
+   "mean": "“中国梯”",
+   "se": "宾语",
+   "lk": [
+    [
+     33,
+     "verb · 谓语"
+    ],
+    [
+     34,
+     "determiner · 定语"
+    ]
+   ],
+   "wb": "引号里是大家给这架梯子起的名字",
+   "grp": [
+    35,
+    36
+   ],
+   "head": "“Chinese Ladder”"
+  },
+  "36": {
+   "w": "Ladder”",
+   "pos": "noun",
+   "posL": "Proper Noun (Name) · 专有名词（梯子的名字）",
+   "ipa": "/ˌtʃaɪˈniːz ˈlædə/",
+   "mean": "“中国梯”",
+   "se": "宾语",
+   "lk": [
+    [
+     33,
+     "verb · 谓语"
+    ],
+    [
+     34,
+     "determiner · 定语"
+    ]
+   ],
+   "wb": "引号里是大家给这架梯子起的名字",
+   "grp": [
+    35,
+    36
+   ],
+   "head": "“Chinese Ladder”"
+  },
+  "37": {
+   "w": "to",
+   "pos": "det",
+   "posL": "Infinitive Marker · 不定式符号",
+   "ipa": "/tə/",
+   "mean": "（不定式符号，后面跟动词原形）",
+   "se": "不定式符号",
+   "lk": [
+    [
+     38,
+     "verb · 动词原形"
+    ]
+   ]
+  },
+  "38": {
+   "w": "reach",
+   "pos": "verb",
+   "posL": "Verb (Base) · 动词原形",
+   "ipa": "/riːtʃ/",
+   "mean": "到达",
+   "se": "目的状语",
+   "lk": [
+    [
+     33,
+     "verb · 谓语"
+    ],
+    [
+     40,
+     "object · 宾语",
+     "the top"
+    ]
+   ],
+   "ch": "use … to reach … 用……来到达"
+  },
+  "39": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Article · 冠词",
+   "ipa": "/ðə/",
+   "mean": "（特指）这；那",
+   "se": "限定词",
+   "lk": [
+    [
+     40,
+     "noun · 名词"
+    ]
+   ]
+  },
+  "40": {
+   "w": "top",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/tɒp/",
+   "mean": "顶峰",
+   "se": "宾语",
+   "lk": [
+    [
+     38,
+     "verb · 动词"
+    ]
+   ]
+  },
+  "41": {
+   "w": "much",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/mʌtʃ/",
+   "mean": "（比……）得多",
+   "se": "状语",
+   "lk": [
+    [
+     42,
+     "comparative · 状语"
+    ]
+   ],
+   "ch": "much + 比较级：……得多"
+  },
+  "42": {
+   "w": "faster.",
+   "pos": "adv",
+   "posL": "Adverb (Comparative) · 副词比较级",
+   "ipa": "/ˈfɑːstə/",
+   "mean": "更快地",
+   "se": "状语",
+   "lk": [
+    [
+     41,
+     "adverb · 状语"
+    ],
+    [
+     38,
+     "verb · 动词"
+    ]
+   ],
+   "wb": "fast → faster → fastest"
+  },
+  "43": {
+   "w": "In",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/ɪn/",
+   "mean": "在（某一年）",
+   "se": "介词",
+   "lk": [
+    [
+     44,
+     "object of prep · 介词宾语"
+    ]
+   ]
+  },
+  "44": {
+   "w": "2020,",
+   "pos": "num",
+   "posL": "Number · 数词",
+   "ipa": "twenty twenty",
+   "mean": "2020 年",
+   "se": "介词宾语",
+   "lk": [
+    [
+     43,
+     "preposition · 介词"
+    ]
+   ],
+   "wb": "2020 读作 twenty twenty"
+  },
+  "45": {
+   "w": "a",
+   "pos": "det",
+   "posL": "Article · 冠词",
+   "ipa": "/ə/",
+   "mean": "一（个、支、架）",
+   "se": "限定词",
+   "lk": [
+    [
+     48,
+     "noun · 名词"
+    ]
+   ]
+  },
+  "46": {
+   "w": "Chinese",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/ˌtʃaɪˈniːz/",
+   "mean": "中国的",
+   "se": "定语",
+   "lk": [
+    [
+     48,
+     "noun · 名词"
+    ]
+   ]
+  },
+  "47": {
+   "w": "research",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/rɪˈsɜːtʃ/",
+   "mean": "科学研究（的）",
+   "se": "定语",
+   "lk": [
+    [
+     48,
+     "noun · 名词"
+    ]
+   ],
+   "ch": "a research team 一支科考队"
+  },
+  "48": {
+   "w": "team",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/tiːm/",
+   "mean": "队伍",
+   "se": "主语",
+   "lk": [
+    [
+     47,
+     "noun · 定语"
+    ],
+    [
+     49,
+     "verb · 谓语"
+    ]
+   ]
+  },
+  "49": {
+   "w": "went",
+   "pos": "verb",
+   "posL": "Verb (Past) · 动词过去式",
+   "ipa": "/went/",
+   "mean": "去",
+   "se": "谓语",
+   "lk": [
+    [
+     48,
+     "subject · 主语"
+    ],
+    [
+     50,
+     "preposition · 介词"
+    ]
+   ],
+   "ch": "go to …… 去……",
+   "wb": "go 的过去式（不规则）"
+  },
+  "50": {
+   "w": "to",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/tə/",
+   "mean": "到",
+   "se": "介词",
+   "lk": [
+    [
+     51,
+     "object of prep · 介词宾语"
+    ]
+   ]
+  },
+  "51": {
+   "w": "Qomolangma",
+   "pos": "noun",
+   "posL": "Proper Noun · 专有名词（山名）",
+   "ipa": "/ˈtʃəʊməʊˌlɑːŋmə/",
+   "mean": "珠穆朗玛峰",
+   "se": "介词宾语",
+   "lk": [
+    [
+     50,
+     "preposition · 介词"
+    ]
+   ]
+  },
+  "52": {
+   "w": "to",
+   "pos": "det",
+   "posL": "Infinitive Marker · 不定式符号",
+   "ipa": "/tə/",
+   "mean": "（不定式符号，后面跟动词原形）",
+   "se": "不定式符号",
+   "lk": [
+    [
+     53,
+     "verb · 动词原形"
+    ]
+   ]
+  },
+  "53": {
+   "w": "measure",
+   "pos": "verb",
+   "posL": "Verb (Base) · 动词原形",
+   "ipa": "/ˈmeʒə/",
+   "mean": "测量",
+   "se": "目的状语",
+   "lk": [
+    [
+     49,
+     "verb · 谓语"
+    ],
+    [
+     55,
+     "object · 宾语",
+     "height—8,848.86"
+    ]
+   ],
+   "ch": "measure its height 测量它的高度"
+  },
+  "54": {
+   "w": "its",
+   "pos": "pron",
+   "posL": "Possessive Pronoun · 形容词性物主代词",
+   "ipa": "/ɪts/",
+   "mean": "它的（珠峰的）",
+   "se": "定语",
+   "lk": [
+    [
+     55,
+     "noun · 名词",
+     "height—8,848.86"
+    ]
+   ],
+   "wb": "its（它的）和 it’s（it is）不一样"
+  },
+  "55": {
+   "w": "height—8,848.86",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/haɪt/ — eight thousand eight hundred and forty-eight point eight six",
+   "mean": "高度——8848.86",
+   "se": "宾语",
+   "lk": [
+    [
+     53,
+     "verb · 动词"
+    ],
+    [
+     56,
+     "appositive · 同位语"
+    ]
+   ],
+   "wb": "height 是 high 的名词；破折号后面说出高度是多少；小数点读 point，后面的数字一个个读"
+  },
+  "56": {
+   "w": "metres.",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 名词复数",
+   "ipa": "/ˈmiːtəz/",
+   "mean": "米",
+   "se": "同位语",
+   "lk": [
+    [
+     55,
+     "noun · 宾语",
+     "height—8,848.86"
+    ]
+   ],
+   "wb": "破折号后面的 8,848.86 metres 说明 height 是多少，是 height 的同位语"
+  }
+ },
+ "p5": {
+  "0": {
+   "w": "Climbing",
+   "pos": "noun",
+   "posL": "Verb (-ing, Gerund) · 动名词",
+   "ipa": "/ˈklaɪmɪŋ/",
+   "mean": "攀登",
+   "se": "主语",
+   "lk": [
+    [
+     1,
+     "object · 宾语"
+    ],
+    [
+     2,
+     "linking verb · 谓语"
+    ]
+   ],
+   "ch": "Climbing Qomolangma 攀登珠峰（动名词短语作主语，谓语用单数 is）"
+  },
+  "1": {
+   "w": "Qomolangma",
+   "pos": "noun",
+   "posL": "Proper Noun · 专有名词（山名）",
+   "ipa": "/ˈtʃəʊməʊˌlɑːŋmə/",
+   "mean": "珠穆朗玛峰",
+   "se": "主语",
+   "lk": [
+    [
+     0,
+     "gerund · 主语"
+    ]
+   ]
+  },
+  "2": {
+   "w": "is",
+   "pos": "verb",
+   "posL": "Linking Verb · 系动词",
+   "ipa": "/ɪz/",
+   "mean": "是",
+   "se": "谓语",
+   "lk": [
+    [
+     1,
+     "subject · 主语",
+     "Climbing Qomolangma"
+    ],
+    [
+     3,
+     "complement · 表语"
+    ]
+   ]
+  },
+  "3": {
+   "w": "dangerous.",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/ˈdeɪndʒərəs/",
+   "mean": "危险的",
+   "se": "表语",
+   "lk": [
+    [
+     2,
+     "linking verb · 谓语"
+    ]
+   ],
+   "wb": "danger（危险）+ -ous → dangerous"
+  },
+  "4": {
+   "w": "Some",
+   "pos": "det",
+   "posL": "Determiner · 限定词",
+   "ipa": "/sʌm/",
+   "mean": "一些",
+   "se": "定语",
+   "lk": [
+    [
+     5,
+     "noun · 名词"
+    ]
+   ]
+  },
+  "5": {
+   "w": "climbers",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 名词复数",
+   "ipa": "/ˈklaɪməz/",
+   "mean": "登山者",
+   "se": "主语",
+   "lk": [
+    [
+     4,
+     "determiner · 定语"
+    ],
+    [
+     6,
+     "verb · 谓语"
+    ]
+   ]
+  },
+  "6": {
+   "w": "reach",
+   "pos": "verb",
+   "posL": "Verb (Base) · 动词原形",
+   "ipa": "/riːtʃ/",
+   "mean": "到达",
+   "se": "谓语",
+   "lk": [
+    [
+     5,
+     "subject · 主语"
+    ],
+    [
+     8,
+     "object · 宾语",
+     "the top"
+    ]
+   ],
+   "ch": "reach the top 登顶"
+  },
+  "7": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Article · 冠词",
+   "ipa": "/ðə/",
+   "mean": "（特指）这；那",
+   "se": "限定词",
+   "lk": [
+    [
+     8,
+     "noun · 名词"
+    ]
+   ]
+  },
+  "8": {
+   "w": "top",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/tɒp/",
+   "mean": "顶峰",
+   "se": "宾语",
+   "lk": [
+    [
+     6,
+     "verb · 谓语"
+    ]
+   ]
+  },
+  "9": {
+   "w": "successfully,",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/səkˈsesfəli/",
+   "mean": "成功地",
+   "se": "状语",
+   "lk": [
+    [
+     6,
+     "verb · 谓语"
+    ]
+   ],
+   "wb": "success（成功）→ successful（形容词）→ successfully（副词）"
+  },
+  "10": {
+   "w": "but",
+   "pos": "conj",
+   "posL": "Conjunction · 连词",
+   "ipa": "/bʌt/",
+   "mean": "但是",
+   "se": "连词",
+   "lk": [
+    [
+     12,
+     "verb · 谓语"
+    ]
+   ]
+  },
+  "11": {
+   "w": "many",
+   "pos": "pron",
+   "posL": "Pronoun · 代词",
+   "ipa": "/ˈmeni/",
+   "mean": "许多人（许多登山者）",
+   "se": "主语",
+   "lk": [
+    [
+     12,
+     "verb · 谓语"
+    ]
+   ],
+   "ch": "some … but many … 有些……但很多……"
+  },
+  "12": {
+   "w": "fail.",
+   "pos": "verb",
+   "posL": "Verb (Base) · 动词原形",
+   "ipa": "/feɪl/",
+   "mean": "失败",
+   "se": "谓语",
+   "lk": [
+    [
+     11,
+     "subject · 主语"
+    ]
+   ],
+   "wb": "fail 的名词是 failure；反义词 succeed"
+  },
+  "13": {
+   "w": "Why",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/waɪ/",
+   "mean": "为什么",
+   "se": "状语",
+   "lk": [
+    [
+     17,
+     "verb · 谓语"
+    ]
+   ]
+  },
+  "14": {
+   "w": "do",
+   "pos": "verb",
+   "posL": "Auxiliary Verb · 助动词",
+   "ipa": "/duː/",
+   "mean": "（助动词，构成疑问句）",
+   "se": "助动词",
+   "lk": [
+    [
+     17,
+     "verb · 谓语"
+    ]
+   ],
+   "ch": "Why do + 主语 + 动词原形？"
+  },
+  "15": {
+   "w": "people",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 名词复数",
+   "ipa": "/ˈpiːpl/",
+   "mean": "人们",
+   "se": "主语",
+   "lk": [
+    [
+     17,
+     "verb · 谓语"
+    ]
+   ]
+  },
+  "16": {
+   "w": "still",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/stɪl/",
+   "mean": "仍然；还",
+   "se": "状语",
+   "lk": [
+    [
+     17,
+     "verb · 谓语"
+    ]
+   ]
+  },
+  "17": {
+   "w": "risk",
+   "pos": "verb",
+   "posL": "Verb (Base) · 动词原形",
+   "ipa": "/rɪsk/",
+   "mean": "冒……的危险",
+   "se": "谓语",
+   "lk": [
+    [
+     15,
+     "subject · 主语"
+    ],
+    [
+     19,
+     "object · 宾语",
+     "their lives"
+    ]
+   ],
+   "ch": "risk one’s life 冒生命危险",
+   "wb": "risk 作名词是“危险”；形容词 risky"
+  },
+  "18": {
+   "w": "their",
+   "pos": "pron",
+   "posL": "Possessive Pronoun · 形容词性物主代词",
+   "ipa": "/ðeə/",
+   "mean": "他们的",
+   "se": "定语",
+   "lk": [
+    [
+     19,
+     "noun · 名词"
+    ]
+   ]
+  },
+  "19": {
+   "w": "lives",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 名词复数",
+   "ipa": "/laɪvz/",
+   "mean": "生命",
+   "se": "宾语",
+   "lk": [
+    [
+     18,
+     "possessive · 定语"
+    ],
+    [
+     17,
+     "verb · 谓语"
+    ]
+   ],
+   "wb": "life 的复数（fe 变 v，再加 -s）"
+  },
+  "20": {
+   "w": "to",
+   "pos": "det",
+   "posL": "Infinitive Marker · 不定式符号",
+   "ipa": "/tə/",
+   "mean": "（不定式符号，后面跟动词原形）",
+   "se": "不定式符号",
+   "lk": [
+    [
+     21,
+     "verb · 动词原形"
+    ]
+   ]
+  },
+  "21": {
+   "w": "climb",
+   "pos": "verb",
+   "posL": "Verb (Base) · 动词原形",
+   "ipa": "/klaɪm/",
+   "mean": "攀登",
+   "se": "目的状语",
+   "lk": [
+    [
+     17,
+     "verb · 谓语"
+    ],
+    [
+     24,
+     "object · 宾语",
+     "the highest mountain"
+    ]
+   ],
+   "ch": "risk … to climb … 冒险去攀登"
+  },
+  "22": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Article · 冠词",
+   "ipa": "/ðə/",
+   "mean": "（最高级前面用 the）",
+   "se": "限定词",
+   "lk": [
+    [
+     23,
+     "superlative · 定语"
+    ]
+   ],
+   "ch": "the + 最高级"
+  },
+  "23": {
+   "w": "highest",
+   "pos": "adj",
+   "posL": "Adjective (Superlative) · 形容词最高级",
+   "ipa": "/ˈhaɪɪst/",
+   "mean": "最高的",
+   "se": "定语",
+   "lk": [
+    [
+     24,
+     "noun · 名词"
+    ]
+   ],
+   "ch": "the highest mountain in the world 世界上最高的山",
+   "wb": "high → higher → highest"
+  },
+  "24": {
+   "w": "mountain",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/ˈmaʊntən/",
+   "mean": "山",
+   "se": "宾语",
+   "lk": [
+    [
+     23,
+     "adjective · 定语"
+    ],
+    [
+     21,
+     "verb · 动词"
+    ]
+   ]
+  },
+  "25": {
+   "w": "in",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/ɪn/",
+   "mean": "在……里",
+   "se": "介词",
+   "lk": [
+    [
+     27,
+     "object of prep · 介词宾语",
+     "the world"
+    ]
+   ],
+   "ch": "最高级 + in the world 世界上最……"
+  },
+  "26": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Article · 冠词",
+   "ipa": "/ðə/",
+   "mean": "（特指）这；那",
+   "se": "限定词",
+   "lk": [
+    [
+     27,
+     "noun · 名词"
+    ]
+   ]
+  },
+  "27": {
+   "w": "world?",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/wɜːld/",
+   "mean": "世界",
+   "se": "介词宾语",
+   "lk": [
+    [
+     25,
+     "preposition · 介词"
+    ]
+   ]
+  },
+  "28": {
+   "w": "It",
+   "pos": "pron",
+   "posL": "Pronoun · 代词",
+   "ipa": "/ɪt/",
+   "mean": "这（指人们还要去登山这件事）",
+   "se": "主语",
+   "lk": [
+    [
+     29,
+     "linking verb · 谓语"
+    ]
+   ]
+  },
+  "29": {
+   "w": "is",
+   "pos": "verb",
+   "posL": "Linking Verb · 系动词",
+   "ipa": "/ɪz/",
+   "mean": "是",
+   "se": "谓语",
+   "lk": [
+    [
+     28,
+     "subject · 主语"
+    ],
+    [
+     30,
+     "conjunction · 连词"
+    ]
+   ]
+  },
+  "30": {
+   "w": "because",
+   "pos": "conj",
+   "posL": "Conjunction · 连词",
+   "ipa": "/bɪˈkɒz/",
+   "mean": "因为",
+   "se": "连词",
+   "lk": [
+    [
+     37,
+     "verb · 谓语",
+     "cannot be stopped"
+    ]
+   ],
+   "ch": "It is because … 这是因为……"
+  },
+  "31": {
+   "w": "human",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/ˈhjuːmən/",
+   "mean": "人类的",
+   "se": "定语",
+   "lk": [
+    [
+     32,
+     "noun · 名词"
+    ]
+   ]
+  },
+  "32": {
+   "w": "curiosity",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/ˌkjʊəriˈɒsəti/",
+   "mean": "好奇心；求知欲",
+   "se": "主语",
+   "lk": [
+    [
+     31,
+     "adjective · 定语"
+    ],
+    [
+     35,
+     "verb · 谓语",
+     "cannot be stopped"
+    ]
+   ],
+   "wb": "curious（好奇的）→ curiosity（名词）"
+  },
+  "33": {
+   "w": "and",
+   "pos": "conj",
+   "posL": "Conjunction · 连词",
+   "ipa": "/ənd/",
+   "mean": "和",
+   "se": "连词",
+   "lk": [
+    [
+     34,
+     "noun · 主语"
+    ]
+   ]
+  },
+  "34": {
+   "w": "ambition",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/æmˈbɪʃn/",
+   "mean": "雄心；抱负",
+   "se": "主语",
+   "lk": [
+    [
+     33,
+     "conjunction · 连词"
+    ],
+    [
+     35,
+     "verb · 谓语",
+     "cannot be stopped"
+    ]
+   ]
+  },
+  "35": {
+   "w": "cannot",
+   "pos": "verb",
+   "posL": "Modal Verb · 情态动词",
+   "ipa": "/ˈkænɒt/",
+   "mean": "不能",
+   "se": "情态动词",
+   "lk": [
+    [
+     37,
+     "verb · 谓语"
+    ]
+   ],
+   "ch": "cannot be + 过去分词（被动）：不能被……"
+  },
+  "36": {
+   "w": "be",
+   "pos": "verb",
+   "posL": "Auxiliary Verb · 助动词",
+   "ipa": "/bi/",
+   "mean": "被（构成被动语态）",
+   "se": "助动词",
+   "lk": [
+    [
+     37,
+     "past participle · 谓语"
+    ]
+   ],
+   "ch": "be stopped 被阻止"
+  },
+  "37": {
+   "w": "stopped.",
+   "pos": "verb",
+   "posL": "Verb (Past Participle) · 过去分词",
+   "ipa": "/stɒpt/",
+   "mean": "被阻止；被挡住",
+   "se": "谓语",
+   "lk": [
+    [
+     34,
+     "subject · 主语",
+     "curiosity and ambition"
+    ],
+    [
+     35,
+     "modal · 情态动词"
+    ]
+   ],
+   "wb": "stop 的过去分词（双写 p 加 -ed）"
+  },
+  "38": {
+   "w": "Or,",
+   "pos": "conj",
+   "posL": "Conjunction · 连词",
+   "ipa": "/ɔː/",
+   "mean": "或者（换一种说法）",
+   "se": "连词",
+   "lk": [
+    [
+     48,
+     "linking verb · 谓语"
+    ]
+   ]
+  },
+  "39": {
+   "w": "as",
+   "pos": "conj",
+   "posL": "Conjunction · 连词",
+   "ipa": "/æz/",
+   "mean": "正如",
+   "se": "连词",
+   "lk": [
+    [
+     45,
+     "verb · 谓语"
+    ]
+   ],
+   "ch": "as sb. put it 正如某人所说"
+  },
+  "40": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Article · 冠词",
+   "ipa": "/ðə/",
+   "mean": "（特指）这；那",
+   "se": "限定词",
+   "lk": [
+    [
+     42,
+     "noun · 名词"
+    ]
+   ]
+  },
+  "41": {
+   "w": "English",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/ˈɪŋɡlɪʃ/",
+   "mean": "英国的；英格兰的",
+   "se": "定语",
+   "lk": [
+    [
+     42,
+     "noun · 名词"
+    ]
+   ]
+  },
+  "42": {
+   "w": "explorer",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/ɪkˈsplɔːrə/",
+   "mean": "探险家",
+   "se": "主语（从句）",
+   "lk": [
+    [
+     41,
+     "adjective · 定语"
+    ],
+    [
+     44,
+     "name · 同位语",
+     "George Mallory"
+    ]
+   ],
+   "wb": "explore（探险）+ -er（人）→ explorer"
+  },
+  "43": {
+   "w": "George",
+   "pos": "noun",
+   "posL": "Proper Noun (Name) · 专有名词（人名）",
+   "ipa": "/dʒɔːdʒ ˈmæləri/",
+   "mean": "乔治·马洛里（英国登山家）",
+   "se": "同位语",
+   "lk": [
+    [
+     42,
+     "noun · 主语"
+    ],
+    [
+     45,
+     "verb · 谓语"
+    ]
+   ],
+   "wb": "名在前、姓在后",
+   "grp": [
+    43,
+    44
+   ],
+   "head": "George Mallory"
+  },
+  "44": {
+   "w": "Mallory",
+   "pos": "noun",
+   "posL": "Proper Noun (Name) · 专有名词（人名）",
+   "ipa": "/dʒɔːdʒ ˈmæləri/",
+   "mean": "乔治·马洛里（英国登山家）",
+   "se": "同位语",
+   "lk": [
+    [
+     42,
+     "noun · 主语"
+    ],
+    [
+     45,
+     "verb · 谓语"
+    ]
+   ],
+   "wb": "名在前、姓在后",
+   "grp": [
+    43,
+    44
+   ],
+   "head": "George Mallory"
+  },
+  "45": {
+   "w": "put",
+   "pos": "verb",
+   "posL": "Verb (Past) · 动词过去式",
+   "ipa": "/pʊt/",
+   "mean": "表达；说",
+   "se": "谓语（从句）",
+   "lk": [
+    [
+     44,
+     "subject · 主语",
+     "George Mallory"
+    ],
+    [
+     46,
+     "object · 宾语"
+    ]
+   ],
+   "ch": "put it 说；表达",
+   "wb": "put 的过去式还是 put"
+  },
+  "46": {
+   "w": "it,",
+   "pos": "pron",
+   "posL": "Pronoun · 代词",
+   "ipa": "/ɪt/",
+   "mean": "它（指这个道理）",
+   "se": "宾语（从句）",
+   "lk": [
+    [
+     45,
+     "verb · 谓语"
+    ]
+   ],
+   "ch": "as … put it 正如……所说"
+  },
+  "47": {
+   "w": "it",
+   "pos": "pron",
+   "posL": "Pronoun · 代词",
+   "ipa": "/ɪt/",
+   "mean": "这（指人们去登山的原因）",
+   "se": "主语",
+   "lk": [
+    [
+     48,
+     "linking verb · 谓语"
+    ]
+   ]
+  },
+  "48": {
+   "w": "is",
+   "pos": "verb",
+   "posL": "Linking Verb · 系动词",
+   "ipa": "/ɪz/",
+   "mean": "是",
+   "se": "谓语",
+   "lk": [
+    [
+     47,
+     "subject · 主语"
+    ],
+    [
+     50,
+     "clause · 表语从句"
+    ]
+   ]
+  },
+  "49": {
+   "w": "simply",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/ˈsɪmpli/",
+   "mean": "仅仅；只不过",
+   "se": "状语",
+   "lk": [
+    [
+     48,
+     "linking verb · 谓语"
+    ]
+   ]
+  },
+  "50": {
+   "w": "“because",
+   "pos": "conj",
+   "posL": "Conjunction · 连词",
+   "ipa": "/bɪˈkɒz/",
+   "mean": "因为",
+   "se": "连词",
+   "lk": [
+    [
+     51,
+     "clause · 表语从句"
+    ]
+   ],
+   "ch": "It is because … 这是因为……"
+  },
+  "51": {
+   "w": "it’s",
+   "pos": "pron",
+   "posL": "Pronoun · 代词",
+   "ipa": "/ɪts/",
+   "mean": "它是（it is 的缩写；it 指这座山）",
+   "se": "主语 + 谓语",
+   "lk": [
+    [
+     52,
+     "adverb · 表语"
+    ]
+   ],
+   "wb": "it’s = it is；和 its（它的）不一样"
+  },
+  "52": {
+   "w": "there”!",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/ðeə/",
+   "mean": "在那里",
+   "se": "表语",
+   "lk": [
+    [
+     51,
+     "it’s · 主语 + 谓语"
+    ]
+   ],
+   "ch": "because it’s there 因为它就在那里"
+  }
+ }
+}

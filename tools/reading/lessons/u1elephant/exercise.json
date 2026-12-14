@@ -1,0 +1,108 @@
+{
+ "ideas": [],
+ "tf": [],
+ "notes": [
+  "What elephants are",
+  "What they look like and what they can do",
+  "What they are like",
+  "How to save them"
+ ],
+ "more": [
+  {
+   "type": "match",
+   "no": "1c",
+   "q": "Read the post again and answer the questions.",
+   "zh": "再读一遍帖子：给每个问题配上课文里的答案。",
+   "pairs": [
+    [
+     "When do Thai people celebrate Thai Elephant Day?",
+     "On 13 March.",
+     "p1"
+    ],
+    [
+     "What do elephants use to carry things?",
+     "Their trunks.",
+     "p2"
+    ],
+    [
+     "Are elephants clever? Give your reasons.",
+     "Yes. They can remember one another and places with food and water after many years.",
+     "p3"
+    ],
+    [
+     "Why are elephants in danger now?",
+     "People cut down too many trees and kill elephants for their ivory.",
+     "p4"
+    ],
+    [
+     "How can we help save elephants?",
+     "We can save the forests and not buy things made of ivory.",
+     "p4"
+    ]
+   ]
+  },
+  {
+   "type": "cloze",
+   "no": "1d",
+   "q": "Complete the mind map with the information from the post.",
+   "zh": "用帖子里的信息把思维导图补完整。",
+   "items": [
+    [
+     "What they are — Thailand’s ___ animal",
+     "national",
+     "p1"
+    ],
+    [
+     "What they are — a symbol of ___",
+     "good luck",
+     "p1"
+    ],
+    [
+     "What they look like — huge; ___ ears",
+     "large",
+     "p2"
+    ],
+    [
+     "What they look like — ___ trunks",
+     "long",
+     "p2"
+    ],
+    [
+     "What they can do — pick up and carry ___ things",
+     "heavy",
+     "p2"
+    ],
+    [
+     "What they can do — play and ___ in the water",
+     "swim",
+     "p3"
+    ],
+    [
+     "What they can do — ___ places and other elephants well",
+     "remember",
+     "p3"
+    ],
+    [
+     "What they are like — playful; ___; kind",
+     "clever",
+     "p3"
+    ],
+    [
+     "How to save them — don’t ___ too many trees",
+     "cut down",
+     "p4"
+    ],
+    [
+     "How to save them — don’t ___ things made of ivory",
+     "buy",
+     "p4"
+    ]
+   ],
+   "extra": [
+    "water"
+   ]
+  }
+ ],
+ "no": {},
+ "ex": "课本 1c、1d · 读后练习"
+}

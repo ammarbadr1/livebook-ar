@@ -1,0 +1,5250 @@
+{
+ "p1": {
+  "0": {
+   "w": "In",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/ɪn/",
+   "mean": "在……里",
+   "se": "介词",
+   "lk": [
+    [
+     2,
+     "object of a preposition · 介词宾语",
+     "story"
+    ]
+   ],
+   "ch": "in this story 在这个故事里"
+  },
+  "1": {
+   "w": "this",
+   "pos": "det",
+   "posL": "Determiner · 限定词",
+   "ipa": "/ðɪs/",
+   "mean": "这个",
+   "se": "限定词",
+   "lk": [
+    [
+     2,
+     "object of a preposition · 介词宾语",
+     "story"
+    ]
+   ]
+  },
+  "2": {
+   "w": "story,",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/ˈstɔːri/",
+   "mean": "故事",
+   "se": "介词宾语",
+   "lk": [
+    [
+     0,
+     "preposition · 介词",
+     "In"
+    ]
+   ],
+   "ch": "in this story 在这个故事里"
+  },
+  "3": {
+   "w": "Mary",
+   "pos": "noun",
+   "posL": "Proper Noun (Name) · 专有名词（人名）",
+   "ipa": "/ˈmeəri ˈlenəks/",
+   "mean": "玛丽·伦诺克斯",
+   "se": "主语",
+   "lk": [
+    [
+     10,
+     "appositive · 同位语",
+     "a spoiled and selfish 10-year-old girl",
+     "同位语"
+    ],
+    [
+     11,
+     "predicate · 谓语",
+     "goes"
+    ]
+   ],
+   "grp": [
+    3,
+    4
+   ],
+   "head": "Mary Lennox",
+   "wb": "英语人名名在前、姓在后"
+  },
+  "4": {
+   "w": "Lennox,",
+   "pos": "noun",
+   "posL": "Proper Noun (Name) · 专有名词（人名）",
+   "ipa": "/ˈmeəri ˈlenəks/",
+   "mean": "玛丽·伦诺克斯",
+   "se": "主语",
+   "lk": [
+    [
+     10,
+     "appositive · 同位语",
+     "a spoiled and selfish 10-year-old girl",
+     "同位语"
+    ],
+    [
+     11,
+     "predicate · 谓语",
+     "goes"
+    ]
+   ],
+   "grp": [
+    3,
+    4
+   ],
+   "head": "Mary Lennox",
+   "wb": "英语人名名在前、姓在后"
+  },
+  "5": {
+   "w": "a",
+   "pos": "det",
+   "posL": "Article · 冠词",
+   "ipa": "/ə/",
+   "mean": "一个",
+   "se": "冠词",
+   "lk": [
+    [
+     10,
+     "appositive · 同位语",
+     "girl"
+    ]
+   ]
+  },
+  "6": {
+   "w": "spoiled",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/spɔɪld/",
+   "mean": "被宠坏的",
+   "se": "定语",
+   "lk": [
+    [
+     10,
+     "appositive · 同位语",
+     "girl"
+    ]
+   ],
+   "wb": "spoil（宠坏）+ -ed → spoiled"
+  },
+  "7": {
+   "w": "and",
+   "pos": "conj",
+   "posL": "Conjunction · 连词",
+   "ipa": "/ənd/",
+   "mean": "又；和",
+   "se": "连词",
+   "lk": [
+    [
+     6,
+     "attribute · 定语",
+     "spoiled"
+    ],
+    [
+     8,
+     "attribute · 定语",
+     "selfish"
+    ]
+   ]
+  },
+  "8": {
+   "w": "selfish",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/ˈselfɪʃ/",
+   "mean": "自私的",
+   "se": "定语",
+   "lk": [
+    [
+     10,
+     "appositive · 同位语",
+     "girl"
+    ]
+   ],
+   "wb": "self（自己）+ -ish → 只顾自己的"
+  },
+  "9": {
+   "w": "10-year-old",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "ten-year-old /ˈten jɪə əʊld/",
+   "mean": "十岁的",
+   "se": "定语",
+   "lk": [
+    [
+     10,
+     "appositive · 同位语",
+     "girl"
+    ]
+   ],
+   "wb": "数字-year-old 连成一个形容词，中间的 year 用单数"
+  },
+  "10": {
+   "w": "girl",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/ɡɜːl/",
+   "mean": "女孩",
+   "se": "同位语",
+   "lk": [
+    [
+     3,
+     "subject · 主语",
+     "Mary Lennox",
+     "主语"
+    ]
+   ],
+   "ch": "Mary Lennox, a … girl：后面这段说明玛丽是个怎样的女孩"
+  },
+  "11": {
+   "w": "goes",
+   "pos": "verb",
+   "posL": "Verb (3rd person singular) · 动词第三人称单数",
+   "ipa": "/ɡəʊz/",
+   "mean": "去",
+   "se": "谓语",
+   "lk": [
+    [
+     3,
+     "subject · 主语",
+     "Mary Lennox",
+     "主语"
+    ],
+    [
+     13,
+     "purpose adverbial · 目的状语",
+     "to live",
+     "目的状语"
+    ]
+   ],
+   "ch": "go to do sth 去做某事"
+  },
+  "12": {
+   "w": "to",
+   "pos": "part",
+   "posL": "Particle · 不定式符号",
+   "ipa": "/tə/",
+   "mean": "（不定式符号，本身不译）",
+   "se": "不定式",
+   "lk": [
+    [
+     13,
+     "purpose adverbial · 目的状语",
+     "live"
+    ]
+   ]
+  },
+  "13": {
+   "w": "live",
+   "pos": "verb",
+   "posL": "Verb · 动词",
+   "ipa": "/lɪv/",
+   "mean": "生活；居住",
+   "se": "目的状语",
+   "lk": [
+    [
+     11,
+     "predicate · 谓语",
+     "goes"
+    ],
+    [
+     16,
+     "manner adverbial · 方式状语",
+     "with her uncle"
+    ]
+   ],
+   "ch": "live with sb 和某人一起生活"
+  },
+  "14": {
+   "w": "with",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/wɪð/",
+   "mean": "和……一起",
+   "se": "介词",
+   "lk": [
+    [
+     16,
+     "object of a preposition · 介词宾语",
+     "her uncle",
+     "介词宾语"
+    ]
+   ],
+   "ch": "live with sb 和某人一起生活"
+  },
+  "15": {
+   "w": "her",
+   "pos": "pron",
+   "posL": "Possessive Pronoun · 形容词性物主代词",
+   "ipa": "/hə/",
+   "mean": "她的",
+   "se": "限定词",
+   "lk": [
+    [
+     16,
+     "object of a preposition · 介词宾语",
+     "uncle"
+    ]
+   ]
+  },
+  "16": {
+   "w": "uncle,",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/ˈʌŋkl/",
+   "mean": "姑父",
+   "se": "介词宾语",
+   "lk": [
+    [
+     14,
+     "preposition · 介词",
+     "with"
+    ],
+    [
+     18,
+     "appositive · 同位语",
+     "Mr Craven",
+     "同位语"
+    ]
+   ],
+   "wb": "uncle 可以是叔叔、伯伯、舅舅、姑父、姨父；故事里克雷文太太是玛丽父亲的姐妹，所以是姑父"
+  },
+  "17": {
+   "w": "Mr",
+   "pos": "noun",
+   "posL": "Proper Noun (Name) · 专有名词（人名）",
+   "ipa": "/ˌmɪstə ˈkreɪvn/",
+   "mean": "克雷文先生",
+   "se": "同位语",
+   "lk": [
+    [
+     16,
+     "object of a preposition · 介词宾语",
+     "uncle"
+    ]
+   ],
+   "grp": [
+    17,
+    18
+   ],
+   "head": "Mr Craven",
+   "wb": "Mr = Mister，放在男子的姓前面"
+  },
+  "18": {
+   "w": "Craven,",
+   "pos": "noun",
+   "posL": "Proper Noun (Name) · 专有名词（人名）",
+   "ipa": "/ˌmɪstə ˈkreɪvn/",
+   "mean": "克雷文先生",
+   "se": "同位语",
+   "lk": [
+    [
+     16,
+     "object of a preposition · 介词宾语",
+     "uncle"
+    ]
+   ],
+   "grp": [
+    17,
+    18
+   ],
+   "head": "Mr Craven",
+   "wb": "Mr = Mister，放在男子的姓前面"
+  },
+  "19": {
+   "w": "after",
+   "pos": "conj",
+   "posL": "Conjunction · 连词",
+   "ipa": "/ˈɑːftə/",
+   "mean": "在……之后",
+   "se": "连词",
+   "lk": [
+    [
+     22,
+     "predicate · 谓语",
+     "pass away",
+     "谓语"
+    ],
+    [
+     11,
+     "predicate · 谓语",
+     "goes"
+    ]
+   ],
+   "ch": "after + 句子：在……之后"
+  },
+  "20": {
+   "w": "her",
+   "pos": "pron",
+   "posL": "Possessive Pronoun · 形容词性物主代词",
+   "ipa": "/hə/",
+   "mean": "她的",
+   "se": "限定词",
+   "lk": [
+    [
+     21,
+     "subject · 主语",
+     "parents"
+    ]
+   ]
+  },
+  "21": {
+   "w": "parents",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 名词复数",
+   "ipa": "/ˈpeərənts/",
+   "mean": "父母",
+   "se": "主语",
+   "lk": [
+    [
+     22,
+     "predicate · 谓语",
+     "pass away",
+     "谓语"
+    ]
+   ],
+   "wb": "parent（父亲或母亲）+ -s → 父母"
+  },
+  "22": {
+   "w": "pass",
+   "pos": "verb",
+   "posL": "Verb · 动词",
+   "ipa": "/pɑːs/",
+   "mean": "去世（pass away）",
+   "se": "谓语",
+   "lk": [
+    [
+     21,
+     "subject · 主语",
+     "parents"
+    ],
+    [
+     23,
+     "particle · 小品词",
+     "away"
+    ]
+   ],
+   "ch": "pass away 去世（比 die 说得委婉）"
+  },
+  "23": {
+   "w": "away.",
+   "pos": "adv",
+   "posL": "Adverb (Particle) · 副词（小品词）",
+   "ipa": "/əˈweɪ/",
+   "mean": "（和 pass 一起）去世",
+   "se": "小品词",
+   "lk": [
+    [
+     22,
+     "predicate · 谓语",
+     "pass"
+    ]
+   ],
+   "ch": "pass away 去世"
+  },
+  "24": {
+   "w": "Her",
+   "pos": "pron",
+   "posL": "Possessive Pronoun · 形容词性物主代词",
+   "ipa": "/hə/",
+   "mean": "她的",
+   "se": "限定词",
+   "lk": [
+    [
+     25,
+     "subject · 主语",
+     "uncle"
+    ]
+   ]
+  },
+  "25": {
+   "w": "uncle",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/ˈʌŋkl/",
+   "mean": "姑父",
+   "se": "主语",
+   "lk": [
+    [
+     26,
+     "predicate · 谓语",
+     "has"
+    ],
+    [
+     29,
+     "object · 宾语",
+     "a huge house",
+     "宾语"
+    ]
+   ]
+  },
+  "26": {
+   "w": "has",
+   "pos": "verb",
+   "posL": "Verb (3rd person singular) · 动词第三人称单数",
+   "ipa": "/hæz/",
+   "mean": "有",
+   "se": "谓语",
+   "lk": [
+    [
+     25,
+     "subject · 主语",
+     "Her uncle",
+     "主语"
+    ],
+    [
+     29,
+     "object · 宾语",
+     "a huge house",
+     "宾语"
+    ]
+   ],
+   "wb": "have 的第三人称单数"
+  },
+  "27": {
+   "w": "a",
+   "pos": "det",
+   "posL": "Article · 冠词",
+   "ipa": "/ə/",
+   "mean": "一座",
+   "se": "冠词",
+   "lk": [
+    [
+     29,
+     "object · 宾语",
+     "house"
+    ]
+   ]
+  },
+  "28": {
+   "w": "huge",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/hjuːdʒ/",
+   "mean": "巨大的；非常大的",
+   "se": "定语",
+   "lk": [
+    [
+     29,
+     "object · 宾语",
+     "house"
+    ]
+   ]
+  },
+  "29": {
+   "w": "house,",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/haʊs/",
+   "mean": "房子；宅子",
+   "se": "宾语",
+   "lk": [
+    [
+     26,
+     "predicate · 谓语",
+     "has"
+    ]
+   ]
+  },
+  "30": {
+   "w": "but",
+   "pos": "conj",
+   "posL": "Conjunction · 连词",
+   "ipa": "/bʌt/",
+   "mean": "但是",
+   "se": "连词",
+   "lk": [
+    [
+     26,
+     "predicate · 谓语",
+     "has"
+    ],
+    [
+     32,
+     "linking verb · 系动词",
+     "is"
+    ]
+   ]
+  },
+  "31": {
+   "w": "he",
+   "pos": "pron",
+   "posL": "Personal Pronoun · 人称代词",
+   "ipa": "/hiː/",
+   "mean": "他（姑父）",
+   "se": "主语",
+   "lk": [
+    [
+     32,
+     "linking verb · 系动词",
+     "is"
+    ],
+    [
+     25,
+     "referent · 指代对象",
+     "uncle"
+    ]
+   ]
+  },
+  "32": {
+   "w": "is",
+   "pos": "verb",
+   "posL": "Linking Verb · 系动词（be 的第三人称单数）",
+   "ipa": "/ɪz/",
+   "mean": "在（某处）",
+   "se": "系动词",
+   "lk": [
+    [
+     31,
+     "subject · 主语",
+     "he"
+    ],
+    [
+     34,
+     "predicative · 表语",
+     "there"
+    ]
+   ]
+  },
+  "33": {
+   "w": "seldom",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/ˈseldəm/",
+   "mean": "很少；不常",
+   "se": "状语",
+   "lk": [
+    [
+     32,
+     "linking verb · 系动词",
+     "is"
+    ]
+   ],
+   "ch": "频度副词：always > often > sometimes > seldom > never"
+  },
+  "34": {
+   "w": "there.",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/ðeə/",
+   "mean": "在那里（那座房子里）",
+   "se": "表语",
+   "lk": [
+    [
+     32,
+     "linking verb · 系动词",
+     "is"
+    ]
+   ]
+  },
+  "35": {
+   "w": "Mary",
+   "pos": "noun",
+   "posL": "Proper Noun (Name) · 专有名词（人名）",
+   "ipa": "/ˈmeəri/",
+   "mean": "玛丽",
+   "se": "主语",
+   "lk": [
+    [
+     36,
+     "predicate · 谓语",
+     "spends"
+    ],
+    [
+     43,
+     "linking verb · 系动词",
+     "gets"
+    ]
+   ]
+  },
+  "36": {
+   "w": "spends",
+   "pos": "verb",
+   "posL": "Verb (3rd person singular) · 动词第三人称单数",
+   "ipa": "/spendz/",
+   "mean": "花（时间）",
+   "se": "谓语",
+   "lk": [
+    [
+     35,
+     "subject · 主语",
+     "Mary"
+    ],
+    [
+     40,
+     "object · 宾语",
+     "a lot of time",
+     "宾语"
+    ]
+   ],
+   "ch": "spend time … 花时间……"
+  },
+  "37": {
+   "w": "a",
+   "pos": "det",
+   "posL": "Article · 冠词",
+   "ipa": "/ə/",
+   "mean": "（a lot of 的一部分）",
+   "se": "冠词",
+   "lk": [
+    [
+     38,
+     "attribute · 定语",
+     "lot"
+    ]
+   ],
+   "ch": "a lot of 许多"
+  },
+  "38": {
+   "w": "lot",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/lɒt/",
+   "mean": "许多（a lot of）",
+   "se": "定语",
+   "lk": [
+    [
+     40,
+     "object · 宾语",
+     "time"
+    ]
+   ],
+   "ch": "a lot of 许多（可数、不可数名词都能接）"
+  },
+  "39": {
+   "w": "of",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/əv/",
+   "mean": "（a lot of 的一部分）",
+   "se": "介词",
+   "lk": [
+    [
+     40,
+     "object · 宾语",
+     "time"
+    ]
+   ],
+   "ch": "a lot of 许多"
+  },
+  "40": {
+   "w": "time",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/taɪm/",
+   "mean": "时间",
+   "se": "宾语",
+   "lk": [
+    [
+     36,
+     "predicate · 谓语",
+     "spends"
+    ]
+   ]
+  },
+  "41": {
+   "w": "alone",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/əˈləʊn/",
+   "mean": "独自；一个人",
+   "se": "状语",
+   "lk": [
+    [
+     36,
+     "predicate · 谓语",
+     "spends"
+    ]
+   ],
+   "ch": "spend time alone 一个人待着"
+  },
+  "42": {
+   "w": "and",
+   "pos": "conj",
+   "posL": "Conjunction · 连词",
+   "ipa": "/ənd/",
+   "mean": "而且",
+   "se": "连词",
+   "lk": [
+    [
+     36,
+     "predicate · 谓语",
+     "spends"
+    ],
+    [
+     43,
+     "linking verb · 系动词",
+     "gets"
+    ]
+   ]
+  },
+  "43": {
+   "w": "gets",
+   "pos": "verb",
+   "posL": "Linking Verb · 系动词（get 的第三人称单数）",
+   "ipa": "/ɡets/",
+   "mean": "变得",
+   "se": "系动词",
+   "lk": [
+    [
+     35,
+     "subject · 主语",
+     "Mary"
+    ],
+    [
+     44,
+     "predicative · 表语",
+     "bored"
+    ]
+   ],
+   "ch": "get bored 感到无聊"
+  },
+  "44": {
+   "w": "bored.",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/bɔːd/",
+   "mean": "无聊的；厌烦的",
+   "se": "表语",
+   "lk": [
+    [
+     43,
+     "linking verb · 系动词",
+     "gets"
+    ]
+   ],
+   "wb": "bored 人感到无聊；boring 事情令人无聊"
+  },
+  "45": {
+   "w": "At",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/ət/",
+   "mean": "在（某个时候）",
+   "se": "介词",
+   "lk": [
+    [
+     46,
+     "object of a preposition · 介词宾语",
+     "night"
+    ]
+   ],
+   "ch": "at night 在夜里"
+  },
+  "46": {
+   "w": "night",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/naɪt/",
+   "mean": "夜里；夜晚",
+   "se": "介词宾语",
+   "lk": [
+    [
+     45,
+     "preposition · 介词",
+     "At"
+    ]
+   ],
+   "ch": "at night 在夜里"
+  },
+  "47": {
+   "w": "she",
+   "pos": "pron",
+   "posL": "Personal Pronoun · 人称代词",
+   "ipa": "/ʃiː/",
+   "mean": "她（玛丽）",
+   "se": "主语",
+   "lk": [
+    [
+     49,
+     "predicate · 谓语",
+     "hears"
+    ]
+   ]
+  },
+  "48": {
+   "w": "often",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/ˈɒfn/",
+   "mean": "常常",
+   "se": "状语",
+   "lk": [
+    [
+     49,
+     "predicate · 谓语",
+     "hears"
+    ]
+   ]
+  },
+  "49": {
+   "w": "hears",
+   "pos": "verb",
+   "posL": "Verb (3rd person singular) · 动词第三人称单数",
+   "ipa": "/hɪəz/",
+   "mean": "听到",
+   "se": "谓语",
+   "lk": [
+    [
+     47,
+     "subject · 主语",
+     "she"
+    ],
+    [
+     50,
+     "object · 宾语",
+     "crying"
+    ]
+   ],
+   "ch": "hear sth doing 听到某种声音正在……"
+  },
+  "50": {
+   "w": "crying",
+   "pos": "noun",
+   "posL": "Noun (-ing form) · 名词（动词 -ing 形式）",
+   "ipa": "/ˈkraɪɪŋ/",
+   "mean": "哭声",
+   "se": "宾语",
+   "lk": [
+    [
+     49,
+     "predicate · 谓语",
+     "hears"
+    ],
+    [
+     51,
+     "object complement · 宾语补足语",
+     "coming from somewhere",
+     "宾语补足语"
+    ]
+   ],
+   "wb": "cry（哭）+ -ing → crying"
+  },
+  "51": {
+   "w": "coming",
+   "pos": "verb",
+   "posL": "Verb (-ing) · 动词 -ing 形式",
+   "ipa": "/ˈkʌmɪŋ/",
+   "mean": "传来",
+   "se": "宾语补足语",
+   "lk": [
+    [
+     50,
+     "object · 宾语",
+     "crying"
+    ],
+    [
+     53,
+     "place adverbial · 地点状语",
+     "from somewhere"
+    ]
+   ],
+   "ch": "come from 从……来"
+  },
+  "52": {
+   "w": "from",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/frəm/",
+   "mean": "从",
+   "se": "介词",
+   "lk": [
+    [
+     53,
+     "object of a preposition · 介词宾语",
+     "somewhere"
+    ]
+   ]
+  },
+  "53": {
+   "w": "somewhere.",
+   "pos": "adv",
+   "posL": "Adverb · 副词（这里作介词宾语）",
+   "ipa": "/ˈsʌmweə/",
+   "mean": "某个地方",
+   "se": "介词宾语",
+   "lk": [
+    [
+     52,
+     "preposition · 介词",
+     "from"
+    ]
+   ],
+   "wb": "some（某个）+ where（哪里）→ 某个地方"
+  }
+ },
+ "p2": {
+  "0": {
+   "w": "One",
+   "pos": "det",
+   "posL": "Determiner · 限定词",
+   "ipa": "/wʌn/",
+   "mean": "某一（天）",
+   "se": "定语",
+   "lk": [
+    [
+     1,
+     "time adverbial · 时间状语",
+     "day"
+    ]
+   ],
+   "ch": "one day 有一天"
+  },
+  "1": {
+   "w": "day,",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/deɪ/",
+   "mean": "天；日子",
+   "se": "时间状语",
+   "lk": [
+    [
+     0,
+     "attribute · 定语",
+     "One"
+    ]
+   ],
+   "ch": "one day 有一天"
+  },
+  "2": {
+   "w": "Mary",
+   "pos": "noun",
+   "posL": "Proper Noun (Name) · 专有名词（人名）",
+   "ipa": "/ˈmeəri/",
+   "mean": "玛丽",
+   "se": "主语",
+   "lk": [
+    [
+     3,
+     "predicate · 谓语",
+     "hears about",
+     "谓语"
+    ]
+   ]
+  },
+  "3": {
+   "w": "hears",
+   "pos": "verb",
+   "posL": "Verb (3rd person singular) · 动词第三人称单数",
+   "ipa": "/hɪəz/",
+   "mean": "听说（hear about）",
+   "se": "谓语",
+   "lk": [
+    [
+     2,
+     "subject · 主语",
+     "Mary"
+    ],
+    [
+     7,
+     "object of a preposition · 介词宾语",
+     "a beautiful garden",
+     "介词宾语"
+    ]
+   ],
+   "ch": "hear about sth 听说某事"
+  },
+  "4": {
+   "w": "about",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/əˈbaʊt/",
+   "mean": "关于",
+   "se": "介词",
+   "lk": [
+    [
+     7,
+     "object of a preposition · 介词宾语",
+     "a beautiful garden",
+     "介词宾语"
+    ]
+   ],
+   "ch": "hear about sth 听说某事"
+  },
+  "5": {
+   "w": "a",
+   "pos": "det",
+   "posL": "Article · 冠词",
+   "ipa": "/ə/",
+   "mean": "一座",
+   "se": "冠词",
+   "lk": [
+    [
+     7,
+     "object of a preposition · 介词宾语",
+     "garden"
+    ]
+   ]
+  },
+  "6": {
+   "w": "beautiful",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/ˈbjuːtɪfl/",
+   "mean": "美丽的",
+   "se": "定语",
+   "lk": [
+    [
+     7,
+     "object of a preposition · 介词宾语",
+     "garden"
+    ]
+   ],
+   "wb": "beauty（美）→ beautiful"
+  },
+  "7": {
+   "w": "garden.",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/ˈɡɑːdn/",
+   "mean": "花园",
+   "se": "介词宾语",
+   "lk": [
+    [
+     4,
+     "preposition · 介词",
+     "about"
+    ]
+   ]
+  },
+  "8": {
+   "w": "It",
+   "pos": "pron",
+   "posL": "Personal Pronoun · 人称代词",
+   "ipa": "/ɪt/",
+   "mean": "它（那座花园）",
+   "se": "主语",
+   "lk": [
+    [
+     9,
+     "predicate · 谓语",
+     "belonged to",
+     "谓语"
+    ],
+    [
+     7,
+     "referent · 指代对象",
+     "garden"
+    ]
+   ]
+  },
+  "9": {
+   "w": "belonged",
+   "pos": "verb",
+   "posL": "Verb (Past) · 动词过去式",
+   "ipa": "/bɪˈlɒŋd/",
+   "mean": "属于（belong 的过去式）",
+   "se": "谓语",
+   "lk": [
+    [
+     8,
+     "subject · 主语",
+     "It"
+    ],
+    [
+     13,
+     "object of a preposition · 介词宾语",
+     "her uncle’s wife",
+     "介词宾语"
+    ]
+   ],
+   "ch": "belong to sb 属于某人（不用进行时）"
+  },
+  "10": {
+   "w": "to",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/tə/",
+   "mean": "（belong to）属于",
+   "se": "介词",
+   "lk": [
+    [
+     13,
+     "object of a preposition · 介词宾语",
+     "her uncle’s wife",
+     "介词宾语"
+    ]
+   ],
+   "ch": "belong to sb 属于某人"
+  },
+  "11": {
+   "w": "her",
+   "pos": "pron",
+   "posL": "Possessive Pronoun · 形容词性物主代词",
+   "ipa": "/hə/",
+   "mean": "她的",
+   "se": "限定词",
+   "lk": [
+    [
+     12,
+     "attribute · 定语",
+     "uncle’s"
+    ]
+   ]
+  },
+  "12": {
+   "w": "uncle’s",
+   "pos": "noun",
+   "posL": "Noun (Possessive) · 名词所有格",
+   "ipa": "/ˈʌŋklz/",
+   "mean": "姑父的",
+   "se": "定语",
+   "lk": [
+    [
+     13,
+     "object of a preposition · 介词宾语",
+     "wife"
+    ]
+   ],
+   "wb": "名词 + ’s 表示“……的”"
+  },
+  "13": {
+   "w": "wife.",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/waɪf/",
+   "mean": "妻子",
+   "se": "介词宾语",
+   "lk": [
+    [
+     10,
+     "preposition · 介词",
+     "to"
+    ]
+   ],
+   "ch": "her uncle’s wife 她姑父的妻子，就是她的姑妈"
+  },
+  "14": {
+   "w": "After",
+   "pos": "conj",
+   "posL": "Conjunction · 连词",
+   "ipa": "/ˈɑːftə/",
+   "mean": "在……之后",
+   "se": "连词",
+   "lk": [
+    [
+     16,
+     "predicate · 谓语",
+     "died"
+    ],
+    [
+     19,
+     "linking verb · 系动词",
+     "became"
+    ]
+   ]
+  },
+  "15": {
+   "w": "she",
+   "pos": "pron",
+   "posL": "Personal Pronoun · 人称代词",
+   "ipa": "/ʃiː/",
+   "mean": "她（姑妈）",
+   "se": "主语",
+   "lk": [
+    [
+     16,
+     "predicate · 谓语",
+     "died"
+    ]
+   ]
+  },
+  "16": {
+   "w": "died,",
+   "pos": "verb",
+   "posL": "Verb (Past) · 动词过去式",
+   "ipa": "/daɪd/",
+   "mean": "去世（die 的过去式）",
+   "se": "谓语",
+   "lk": [
+    [
+     15,
+     "subject · 主语",
+     "she"
+    ]
+   ],
+   "wb": "die（动）→ died（过去式）；dead（形容词）；death（名词）"
+  },
+  "17": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Article · 冠词",
+   "ipa": "/ðə/",
+   "mean": "这（座）",
+   "se": "冠词",
+   "lk": [
+    [
+     18,
+     "subject · 主语",
+     "garden"
+    ]
+   ]
+  },
+  "18": {
+   "w": "garden",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/ˈɡɑːdn/",
+   "mean": "花园",
+   "se": "主语",
+   "lk": [
+    [
+     19,
+     "linking verb · 系动词",
+     "became"
+    ]
+   ]
+  },
+  "19": {
+   "w": "became",
+   "pos": "verb",
+   "posL": "Linking Verb (Past) · 系动词过去式",
+   "ipa": "/bɪˈkeɪm/",
+   "mean": "变成（become 的过去式）",
+   "se": "系动词",
+   "lk": [
+    [
+     18,
+     "subject · 主语",
+     "the garden",
+     "主语"
+    ],
+    [
+     22,
+     "predicative · 表语",
+     "a painful memory",
+     "表语"
+    ]
+   ],
+   "wb": "become → became → become"
+  },
+  "20": {
+   "w": "a",
+   "pos": "det",
+   "posL": "Article · 冠词",
+   "ipa": "/ə/",
+   "mean": "一段",
+   "se": "冠词",
+   "lk": [
+    [
+     22,
+     "predicative · 表语",
+     "memory"
+    ]
+   ]
+  },
+  "21": {
+   "w": "painful",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/ˈpeɪnfl/",
+   "mean": "痛苦的",
+   "se": "定语",
+   "lk": [
+    [
+     22,
+     "predicative · 表语",
+     "memory"
+    ]
+   ],
+   "wb": "pain（疼痛）+ -ful → painful"
+  },
+  "22": {
+   "w": "memory",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/ˈmeməri/",
+   "mean": "回忆",
+   "se": "表语",
+   "lk": [
+    [
+     19,
+     "linking verb · 系动词",
+     "became"
+    ],
+    [
+     24,
+     "prepositional phrase · 介词短语",
+     "for him"
+    ]
+   ]
+  },
+  "23": {
+   "w": "for",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/fə/",
+   "mean": "对……来说",
+   "se": "介词",
+   "lk": [
+    [
+     24,
+     "object of a preposition · 介词宾语",
+     "him"
+    ]
+   ],
+   "ch": "a painful memory for sb 对某人来说是痛苦的回忆"
+  },
+  "24": {
+   "w": "him,",
+   "pos": "pron",
+   "posL": "Personal Pronoun (Object) · 人称代词宾格",
+   "ipa": "/hɪm/",
+   "mean": "他（姑父）",
+   "se": "介词宾语",
+   "lk": [
+    [
+     23,
+     "preposition · 介词",
+     "for"
+    ]
+   ]
+  },
+  "25": {
+   "w": "so",
+   "pos": "conj",
+   "posL": "Conjunction · 连词",
+   "ipa": "/səʊ/",
+   "mean": "所以",
+   "se": "连词",
+   "lk": [
+    [
+     19,
+     "linking verb · 系动词",
+     "became"
+    ],
+    [
+     27,
+     "predicate · 谓语",
+     "locked"
+    ]
+   ],
+   "ch": "so 前面是原因，后面是结果"
+  },
+  "26": {
+   "w": "he",
+   "pos": "pron",
+   "posL": "Personal Pronoun · 人称代词",
+   "ipa": "/hiː/",
+   "mean": "他（姑父）",
+   "se": "主语",
+   "lk": [
+    [
+     27,
+     "predicate · 谓语",
+     "locked"
+    ]
+   ]
+  },
+  "27": {
+   "w": "locked",
+   "pos": "verb",
+   "posL": "Verb (Past) · 动词过去式",
+   "ipa": "/lɒkt/",
+   "mean": "锁（lock 的过去式）",
+   "se": "谓语",
+   "lk": [
+    [
+     26,
+     "subject · 主语",
+     "he"
+    ],
+    [
+     28,
+     "object · 宾语",
+     "it"
+    ],
+    [
+     29,
+     "particle · 小品词",
+     "up"
+    ]
+   ],
+   "ch": "lock sth up 把……锁起来"
+  },
+  "28": {
+   "w": "it",
+   "pos": "pron",
+   "posL": "Personal Pronoun · 人称代词",
+   "ipa": "/ɪt/",
+   "mean": "它（花园）",
+   "se": "宾语",
+   "lk": [
+    [
+     27,
+     "predicate · 谓语",
+     "locked"
+    ]
+   ],
+   "ch": "宾语是代词时放在中间：lock it up"
+  },
+  "29": {
+   "w": "up.",
+   "pos": "adv",
+   "posL": "Adverb (Particle) · 副词（小品词）",
+   "ipa": "/ʌp/",
+   "mean": "（锁）起来",
+   "se": "小品词",
+   "lk": [
+    [
+     27,
+     "predicate · 谓语",
+     "locked"
+    ]
+   ],
+   "ch": "lock sth up 把……锁起来"
+  },
+  "30": {
+   "w": "No",
+   "pos": "det",
+   "posL": "Determiner · 限定词",
+   "ipa": "/nəʊ/",
+   "mean": "没有",
+   "se": "限定词",
+   "lk": [
+    [
+     31,
+     "subject · 主语",
+     "one"
+    ]
+   ],
+   "ch": "no one = nobody 没有人"
+  },
+  "31": {
+   "w": "one",
+   "pos": "pron",
+   "posL": "Pronoun · 代词",
+   "ipa": "/wʌn/",
+   "mean": "（no one）没有人",
+   "se": "主语",
+   "lk": [
+    [
+     33,
+     "predicate · 谓语",
+     "has seen",
+     "谓语"
+    ]
+   ],
+   "ch": "no one 没有人，后面的动词用单数"
+  },
+  "32": {
+   "w": "has",
+   "pos": "aux",
+   "posL": "Auxiliary Verb · 助动词（现在完成时）",
+   "ipa": "/həz/",
+   "mean": "（和 seen 一起构成现在完成时）",
+   "se": "助动词",
+   "lk": [
+    [
+     33,
+     "predicate · 谓语",
+     "seen"
+    ]
+   ],
+   "ch": "has / have + 过去分词 = 现在完成时"
+  },
+  "33": {
+   "w": "seen",
+   "pos": "verb",
+   "posL": "Verb (Past Participle) · 动词过去分词",
+   "ipa": "/siːn/",
+   "mean": "见过（see 的过去分词）",
+   "se": "谓语",
+   "lk": [
+    [
+     31,
+     "subject · 主语",
+     "No one",
+     "主语"
+    ],
+    [
+     34,
+     "object · 宾语",
+     "it"
+    ],
+    [
+     37,
+     "time adverbial · 时间状语",
+     "for ten years"
+    ]
+   ],
+   "wb": "see → saw → seen"
+  },
+  "34": {
+   "w": "it",
+   "pos": "pron",
+   "posL": "Personal Pronoun · 人称代词",
+   "ipa": "/ɪt/",
+   "mean": "它（花园）",
+   "se": "宾语",
+   "lk": [
+    [
+     33,
+     "predicate · 谓语",
+     "seen"
+    ]
+   ]
+  },
+  "35": {
+   "w": "for",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/fə/",
+   "mean": "长达（一段时间）",
+   "se": "介词",
+   "lk": [
+    [
+     37,
+     "object of a preposition · 介词宾语",
+     "ten years",
+     "介词宾语"
+    ]
+   ],
+   "ch": "for + 一段时间，常和现在完成时一起用"
+  },
+  "36": {
+   "w": "ten",
+   "pos": "num",
+   "posL": "Number · 数词",
+   "ipa": "/ten/",
+   "mean": "十",
+   "se": "定语",
+   "lk": [
+    [
+     37,
+     "object of a preposition · 介词宾语",
+     "years"
+    ]
+   ]
+  },
+  "37": {
+   "w": "years.",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 名词复数",
+   "ipa": "/jɪəz/",
+   "mean": "年",
+   "se": "介词宾语",
+   "lk": [
+    [
+     35,
+     "preposition · 介词",
+     "for"
+    ]
+   ]
+  },
+  "38": {
+   "w": "One",
+   "pos": "det",
+   "posL": "Determiner · 限定词",
+   "ipa": "/wʌn/",
+   "mean": "某一（天）",
+   "se": "定语",
+   "lk": [
+    [
+     39,
+     "time adverbial · 时间状语",
+     "morning"
+    ]
+   ]
+  },
+  "39": {
+   "w": "morning,",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/ˈmɔːnɪŋ/",
+   "mean": "早上",
+   "se": "时间状语",
+   "lk": [
+    [
+     38,
+     "attribute · 定语",
+     "One"
+    ]
+   ],
+   "ch": "one morning 一天早上"
+  },
+  "40": {
+   "w": "Mary",
+   "pos": "noun",
+   "posL": "Proper Noun (Name) · 专有名词（人名）",
+   "ipa": "/ˈmeəri/",
+   "mean": "玛丽",
+   "se": "主语",
+   "lk": [
+    [
+     41,
+     "predicate · 谓语",
+     "finds"
+    ]
+   ]
+  },
+  "41": {
+   "w": "finds",
+   "pos": "verb",
+   "posL": "Verb (3rd person singular) · 动词第三人称单数",
+   "ipa": "/faɪndz/",
+   "mean": "找到；发现",
+   "se": "谓语",
+   "lk": [
+    [
+     40,
+     "subject · 主语",
+     "Mary"
+    ],
+    [
+     44,
+     "object · 宾语",
+     "an old key",
+     "宾语"
+    ]
+   ],
+   "ch": "find 说结果（找到）；look for 说过程（找）"
+  },
+  "42": {
+   "w": "an",
+   "pos": "det",
+   "posL": "Article · 冠词",
+   "ipa": "/ən/",
+   "mean": "一把",
+   "se": "冠词",
+   "lk": [
+    [
+     44,
+     "object · 宾语",
+     "key"
+    ]
+   ],
+   "ch": "old 以元音开头，前面用 an"
+  },
+  "43": {
+   "w": "old",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/əʊld/",
+   "mean": "旧的",
+   "se": "定语",
+   "lk": [
+    [
+     44,
+     "object · 宾语",
+     "key"
+    ]
+   ]
+  },
+  "44": {
+   "w": "key.",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/kiː/",
+   "mean": "钥匙",
+   "se": "宾语",
+   "lk": [
+    [
+     41,
+     "predicate · 谓语",
+     "finds"
+    ]
+   ],
+   "ch": "an old key 一把旧钥匙"
+  },
+  "45": {
+   "w": "When",
+   "pos": "conj",
+   "posL": "Conjunction · 连词",
+   "ipa": "/wen/",
+   "mean": "当……时",
+   "se": "连词",
+   "lk": [
+    [
+     47,
+     "predicate · 谓语",
+     "unlocks"
+    ],
+    [
+     52,
+     "predicate · 谓语",
+     "discovers"
+    ]
+   ]
+  },
+  "46": {
+   "w": "it",
+   "pos": "pron",
+   "posL": "Personal Pronoun · 人称代词",
+   "ipa": "/ɪt/",
+   "mean": "它（钥匙）",
+   "se": "主语",
+   "lk": [
+    [
+     47,
+     "predicate · 谓语",
+     "unlocks"
+    ],
+    [
+     44,
+     "referent · 指代对象",
+     "key"
+    ]
+   ]
+  },
+  "47": {
+   "w": "unlocks",
+   "pos": "verb",
+   "posL": "Verb (3rd person singular) · 动词第三人称单数",
+   "ipa": "/ʌnˈlɒks/",
+   "mean": "打开（……的锁）",
+   "se": "谓语",
+   "lk": [
+    [
+     46,
+     "subject · 主语",
+     "it"
+    ],
+    [
+     50,
+     "object · 宾语",
+     "a half-hidden door",
+     "宾语"
+    ]
+   ],
+   "wb": "un-（相反）+ lock（锁上）→ 开锁"
+  },
+  "48": {
+   "w": "a",
+   "pos": "det",
+   "posL": "Article · 冠词",
+   "ipa": "/ə/",
+   "mean": "一扇",
+   "se": "冠词",
+   "lk": [
+    [
+     50,
+     "object · 宾语",
+     "door"
+    ]
+   ]
+  },
+  "49": {
+   "w": "half-hidden",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/ˌhɑːf ˈhɪdn/",
+   "mean": "被遮住一半的",
+   "se": "定语",
+   "lk": [
+    [
+     50,
+     "object · 宾语",
+     "door"
+    ]
+   ],
+   "wb": "half（一半）+ hidden（藏起来的）"
+  },
+  "50": {
+   "w": "door,",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/dɔː/",
+   "mean": "门",
+   "se": "宾语",
+   "lk": [
+    [
+     47,
+     "predicate · 谓语",
+     "unlocks"
+    ]
+   ]
+  },
+  "51": {
+   "w": "she",
+   "pos": "pron",
+   "posL": "Personal Pronoun · 人称代词",
+   "ipa": "/ʃiː/",
+   "mean": "她（玛丽）",
+   "se": "主语",
+   "lk": [
+    [
+     52,
+     "predicate · 谓语",
+     "discovers"
+    ]
+   ]
+  },
+  "52": {
+   "w": "discovers",
+   "pos": "verb",
+   "posL": "Verb (3rd person singular) · 动词第三人称单数",
+   "ipa": "/dɪˈskʌvəz/",
+   "mean": "发现",
+   "se": "谓语",
+   "lk": [
+    [
+     51,
+     "subject · 主语",
+     "she"
+    ],
+    [
+     55,
+     "object · 宾语",
+     "the secret garden",
+     "宾语"
+    ]
+   ],
+   "wb": "dis- + cover（遮盖）→ 揭开 → 发现"
+  },
+  "53": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Article · 冠词",
+   "ipa": "/ðə/",
+   "mean": "这（座）",
+   "se": "冠词",
+   "lk": [
+    [
+     55,
+     "object · 宾语",
+     "garden"
+    ]
+   ]
+  },
+  "54": {
+   "w": "secret",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/ˈsiːkrət/",
+   "mean": "秘密的",
+   "se": "定语",
+   "lk": [
+    [
+     55,
+     "object · 宾语",
+     "garden"
+    ]
+   ]
+  },
+  "55": {
+   "w": "garden",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/ˈɡɑːdn/",
+   "mean": "花园",
+   "se": "宾语",
+   "lk": [
+    [
+     52,
+     "predicate · 谓语",
+     "discovers"
+    ],
+    [
+     56,
+     "place adverbial · 地点状语",
+     "inside"
+    ]
+   ]
+  },
+  "56": {
+   "w": "inside!",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/ˌɪnˈsaɪd/",
+   "mean": "在里面（门里面）",
+   "se": "地点状语",
+   "lk": [
+    [
+     52,
+     "predicate · 谓语",
+     "discovers"
+    ]
+   ]
+  },
+  "57": {
+   "w": "Unfortunately,",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/ʌnˈfɔːtʃənətli/",
+   "mean": "不幸的是；可惜",
+   "se": "状语",
+   "lk": [
+    [
+     60,
+     "predicate · 谓语",
+     "has taken care of",
+     "谓语"
+    ]
+   ],
+   "wb": "un-（不）+ fortunate（幸运的）+ -ly"
+  },
+  "58": {
+   "w": "nobody",
+   "pos": "pron",
+   "posL": "Pronoun · 代词",
+   "ipa": "/ˈnəʊbədi/",
+   "mean": "没有人",
+   "se": "主语",
+   "lk": [
+    [
+     60,
+     "predicate · 谓语",
+     "has taken care of",
+     "谓语"
+    ]
+   ],
+   "ch": "nobody = no one，后面的动词用单数"
+  },
+  "59": {
+   "w": "has",
+   "pos": "aux",
+   "posL": "Auxiliary Verb · 助动词（现在完成时）",
+   "ipa": "/həz/",
+   "mean": "（和 taken 一起构成现在完成时）",
+   "se": "助动词",
+   "lk": [
+    [
+     60,
+     "predicate · 谓语",
+     "taken"
+    ]
+   ]
+  },
+  "60": {
+   "w": "taken",
+   "pos": "verb",
+   "posL": "Verb (Past Participle) · 动词过去分词",
+   "ipa": "/ˈteɪkən/",
+   "mean": "（take care of）照料",
+   "se": "谓语",
+   "lk": [
+    [
+     58,
+     "subject · 主语",
+     "nobody"
+    ],
+    [
+     64,
+     "object of a preposition · 介词宾语",
+     "the plants",
+     "介词宾语"
+    ]
+   ],
+   "ch": "take care of 照顾；照料",
+   "wb": "take → took → taken"
+  },
+  "61": {
+   "w": "care",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/keə/",
+   "mean": "照料（take care of 的一部分）",
+   "se": "宾语",
+   "lk": [
+    [
+     60,
+     "predicate · 谓语",
+     "taken"
+    ]
+   ],
+   "ch": "take care of 照顾；照料"
+  },
+  "62": {
+   "w": "of",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/əv/",
+   "mean": "（take care of 的一部分）",
+   "se": "介词",
+   "lk": [
+    [
+     64,
+     "object of a preposition · 介词宾语",
+     "the plants",
+     "介词宾语"
+    ]
+   ],
+   "ch": "take care of 照顾；照料"
+  },
+  "63": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Article · 冠词",
+   "ipa": "/ðə/",
+   "mean": "这些",
+   "se": "冠词",
+   "lk": [
+    [
+     64,
+     "object of a preposition · 介词宾语",
+     "plants"
+    ]
+   ]
+  },
+  "64": {
+   "w": "plants,",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 名词复数",
+   "ipa": "/plɑːnts/",
+   "mean": "植物；花草",
+   "se": "介词宾语",
+   "lk": [
+    [
+     62,
+     "preposition · 介词",
+     "of"
+    ]
+   ]
+  },
+  "65": {
+   "w": "and",
+   "pos": "conj",
+   "posL": "Conjunction · 连词",
+   "ipa": "/ənd/",
+   "mean": "而且",
+   "se": "连词",
+   "lk": [
+    [
+     60,
+     "predicate · 谓语",
+     "has taken"
+    ],
+    [
+     70,
+     "linking verb · 系动词",
+     "is"
+    ]
+   ]
+  },
+  "66": {
+   "w": "therefore,",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/ˈðeəfɔː/",
+   "mean": "因此",
+   "se": "状语",
+   "lk": [
+    [
+     70,
+     "linking verb · 系动词",
+     "is"
+    ]
+   ],
+   "ch": "so、therefore 都引出结果，therefore 更书面"
+  },
+  "67": {
+   "w": "much",
+   "pos": "pron",
+   "posL": "Pronoun · 代词",
+   "ipa": "/mʌtʃ/",
+   "mean": "大部分",
+   "se": "主语",
+   "lk": [
+    [
+     69,
+     "attribute · 定语",
+     "of it"
+    ],
+    [
+     70,
+     "linking verb · 系动词",
+     "is"
+    ]
+   ],
+   "ch": "much of … ……的大部分"
+  },
+  "68": {
+   "w": "of",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/əv/",
+   "mean": "……的",
+   "se": "介词",
+   "lk": [
+    [
+     69,
+     "object of a preposition · 介词宾语",
+     "it"
+    ]
+   ]
+  },
+  "69": {
+   "w": "it",
+   "pos": "pron",
+   "posL": "Personal Pronoun · 人称代词",
+   "ipa": "/ɪt/",
+   "mean": "它（花园）",
+   "se": "介词宾语",
+   "lk": [
+    [
+     68,
+     "preposition · 介词",
+     "of"
+    ]
+   ]
+  },
+  "70": {
+   "w": "is",
+   "pos": "verb",
+   "posL": "Linking Verb · 系动词（be 的第三人称单数）",
+   "ipa": "/ɪz/",
+   "mean": "处于",
+   "se": "系动词",
+   "lk": [
+    [
+     67,
+     "subject · 主语",
+     "much of it",
+     "主语"
+    ],
+    [
+     74,
+     "predicative · 表语",
+     "in a bad state",
+     "表语"
+    ]
+   ]
+  },
+  "71": {
+   "w": "in",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/ɪn/",
+   "mean": "处在（某种状态）",
+   "se": "介词",
+   "lk": [
+    [
+     74,
+     "object of a preposition · 介词宾语",
+     "a bad state",
+     "介词宾语"
+    ]
+   ],
+   "ch": "in a bad state 状况很糟"
+  },
+  "72": {
+   "w": "a",
+   "pos": "det",
+   "posL": "Article · 冠词",
+   "ipa": "/ə/",
+   "mean": "一种",
+   "se": "冠词",
+   "lk": [
+    [
+     74,
+     "object of a preposition · 介词宾语",
+     "state"
+    ]
+   ]
+  },
+  "73": {
+   "w": "bad",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/bæd/",
+   "mean": "糟糕的；坏的",
+   "se": "定语",
+   "lk": [
+    [
+     74,
+     "object of a preposition · 介词宾语",
+     "state"
+    ]
+   ]
+  },
+  "74": {
+   "w": "state.",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/steɪt/",
+   "mean": "状态；状况",
+   "se": "介词宾语",
+   "lk": [
+    [
+     71,
+     "preposition · 介词",
+     "in"
+    ]
+   ],
+   "ch": "in a bad state 状况很糟"
+  }
+ },
+ "p3": {
+  "0": {
+   "w": "Later,",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/ˈleɪtə/",
+   "mean": "后来",
+   "se": "时间状语",
+   "lk": [
+    [
+     2,
+     "predicate · 谓语",
+     "tells"
+    ]
+   ]
+  },
+  "1": {
+   "w": "Mary",
+   "pos": "noun",
+   "posL": "Proper Noun (Name) · 专有名词（人名）",
+   "ipa": "/ˈmeəri/",
+   "mean": "玛丽",
+   "se": "主语",
+   "lk": [
+    [
+     2,
+     "predicate · 谓语",
+     "tells"
+    ]
+   ]
+  },
+  "2": {
+   "w": "tells",
+   "pos": "verb",
+   "posL": "Verb (3rd person singular) · 动词第三人称单数",
+   "ipa": "/telz/",
+   "mean": "告诉；说出",
+   "se": "谓语",
+   "lk": [
+    [
+     1,
+     "subject · 主语",
+     "Mary"
+    ],
+    [
+     4,
+     "object · 宾语",
+     "her secret",
+     "宾语"
+    ],
+    [
+     8,
+     "prepositional phrase · 介词短语",
+     "to a new friend"
+    ]
+   ],
+   "ch": "tell sth to sb = tell sb sth 把某事告诉某人"
+  },
+  "3": {
+   "w": "her",
+   "pos": "pron",
+   "posL": "Possessive Pronoun · 形容词性物主代词",
+   "ipa": "/hə/",
+   "mean": "她的",
+   "se": "限定词",
+   "lk": [
+    [
+     4,
+     "object · 宾语",
+     "secret"
+    ]
+   ]
+  },
+  "4": {
+   "w": "secret",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/ˈsiːkrət/",
+   "mean": "秘密",
+   "se": "宾语",
+   "lk": [
+    [
+     2,
+     "predicate · 谓语",
+     "tells"
+    ]
+   ],
+   "wb": "secret 能作名词（秘密），也能作形容词（秘密的）"
+  },
+  "5": {
+   "w": "to",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/tə/",
+   "mean": "给；对",
+   "se": "介词",
+   "lk": [
+    [
+     8,
+     "object of a preposition · 介词宾语",
+     "a new friend",
+     "介词宾语"
+    ]
+   ]
+  },
+  "6": {
+   "w": "a",
+   "pos": "det",
+   "posL": "Article · 冠词",
+   "ipa": "/ə/",
+   "mean": "一个",
+   "se": "冠词",
+   "lk": [
+    [
+     8,
+     "object of a preposition · 介词宾语",
+     "friend"
+    ]
+   ]
+  },
+  "7": {
+   "w": "new",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/njuː/",
+   "mean": "新的",
+   "se": "定语",
+   "lk": [
+    [
+     8,
+     "object of a preposition · 介词宾语",
+     "friend"
+    ]
+   ]
+  },
+  "8": {
+   "w": "friend,",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/frend/",
+   "mean": "朋友",
+   "se": "介词宾语",
+   "lk": [
+    [
+     5,
+     "preposition · 介词",
+     "to"
+    ],
+    [
+     9,
+     "appositive · 同位语",
+     "Dickon"
+    ]
+   ]
+  },
+  "9": {
+   "w": "Dickon.",
+   "pos": "noun",
+   "posL": "Proper Noun (Name) · 专有名词（人名）",
+   "ipa": "/ˈdɪkən/",
+   "mean": "迪肯",
+   "se": "同位语",
+   "lk": [
+    [
+     8,
+     "object of a preposition · 介词宾语",
+     "friend"
+    ]
+   ]
+  },
+  "10": {
+   "w": "The",
+   "pos": "det",
+   "posL": "Article · 冠词",
+   "ipa": "/ðə/",
+   "mean": "这（个）",
+   "se": "冠词",
+   "lk": [
+    [
+     12,
+     "subject · 主语",
+     "boy"
+    ]
+   ]
+  },
+  "11": {
+   "w": "young",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/jʌŋ/",
+   "mean": "年纪小的",
+   "se": "定语",
+   "lk": [
+    [
+     12,
+     "subject · 主语",
+     "boy"
+    ]
+   ]
+  },
+  "12": {
+   "w": "boy",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/bɔɪ/",
+   "mean": "男孩（指迪肯）",
+   "se": "主语",
+   "lk": [
+    [
+     13,
+     "predicate · 谓语",
+     "knows"
+    ],
+    [
+     9,
+     "referent · 指代对象",
+     "Dickon"
+    ]
+   ]
+  },
+  "13": {
+   "w": "knows",
+   "pos": "verb",
+   "posL": "Verb (3rd person singular) · 动词第三人称单数",
+   "ipa": "/nəʊz/",
+   "mean": "懂；知道",
+   "se": "谓语",
+   "lk": [
+    [
+     12,
+     "subject · 主语",
+     "The young boy",
+     "主语"
+    ],
+    [
+     15,
+     "object · 宾语",
+     "a lot",
+     "宾语"
+    ]
+   ],
+   "ch": "know a lot about … 很懂……"
+  },
+  "14": {
+   "w": "a",
+   "pos": "det",
+   "posL": "Article · 冠词",
+   "ipa": "/ə/",
+   "mean": "（a lot 的一部分）",
+   "se": "冠词",
+   "lk": [
+    [
+     15,
+     "object · 宾语",
+     "lot"
+    ]
+   ],
+   "ch": "a lot 很多"
+  },
+  "15": {
+   "w": "lot",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/lɒt/",
+   "mean": "很多",
+   "se": "宾语",
+   "lk": [
+    [
+     13,
+     "predicate · 谓语",
+     "knows"
+    ],
+    [
+     17,
+     "prepositional phrase · 介词短语",
+     "about gardening"
+    ]
+   ],
+   "ch": "know a lot about … 很懂……"
+  },
+  "16": {
+   "w": "about",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/əˈbaʊt/",
+   "mean": "关于",
+   "se": "介词",
+   "lk": [
+    [
+     17,
+     "object of a preposition · 介词宾语",
+     "gardening"
+    ]
+   ]
+  },
+  "17": {
+   "w": "gardening,",
+   "pos": "noun",
+   "posL": "Noun (-ing form) · 名词（动名词）",
+   "ipa": "/ˈɡɑːdnɪŋ/",
+   "mean": "园艺；种花种草",
+   "se": "介词宾语",
+   "lk": [
+    [
+     16,
+     "preposition · 介词",
+     "about"
+    ]
+   ],
+   "wb": "garden（从事园艺）+ -ing → 园艺活动"
+  },
+  "18": {
+   "w": "and",
+   "pos": "conj",
+   "posL": "Conjunction · 连词",
+   "ipa": "/ənd/",
+   "mean": "而且",
+   "se": "连词",
+   "lk": [
+    [
+     13,
+     "predicate · 谓语",
+     "knows"
+    ],
+    [
+     20,
+     "predicate · 谓语",
+     "work"
+    ]
+   ]
+  },
+  "19": {
+   "w": "they",
+   "pos": "pron",
+   "posL": "Personal Pronoun · 人称代词",
+   "ipa": "/ðeɪ/",
+   "mean": "他们（玛丽和迪肯）",
+   "se": "主语",
+   "lk": [
+    [
+     20,
+     "predicate · 谓语",
+     "work"
+    ]
+   ]
+  },
+  "20": {
+   "w": "work",
+   "pos": "verb",
+   "posL": "Verb · 动词",
+   "ipa": "/wɜːk/",
+   "mean": "干活；劳动",
+   "se": "谓语",
+   "lk": [
+    [
+     19,
+     "subject · 主语",
+     "they"
+    ],
+    [
+     21,
+     "adverbial · 状语",
+     "together"
+    ],
+    [
+     23,
+     "purpose adverbial · 目的状语",
+     "to make",
+     "目的状语"
+    ]
+   ]
+  },
+  "21": {
+   "w": "together",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/təˈɡeðə/",
+   "mean": "一起",
+   "se": "状语",
+   "lk": [
+    [
+     20,
+     "predicate · 谓语",
+     "work"
+    ]
+   ]
+  },
+  "22": {
+   "w": "to",
+   "pos": "part",
+   "posL": "Particle · 不定式符号",
+   "ipa": "/tə/",
+   "mean": "（不定式符号，本身不译）",
+   "se": "不定式",
+   "lk": [
+    [
+     23,
+     "purpose adverbial · 目的状语",
+     "make"
+    ]
+   ]
+  },
+  "23": {
+   "w": "make",
+   "pos": "verb",
+   "posL": "Verb · 动词",
+   "ipa": "/meɪk/",
+   "mean": "使；让",
+   "se": "目的状语",
+   "lk": [
+    [
+     20,
+     "predicate · 谓语",
+     "work"
+    ],
+    [
+     25,
+     "object · 宾语",
+     "the garden",
+     "宾语"
+    ],
+    [
+     26,
+     "object complement · 宾语补足语",
+     "beautiful"
+    ]
+   ],
+   "ch": "make sth + 形容词 使某物变得……"
+  },
+  "24": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Article · 冠词",
+   "ipa": "/ðə/",
+   "mean": "这（座）",
+   "se": "冠词",
+   "lk": [
+    [
+     25,
+     "object · 宾语",
+     "garden"
+    ]
+   ]
+  },
+  "25": {
+   "w": "garden",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/ˈɡɑːdn/",
+   "mean": "花园",
+   "se": "宾语",
+   "lk": [
+    [
+     23,
+     "purpose adverbial · 目的状语",
+     "make"
+    ]
+   ]
+  },
+  "26": {
+   "w": "beautiful",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/ˈbjuːtɪfl/",
+   "mean": "美丽的",
+   "se": "宾语补足语",
+   "lk": [
+    [
+     25,
+     "object · 宾语",
+     "the garden",
+     "宾语"
+    ],
+    [
+     23,
+     "purpose adverbial · 目的状语",
+     "make"
+    ]
+   ],
+   "ch": "make the garden beautiful 让花园变美"
+  },
+  "27": {
+   "w": "again.",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/əˈɡen/",
+   "mean": "重新；再一次",
+   "se": "状语",
+   "lk": [
+    [
+     23,
+     "purpose adverbial · 目的状语",
+     "make"
+    ]
+   ]
+  },
+  "28": {
+   "w": "One",
+   "pos": "det",
+   "posL": "Determiner · 限定词",
+   "ipa": "/wʌn/",
+   "mean": "某一（天）",
+   "se": "定语",
+   "lk": [
+    [
+     29,
+     "time adverbial · 时间状语",
+     "night"
+    ]
+   ]
+  },
+  "29": {
+   "w": "night,",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/naɪt/",
+   "mean": "夜里",
+   "se": "时间状语",
+   "lk": [
+    [
+     28,
+     "attribute · 定语",
+     "One"
+    ]
+   ],
+   "ch": "one night 一天夜里"
+  },
+  "30": {
+   "w": "Mary",
+   "pos": "noun",
+   "posL": "Proper Noun (Name) · 专有名词（人名）",
+   "ipa": "/ˈmeəri/",
+   "mean": "玛丽",
+   "se": "主语",
+   "lk": [
+    [
+     31,
+     "predicate · 谓语",
+     "hears"
+    ],
+    [
+     36,
+     "predicate · 谓语",
+     "discovers"
+    ]
+   ]
+  },
+  "31": {
+   "w": "hears",
+   "pos": "verb",
+   "posL": "Verb (3rd person singular) · 动词第三人称单数",
+   "ipa": "/hɪəz/",
+   "mean": "听到",
+   "se": "谓语",
+   "lk": [
+    [
+     30,
+     "subject · 主语",
+     "Mary"
+    ],
+    [
+     32,
+     "object · 宾语",
+     "someone"
+    ],
+    [
+     33,
+     "object complement · 宾语补足语",
+     "crying"
+    ]
+   ],
+   "ch": "hear sb doing 听到某人正在做某事"
+  },
+  "32": {
+   "w": "someone",
+   "pos": "pron",
+   "posL": "Pronoun · 代词",
+   "ipa": "/ˈsʌmwʌn/",
+   "mean": "某个人；有人",
+   "se": "宾语",
+   "lk": [
+    [
+     31,
+     "predicate · 谓语",
+     "hears"
+    ],
+    [
+     33,
+     "object complement · 宾语补足语",
+     "crying"
+    ]
+   ],
+   "wb": "some（某个）+ one（人）"
+  },
+  "33": {
+   "w": "crying",
+   "pos": "verb",
+   "posL": "Verb (-ing) · 动词 -ing 形式",
+   "ipa": "/ˈkraɪɪŋ/",
+   "mean": "在哭",
+   "se": "宾语补足语",
+   "lk": [
+    [
+     32,
+     "object · 宾语",
+     "someone"
+    ]
+   ]
+  },
+  "34": {
+   "w": "again",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/əˈɡen/",
+   "mean": "又；再一次",
+   "se": "状语",
+   "lk": [
+    [
+     31,
+     "predicate · 谓语",
+     "hears"
+    ]
+   ],
+   "ch": "第 1 段她就常在夜里听到哭声，这里是“又”听到"
+  },
+  "35": {
+   "w": "and",
+   "pos": "conj",
+   "posL": "Conjunction · 连词",
+   "ipa": "/ənd/",
+   "mean": "然后",
+   "se": "连词",
+   "lk": [
+    [
+     31,
+     "predicate · 谓语",
+     "hears"
+    ],
+    [
+     36,
+     "predicate · 谓语",
+     "discovers"
+    ]
+   ]
+  },
+  "36": {
+   "w": "discovers",
+   "pos": "verb",
+   "posL": "Verb (3rd person singular) · 动词第三人称单数",
+   "ipa": "/dɪˈskʌvəz/",
+   "mean": "发现",
+   "se": "谓语",
+   "lk": [
+    [
+     30,
+     "subject · 主语",
+     "Mary"
+    ],
+    [
+     37,
+     "object · 宾语",
+     "Colin"
+    ]
+   ]
+  },
+  "37": {
+   "w": "Colin,",
+   "pos": "noun",
+   "posL": "Proper Noun (Name) · 专有名词（人名）",
+   "ipa": "/ˈkɒlɪn/",
+   "mean": "科林",
+   "se": "宾语",
+   "lk": [
+    [
+     36,
+     "predicate · 谓语",
+     "discovers"
+    ],
+    [
+     39,
+     "appositive · 同位语",
+     "her cousin",
+     "同位语"
+    ]
+   ]
+  },
+  "38": {
+   "w": "her",
+   "pos": "pron",
+   "posL": "Possessive Pronoun · 形容词性物主代词",
+   "ipa": "/hə/",
+   "mean": "她的",
+   "se": "限定词",
+   "lk": [
+    [
+     39,
+     "appositive · 同位语",
+     "cousin"
+    ]
+   ]
+  },
+  "39": {
+   "w": "cousin.",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/ˈkʌzn/",
+   "mean": "表兄弟（姑妈的儿子）",
+   "se": "同位语",
+   "lk": [
+    [
+     37,
+     "object · 宾语",
+     "Colin"
+    ]
+   ],
+   "ch": "cousin 不分男女、不分父母哪一边：堂兄弟姐妹、表兄弟姐妹都叫 cousin"
+  },
+  "40": {
+   "w": "He",
+   "pos": "pron",
+   "posL": "Personal Pronoun · 人称代词",
+   "ipa": "/hiː/",
+   "mean": "他（科林）",
+   "se": "主语",
+   "lk": [
+    [
+     41,
+     "linking verb · 系动词",
+     "is"
+    ]
+   ]
+  },
+  "41": {
+   "w": "is",
+   "pos": "verb",
+   "posL": "Linking Verb · 系动词（be 的第三人称单数）",
+   "ipa": "/ɪz/",
+   "mean": "是",
+   "se": "系动词",
+   "lk": [
+    [
+     40,
+     "subject · 主语",
+     "He"
+    ],
+    [
+     44,
+     "predicative · 表语",
+     "unhappy and weak",
+     "表语"
+    ]
+   ]
+  },
+  "42": {
+   "w": "unhappy",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/ʌnˈhæpi/",
+   "mean": "不快乐的",
+   "se": "表语",
+   "lk": [
+    [
+     41,
+     "linking verb · 系动词",
+     "is"
+    ]
+   ],
+   "wb": "un-（不）+ happy"
+  },
+  "43": {
+   "w": "and",
+   "pos": "conj",
+   "posL": "Conjunction · 连词",
+   "ipa": "/ənd/",
+   "mean": "而且",
+   "se": "连词",
+   "lk": [
+    [
+     42,
+     "predicative · 表语",
+     "unhappy"
+    ],
+    [
+     44,
+     "predicative · 表语",
+     "weak"
+    ]
+   ]
+  },
+  "44": {
+   "w": "weak",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/wiːk/",
+   "mean": "虚弱的",
+   "se": "表语",
+   "lk": [
+    [
+     41,
+     "linking verb · 系动词",
+     "is"
+    ]
+   ],
+   "wb": "反义词 strong"
+  },
+  "45": {
+   "w": "because",
+   "pos": "conj",
+   "posL": "Conjunction · 连词",
+   "ipa": "/bɪˈkɒz/",
+   "mean": "因为",
+   "se": "连词",
+   "lk": [
+    [
+     41,
+     "linking verb · 系动词",
+     "is"
+    ],
+    [
+     48,
+     "predicate · 谓语",
+     "has lived",
+     "谓语"
+    ]
+   ]
+  },
+  "46": {
+   "w": "he",
+   "pos": "pron",
+   "posL": "Personal Pronoun · 人称代词",
+   "ipa": "/hiː/",
+   "mean": "他（科林）",
+   "se": "主语",
+   "lk": [
+    [
+     48,
+     "predicate · 谓语",
+     "has lived",
+     "谓语"
+    ]
+   ]
+  },
+  "47": {
+   "w": "has",
+   "pos": "aux",
+   "posL": "Auxiliary Verb · 助动词（现在完成时）",
+   "ipa": "/həz/",
+   "mean": "（和 lived 一起构成现在完成时）",
+   "se": "助动词",
+   "lk": [
+    [
+     48,
+     "predicate · 谓语",
+     "lived"
+    ]
+   ]
+  },
+  "48": {
+   "w": "lived",
+   "pos": "verb",
+   "posL": "Verb (Past Participle) · 动词过去分词",
+   "ipa": "/lɪvd/",
+   "mean": "（一直）住",
+   "se": "谓语",
+   "lk": [
+    [
+     46,
+     "subject · 主语",
+     "he"
+    ],
+    [
+     53,
+     "place adverbial · 地点状语",
+     "in a hidden room"
+    ],
+    [
+     57,
+     "time adverbial · 时间状语",
+     "since his mother’s death"
+    ]
+   ],
+   "ch": "has lived … since …：从那时起一直住到现在"
+  },
+  "49": {
+   "w": "alone",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/əˈləʊn/",
+   "mean": "独自；一个人",
+   "se": "状语",
+   "lk": [
+    [
+     48,
+     "predicate · 谓语",
+     "lived"
+    ]
+   ]
+  },
+  "50": {
+   "w": "in",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/ɪn/",
+   "mean": "在……里",
+   "se": "介词",
+   "lk": [
+    [
+     53,
+     "object of a preposition · 介词宾语",
+     "a hidden room",
+     "介词宾语"
+    ]
+   ]
+  },
+  "51": {
+   "w": "a",
+   "pos": "det",
+   "posL": "Article · 冠词",
+   "ipa": "/ə/",
+   "mean": "一间",
+   "se": "冠词",
+   "lk": [
+    [
+     53,
+     "object of a preposition · 介词宾语",
+     "room"
+    ]
+   ]
+  },
+  "52": {
+   "w": "hidden",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/ˈhɪdn/",
+   "mean": "隐蔽的；藏起来的",
+   "se": "定语",
+   "lk": [
+    [
+     53,
+     "object of a preposition · 介词宾语",
+     "room"
+    ]
+   ],
+   "wb": "hide → hid → hidden（过去分词作形容词）"
+  },
+  "53": {
+   "w": "room",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/ruːm/",
+   "mean": "房间",
+   "se": "介词宾语",
+   "lk": [
+    [
+     50,
+     "preposition · 介词",
+     "in"
+    ]
+   ]
+  },
+  "54": {
+   "w": "since",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/sɪns/",
+   "mean": "自从",
+   "se": "介词",
+   "lk": [
+    [
+     57,
+     "object of a preposition · 介词宾语",
+     "his mother’s death",
+     "介词宾语"
+    ],
+    [
+     48,
+     "predicate · 谓语",
+     "lived"
+    ]
+   ],
+   "ch": "since + 时间点，常和现在完成时一起用"
+  },
+  "55": {
+   "w": "his",
+   "pos": "pron",
+   "posL": "Possessive Pronoun · 形容词性物主代词",
+   "ipa": "/hɪz/",
+   "mean": "他的",
+   "se": "限定词",
+   "lk": [
+    [
+     56,
+     "attribute · 定语",
+     "mother’s"
+    ]
+   ]
+  },
+  "56": {
+   "w": "mother’s",
+   "pos": "noun",
+   "posL": "Noun (Possessive) · 名词所有格",
+   "ipa": "/ˈmʌðəz/",
+   "mean": "母亲的",
+   "se": "定语",
+   "lk": [
+    [
+     57,
+     "object of a preposition · 介词宾语",
+     "death"
+    ]
+   ]
+  },
+  "57": {
+   "w": "death.",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/deθ/",
+   "mean": "去世；死亡",
+   "se": "介词宾语",
+   "lk": [
+    [
+     54,
+     "preposition · 介词",
+     "since"
+    ]
+   ],
+   "wb": "die（动）→ dead（形）→ death（名）"
+  },
+  "58": {
+   "w": "He",
+   "pos": "pron",
+   "posL": "Personal Pronoun · 人称代词",
+   "ipa": "/hiː/",
+   "mean": "他（科林）",
+   "se": "主语",
+   "lk": [
+    [
+     61,
+     "predicate · 谓语",
+     "has not walked",
+     "谓语"
+    ]
+   ]
+  },
+  "59": {
+   "w": "has",
+   "pos": "aux",
+   "posL": "Auxiliary Verb · 助动词（现在完成时）",
+   "ipa": "/həz/",
+   "mean": "（和 walked 一起构成现在完成时）",
+   "se": "助动词",
+   "lk": [
+    [
+     61,
+     "predicate · 谓语",
+     "walked"
+    ]
+   ]
+  },
+  "60": {
+   "w": "not",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/nɒt/",
+   "mean": "没有",
+   "se": "状语",
+   "lk": [
+    [
+     61,
+     "predicate · 谓语",
+     "walked"
+    ]
+   ],
+   "ch": "现在完成时的否定：has not + 过去分词"
+  },
+  "61": {
+   "w": "walked",
+   "pos": "verb",
+   "posL": "Verb (Past Participle) · 动词过去分词",
+   "ipa": "/wɔːkt/",
+   "mean": "走路（没走过）",
+   "se": "谓语",
+   "lk": [
+    [
+     58,
+     "subject · 主语",
+     "He"
+    ],
+    [
+     63,
+     "time adverbial · 时间状语",
+     "for years"
+    ]
+   ]
+  },
+  "62": {
+   "w": "for",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/fə/",
+   "mean": "长达",
+   "se": "介词",
+   "lk": [
+    [
+     63,
+     "object of a preposition · 介词宾语",
+     "years"
+    ]
+   ]
+  },
+  "63": {
+   "w": "years",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 名词复数",
+   "ipa": "/jɪəz/",
+   "mean": "年",
+   "se": "介词宾语",
+   "lk": [
+    [
+     62,
+     "preposition · 介词",
+     "for"
+    ]
+   ],
+   "ch": "for years 好几年"
+  },
+  "64": {
+   "w": "because",
+   "pos": "conj",
+   "posL": "Conjunction · 连词",
+   "ipa": "/bɪˈkɒz/",
+   "mean": "因为",
+   "se": "连词",
+   "lk": [
+    [
+     61,
+     "predicate · 谓语",
+     "walked"
+    ],
+    [
+     66,
+     "predicate · 谓语",
+     "thinks"
+    ]
+   ]
+  },
+  "65": {
+   "w": "he",
+   "pos": "pron",
+   "posL": "Personal Pronoun · 人称代词",
+   "ipa": "/hiː/",
+   "mean": "他（科林）",
+   "se": "主语",
+   "lk": [
+    [
+     66,
+     "predicate · 谓语",
+     "thinks"
+    ]
+   ]
+  },
+  "66": {
+   "w": "thinks",
+   "pos": "verb",
+   "posL": "Verb (3rd person singular) · 动词第三人称单数",
+   "ipa": "/θɪŋks/",
+   "mean": "认为",
+   "se": "谓语",
+   "lk": [
+    [
+     65,
+     "subject · 主语",
+     "he"
+    ],
+    [
+     70,
+     "object clause · 宾语从句",
+     "he has an illness",
+     "宾语从句"
+    ]
+   ],
+   "ch": "think + 句子（省略了 that）"
+  },
+  "67": {
+   "w": "he",
+   "pos": "pron",
+   "posL": "Personal Pronoun · 人称代词",
+   "ipa": "/hiː/",
+   "mean": "他（科林）",
+   "se": "主语",
+   "lk": [
+    [
+     68,
+     "predicate · 谓语",
+     "has"
+    ]
+   ]
+  },
+  "68": {
+   "w": "has",
+   "pos": "verb",
+   "posL": "Verb (3rd person singular) · 动词第三人称单数",
+   "ipa": "/hæz/",
+   "mean": "患有；有",
+   "se": "谓语",
+   "lk": [
+    [
+     67,
+     "subject · 主语",
+     "he"
+    ],
+    [
+     70,
+     "object · 宾语",
+     "an illness",
+     "宾语"
+    ]
+   ]
+  },
+  "69": {
+   "w": "an",
+   "pos": "det",
+   "posL": "Article · 冠词",
+   "ipa": "/ən/",
+   "mean": "一种",
+   "se": "冠词",
+   "lk": [
+    [
+     70,
+     "object · 宾语",
+     "illness"
+    ]
+   ]
+  },
+  "70": {
+   "w": "illness.",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/ˈɪlnəs/",
+   "mean": "病；疾病",
+   "se": "宾语",
+   "lk": [
+    [
+     68,
+     "predicate · 谓语",
+     "has"
+    ]
+   ],
+   "wb": "ill（生病的）+ -ness → illness"
+  },
+  "71": {
+   "w": "Mary",
+   "pos": "noun",
+   "posL": "Proper Noun (Name) · 专有名词（人名）",
+   "ipa": "/ˈmeəri/",
+   "mean": "玛丽",
+   "se": "主语",
+   "lk": [
+    [
+     74,
+     "predicate · 谓语",
+     "tell"
+    ]
+   ]
+  },
+  "72": {
+   "w": "and",
+   "pos": "conj",
+   "posL": "Conjunction · 连词",
+   "ipa": "/ənd/",
+   "mean": "和",
+   "se": "连词",
+   "lk": [
+    [
+     71,
+     "subject · 主语",
+     "Mary"
+    ],
+    [
+     73,
+     "subject · 主语",
+     "Dickon"
+    ]
+   ]
+  },
+  "73": {
+   "w": "Dickon",
+   "pos": "noun",
+   "posL": "Proper Noun (Name) · 专有名词（人名）",
+   "ipa": "/ˈdɪkən/",
+   "mean": "迪肯",
+   "se": "主语",
+   "lk": [
+    [
+     74,
+     "predicate · 谓语",
+     "tell"
+    ]
+   ]
+  },
+  "74": {
+   "w": "tell",
+   "pos": "verb",
+   "posL": "Verb · 动词",
+   "ipa": "/tel/",
+   "mean": "讲",
+   "se": "谓语",
+   "lk": [
+    [
+     73,
+     "subject · 主语",
+     "Mary and Dickon",
+     "主语"
+    ],
+    [
+     75,
+     "indirect object · 间接宾语",
+     "him"
+    ],
+    [
+     76,
+     "direct object · 直接宾语",
+     "stories"
+    ]
+   ],
+   "ch": "tell sb stories 给某人讲故事"
+  },
+  "75": {
+   "w": "him",
+   "pos": "pron",
+   "posL": "Personal Pronoun (Object) · 人称代词宾格",
+   "ipa": "/hɪm/",
+   "mean": "他（科林）",
+   "se": "间接宾语",
+   "lk": [
+    [
+     74,
+     "predicate · 谓语",
+     "tell"
+    ]
+   ]
+  },
+  "76": {
+   "w": "stories",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 名词复数",
+   "ipa": "/ˈstɔːriz/",
+   "mean": "故事",
+   "se": "直接宾语",
+   "lk": [
+    [
+     74,
+     "predicate · 谓语",
+     "tell"
+    ],
+    [
+     79,
+     "attribute · 定语",
+     "about the garden"
+    ]
+   ],
+   "wb": "story → stories（y 变 i 加 -es）"
+  },
+  "77": {
+   "w": "about",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/əˈbaʊt/",
+   "mean": "关于",
+   "se": "介词",
+   "lk": [
+    [
+     79,
+     "object of a preposition · 介词宾语",
+     "the garden",
+     "介词宾语"
+    ]
+   ]
+  },
+  "78": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Article · 冠词",
+   "ipa": "/ðə/",
+   "mean": "那（座）",
+   "se": "冠词",
+   "lk": [
+    [
+     79,
+     "object of a preposition · 介词宾语",
+     "garden"
+    ]
+   ]
+  },
+  "79": {
+   "w": "garden",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/ˈɡɑːdn/",
+   "mean": "花园",
+   "se": "介词宾语",
+   "lk": [
+    [
+     77,
+     "preposition · 介词",
+     "about"
+    ]
+   ]
+  },
+  "80": {
+   "w": "and",
+   "pos": "conj",
+   "posL": "Conjunction · 连词",
+   "ipa": "/ənd/",
+   "mean": "并且",
+   "se": "连词",
+   "lk": [
+    [
+     74,
+     "predicate · 谓语",
+     "tell"
+    ],
+    [
+     81,
+     "predicate · 谓语",
+     "take"
+    ]
+   ]
+  },
+  "81": {
+   "w": "take",
+   "pos": "verb",
+   "posL": "Verb · 动词",
+   "ipa": "/teɪk/",
+   "mean": "带（某人去某处）",
+   "se": "谓语",
+   "lk": [
+    [
+     82,
+     "object · 宾语",
+     "him"
+    ],
+    [
+     85,
+     "purpose adverbial · 目的状语",
+     "to see it",
+     "目的状语"
+    ]
+   ],
+   "ch": "take sb to do sth 带某人去做某事"
+  },
+  "82": {
+   "w": "him",
+   "pos": "pron",
+   "posL": "Personal Pronoun (Object) · 人称代词宾格",
+   "ipa": "/hɪm/",
+   "mean": "他（科林）",
+   "se": "宾语",
+   "lk": [
+    [
+     81,
+     "predicate · 谓语",
+     "take"
+    ]
+   ]
+  },
+  "83": {
+   "w": "secretly",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/ˈsiːkrətli/",
+   "mean": "偷偷地；秘密地",
+   "se": "状语",
+   "lk": [
+    [
+     81,
+     "predicate · 谓语",
+     "take"
+    ]
+   ],
+   "wb": "secret（秘密的）+ -ly → secretly"
+  },
+  "84": {
+   "w": "to",
+   "pos": "part",
+   "posL": "Particle · 不定式符号",
+   "ipa": "/tə/",
+   "mean": "（不定式符号，本身不译）",
+   "se": "不定式",
+   "lk": [
+    [
+     85,
+     "purpose adverbial · 目的状语",
+     "see"
+    ]
+   ]
+  },
+  "85": {
+   "w": "see",
+   "pos": "verb",
+   "posL": "Verb · 动词",
+   "ipa": "/siː/",
+   "mean": "看",
+   "se": "目的状语",
+   "lk": [
+    [
+     81,
+     "predicate · 谓语",
+     "take"
+    ],
+    [
+     86,
+     "object · 宾语",
+     "it"
+    ]
+   ]
+  },
+  "86": {
+   "w": "it.",
+   "pos": "pron",
+   "posL": "Personal Pronoun · 人称代词",
+   "ipa": "/ɪt/",
+   "mean": "它（花园）",
+   "se": "宾语",
+   "lk": [
+    [
+     85,
+     "purpose adverbial · 目的状语",
+     "see"
+    ]
+   ]
+  }
+ },
+ "p4": {
+  "0": {
+   "w": "Over",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/ˈəʊvə/",
+   "mean": "在……期间",
+   "se": "介词",
+   "lk": [
+    [
+     1,
+     "object of a preposition · 介词宾语",
+     "time"
+    ]
+   ],
+   "ch": "over time 随着时间推移；渐渐地"
+  },
+  "1": {
+   "w": "time,",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/taɪm/",
+   "mean": "时间",
+   "se": "介词宾语",
+   "lk": [
+    [
+     0,
+     "preposition · 介词",
+     "Over"
+    ]
+   ],
+   "ch": "over time 随着时间推移"
+  },
+  "2": {
+   "w": "Colin",
+   "pos": "noun",
+   "posL": "Proper Noun (Name) · 专有名词（人名）",
+   "ipa": "/ˈkɒlɪn/",
+   "mean": "科林",
+   "se": "主语",
+   "lk": [
+    [
+     3,
+     "linking verb · 系动词",
+     "grows"
+    ]
+   ]
+  },
+  "3": {
+   "w": "grows",
+   "pos": "verb",
+   "posL": "Linking Verb · 系动词（grow 的第三人称单数）",
+   "ipa": "/ɡrəʊz/",
+   "mean": "变得",
+   "se": "系动词",
+   "lk": [
+    [
+     2,
+     "subject · 主语",
+     "Colin"
+    ],
+    [
+     4,
+     "predicative · 表语",
+     "stronger"
+    ]
+   ],
+   "ch": "grow + 形容词：渐渐变得……"
+  },
+  "4": {
+   "w": "stronger.",
+   "pos": "adj",
+   "posL": "Adjective (Comparative) · 形容词比较级",
+   "ipa": "/ˈstrɒŋɡə/",
+   "mean": "更强壮的",
+   "se": "表语",
+   "lk": [
+    [
+     3,
+     "linking verb · 系动词",
+     "grows"
+    ]
+   ],
+   "wb": "strong → stronger → strongest"
+  },
+  "5": {
+   "w": "The",
+   "pos": "det",
+   "posL": "Article · 冠词",
+   "ipa": "/ðə/",
+   "mean": "这",
+   "se": "冠词",
+   "lk": [
+    [
+     7,
+     "subject · 主语",
+     "air"
+    ]
+   ]
+  },
+  "6": {
+   "w": "fresh",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/freʃ/",
+   "mean": "新鲜的",
+   "se": "定语",
+   "lk": [
+    [
+     7,
+     "subject · 主语",
+     "air"
+    ]
+   ]
+  },
+  "7": {
+   "w": "air",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/eə/",
+   "mean": "空气",
+   "se": "主语",
+   "lk": [
+    [
+     11,
+     "linking verb · 系动词",
+     "are"
+    ]
+   ]
+  },
+  "8": {
+   "w": "and",
+   "pos": "conj",
+   "posL": "Conjunction · 连词",
+   "ipa": "/ənd/",
+   "mean": "和",
+   "se": "连词",
+   "lk": [
+    [
+     7,
+     "subject · 主语",
+     "air"
+    ],
+    [
+     10,
+     "subject · 主语",
+     "garden"
+    ]
+   ]
+  },
+  "9": {
+   "w": "beautiful",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/ˈbjuːtɪfl/",
+   "mean": "美丽的",
+   "se": "定语",
+   "lk": [
+    [
+     10,
+     "subject · 主语",
+     "garden"
+    ]
+   ]
+  },
+  "10": {
+   "w": "garden",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/ˈɡɑːdn/",
+   "mean": "花园",
+   "se": "主语",
+   "lk": [
+    [
+     11,
+     "linking verb · 系动词",
+     "are"
+    ]
+   ]
+  },
+  "11": {
+   "w": "are",
+   "pos": "verb",
+   "posL": "Linking Verb · 系动词（be，两样东西作主语用 are）",
+   "ipa": "/ɑː/",
+   "mean": "是",
+   "se": "系动词",
+   "lk": [
+    [
+     7,
+     "subject · 主语",
+     "The fresh air",
+     "主语"
+    ],
+    [
+     12,
+     "predicative · 表语",
+     "good"
+    ]
+   ]
+  },
+  "12": {
+   "w": "good",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/ɡʊd/",
+   "mean": "有好处的",
+   "se": "表语",
+   "lk": [
+    [
+     11,
+     "linking verb · 系动词",
+     "are"
+    ],
+    [
+     14,
+     "prepositional phrase · 介词短语",
+     "for him"
+    ]
+   ],
+   "ch": "be good for sb 对某人有好处"
+  },
+  "13": {
+   "w": "for",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/fə/",
+   "mean": "对……（有好处）",
+   "se": "介词",
+   "lk": [
+    [
+     14,
+     "object of a preposition · 介词宾语",
+     "him"
+    ]
+   ],
+   "ch": "be good for sb 对某人有好处"
+  },
+  "14": {
+   "w": "him,",
+   "pos": "pron",
+   "posL": "Personal Pronoun (Object) · 人称代词宾格",
+   "ipa": "/hɪm/",
+   "mean": "他（科林）",
+   "se": "介词宾语",
+   "lk": [
+    [
+     13,
+     "preposition · 介词",
+     "for"
+    ]
+   ]
+  },
+  "15": {
+   "w": "and",
+   "pos": "conj",
+   "posL": "Conjunction · 连词",
+   "ipa": "/ənd/",
+   "mean": "而且",
+   "se": "连词",
+   "lk": [
+    [
+     11,
+     "linking verb · 系动词",
+     "are"
+    ],
+    [
+     17,
+     "predicate · 谓语",
+     "proves"
+    ]
+   ]
+  },
+  "16": {
+   "w": "he",
+   "pos": "pron",
+   "posL": "Personal Pronoun · 人称代词",
+   "ipa": "/hiː/",
+   "mean": "他（科林）",
+   "se": "主语",
+   "lk": [
+    [
+     17,
+     "predicate · 谓语",
+     "proves"
+    ]
+   ]
+  },
+  "17": {
+   "w": "proves",
+   "pos": "verb",
+   "posL": "Verb (3rd person singular) · 动词第三人称单数",
+   "ipa": "/pruːvz/",
+   "mean": "证明",
+   "se": "谓语",
+   "lk": [
+    [
+     16,
+     "subject · 主语",
+     "he"
+    ],
+    [
+     22,
+     "object clause · 宾语从句",
+     "he is not ill",
+     "宾语从句"
+    ]
+   ],
+   "wb": "prove（动）→ proof（名）证据"
+  },
+  "18": {
+   "w": "that",
+   "pos": "conj",
+   "posL": "Conjunction · 连词",
+   "ipa": "/ðət/",
+   "mean": "（引导宾语从句，本身不译）",
+   "se": "连词",
+   "lk": [
+    [
+     17,
+     "predicate · 谓语",
+     "proves"
+    ]
+   ]
+  },
+  "19": {
+   "w": "he",
+   "pos": "pron",
+   "posL": "Personal Pronoun · 人称代词",
+   "ipa": "/hiː/",
+   "mean": "他（科林）",
+   "se": "主语",
+   "lk": [
+    [
+     20,
+     "linking verb · 系动词",
+     "is"
+    ]
+   ]
+  },
+  "20": {
+   "w": "is",
+   "pos": "verb",
+   "posL": "Linking Verb · 系动词（be 的第三人称单数）",
+   "ipa": "/ɪz/",
+   "mean": "是",
+   "se": "系动词",
+   "lk": [
+    [
+     19,
+     "subject · 主语",
+     "he"
+    ],
+    [
+     22,
+     "predicative · 表语",
+     "ill"
+    ]
+   ]
+  },
+  "21": {
+   "w": "not",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/nɒt/",
+   "mean": "不",
+   "se": "状语",
+   "lk": [
+    [
+     20,
+     "linking verb · 系动词",
+     "is"
+    ]
+   ]
+  },
+  "22": {
+   "w": "ill",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/ɪl/",
+   "mean": "生病的",
+   "se": "表语",
+   "lk": [
+    [
+     20,
+     "linking verb · 系动词",
+     "is"
+    ]
+   ],
+   "ch": "ill 一般只作表语：be ill",
+   "wb": "名词 illness"
+  },
+  "23": {
+   "w": "when",
+   "pos": "conj",
+   "posL": "Conjunction · 连词",
+   "ipa": "/wen/",
+   "mean": "当……时",
+   "se": "连词",
+   "lk": [
+    [
+     17,
+     "predicate · 谓语",
+     "proves"
+    ],
+    [
+     25,
+     "predicate · 谓语",
+     "gets"
+    ]
+   ]
+  },
+  "24": {
+   "w": "he",
+   "pos": "pron",
+   "posL": "Personal Pronoun · 人称代词",
+   "ipa": "/hiː/",
+   "mean": "他（科林）",
+   "se": "主语",
+   "lk": [
+    [
+     25,
+     "predicate · 谓语",
+     "gets"
+    ]
+   ]
+  },
+  "25": {
+   "w": "gets",
+   "pos": "verb",
+   "posL": "Verb (3rd person singular) · 动词第三人称单数",
+   "ipa": "/ɡets/",
+   "mean": "（get to one’s feet）站起来",
+   "se": "谓语",
+   "lk": [
+    [
+     24,
+     "subject · 主语",
+     "he"
+    ],
+    [
+     28,
+     "place adverbial · 地点状语",
+     "to his feet"
+    ]
+   ],
+   "ch": "get to one’s feet 站起来"
+  },
+  "26": {
+   "w": "to",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/tə/",
+   "mean": "到",
+   "se": "介词",
+   "lk": [
+    [
+     28,
+     "object of a preposition · 介词宾语",
+     "his feet",
+     "介词宾语"
+    ]
+   ],
+   "ch": "get to one’s feet 站起来"
+  },
+  "27": {
+   "w": "his",
+   "pos": "pron",
+   "posL": "Possessive Pronoun · 形容词性物主代词",
+   "ipa": "/hɪz/",
+   "mean": "他的",
+   "se": "限定词",
+   "lk": [
+    [
+     28,
+     "object of a preposition · 介词宾语",
+     "feet"
+    ]
+   ]
+  },
+  "28": {
+   "w": "feet",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 名词复数（foot 的复数）",
+   "ipa": "/fiːt/",
+   "mean": "脚（get to his feet 站起来）",
+   "se": "介词宾语",
+   "lk": [
+    [
+     26,
+     "preposition · 介词",
+     "to"
+    ]
+   ],
+   "wb": "foot → feet（不规则复数）"
+  },
+  "29": {
+   "w": "for",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/fə/",
+   "mean": "在（第……次）",
+   "se": "介词",
+   "lk": [
+    [
+     32,
+     "object of a preposition · 介词宾语",
+     "the first time",
+     "介词宾语"
+    ]
+   ],
+   "ch": "for the first time 第一次"
+  },
+  "30": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Article · 冠词",
+   "ipa": "/ðə/",
+   "mean": "（序数词前用 the）",
+   "se": "冠词",
+   "lk": [
+    [
+     32,
+     "object of a preposition · 介词宾语",
+     "time"
+    ]
+   ]
+  },
+  "31": {
+   "w": "first",
+   "pos": "num",
+   "posL": "Number (Ordinal) · 序数词",
+   "ipa": "/fɜːst/",
+   "mean": "第一",
+   "se": "定语",
+   "lk": [
+    [
+     32,
+     "object of a preposition · 介词宾语",
+     "time"
+    ]
+   ]
+  },
+  "32": {
+   "w": "time",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/taɪm/",
+   "mean": "次",
+   "se": "介词宾语",
+   "lk": [
+    [
+     29,
+     "preposition · 介词",
+     "for"
+    ]
+   ],
+   "ch": "for the first time in years 这么多年来第一次"
+  },
+  "33": {
+   "w": "in",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/ɪn/",
+   "mean": "在过去的……里（in years 多年来）",
+   "se": "介词",
+   "lk": [
+    [
+     34,
+     "object of a preposition · 介词宾语",
+     "years"
+    ]
+   ],
+   "ch": "for the first time in years 这么多年来第一次"
+  },
+  "34": {
+   "w": "years!",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 名词复数",
+   "ipa": "/jɪəz/",
+   "mean": "年",
+   "se": "介词宾语",
+   "lk": [
+    [
+     33,
+     "preposition · 介词",
+     "in"
+    ]
+   ]
+  },
+  "35": {
+   "w": "The",
+   "pos": "det",
+   "posL": "Article · 冠词",
+   "ipa": "/ðə/",
+   "mean": "这",
+   "se": "冠词",
+   "lk": [
+    [
+     37,
+     "subject · 主语",
+     "friends"
+    ]
+   ]
+  },
+  "36": {
+   "w": "three",
+   "pos": "num",
+   "posL": "Number · 数词",
+   "ipa": "/θriː/",
+   "mean": "三",
+   "se": "定语",
+   "lk": [
+    [
+     37,
+     "subject · 主语",
+     "friends"
+    ]
+   ]
+  },
+  "37": {
+   "w": "friends",
+   "pos": "noun",
+   "posL": "Noun (Plural) · 名词复数",
+   "ipa": "/frendz/",
+   "mean": "朋友们",
+   "se": "主语",
+   "lk": [
+    [
+     38,
+     "predicate · 谓语",
+     "spend"
+    ],
+    [
+     45,
+     "linking verb · 系动词",
+     "grow"
+    ]
+   ]
+  },
+  "38": {
+   "w": "spend",
+   "pos": "verb",
+   "posL": "Verb · 动词",
+   "ipa": "/spend/",
+   "mean": "度过；花（时间）",
+   "se": "谓语",
+   "lk": [
+    [
+     37,
+     "subject · 主语",
+     "The three friends",
+     "主语"
+    ],
+    [
+     39,
+     "object · 宾语",
+     "time"
+    ]
+   ],
+   "ch": "spend time together 一起度过时光"
+  },
+  "39": {
+   "w": "time",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/taɪm/",
+   "mean": "时间",
+   "se": "宾语",
+   "lk": [
+    [
+     38,
+     "predicate · 谓语",
+     "spend"
+    ]
+   ]
+  },
+  "40": {
+   "w": "together",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/təˈɡeðə/",
+   "mean": "一起",
+   "se": "状语",
+   "lk": [
+    [
+     38,
+     "predicate · 谓语",
+     "spend"
+    ]
+   ]
+  },
+  "41": {
+   "w": "in",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/ɪn/",
+   "mean": "在……里",
+   "se": "介词",
+   "lk": [
+    [
+     43,
+     "object of a preposition · 介词宾语",
+     "the garden",
+     "介词宾语"
+    ]
+   ]
+  },
+  "42": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Article · 冠词",
+   "ipa": "/ðə/",
+   "mean": "这（座）",
+   "se": "冠词",
+   "lk": [
+    [
+     43,
+     "object of a preposition · 介词宾语",
+     "garden"
+    ]
+   ]
+  },
+  "43": {
+   "w": "garden",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/ˈɡɑːdn/",
+   "mean": "花园",
+   "se": "介词宾语",
+   "lk": [
+    [
+     41,
+     "preposition · 介词",
+     "in"
+    ]
+   ]
+  },
+  "44": {
+   "w": "and",
+   "pos": "conj",
+   "posL": "Conjunction · 连词",
+   "ipa": "/ənd/",
+   "mean": "并且",
+   "se": "连词",
+   "lk": [
+    [
+     38,
+     "predicate · 谓语",
+     "spend"
+    ],
+    [
+     45,
+     "linking verb · 系动词",
+     "grow"
+    ]
+   ]
+  },
+  "45": {
+   "w": "grow",
+   "pos": "verb",
+   "posL": "Linking Verb · 系动词",
+   "ipa": "/ɡrəʊ/",
+   "mean": "变得",
+   "se": "系动词",
+   "lk": [
+    [
+     37,
+     "subject · 主语",
+     "The three friends",
+     "主语"
+    ],
+    [
+     46,
+     "predicative · 表语",
+     "happier"
+    ]
+   ],
+   "ch": "grow happier 变得更快乐"
+  },
+  "46": {
+   "w": "happier",
+   "pos": "adj",
+   "posL": "Adjective (Comparative) · 形容词比较级",
+   "ipa": "/ˈhæpiə/",
+   "mean": "更快乐的",
+   "se": "表语",
+   "lk": [
+    [
+     45,
+     "linking verb · 系动词",
+     "grow"
+    ]
+   ],
+   "wb": "happy → happier（y 变 i 加 -er）"
+  },
+  "47": {
+   "w": "day",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/deɪ/",
+   "mean": "天",
+   "se": "时间状语",
+   "lk": [
+    [
+     45,
+     "linking verb · 系动词",
+     "grow"
+    ]
+   ],
+   "ch": "day by day 一天天地"
+  },
+  "48": {
+   "w": "by",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/baɪ/",
+   "mean": "（day by day）一……接一……",
+   "se": "介词",
+   "lk": [
+    [
+     49,
+     "object of a preposition · 介词宾语",
+     "day"
+    ]
+   ],
+   "ch": "day by day 一天天地"
+  },
+  "49": {
+   "w": "day.",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/deɪ/",
+   "mean": "天",
+   "se": "介词宾语",
+   "lk": [
+    [
+     48,
+     "preposition · 介词",
+     "by"
+    ],
+    [
+     45,
+     "linking verb · 系动词",
+     "grow"
+    ]
+   ],
+   "ch": "day by day 一天天地"
+  }
+ },
+ "p5": {
+  "0": {
+   "w": "In",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/ɪn/",
+   "mean": "在",
+   "se": "介词",
+   "lk": [
+    [
+     2,
+     "object of a preposition · 介词宾语",
+     "end"
+    ]
+   ],
+   "ch": "in the end 最后"
+  },
+  "1": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Article · 冠词",
+   "ipa": "/ði/",
+   "mean": "（in the end 的一部分）",
+   "se": "冠词",
+   "lk": [
+    [
+     2,
+     "object of a preposition · 介词宾语",
+     "end"
+    ]
+   ]
+  },
+  "2": {
+   "w": "end,",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/end/",
+   "mean": "结尾；最后",
+   "se": "介词宾语",
+   "lk": [
+    [
+     0,
+     "preposition · 介词",
+     "In"
+    ]
+   ],
+   "ch": "in the end 最后"
+  },
+  "3": {
+   "w": "Mary’s",
+   "pos": "noun",
+   "posL": "Proper Noun (Possessive) · 专有名词所有格",
+   "ipa": "/ˈmeəriz/",
+   "mean": "玛丽的",
+   "se": "定语",
+   "lk": [
+    [
+     4,
+     "subject · 主语",
+     "uncle"
+    ]
+   ]
+  },
+  "4": {
+   "w": "uncle",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/ˈʌŋkl/",
+   "mean": "姑父",
+   "se": "主语",
+   "lk": [
+    [
+     5,
+     "predicate · 谓语",
+     "returns"
+    ]
+   ]
+  },
+  "5": {
+   "w": "returns",
+   "pos": "verb",
+   "posL": "Verb (3rd person singular) · 动词第三人称单数",
+   "ipa": "/rɪˈtɜːnz/",
+   "mean": "回来；返回",
+   "se": "谓语",
+   "lk": [
+    [
+     4,
+     "subject · 主语",
+     "Mary’s uncle",
+     "主语"
+    ],
+    [
+     6,
+     "place adverbial · 地点状语",
+     "home"
+    ]
+   ],
+   "ch": "return home 回家"
+  },
+  "6": {
+   "w": "home.",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/həʊm/",
+   "mean": "回家；到家",
+   "se": "地点状语",
+   "lk": [
+    [
+     5,
+     "predicate · 谓语",
+     "returns"
+    ]
+   ],
+   "ch": "return home / go home：home 是副词，前面不用 to"
+  },
+  "7": {
+   "w": "To",
+   "pos": "prep",
+   "posL": "Preposition · 介词",
+   "ipa": "/tə/",
+   "mean": "（to one’s surprise）令……",
+   "se": "介词",
+   "lk": [
+    [
+     10,
+     "object of a preposition · 介词宾语",
+     "his great surprise",
+     "介词宾语"
+    ]
+   ],
+   "ch": "to one’s surprise 令某人吃惊的是"
+  },
+  "8": {
+   "w": "his",
+   "pos": "pron",
+   "posL": "Possessive Pronoun · 形容词性物主代词",
+   "ipa": "/hɪz/",
+   "mean": "他的",
+   "se": "限定词",
+   "lk": [
+    [
+     10,
+     "object of a preposition · 介词宾语",
+     "surprise"
+    ]
+   ]
+  },
+  "9": {
+   "w": "great",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/ɡreɪt/",
+   "mean": "极大的；非常的",
+   "se": "定语",
+   "lk": [
+    [
+     10,
+     "object of a preposition · 介词宾语",
+     "surprise"
+    ]
+   ]
+  },
+  "10": {
+   "w": "surprise,",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/səˈpraɪz/",
+   "mean": "惊讶",
+   "se": "介词宾语",
+   "lk": [
+    [
+     7,
+     "preposition · 介词",
+     "To"
+    ],
+    [
+     12,
+     "predicate · 谓语",
+     "sees"
+    ]
+   ],
+   "ch": "to one’s great surprise 让某人非常吃惊的是"
+  },
+  "11": {
+   "w": "he",
+   "pos": "pron",
+   "posL": "Personal Pronoun · 人称代词",
+   "ipa": "/hiː/",
+   "mean": "他（姑父）",
+   "se": "主语",
+   "lk": [
+    [
+     12,
+     "predicate · 谓语",
+     "sees"
+    ]
+   ]
+  },
+  "12": {
+   "w": "sees",
+   "pos": "verb",
+   "posL": "Verb (3rd person singular) · 动词第三人称单数",
+   "ipa": "/siːz/",
+   "mean": "看见",
+   "se": "谓语",
+   "lk": [
+    [
+     11,
+     "subject · 主语",
+     "he"
+    ],
+    [
+     13,
+     "object · 宾语",
+     "Colin"
+    ],
+    [
+     16,
+     "object complement · 宾语补足语",
+     "walking and running",
+     "宾语补足语"
+    ]
+   ],
+   "ch": "see sb doing 看见某人正在做某事"
+  },
+  "13": {
+   "w": "Colin",
+   "pos": "noun",
+   "posL": "Proper Noun (Name) · 专有名词（人名）",
+   "ipa": "/ˈkɒlɪn/",
+   "mean": "科林",
+   "se": "宾语",
+   "lk": [
+    [
+     12,
+     "predicate · 谓语",
+     "sees"
+    ],
+    [
+     16,
+     "object complement · 宾语补足语",
+     "walking and running",
+     "宾语补足语"
+    ]
+   ]
+  },
+  "14": {
+   "w": "walking",
+   "pos": "verb",
+   "posL": "Verb (-ing) · 动词 -ing 形式",
+   "ipa": "/ˈwɔːkɪŋ/",
+   "mean": "在走路",
+   "se": "宾语补足语",
+   "lk": [
+    [
+     13,
+     "object · 宾语",
+     "Colin"
+    ]
+   ]
+  },
+  "15": {
+   "w": "and",
+   "pos": "conj",
+   "posL": "Conjunction · 连词",
+   "ipa": "/ənd/",
+   "mean": "和",
+   "se": "连词",
+   "lk": [
+    [
+     14,
+     "object complement · 宾语补足语",
+     "walking"
+    ],
+    [
+     16,
+     "object complement · 宾语补足语",
+     "running"
+    ]
+   ]
+  },
+  "16": {
+   "w": "running,",
+   "pos": "verb",
+   "posL": "Verb (-ing) · 动词 -ing 形式",
+   "ipa": "/ˈrʌnɪŋ/",
+   "mean": "在跑",
+   "se": "宾语补足语",
+   "lk": [
+    [
+     13,
+     "object · 宾语",
+     "Colin"
+    ]
+   ],
+   "wb": "run → running（双写 n 再加 -ing）"
+  },
+  "17": {
+   "w": "and",
+   "pos": "conj",
+   "posL": "Conjunction · 连词",
+   "ipa": "/ənd/",
+   "mean": "并且",
+   "se": "连词",
+   "lk": [
+    [
+     12,
+     "predicate · 谓语",
+     "sees"
+    ],
+    [
+     19,
+     "predicate · 谓语",
+     "discovers"
+    ]
+   ]
+  },
+  "18": {
+   "w": "he",
+   "pos": "pron",
+   "posL": "Personal Pronoun · 人称代词",
+   "ipa": "/hiː/",
+   "mean": "他（姑父）",
+   "se": "主语",
+   "lk": [
+    [
+     19,
+     "predicate · 谓语",
+     "discovers"
+    ]
+   ]
+  },
+  "19": {
+   "w": "discovers",
+   "pos": "verb",
+   "posL": "Verb (3rd person singular) · 动词第三人称单数",
+   "ipa": "/dɪˈskʌvəz/",
+   "mean": "发现",
+   "se": "谓语",
+   "lk": [
+    [
+     18,
+     "subject · 主语",
+     "he"
+    ],
+    [
+     25,
+     "object clause · 宾语从句",
+     "the secret garden has become",
+     "宾语从句"
+    ]
+   ]
+  },
+  "20": {
+   "w": "that",
+   "pos": "conj",
+   "posL": "Conjunction · 连词",
+   "ipa": "/ðət/",
+   "mean": "（引导宾语从句，本身不译）",
+   "se": "连词",
+   "lk": [
+    [
+     19,
+     "predicate · 谓语",
+     "discovers"
+    ]
+   ]
+  },
+  "21": {
+   "w": "the",
+   "pos": "det",
+   "posL": "Article · 冠词",
+   "ipa": "/ðə/",
+   "mean": "这（座）",
+   "se": "冠词",
+   "lk": [
+    [
+     23,
+     "subject · 主语",
+     "garden"
+    ]
+   ]
+  },
+  "22": {
+   "w": "secret",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/ˈsiːkrət/",
+   "mean": "秘密的",
+   "se": "定语",
+   "lk": [
+    [
+     23,
+     "subject · 主语",
+     "garden"
+    ]
+   ]
+  },
+  "23": {
+   "w": "garden",
+   "pos": "noun",
+   "posL": "Noun · 名词",
+   "ipa": "/ˈɡɑːdn/",
+   "mean": "花园",
+   "se": "主语",
+   "lk": [
+    [
+     25,
+     "predicate · 谓语",
+     "has become",
+     "谓语"
+    ]
+   ]
+  },
+  "24": {
+   "w": "has",
+   "pos": "aux",
+   "posL": "Auxiliary Verb · 助动词（现在完成时）",
+   "ipa": "/həz/",
+   "mean": "（和 become 一起构成现在完成时）",
+   "se": "助动词",
+   "lk": [
+    [
+     25,
+     "linking verb · 系动词",
+     "become"
+    ]
+   ]
+  },
+  "25": {
+   "w": "become",
+   "pos": "verb",
+   "posL": "Linking Verb (Past Participle) · 系动词过去分词",
+   "ipa": "/bɪˈkʌm/",
+   "mean": "（已经）变得",
+   "se": "系动词",
+   "lk": [
+    [
+     23,
+     "subject · 主语",
+     "the secret garden",
+     "主语"
+    ],
+    [
+     29,
+     "predicative · 表语",
+     "alive and beautiful",
+     "表语"
+    ]
+   ],
+   "wb": "become → became → become"
+  },
+  "26": {
+   "w": "as",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/əz/",
+   "mean": "一样（as … as 的前一个 as）",
+   "se": "状语",
+   "lk": [
+    [
+     27,
+     "predicative · 表语",
+     "alive"
+    ],
+    [
+     30,
+     "conjunction · 连词",
+     "as"
+    ]
+   ],
+   "ch": "as + 形容词 + as … 和……一样"
+  },
+  "27": {
+   "w": "alive",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/əˈlaɪv/",
+   "mean": "有生气的；活着的",
+   "se": "表语",
+   "lk": [
+    [
+     25,
+     "linking verb · 系动词",
+     "become"
+    ]
+   ],
+   "ch": "alive 一般只作表语"
+  },
+  "28": {
+   "w": "and",
+   "pos": "conj",
+   "posL": "Conjunction · 连词",
+   "ipa": "/ənd/",
+   "mean": "和",
+   "se": "连词",
+   "lk": [
+    [
+     27,
+     "predicative · 表语",
+     "alive"
+    ],
+    [
+     29,
+     "predicative · 表语",
+     "beautiful"
+    ]
+   ]
+  },
+  "29": {
+   "w": "beautiful",
+   "pos": "adj",
+   "posL": "Adjective · 形容词",
+   "ipa": "/ˈbjuːtɪfl/",
+   "mean": "美丽的",
+   "se": "表语",
+   "lk": [
+    [
+     25,
+     "linking verb · 系动词",
+     "become"
+    ]
+   ]
+  },
+  "30": {
+   "w": "as",
+   "pos": "conj",
+   "posL": "Conjunction · 连词",
+   "ipa": "/əz/",
+   "mean": "像……一样（后一个 as，引出比较的对象）",
+   "se": "连词",
+   "lk": [
+    [
+     26,
+     "adverbial · 状语",
+     "as"
+    ],
+    [
+     33,
+     "linking verb · 系动词",
+     "was"
+    ]
+   ],
+   "ch": "as + 形容词 + as … 和……一样"
+  },
+  "31": {
+   "w": "it",
+   "pos": "pron",
+   "posL": "Personal Pronoun · 人称代词",
+   "ipa": "/ɪt/",
+   "mean": "它（花园）",
+   "se": "主语",
+   "lk": [
+    [
+     33,
+     "linking verb · 系动词",
+     "was"
+    ]
+   ]
+  },
+  "32": {
+   "w": "ever",
+   "pos": "adv",
+   "posL": "Adverb · 副词",
+   "ipa": "/ˈevə/",
+   "mean": "曾经；任何时候",
+   "se": "状语",
+   "lk": [
+    [
+     33,
+     "linking verb · 系动词",
+     "was"
+    ]
+   ],
+   "ch": "as … as it ever was 和它从前任何时候一样"
+  },
+  "33": {
+   "w": "was!",
+   "pos": "verb",
+   "posL": "Linking Verb (Past) · 系动词过去式",
+   "ipa": "/wɒz/",
+   "mean": "是（从前）",
+   "se": "系动词",
+   "lk": [
+    [
+     31,
+     "subject · 主语",
+     "it"
+    ]
+   ],
+   "ch": "was 后面省略了 alive and beautiful"
+  }
+ }
+}

@@ -1,0 +1,798 @@
+{
+ "p1": {
+  "tomost": {
+   "pos": "phr",
+   "role": "对大多数人来说",
+   "scene": "",
+   "links": []
+  },
+  "mount": {
+   "pos": "noun",
+   "role": "珠穆朗玛峰",
+   "scene": "",
+   "links": []
+  },
+  "is1": {
+   "pos": "verb",
+   "role": "是",
+   "scene": "",
+   "links": []
+  },
+  "oneof": {
+   "pos": "phr",
+   "role": "最了不起的奇观之一",
+   "scene": "",
+   "links": []
+  },
+  "world1": {
+   "pos": "phr",
+   "role": "世界上的",
+   "scene": "",
+   "links": []
+  },
+  "highest": {
+   "pos": "phr",
+   "role": "在最高的地方",
+   "scene": "",
+   "links": []
+  },
+  "earth": {
+   "pos": "phr",
+   "role": "在地球上",
+   "scene": "",
+   "links": []
+  },
+  "you1": {
+   "pos": "pron",
+   "role": "你（泛指任何一个人）",
+   "scene": "",
+   "links": []
+  },
+  "willfeel": {
+   "pos": "phr",
+   "role": "会觉得好像",
+   "scene": "",
+   "links": []
+  },
+  "you2": {
+   "pos": "pron",
+   "role": "你（泛指）",
+   "scene": "",
+   "links": []
+  },
+  "able": {
+   "pos": "phr",
+   "role": "能够",
+   "scene": "",
+   "links": []
+  },
+  "touch": {
+   "pos": "phr",
+   "role": "摸到天空",
+   "scene": "",
+   "links": []
+  },
+  "but1": {
+   "pos": "conj",
+   "role": "但是",
+   "scene": "",
+   "links": []
+  },
+  "best": {
+   "pos": "phr",
+   "role": "只有最好的登山者",
+   "scene": "",
+   "links": []
+  },
+  "reach1": {
+   "pos": "phr",
+   "role": "到达顶峰",
+   "scene": "",
+   "links": []
+  },
+  "andthat": {
+   "pos": "phr",
+   "role": "而且只有（……才行）",
+   "scene": "",
+   "links": []
+  },
+  "if": {
+   "pos": "conj",
+   "role": "如果",
+   "scene": "",
+   "links": []
+  },
+  "they1": {
+   "pos": "pron",
+   "role": "他们（最好的登山者）",
+   "scene": "",
+   "links": []
+  },
+  "survive": {
+   "pos": "verb",
+   "role": "挺过；艰难度过",
+   "scene": "",
+   "links": []
+  },
+  "cond": {
+   "pos": "noun",
+   "role": "恶劣的环境",
+   "scene": "",
+   "links": []
+  },
+  "first1": {
+   "pos": "adv",
+   "role": "首先；先",
+   "scene": "",
+   "links": []
+  },
+  "onmtn": {
+   "pos": "phr",
+   "role": "在山上",
+   "scene": "",
+   "links": []
+  },
+  "temps": {
+   "pos": "noun",
+   "role": "气温",
+   "scene": "",
+   "links": []
+  },
+  "canfall": {
+   "pos": "phr",
+   "role": "可能降到",
+   "scene": "",
+   "links": []
+  },
+  "m30": {
+   "pos": "phr",
+   "role": "零下 30 度",
+   "scene": "",
+   "links": []
+  },
+  "climbers1": {
+   "pos": "noun",
+   "role": "登山者",
+   "scene": "",
+   "links": []
+  },
+  "mustalso": {
+   "pos": "phr",
+   "role": "还必须",
+   "scene": "",
+   "links": []
+  },
+  "dealwith": {
+   "pos": "phr",
+   "role": "应付；对付",
+   "scene": "",
+   "links": []
+  },
+  "thinair": {
+   "pos": "noun",
+   "role": "稀薄的空气",
+   "scene": "",
+   "links": []
+  },
+  "cliffs": {
+   "pos": "noun",
+   "role": "高高的悬崖",
+   "scene": "",
+   "links": []
+  },
+  "and1": {
+   "pos": "conj",
+   "role": "和",
+   "scene": "",
+   "links": []
+  },
+  "weather": {
+   "pos": "noun",
+   "role": "多变的天气",
+   "scene": "",
+   "links": []
+  }
+ },
+ "p2": {
+  "before": {
+   "pos": "phr",
+   "role": "1960 年以前",
+   "scene": "",
+   "links": []
+  },
+  "noone": {
+   "pos": "pron",
+   "role": "没有人",
+   "scene": "",
+   "links": []
+  },
+  "was1": {
+   "pos": "verb",
+   "role": "是（过去式）",
+   "scene": "",
+   "links": []
+  },
+  "able": {
+   "pos": "phr",
+   "role": "能够",
+   "scene": "",
+   "links": []
+  },
+  "reach": {
+   "pos": "phr",
+   "role": "登上珠峰顶",
+   "scene": "",
+   "links": []
+  },
+  "north": {
+   "pos": "phr",
+   "role": "从北坡（北侧）",
+   "scene": "",
+   "links": []
+  },
+  "climbers": {
+   "pos": "noun",
+   "role": "登山者",
+   "scene": "",
+   "links": []
+  },
+  "even": {
+   "pos": "adv",
+   "role": "甚至",
+   "scene": "",
+   "links": []
+  },
+  "called": {
+   "pos": "verb",
+   "role": "把……叫作（过去式）",
+   "scene": "",
+   "links": []
+  },
+  "thatway": {
+   "pos": "noun",
+   "role": "那条路",
+   "scene": "",
+   "links": []
+  },
+  "death": {
+   "pos": "noun",
+   "role": "“死亡之路”",
+   "scene": "",
+   "links": []
+  },
+  "but": {
+   "pos": "conj",
+   "role": "但是",
+   "scene": "",
+   "links": []
+  },
+  "team": {
+   "pos": "noun",
+   "role": "一支中国登山队",
+   "scene": "",
+   "links": []
+  },
+  "wasdet": {
+   "pos": "phr",
+   "role": "下定了决心",
+   "scene": "",
+   "links": []
+  },
+  "make": {
+   "pos": "phr",
+   "role": "去攀登",
+   "scene": "",
+   "links": []
+  },
+  "to": {
+   "pos": "det",
+   "role": "（不定式符号）",
+   "scene": "",
+   "links": []
+  }
+ },
+ "p3": {
+  "on24": {
+   "pos": "phr",
+   "role": "在 1960 年 5 月 24 日",
+   "scene": "",
+   "links": []
+  },
+  "climbers": {
+   "pos": "noun",
+   "role": "登山队员",
+   "scene": "",
+   "links": []
+  },
+  "liu": {
+   "pos": "noun",
+   "role": "刘连满",
+   "scene": "",
+   "links": []
+  },
+  "wang": {
+   "pos": "noun",
+   "role": "王富洲",
+   "scene": "",
+   "links": []
+  },
+  "qu": {
+   "pos": "noun",
+   "role": "屈银华",
+   "scene": "",
+   "links": []
+  },
+  "and1": {
+   "pos": "conj",
+   "role": "和",
+   "scene": "",
+   "links": []
+  },
+  "gongbu": {
+   "pos": "noun",
+   "role": "贡布",
+   "scene": "",
+   "links": []
+  },
+  "arrived": {
+   "pos": "phr",
+   "role": "到达",
+   "scene": "",
+   "links": []
+  },
+  "step": {
+   "pos": "noun",
+   "role": "第二台阶",
+   "scene": "",
+   "links": []
+  },
+  "itwas": {
+   "pos": "phr",
+   "role": "它（第二台阶）在",
+   "scene": "",
+   "links": []
+  },
+  "m8600": {
+   "pos": "phr",
+   "role": "8600 米",
+   "scene": "",
+   "links": []
+  },
+  "above": {
+   "pos": "phr",
+   "role": "在海平面以上；海拔",
+   "scene": "",
+   "links": []
+  },
+  "people": {
+   "pos": "phr",
+   "role": "人们说",
+   "scene": "",
+   "links": []
+  },
+  "sohigh": {
+   "pos": "phr",
+   "role": "它那么高",
+   "scene": "",
+   "links": []
+  },
+  "that": {
+   "pos": "conj",
+   "role": "（so … that …）以至于",
+   "scene": "",
+   "links": []
+  },
+  "birds": {
+   "pos": "phr",
+   "role": "连鸟都",
+   "scene": "",
+   "links": []
+  },
+  "couldnot": {
+   "pos": "phr",
+   "role": "飞不到那里",
+   "scene": "",
+   "links": []
+  },
+  "liu2": {
+   "pos": "noun",
+   "role": "刘（刘连满）",
+   "scene": "",
+   "links": []
+  },
+  "allowed": {
+   "pos": "verb",
+   "role": "让；允许（过去式）",
+   "scene": "",
+   "links": []
+  },
+  "mates": {
+   "pos": "noun",
+   "role": "他的队友们",
+   "scene": "",
+   "links": []
+  },
+  "stepon": {
+   "pos": "phr",
+   "role": "踩在……上",
+   "scene": "",
+   "links": []
+  },
+  "shoulders": {
+   "pos": "noun",
+   "role": "他的肩膀",
+   "scene": "",
+   "links": []
+  },
+  "to": {
+   "pos": "det",
+   "role": "（不定式符号）",
+   "scene": "",
+   "links": []
+  },
+  "bit": {
+   "pos": "phr",
+   "role": "一点一点地",
+   "scene": "",
+   "links": []
+  },
+  "theclimbers": {
+   "pos": "noun",
+   "role": "队员们",
+   "scene": "",
+   "links": []
+  },
+  "pulled": {
+   "pos": "phr",
+   "role": "把自己拉上去",
+   "scene": "",
+   "links": []
+  },
+  "and2": {
+   "pos": "conj",
+   "role": "然后；而且",
+   "scene": "",
+   "links": []
+  },
+  "they": {
+   "pos": "pron",
+   "role": "他们（四名队员）",
+   "scene": "",
+   "links": []
+  },
+  "madeit": {
+   "pos": "phr",
+   "role": "成功越过",
+   "scene": "",
+   "links": []
+  },
+  "step2": {
+   "pos": "noun",
+   "role": "第二台阶",
+   "scene": "",
+   "links": []
+  },
+  "at420": {
+   "pos": "phr",
+   "role": "在凌晨 4 点 20 分",
+   "scene": "",
+   "links": []
+  },
+  "on25": {
+   "pos": "phr",
+   "role": "在 5 月 25 日",
+   "scene": "",
+   "links": []
+  },
+  "flag": {
+   "pos": "noun",
+   "role": "中国国旗",
+   "scene": "",
+   "links": []
+  },
+  "flew": {
+   "pos": "verb",
+   "role": "飘扬（fly 的过去式）",
+   "scene": "",
+   "links": []
+  },
+  "abovemtn": {
+   "pos": "phr",
+   "role": "在世界最高峰之上",
+   "scene": "",
+   "links": []
+  },
+  "firsttime": {
+   "pos": "phr",
+   "role": "第一次",
+   "scene": "",
+   "links": []
+  }
+ },
+ "p4": {
+  "in1975": {
+   "pos": "phr",
+   "role": "在 1975 年",
+   "scene": "",
+   "links": []
+  },
+  "another": {
+   "pos": "noun",
+   "role": "另一支中国队伍",
+   "scene": "",
+   "links": []
+  },
+  "climbed": {
+   "pos": "phr",
+   "role": "登上了顶峰",
+   "scene": "",
+   "links": []
+  },
+  "ofq": {
+   "pos": "phr",
+   "role": "珠峰的",
+   "scene": "",
+   "links": []
+  },
+  "research": {
+   "pos": "phr",
+   "role": "去做科学研究",
+   "scene": "",
+   "links": []
+  },
+  "thistime": {
+   "pos": "phr",
+   "role": "这一次",
+   "scene": "",
+   "links": []
+  },
+  "they": {
+   "pos": "pron",
+   "role": "他们（1975 年的队伍）",
+   "scene": "",
+   "links": []
+  },
+  "brought": {
+   "pos": "verb",
+   "role": "带来（bring 的过去式）",
+   "scene": "",
+   "links": []
+  },
+  "ladder": {
+   "pos": "noun",
+   "role": "一架梯子",
+   "scene": "",
+   "links": []
+  },
+  "tostep": {
+   "pos": "phr",
+   "role": "到第二台阶",
+   "scene": "",
+   "links": []
+  },
+  "until": {
+   "pos": "phr",
+   "role": "直到 2007 年",
+   "scene": "",
+   "links": []
+  },
+  "almost": {
+   "pos": "noun",
+   "role": "几乎所有的登山者",
+   "scene": "",
+   "links": []
+  },
+  "fromnorth": {
+   "pos": "phr",
+   "role": "从北坡来的",
+   "scene": "",
+   "links": []
+  },
+  "used": {
+   "pos": "verb",
+   "role": "使用（过去式）",
+   "scene": "",
+   "links": []
+  },
+  "cladder": {
+   "pos": "noun",
+   "role": "（这架）“中国梯”",
+   "scene": "",
+   "links": []
+  },
+  "reach": {
+   "pos": "phr",
+   "role": "去登顶",
+   "scene": "",
+   "links": []
+  },
+  "faster": {
+   "pos": "phr",
+   "role": "快得多",
+   "scene": "",
+   "links": []
+  },
+  "in2020": {
+   "pos": "phr",
+   "role": "在 2020 年",
+   "scene": "",
+   "links": []
+  },
+  "rteam": {
+   "pos": "noun",
+   "role": "一支中国科考队",
+   "scene": "",
+   "links": []
+  },
+  "went": {
+   "pos": "phr",
+   "role": "去了珠峰",
+   "scene": "",
+   "links": []
+  },
+  "measure": {
+   "pos": "phr",
+   "role": "去测量",
+   "scene": "",
+   "links": []
+  },
+  "its": {
+   "pos": "pron",
+   "role": "它的（珠峰的）",
+   "scene": "",
+   "links": []
+  },
+  "height": {
+   "pos": "phr",
+   "role": "高度——8848.86 米",
+   "scene": "",
+   "links": []
+  }
+ },
+ "p5": {
+  "climbing": {
+   "pos": "phr",
+   "role": "攀登珠峰（动名词短语作主语）",
+   "scene": "",
+   "links": []
+  },
+  "isdanger": {
+   "pos": "phr",
+   "role": "是危险的",
+   "scene": "",
+   "links": []
+  },
+  "some": {
+   "pos": "noun",
+   "role": "一些登山者",
+   "scene": "",
+   "links": []
+  },
+  "reach": {
+   "pos": "phr",
+   "role": "成功登顶",
+   "scene": "",
+   "links": []
+  },
+  "but": {
+   "pos": "conj",
+   "role": "但是",
+   "scene": "",
+   "links": []
+  },
+  "many": {
+   "pos": "pron",
+   "role": "许多人（许多登山者）",
+   "scene": "",
+   "links": []
+  },
+  "fail": {
+   "pos": "verb",
+   "role": "失败",
+   "scene": "",
+   "links": []
+  },
+  "why": {
+   "pos": "phr",
+   "role": "为什么",
+   "scene": "",
+   "links": []
+  },
+  "people": {
+   "pos": "noun",
+   "role": "人们",
+   "scene": "",
+   "links": []
+  },
+  "still": {
+   "pos": "adv",
+   "role": "仍然；还",
+   "scene": "",
+   "links": []
+  },
+  "risk": {
+   "pos": "phr",
+   "role": "冒着生命危险",
+   "scene": "",
+   "links": []
+  },
+  "climb": {
+   "pos": "phr",
+   "role": "去攀登",
+   "scene": "",
+   "links": []
+  },
+  "highest": {
+   "pos": "noun",
+   "role": "最高的山",
+   "scene": "",
+   "links": []
+  },
+  "inworld": {
+   "pos": "phr",
+   "role": "在世界上",
+   "scene": "",
+   "links": []
+  },
+  "itis": {
+   "pos": "phr",
+   "role": "这是因为",
+   "scene": "",
+   "links": []
+  },
+  "human": {
+   "pos": "noun",
+   "role": "人类的好奇心和雄心",
+   "scene": "",
+   "links": []
+  },
+  "cannot": {
+   "pos": "phr",
+   "role": "是挡不住的",
+   "scene": "",
+   "links": []
+  },
+  "or": {
+   "pos": "conj",
+   "role": "或者（换一种说法）",
+   "scene": "",
+   "links": []
+  },
+  "as": {
+   "pos": "conj",
+   "role": "正如",
+   "scene": "",
+   "links": []
+  },
+  "explorer": {
+   "pos": "noun",
+   "role": "英国探险家",
+   "scene": "",
+   "links": []
+  },
+  "mallory": {
+   "pos": "noun",
+   "role": "乔治·马洛里",
+   "scene": "",
+   "links": []
+  },
+  "putit": {
+   "pos": "phr",
+   "role": "说的那样",
+   "scene": "",
+   "links": []
+  },
+  "itis2": {
+   "pos": "phr",
+   "role": "那只是",
+   "scene": "",
+   "links": []
+  },
+  "there": {
+   "pos": "phr",
+   "role": "因为山就在那里",
+   "scene": "",
+   "links": []
+  }
+ }
+}
