@@ -67415,7 +67415,7 @@
   ],
   "risky": []
  },
- "${S.auto ? `第 ${S.auto.i + 1}/${TOUR.length} 步：` : ''}${S.newNote ? `${S.newNote}。` : ''}${ROCK[from].name.replace(/（.*）$/, '')} 正在经历<b>${n.proc.replace(/（.*）/, '')}</b>${ext}……": {
+ "${S.auto ? `第 ${S.auto.i + 1}/${TOUR.length} 步：` : ''}${S.newNote ? `${S.newNote}。` : ''}${ROCK[from].name.replace(/（.*）$| \\(.*\\)$/, '')} 正在经历<b>${n.proc.replace(/（.*）| \\(.*\\)/, '')}</b>${ext}……": {
   "kind": "tpl",
   "files": [
    "src/lessons/rockcycle.js"
@@ -67429,7 +67429,7 @@
   ],
   "risky": []
  },
- "${S.auto ? `第 ${S.auto.i}/${TOUR.length} 步 · ` : ''}经过<b>${a.proc.replace(/（.*）/, '')}</b>：${a.why}。现在它是<b>${r.name}</b>（${KIND[r.kind]}）${r.sub ? `，${r.sub}` : ''}。${done ? '自动演示走完了：图 2.10 的 10 根箭头，加上正文讲到的沉积岩熔化（虚线），都走过一遍；三类岩石都能变成另外两类，最后又回到岩浆。' : S.id === 'magma' && S.path.length > 2 ? '它又回到了岩浆——绕了一圈。' : ''}${!done && S.auto?.paused ? '已暂停：可以按“继续”，也可以自己挑下一步。' : !S.auto && !(S.id === 'magma' && S.path.length > 2) ? '接下来呢？' : ''}": {
+ "${S.auto ? `第 ${S.auto.i}/${TOUR.length} 步 · ` : ''}经过<b>${a.proc.replace(/（.*）| \\(.*\\)/, '')}</b>：${a.why}。现在它是<b>${r.name}</b>（${KIND[r.kind]}）${r.sub ? `，${r.sub}` : ''}。${done ? '自动演示走完了：图 2.10 的 10 根箭头，加上正文讲到的沉积岩熔化（虚线），都走过一遍；三类岩石都能变成另外两类，最后又回到岩浆。' : S.id === 'magma' && S.path.length > 2 ? '它又回到了岩浆——绕了一圈。' : ''}${!done && S.auto?.paused ? '已暂停：可以按“继续”，也可以自己挑下一步。' : !S.auto && !(S.id === 'magma' && S.path.length > 2) ? '接下来呢？' : ''}": {
   "kind": "tpl",
   "files": [
    "src/lessons/rockcycle.js"

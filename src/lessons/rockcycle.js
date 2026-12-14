@@ -255,9 +255,9 @@ export default {
       if (from === 'magma' && S.path.length > 1) { const sep = n.to === 'basalt' ? '另取一份玄武质岩浆' : '另取一份富硅岩浆'; S.path.push({ id: 'magma', sep }); S.newNote ||= sep; drawLog(); }          // 熔出来的岩浆没追踪成分：再凝固就是另取一份相应成分的岩浆，手动、自动都一样
       const sw = n.proc.startsWith('抬升') ? 0.4 : n.proc.startsWith('变质') ? 0.5 : 0.92;          // 什么时候换样子：风化在被抬到地表以后，变质在深处半路上，冷却凝固、压实固结、熔化都在到了地方以后
       S.anim = { t: 0, dur: S.auto ? 2.6 : 3, curve: route(from, n.to, n.proc), from, to: n.to, proc: n.proc, why: n.why, mid: false, sw };
-      aProc.setText(n.proc.replace(/（.*）/, '')).setOn(true); S.moved = true;
+      aProc.setText(n.proc.replace(/（.*）| \(.*\)/, '')).setOn(true); S.moved = true;
       const ext = EXTRA.includes(arrowKey(from, n.to)) ? '（这根箭头图 2.10 上没画，课本第 24 页正文讲到）' : '';
-      W?.ui.status(`${S.auto ? `第 ${S.auto.i + 1}/${TOUR.length} 步：` : ''}${S.newNote ? `${S.newNote}。` : ''}${ROCK[from].name.replace(/（.*）$/, '')} 正在经历<b>${n.proc.replace(/（.*）/, '')}</b>${ext}……`); S.newNote = null;
+      W?.ui.status(`${S.auto ? `第 ${S.auto.i + 1}/${TOUR.length} 步：` : ''}${S.newNote ? `${S.newNote}。` : ''}${ROCK[from].name.replace(/（.*）$| \(.*\)$/, '')} 正在经历<b>${n.proc.replace(/（.*）| \(.*\)/, '')}</b>${ext}……`); S.newNote = null;
       drawChart();
     };
     const arrowKey = (a, b) => `${ROCK[a].kind}>${ROCK[b].kind}`;
@@ -265,7 +265,7 @@ export default {
       const a = S.anim; S.anim = null; S.id = a.to; S.kinds.add(ROCK[a.to].kind); S.arrows.add(arrowKey(a.from, a.to)); S.path.push({ id: a.to, proc: a.proc });
       aProc.setOn(false); look(S.id); layout(); dotAt();
       const r = ROCK[S.id], done = S.auto && S.auto.i >= TOUR.length;
-      W?.ui.status(`${S.auto ? `第 ${S.auto.i}/${TOUR.length} 步 · ` : ''}经过<b>${a.proc.replace(/（.*）/, '')}</b>：${a.why}。现在它是<b>${r.name}</b>（${KIND[r.kind]}）${r.sub ? `，${r.sub}` : ''}。${done ? '自动演示走完了：图 2.10 的 10 根箭头，加上正文讲到的沉积岩熔化（虚线），都走过一遍；三类岩石都能变成另外两类，最后又回到岩浆。' : S.id === 'magma' && S.path.length > 2 ? '它又回到了岩浆——绕了一圈。' : ''}${!done && S.auto?.paused ? '已暂停：可以按“继续”，也可以自己挑下一步。' : !S.auto && !(S.id === 'magma' && S.path.length > 2) ? '接下来呢？' : ''}`);
+      W?.ui.status(`${S.auto ? `第 ${S.auto.i}/${TOUR.length} 步 · ` : ''}经过<b>${a.proc.replace(/（.*）| \(.*\)/, '')}</b>：${a.why}。现在它是<b>${r.name}</b>（${KIND[r.kind]}）${r.sub ? `，${r.sub}` : ''}。${done ? '自动演示走完了：图 2.10 的 10 根箭头，加上正文讲到的沉积岩熔化（虚线），都走过一遍；三类岩石都能变成另外两类，最后又回到岩浆。' : S.id === 'magma' && S.path.length > 2 ? '它又回到了岩浆——绕了一圈。' : ''}${!done && S.auto?.paused ? '已暂停：可以按“继续”，也可以自己挑下一步。' : !S.auto && !(S.id === 'magma' && S.path.length > 2) ? '接下来呢？' : ''}`);
       if (done) stopAuto();
       drawLog(); drawChart(); renderChoices();
     };
@@ -305,7 +305,7 @@ export default {
     const drawLog = () => {
       if (!W) return;
       const rows = [], r = (b, t) => rows.push(h('div', { class: 'tl-row' }, h('b', {}, b), h('span', {}, t)));
-      r('它的履历：', S.path.map((p, i) => (p.sep ? `‖ ${p.sep}` : i ? `→（${p.proc.replace(/（.*）/, '')}）${ROCK[p.id].name}` : ROCK[p.id].name)).join(' '));          // ‖：换了一份岩浆，不是同一块物质接着走
+      r('它的履历：', S.path.map((p, i) => (p.sep ? `‖ ${p.sep}` : i ? `→（${p.proc.replace(/（.*）| \(.*\)/, '')}）${ROCK[p.id].name}` : ROCK[p.id].name)).join(' '));          // ‖：换了一份岩浆，不是同一块物质接着走
       const rockKinds = ['igneous', 'sedimentary', 'metamorphic'].filter((k) => S.kinds.has(k));
       if (rockKinds.length === 3) r('三类岩石都当过了：', '岩浆岩、沉积岩、变质岩都是由别的东西转化来的：沉积物来自已有岩石的风化侵蚀，变质岩来自已有的岩石，岩浆来自岩石的熔化');
       if (S.path.length > 2 && S.id === 'magma') r('回到岩浆：', '每一类岩石最后都能熔化，又成为新的岩浆：岩石圈的物质一直在循环');
