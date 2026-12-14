@@ -4124,6 +4124,7 @@
    "src/lessons/solvent.js"
   ],
   "risky": [
+   "objkey",
    "compare",
    "index"
   ]
@@ -23110,9 +23111,12 @@
   "files": [
    "src/lessons/ethanolelim.js",
    "src/lessons/indicator.js",
+   "src/lessons/kit/saltions-parts.js",
    "src/lessons/saltions.js"
   ],
-  "risky": []
+  "risky": [
+   "objkey"
+  ]
  },
  "高锰酸钾": {
   "kind": "str",
@@ -30622,6 +30626,7 @@
    "src/lessons/phpaper.js"
   ],
   "risky": [
+   "objkey",
    "compare"
   ]
  },
@@ -30632,6 +30637,7 @@
    "src/lessons/phpaper.js"
   ],
   "risky": [
+   "objkey",
    "compare"
   ]
  },
@@ -30856,9 +30862,11 @@
   "kind": "str",
   "files": [
    "src/lessons/indicator.js",
+   "src/lessons/kit/saltions-parts.js",
    "src/lessons/saltions.js"
   ],
   "risky": [
+   "objkey",
    "index"
   ]
  },
@@ -30866,9 +30874,12 @@
   "kind": "str",
   "files": [
    "src/lessons/indicator.js",
+   "src/lessons/kit/saltions-parts.js",
    "src/lessons/saltions.js"
   ],
-  "risky": []
+  "risky": [
+   "objkey"
+  ]
  },
  "碱性溶液会使酚酞变红、石蕊变蓝。": {
   "kind": "str",
@@ -36137,6 +36148,16 @@
    "src/lessons/kit/saltbridge-parts.js"
   ],
   "risky": []
+ },
+ "微酸性": {
+  "kind": "idkey",
+  "files": [
+   "src/lessons/kit/saltions-parts.js",
+   "src/lessons/saltions.js"
+  ],
+  "risky": [
+   "objkey"
+  ]
  },
  "滴瓶 · ": {
   "kind": "str",
@@ -57767,13 +57788,6 @@
   ],
   "risky": []
  },
- "微酸性": {
-  "kind": "str",
-  "files": [
-   "src/lessons/saltions.js"
-  ],
-  "risky": []
- },
  "试纸呈黄绿色，滤液呈微酸性。": {
   "kind": "str",
   "files": [
@@ -61511,6 +61525,7 @@
    "src/lessons/solvent.js"
   ],
   "risky": [
+   "objkey",
    "index"
   ]
  },

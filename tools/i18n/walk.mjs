@@ -16,6 +16,17 @@ function findUnitsIn(code, ast) {
       out.push({ start: node.start, end: node.end, kind: 'str', key: node.value, risky: risk(node, parent, pkey, gp) });
       return;
     }
+    if (node.type === 'Property' && !node.computed && !node.shorthand && node.key?.type === 'Identifier' && HAN.test(node.key.name) && parent?.type !== 'ObjectPattern') {
+      out.push({ start: node.key.start, end: node.key.end, kind: 'idkey', key: node.key.name, risky: 'objkey' });
+      visit(node.value, node, 'value', parent);
+      return;
+    }
+    if (node.type === 'MemberExpression' && !node.computed && node.property?.type === 'Identifier' && HAN.test(node.property.name)) {
+      const dot = code.lastIndexOf('.', node.property.start);
+      out.push({ start: dot, end: node.property.end, kind: 'member', key: node.property.name, risky: 'index' });
+      visit(node.object, node, 'object', parent);
+      return;
+    }
     if (node.type === 'TemplateLiteral' && node.quasis.some((q) => HAN.test(q.value.raw))) {
       if (parent?.type === 'TaggedTemplateExpression') return;
       const inner = [];
@@ -52,7 +63,7 @@ export function applyDict(code, dict) {
   for (const u of units) {
     const ar = dict[u.key];
     if (ar == null || ar === '') { missing++; continue; }
-    let rep = u.kind === 'str' ? JSON.stringify(ar) : '`' + ar + '`';
+    let rep = u.kind === 'str' || u.kind === 'idkey' ? JSON.stringify(ar) : u.kind === 'member' ? (code[u.start - 1] === '?' ? '.' : '') + '[' + JSON.stringify(ar) + ']' : '`' + ar + '`';
     if (u.kind === 'tpl' && u.inner.length) rep = applyDict('(' + rep + ')', dict).code.slice(1, -1);          // ${…} 里的中文
     res += code.slice(at, u.start) + rep;
     at = u.end;
