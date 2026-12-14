@@ -6,7 +6,7 @@ import json, os, re, sys
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 U = json.load(open(f'{ROOT}/tools/i18n/units.json'))
 AR = f'{ROOT}/tools/i18n/ar'
-SKIP = {k for k, v in U.items() if any('ink.js' in f for f in v['files']) and '#include' in k}
+SKIP = {k for k, v in U.items() if ('#include' in k and any('ink.js' in f for f in v['files'])) or 'gl_FragColor' in k}
 def owner(v):
     if len(v['files']) >= 3: return 'common'          # 好几课都用的字符串放一组，先译、译法统一
     les = [f for f in v['files'] if '/kit/' not in f and f.startswith('src/lessons/')]

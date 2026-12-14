@@ -1,0 +1,12 @@
+{
+"接触空气": "ملامس للهواء",
+"在水下": "تحت الماء",
+"罩住了 · 氧气越来越少": "مغطّى · الأكسجين يتناقص",
+"罩住了 · 氧气不足": "مغطّى · الأكسجين غير كافٍ",
+"<span class=\"cc-res\">不燃烧</span>": "<span class=\"cc-res\">لا يحترق</span>",
+"可燃物": "مادة قابلة للاشتعال",
+"不是可燃物": "ليست مادة قابلة للاشتعال",
+"<span class=\"tok heat na\">着火点 —</span>": "<span class=\"tok heat na\">درجة الاشتعال —</span>",
+"<span class=\"tok heat ${hot ? 'on' : 'miss'}\">着火点</span>": "<span class=\"tok heat ${hot ? 'on' : 'miss'}\">درجة الاشتعال</span>",
+"<span class=\"tok heat ${hot ? 'on' : 'miss'}\"><i style=\"width:${(k * 100).toFixed(0)}%\"></i><em>${T}/${ign} ℃</em>着火点</span>": "<span class=\"tok heat ${hot ? 'on' : 'miss'}\"><i style=\"width:${(k * 100).toFixed(0)}%\"></i><em>${T}/${ign} ℃</em>درجة الاشتعال</span>"
+}
