@@ -2,6 +2,11 @@
 // Ammar 不懂中文：首页上只放译好的内容（书目在 tools/i18n/vite-plugin.mjs 的 arCatalog 里筛过、译过）。
 import { getBook, bookList, bookHref } from '../content/index.js';
 import { stamps } from '../ui/Panel.js';
+import { PHYSICS, CHEMISTRY } from './syria.js';
+
+// 物理、化学按叙利亚课程（年级 → 单元 → 实验）排；数学、地理还按书排
+const SYRIA = { wuli: PHYSICS, huaxue: CHEMISTRY };
+const GRADE = { 7: 'الصف السابع', 8: 'الصف الثامن', 9: 'الصف التاسع', 10: 'الصف العاشر', 11: 'الصف الحادي عشر', 12: 'الصف الثاني عشر (البكالوريا)' };
 
 const SUBJECTS = [
   { key: 'wuli', name: 'الفيزياء', color: '#2f7bb5', icon: '⚛' },
@@ -33,6 +38,26 @@ export async function bootHomeAr() {
   const sections = SUBJECTS.map((s) => {
     const bs = books.filter((b) => b.id.startsWith(s.key + '-'));
     if (!bs.length) return null;
+    if (SYRIA[s.key]) {
+      const where = {};
+      for (const b of books) for (const id of Object.keys(getBook(b.id).lessons)) where[id] ??= b.id;
+      const list = SYRIA[s.key], ok = list.filter((x) => x.id && where[x.id]).length;
+      const grades = [...new Set(list.map((x) => x.g))];
+      return el('section', { class: 'arh-subject', id: s.key, style: `--c:${s.color}` },
+        el('h2', {}, el('span', { class: 'arh-icon' }, s.icon), s.name + ' · المنهاج السوري', el('small', {}, `${ok} تجربة متاحة من ${list.length}`)),
+        el('nav', { class: 'arh-grades' }, grades.map((g) => el('a', { href: `#${s.key}-${g}`, onclick: (e) => { e.preventDefault(); document.getElementById(`${s.key}-${g}`).scrollIntoView({ behavior: 'smooth' }); } }, GRADE[g].replace(' (البكالوريا)', '')))),
+        grades.map((g) => {
+          const items = list.filter((x) => x.g === g), units = [...new Set(items.map((x) => x.unit))];
+          return el('div', { class: 'arh-book', id: `${s.key}-${g}` },
+            el('h3', {}, GRADE[g]),
+            units.flatMap((u) => [el('h4', { class: 'arh-unit' }, u), el('ul', {}, items.filter((x) => x.unit === u).map((x) => {
+              const bid = x.id && where[x.id];
+              const body = [el('b', {}, `${x.n}. ${x.title}`), x.blurb ? el('span', {}, x.blurb) : null, x.note ? el('em', {}, /^(تجربة إضافية|التجربة من)/.test(x.note) ? x.note : `نموذج مقارب: ${x.note}`) : null];
+              return el('li', {}, bid ? el('a', { href: `${bookHref(bid)}#live=${x.id}`, class: done.has(x.id) ? 'done' : '' }, body)
+                : el('div', { class: 'arh-none' }, el('b', {}, `${x.n}. ${x.title}`), el('span', {}, 'لا توجد محاكاة لهذه التجربة بعد')));
+            }))]));
+        }));
+    }
     const total = bs.reduce((n, b) => n + Object.keys(getBook(b.id).lessons).length, 0);
     return el('section', { class: 'arh-subject', id: s.key, style: `--c:${s.color}` },
       el('h2', {}, el('span', { class: 'arh-icon' }, s.icon), s.name, el('small', {}, `${total} تجربة`)),
@@ -60,6 +85,6 @@ export async function bootHomeAr() {
     el('footer', {}, 'مبني على مشروع ', el('a', { href: 'https://github.com/derekfuture/livebook', target: '_blank', rel: 'noopener' }, 'livebook'),
       ' · الترخيص CC BY-NC-SA 4.0 · الترجمة العربية: نسخة تعليمية غير تجارية'));
   document.body.append(page);
-  const target = location.hash.length > 1 && document.getElementById(location.hash.slice(1));
+  const target = location.hash.length > 1 && document.getElementById(decodeURIComponent(location.hash.slice(1)));
   if (target) requestAnimationFrame(() => target.scrollIntoView());
 }
