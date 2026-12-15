@@ -1,0 +1,1 @@
+import e from"./u7lit-DpSA0pv-.js";var t={...e,id:`u7lit2`,title:`Feel the Rhythm：听懂了，课本才活起来（面对面）`,create(){return e.create({stage:`face`})}};export{t as default};

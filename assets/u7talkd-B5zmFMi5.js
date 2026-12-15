@@ -1,0 +1,1 @@
+import e from"./u7talkc-DKqrke7R.js";var t={...e,id:`u7talkd`,title:`Feel the Rhythm：先听见，再看见（版本 D）`,need:`先只听声音，听懂了，人才出现。`,create(){return e.create({blind:!0})}};export{t as default};

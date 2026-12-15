@@ -1,0 +1,1 @@
+var e=`/livebook-ar/assets/strata-side-CA_rskya.jpg`;export{e as t};
