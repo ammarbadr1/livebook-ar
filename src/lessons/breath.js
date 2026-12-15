@@ -10,27 +10,27 @@ import { canvasTex } from './kit/props.js';
 import { paint, inked, hull } from '../live/ink.js';
 
 const E0 = 3, R0 = 5, RG0 = 25, K = 25;
-const PEOPLE = [{ label: '没有饮酒', c: 0 }, { label: '饮了少量酒', c: 0.12 }, { label: '饮了较多酒', c: 0.4 }];
+const PEOPLE = [{ label: 'لم يشرب الكحول', c: 0 }, { label: 'شرب قليلاً من الكحول', c: 0.12 }, { label: 'شرب كثيراً من الكحول', c: 0.4 }];
 const rg = (c) => RG0 / (1 + K * c);
 const HOUSE = { x: -0.15, z: -0.07 };
 
 export default {
   id: 'breath',
-  fig: '图17.2-3',
-  title: '呼气式酒精测试仪',
-  stampText: '推理',
+  fig: '',
+  title: 'جهاز كشف الكحول في النَّفَس',
+  stampText: 'استنتاج',
   predict: {
-    q: '测试仪里的气敏电阻，阻值随酒精气体浓度增大而<b>减小</b>。它和定值电阻 R₀ 串联。<br>呼出的酒精浓度越大，R₀ 两端的电压——',
-    hint: '课本第 99 页「科学世界」',
-    options: ['越大', '越小', '不变'],
+    q: 'في الجهاز مقاومة حساسة للغاز، تتناقص قيمتها <b>كلما ازداد</b> تركيز بخار الكحول. وهي موصولة على التسلسل مع مقاومة ثابتة \u2066R₀\u2069.<br>كلما زاد تركيز الكحول في النَّفَس، فإن التوتر بين طرفي \u2066R₀\u2069…',
+    hint: 'تجارب إضافية · الكهرباء',
+    options: ['يزداد', 'ينقص', 'لا يتغير'],
     answer: 0,
   },
   conclusion: {
     crops: [{ page: 104, rect: [160, 304, 456, 348] }, { page: 105, rect: [78, 510, 312, 602] }],   // 课本第 98、99 页
-    quote: '导体中的电流，跟导体两端的电压成正比，跟导体的电阻成反比。……酒精气体传感器是一种气敏电阻，它的阻值随酒精气体浓度的变化而变化，从而引起电路中电流和电压的变化。',
+    quote: 'شدة التيار في ناقل تتناسب طرداً مع التوتر بين طرفيه، وعكساً مع مقاومته. … وحسّاس بخار الكحول مقاومة حساسة للغاز، تتغير قيمتها بتغيّر تركيز بخار الكحول، فيتغير التيار والتوتر في الدارة.',
     formula: '<i>I</i> = <i>U</i> / <i>R</i>　　<i>I</i> = <i>U</i> / (<i>R</i><sub>1</sub> + <i>R</i><sub>0</sub>)　　<i>U</i><sub>0</sub> = <i>I R</i><sub>0</sub>',
-    why: '电源电压不变。酒精浓度越大，气敏电阻 R₁ 越小，串联电路的总电阻越小，由欧姆定律，电流 I 越大；R₀ 是定值电阻，它两端的电压 U₀ = IR₀ 也越大，而气敏电阻两端的电压 U₁ = U − U₀ 变小。测试仪测的就是 U₀，再把它换算成酒精浓度显示出来。用电压表、电流表测出 R₁ 两端的电压和通过它的电流，由 R = U/I 就能算出它此时的电阻。',
-    src: '课本第 98–99 页 · 第十七章 第2节 欧姆定律',
+    why: 'توتر المولّد ثابت. كلما ازداد تركيز الكحول صغرت المقاومة الحساسة \u2066R₁\u2069، فتصغر المقاومة الكلية للدارة، وبحسب قانون أوم تكبر شدة التيار I؛ و\u2066R₀\u2069 مقاومة ثابتة، فيكبر التوتر بين طرفيها \u2066U₀ = IR₀\u2069 أيضاً، أما التوتر بين طرفي المقاومة الحساسة \u2066U₁ = U − U₀\u2069 فيصغر. والجهاز يقيس \u2066U₀\u2069، ثم يحوّله إلى تركيز للكحول ويعرضه. وإذا قسنا بمقياسي الفولت والأمبير التوتر بين طرفي \u2066R₁\u2069 والتيار المار فيها، أمكننا حساب مقاومتها عندئذ من \u2066R = U/I\u2069.',
+    src: 'تجارب إضافية · الكهرباء',
   },
 
   create({ tag }) {
@@ -88,7 +88,7 @@ export default {
       if (S.at === 'R0') C.wire('V.3', 'R0.b').wire('V.-', 'R0.a'); else C.wire('V.3', 'G.b').wire('V.-', 'G.a');
       C.solve();
       bench = new Bench(C, group, { onChange: () => judge(), unscrew: false });
-      for (const [txt, x, z] of [['气敏电阻 R₁', -0.12, 0.118], ['定值电阻 R₀ = 5 Ω', 0.1, 0.125], ['电源', 0, -0.13]]) tags.push(tag(txt, 'pill').loc(group, x, 0.005, z));
+      for (const [txt, x, z] of [['المقاومة الحساسة للغاز \u2066R₁\u2069', -0.12, 0.118], ['المقاومة الثابتة \u2066R₀ = 5 Ω\u2069', 0.1, 0.125], ['المولّد', 0, -0.13]]) tags.push(tag(txt, 'pill').loc(group, x, 0.005, z));
       judge();
     };
 
@@ -98,8 +98,8 @@ export default {
       const { i, u } = reading();
       W.out.set('i', i, 2); W.out.set('u', u, 1);
       const blowing = S.t < 4.2;
-      if (!blowing) return W.status(`选一个被测的人，点“对着吹嘴吹气”。电压表现在接在${S.at === 'R0' ? '定值电阻 R₀' : '气敏电阻 R₁'}两端。`);
-      W.status(`${S.t < 1 ? '正在吹气……' : '示数稳定了。'}电流 ${i.toFixed(2)} A，${S.at === 'R0' ? 'R₀' : 'R₁'} 两端电压 ${u.toFixed(1)} V。${S.t >= 1 ? '点“记下这一次”。' : ''}`);
+      if (!blowing) return W.status(`اختر شخصاً لفحصه، وانقر «انفخ في الفوهة». مقياس الفولت الآن موصول بين طرفي ${S.at === 'R0' ? 'المقاومة الثابتة ⁦R₀⁩' : 'المقاومة الحساسة ⁦R₁⁩'}.`);
+      W.status(`${S.t < 1 ? 'النفخ جارٍ…' : 'استقرت القراءة.'} شدة التيار \u2066${i.toFixed(2)} A\u2069، والتوتر بين طرفي ${S.at === 'R0' ? '⁦R₀⁩' : '⁦R₁⁩'} \u2066${u.toFixed(1)} V\u2069. ${S.t >= 1 ? 'انقر «سجّل هذه المرة».' : ''}`);
     };
 
     return {
@@ -108,55 +108,55 @@ export default {
       view: { elev: 44, azim: 0, lookY: 0.3, margin: 1.0 },
       pointer: { down: (r, e) => bench.pointer().down(r, e), move: (r, e) => bench.pointer().move(r, e), up: (r, e) => bench.pointer().up(r, e) },
       mount(ui) {
-        const out = readout([{ key: 'i', label: '电流表', unit: 'A', secret: '看电流表读' }, { key: 'u', label: '电压表', unit: 'V', secret: '看电压表读' }]);
-        const who = seg('被测的人', PEOPLE.map((p) => p.label), (_, k) => { S.who = k; });
-        const at = seg('电压表接在', ['R₀ 两端', '气敏电阻 R₁ 两端'], (_, k) => { S.at = k ? 'G' : 'R0'; S.freeze = false; W.hideQ(); build(); });
-        const blow = buttons([{ text: '对着吹嘴吹气', onClick: () => { S.target = PEOPLE[S.who].c; S.t = 0; S.blowWho = S.who; S.freeze = false; W.hideQ?.(); } }]);
-        const tb = table(['被测的人', 'I/A', '电压表接在', 'U/V', '显示 mg/L', 'R₁=U₁/I'], { note: '电压表接在 R₁ 两端时，可以用 R = U/I 算出气敏电阻此时的电阻。' });
-        const rec = buttons([{ text: '记下这一次', onClick: () => {
-          if (S.t < 1 || S.t > 4.2) return ui.status(S.t > 4.2 ? '先吹一口气，等示数稳定再记。' : '示数还在变，等它稳定了再记。');
+        const out = readout([{ key: 'i', label: 'مقياس الأمبير', unit: 'A', secret: 'اقرأ مقياس الأمبير' }, { key: 'u', label: 'مقياس الفولت', unit: 'V', secret: 'اقرأ مقياس الفولت' }]);
+        const who = seg('الشخص المفحوص', PEOPLE.map((p) => p.label), (_, k) => { S.who = k; });
+        const at = seg('مقياس الفولت موصول بين', ['طرفي \u2066R₀\u2069', 'طرفي المقاومة الحساسة \u2066R₁\u2069'], (_, k) => { S.at = k ? 'G' : 'R0'; S.freeze = false; W.hideQ(); build(); });
+        const blow = buttons([{ text: 'انفخ في الفوهة', onClick: () => { S.target = PEOPLE[S.who].c; S.t = 0; S.blowWho = S.who; S.freeze = false; W.hideQ?.(); } }]);
+        const tb = table(['الشخص المفحوص', 'I/A', 'مقياس الفولت موصول بين', 'U/V', 'العرض \u2066mg/L\u2069', 'R₁=U₁/I'], { note: 'عندما يكون مقياس الفولت بين طرفي \u2066R₁\u2069، يمكن حساب مقاومة المقاومة الحساسة عندئذ من \u2066R = U/I\u2069.' });
+        const rec = buttons([{ text: 'سجّل هذه المرة', onClick: () => {
+          if (S.t < 1 || S.t > 4.2) return ui.status(S.t > 4.2 ? 'انفخ أولاً، وانتظر حتى تستقر القراءة ثم سجّل.' : 'القراءة ما زالت تتغير، فانتظر حتى تستقر ثم سجّل.');
           const { i, u } = reading();
           const k = S.blowWho;
           // 核对电路：电流表有示数、电压表真的并在选定的元件两端
           const f = nets(C), el = S.at === 'R0' ? 'R0' : 'G';
           const on = (t) => C.wires.some((w) => w.a === t || w.b === t);
-          if (i < 0.01) return ui.status('<b>这次不能记：</b>电流表没有示数——电路断开了。先把电路接好。');
-          if (!(on('V.3') && on('V.-') && [f('V.3'), f('V.-')].sort().join() === [f(`${el}.a`), f(`${el}.b`)].sort().join())) return ui.status(`<b>这次不能记：</b>电压表没有并联在${S.at === 'R0' ? '定值电阻 R₀' : '气敏电阻 R₁'}两端。`);
-          if (S.rows.some((r) => r.k === k && r.at === S.at)) return ui.status('这一种情况已经记过了。换一个人，或者把电压表换个位置。');
+          if (i < 0.01) return ui.status('<b>لا يمكن التسجيل هذه المرة:</b> مقياس الأمبير لا يعطي قراءة؛ فالدارة مفتوحة. صِل الدارة أولاً.');
+          if (!(on('V.3') && on('V.-') && [f('V.3'), f('V.-')].sort().join() === [f(`${el}.a`), f(`${el}.b`)].sort().join())) return ui.status(`<b>لا يمكن التسجيل هذه المرة:</b> مقياس الفولت ليس موصولاً على التفرع بين طرفي ${S.at === 'R0' ? 'المقاومة الثابتة ⁦R₀⁩' : 'المقاومة الحساسة ⁦R₁⁩'}.`);
+          if (S.rows.some((r) => r.k === k && r.at === S.at)) return ui.status('سُجّلت هذه الحالة من قبل. افحص شخصاً آخر، أو انقل مقياس الفولت إلى موضع آخر.');
           const r1 = S.at === 'G' && i > 0 ? u / i : null;
           // 学生自己读两个电表；电压表接在 R₁ 两端时再自己算 R₁
           S.freeze = true;     // 读表、计算的时候示数先别变（相当于按下仪器的“保持”键）
           const f2 = (x, d) => x.toFixed(d);
           const three = (v, d, unit) => [...new Set([v, v + (d === 2 ? 0.02 : 0.1), Math.max(0, v - (d === 2 ? 0.02 : 0.1))].map((x) => f2(x, d)))].map((x) => `${x} ${unit}`);
-          W.ask('读<b>电流表</b>：<i>I</i> = ?', three(i, 2, 'A'), `${f2(i, 2)} A`, '再看看电流表的指针。', () =>
-            W.ask(`再读<b>电压表</b>（接在${S.at === 'R0' ? 'R₀' : 'R₁'}两端）：<i>U</i> = ?`, three(u, 1, 'V'), `${f2(u, 1)} V`, '再看看电压表的指针。', () => {
+          W.ask('اقرأ <b>مقياس الأمبير</b>: \u2066<i>I</i> = ?\u2069', three(i, 2, 'A'), `${f2(i, 2)} A`, 'انظر مرة أخرى إلى مؤشر مقياس الأمبير.', () =>
+            W.ask(`اقرأ الآن <b>مقياس الفولت</b> (الموصول بين طرفي ${S.at === 'R0' ? '⁦R₀⁩' : '⁦R₁⁩'}): \u2066<i>U</i> = ?\u2069`, three(u, 1, 'V'), `${f2(u, 1)} V`, 'انظر مرة أخرى إلى مؤشر مقياس الفولت.', () => {
               if (!r1) return save();
               const rs = [r1, u * i, i / u].map((x) => `${x.toFixed(x < 1 ? 2 : 1)} Ω`);
-              W.ask(`<i>U</i>₁ = ${f2(u, 1)} V，<i>I</i> = ${f2(i, 2)} A。气敏电阻此时的电阻 <i>R</i>₁ = ?`, rs, rs[0], '用欧姆定律：R = U ÷ I。', save);
+              W.ask(`\u2066<i>U</i>₁ = ${f2(u, 1)} V\u2069، و\u2066<i>I</i> = ${f2(i, 2)} A\u2069. كم مقاومة المقاومة الحساسة الآن \u2066<i>R</i>₁ = ?\u2069`, rs, rs[0], 'استعمل قانون أوم: \u2066R = U ÷ I\u2069.', save);
             }));
           const save = () => {
           S.freeze = false;
           out.reveal('i'); out.reveal('u');
           S.rows.push({ k, at: S.at, i, u, r1 });
-          tb.add([PEOPLE[k].label, i.toFixed(2), S.at === 'R0' ? 'R₀ 两端' : 'R₁ 两端', u.toFixed(1), lastShown, r1 ? `${r1.toFixed(1)} Ω` : '—']);
+          tb.add([PEOPLE[k].label, i.toFixed(2), S.at === 'R0' ? 'طرفا \u2066R₀\u2069' : 'طرفا \u2066R₁\u2069', u.toFixed(1), lastShown, r1 ? `${r1.toFixed(1)} Ω` : '—']);
           const has = (f) => S.rows.some(f);
           if (has((r) => r.k === 0)) W.goal.done('clean');
           if (has((r) => r.k > 0 && r.at === 'R0')) W.goal.done('alc');
           if (S.rows.filter((r) => r.r1).map((r) => r.k).filter((x, j, a) => a.indexOf(x) === j).length >= 2) W.goal.done('r1');
           const ups = S.rows.filter((r) => r.at === S.at).sort((a, b) => PEOPLE[a.k].c - PEOPLE[b.k].c);
-          const trend = ups.length >= 2 ? (ups[ups.length - 1].u > ups[0].u ? '酒精浓度越大，这个电压越<b>大</b>。' : '酒精浓度越大，这个电压越<b>小</b>。') : '';
-          ui.status(`记下了。${trend}${r1 ? `此时气敏电阻 R₁ = ${u.toFixed(1)} V ÷ ${i.toFixed(2)} A ≈ ${r1.toFixed(1)} Ω。` : ''}`);
+          const trend = ups.length >= 2 ? (ups[ups.length - 1].u > ups[0].u ? 'كلما ازداد تركيز الكحول، <b>ازداد</b> هذا التوتر.' : 'كلما ازداد تركيز الكحول، <b>نقص</b> هذا التوتر.') : '';
+          ui.status(`سُجّل. ${trend}${r1 ? `والمقاومة الحساسة الآن ⁦R₁ = ${u.toFixed(1)} V ÷ ${i.toFixed(2)} A ≈ ${r1.toFixed(1)} Ω⁩.` : ''}`);
           };
         } }]);
         const qb = buttons([0, 1, 2].map(() => ({ text: '', ghost: true, onClick: () => {} })));
         qb.el.hidden = true;
-        ui.controls.append(who.el, blow.el, at.el, out.el, rec.el, qb.el, note('测试仪外壳里的电路摊在桌上：电源、气敏电阻 R₁、定值电阻 R₀ 串联，另外接了一个电流表和一个电压表。显示屏上的 mg/L 是按一条示意的“气敏电阻—酒精浓度”曲线换算的，真实仪器要先标定。'));
+        ui.controls.append(who.el, blow.el, at.el, out.el, rec.el, qb.el, note('دارة الجهاز مفرودة على الطاولة: المولّد والمقاومة الحساسة \u2066R₁\u2069 والمقاومة الثابتة \u2066R₀\u2069 على التسلسل، ومعها مقياس أمبير ومقياس فولت. والقيمة \u2066mg/L\u2069 على الشاشة محسوبة من منحنٍ توضيحي «للمقاومة الحساسة بدلالة تركيز الكحول»، والجهاز الحقيقي يحتاج إلى معايرة أولاً.'));
         ui.data.append(tb.el);
         W = { hideQ: () => { qb.el.hidden = true; }, ask: (q, opts, right, hint, ok) => {
           const sh = [...new Set(opts)].sort(() => Math.random() - 0.5);
           qb.btns.forEach((b, j) => { b.hidden = j >= sh.length; if (b.hidden) return; b.innerHTML = sh[j]; b.onclick = () => { if (sh[j] !== right) return ui.status(hint); qb.el.hidden = true; ok(); }; });
           qb.el.hidden = false; ui.status(q);
-        }, out, status: (m) => ui.status(m), goal: goals(ui, [['clean', '测一个没有饮酒的人'], ['alc', '测饮过酒的人，看 R₀ 两端的电压怎样变'], ['r1', '把电压表接到 R₁ 两端，算出两种情况下 R₁ 的电阻']]) };
+        }, out, status: (m) => ui.status(m), goal: goals(ui, [['clean', 'افحص شخصاً لم يشرب الكحول'], ['alc', 'افحص شخصاً شرب الكحول، وانظر كيف يتغير التوتر بين طرفي \u2066R₀\u2069'], ['r1', 'صِل مقياس الفولت بين طرفي \u2066R₁\u2069، واحسب مقاومة \u2066R₁\u2069 في الحالتين']]) };
         build();
       },
       update(dt) {

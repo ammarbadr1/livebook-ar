@@ -50,7 +50,7 @@ export class RefractionTank {
       p.spongeWidth <= 0 ||
       p.spongeRate < 0
     )
-      throw new RangeError('水槽网格、深度、振源及阻尼参数必须有限且有效');
+      throw new RangeError('يجب أن تكون شبكة الحوض والعمق والمنبع الاهتزازي وثوابت التخامد منتهية وصالحة');
     this.nx = p.nx;
     this.nz = p.nz;
     this.spacing = p.spacing;
@@ -132,7 +132,7 @@ export class RefractionTank {
   }
 
   setSourceAngle(angle) {
-    if (!Number.isFinite(angle)) throw new RangeError('振片角度必须有限');
+    if (!Number.isFinite(angle)) throw new RangeError('يجب أن تكون زاوية الصفيحة المهتزة منتهية');
     if (!this.canTurn()) return false;
     this.angle = angle;
     const p = this.parameters,
@@ -244,7 +244,7 @@ export class RefractionTank {
   }
 
   advance(dt) {
-    if (!Number.isFinite(dt) || dt < 0) throw new RangeError('时间步长必须有限且非负');
+    if (!Number.isFinite(dt) || dt < 0) throw new RangeError('يجب أن تكون خطوة الزمن منتهية وغير سالبة');
     this.remainder += dt;
     const h = this.stepSize,
       stages = this._stages,

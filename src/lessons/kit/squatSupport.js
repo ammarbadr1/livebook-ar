@@ -59,7 +59,7 @@ export class SquatSupport {
       response > 4 ||
       response ** 2 * (SQUAT_HEIGHT.high - SQUAT_HEIGHT.low) * (1 + Math.exp(-2)) >= gravity
     )
-      throw new RangeError('蹲起模型参数无效');
+      throw new RangeError('ثوابت نموذج القرفصاء غير صالحة');
     this.mass = mass;
     this.gravity = gravity;
     this.response = response;
@@ -89,7 +89,7 @@ export class SquatSupport {
     return Math.abs(this.velocity) < 0.004 && Math.abs(this.acceleration) < 0.03;
   }
   setTarget(height) {
-    if (!Number.isFinite(height)) throw new RangeError('目标高度无效');
+    if (!Number.isFinite(height)) throw new RangeError('الارتفاع المستهدف غير صالح');
     this.target = Math.max(SQUAT_HEIGHT.low, Math.min(SQUAT_HEIGHT.high, height));
   }
   start() {
@@ -107,7 +107,7 @@ export class SquatSupport {
     this.recording = false;
   }
   advance(dt) {
-    if (!Number.isFinite(dt) || dt < 0) throw new RangeError('时间步无效');
+    if (!Number.isFinite(dt) || dt < 0) throw new RangeError('خطوة الزمن غير صالحة');
     // Exact critically damped motion between hand updates. No teleporting on release.
     // The stable positive impulse response keeps COM between the two anatomical limits.
     let left = dt;

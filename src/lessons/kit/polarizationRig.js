@@ -102,7 +102,7 @@ export function polarizationRig(model) {
     q = filter('Q', QZ, POLAR.park);
   // One constrained slide makes insertion continuous, without teleporting a new Q.
   block(group, 0.24, 0.003, 0.012, 0.08, 0.002, QZ, 0xb6ad91);
-  label(group, '移入光路', 0.08, 0.004, QZ + 0.035, 0.075, 0.012);
+  label(group, 'أدخله في مسار الضوء', 0.08, 0.004, QZ + 0.035, 0.075, 0.012);
   // A collimated unpolarized lamp, emitting toward the same rear observation screen.
   block(group, 0.08, 0.014, 0.075, 0, 0.007, 0.18, 0x6b7c77);
   cylinder(group, 0.005, 0.08, 0, 0.055, 0.18, 0x818982);
@@ -113,7 +113,7 @@ export function polarizationRig(model) {
   );
   lens.position.set(0, POLAR.height, 0.1445);
   group.add(lens);
-  label(group, '自然光', 0, 0.0145, 0.21, 0.065, 0.013);
+  label(group, 'ضوء طبيعي', 0, 0.0145, 0.21, 0.065, 0.013);
   block(group, 0.18, 0.16, 0.008, 0, POLAR.height, SCREEN_Z - 0.005, 0x69796e);
   cylinder(group, 0.005, 0.045, 0, 0.026, SCREEN_Z, 0x818982);
   block(group, 0.1, 0.01, 0.06, 0, 0.005, SCREEN_Z, 0x69796e);

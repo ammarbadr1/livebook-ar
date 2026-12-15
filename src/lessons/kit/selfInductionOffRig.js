@@ -55,12 +55,12 @@ export function selfInductionOffRig() {
   sw.group.scale.setScalar(1.40);
   const switchPick = pick(sw.group, 0.071, 0.054, 0.037);
   c.add(psuPart('E', { U: 4 }), [-0.184, 0.157]);
-  label(group, '灯泡 A', SLOT.x, -0.093, 0.072, 0.021, LAMP_COLOR);
-  const coilLabels = ['线圈插座', '线圈 L · 50 Ω', '线圈 L · 150 Ω'].map(text =>
+  label(group, 'المصباح A', SLOT.x, -0.093, 0.072, 0.021, LAMP_COLOR);
+  const coilLabels = ['مأخذ الوشيعة', 'الوشيعة L · \u206650 Ω\u2069', 'الوشيعة L · \u2066150 Ω\u2069'].map(text =>
     label(group, text, SLOT.x, 0.066, 0.146, 0.021, COIL_COLOR));
-  label(group, '电流方向（示意）', -0.232, -0.201, 0.17, 0.020);
-  label(group, '备用线圈', PARKS[0].x, -0.185, 0.107);
-  const switchLabels = ['S 断开', 'S 闭合'].map(s => label(group, s, -0.012, 0.203, 0.091));
+  label(group, 'جهة التيار (توضيحي)', -0.232, -0.201, 0.17, 0.020);
+  label(group, 'وشيعة احتياطية', PARKS[0].x, -0.185, 0.107);
+  const switchLabels = ['S مفتوحة', 'S مغلقة'].map(s => label(group, s, -0.012, 0.203, 0.091));
   const coils = [50, 150].map((r, i) => {
     const coil = inductorPart('coil' + i, { resistance: r });
     coil.group.position.copy(i ? PARKS[i] : SLOT);

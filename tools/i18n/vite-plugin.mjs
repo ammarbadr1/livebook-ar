@@ -38,7 +38,7 @@ export function i18nPlugin(locale) {
 }
 
 // 书目：只留范围内的书和活页，书名、章节、图号换成阿拉伯语
-const FIG = [[/^图(.+)$/, 'الشكل $1'], [/^实验活动(\d+)$/, 'النشاط التجريبي $1'], [/^实验(.+)$/, 'التجربة $1'], [/^探究$/, 'استقصاء'], [/^思考$/, 'فكّر'], [/^问题$/, 'مسألة']];
+const FIG = [[/^图(.+)$/, 'الشكل $1'], [/^实验活动(\d+)$/, 'النشاط التجريبي $1'], [/^实验(.+)$/, 'التجربة $1'], [/^实验$/, 'تجربة'], [/^探究$/, 'استقصاء'], [/^思考$/, 'فكّر'], [/^问题$/, 'مسألة']];
 const fig = (f) => { for (const [re, to] of FIG) if (re.test(f)) return f.replace(re, to); return f; };
 export function arCatalog(books, dict) {
   const keep = new Set(scopeLessons()), tr = (s) => dict[s] ?? s, out = {};

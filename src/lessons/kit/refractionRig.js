@@ -78,9 +78,9 @@ export function refractionRig(tank) {
     group.add(tag);
     return tag;
   }
-  label(`较深处 ${p.deep * 1000} mm`, -0.13, -length / 2 - 0.024, 0.11);
-  label(`较浅处 ${p.shallow * 1000} mm`, 0.1, length / 2 + 0.026, 0.11);
-  label('起伏竖向放大4倍', -0.12, length / 2 + 0.026, 0.17);
+  label(`الجزء الأعمق \u2066${p.deep * 1000} mm\u2069`, -0.13, -length / 2 - 0.024, 0.11);
+  label(`الجزء الأقل عمقاً \u2066${p.shallow * 1000} mm\u2069`, 0.1, length / 2 + 0.026, 0.11);
+  label('التموجات مكبّرة شاقولياً 4 مرات', -0.12, length / 2 + 0.026, 0.17);
 
   const canvas = document.createElement('canvas');
   canvas.width = tank.nx;

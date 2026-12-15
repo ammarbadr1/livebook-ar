@@ -97,7 +97,7 @@ export function fourConductorRig() {
     circuit.wire(a, b, { points: routes[i].length ? routes[i] : undefined, color: 0x515958 }),
   );
   label('l = 24 cm   S = 0.0314 mm²', -0.105, 0.185, 0.27);
-  label('细丝直径放大4倍显示', -0.105, 0.211, 0.22);
+  label('قطر الأسلاك الرفيعة معروض مكبّراً 4 مرات', -0.105, 0.211, 0.22);
   circuit.solve();
   digital.draw(0);
   return {

@@ -74,7 +74,7 @@ function fruitSource() {
   const group = new THREE.Group();
   makePear(group);
   const cols = [0xb66a40, 0x9aa6a9],
-    identities = ['铜', '锌'];
+    identities = ['نحاس', 'زنك'];
   const posts = [-0.07, -0.159].map((x) => [x, 0.021, 0.091]);
   for (let i = 0; i < 2; i++) {
     const [x, , z] = posts[i];

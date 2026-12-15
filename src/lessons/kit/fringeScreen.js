@@ -87,7 +87,7 @@ export function fringeScreen() {
         g.lineTo(labelX, 256 + side * 83); g.stroke();
         const labelY = 256 + side * 94;
         g.fillStyle = '#30373b'; g.fillRect(labelX - 30, labelY - 12, 60, 24);
-        g.fillStyle = '#fff2ce'; g.fillText(index === 0 ? '第一条' : '第二条', labelX, labelY);
+        g.fillStyle = '#fff2ce'; g.fillText(index === 0 ? 'الهدب الأول' : 'الهدب الثاني', labelX, labelY);
       });
       g.restore();
     }

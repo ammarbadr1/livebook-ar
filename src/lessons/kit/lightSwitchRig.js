@@ -36,7 +36,7 @@ export function lightSwitchRig() {
   block(group, 0.008, EMITTER_Y + 0.01, 0.009, lampX, (EMITTER_Y + 0.01) / 2, -0.092, 0x8d9696);
   block(group, 0.012, 0.008, 0.083, lampX, EMITTER_Y + 0.012, -0.055, 0x899598);
   block(group, EMITTER_WIDTH + 0.012, 0.012, EMITTER_WIDTH + 0.012, SENSOR_X, EMITTER_Y + 0.006, SENSOR_Z, 0x667477);
-  caption(group, '模拟日光', SENSOR_X, EMITTER_Y + 0.0122, SENSOR_Z + 0.013, 0.050, 0.014);
+  caption(group, 'ضوء نهار محاكى', SENSOR_X, EMITTER_Y + 0.0122, SENSOR_Z + 0.013, 0.050, 0.014);
   const rim = new THREE.Mesh(new THREE.BoxGeometry(EMITTER_WIDTH + 0.01, 0.003, EMITTER_WIDTH + 0.01),
     new THREE.MeshBasicMaterial({ color: 0xffe6aa }));
   rim.position.set(SENSOR_X, EMITTER_Y - 0.0013, SENSOR_Z);
@@ -82,7 +82,7 @@ export function lightSwitchRig() {
   rg.position.set(SENSOR_X, SENSOR_Y, SENSOR_Z);
   group.add(rg);
   block(group, 0.026, 0.018, 0.026, SENSOR_X, 0.009, SENSOR_Z, 0x586567);
-  caption(group, '光敏电阻 RG', SENSOR_X, 0.001, SENSOR_Z + 0.045, 0.055, 0.014);
+  caption(group, 'المقاومة الضوئية RG', SENSOR_X, 0.001, SENSOR_Z + 0.045, 0.055, 0.014);
   for (const x of [SENSOR_X - 0.035, SHADE_HOME + 0.022]) {
     block(group, 0.008, SHADE_Y, 0.009, x, SHADE_Y / 2, SENSOR_Z + 0.039, 0x677271);
   }
@@ -94,7 +94,7 @@ export function lightSwitchRig() {
   shade.position.set(SHADE_HOME, SHADE_Y, SENSOR_Z);
   const mark = block(group, 0.002, 0.001, 0.009, SHADE_HOME, SHADE_Y - 0.0014, railZ, 0xb44230);
   mark.visible = false;
-  caption(group, '遮光片', SHADE_HOME, 0.001, 0.054);
+  caption(group, 'حاجبة الضوء', SHADE_HOME, 0.001, 0.054);
   // 电位器的刻度直接印在轴周围，只有旋钮随手势旋转。
   const dialTex = canvasTex(768, 768, (g, w, h) => {
     g.fillStyle = '#e6dbc1';
@@ -210,7 +210,7 @@ export function lightSwitchRig() {
   light.position.copy(led.position);
   light.position.y += 0.009;
   group.add(light);
-  caption(group, '红灯 LED', 0.18, 0.001, 0.059);
+  caption(group, 'الثنائي الضوئي الأحمر LED', 0.18, 0.001, 0.059);
   caption(group, 'R₂', 0.19, 0.001, -0.009, 0.019, 0.012);
   const anchors = [v(0.033, 0.009, 0.012), v(SENSOR_X - 0.01, SENSOR_Y - 0.003, SENSOR_Z), v(0.17, 0.015, 0.018)];
   const homes = [v(0.016, 0.008, -0.024), v(-0.067, 0.008, 0.090), v(0.179, 0.008, 0.085)];

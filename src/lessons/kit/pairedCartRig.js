@@ -87,7 +87,7 @@ export function pairedCartRig() {
       }
     block(car, 0.0008, 0.001, 0.017, 0, 0.002, 0.0305, 0xa33323);
     const scale = tape(board, z);
-    const title = textPlate((i ? '后车' : '前车') + ' · cm', { w: 0.057, h: 0.018, font: 'bold 111px sans-serif', color: '#453a2a' });
+    const title = textPlate((i ? 'العربة الخلفية' : 'العربة الأمامية') + ' · cm', { w: 0.057, h: 0.018, font: 'bold 111px sans-serif', color: '#453a2a' });
     title.rotation.x = -Math.PI / 2; title.position.set(START_X + 0.039, 0.0006, z + 0.043); board.add(title);
     const axle = cylinder(board, RADIUS, 0.014, PULLEY_X, EYE - RADIUS, z, 0xbc975c, true);
     cylinder(axle, 0.012, 0.016, 0, 0, 0, 0x8c754e);

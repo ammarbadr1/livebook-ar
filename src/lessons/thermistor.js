@@ -8,27 +8,27 @@ import { draggable, clamp } from './kit/interact.js';
 import { lessonBar } from './kit/lessonbar.js';
 import { h, note, table, buttons } from './kit/ui.js';
 const LABELS = {
-  room: '室内空气（初始）',
-  hand: '手指接触（趋稳）',
-  water: '冷水浸入（趋稳）',
-  recover: '离水后空气中（当时读数）',
+  room: 'هواء الغرفة (ابتدائي)',
+  hand: 'تماس الإصبعين (مستقر)',
+  water: 'الغمر في الماء البارد (مستقر)',
+  recover: 'في الهواء بعد الماء (قراءة لحظية)',
 };
 export default {
   id: 'thermistor',
-  fig: '实验',
-  title: '观察热敏电阻特性',
-  stampText: '测量',
+  fig: '',
+  title: 'رصد خصائص المقاومة الحرارية',
+  stampText: 'قياس',
   predict: {
-    q: '把同一个NTC热敏电阻从冷水中取出，阻值会立即回到原来的室温值吗？',
-    options: ['会立即恢复', '会逐渐恢复', '不会再改变'],
+    q: 'إذا أخرجنا المقاومة الحرارية NTC نفسها من الماء البارد، فهل تعود مقاومتها فوراً إلى قيمتها الأصلية في درجة حرارة الغرفة؟',
+    options: ['تعود فوراً', 'تعود تدريجياً', 'لا تتغير بعد ذلك'],
     answer: 1,
-    hint: '感温头自身也需要与周围交换热量。',
+    hint: 'رأس الحسّاس نفسه يحتاج أيضاً إلى تبادل الحرارة مع ما حوله.',
   },
   conclusion: {
     page: 102, rect: [216.5, 472.33, 531.55, 642.23],
-    quote: '与金属不同，有些半导体在温度上升时导电能力增强（图5.2-4中的图线2），因此可以用半导体材料制作热敏电阻。有一种热敏电阻是用氧化锰等金属氧化物烧结而成的，它的电阻随温度的变化非常明显。与热敏电阻相比，金属热电阻的化学稳定性好，测温范围大，但灵敏度较差。',
-    why: '保持接法和电阻挡不变，用手指和冷水改变同一感温头的温度。移回空气后，阻值逐渐接近室内初始记录，离水后的那一次读数并不一定已经恢复到室温。本课使用NTC；金属热电阻与PTC不能直接套用这个结论。',
-    src: '课本第 98 页 · 第五章 第2节 常见传感器的工作原理及应用',
+    quote: 'خلافاً للمعادن، تزداد قدرة بعض أنصاف النواقل على النقل الكهربائي عند ارتفاع درجة الحرارة، لذا يمكن صنع المقاومات الحرارية من مواد نصف ناقلة. وأحد أنواع المقاومات الحرارية يُصنع بتلبيد أكاسيد معدنية مثل أكسيد المنغنيز، وتتغير مقاومته مع درجة الحرارة تغيراً واضحاً جداً. وبالمقارنة مع المقاومة الحرارية، فإن المقاومة المعدنية الحرارية أكثر ثباتاً كيميائياً، ومجال قياسها للحرارة أوسع، لكن حساسيتها أضعف.',
+    why: 'أبقِ طريقة الوصل وتدريجة المقاومة دون تغيير، وغيّر درجة حرارة رأس الحسّاس نفسه بالإصبعين والماء البارد. وبعد إعادته إلى الهواء، تقترب المقاومة تدريجياً من التسجيل الابتدائي في الغرفة، والقراءة بعد الخروج من الماء لم تعد بالضرورة إلى قيمة درجة حرارة الغرفة. ويستعمل هذا الدرس NTC؛ ولا يمكن تطبيق هذه النتيجة مباشرة على المقاومة المعدنية الحرارية وPTC.',
+    src: 'تجارب إضافية · الكهرباء',
   },
   create(ctx) {
     const look = ctx.look;
@@ -57,12 +57,12 @@ export default {
       group,
       back: leave,
       steps: [
-        { id: 'room', title: '接表与初始读数', todo: '调零后接原感温头，记录室内空气中的阻值。', target: () => aim },
-        { id: 'hand', title: '手指升温', todo: '把原感温头放在两指之间，看表针变化并读数。', target: () => aim },
-        { id: 'water', title: '冷水降温', todo: '先提过杯沿，再将感温头浸入冷水。', target: () => aim },
-        { id: 'recover', title: '离水恢复', todo: '提离水面，在空气中观察并再读一次。', target: () => aim },
-        { id: 'compare', title: '比较记录', todo: '用原笔记本比较升温、降温和恢复过程。', target: () => aim },
-        { id: 'off', title: '收表', todo: '移开两支表笔，转回OFF。', target: () => aim },
+        { id: 'room', title: 'وصل الجهاز والقراءة الابتدائية', todo: 'بعد ضبط الصفر صِل رأس الحسّاس الأصلي، وسجّل المقاومة في هواء الغرفة.', target: () => aim },
+        { id: 'hand', title: 'التسخين بالإصبعين', todo: 'ضع رأس الحسّاس الأصلي بين الإصبعين، وراقب تغير المؤشر ثم اقرأ.', target: () => aim },
+        { id: 'water', title: 'التبريد بالماء البارد', todo: 'ارفعه أولاً فوق حافة الكأس، ثم اغمر رأس الحسّاس في الماء البارد.', target: () => aim },
+        { id: 'recover', title: 'التعافي بعد الماء', todo: 'ارفعه عن سطح الماء، وراقبه في الهواء ثم اقرأ مرة أخرى.', target: () => aim },
+        { id: 'compare', title: 'قارن التسجيلات', todo: 'استعمل الدفتر الأصلي لتقارن التسخين والتبريد والتعافي.', target: () => aim },
+        { id: 'off', title: 'إعادة الجهاز', todo: 'أبعد المجسّين، وأعِد المفتاح إلى OFF.', target: () => aim },
       ],
     });
     function say(msg, obj = null) {
@@ -97,69 +97,69 @@ export default {
     function guide() {
       waiting = false;
       if (bar.has('compare')) {
-        if (near) return say('比较已完成，先回到全景收表。');
+        if (near) return say('انتهت المقارنة، عُد أولاً إلى المنظر الكامل وأعِد الجهاز.');
         const p = pair.probes.red.target || pair.shorted ? pair.probes.red : pair.probes.black;
         if (pair.probes.red.target || pair.probes.black.target || pair.shorted)
-          return say('把两支表笔提离接点，分开放到空桌面。', p.handle);
-        if (meter.stop !== 0) return say('转动原选择开关回到OFF。', meter.selector);
+          return say('ارفع المجسّين عن نقطتي الوصل، وضعهما متباعدين على الطاولة الفارغة.', p.handle);
+        if (meter.stop !== 0) return say('أدِر مفتاح الاختيار الأصلي إلى OFF.', meter.selector);
         bar.done('off');
-        return say('记录已保留，多用电表已收好。');
+        return say('حُفظت التسجيلات، وأُعيد جهاز القياس المتعدد إلى مكانه.');
       }
       if (!zeroed)
-        return say(near ? 'OFF挡拖定位螺丝，让针尖对准左端0。' : '点表盘近看，先在OFF挡做机械调零。', meter.zero);
-      if (stop().mode !== 'ohm') return say('转选择开关到电阻挡，先试合适的倍率。', meter.selector);
+        return say(near ? 'في تدريجة OFF اسحب برغي الضبط، ليقابل رأس المؤشر الصفر في الطرف الأيسر.' : 'انقر على المينا لتقترب، واضبط الصفر الميكانيكي أولاً في تدريجة OFF.', meter.zero);
+      if (stop().mode !== 'ohm') return say('أدِر مفتاح الاختيار إلى تدريجة المقاومة، وجرّب أولاً معاملاً مناسباً.', meter.selector);
       if (!calibrated) {
-        if (near && !pair.shorted) return say('先回到全景，让红黑表笔的金属尖端相碰。');
-        if (!pair.shorted) return say('两笔移离接点，把金属尖端碰在一起，准备欧姆调零。', pair.probes.red.handle);
-        return say(near ? '慢拖Ω调零旋钮，让针尖对准外圈右端0。' : '两笔保持短接，点原表盘近看并调Ω零位。', meter.trim);
+        if (near && !pair.shorted) return say('عُد أولاً إلى المنظر الكامل، واجعل الطرفين المعدنيين للمجسّين الأحمر والأسود يتلامسان.');
+        if (!pair.shorted) return say('أبعد المجسّين عن نقطتي الوصل، واجعل طرفيهما المعدنيين يتلامسان، استعداداً لضبط صفر الأوم.', pair.probes.red.handle);
+        return say(near ? 'اسحب مقبض ضبط صفر Ω ببطء، ليقابل رأس المؤشر الصفر في الطرف الأيمن من التدريج الخارجي.' : 'أبقِ المجسّين متلامسين، وانقر على المينا الأصلي لتقترب واضبط صفر Ω.', meter.trim);
       }
       if (!connected())
         return say(
-          near ? '回到全景，将两笔分别接感温头的两个干燥接点。' : '将红黑两笔分别接在“感温头接点”的两个金属柱上。',
+          near ? 'عُد إلى المنظر الكامل، وصِل المجسّين بنقطتي الوصل الجافتين لرأس الحسّاس.' : 'صِل المجسّين الأحمر والأسود بالعمودين المعدنيين لـ«نقطتي وصل رأس الحسّاس».',
           pair.probes.red.target ? pair.probes.black.handle : pair.probes.red.handle,
         );
       if (meter.fraction < 0.2 || meter.fraction > 0.8)
-        return say('针尖太靠近刻度一端。改用×100挡，再短接调零。', meter.selector);
+        return say('رأس المؤشر قريب جداً من أحد طرفي التدريج. استعمل تدريجة \u2066×100\u2069، ثم لامس المجسّين واضبط الصفر من جديد.', meter.selector);
       if (['room', 'hand', 'water', 'recover'].every((id) => records[id]))
-        return say('打开左边笔记本，比较四次记录；最后一次是恢复途中的读数。');
+        return say('افتح الدفتر على اليسار، وقارن التسجيلات الأربعة؛ والأخير قراءة أثناء التعافي.');
       const c = condition(),
         need = ['room', 'hand', 'water', 'recover'].find((id) => !records[id]);
       if (c && !records[c]) {
         if (!ready(c)) {
           waiting = true;
-          if (c === 'room') return say('先让感温头留在空气中，等表针恢复、趋稳后记录初始值。', grip);
-          if (c === 'recover') return say('感温头已离水。继续观察原表针，稍等阻值明显恢复后再读。', meter.face);
+          if (c === 'room') return say('اترك رأس الحسّاس في الهواء أولاً، وانتظر حتى يعود المؤشر ويستقر، ثم سجّل القيمة الابتدائية.', grip);
+          if (c === 'recover') return say('خرج رأس الحسّاس من الماء. تابع رصد المؤشر الأصلي، وانتظر قليلاً حتى تتعافى المقاومة بوضوح ثم اقرأ.', meter.face);
           return say(
-            '保持感温头' + (c === 'hand' ? '贴在两指间' : '浸在冷水里') + '，观察原表针；等趋稳再读。',
+            'أبقِ رأس الحسّاس ' + (c === 'hand' ? 'بين الإصبعين' : 'مغموراً في الماء البارد') + '، وراقب المؤشر الأصلي؛ وانتظر حتى يستقر ثم اقرأ.',
             meter.face,
           );
         }
         return say(
           near
-            ? '沿针尖点外圈红色Ω刻度，读数乘所选倍率。'
+            ? 'انقر على امتداد رأس المؤشر على تدريج Ω الأحمر الخارجي، واضرب القراءة بالمعامل المختار.'
             : c === 'recover'
-              ? '表针已在恢复。点表盘读此刻的值，不把它当作最终室温值。'
-              : '表针已趋稳。点原表盘近看并读外圈Ω刻度。',
+              ? 'المؤشر في طور التعافي. انقر على المينا لتقرأ القيمة في هذه اللحظة، ولا تعدّها القيمة النهائية لدرجة حرارة الغرفة.'
+              : 'استقر المؤشر. انقر على المينا الأصلي لتقترب واقرأ تدريج Ω الخارجي.',
           meter.face,
         );
       }
-      if (near) return say('先回到全景，再移动原来的黑色握柄改变感温头位置。');
-      if (need === 'room') return say('把黑色握柄移到手与水杯之间，使下端感温头留在空气中。', grip);
-      if (need === 'hand') return say('拖黑色握柄，把下端圆形感温头放到拇指与食指之间。', grip);
+      if (near) return say('عُد أولاً إلى المنظر الكامل، ثم حرّك المقبض الأسود الأصلي لتغيّر موضع رأس الحسّاس.');
+      if (need === 'room') return say('انقل المقبض الأسود إلى ما بين اليد وكأس الماء، ليبقى رأس الحسّاس السفلي في الهواء.', grip);
+      if (need === 'hand') return say('اسحب المقبض الأسود، وضع رأس الحسّاس الدائري السفلي بين الإبهام والسبابة.', grip);
       if (need === 'water') {
         const aboveCup = Math.abs(probe.position.x - THERMISTOR_WATER.x) <= THERMISTOR_WATER.radius - 0.006;
-        if (aboveCup) return say('向下移动黑色握柄，把下端感温头完全浸入冷水。', grip);
-        if (probe.position.y < THERMISTOR_CLEARANCE) return say('先向上提黑色握柄，让下端感温头高过杯沿。', grip);
-        return say('保持提起，把感温头横移到冷水杯正上方。', grip);
+        if (aboveCup) return say('حرّك المقبض الأسود نحو الأسفل، واغمر رأس الحسّاس السفلي كلياً في الماء البارد.', grip);
+        if (probe.position.y < THERMISTOR_CLEARANCE) return say('ارفع المقبض الأسود أولاً، ليصير رأس الحسّاس السفلي أعلى من حافة الكأس.', grip);
+        return say('أبقِه مرفوعاً، وانقل رأس الحسّاس أفقياً إلى ما فوق كأس الماء البارد مباشرة.', grip);
       }
       if (!recoveryEligible) {
         if (rig.exposure().immersion >= 0.99) {
           waiting = true;
-          return say('先保持浸入冷水，等原表针趋稳，再提离水面观察恢复。', grip);
+          return say('أبقِه مغموراً في الماء البارد أولاً، وانتظر حتى يستقر المؤشر الأصلي، ثم ارفعه عن سطح الماء وارصد التعافي.', grip);
         }
-        return say('先把感温头放回冷水，等表针趋稳后，再提离水面观察恢复。', grip);
+        return say('أعِد رأس الحسّاس أولاً إلى الماء البارد، وانتظر حتى يستقر المؤشر، ثم ارفعه عن سطح الماء وارصد التعافي.', grip);
       }
-      return say('向上提黑色握柄，让感温头完全离开水面，留在空气中。', grip);
+      return say('ارفع المقبض الأسود، ليخرج رأس الحسّاس كلياً من الماء، ويبقى في الهواء.', grip);
     }
     pair = meterProbes(circuit, ['N.a', 'N.b'], {
       changed(reason) {
@@ -198,7 +198,7 @@ export default {
     function choose(index) {
       enter();
       if (index === meter.stop) return guide();
-      if (!zeroed && index !== 0) return say('先在OFF挡完成机械调零。', meter.zero);
+      if (!zeroed && index !== 0) return say('أكمل أولاً ضبط الصفر الميكانيكي في تدريجة OFF.', meter.zero);
       calibrated = false;
       stable = 0;
       meter.trimOffset = adjustment + ({ 1: 0.13, 10: -0.11, 100: 0.08 }[METER_STOPS[index].multiplier] || 0);
@@ -211,7 +211,7 @@ export default {
         obj,
         plane: 'xz',
         offset: meter.selector.position.y,
-        hint: isZero ? '拖动机械调零螺丝' : '拖动欧姆调零旋钮',
+        hint: isZero ? 'اسحب برغي الضبط الميكانيكي' : 'اسحب مقبض ضبط صفر الأوم',
         onStart() {
           enter();
           grab = isZero ? meter.mechanical : adjustment;
@@ -220,13 +220,13 @@ export default {
           if (!from) return;
           if (isZero) {
             if (meter.stop !== 0 || pair.shorted || pair.probes.red.target || pair.probes.black.target)
-              return say('先分开两笔、移离元件，并转至OFF。');
+              return say('باعد بين المجسّين أولاً، وأبعدهما عن العنصر، وأدِر إلى OFF.');
             let v = clamp(grab + (p.x - from.x) * 2.5, -0.12, 0.12);
             if (Math.abs(v) < 0.005) v = 0;
             meter.mechanical = v;
             meter.zero.rotation.y = v * 8;
           } else {
-            if (stop().mode !== 'ohm' || !pair.shorted) return say('先选欧姆挡，并让两笔金属尖端相碰。');
+            if (stop().mode !== 'ohm' || !pair.shorted) return say('اختر تدريجة الأوم أولاً، واجعل الطرفين المعدنيين للمجسّين يتلامسان.');
             const bias = { 1: 0.13, 10: -0.11, 100: 0.08 }[stop().multiplier];
             adjustment = clamp(grab + (p.x - from.x) * 10, -0.3, 0.3);
             if (Math.abs(adjustment + bias) < 0.015) adjustment = -bias;
@@ -255,17 +255,17 @@ export default {
     }
     function read(p) {
       if (!zeroed || !calibrated || stop().mode !== 'ohm') return guide();
-      if (!connected()) return say('两支表笔要接在感温头的不同接点，不能短接或悬空读阻值。');
+      if (!connected()) return say('يجب وصل المجسّين بنقطتي وصل مختلفتين لرأس الحسّاس، فلا تقرأ المقاومة وهما متلامسان أو معلّقان.');
       if (meter.fraction < 0.2 || meter.fraction > 0.8) return guide();
       const c = condition();
-      if (!c) return say('感温头还未贴稳指腹，或只部分入水。回全景调整位置再测。');
+      if (!c) return say('رأس الحسّاس لم يلتصق جيداً بباطن الإصبعين، أو انغمر جزئياً فقط. عُد إلى المنظر الكامل واضبط الموضع ثم قِس.');
       if (!ready(c)) {
         guide();
         return;
       }
       const mark = meter.pickScale(p);
-      if (!mark || mark.scale !== 'ohm') return say('读外圈红色Ω刻度，不读内圈电压刻度。');
-      if (Math.abs(mark.fraction - meter.display) > 0.017) return say('沿原针尖找到外圈刻度，再读一次。');
+      if (!mark || mark.scale !== 'ohm') return say('اقرأ تدريج Ω الأحمر الخارجي، لا تدريج الجهد الداخلي.');
+      if (Math.abs(mark.fraction - meter.display) > 0.017) return say('جِد التدريج الخارجي على امتداد رأس المؤشر الأصلي، ثم اقرأ مرة أخرى.');
       const estimate = ohmScaleValue(mark.fraction),
         scale = estimate < 10 ? 10 : 1,
         raw = Math.round(estimate * scale) / scale;
@@ -281,7 +281,7 @@ export default {
       choice.value = '';
       leave();
       const next = instruction;
-      say(`${LABELS[c]}：${raw}×${stop().multiplier}＝${records[c].value} Ω。` + next, aim);
+      say(`${LABELS[c]}: ${raw}×${stop().multiplier}＝${records[c].value} Ω.` + next, aim);
     }
     const desk = draggable(
       group,
@@ -293,7 +293,7 @@ export default {
           obj: meter.selector,
           plane: 'xz',
           offset: meter.selector.position.y,
-          hint: '转动选择开关',
+          hint: 'أدِر مفتاح الاختيار',
           onDrag(p) {
             choose(meter.pickStop(meter.group.worldToLocal(group.localToWorld(p.clone()))));
           },
@@ -305,7 +305,7 @@ export default {
           plane: 'xy',
           offset: THERMISTOR_WATER.z,
           keepOffset: true,
-          hint: '拖动黑色握柄，移动下端感温头',
+          hint: 'اسحب المقبض الأسود، لتحرّك رأس الحسّاس السفلي',
           onStart: enter,
           onDrag(p) {
             const next = thermistorMove(probe.position, { x: p.x, y: p.y, z: THERMISTOR_WATER.z });
@@ -313,7 +313,7 @@ export default {
             stable = 0;
             if (next.blocked)
               say(
-                next.y < 0.012 ? '感温头已到杯底附近。向上提起一些。' : '杯壁挡住了感温头。先提过杯沿，再横移。',
+                next.y < 0.012 ? 'وصل رأس الحسّاس إلى قرب قعر الكأس. ارفعه قليلاً.' : 'جدار الكأس يعترض رأس الحسّاس. ارفعه أولاً فوق الحافة، ثم انقله أفقياً.',
                 grip,
               );
             else guide();
@@ -326,7 +326,7 @@ export default {
         taps: [
           {
             obj: meter.face,
-            hint: '近看原表盘并读数',
+            hint: 'اقترب من المينا الأصلي واقرأ',
             onTap(ray) {
               const hit = ray.intersectObject(meter.face)[0];
               if (!hit) return;
@@ -342,8 +342,8 @@ export default {
     );
     function compare() {
       if (!['room', 'hand', 'water', 'recover'].every((id) => records[id]))
-        return say('先记录室内初始、手指接触、冷水和离水恢复四种状态。');
-      if (choice.value !== 'ntc') return say('对照手指与冷水两行，再看离水后是否立即回到室内初始值。');
+        return say('سجّل أولاً الحالات الأربع: الغرفة ابتدائياً، وتماس الإصبعين، والماء البارد، والتعافي بعد الماء.');
+      if (choice.value !== 'ntc') return say('قارن سطري الإصبعين والماء البارد، ثم انظر هل تعود القراءة فور الخروج من الماء إلى قيمة الغرفة الابتدائية.');
       bar.done('compare');
       leave();
     }
@@ -386,30 +386,30 @@ export default {
       mount(panel) {
         ui = panel;
         bar.attach(ui);
-        rows = table(['感温头状态', '倍率', '外圈Ω刻度', '阻值']);
+        rows = table(['حالة رأس الحسّاس', 'المعامل', 'تدريج Ω الخارجي', 'المقاومة']);
         choice = h(
           'select',
           {
-            'aria-label': 'NTC温度与阻值',
+            'aria-label': 'درجة حرارة NTC ومقاومتها',
             onchange() {
               bar.undo('compare', 'off');
             },
           },
-          h('option', { value: '' }, '按记录选择'),
-          h('option', { value: 'ntc' }, '升温减阻、降温增阻、逐渐恢复'),
-          h('option', { value: 'metal' }, '升温增阻、降温减阻'),
-          h('option', { value: 'instant' }, '离水后立即回到初始阻值'),
+          h('option', { value: '' }, 'اختر بحسب التسجيل'),
+          h('option', { value: 'ntc' }, 'التسخين ينقص المقاومة، والتبريد يزيدها، والتعافي تدريجي'),
+          h('option', { value: 'metal' }, 'التسخين يزيد المقاومة، والتبريد ينقصها'),
+          h('option', { value: 'instant' }, 'تعود فور الخروج من الماء إلى المقاومة الابتدائية'),
         );
         ui.data.append(
           rows.el,
-          h('div', { class: 'read-row' }, h('label', {}, '比较变化 ', choice)),
-          buttons([{ text: '核对比较', onClick: compare }]).el,
+          h('div', { class: 'read-row' }, h('label', {}, 'قارن التغير ', choice)),
+          buttons([{ text: 'تحقق من المقارنة', onClick: compare }]).el,
         );
         ui.notes.append(
           note(
-            '这是一只绝缘封装NTC感温头，接点保持干燥。抓黑色握柄移动，下端圆头接触手指或浸水；杯壁不能穿过。前面三次等趋稳再读，离水后记录恢复途中的值。此处不测绝对温度，也不把NTC规律泛化到金属或PTC。',
+            'هذا رأس حسّاس NTC مغلّف بعازل، ونقطتا وصله تبقيان جافتين. أمسك المقبض الأسود وحرّكه، فيلامس الرأس الدائري السفلي الإصبعين أو ينغمر في الماء؛ ولا يمكنه اختراق جدار الكأس. واقرأ القراءات الثلاث الأولى بعد الاستقرار، وسجّل بعد الخروج من الماء القيمة أثناء التعافي. ولا نقيس هنا درجة الحرارة المطلقة، ولا نعمّم قاعدة NTC على المعادن أو PTC.',
           ),
-          buttons([{ text: '全部重做', onClick: reset }]).el,
+          buttons([{ text: 'أعِد كل شيء', onClick: reset }]).el,
         );
         reset();
       },

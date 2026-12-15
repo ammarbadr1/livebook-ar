@@ -47,7 +47,7 @@ export function thermistorRig() {
     },
     [-0.025, -0.11],
   );
-  label('感温头接点', -0.025, -0.143, 0.096);
+  label('نقطتا وصل رأس الحسّاس', -0.025, -0.143, 0.096);
 
   const cup = beaker({
     r: THERMISTOR_CUP_OUTER_RADIUS,
@@ -57,7 +57,7 @@ export function thermistorRig() {
   });
   cup.position.set(THERMISTOR_WATER.x, 0, THERMISTOR_WATER.z);
   group.add(cup);
-  label('冷水', 0.16, 0.121, 0.07);
+  label('ماء بارد', 0.16, 0.121, 0.07);
 
   const hand = new THREE.Group();
   hand.position.set(THERMISTOR_HAND.x, THERMISTOR_HAND.y, THERMISTOR_HAND.z);
@@ -111,7 +111,7 @@ export function thermistorRig() {
       ],
       0.005,
     );
-  label('指间温热接触', 0.015, 0.123, 0.12);
+  label('تماس دافئ بين الإصبعين', 0.015, 0.123, 0.12);
 
   // 支架承托同一个感温头。横臂伸缩、立柱滑块随握柄移动，停下时不会悬空。
   const standX = 0.235,
@@ -137,7 +137,7 @@ export function thermistorRig() {
   grip.position.y = 0.079;
   probe.add(grip);
   grip.castShadow = true;
-  label('绝缘封装 NTC', 0.08, -0.003, 0.11);
+  label('NTC مغلّف بعازل', 0.08, -0.003, 0.11);
   const cables = [-1, 1].map((sign) => {
     const m = new THREE.Mesh(new THREE.BufferGeometry(), paint(sign < 0 ? 0x5a6055 : 0xa89668));
     m.raycast = () => {};

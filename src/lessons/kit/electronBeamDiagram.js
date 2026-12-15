@@ -22,17 +22,17 @@ function arrow(g, x, y, dx, dy, color) {
 // 四指向右。磁场向里时看掌心；左手绕四指的方向翻面后，看手背、拇指向下。
 const outline = new Path2D('M 20 52 L 46 50 Q 54 47 61 35 L 67 16 Q 69 10 74 12 Q 80 14 78 21 L 75 39 Q 74 43 82 43 L 124 40 Q 133 39 133 45 Q 133 49 126 50 L 97 53 L 143 50 Q 151 50 151 55 Q 151 60 144 61 L 98 64 L 138 62 Q 146 61 146 67 Q 146 71 140 72 L 97 75 L 125 74 Q 133 73 133 79 Q 133 83 126 84 L 90 88 Q 71 92 55 84 L 20 87 Z');
 export function beamDiagrams() {
-  const hand = figure('枪口处的左手定则（示意）', 320, 152);
-  const plots = figure('电子束正面和侧面投影（示意）', 320, 108);
+  const hand = figure('قاعدة اليد اليسرى عند فوهة المدفع (توضيحي)', 320, 152);
+  const plots = figure('مسقطا حزمة الإلكترونات من الأمام والجانب (توضيحي)', 320, 108);
   function drawHand({ field, emitted, angle }) {
     const g = hand.getContext('2d'), into = field < 0;
     const active = emitted && field !== 0 && angle !== 90;
     const height = active ? 152 : 72;
     if (hand.height !== height) hand.height = height;
     g.clearRect(0, 0, 320, height);
-    label(g, '枪口处的左手定则（示意）', 12, 22);
+    label(g, 'قاعدة اليد اليسرى عند فوهة المدفع (توضيحي)', 12, 22);
     if (!active) {
-      const explanation = !emitted ? '电子枪还没有射出电子束。' : !field ? '没有磁场，电子不受洛伦兹力。' : '电子沿磁场方向或反方向运动，洛伦兹力为零。';
+      const explanation = !emitted ? 'لم يُطلق مدفع الإلكترونات حزمة بعد.' : !field ? 'لا يوجد حقل مغناطيسي، فلا يخضع الإلكترون لقوة لورنتز.' : 'يتحرك الإلكترون بجهة الحقل أو بعكسها، فقوة لورنتز صفر.';
       label(g, explanation, 12, 54, ink, 13);
       return;
     }
@@ -50,12 +50,12 @@ export function beamDiagrams() {
     }
     g.stroke(); g.restore();
     arrow(g, 59, into ? 65 : 95, 0, into ? -25 : 25, forceInk);
-    label(g, into ? '⊗ 磁场向里' : '⊙ 磁场向外', 169, 52, fieldInk);
-    label(g, into ? '磁场穿入掌心' : '翻手，让磁场穿入掌心', 169, 72, fieldInk, 12);
-    label(g, '电子带负电，四指向右', 169, 94);
-    label(g, into ? '拇指向上，电子受力向上' : '拇指向下，电子受力向下', 169, 115, forceInk, 12);
+    label(g, into ? '⊗ الحقل نحو الداخل' : '⊙ الحقل نحو الخارج', 169, 52, fieldInk);
+    label(g, into ? 'الحقل يدخل راحة اليد' : 'اقلب اليد، ليدخل الحقل راحتها', 169, 72, fieldInk, 12);
+    label(g, 'الإلكترون سالب الشحنة، فالأصابع الأربعة نحو اليمين', 169, 94);
+    label(g, into ? 'الإبهام نحو الأعلى، والقوة على الإلكترون نحو الأعلى' : 'الإبهام نحو الأسفل، والقوة على الإلكترون نحو الأسفل', 169, 115, forceInk, 12);
     arrow(g, 52, 136, -29, 0, beamInk);
-    label(g, angle ? '电子速度向左的分量' : '电子速度向左', 66, 141, beamInk, 13);
+    label(g, angle ? 'مركّبة سرعة الإلكترون نحو اليسار' : 'سرعة الإلكترون نحو اليسار', 66, 141, beamInk, 13);
   }
   function drawPlots(current, previous) {
     const g = plots.getContext('2d');
@@ -78,7 +78,7 @@ export function beamDiagrams() {
         const start = trace.points[0];
         g.beginPath(); g.arc(cx + start[axis] * scale, cy - start.y * scale, old ? 1.3 : 1.8, 0, Math.PI * 2); g.fill();
       }
-      label(g, i ? '侧面' : '正面', cx + 39, 20, ink, 12);
+      label(g, i ? 'الجانب' : 'الأمام', cx + 39, 20, ink, 12);
     }
   }
   return { hand, plots, drawHand, drawPlots };

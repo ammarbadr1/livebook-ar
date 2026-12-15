@@ -11,20 +11,20 @@ import { paint, inked, hull } from '../live/ink.js';
 
 export default {
   id: 'homecircuit',
-  fig: '图19.2-1',
-  title: '家庭电路：保险丝、测电笔、开关的接法',
-  stampText: '探究',
+  fig: '',
+  title: 'الدارة المنزلية: المصهر وقلم الاختبار وطريقة وصل القاطعة',
+  stampText: 'استقصاء',
   predict: {
-    q: '铅锑合金丝和铜丝串联在电路里（电流相同），逐渐增大电流——',
-    hint: '课本第 134 页「演示」',
-    options: ['铜丝先熔断', '铅锑合金丝先熔断', '同时熔断'],
+    q: 'سلك من سبيكة الرصاص والأنتيموان وسلك نحاسي موصولان على التسلسل في دارة (شدة التيار واحدة)، ونزيد شدة التيار تدريجياً…',
+    hint: 'تجارب إضافية · الكهرباء',
+    options: ['ينصهر السلك النحاسي أولاً', 'ينصهر سلك سبيكة الرصاص والأنتيموان أولاً', 'ينصهران معاً'],
     answer: 1,
   },
   conclusion: {
     crops: [{ page: 140, rect: [158, 580, 460, 656] }, { page: 141, rect: [60, 44, 360, 98] }, { page: 142, rect: [158, 530, 460, 656] }, { page: 143, rect: [60, 44, 360, 70] }],
-    quote: '长度、横截面积相同的铅锑合金丝的电阻比铜丝大得多，熔点比铜丝低得多。当电流过大时，铅锑合金丝由于温度升高而熔断，切断电路，起到保护电路的作用。……从安全角度考虑，控制电灯的开关要连接在相线和电灯之间。',
-    why: '串联时电流相同，由 Q = I²Rt，电阻大的铅锑合金丝产生的热量多，而它的熔点又低，所以先熔断，切断电路——这就是熔断器（保险丝）的作用。不能用铜丝、铁丝代替保险丝。测电笔的笔尖接触相线，电流经过测电笔、人体流入大地，氖管发光；接触中性线氖管不发光。测电笔里有一个很大的电阻，电流很小，人没有危险；但手不能碰笔尖的金属。开关接在相线上，断开开关后灯座就和相线断开了，修灯时才安全。',
-    src: '课本第 134–137 页 · 第十九章 第2节 家庭电路的基本组成',
+    quote: 'سلك سبيكة الرصاص والأنتيموان المساوي للسلك النحاسي في الطول ومساحة المقطع، مقاومته أكبر بكثير، ودرجة انصهاره أخفض بكثير. فإذا كبرت شدة التيار أكثر من اللازم، انصهر سلك السبيكة لارتفاع حرارته، فقطع الدارة، فيحميها. … ومن منظور السلامة، يجب أن تُوصل قاطعة المصباح بين خط الطور والمصباح.',
+    why: 'في الوصل على التسلسل تكون شدة التيار واحدة، ومن \u2066Q = I²Rt\u2069 فإن سلك السبيكة الأكبر مقاومة يولّد حرارة أكثر، ودرجة انصهاره أخفض، فينصهر أولاً ويقطع الدارة؛ وهذا دور المصهر. ولا يجوز استبدال المصهر بسلك نحاس أو حديد. وإذا لامس رأس قلم الاختبار خط الطور، مرّ التيار عبر القلم والجسم إلى الأرض، فأضاء أنبوب النيون؛ وإذا لامس الخط المحايد لم يضئ. وفي القلم مقاومة كبيرة جداً، فالتيار صغير جداً، ولا خطر على الإنسان؛ لكن لا يجوز لمس معدن رأس القلم باليد. والقاطعة موصولة بخط الطور، فإذا فُتحت انفصل حامل المصباح عن خط الطور، فيكون إصلاح المصباح آمناً.',
+    src: 'تجارب إضافية · الكهرباء',
   },
 
   create({ tag, reframe }) {
@@ -46,13 +46,13 @@ export default {
     const cu = mkWire(PX[2], PX[3], 0xc8743a, 0.0009);
     const glowF = new THREE.Sprite(new THREE.SpriteMaterial({ map: glowTexture(), color: 0xff6a2a, transparent: true, opacity: 0, depthWrite: false, blending: THREE.AdditiveBlending })); glowF.position.set((PX[0] + PX[1]) / 2, 0.045, -0.02); glowF.scale.set(0.06, 0.02, 1); fuseG.add(glowF);
     const drops = [0, 1].map((s) => { const d = new THREE.Mesh(new THREE.SphereGeometry(0.002, 8, 6), paint(0x8a8f99)); d.visible = false; fuseG.add(d); return d; });
-    for (const [t, x] of [['铅锑合金丝', -0.052], ['导线', 0], ['铜丝', 0.052]]) tag(t, 'pill').loc(fuseG, x, 0.06, -0.02);
+    for (const [t, x] of [['سلك سبيكة الرصاص والأنتيموان', -0.052], ['سلك التوصيل', 0], ['سلك نحاسي', 0.052]]) tag(t, 'pill').loc(fuseG, x, 0.06, -0.02);
     void fuseR;
     const rh = new THREE.Group(); rh.position.set(0, 0, 0.06);
     const rc = hull(new THREE.Mesh(new THREE.CylinderGeometry(0.009, 0.009, 0.12, 20), paint(0x8a5a34)), 0.001); rc.rotation.z = Math.PI / 2; rc.position.y = 0.014;
     const slider = inked(new THREE.Mesh(new THREE.BoxGeometry(0.012, 0.012, 0.016), paint(0x3b4150)), { width: 1 }); slider.position.y = 0.028;
     rh.add(rc, slider); fuseG.add(rh);
-    tag('滑动变阻器（接电源）', 'pill').loc(fuseG, 0, 0.0, 0.09);
+    tag('المقاومة المتغيرة (موصولة بالمولّد)', 'pill').loc(fuseG, 0, 0.0, 0.09);
     for (const pts of [[[PX[0], 0.038, -0.02], [-0.1, 0.03, 0.02], [-0.06, 0.015, 0.06]], [[PX[3], 0.038, -0.02], [0.1, 0.03, 0.02], [0.06, 0.015, 0.06]]]) fuseG.add(new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts.map((q) => new THREE.Vector3(...q))), 20, 0.0012, 5, false), paint(0xe08a3c)));
     group.add(fuseG);
     const tI = tag('', 'pill');
@@ -65,7 +65,7 @@ export default {
     const backWires = [[0x6b6f78, -0.016], [0x6b6f78, 0.016]].map(([c, x]) => { const m = new THREE.Mesh(new THREE.CylinderGeometry(0.0015, 0.0015, 0.08, 6), new THREE.MeshBasicMaterial({ color: c })); m.position.set(x, 0.08, -0.047); penG.add(m); return m; });
     void backWires;
     penG.add(socket);
-    tag('左孔', 'pill').loc(penG, -0.03, 0.075, -0.035); tag('右孔', 'pill').loc(penG, 0.03, 0.075, -0.035);
+    tag('الثقب الأيسر', 'pill').loc(penG, -0.03, 0.075, -0.035); tag('الثقب الأيمن', 'pill').loc(penG, 0.03, 0.075, -0.035);
     const pen = new THREE.Group();
     const body = new THREE.Mesh(new THREE.CylinderGeometry(0.004, 0.004, 0.07, 12), paint(0x9fd0ea, { unique: true, transparent: true, opacity: 0.7 })); body.position.y = 0.035;
     const tip = new THREE.Mesh(new THREE.ConeGeometry(0.0025, 0.012, 8), paint(0xc8cdd4)); tip.rotation.x = Math.PI; tip.position.y = -0.006;
@@ -83,7 +83,7 @@ export default {
 
     // ================= ③ 电灯和开关 =================
     const lampG = new THREE.Group();
-    const lines = [[0xd9483b, 0.05, '相线（火线）'], [0x2f6fd0, 0.02, '中性线（零线）']].map(([c, z, t]) => { const m = new THREE.Mesh(new THREE.CylinderGeometry(0.0018, 0.0018, 0.26, 8), new THREE.MeshBasicMaterial({ color: c })); m.rotation.z = Math.PI / 2; m.position.set(0, 0.004, -z); lampG.add(m); tag(t, 'pill').loc(lampG, -0.15, 0.004, -z); return m; });
+    const lines = [[0xd9483b, 0.05, 'خط الطور (الحار)'], [0x2f6fd0, 0.02, 'الخط المحايد (البارد)']].map(([c, z, t]) => { const m = new THREE.Mesh(new THREE.CylinderGeometry(0.0018, 0.0018, 0.26, 8), new THREE.MeshBasicMaterial({ color: c })); m.rotation.z = Math.PI / 2; m.position.set(0, 0.004, -z); lampG.add(m); tag(t, 'pill').loc(lampG, -0.15, 0.004, -z); return m; });
     void lines;
     const lampHolder = hull(new THREE.Mesh(new THREE.CylinderGeometry(0.01, 0.01, 0.014, 16), paint(0xc8cdd4)), 0.001); lampHolder.position.set(0.04, 0.03, 0.03);
     const bulb = new THREE.Mesh(new THREE.SphereGeometry(0.014, 16, 12), new THREE.MeshBasicMaterial({ color: 0xf2f2f2, transparent: true, opacity: 0.8 })); bulb.position.set(0.04, 0.05, 0.03);
@@ -92,7 +92,7 @@ export default {
     const swKey = new THREE.Mesh(new THREE.BoxGeometry(0.016, 0.006, 0.02), paint(0xe0e0e0)); swKey.position.set(-0.04, 0.012, 0.03);
     const hand = hull(new THREE.Mesh(new THREE.CapsuleGeometry(0.007, 0.03, 6, 10), paint(0xf1c7a2)), 0.001); hand.rotation.z = Math.PI / 2; hand.position.set(0.1, 0.03, 0.03);
     lampG.add(lampHolder, bulb, bulbGlow, swBase, swKey, hand);
-    tag('灯座（金属部分）', 'pill').loc(lampG, 0.04, 0.012, 0.06); tag('开关', 'pill').loc(lampG, -0.04, 0.0, 0.06); tag('手', 'pill').loc(lampG, 0.13, 0.03, 0.03);
+    tag('حامل المصباح (الجزء المعدني)', 'pill').loc(lampG, 0.04, 0.012, 0.06); tag('القاطعة', 'pill').loc(lampG, -0.04, 0.0, 0.06); tag('اليد', 'pill').loc(lampG, 0.13, 0.03, 0.03);
     const lwires = [];
     const buildLamp = () => {
       lwires.forEach((m) => { lampG.remove(m); m.geometry.dispose(); }); lwires.length = 0;
@@ -109,13 +109,13 @@ export default {
     const I = () => (S.blown ? 0 : 0.5 + (1 - S.pos) * 3.5);     // A（示意）
     const holeLive = (h) => h === holes[1];          // 两孔插座：左零右火
     const pointer = draggable(group, [
-      { obj: slider, plane: 'xz', offset: 0.028, hint: '左右拖滑片：改变电流', onDrag: (p) => { S.pos = clamp((p.x + 0.06) / 0.12, 0, 1); } },
-      { obj: body, anchor: pen, plane: 'xy', offset: PZ, keepOffset: true, hint: '拖测电笔：把笔尖插进插座的孔', onDrag: (p) => { S.pen.set(clamp(p.x, -0.06, 0.06), clamp(p.y, 0.025, 0.11), PZ); } },
-      { obj: hand, plane: 'xy', offset: 0.03, hint: '拖手去摸灯座的金属部分', onDrag: (p) => { hand.position.set(clamp(p.x, 0.04, 0.12), clamp(p.y, 0.02, 0.05), 0.03); } },
+      { obj: slider, plane: 'xz', offset: 0.028, hint: 'اسحب الزالقة يميناً ويساراً: غيّر شدة التيار', onDrag: (p) => { S.pos = clamp((p.x + 0.06) / 0.12, 0, 1); } },
+      { obj: body, anchor: pen, plane: 'xy', offset: PZ, keepOffset: true, hint: 'اسحب قلم الاختبار: أدخل رأسه في ثقب المقبس', onDrag: (p) => { S.pen.set(clamp(p.x, -0.06, 0.06), clamp(p.y, 0.025, 0.11), PZ); } },
+      { obj: hand, plane: 'xy', offset: 0.03, hint: 'اسحب اليد لتلمس الجزء المعدني من حامل المصباح', onDrag: (p) => { hand.position.set(clamp(p.x, 0.04, 0.12), clamp(p.y, 0.02, 0.05), 0.03); } },
     ], { tip: tag('', 'pill'), taps: [
-      { obj: swKey, hint: () => (S.swOn ? '点一下：断开开关' : '点一下：闭合开关'), onTap: () => { S.swOn = !S.swOn; status(S.swOn ? '开关闭合，灯亮了。' : '开关断开，灯灭了。现在<b>拖手去摸灯座</b>（比如要换灯泡）。'); } },
-      { obj: capM, hint: () => (S.cap ? '点一下：手指离开笔尾金属帽' : '点一下：手指抵住笔尾金属帽'), onTap: () => { S.cap = !S.cap; } },
-      { obj: board, hint: '点一下：换一根新的铅锑合金丝', onTap: () => { if (S.blown) { S.blown = false; S.fuseT = 25; S.pos = 1; status('换上了新的铅锑合金丝，滑片放回电阻最大处。'); } } },
+      { obj: swKey, hint: () => (S.swOn ? 'انقر: افتح القاطعة' : 'انقر: أغلق القاطعة'), onTap: () => { S.swOn = !S.swOn; status(S.swOn ? 'أُغلقت القاطعة، فأضاء المصباح.' : 'فُتحت القاطعة، فانطفأ المصباح. الآن <b>اسحب اليد لتلمس حامل المصباح</b> (مثلاً لتبديل المصباح).'); } },
+      { obj: capM, hint: () => (S.cap ? 'انقر: أبعد الإصبع عن الغطاء المعدني في ذيل القلم' : 'انقر: ضع الإصبع على الغطاء المعدني في ذيل القلم'), onTap: () => { S.cap = !S.cap; } },
+      { obj: board, hint: 'انقر: استبدل بسلك سبيكة الرصاص والأنتيموان سلكاً جديداً', onTap: () => { if (S.blown) { S.blown = false; S.fuseT = 25; S.pos = 1; status('رُكّب سلك سبيكة جديد، وأُعيدت الزالقة إلى موضع المقاومة العظمى.'); } } },
     ] });
 
     return {
@@ -124,14 +124,14 @@ export default {
       view: { elev: 26, azim: 0, lookY: 0.4, margin: 1.1 },
       pointer,
       mount(ui) {
-        const sc = seg('做哪个', ['① 金属丝会熔断吗', '② 测电笔', '③ 开关接在哪根线上'], (_, k) => { setScene(['fuse', 'pen', 'lamp'][k]); status(['拖滑动变阻器的滑片，让电流慢慢增大，看两种金属丝。', '<b>拖测电笔</b>，让笔尖分别碰插座的左孔和右孔，看氖管亮不亮。点笔尾的金属帽可以让手指离开 / 抵住它。', '电灯和开关已经接好。<b>点开关</b>断开，再<b>拖手去摸灯座的金属部分</b>。然后换一种接法再试。'][k]); });
-        const wiring = seg('③ 开关接在', ['相线和电灯之间', '中性线和电灯之间'], (_, k) => { S.swLive = !k; buildLamp(); S.shockT = 0; hand.position.set(0.1, 0.03, 0.03); S.lastTouch = null; ui.status(k ? '开关改接在<b>中性线</b>和电灯之间。断开开关，再摸灯座。' : '开关改接在<b>相线</b>和电灯之间。断开开关，再摸灯座。'); });
-        const btns = buttons([{ text: '换新的铅锑合金丝', ghost: true, onClick: () => { S.blown = false; S.fuseT = 25; S.pos = 1; } }, { text: '手指抵住 / 离开金属帽', ghost: true, onClick: () => { S.cap = !S.cap; } }, { text: '开关 通 / 断', ghost: true, onClick: () => { S.swOn = !S.swOn; } }]);
-        ui.controls.append(sc.el, note('<b>拖滑片</b>、<b>拖测电笔</b>、<b>拖手</b>，<b>点开关、点金属帽</b>都可以直接在桌上做。'), btns.el, wiring.el);
-        const lq = buttons(['左孔接的是相线', '右孔接的是相线'].map((t, j) => ({ text: t, ghost: true, onClick: () => {
-          if (!j) return ui.status('再想想：手指抵住金属帽时，插进哪个孔氖管才发光？');
+        const sc = seg('ماذا تفعل', ['① هل ينصهر السلك المعدني؟', '② قلم الاختبار', '③ بأي خط نصل القاطعة؟'], (_, k) => { setScene(['fuse', 'pen', 'lamp'][k]); status(['اسحب زالقة المقاومة المتغيرة، لتزداد شدة التيار ببطء، وانظر إلى السلكين.', '<b>اسحب قلم الاختبار</b>، ليلامس رأسه الثقب الأيسر ثم الأيمن في المقبس، وانظر هل يضيء أنبوب النيون. وانقر على الغطاء المعدني في ذيل القلم لتبعد الإصبع عنه أو تضعه عليه.', 'وُصل المصباح والقاطعة. <b>انقر على القاطعة</b> لتفتحها، ثم <b>اسحب اليد لتلمس الجزء المعدني من حامل المصباح</b>. ثم جرّب طريقة وصل أخرى.'][k]); });
+        const wiring = seg('③ القاطعة موصولة', ['بين خط الطور والمصباح', 'بين الخط المحايد والمصباح'], (_, k) => { S.swLive = !k; buildLamp(); S.shockT = 0; hand.position.set(0.1, 0.03, 0.03); S.lastTouch = null; ui.status(k ? 'غُيّر وصل القاطعة لتكون بين <b>الخط المحايد</b> والمصباح. افتح القاطعة، ثم المس حامل المصباح.' : 'غُيّر وصل القاطعة لتكون بين <b>خط الطور</b> والمصباح. افتح القاطعة، ثم المس حامل المصباح.'); });
+        const btns = buttons([{ text: 'استبدل سلك السبيكة بسلك جديد', ghost: true, onClick: () => { S.blown = false; S.fuseT = 25; S.pos = 1; } }, { text: 'ضع الإصبع على الغطاء المعدني / أبعده', ghost: true, onClick: () => { S.cap = !S.cap; } }, { text: 'القاطعة: إغلاق / فتح', ghost: true, onClick: () => { S.swOn = !S.swOn; } }]);
+        ui.controls.append(sc.el, note('يمكنك تنفيذ كل شيء على الطاولة مباشرة: <b>اسحب الزالقة</b>، و<b>اسحب قلم الاختبار</b>، و<b>اسحب اليد</b>، و<b>انقر على القاطعة وعلى الغطاء المعدني</b>.'), btns.el, wiring.el);
+        const lq = buttons(['الثقب الأيسر موصول بخط الطور', 'الثقب الأيمن موصول بخط الطور'].map((t, j) => ({ text: t, ghost: true, onClick: () => {
+          if (!j) return ui.status('فكّر مرة أخرى: عندما يكون الإصبع على الغطاء المعدني، في أي ثقب يضيء أنبوب النيون؟');
           lq.el.hidden = true; S.liveKnown = true; W.goal.done('live');
-          ui.status('对：插进右孔时氖管发光，右孔接的是<b>相线</b>（火线）——家里的两孔插座是“左零右火”。电流经测电笔、人体流入大地，笔里有很大的电阻，电流很小，人没有危险。现在<b>点笔尾的金属帽</b>让手指离开，再插右孔试试。');
+          ui.status('صحيح: عند إدخاله في الثقب الأيمن أضاء أنبوب النيون، فالثقب الأيمن موصول بـ<b>خط الطور</b> (الحار)؛ ففي المقبس المنزلي ذي الثقبين يكون «الأيسر محايداً والأيمن حاراً». ويمر التيار عبر القلم والجسم إلى الأرض، وفي القلم مقاومة كبيرة جداً، فالتيار صغير جداً، ولا خطر على الإنسان. الآن <b>انقر على الغطاء المعدني في ذيل القلم</b> لتبعد الإصبع عنه، وجرّب الثقب الأيمن مرة أخرى.');
         } })));
         lq.el.hidden = true;
         ui.controls.append(lq.el);
@@ -143,10 +143,10 @@ export default {
           hq.el.hidden = false; ui.status(text);
         };
         ui.controls.append(hq.el);
-        W = { askFuse: () => askQ('<b>铅锑合金丝熔断了</b>，铜丝还好好的。两根丝串联，电流相同。为什么是铅锑合金丝先断？', ['它的电阻大、产生的热量多，熔点又低', '通过它的电流比铜丝大', '它比铜丝粗'], '两根丝串联，电流一样大。想想 Q = I²Rt：谁的电阻大？谁的熔点低？', () => { W.goal.done('fuse'); ui.status('对：串联时电流相同，铅锑合金丝<b>电阻大</b>、产生的热量多，<b>熔点又低</b>，所以先熔断、切断电路——这就是保险丝。不能用铜丝代替保险丝。'); }),
-          askSwitch: () => askQ('两种接法都摸过了。控制电灯的开关应该接在——', ['接在相线上（相线和电灯之间）', '接在中性线上（中性线和电灯之间）', '接在哪根线上都一样'], '回想一下：开关接在哪根线上时，断开开关后摸灯座触电了？', () => { W.goal.done('where'); ui.status('对：开关要接在<b>相线和电灯之间</b>。这样断开开关，灯座就和相线断开了；接在中性线上，断开后灯座仍然带电，换灯泡时会触电。'); }),
-          askLive: () => { lq.el.hidden = false; ui.status('两个孔都试过了。哪个孔接的是相线（火线）？'); }, status: (m) => ui.status(m), goal: goals(ui, [['fuse', '① 增大电流，看哪根金属丝熔断'], ['live', '② 用测电笔找出相线'], ['cap', '② 手指离开金属帽再试'], ['safe', '③ 开关接在相线上，断开后摸灯座'], ['danger', '③ 开关接在中性线上，断开后摸灯座'], ['where', '③ 说出开关应该接在哪根线上']]) };
-        ui.status('① 金属丝会熔断吗：<b>拖滑动变阻器的滑片</b>，让电流慢慢增大。');
+        W = { askFuse: () => askQ('<b>انصهر سلك سبيكة الرصاص والأنتيموان</b>، وبقي السلك النحاسي سليماً. السلكان على التسلسل، وشدة التيار فيهما واحدة. فلماذا انقطع سلك السبيكة أولاً؟', ['مقاومته كبيرة فيولّد حرارة أكثر، ودرجة انصهاره أخفض', 'شدة التيار فيه أكبر من السلك النحاسي', 'إنه أثخن من السلك النحاسي'], 'السلكان على التسلسل، وشدة التيار فيهما واحدة. فكّر في \u2066Q = I²Rt\u2069: أيهما مقاومته أكبر؟ وأيهما درجة انصهاره أخفض؟', () => { W.goal.done('fuse'); ui.status('صحيح: في الوصل على التسلسل تكون شدة التيار واحدة، وسلك السبيكة <b>مقاومته كبيرة</b> فيولّد حرارة أكثر، و<b>درجة انصهاره أخفض</b>، فينصهر أولاً ويقطع الدارة؛ وهذا هو المصهر. ولا يجوز استبدال المصهر بسلك نحاسي.'); }),
+          askSwitch: () => askQ('جرّبت طريقتي الوصل كلتيهما. يجب أن تُوصل قاطعة المصباح…', ['بخط الطور (بين خط الطور والمصباح)', 'بالخط المحايد (بين الخط المحايد والمصباح)', 'بأي خط، فالأمر سيّان'], 'تذكّر: عندما وُصلت القاطعة بأي خط حدثت الصعقة عند لمس حامل المصباح بعد فتح القاطعة؟', () => { W.goal.done('where'); ui.status('صحيح: يجب أن تُوصل القاطعة <b>بين خط الطور والمصباح</b>. فإذا فُتحت انفصل حامل المصباح عن خط الطور؛ أما إذا وُصلت بالخط المحايد، فيبقى حامل المصباح مكهرباً بعد فتحها، فيُصعق من يبدّل المصباح.'); }),
+          askLive: () => { lq.el.hidden = false; ui.status('جرّبت الثقبين كليهما. أي ثقب موصول بخط الطور (الحار)؟'); }, status: (m) => ui.status(m), goal: goals(ui, [['fuse', '① زد شدة التيار، وانظر أي السلكين ينصهر'], ['live', '② جِد خط الطور بقلم الاختبار'], ['cap', '② أبعد الإصبع عن الغطاء المعدني وجرّب مرة أخرى'], ['safe', '③ صِل القاطعة بخط الطور، وبعد فتحها المس حامل المصباح'], ['danger', '③ صِل القاطعة بالخط المحايد، وبعد فتحها المس حامل المصباح'], ['where', '③ قل بأي خط يجب أن تُوصل القاطعة']]) };
+        ui.status('① هل ينصهر السلك المعدني: <b>اسحب زالقة المقاومة المتغيرة</b>، لتزداد شدة التيار ببطء.');
       },
       update(dt) {
         // ① 温度：趋向 25 + k·I²·R（铅锑电阻大）
@@ -159,7 +159,7 @@ export default {
         fuseL.material.color.setRGB(0.54 + Math.min(0.46, (S.fuseT - 25) / 300), 0.56 - Math.min(0.3, (S.fuseT - 25) / 500), 0.6 - Math.min(0.5, (S.fuseT - 25) / 300));
         glowF.material.opacity = S.blown ? 0 : Math.max(0, (S.fuseT - 120) / 100);
         drops.forEach((d) => { if (d.visible && d.position.y > 0.035) d.position.y -= dt * 0.05; });
-        if (S.scene === 'fuse') tI.loc(group, 0.07, 0.0, 0.09).text(S.blown ? '电流 0' : `电流约 ${i.toFixed(1)} A`); else tI.loc(group, 0, -9, 0);
+        if (S.scene === 'fuse') tI.loc(group, 0.07, 0.0, 0.09).text(S.blown ? 'شدة التيار 0' : `شدة التيار نحو \u2066${i.toFixed(1)} A\u2069`); else tI.loc(group, 0, -9, 0);
         // ② 测电笔
         pen.position.copy(S.pen);
         finger.visible = S.cap;
@@ -170,14 +170,14 @@ export default {
           const key = `${holeLive(touching)}|${S.cap}`;
           if (key !== S.penKey) {
             S.penKey = key;
-            const side = touching === holes[0] ? '左孔' : '右孔';
+            const side = touching === holes[0] ? 'الثقب الأيسر' : 'الثقب الأيمن';
             if (S.cap) {
               (S.tried ||= {})[side] = !!glow;
-              if (S.liveKnown) status(glow ? '氖管发光：这是相线。' : '氖管不亮：这是中性线。');
-              else if (S.tried['左孔'] != null && S.tried['右孔'] != null) W?.askLive();
-              else status(`笔尖插进${side}：氖管${glow ? '<b>发光</b>了' : '<b>不亮</b>'}。再试试另一个孔。`);
-            } else if (holeLive(touching) && S.liveKnown) { W?.goal.done('cap'); status('手指没有抵住笔尾的金属帽：电流没有通路，氖管<b>不亮</b>——这样会把相线误认成中性线！'); }
-            else status(`笔尖插进${side}：氖管不亮。（手指没有抵住笔尾的金属帽）`);
+              if (S.liveKnown) status(glow ? 'أضاء أنبوب النيون: هذا خط الطور.' : 'لم يضئ أنبوب النيون: هذا الخط المحايد.');
+              else if (S.tried['الثقب الأيسر'] != null && S.tried['الثقب الأيمن'] != null) W?.askLive();
+              else status(`أُدخل رأس القلم في ${side}: أنبوب النيون ${glow ? '<b>أضاء</b>' : '<b>لم يضئ</b>'}. جرّب الثقب الآخر.`);
+            } else if (holeLive(touching) && S.liveKnown) { W?.goal.done('cap'); status('الإصبع ليس على الغطاء المعدني في ذيل القلم: فلا مسار للتيار، ولا <b>يضيء</b> أنبوب النيون؛ وبهذا قد يُظن خط الطور خطاً محايداً!'); }
+            else status(`أُدخل رأس القلم في ${side}: لم يضئ أنبوب النيون. (الإصبع ليس على الغطاء المعدني في ذيل القلم)`);
           }
         } else S.penKey = null;
         // ③ 电灯
@@ -188,8 +188,8 @@ export default {
           const key = `${S.swLive}`;
           if (S.touchKey !== key) {
             S.touchKey = key;
-            if (S.swLive) { W?.goal.done('safe'); status('开关接在<b>相线</b>上：断开开关后，手摸灯座<b>没有触电</b>。'); }
-            else { W?.goal.done('danger'); S.shockT = 1; status('<b>触电了！</b>开关接在中性线上：开关断开了，灯也灭了，手一碰灯座还是触电。'); }
+            if (S.swLive) { W?.goal.done('safe'); status('القاطعة موصولة بـ<b>خط الطور</b>: بعد فتحها لمست اليد حامل المصباح <b>دون صعقة</b>.'); }
+            else { W?.goal.done('danger'); S.shockT = 1; status('<b>صعقة كهربائية!</b> القاطعة موصولة بالخط المحايد: فُتحت القاطعة وانطفأ المصباح، لكن لمس حامل المصباح ما زال يصعق.'); }
             if (W?.goal.has('safe') && W?.goal.has('danger')) W?.askSwitch();
           }
         } else if (!touch) S.touchKey = null;

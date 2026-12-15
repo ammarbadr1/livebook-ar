@@ -27,7 +27,7 @@ export function singleSlitRig() {
   sourceFace.rotation.y = Math.PI / 2;
   sourceFace.position.set(-0.3274, SINGLE_AXIS, 0);
   group.add(sourceFace);
-  const sourceTag = textPlate('单色平行光 650 nm', { w: 0.079, h: 0.012, font: '43px sans-serif', bg: '#e4d9bd' });
+  const sourceTag = textPlate('ضوء متوازٍ وحيد اللون \u2066650 nm\u2069', { w: 0.079, h: 0.012, font: '43px sans-serif', bg: '#e4d9bd' });
   sourceTag.rotation.x = -Math.PI / 2;
   sourceTag.position.set(-0.37, 0.153, 0.0);
   group.add(sourceTag);
@@ -59,12 +59,12 @@ export function singleSlitRig() {
   screen.position.set(SINGLE_SCREEN_X - 0.0021, SINGLE_AXIS, 0);
   group.add(screen);
   block(group, 0.004, 0.065, 0.052, SINGLE_SCREEN_X, SINGLE_AXIS, 0, 0x4c5355);
-  const screenLabel = textPlate('不透光屏', { w: 0.045, h: 0.009, font: '65px sans-serif', color: '#efeee3' });
+  const screenLabel = textPlate('حاجز معتم', { w: 0.045, h: 0.009, font: '65px sans-serif', color: '#efeee3' });
   screenLabel.rotation.y = -Math.PI / 2;
   screenLabel.position.set(SINGLE_SCREEN_X - 0.0022, SINGLE_AXIS - 0.027, 0);
   group.add(screenLabel);
-  caption(group, '缝到屏 55 cm', 0.075, 0.033, 0.0, 0.17, 0.015);
-  const mark = textPlate('↑ 缩窄  ↓ 放宽', { w: 0.105, h: 0.014, font: '53px sans-serif', bg: '#e4d9bd' });
+  caption(group, 'من الشق إلى الحاجز \u206655 cm\u2069', 0.075, 0.033, 0.0, 0.17, 0.015);
+  const mark = textPlate('↑ تضييق  ↓ توسيع', { w: 0.105, h: 0.014, font: '53px sans-serif', bg: '#e4d9bd' });
   mark.rotation.x = -Math.PI / 2;
   mark.position.set(-0.2, 0.0003, 0.12);
   group.add(mark);

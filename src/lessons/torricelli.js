@@ -12,25 +12,25 @@ import { paint, inked, hull } from '../live/ink.js';
 const K = 0.3, TL = 1.0;                 // 场景缩放、玻璃管长（m）
 const TX = 0, TROUGH = 0.03;             // 管的位置、槽内水银面高度（场景单位）
 const DIP = 0.04;                        // 管口插入水银面以下的深度（m）
-const ALT = [{ label: '海平面附近', h: 0 }, { label: '山上（海拔 1000 m）', h: 1000 }, { label: '高原（海拔 3000 m）', h: 3000 }];
+const ALT = [{ label: 'قرب مستوى سطح البحر', h: 0 }, { label: 'على جبل (ارتفاع \u20661000 m\u2069)', h: 1000 }, { label: 'هضبة (ارتفاع \u20663000 m\u2069)', h: 3000 }];
 
 export default {
   id: 'torricelli',
-  fig: '图9.3-3',
-  title: '托里拆利实验',
-  stampText: '观察',
+  fig: '',
+  title: 'تجربة تورشيلي',
+  stampText: 'رصد',
   predict: {
-    q: '管内外水银面的高度差约 760 mm。<br>把玻璃管<b>倾斜</b>，管内外水银面的高度差会——',
-    hint: '课本第 53 页「演示」',
-    options: ['变大', '变小', '不变'],
+    q: 'فرق الارتفاع بين سطحي الزئبق داخل الأنبوب وخارجه نحو \u2066760 mm\u2069.<br>إذا <b>أملنا</b> الأنبوب الزجاجي، فإن فرق الارتفاع بين سطحي الزئبق داخل الأنبوب وخارجه…',
+    hint: 'تجارب إضافية · الموائع',
+    options: ['يزداد', 'ينقص', 'لا يتغير'],
     answer: 2,
   },
   conclusion: {
     crops: [{ page: 57, rect: [62, 578, 360, 664] }, { page: 58, rect: [160, 50, 456, 160] }],
-    quote: '实验中玻璃管内水银面的上方是真空，管外水银面的上方是空气，因此，是大气压支持管内这段水银柱不会落下，大气压的数值等于这段水银柱产生的压强。……通常把这样大小的大气压叫作标准大气压。',
-    formula: '<i>p</i><sub>0</sub> = <i>ρ</i><sub>水银</sub><i>gh</i> ≈ 13.6×10³ kg/m³ × 9.8 N/kg × 0.76 m ≈ 1.013×10⁵ Pa',
-    why: '水银柱产生的压强只跟它的竖直高度有关（p = ρgh），所以倾斜玻璃管、把管往下按或往上提、换粗一些的管，只要外面的大气压不变，竖直高度差都是 760 mm；倾斜时水银柱沿管子变长了，管内真空部分变短。到了高山上，大气压变小，能支持的水银柱也变低。如果管顶破了，空气进入管内，管内外都受大气压，水银柱就落下来和槽中液面相平。水的密度只有水银的 1/13.6，大气压能支持约 10 m 高的水柱，所以用水做要 10 多米长的管子。',
-    src: '课本第 53–54 页 · 第九章 第3节 大气压强',
+    quote: 'في التجربة يكون فوق سطح الزئبق داخل الأنبوب الزجاجي فراغ، وفوق سطح الزئبق خارج الأنبوب هواء، لذا فالضغط الجوي هو الذي يحمل عمود الزئبق داخل الأنبوب فلا يسقط، وقيمة الضغط الجوي تساوي الضغط الناتج عن عمود الزئبق هذا. …… ويُسمّى عادة الضغط الجوي بهذه القيمة الضغط الجوي النظامي.',
+    formula: '\u2066<i>p</i><sub>0</sub> = <i>ρ</i><sub>Hg</sub><i>gh</i> ≈ 13.6×10³ kg/m³ × 9.8 N/kg × 0.76 m ≈ 1.013×10⁵ Pa\u2069',
+    why: 'الضغط الناتج عن عمود الزئبق يتعلق فقط بارتفاعه الشاقولي \u2066(p = ρgh)\u2069، لذا فإمالة الأنبوب، أو دفعه للأسفل أو رفعه للأعلى، أو استبداله بأنبوب أعرض، يُبقي فرق الارتفاع الشاقولي \u2066760 mm\u2069 ما دام الضغط الجوي الخارجي ثابتاً؛ وعند الإمالة يطول عمود الزئبق على امتداد الأنبوب، ويقصر الفراغ في الأنبوب. وعلى الجبال العالية يقل الضغط الجوي، فينخفض عمود الزئبق الذي يمكنه حمله. وإذا انكسر رأس الأنبوب، دخل الهواء إليه، فصار الضغط الجوي يؤثر داخله وخارجه، فيسقط عمود الزئبق حتى يتساوى مع سطح السائل في الحوض. وكثافة الماء \u20661/13.6\u2069 فقط من كثافة الزئبق، والضغط الجوي يحمل عمود ماء ارتفاعه نحو \u206610 m\u2069، لذا يلزم للتجربة بالماء أنبوب طوله أكثر من عشرة أمتار.',
+    src: 'تجارب إضافية · الموائع',
   },
 
   create({ tag }) {
@@ -100,8 +100,8 @@ export default {
       level.visible = S.step === 'open';
       finger.visible = S.step !== 'open';
       finger.position.copy(pivot.position).add(new THREE.Vector3(0, -0.004, 0.006));
-      vTag.loc(group, TX + 0.03, TROUGH + TL * K * 0.92, 0).text(S.step === 'open' && !S.hole && along < TL - 0.002 ? '真空' : '');
-      hTag.loc(group, TX + 0.07, TROUGH + 0.01, 0.03).text(S.liquid === 'hg' ? '水银槽' : '水槽');
+      vTag.loc(group, TX + 0.03, TROUGH + TL * K * 0.92, 0).text(S.step === 'open' && !S.hole && along < TL - 0.002 ? 'فراغ' : '');
+      hTag.loc(group, TX + 0.07, TROUGH + 0.01, 0.03).text(S.liquid === 'hg' ? 'حوض الزئبق' : 'حوض الماء');
     };
     layout();
 
@@ -109,7 +109,7 @@ export default {
     const tubePick = new THREE.Mesh(new THREE.BoxGeometry(0.03, TL * K, 0.03), new THREE.MeshBasicMaterial({ visible: false }));
     tubePick.position.y = (TL * K) / 2; pivot.add(tubePick);
     let g0 = null;
-    const pointer = draggable(group, [{ obj: tubePick, plane: 'xy', offset: 0, hint: '左右拖：倾斜玻璃管；上下拖：提起 / 按下',
+    const pointer = draggable(group, [{ obj: tubePick, plane: 'xy', offset: 0, hint: 'اسحب يميناً ويساراً: أمِل الأنبوب؛ وللأعلى والأسفل: ارفعه / ادفعه',
       onStart: (p) => { g0 = p ? { p: p.clone(), tilt: S.tilt, lift: S.lift } : null; S.drop?.(); },
       onDrag: (p) => {
         if (!g0) return;
@@ -125,46 +125,46 @@ export default {
       size: { w: 0.24, d: 0.1, h: 0.34 },
       view: { elev: 8, azim: 0, lookY: 0.5, margin: 1.1 },
       mount(ui) {
-        const tilt = slider('倾斜玻璃管', { min: 0, max: 60, value: 0, fmt: (v) => (v ? `${v}°` : '竖直'), onInput: (v) => { S.tilt = v; S.drop?.(); if (v > 20 && S.step === 'open') S.seen.add('tilt'); } });
-        const lift = slider('把玻璃管往上提 / 往下按（管口不离开液面）', { min: -2, max: 3, value: 0, fmt: (v) => (v === 0 ? '原位' : v > 0 ? `提起 ${v} cm` : `按下 ${-v} cm`), onInput: (v) => { S.lift = v / 100; S.drop?.(); if (v && S.step === 'open') S.seen.add('lift'); } });
-        const alt = seg('在哪里做', ALT.map((a) => a.label), (_, k) => { S.alt = k; S.drop?.(); if (k && S.step === 'open') S.seen.add('alt'); });
+        const tilt = slider('أمِل الأنبوب الزجاجي', { min: 0, max: 60, value: 0, fmt: (v) => (v ? `${v}°` : 'شاقولي'), onInput: (v) => { S.tilt = v; S.drop?.(); if (v > 20 && S.step === 'open') S.seen.add('tilt'); } });
+        const lift = slider('ارفع الأنبوب الزجاجي / ادفعه للأسفل (دون أن تخرج فوهته من السائل)', { min: -2, max: 3, value: 0, fmt: (v) => (v === 0 ? 'الموضع الأصلي' : v > 0 ? `مرفوع \u2066${v} cm\u2069` : `مدفوع للأسفل \u2066${-v} cm\u2069`), onInput: (v) => { S.lift = v / 100; S.drop?.(); if (v && S.step === 'open') S.seen.add('lift'); } });
+        const alt = seg('أين تُجرى التجربة', ALT.map((a) => a.label), (_, k) => { S.alt = k; S.drop?.(); if (k && S.step === 'open') S.seen.add('alt'); });
         const choices = buttons([0, 1, 2].map((j) => ({ text: '', ghost: true, onClick: () => answer(j) })));
         choices.el.hidden = true;
-        const out = readout([{ key: 'p', label: '外面的大气压', span: true }]);
+        const out = readout([{ key: 'p', label: 'الضغط الجوي الخارجي', span: true }]);
         let cur = null;
-        S.drop = () => { if (cur) { cur = null; choices.el.hidden = true; ui.status('条件变了，刚才的读数题作废。等液面稳定后，再点“读高度差…”。'); } };
+        S.drop = () => { if (cur) { cur = null; choices.el.hidden = true; ui.status('تغيّرت الشروط، فأُلغي سؤال القراءة السابق. انتظر حتى يستقر السطح، ثم انقر «اقرأ فرق الارتفاع…».'); } };
         S.sliders = { tilt, lift };
         ask = () => {
-          if (S.step !== 'open' || S.liquid !== 'hg' || S.hole) return ui.status('先放开手指，等水银柱稳定下来。');
-          if (!S.stable) return ui.status('水银柱还在动，等它<b>稳定</b>了再读。');
+          if (S.step !== 'open' || S.liquid !== 'hg' || S.hole) return ui.status('أبعد إصبعك أولاً، وانتظر حتى يستقر عمود الزئبق.');
+          if (!S.stable) return ui.status('عمود الزئبق ما زال يتحرك، فانتظر حتى <b>يستقر</b> ثم اقرأ.');
           const v = Math.round((S.vert * 1000) / 10) * 10;
           const len = Math.round((S.vert + DIP - S.lift) / Math.cos((S.tilt * Math.PI) / 180) * 100) * 10;   // 沿管子量的长度（常见的错）
           const opts = [...new Set([v, S.tilt > 10 ? len : v + 50, v - 100])].slice(0, 3).sort(() => Math.random() - 0.5);
           cur = { v, opts };
           choices.btns.forEach((b, j) => { b.hidden = j >= opts.length; b.textContent = `${opts[j]} mm`; });
           choices.el.hidden = false;
-          ui.status('看刻度尺：<b>管内外水银面的高度差</b>是多少？（量竖直的高度——从槽内水银面到管内水银面那条虚线）');
+          ui.status('انظر إلى المسطرة: كم <b>فرق الارتفاع بين سطحي الزئبق داخل الأنبوب وخارجه</b>؟ (قِس الارتفاع الشاقولي، من سطح الزئبق في الحوض إلى الخط المتقطع عند سطح الزئبق في الأنبوب)');
         };
         const answer = (j) => {
           if (!cur) return;
-          if (cur.opts[j] !== cur.v) return ui.status(S.tilt ? '高度差要量<b>竖直</b>的高度，不是沿着倾斜的管子量的长度。看虚线对着刻度尺的哪里。' : '再看一看：虚线对着刻度尺的哪一格？');
+          if (cur.opts[j] !== cur.v) return ui.status(S.tilt ? 'يجب قياس فرق الارتفاع <b>الشاقولي</b>، لا الطول على امتداد الأنبوب المائل. انظر إلى أين يقابل الخط المتقطع على المسطرة.' : 'انظر مرة أخرى: أي تدريجة على المسطرة يقابلها الخط المتقطع؟');
           choices.el.hidden = true;
           W.goal.done(S.tilt > 10 ? 'readTilt' : 'read');
-          ui.status(`对，高度差约 ${cur.v} mm。${S.tilt > 10 ? '倾斜后，水银柱沿管子变长了，竖直高度却不变。' : ''}`);
+          ui.status(`صحيح، فرق الارتفاع نحو \u2066${cur.v} mm\u2069. ${S.tilt > 10 ? 'بعد الإمالة، طال عمود الزئبق على امتداد الأنبوب، لكن ارتفاعه الشاقولي لم يتغير.' : ''}`);
           cur = null;
         };
         const steps = buttons([
-          { text: '放开手指', onClick: () => { if (S.step === 'open') return; S.step = 'open'; ui.status('放开手指：管内水银面下降……'); } },
-          { text: '重做（灌满水银、堵住、倒插）', ghost: true, onClick: () => { S.step = 'inverted'; S.col = TL; S.hole = false; ui.status('玻璃管灌满了水银，手指堵住管口，倒插在槽中。'); } },
-          { text: '读高度差…', onClick: () => ask() },
+          { text: 'أبعد إصبعك', onClick: () => { if (S.step === 'open') return; S.step = 'open'; ui.status('أبعد إصبعك: ينخفض سطح الزئبق في الأنبوب……'); } },
+          { text: 'أعِد (املأ بالزئبق، وسدّ الفوهة، واقلبه في الحوض)', ghost: true, onClick: () => { S.step = 'inverted'; S.col = TL; S.hole = false; ui.status('مُلئ الأنبوب الزجاجي بالزئبق، وسُدّت فوهته بالإصبع، وقُلب في الحوض.'); } },
+          { text: 'اقرأ فرق الارتفاع…', onClick: () => ask() },
         ]);
         const what = buttons([
-          { text: '管顶破一个小孔', ghost: true, onClick: () => { if (S.step !== 'open') return ui.status('先放开手指。'); S.hole = true; W.goal.done('hole'); } },
-          { text: '换成水来做', ghost: true, onClick: () => { S.liquid = S.liquid === 'hg' ? 'water' : 'hg'; S.step = 'inverted'; S.col = TL; S.hole = false; what.btns[1].textContent = S.liquid === 'hg' ? '换成水来做' : '换回水银'; hg.material.color.setHex(S.liquid === 'hg' ? 0xc9ced6 : 0x9fd3ec); ui.status(S.liquid === 'hg' ? '换回了水银。' : '玻璃管里灌满水，倒插在水槽中。放开手指看看。'); } },
+          { text: 'اثقب رأس الأنبوب ثقباً صغيراً', ghost: true, onClick: () => { if (S.step !== 'open') return ui.status('أبعد إصبعك أولاً.'); S.hole = true; W.goal.done('hole'); } },
+          { text: 'جرّب بالماء', ghost: true, onClick: () => { S.liquid = S.liquid === 'hg' ? 'water' : 'hg'; S.step = 'inverted'; S.col = TL; S.hole = false; what.btns[1].textContent = S.liquid === 'hg' ? 'جرّب بالماء' : 'عُد إلى الزئبق'; hg.material.color.setHex(S.liquid === 'hg' ? 0xc9ced6 : 0x9fd3ec); ui.status(S.liquid === 'hg' ? 'عدنا إلى الزئبق.' : 'مُلئ الأنبوب الزجاجي بالماء، وقُلب في حوض الماء. أبعد إصبعك وانظر.'); } },
         ]);
-        ui.controls.append(steps.el, choices.el, tilt.el, lift.el, alt.el, what.el, out.el, note('刻度尺的 0 对着槽内的水银面。场景是按比例缩小的，刻度按真实的毫米标。'));
-        W = { out, status: (m) => ui.status(m), goal: goals(ui, [['release', '放开手指，看管内水银面降到多高'], ['read', '读出管内外水银面的高度差'], ['readTilt', '把玻璃管倾斜，再读一次高度差'], ['lift', '把玻璃管往上提或往下按'], ['alt', '到高山上去做'], ['hole', '想一想：管顶破一个小孔会怎样']]) };
-        ui.status('长约 1 m 的玻璃管里灌满了水银，手指堵住管口，倒插在水银槽中。点“放开手指”。');
+        ui.controls.append(steps.el, choices.el, tilt.el, lift.el, alt.el, what.el, out.el, note('صفر المسطرة يقابل سطح الزئبق في الحوض. المشهد مصغّر بمقياس، والتدريج بالميليمترات الحقيقية.'));
+        W = { out, status: (m) => ui.status(m), goal: goals(ui, [['release', 'أبعد إصبعك، وانظر إلى أي ارتفاع ينخفض سطح الزئبق في الأنبوب'], ['read', 'اقرأ فرق الارتفاع بين سطحي الزئبق داخل الأنبوب وخارجه'], ['readTilt', 'أمِل الأنبوب الزجاجي، واقرأ فرق الارتفاع مرة أخرى'], ['lift', 'ارفع الأنبوب الزجاجي أو ادفعه للأسفل'], ['alt', 'أجرِ التجربة على جبل عالٍ'], ['hole', 'فكّر: ماذا يحدث إذا انثقب رأس الأنبوب ثقباً صغيراً']]) };
+        ui.status('مُلئ أنبوب زجاجي طوله نحو \u20661 m\u2069 بالزئبق، وسُدّت فوهته بالإصبع، وقُلب في حوض الزئبق. انقر «أبعد إصبعك».');
       },
       update(dt) {
         if (S.step === 'open') {
@@ -173,16 +173,16 @@ export default {
           S.col += (goal - S.col) * Math.min(1, dt * 3);
           S.stable = Math.abs(S.col - goal) < 0.002;
           if (Math.abs(S.col - goal) < 0.002 && W) {
-            if (!S.seen.has('release') && S.liquid === 'hg' && !S.hole) { S.seen.add('release'); W.goal.done('release'); W.status('管内水银面下降到一定高度就不再下降了。管内水银面上方是<b>真空</b>，是外面的大气压托住了这段水银柱。读一读高度差。'); }
-            if (S.seen.has('tilt') && !S.saidTilt) { S.saidTilt = true; W.status(maxCol < t ? '管子倾斜得太厉害，管顶的竖直高度已经不到 760 mm，水银就充满了整根管子。' : '倾斜后，管内水银柱变长了，但<b>竖直高度差</b>没有变。读一读。'); }
-            if (S.seen.has('lift') && !S.saidLift) { S.saidLift = true; W.goal.done('lift'); W.status('把管子往上提或往下按：管子动了，可管内水银面到槽里水银面的竖直高度没有变——<b>高度差不变</b>（变的只是管内水银面上方真空部分的长短）。'); }
-            if (S.seen.has('alt') && !S.saidAlt) { S.saidAlt = true; W.goal.done('alt'); W.status(`海拔 ${ALT[S.alt].h} m：大气压变小了，高度差约 ${Math.round(S.vert * 1000)} mm。海拔越高，大气压越低。`); }
-            if (S.hole && !S.saidHole) { S.saidHole = true; W.status('管顶破了，空气进入管内，管内外的水银面都受到大气压——水银柱落下来，和槽中的水银面<b>相平</b>。'); }
-            if (S.liquid === 'water' && !S.saidWater) { S.saidWater = true; W.status('换成水：放开手指，水一点也不下降，管里一直是满的。大气压能托住约 10 m 高的水柱，1 m 的管子太短了。'); }
+            if (!S.seen.has('release') && S.liquid === 'hg' && !S.hole) { S.seen.add('release'); W.goal.done('release'); W.status('ينخفض سطح الزئبق في الأنبوب إلى ارتفاع معين ثم يتوقف. وفوق سطح الزئبق في الأنبوب <b>فراغ</b>، والضغط الجوي الخارجي هو الذي يحمل عمود الزئبق هذا. اقرأ فرق الارتفاع.'); }
+            if (S.seen.has('tilt') && !S.saidTilt) { S.saidTilt = true; W.status(maxCol < t ? 'الأنبوب مائل كثيراً، والارتفاع الشاقولي لرأسه صار أقل من \u2066760 mm\u2069، فيملأ الزئبق الأنبوب كله.' : 'بعد الإمالة، طال عمود الزئبق في الأنبوب، لكن <b>فرق الارتفاع الشاقولي</b> لم يتغير. اقرأه.'); }
+            if (S.seen.has('lift') && !S.saidLift) { S.saidLift = true; W.goal.done('lift'); W.status('ارفع الأنبوب أو ادفعه للأسفل: تحرّك الأنبوب، لكن الارتفاع الشاقولي من سطح الزئبق في الأنبوب إلى سطح الزئبق في الحوض لم يتغير؛ <b>ففرق الارتفاع ثابت</b> (ما تغيّر هو طول الفراغ فوق سطح الزئبق في الأنبوب فقط).'); }
+            if (S.seen.has('alt') && !S.saidAlt) { S.saidAlt = true; W.goal.done('alt'); W.status(`الارتفاع \u2066${ALT[S.alt].h} m\u2069: قلّ الضغط الجوي، وفرق الارتفاع نحو \u2066${Math.round(S.vert * 1000)} mm\u2069. فكلما ازداد الارتفاع انخفض الضغط الجوي.`); }
+            if (S.hole && !S.saidHole) { S.saidHole = true; W.status('انكسر رأس الأنبوب، ودخل الهواء إليه، فصار الضغط الجوي يؤثر في سطحي الزئبق داخل الأنبوب وخارجه، فيسقط عمود الزئبق حتى <b>يتساوى</b> مع سطح الزئبق في الحوض.'); }
+            if (S.liquid === 'water' && !S.saidWater) { S.saidWater = true; W.status('بالماء: أبعد إصبعك، فلا ينخفض الماء أبداً، ويبقى الأنبوب ممتلئاً. فالضغط الجوي يحمل عمود ماء ارتفاعه نحو \u206610 m\u2069، والأنبوب ذو المتر الواحد قصير جداً.'); }
           }
         } else S.col = TL;
         layout();
-        W?.out.set('p', `${(1.013 * p()).toFixed(2)}×10⁵ Pa${S.alt ? '（比海平面低）' : '（约 1 个标准大气压）'}`);
+        W?.out.set('p', `${(1.013 * p()).toFixed(2)}×10⁵ Pa${S.alt ? '(أقل منه عند سطح البحر)' : '(نحو \u20661\u2069 ضغط جوي نظامي)'}`);
       },
       debug: { S },
     };

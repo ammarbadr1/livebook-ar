@@ -38,8 +38,8 @@ export function selfInductionRig() {
   const meter = add(meterPart('V', { type: 'V', ranges: [6, 12] }), [0.25, -0.025]);
   const coil = add(inductorPart('L'), [-0.08, -0.09]);
   caption(coil.group, 'L', 0, 0.035);
-  caption(balance.group, 'R · 调两灯等亮', 0, 0.065, 0.125);
-  caption(common.group, 'R₁ · 调正常亮度', 0, 0.08, 0.125);
+  caption(balance.group, 'R · اضبط المصباحين بالسطوع نفسه', 0, 0.065, 0.125);
+  caption(common.group, '\u2066R₁\u2069 · اضبط السطوع النظامي', 0, 0.08, 0.125);
   lamps.forEach((p, i) => caption(p.group, 'A' + (i + 1) + ' · 4 V', 0, 0.033));
   caption(sw.group, 'S', 0, 0.027, 0.03);
   circuit.wire('E.+', 'R1.A', { color: 0xac4b39 })
@@ -76,7 +76,7 @@ export function selfInductionRig() {
       meter.range = 6;
       meter.reading = model.current * model.lampResistance;
       meter.update(dt);
-      const text = (speed === 1 ? '实速' : '0.1× 慢放') + ' · ' + elapsed.toFixed(3) + ' s';
+      const text = (speed === 1 ? 'سرعة حقيقية' : 'عرض بطيء \u20660.1×\u2069') + ' · ' + elapsed.toFixed(3) + ' s';
       if (text !== clockText) {
         clockText = text;
         const c = clockTex.canvas.getContext('2d');
@@ -87,7 +87,7 @@ export function selfInductionRig() {
         c.font = '50px sans-serif';
         c.fillText(text, 384, 82);
         c.font = '32px sans-serif';
-        c.fillText('本轮通电时长 · 点此切换观察速度', 384, 153);
+        c.fillText('مدة مرور التيار في هذه الجولة · انقر لتبدّل سرعة الرصد', 384, 153);
         clockTex.needsUpdate = true;
       }
     },

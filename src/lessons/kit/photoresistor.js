@@ -42,7 +42,7 @@ export function photoIlluminance({ sensor = { x: 0, y: 0.02, z: 0 }, shade = nul
     (shade && !finitePoint(shade)) ||
     (lamp && (!finitePoint(lamp) || lamp.y <= sensor.y || !Number.isFinite(lamp.intensity) || lamp.intensity < 0))
   )
-    throw new RangeError('光源、遮光手和元件坐标须有效');
+    throw new RangeError('يجب أن تكون إحداثيات المنبع الضوئي واليد الحاجبة والعنصر صالحة');
   let room = 0,
     direct = 0;
   for (const offset of sensorSamples) {
@@ -64,7 +64,7 @@ export function photoIlluminance({ sensor = { x: 0, y: 0.02, z: 0 }, shade = nul
 // 不声称匹配某一具体型号的响应时间、暗恢复记忆、温度系数或光谱。
 export function photoresistorState({ initialLux = DAYLIGHT_LUX, regularResistance = 2000 } = {}) {
   if (!Number.isFinite(initialLux) || initialLux < 0 || !Number.isFinite(regularResistance) || regularResistance <= 0)
-    throw new RangeError('初始光照非负，普通电阻阻值为正');
+    throw new RangeError('الإضاءة الابتدائية غير سالبة، ومقاومة المقاومة العادية موجبة');
   let conductance = 1 / photoResistance(initialLux);
   return {
     get resistance() {
@@ -73,7 +73,7 @@ export function photoresistorState({ initialLux = DAYLIGHT_LUX, regularResistanc
     regularResistance,
     step(dt, lux) {
       if (!Number.isFinite(dt) || dt < 0 || !Number.isFinite(lux) || lux < 0)
-        throw new RangeError('时间和照度须为非负有限数');
+        throw new RangeError('يجب أن يكون الزمن وشدة الإضاءة عددين منتهيين غير سالبين');
       const target = 1 / photoResistance(lux),
         tau = target > conductance ? 0.06 : 0.12;
       conductance = target + (conductance - target) * Math.exp(-dt / tau);

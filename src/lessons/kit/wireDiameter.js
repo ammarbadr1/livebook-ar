@@ -22,22 +22,22 @@ export function wireDiameterStation(group, sample, { look, back, say, record, fi
   const fine = tool.ratchet.children[0];
   const sites = [];
   const changeover = diameter + 0.12;
-  const approach = '向右拖大旋钮，让测微螺杆靠近金属丝。';
-  const useFine = '螺杆已接近金属丝。换小微调钮向右拖，听到棘轮声就松手。';
-  const backOff = '大旋钮已把螺杆顶到金属丝。向左退开一点，再用微调钮轻轻夹紧。';
+  const approach = 'اسحب المقبض الكبير نحو اليمين، ليقترب لولب الميكرومتر من السلك المعدني.';
+  const useFine = 'اقترب اللولب من السلك. استعمل مقبض الضبط الدقيق الصغير واسحبه نحو اليمين، وأفلت عندما تسمع صوت السقّاطة.';
+  const backOff = 'دفع المقبض الكبير اللولب حتى السلك. أرجعه قليلاً نحو اليسار، ثم أطبق برفق بمقبض الضبط الدقيق.';
   let coarseContact = false;
   let gap, turns, zeroed, onWire, slipped, view, origin, returning, startGap, startTurns, locked;
   const x = () => base.position.x + AXIS_Y;
   const fresh = () => sites.every(previous => Math.abs(x() - previous) > 0.045);
   function guide(prefix = '') {
     let text, target;
-    if (locked) { text = '螺杆已锁住。点锁紧钮松开，才能调节测面。'; target = tool.screw; }
+    if (locked) { text = 'اللولب مقفل. انقر على زر القفل لتحرّره، كي تتمكن من ضبط وجهي القياس.'; target = tool.screw; }
     else if (coarseContact) { text = backOff; target = tool.grip; }
-    else if (!zeroed) { text = '向右拖小微调钮，空合两测面，检查零线。'; target = fine; }
+    else if (!zeroed) { text = 'اسحب مقبض الضبط الدقيق الصغير نحو اليمين، وأطبق الوجهين دون شيء، وتحقق من خط الصفر.'; target = fine; }
     else if ((!onWire || !fresh()) && gap < diameter + 0.06) {
-      text = '向左拖大旋钮，张开测面，给金属丝留出空隙。'; target = tool.grip;
+      text = 'اسحب المقبض الكبير نحو اليسار، لتفتح وجهي القياس، وتترك فراغاً للسلك المعدني.'; target = tool.grip;
     } else if (!onWire || !fresh() || sites.length === 3) {
-      text = sites.length === 3 ? '把尺架拖回台前，收好测微器。' : '拖住绿色尺架，把两测面放到' + (sites.length ? '另一处' : '两柱之间的') + '金属丝上。';
+      text = sites.length === 3 ? 'اسحب الإطار عائداً إلى مقدمة الطاولة، وأعِد الميكرومتر إلى مكانه.' : 'أمسك الإطار الأخضر واسحبه، لتضع وجهي القياس على السلك المعدني ' + (sites.length ? 'في موضع آخر' : 'بين العمودين') + '.';
       target = frame;
     } else if (gap > changeover) { text = approach; target = tool.grip; }
     else { text = useFine; target = fine; }
@@ -47,18 +47,18 @@ export function wireDiameterStation(group, sample, { look, back, say, record, fi
     view = true;
     const p = group.worldToLocal(base.localToWorld(new THREE.Vector3(SCALE_ZERO + gap / 1000, AXIS_Y, 0)));
     look(p.toArray(), [-0.012, 1, 0], 0.040);
-    say(zeroed ? '先读套筒露出的半毫米，再加微分筒读数。每小格 0.01 mm，估读一位。' : '测面已轻合。看固定套筒的零线和微分筒的零线，读出此时的示数。');
-    ask(zeroed ? '直径 d / mm' : '零点读数 / mm', value => {
+    say(zeroed ? 'اقرأ أولاً أنصاف الميليمترات الظاهرة على الجلبة، ثم أضف قراءة الأسطوانة الدوّارة. كل قسم صغير \u20660.01 mm\u2069، وقدّر رقماً إضافياً.' : 'انطبق الوجهان برفق. انظر إلى خط الصفر على الجلبة الثابتة وخط الصفر على الأسطوانة الدوّارة، واقرأ القراءة عندئذ.');
+    ask(zeroed ? 'القطر \u2066d / mm\u2069' : 'قراءة الصفر \u2066/ mm\u2069', value => {
       if (!Number.isFinite(value) || Math.abs(value - gap) > (zeroed ? 0.0011 : 0.0001)) {
-        if (!zeroed) return say('两测面已合拢。看微分筒的哪条刻线对着固定基准线。');
+        if (!zeroed) return say('انطبق الوجهان. انظر أي خط على الأسطوانة الدوّارة يقابل خط الأساس الثابت.');
         const correct = micrometerReading(gap);
         return say(Math.floor(value * 2) / 2 !== correct.sleeve
-          ? '重看固定套筒，微分筒边缘已经露出半毫米线。'
-          : '半毫米读对了。看基准线在微分筒哪两格之间，再估读一位。');
+          ? 'انظر مرة أخرى إلى الجلبة الثابتة، فحافة الأسطوانة الدوّارة كشفت خط نصف الميليمتر.'
+          : 'قرأت نصف الميليمتر صحيحاً. انظر بين أي قسمين من الأسطوانة الدوّارة يقع خط الأساس، ثم قدّر رقماً إضافياً.');
       }
       view = slipped = false;
       back();
-      if (!zeroed) { zeroed = true; guide('两条零线对齐，可以测量。'); }
+      if (!zeroed) { zeroed = true; guide('خطا الصفر متطابقان، فيمكن القياس.'); }
       else {
         sites.push(x());
         record(x(), value, sites.length);
@@ -67,7 +67,7 @@ export function wireDiameterStation(group, sample, { look, back, say, record, fi
   }
   function roller(obj, isFine) {
     return { obj, plane: 'xz', offset: height, enabled: () => !view && !returning,
-      hint: isFine ? '右拖：轻合测面' : '左右拖：转大旋钮',
+      hint: isFine ? 'اسحب يميناً: أطبق الوجهين برفق' : 'اسحب يميناً ويساراً: أدِر المقبض الكبير',
       onStart() { enter(); startGap = gap; startTurns = turns; },
       onDrag(p, from) {
         if (!from || locked) return;
@@ -97,7 +97,7 @@ export function wireDiameterStation(group, sample, { look, back, say, record, fi
   }
   const frameDrag = {
     obj: frame, plane: 'xz', offset: height + 0.033, keepOffset: true, anchor: base,
-    enabled: () => !view && !returning, hint: '拖尺架：换测量位置',
+    enabled: () => !view && !returning, hint: 'اسحب الإطار: غيّر موضع القياس',
     onStart() { enter(); origin = base.position.clone(); },
     onDrag(p) {
       if (locked || !zeroed || gap < diameter + 0.06) return;
@@ -115,12 +115,12 @@ export function wireDiameterStation(group, sample, { look, back, say, record, fi
         if (sites.length === 3) finish(); else guide();
       } else {
         returning = { start: base.position.clone(), t: 0 };
-        say(fresh() ? '测面没有对准金属丝，尺架回到原处。' : '这里已经测过，沿丝换一处再夹。', tool.frame);
+        say(fresh() ? 'وجها القياس غير موجّهين نحو السلك، فعاد الإطار إلى مكانه.' : 'قِست هنا من قبل، فانتقل إلى موضع آخر على السلك ثم أطبق.', tool.frame);
       }
     },
   };
   const pointer = draggable(group, [roller(tool.grip, false), roller(fine, true), frameDrag], { tip, taps: [
-    { obj: tool.screw, enabled: () => !view && !returning, hint: '点一下：锁紧或松开', onTap() {
+    { obj: tool.screw, enabled: () => !view && !returning, hint: 'انقر: اقفل أو حرّر', onTap() {
       enter(); locked = !locked; tool.screw.rotation.z = locked ? 0.55 : 0; guide();
     } },
   ] });

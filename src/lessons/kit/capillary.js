@@ -42,7 +42,7 @@ export class CapillaryTube {
         Number.isFinite(length)
       )
     )
-      throw new RangeError('毛细管参数无效');
+      throw new RangeError('ثوابت الأنبوب الشعري غير صالحة');
     this.spec = spec;
     this.water = water;
     this.length = length;
@@ -56,7 +56,7 @@ export class CapillaryTube {
     this.wet = false;
   }
   setBottom(v) {
-    if (!Number.isFinite(v)) throw new RangeError('管口位置无效');
+    if (!Number.isFinite(v)) throw new RangeError('موضع فوهة الأنبوب غير صالح');
     this.bottom = v;
   }
   get connected() {
@@ -94,7 +94,7 @@ export class CapillaryTube {
     );
   }
   advance(dt) {
-    if (!(Number.isFinite(dt) && dt >= 0)) throw new RangeError('时间步无效');
+    if (!(Number.isFinite(dt) && dt >= 0)) throw new RangeError('خطوة الزمن غير صالحة');
     if (!dt) return;
     const p = this.water,
       r = this.spec.radius,

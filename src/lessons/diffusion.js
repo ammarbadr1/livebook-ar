@@ -13,20 +13,20 @@ const BR = 0.03, BH = 0.07, N = 700;
 
 export default {
   id: 'diffusion',
-  fig: '图13.2-3',
-  title: '扩散现象',
-  stampText: '观察',
+  fig: '',
+  title: 'ظاهرة الانتشار',
+  stampText: 'رصد',
   predict: {
-    q: '二氧化氮的密度比空气大，装在<b>下面</b>的瓶子里。抽掉中间的玻璃板，上面的瓶子里——',
-    hint: '课本第 9 页「演示」',
-    options: ['一直是无色的（二氧化氮重，上不去）', '也慢慢变成红棕色', '上面的空气会全部沉到下面'],
+    q: 'كثافة ثنائي أكسيد الآزوت أكبر من كثافة الهواء، وهو في القارورة <b>السفلى</b>. إذا أزلنا اللوح الزجاجي في الوسط، فإن القارورة العليا…',
+    hint: 'تجارب إضافية · الحرارة والجزيئات',
+    options: ['تبقى عديمة اللون (ثنائي أكسيد الآزوت ثقيل فلا يصعد)', 'تصبح ببطء بنية محمرة أيضاً', 'ينزل الهواء العلوي كله إلى الأسفل'],
     answer: 1,
   },
   conclusion: {
     page: 15, rect: [62, 282, 362, 346],
-    quote: '由实验可以看到，两个瓶子内的气体会混合在一起，最后颜色变得均匀。像这样，不同的物质在互相接触时彼此进入对方的现象，叫作扩散。……扩散现象也可以发生在液体之间。',
-    why: '二氧化氮比空气重，却能“跑”到上面的瓶子里，说明这不是重力造成的，而是分子在不停地做无规则运动，彼此进入了对方。把二氧化氮放在上面就不好：混合了也可能是它自己掉下去的，不能说明分子在运动。墨水在热水中扩散得快，说明温度越高，分子的无规则运动越剧烈——所以这种运动叫作分子的热运动。（画面里的小点只是示意，真实的分子小到看不见。）',
-    src: '课本第 8–9 页 · 第十三章 第2节 分子动理论的初步知识',
+    quote: 'نرى في التجربة أن الغازين في القارورتين يختلطان، ويصبح لونهما في النهاية متجانساً. وتُسمّى هذه الظاهرة، أي دخول المواد المختلفة بعضها في بعض عند تلامسها، الانتشار. … ويمكن أن يحدث الانتشار بين السوائل أيضاً.',
+    why: 'ثنائي أكسيد الآزوت أثقل من الهواء، ومع ذلك «يصعد» إلى القارورة العليا، وهذا يدل على أن السبب ليس الثقل، بل إن الجزيئات تتحرك حركة عشوائية دائمة، فيدخل بعضها في بعض. ووضع ثنائي أكسيد الآزوت في الأعلى غير مناسب: فقد يكون الاختلاط ناتجاً عن سقوطه هو، فلا يدل على حركة الجزيئات. وانتشار الحبر في الماء الساخن أسرع، وهذا يدل على أنه كلما ارتفعت درجة الحرارة اشتدت الحركة العشوائية للجزيئات؛ لذا تُسمّى هذه الحركة الحركة الحرارية للجزيئات. (النقاط الصغيرة في الصورة توضيحية فقط، والجزيئات الحقيقية أصغر من أن تُرى.)',
+    src: 'تجارب إضافية · الحرارة والجزيئات',
   },
 
   create({ tag, reframe }) {
@@ -70,7 +70,7 @@ export default {
 
     // ================= ② 墨水 =================
     const inkG = new THREE.Group();
-    const cups = [{ x: -0.05, hot: true, label: '热水' }, { x: 0.05, hot: false, label: '冷水' }].map((c) => {
+    const cups = [{ x: -0.05, hot: true, label: 'ماء ساخن' }, { x: 0.05, hot: false, label: 'ماء بارد' }].map((c) => {
       const g = new THREE.Group(); g.position.x = c.x;
       const wall = new THREE.Mesh(new THREE.CylinderGeometry(0.03, 0.028, 0.07, 32, 1, true), glassMat()); wall.position.y = 0.035;
       const water = new THREE.Mesh(new THREE.CylinderGeometry(0.0285, 0.027, 0.055, 32), new THREE.MeshBasicMaterial({ color: c.hot ? 0xe9f2f6 : 0xdcecf6, transparent: true, opacity: 0.4, depthWrite: false })); water.position.y = 0.0285;
@@ -83,18 +83,18 @@ export default {
       g.add(wall, water, cloud, dropper);
       if (c.hot) { for (let k = 0; k < 3; k++) { const st = new THREE.Mesh(new THREE.TorusGeometry(0.006, 0.0008, 6, 16, Math.PI), new THREE.MeshBasicMaterial({ color: 0xffffff, transparent: true, opacity: 0.5 })); st.position.set(-0.012 + k * 0.012, 0.085, 0); st.rotation.y = Math.PI / 2; g.add(st); } }
       inkG.add(g);
-      tag(`${c.label}（${c.hot ? 80 : 10} ℃）`, 'pill').loc(inkG, c.x, 0.0, 0.04);
+      tag(`${c.label} (${c.hot ? 80 : 10} ℃)`, 'pill').loc(inkG, c.x, 0.0, 0.04);
       return { ...c, g, cloud, dropper, pts: [], dropped: false };
     });
     group.add(inkG);
 
     const setScene = (k) => { if (S.scene !== k) reframe?.(); S.scene = k; gasG.visible = k === 'gas'; inkG.visible = k === 'ink'; tTop.loc(group, 0, -9, 0); tBot.loc(group, 0, -9, 0); };
     setScene('gas');
-    const pullPlate = () => { if (S.plate < 1) return; S.pulling = true; status('抽掉玻璃板……仔细看两个瓶子里的颜色。'); };
+    const pullPlate = () => { if (S.plate < 1) return; S.pulling = true; status('أُزيل اللوح الزجاجي… انظر جيداً إلى اللون في القارورتين.'); };
     const drop = (c) => { if (c.dropped) return; c.dropped = true; c.pts = Array.from({ length: 1500 }, () => ({ x: (Math.random() - 0.5) * 0.003, y: 0.052 + (Math.random() - 0.5) * 0.003, z: (Math.random() - 0.5) * 0.003, vy: -0.03 })); c.t = 0; };
     const pointer = draggable(group, [
-      { obj: plate, plane: 'xz', offset: YM + 0.002, keepOffset: true, hint: '往外拖：抽掉玻璃板', onDrag: (p) => { if (S.plate < 1 && S.plate > 0) return; plate.position.x = clamp(p.x, 0, 0.12); if (plate.position.x > 0.06) { S.plate = 0; plate.visible = false; status('玻璃板抽掉了……仔细看两个瓶子里的颜色。'); } } },
-    ], { tip: tag('', 'pill'), taps: cups.map((c) => ({ obj: c.dropper, hint: '点一下：滴一滴墨水', onTap: () => { drop(c); if (cups.every((x) => x.dropped)) status('两个烧杯里都滴了墨水。比比哪杯扩散得快。'); else status(`往${c.label}里滴了一滴墨水。再往另一杯里也滴一滴（越接近同时越好）。`); } })) });
+      { obj: plate, plane: 'xz', offset: YM + 0.002, keepOffset: true, hint: 'اسحب نحو الخارج: أزِل اللوح الزجاجي', onDrag: (p) => { if (S.plate < 1 && S.plate > 0) return; plate.position.x = clamp(p.x, 0, 0.12); if (plate.position.x > 0.06) { S.plate = 0; plate.visible = false; status('أُزيل اللوح الزجاجي… انظر جيداً إلى اللون في القارورتين.'); } } },
+    ], { tip: tag('', 'pill'), taps: cups.map((c) => ({ obj: c.dropper, hint: 'انقر: أسقط قطرة حبر', onTap: () => { drop(c); if (cups.every((x) => x.dropped)) status('أُسقطت قطرة حبر في كل من الكأسين. قارن أيهما ينتشر فيها أسرع.'); else status(`أُسقطت قطرة حبر في ${c.label}. أسقط قطرة في الكأس الأخرى أيضاً (كلما كان ذلك أقرب إلى التزامن كان أفضل).`); } })) });
 
     const m4 = new THREE.Matrix4();
     return {
@@ -103,21 +103,21 @@ export default {
       view: { elev: 10, azim: 0, lookY: 0.5, margin: 1.15 },
       pointer,
       mount(ui) {
-        const sc = seg('做哪个', ['① 气体的扩散', '② 墨水在热水、冷水中'], (_, k) => { setScene(k ? 'ink' : 'gas'); order.el.hidden = !!k; status(k ? '<b>点滴管</b>，往两个烧杯里各滴一滴墨水。' : '<b>把中间的玻璃板往外拖</b>，抽掉它。'); });
-        const order = seg('二氧化氮装在', ['下面的瓶子', '上面的瓶子'], (_, k) => { S.top = k ? 'no2' : 'air'; plate.visible = true; plate.position.x = 0; resetGas(); wq.el.hidden = true; S.seen.delete('wrongAsk'); status(k ? '这回把二氧化氮装在<b>上面</b>的瓶子里。抽掉玻璃板看看。' : '二氧化氮在下面。'); });
-        const wq = buttons(['不能：二氧化氮比空气重，它往下沉也会混合', '能：说明分子在不停地运动'].map((t, j) => ({ text: t, ghost: true, onClick: () => { if (j) return status('想一想：二氧化氮比空气重。就算分子不运动，它会不会自己沉到下面去？'); wq.el.hidden = true; W.goal.done('wrong'); status('对。二氧化氮在上面时，混合可能只是因为它重、往下沉，不能<b>单凭这个现象</b>证明分子在运动。所以课本把密度大的二氧化氮放在<b>下面</b>：它“往上跑”只能是分子运动造成的。'); } })));
+        const sc = seg('ماذا تفعل', ['① انتشار الغازات', '② الحبر في الماء الساخن والبارد'], (_, k) => { setScene(k ? 'ink' : 'gas'); order.el.hidden = !!k; status(k ? '<b>انقر على القطّارة</b>، وأسقط قطرة حبر في كل من الكأسين.' : '<b>اسحب اللوح الزجاجي في الوسط نحو الخارج</b>، لتزيله.'); });
+        const order = seg('ثنائي أكسيد الآزوت في', ['القارورة السفلى', 'القارورة العليا'], (_, k) => { S.top = k ? 'no2' : 'air'; plate.visible = true; plate.position.x = 0; resetGas(); wq.el.hidden = true; S.seen.delete('wrongAsk'); status(k ? 'هذه المرة نضع ثنائي أكسيد الآزوت في القارورة <b>العليا</b>. أزِل اللوح الزجاجي وانظر.' : 'ثنائي أكسيد الآزوت في الأسفل.'); });
+        const wq = buttons(['لا: ثنائي أكسيد الآزوت أثقل من الهواء، فنزوله وحده يسبب الاختلاط', 'نعم: يدل على أن الجزيئات تتحرك باستمرار'].map((t, j) => ({ text: t, ghost: true, onClick: () => { if (j) return status('فكّر: ثنائي أكسيد الآزوت أثقل من الهواء. حتى لو لم تتحرك الجزيئات، ألا ينزل هو وحده إلى الأسفل؟'); wq.el.hidden = true; W.goal.done('wrong'); status('صحيح. عندما يكون ثنائي أكسيد الآزوت في الأعلى، قد يكون الاختلاط ناتجاً فقط عن ثقله ونزوله، فلا يمكن <b>بهذه الظاهرة وحدها</b> إثبات حركة الجزيئات. لذا يضع الكتاب ثنائي أكسيد الآزوت الأكثف في <b>الأسفل</b>: فـ«صعوده» لا يمكن أن يكون إلا بسبب حركة الجزيئات.'); } })));
         wq.el.hidden = true;
-        const btns = buttons([{ text: '抽掉玻璃板', ghost: true, onClick: () => { S.plate = 0; plate.visible = false; status('玻璃板抽掉了……仔细看两个瓶子里的颜色。'); } }, { text: '重新放好', ghost: true, onClick: () => { plate.visible = true; plate.position.x = 0; resetGas(); } }, { text: '两杯同时滴墨水', ghost: true, onClick: () => cups.forEach(drop) }, { text: '换两杯清水', ghost: true, onClick: () => { cups.forEach((c) => { c.dropped = false; c.pts = []; c.cloud.count = 0; c.t = 0; }); S.seen.delete('inkAsk'); W.hideInk?.(); } }]);
-        ui.controls.append(sc.el, note('直接动手：<b>拖玻璃板</b>把它抽出来；<b>点滴管</b>滴墨水。小点是“分子”的示意。'), order.el, btns.el, wq.el);
-        const iq = buttons(['热水里的散得快', '冷水里的散得快', '差不多'].map((t, j) => ({ text: t, ghost: true, onClick: () => {
-          if (j) return status('再看看两个烧杯：哪一杯里的墨水已经散开、颜色更均匀？');
+        const btns = buttons([{ text: 'أزِل اللوح الزجاجي', ghost: true, onClick: () => { S.plate = 0; plate.visible = false; status('أُزيل اللوح الزجاجي… انظر جيداً إلى اللون في القارورتين.'); } }, { text: 'أعِد التركيب', ghost: true, onClick: () => { plate.visible = true; plate.position.x = 0; resetGas(); } }, { text: 'أسقط الحبر في الكأسين معاً', ghost: true, onClick: () => cups.forEach(drop) }, { text: 'استبدل بماء نقي في الكأسين', ghost: true, onClick: () => { cups.forEach((c) => { c.dropped = false; c.pts = []; c.cloud.count = 0; c.t = 0; }); S.seen.delete('inkAsk'); W.hideInk?.(); } }]);
+        ui.controls.append(sc.el, note('نفّذ بيدك: <b>اسحب اللوح الزجاجي</b> لتخرجه؛ و<b>انقر على القطّارة</b> لتسقط الحبر. والنقاط الصغيرة تمثيل «للجزيئات».'), order.el, btns.el, wq.el);
+        const iq = buttons(['ينتشر في الماء الساخن أسرع', 'ينتشر في الماء البارد أسرع', 'متقاربان'].map((t, j) => ({ text: t, ghost: true, onClick: () => {
+          if (j) return status('انظر مرة أخرى إلى الكأسين: في أيهما انتشر الحبر وصار لونه أكثر تجانساً؟');
           iq.el.hidden = true; W.goal.done('ink');
-          status('对：热水里的墨水很快散开了，冷水里的还聚成一团。<b>温度越高，扩散越快</b>——分子的无规则运动越剧烈。');
+          status('صحيح: انتشر الحبر في الماء الساخن بسرعة، وبقي في الماء البارد متجمعاً. <b>كلما ارتفعت درجة الحرارة كان الانتشار أسرع</b>؛ فالحركة العشوائية للجزيئات أشد.');
         } })));
         iq.el.hidden = true;
         ui.controls.append(iq.el);
-        W = { hideInk: () => { iq.el.hidden = true; }, askInk: () => { iq.el.hidden = false; status('两杯都滴了墨水。比一比：哪一杯里的墨水散得快？'); }, askWrong: () => { wq.el.hidden = false; status('两个瓶子也混合了。可是二氧化氮在上面——这样的混合，能说明分子在运动吗？'); }, status: (m) => ui.status(m), goal: goals(ui, [['gas', '① 抽掉玻璃板，看二氧化氮能不能进入上面的瓶子'], ['wrong', '① 想一想：为什么二氧化氮要放在下面'], ['ink', '② 比较墨水在热水和冷水中扩散的快慢']]) };
-        ui.status('下面的瓶子里是红棕色的二氧化氮，上面是空气，中间隔着玻璃板。<b>把玻璃板往外拖</b>，抽掉它。');
+        W = { hideInk: () => { iq.el.hidden = true; }, askInk: () => { iq.el.hidden = false; status('أُسقط الحبر في الكأسين. قارن: في أيهما ينتشر الحبر أسرع؟'); }, askWrong: () => { wq.el.hidden = false; status('اختلط الغازان في القارورتين أيضاً. لكن ثنائي أكسيد الآزوت في الأعلى؛ فهل يدل هذا الاختلاط على حركة الجزيئات؟'); }, status: (m) => ui.status(m), goal: goals(ui, [['gas', '① أزِل اللوح الزجاجي، وانظر هل يدخل ثنائي أكسيد الآزوت القارورة العليا'], ['wrong', '① فكّر: لماذا نضع ثنائي أكسيد الآزوت في الأسفل'], ['ink', '② قارن سرعة انتشار الحبر في الماء الساخن والبارد']]) };
+        ui.status('في القارورة السفلى ثنائي أكسيد الآزوت البني المحمر، وفي العليا هواء، وبينهما لوح زجاجي. <b>اسحب اللوح الزجاجي نحو الخارج</b>، لتزيله.');
       },
       update(dt) {
         const h = Math.min(dt, 1 / 30);
@@ -143,9 +143,9 @@ export default {
           const tot = N / 2;
           fill[0].material.opacity = (botN / tot) * 0.55; fill[1].material.opacity = (topN / tot) * 0.55;
           const nTop = S.top === 'no2' ? botN : topN;      // 进入原来装空气的那个瓶子的二氧化氮
-          tTop.loc(group, BR + 0.03, YM + BH / 2, 0).text(S.top === 'no2' ? '二氧化氮' : '空气'); tBot.loc(group, BR + 0.03, Y0 + BH / 2, 0).text(S.top === 'no2' ? '空气' : '二氧化氮');
+          tTop.loc(group, BR + 0.03, YM + BH / 2, 0).text(S.top === 'no2' ? 'ثنائي أكسيد الآزوت' : 'هواء'); tBot.loc(group, BR + 0.03, Y0 + BH / 2, 0).text(S.top === 'no2' ? 'هواء' : 'ثنائي أكسيد الآزوت');
           if (S.plate === 0 && S.top === 'no2' && nTop / tot > 0.25 && !S.seen.has('wrongAsk')) { S.seen.add('wrongAsk'); W?.askWrong(); }
-          if (S.plate === 0 && S.top === 'air' && nTop / tot > 0.25 && !S.seen.has('gas')) { S.seen.add('gas'); W?.goal.done('gas'); status('上面的瓶子也变成了红棕色，两个瓶子的颜色越来越均匀——二氧化氮比空气重，却进入了上面的瓶子：这是<b>扩散</b>，说明分子在不停地运动。'); }
+          if (S.plate === 0 && S.top === 'air' && nTop / tot > 0.25 && !S.seen.has('gas')) { S.seen.add('gas'); W?.goal.done('gas'); status('صارت القارورة العليا بنية محمرة أيضاً، ولون القارورتين يزداد تجانساً؛ فثنائي أكسيد الآزوت أثقل من الهواء ومع ذلك دخل القارورة العليا: هذا هو <b>الانتشار</b>، وهو يدل على أن الجزيئات تتحرك باستمرار.'); }
         }
         // ---- ② ----
         if (S.scene === 'ink') {

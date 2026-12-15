@@ -6,19 +6,19 @@ import { note, buttons } from './kit/ui.js';
 
 export default {
   id: 'ripplediffraction',
-  fig: '图3.3-3',
-  title: '观察水波通过狭缝',
-  stampText: '观察',
+  fig: '',
+  title: 'رصد أمواج الماء عبر شق',
+  stampText: 'رصد',
   predict: {
-    q: '保持波长，把宽缝收窄到接近一个波长。缝后的波峰会怎样？',
-    options: ['更明显地向两侧展开', '只能沿原方向前进', '入射波长也变短'],
+    q: 'مع إبقاء طول الموجة، نضيّق الشق العريض حتى يقارب طول موجة واحدة. فكيف تصبح قمم الأمواج خلف الشق؟',
+    options: ['تنتشر نحو الجانبين بوضوح أكبر', 'لا تتقدم إلا بالاتجاه الأصلي', 'يقصر طول الموجة الواردة أيضاً'],
     answer: 0,
   },
   conclusion: {
     page: 77, rect: [63.59, 268.9, 378.51, 332.01],
-    quote: '实验表明，只有缝、孔的宽度或障碍物的尺寸跟波长相差不多，或者比波长更小时，才能观察到明显的衍射 现象。',
-    why: '宽缝中央的波面大致沿原方向传播，缝边也有衍射。缩窄狭缝后，透射波能绕向挡板后面。比较的是传播方向的分布；通过窄缝的总能量也会改变。',
-    src: '课本第 73 页 · 第三章 第3节 波的反射、折射和衍射',
+    quote: 'تبيّن التجربة أنه لا يمكن رصد ظاهرة حيود واضحة إلا عندما يكون عرض الشق أو الثقب أو بُعد العائق مقارباً لطول الموجة، أو أصغر منه.',
+    why: 'سطح الموجة في وسط الشق العريض يتقدم تقريباً بالاتجاه الأصلي، ويحدث حيود عند حافتي الشق أيضاً. وبعد تضييق الشق، تستطيع الموجة النافذة الالتفاف خلف الحاجز. والمقارنة هنا لتوزّع جهات الانتشار؛ والطاقة الكلية العابرة للشق الضيق تتغير أيضاً.',
+    src: 'تجارب إضافية · الاهتزازات والأمواج',
   },
   create(ctx) {
     const tank = new RippleTank(),
@@ -38,30 +38,30 @@ export default {
       group,
       back: leave,
       steps: [
-        { id: 'source', title: '产生平面波', todo: '接通振源，看长直振片拍水。', target: () => rig.knob },
-        { id: 'wide', title: '宽缝波形', todo: '从上方看宽缝后的波峰。' },
-        { id: 'narrow', title: '窄缝波形', todo: '把两块挡板向内推，比较同波长下的波面。' },
+        { id: 'source', title: 'ولّد موجة مستوية', todo: 'شغّل المنبع الاهتزازي، وانظر إلى الصفيحة المهتزة المستقيمة الطويلة تضرب الماء.', target: () => rig.knob },
+        { id: 'wide', title: 'الشكل الموجي عبر الشق العريض', todo: 'انظر من الأعلى إلى قمم الأمواج خلف الشق العريض.' },
+        { id: 'narrow', title: 'الشكل الموجي عبر الشق الضيق', todo: 'ادفع الحاجزين نحو الداخل، وقارن سطوح الأمواج عند طول الموجة نفسه.' },
       ],
     });
     const gap = () => tank.right - tank.left;
     const regime = () => (gap() >= 3 * WAVELENGTH ? 'wide' : gap() > DX && gap() <= WAVELENGTH ? 'narrow' : null);
     function guide() {
-      if (bar.finished) return bar.say('已留下两次波形。窄缝后波峰向两侧弯开，振源一侧的波长仍为 3.2 cm。');
-      if (!on) return bar.say('按槽后振源上的红开关，观察直波峰向两块挡板传播。');
-      if (age < 1.7) return bar.say('看波峰从振片传到缝口，再传向挡板后面。');
-      if (gap() <= DX) return bar.say('两块挡板已经合拢。向外拖开一块，让水波能通过。');
+      if (bar.finished) return bar.say('حُفظ شكلان موجيان. خلف الشق الضيق تنحني قمم الأمواج نحو الجانبين، وطول الموجة في جهة المنبع ما زال \u20663.2 cm\u2069.');
+      if (!on) return bar.say('اضغط المفتاح الأحمر على المنبع الاهتزازي خلف الحوض، وارصد قمم الأمواج المستقيمة تنتشر نحو الحاجزين.');
+      if (age < 1.7) return bar.say('انظر إلى قمم الأمواج تنتقل من الصفيحة المهتزة إلى فوهة الشق، ثم إلى ما خلف الحاجزين.');
+      if (gap() <= DX) return bar.say('الحاجزان منطبقان. اسحب أحدهما نحو الخارج، لتستطيع أمواج الماء العبور.');
       const kind = regime();
       if (!kind || saved.has(kind))
         return bar.say(
           saved.has('wide')
-            ? '向内拖两块挡板的圆柄，把缝收窄到一个波长以内（3.2 cm）。'
-            : '向外拖挡板，让缝宽超过三个波长，再看通过缝的波形。',
+            ? 'اسحب المقبضين الدائريين للحاجزين نحو الداخل، لتضيّق الشق إلى أقل من طول موجة واحدة \u2066(3.2 cm)\u2069.'
+            : 'اسحب الحاجز نحو الخارج، ليتجاوز عرض الشق ثلاثة أطوال موجية، ثم انظر إلى الشكل الموجي العابر للشق.',
         );
-      if (!near) return bar.say('点缝后的水面，从上方近看这一组波纹。');
+      if (!near) return bar.say('انقر على سطح الماء خلف الشق، واقترب من الأعلى من هذه المجموعة من التموجات.');
       return bar.say(
         kind === 'wide'
-          ? '在宽缝正前方，点已传播开的波纹，留作对照。'
-          : '看波峰怎样绕到挡板后面，在缝口斜前方点弯开的波纹。',
+          ? 'أمام الشق العريض مباشرة، انقر على التموجات التي انتشرت، لتحفظها للمقارنة.'
+          : 'انظر كيف تلتف قمم الأمواج خلف الحاجزين، وانقر على التموجات المنحنية أمام فوهة الشق مائلاً.',
       );
     }
     function leave() {
@@ -86,16 +86,16 @@ export default {
       const beyond = p.z - WALL_Z,
         offset = Math.max(tank.left - p.x, p.x - tank.right);
       if (beyond < 0.036 || (kind === 'wide' ? offset > -0.005 : offset < 0.012))
-        return bar.say(kind === 'wide' ? '顺着宽缝往前看，点缝正前方的波峰。' : '点缝口两侧、挡板后面的弯曲波纹。');
+        return bar.say(kind === 'wide' ? 'تتبّع الأمواج أمام الشق العريض، وانقر على قمة موجة أمام الشق مباشرة.' : 'انقر على التموجات المنحنية على جانبي فوهة الشق خلف الحاجزين.');
       const col = clamp(Math.round((p.x + TANK_W / 2) / DX), 0, NX - 1),
         row = clamp(Math.round((p.z + TANK_D / 2) / DX), 0, NZ - 1);
       let amplitude = 0;
       for (let z = Math.max(0, row - 4); z <= Math.min(NZ - 1, row + 4); z++)
         for (let x = Math.max(0, col - 4); x <= Math.min(NX - 1, col + 4); x++)
           amplitude = Math.max(amplitude, Math.abs(tank.surface[z * NX + x]));
-      if (amplitude < 0.06) return bar.say('这里的波纹还很弱，沿着看得见的波纹往缝口方向找。');
+      if (amplitude < 0.06) return bar.say('التموجات هنا ما زالت ضعيفة، فتتبّع التموجات المرئية نحو فوهة الشق.');
       const caption = document.createElement('figcaption');
-      caption.textContent = (kind === 'wide' ? '宽缝' : '窄缝') + ' ' + (gap() * 100).toFixed(1) + ' cm · 波长 3.2 cm';
+      caption.textContent = (kind === 'wide' ? 'شق عريض' : 'شق ضيق') + ' \u2066' + (gap() * 100).toFixed(1) + ' cm⁩ · طول الموجة ⁦3.2 cm⁩';
       const figure = document.createElement('figure');
       figure.append(rig.snapshot(p.x, p.z), caption);
       photos.append(figure);
@@ -117,7 +117,7 @@ export default {
           obj: b,
           plane: 'xz',
           offset: 0.033,
-          hint: '沿槽宽左右移动挡板',
+          hint: 'حرّك الحاجز يميناً ويساراً على امتداد عرض الحوض',
           onStart() {
             origin = s < 0 ? tank.left : tank.right;
           },
@@ -139,7 +139,7 @@ export default {
           obj: rig.water,
           plane: 'xz',
           offset: WATER,
-          hint: '近看缝后波纹',
+          hint: 'اقترب من التموجات خلف الشق',
           onStart(p) {
             point = p?.clone();
           },
@@ -148,7 +148,7 @@ export default {
           },
         },
       ],
-      { highlight: true, taps: [rig.knob, rig.drive].map((obj) => ({ obj, hint: '开关振源', onTap: toggle })) },
+      { highlight: true, taps: [rig.knob, rig.drive].map((obj) => ({ obj, hint: 'شغّل المنبع الاهتزازي أو أطفئه', onTap: toggle })) },
     );
     function reset() {
       if (near) leave();
@@ -182,9 +182,9 @@ export default {
         panel.data.append(photos);
         panel.notes.append(
           note(
-            '振片频率保持 5 Hz，模型中的水波速度为 0.16 m/s。波峰间距约 3.2 cm，槽旁刻度的数字以厘米为单位。暗明纹表示水面起伏。点水面留下的两次波形可在笔记本对照。',
+            'تواتر الصفيحة المهتزة ثابت \u20665 Hz\u2069، وسرعة أمواج الماء في النموذج \u20660.16 m/s\u2069. والمسافة بين القمم نحو \u20663.2 cm\u2069، والأرقام على تدريج جانب الحوض بالسنتيمتر. والأهداب المضيئة والمظلمة تمثل تموج سطح الماء. والشكلان الموجيان اللذان تحفظهما بالنقر على سطح الماء يمكن مقارنتهما في الدفتر.',
           ),
-          buttons([{ text: '全部重做', onClick: reset }]).el,
+          buttons([{ text: 'أعِد كل شيء', onClick: reset }]).el,
         );
         guide();
       },

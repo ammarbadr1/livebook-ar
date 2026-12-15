@@ -26,7 +26,7 @@ export function waxMotionRig() {
     parent.add(mesh);
     return mesh;
   }
-  label('固定背景 · 辅助位置记录', 0.04, 0.485, 0.3, 0.024);
+  label('خلفية ثابتة · تسجيل مساعد للمواضع', 0.04, 0.485, 0.3, 0.024);
   // 背景格只用于观察分运动；尺读数标在固定尺上，不跟随管移动。
   const vertices = [];
   for (let x = -0.3; x <= 0.401; x += 0.04) vertices.push(x, 0.045, -0.048, x, 0.445, -0.048);

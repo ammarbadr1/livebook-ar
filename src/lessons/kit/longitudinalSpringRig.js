@@ -34,10 +34,10 @@ export function longitudinalSpringRig(model) {
   for (const z of [-0.052, 0.052]) {
     block(group, 0.001, 0.0004, 0.025, referenceX, surfaceY + 0.0002, z, 0xb46550);
   }
-  label('红圈原位置', referenceX, 0.084, 0.1);
+  label('الموضع الأصلي للحلقة الحمراء', referenceX, 0.084, 0.1);
   block(group, 0.001, 0.0004, 0.028, left - 0.031, surfaceY + 0.0002, 0.05, 0x658479);
-  label('手的起点', left - 0.031, 0.084, 0.078);
-  label('自由末端', left + p.length * scale, 0.084, 0.085);
+  label('نقطة بداية اليد', left - 0.031, 0.084, 0.078);
+  label('الطرف الحر', left + p.length * scale, 0.084, 0.085);
 
   const hand = new THREE.Group();
   group.add(hand);

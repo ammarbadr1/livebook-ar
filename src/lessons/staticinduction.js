@@ -5,20 +5,20 @@ import { lessonBar } from './kit/lessonbar.js';
 import { note, buttons, table, seg } from './kit/ui.js';
 export default {
   id: 'staticinduction',
-  fig: '图9.1-3',
-  title: '观察静电感应',
-  stampText: '观察',
+  fig: '',
+  title: 'رصد التأثير الكهربائي الساكن',
+  stampText: 'رصد',
   predict: {
-    q: '带电体没有碰到导体。分开两导体后移走它，两导体还会带电吗？',
-    options: ['要看先分开还是先移走', '不会，没有接触', '一定会'],
+    q: 'الجسم المشحون لم يلمس الناقلين. إذا فصلنا الناقلين ثم أبعدناه، فهل يبقى الناقلان مشحونين؟',
+    options: ['يتعلق الأمر بأيهما يسبق: الفصل أم الإبعاد', 'لا، فلم يحدث تماس', 'حتماً'],
     answer: 0,
-    hint: '试着交换这两个动作的先后。',
+    hint: 'جرّب تبديل ترتيب هاتين العمليتين.',
   },
   conclusion: {
     page: 8, rect: [216.5, 468.1, 531.42, 531.21],
-    quote: '静电感应过程中导体中的自由电荷只是从导体的一部分转移到另一部分。也就是说，无论是摩擦起电还是感应起电都没有创造电荷，只是电荷的分布发生了变化。',
-    why: '正带电体靠近时，电子趋向近端。先分开两导体，再移远带电体，各自保留异号净电荷；先移远再分开，则不能用这个过程留下明显的净电荷。重新接触后电荷重新分布。箔片张开本身不能判断电荷正负。',
-    src: '课本第 4 页 · 第九章 第1节 电荷',
+    quote: 'في التأثير الكهربائي الساكن تنتقل الشحنات الحرة في الناقل من جزء منه إلى جزء آخر فقط. أي أن الشحن بالدلك والشحن بالتأثير كليهما لا يخلقان شحنة، بل يتغير توزيع الشحنات فقط.',
+    why: 'عند تقريب جسم مشحون بشحنة موجبة، تتجه الإلكترونات نحو الطرف القريب. فإذا فصلنا الناقلين أولاً، ثم أبعدنا الجسم المشحون، احتفظ كل منهما بشحنة صافية مخالفة؛ وإذا أبعدناه أولاً ثم فصلناهما، فلا تبقى بهذه العملية شحنة صافية واضحة. وعند إعادة التلامس يُعاد توزيع الشحنات. وانفراج الورقتين وحده لا يحدد نوع الشحنة.',
+    src: 'تجارب إضافية · الكهرباء',
   },
   create(ctx) {
     const model = new StaticInduction(),
@@ -40,32 +40,32 @@ export default {
       steps: [
         {
           id: 'near',
-          title: '靠近',
-          todo: '拖 C 的绝缘柄，让带正电的球靠近 A，观察两片金属箔。',
+          title: 'قرّب',
+          todo: 'اسحب المقبض العازل لـ C، لتقترب الكرة المشحونة بشحنة موجبة من A، وارصد الورقتين المعدنيتين.',
           target: () => rig.source,
         },
         {
           id: 'split',
-          title: '分开导体',
-          todo: 'C 留在近处，握 B 的绝缘柱向右拖，分开 A、B。',
+          title: 'افصل الناقلين',
+          todo: 'اترك C قريبة، وأمسك العمود العازل لـ B واسحبه نحو اليمين، لتفصل A عن B.',
           target: () => rig.conductors[1].handle,
         },
         {
           id: 'away',
-          title: '移远 C',
-          todo: '保持 A、B 分开，将 C 拖回前方“放远处”，观察金属箔。',
+          title: 'أبعد C',
+          todo: 'أبقِ A وB منفصلين، واسحب C عائداً إلى «ضع C بعيداً» في الأمام، وارصد الورقتين.',
           target: () => rig.source,
         },
         {
           id: 'join',
-          title: '重新接触',
-          todo: '握绝缘柱，让 A、B 的金属端面重新接触。',
+          title: 'أعِد التلامس',
+          todo: 'أمسك العمود العازل، واجعل الوجهين المعدنيين لـ A وB يتلامسان من جديد.',
           target: () => rig.conductors[1].handle,
         },
         {
           id: 'compare',
-          title: '交换顺序',
-          todo: '再靠近 C；这次先移远 C，再分开 A、B，比较结果。',
+          title: 'بدّل الترتيب',
+          todo: 'قرّب C مرة أخرى؛ وهذه المرة أبعد C أولاً، ثم افصل A وB، وقارن النتيجة.',
           target: () => (reverseAway ? rig.conductors[1].handle : rig.source),
         },
       ],
@@ -77,38 +77,38 @@ export default {
     };
     function guide() {
       if (bar.finished)
-        return bar.say('两种顺序已比较。两片箔都张开，不代表两导体带同种电荷；可在笔记本打开净电荷示意。');
+        return bar.say('قُورن الترتيبان. انفراج الورقتين كلتيهما لا يعني أن الناقلين يحملان شحنة من نوع واحد؛ ويمكنك فتح تمثيل الشحنة الصافية في الدفتر.');
       if (bar.current === 'near' && !model.connected)
-        return bar.say('先握绝缘柱，让 A、B 金属端面接触，再把 C 靠近 A。');
+        return bar.say('أمسك العمود العازل أولاً، واجعل الوجهين المعدنيين لـ A وB يتلامسان، ثم قرّب C من A.');
       if (bar.current === 'split' && !model.connected)
-        return bar.say('这次分开时 C 不够近。先让 A、B 重新接触，把 C 靠近，再分开。');
+        return bar.say('لم تكن C قريبة بما يكفي عند الفصل هذه المرة. اجعل A وB يتلامسان من جديد، وقرّب C، ثم افصلهما.');
       if (bar.current === 'away' && model.connected)
-        return bar.say('A、B 现在仍接触。保持 C 在近处，先握绝缘柱把它们分开。');
-      if (bar.current === 'near') return bar.say('握 C 左侧的绝缘柄，把正带电球拖到 A 左端附近；不用碰到金属。');
+        return bar.say('A وB ما زالا متلامسين. أبقِ C قريبة، وأمسك العمود العازل وافصلهما أولاً.');
+      if (bar.current === 'near') return bar.say('أمسك المقبض العازل على يسار C، واسحب الكرة المشحونة بشحنة موجبة إلى قرب الطرف الأيسر لـ A؛ ولا حاجة إلى لمس المعدن.');
       if (bar.current === 'split')
-        return bar.say(close() ? '保持 C 在近处，握 B 的绝缘柱向右分开。' : '先把 C 移回 A 近处，再分开 A、B。');
+        return bar.say(close() ? 'أبقِ C قريبة، وأمسك العمود العازل لـ B وافصله نحو اليمين.' : 'أعِد C أولاً إلى قرب A، ثم افصل A وB.');
       if (bar.current === 'away')
         return bar.say(
           splitCharge
-            ? 'A、B 已分开。把 C 拖回前方“放远处”，留意箔片是否合拢。'
-            : '先让 A、B 接触，保持 C 在近处再分开；刚才的操作没有留下足够净电荷。',
+            ? 'انفصل A وB. اسحب C عائداً إلى «ضع C بعيداً» في الأمام، وانتبه هل تنطبق الورقتان.'
+            : 'اجعل A وB يتلامسان أولاً، وأبقِ C قريبة ثم افصلهما؛ فالعملية السابقة لم تترك شحنة صافية كافية.',
         );
-      if (bar.current === 'join') return bar.say('C 留在远处。握 B 的绝缘柱向左拖，使金属端面接触，观察箔片。');
-      if (!model.connected) return bar.say('先让 A、B 重新接触，再靠近 C；这次保持接触，先移远 C，最后才分开。');
+      if (bar.current === 'join') return bar.say('C باقية بعيدة. أمسك العمود العازل لـ B واسحبه نحو اليسار، ليتلامس الوجهان المعدنيان، وارصد الورقتين.');
+      if (!model.connected) return bar.say('اجعل A وB يتلامسان من جديد أولاً، ثم قرّب C؛ وهذه المرة أبقهما متلامسين، وأبعد C أولاً، وأخيراً افصلهما.');
       return bar.say(
         reverseAway
-          ? '这次已先移远 C。再握绝缘柱分开 A、B，与上一次比较。'
+          ? 'أبعدت C أولاً هذه المرة. أمسك الآن العمود العازل وافصل A وB، وقارن بالمرة السابقة.'
           : reverseNear
-            ? '保持两导体接触，先把 C 移到远处。'
-            : '两导体接触时，再把 C 靠近 A；随后先移远 C，再分开导体。',
+            ? 'أبقِ الناقلين متلامسين، وانقل C أولاً إلى البعيد.'
+            : 'عندما يتلامس الناقلان، قرّب C من A مرة أخرى؛ ثم أبعد C أولاً، ثم افصل الناقلين.',
       );
     }
     function record(action) {
       if (!rows) return;
       const state = model.net.map((q) =>
-        Math.abs(q) < 0.015 ? '净电荷接近零' : q < 0 ? '净负（示意）' : '净正（示意）',
+        Math.abs(q) < 0.015 ? 'الشحنة الصافية قريبة من الصفر' : q < 0 ? 'صافية سالبة (توضيحي)' : 'صافية موجبة (توضيحي)',
       );
-      rows.add([action, model.connected ? '接触' : '分开', far() ? '远处' : close() ? '近处' : '移动中', ...state]);
+      rows.add([action, model.connected ? 'متلامسان' : 'منفصلان', far() ? 'بعيدة' : close() ? 'قريبة' : 'تتحرك', ...state]);
       rows.el.hidden = false;
     }
     function sourceChanged() {
@@ -149,7 +149,7 @@ export default {
           plane: 'xz',
           offset: 0.13,
           keepOffset: true,
-          hint: '握绝缘柄拖动 C：靠近或移远，不接触金属',
+          hint: 'أمسك المقبض العازل واسحب C: قرّبها أو أبعدها، دون لمس المعدن',
           onStart: enter,
           onDrag(p) {
             const x = clamp(p.x, -0.31, model.centers[0] - 0.085),
@@ -158,7 +158,7 @@ export default {
             sourceChanged();
           },
           onEnd() {
-            record('移动 C');
+            record('حرّك C');
           },
         },
         ...rig.conductors.map((p, i) => ({
@@ -167,7 +167,7 @@ export default {
           plane: 'xz',
           offset: 0.06,
           keepOffset: true,
-          hint: '握绝缘柱左右拖动，分开或接触金属导体',
+          hint: 'أمسك العمود العازل واسحبه يميناً ويساراً، لتفصل الناقلين المعدنيين أو تجعلهما يتلامسان',
           onStart() {
             enter();
             dragStart = { x: model.centers[i], connected: model.connected };
@@ -191,7 +191,7 @@ export default {
             conductorChanged(was);
           },
           onEnd() {
-            if (dragStart && Math.abs(dragStart.x - model.centers[i]) > 0.001) record('移动 ' + (i ? 'B' : 'A'));
+            if (dragStart && Math.abs(dragStart.x - model.centers[i]) > 0.001) record('حرّك ' + (i ? 'B' : 'A'));
             dragStart = null;
           },
         })),
@@ -199,8 +199,8 @@ export default {
       {
         highlight: true,
         taps: [
-          { obj: rig.conductors[0].body, hint: '近看原来的两片金属箔', onTap: inspect },
-          { obj: rig.conductors[1].body, hint: '近看原来的两片金属箔', onTap: inspect },
+          { obj: rig.conductors[0].body, hint: 'اقترب من الورقتين المعدنيتين الأصليتين', onTap: inspect },
+          { obj: rig.conductors[1].body, hint: 'اقترب من الورقتين المعدنيتين الأصليتين', onTap: inspect },
         ],
       },
     );
@@ -226,22 +226,22 @@ export default {
       mount(panel) {
         ui = panel;
         bar.attach(ui);
-        rows = table(['操作', 'A/B', 'C位置', 'A', 'B']);
+        rows = table(['العملية', 'A/B', 'موضع C', 'A', 'B']);
         rows.el.hidden = true;
         ui.data.append(rows.el);
         ui.notes.append(
           note(
-            '带电体 C 已预先带正电，A、B 由绝缘柱支持。拖 C 的柄移动带电球；拖支柱分开或接触导体，点金属柱可近看箔片。',
+            'الجسم المشحون C مشحون مسبقاً بشحنة موجبة، وA وB محمولان على عمودين عازلين. اسحب مقبض C لتحرّك الكرة المشحونة؛ واسحب العمودين لتفصل الناقلين أو تجعلهما يتلامسان، وانقر على العمود المعدني لتقترب من الورقتين.',
           ),
-          (signControl = seg('辅助示意', ['隐藏', '净电荷'], (_, i) => {
+          (signControl = seg('تمثيل مساعد', ['أخفِ', 'الشحنة الصافية'], (_, i) => {
             showSigns = !!i;
           })).el,
           buttons([
-            { text: '近看箔片', onClick: inspect },
-            { text: '全部重做', onClick: reset },
+            { text: 'اقترب من الورقتين', onClick: inspect },
+            { text: 'أعِد كل شيء', onClick: reset },
           ]).el,
           note(
-            '电荷符号不可直接看见，记录中的正负是模型辅助。导体采用离散等势近似；箔片张角为定性放大，不是电荷量读数。带电体在远处仍有微弱影响，“接近零”不等于严格为零。',
+            'علامات الشحنة لا تُرى مباشرة، والإشارتان الموجبة والسالبة في السجل مساعدة من النموذج. ويُعامل الناقل بتقريب تساوي الكمون المتقطع؛ وزاوية انفراج الورقتين مكبّرة نوعياً، وليست قراءة لكمية الشحنة. والجسم المشحون في البعيد يبقى له أثر ضعيف، و«قريبة من الصفر» لا تعني صفراً تماماً.',
           ),
         );
         guide();

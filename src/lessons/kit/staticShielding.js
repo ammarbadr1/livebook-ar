@@ -36,9 +36,9 @@ function farPair(a, b) {
 }
 
 export function wireElement(a, b) {
-  if (!finiteVector(a) || !finiteVector(b)) throw new RangeError('导线端点必须是有限三维坐标');
+  if (!finiteVector(a) || !finiteVector(b)) throw new RangeError('يجب أن تكون نهايتا السلك إحداثيات ثلاثية الأبعاد منتهية');
   const length = Math.hypot(...a.map((v, i) => b[i] - v));
-  if (length < 1e-8) throw new RangeError('导线段必须有长度');
+  if (length < 1e-8) throw new RangeError('يجب أن يكون لقطعة السلك طول');
   const direction = a.map((v, i) => (b[i] - v) / length);
   return {
     a: [...a],
@@ -139,7 +139,7 @@ function cholesky(matrix) {
       let s = L[i][j];
       for (let k = 0; k < j; k++) s -= L[i][k] * L[j][k];
       if (i === j) {
-        if (s <= 0 || !Number.isFinite(s)) throw new Error('静电能量矩阵不是正定的');
+        if (s <= 0 || !Number.isFinite(s)) throw new Error('مصفوفة الطاقة الكهربائية الساكنة ليست موجبة التحديد');
         L[i][j] = Math.sqrt(s);
       } else L[i][j] = s / L[j][j];
     }
@@ -182,7 +182,7 @@ export function shieldingCage({
     ![width, height, depth, baseY].every(Number.isFinite) ||
     Math.min(width, height, depth) <= 0
   )
-    throw new RangeError('网罩尺寸和网格必须有效');
+    throw new RangeError('يجب أن تكون أبعاد القفص الشبكي وشبكته صالحة');
   const wires = [],
     seen = new Set();
   function add(a, b) {
@@ -218,13 +218,13 @@ export function shieldingCage({
 }
 export function shieldingScope(angles = [0.01, 0.01], leafSegments = 4) {
   if (!Number.isInteger(leafSegments) || leafSegments < 1 || leafSegments > 8)
-    throw new RangeError('箔片数值分段必须在1至8之间');
+    throw new RangeError('يجب أن يكون عدد أجزاء الورقة بين 1 و8');
   if (
     !Array.isArray(angles) ||
     angles.length !== 2 ||
     !angles.every((a) => Number.isFinite(a) && a >= 0 && a <= Math.PI / 2)
   )
-    throw new RangeError('两片箔的角度必须处于0至90度');
+    throw new RangeError('يجب أن تكون زاويتا الورقتين بين 0 و90 درجة');
   const elements = [sphereElement([0, 0.17, 0], 0.009)];
   for (let j = 0; j < 4; j++)
     elements.push(wireElement([0, 0.161 - j * 0.01525, 0], [0, 0.161 - (j + 1) * 0.01525, 0]));
@@ -274,7 +274,7 @@ function conductorsTouch(a, b, radius) {
 
 export class ShieldingElectrostatics {
   constructor({ wireRadius = 0.001, cage = {}, leafSegments = 4 } = {}) {
-    if (!Number.isFinite(wireRadius) || wireRadius <= 0 || wireRadius > 0.006) throw new RangeError('网线半径必须有效');
+    if (!Number.isFinite(wireRadius) || wireRadius <= 0 || wireRadius > 0.006) throw new RangeError('يجب أن يكون نصف قطر سلك الشبكة صالحاً');
     this.wireRadius = wireRadius;
     shieldingScope([0, 0], leafSegments);
     this.leafSegments = leafSegments;
@@ -309,7 +309,7 @@ export class ShieldingElectrostatics {
       cageAngle < 0 ||
       cageAngle > Math.PI / 2
     )
-      throw new RangeError('位置和电荷必须有限');
+      throw new RangeError('يجب أن يكون الموضع والشحنة منتهيين');
     const radius = this.wireRadius,
       E = shieldingScope(angles, this.leafSegments),
       m = E.length;
@@ -322,18 +322,18 @@ export class ShieldingElectrostatics {
     const cache = this._pose,
       C = cache.C;
     for (const e of E)
-      for (const c of C) if (conductorsTouch(c, e, radius)) throw new RangeError('网罩不能接触或穿过验电器金属');
+      for (const c of C) if (conductorsTouch(c, e, radius)) throw new RangeError('لا يجوز أن يلمس القفص الشبكي معدن الكشّاف أو يخترقه');
     for (const element of [...C, ...E]) {
       const delta = source.map((v, i) => v - element.a[i]);
       const along = element.radius ? 0 : Math.max(0, Math.min(element.length, dot(delta, element.direction)));
       const distance = Math.hypot(...delta.map((v, i) => v - (element.radius ? 0 : along * element.direction[i])));
       if (distance < SHIELDING_SOURCE_RADIUS + (element.radius || radius))
-        throw new RangeError('外部球不能接触或进入导体');
+        throw new RangeError('لا يجوز أن تلمس الكرة الخارجية الناقل أو تدخله');
     }
     const external = (e) =>
       e.nodes.reduce((s, n) => {
         const d = Math.hypot(...n.point.map((v, i) => v - source[i]));
-        if (d < 0.02) throw new RangeError('外部球不能接触或进入导体');
+        if (d < 0.02) throw new RangeError('لا يجوز أن تلمس الكرة الخارجية الناقل أو تدخله');
         return s + (n.weight * sourceCharge) / d;
       }, 0);
     const sourceKey = [...source, sourceCharge].join(',');
@@ -388,10 +388,10 @@ export class ShieldingElectrostatics {
     };
   }
   fieldAt(point, state, { skipScope = -1 } = {}) {
-    if (!finiteVector(point)) throw new RangeError('场点必须是有限坐标');
+    if (!finiteVector(point)) throw new RangeError('يجب أن تكون نقطة الحقل إحداثيات منتهية');
     const r = point.map((v, i) => v - state.source[i]),
       distance = Math.hypot(...r);
-    if (distance < 1e-9) throw new RangeError('不能在外部点源上取场');
+    if (distance < 1e-9) throw new RangeError('لا يمكن أخذ الحقل عند المنبع النقطي الخارجي');
     const field = r.map((v) => (state.sourceCharge * v) / distance ** 3);
     for (const [elements, charges] of [
       [state.cage, state.cageCharges],
@@ -406,7 +406,7 @@ export class ShieldingElectrostatics {
     return field.map((v) => v * COULOMB);
   }
   leafTorque(state, index) {
-    if (index !== 0 && index !== 1) throw new RangeError('只存在左右两片箔');
+    if (index !== 0 && index !== 1) throw new RangeError('توجد فقط ورقتان يسرى ويمنى');
     const side = index ? 1 : -1,
       angle = state.angles[index],
       source = { center: state.source, radius: SHIELDING_SOURCE_RADIUS };
@@ -477,7 +477,7 @@ export class ShieldingExperiment {
     damping = SHIELDING_LEAF.damping,
   } = {}) {
     if (!Number.isFinite(step) || step <= 0 || step > 1 / 60 || !Number.isFinite(damping) || damping < 0)
-      throw new RangeError('时间步和箔片阻尼必须有效');
+      throw new RangeError('يجب أن تكون خطوة الزمن وتخامد الورقتين صالحين');
     this.electrostatics = electrostatics;
     this.step = step;
     this.damping = damping;
@@ -524,7 +524,7 @@ export class ShieldingExperiment {
   }
   move(key, position) {
     if (key === 'cageAngle' ? !Number.isFinite(position) : !finiteVector(position))
-      throw new RangeError('移动目标必须是有限三维坐标');
+      throw new RangeError('يجب أن يكون هدف الحركة إحداثيات ثلاثية الأبعاد منتهية');
     const old = this.electrical;
     const next = this.electrostatics.solve({
       cageOffset: this.cageOffset,
@@ -563,7 +563,7 @@ export class ShieldingExperiment {
     );
   }
   advance(dt) {
-    if (!Number.isFinite(dt) || dt < 0) throw new RangeError('时间增量必须有限且非负');
+    if (!Number.isFinite(dt) || dt < 0) throw new RangeError('يجب أن تكون زيادة الزمن منتهية وغير سالبة');
     this.remainder += dt;
     const p = SHIELDING_LEAF;
     // At fixed source/cage positions, electrical + gravitational + kinetic
@@ -618,7 +618,7 @@ export class ShieldingExperiment {
       const error = Math.abs(this.energy(angles, velocities, electrical) + heat - before);
       const tolerance = 1e-14 + 0.002 * heat;
       if (error > tolerance) {
-        if (h < this.step / 4096) throw new Error('箔片积分未收敛');
+        if (h < this.step / 4096) throw new Error('لم يتقارب تكامل الورقتين');
         this.nextStep = h / 2;
         continue;
       }

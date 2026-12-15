@@ -5,15 +5,15 @@ import { draggable, clamp } from './kit/interact.js';
 import { qaFlow } from './kit/chemlesson.js';
 import { buttons, h, table } from './kit/ui.js';
 
-const goal = '探究闭合线圈 B 在什么条件下会产生感应电流。';
+const goal = 'استقصِ في أي الشروط يتولد تيار متحرض في الوشيعة المغلقة B.';
 const conditions = new Map([
-  ['close', '闭合瞬间'], ['open', '断开瞬间'],
-  ['steady', '闭合·保持不动'], ['fast', '闭合·快移滑片'],
+  ['close', 'لحظة الإغلاق'], ['open', 'لحظة الفتح'],
+  ['steady', 'مغلقة · ثبات'], ['fast', 'مغلقة · تحريك سريع للزالقة'],
 ]);
-const conclusionQuote = '以上实验及其他事实表明：当穿过闭合导体回路的磁通量发生变化时，闭合导体回路中就产生感应电流。这就是产生感应电流的条件。';
+const conclusionQuote = 'تبيّن التجارب السابقة ووقائع أخرى أنه: عندما يتغير التدفق المغناطيسي عبر دارة ناقلة مغلقة، يتولد في الدارة الناقلة المغلقة تيار متحرض. وهذا هو شرط توليد التيار المتحرض.';
 const scaleLimit = 0.7;
-const limitText = '到示意刻度上限';
-const retrySlide = '沿同一段向一个方向匀速拖动，再比较快慢。';
+const limitText = 'وصل إلى الحد الأعلى للتدريج التوضيحي';
+const retrySlide = 'اسحب على الجزء نفسه نحو جهة واحدة بانتظام، ثم قارن السرعة.';
 
 // 在相等的路段上比较用时。让手在起点等多久、松手后等多久，都不算滑动时间。
 function slideMotion(points, pressedAt) {
@@ -41,18 +41,18 @@ function slideMotion(points, pressedAt) {
     if (ratio < 0.4 || ratio > 2.2) return {};
     last = crossing;
   }
-  return { speed: rate > 50 ? '快移' : '慢移', rate, comparable: points.length >= 3 };
+  return { speed: rate > 50 ? 'تحريك سريع' : 'تحريك بطيء', rate, comparable: points.length >= 3 };
 }
-const miss = '横柄没到另一端，线圈沿导杆回到原位。拖到顶端或底端再松手。';
-const overlap = '表针还在摆动，两次操作的偏转叠在了一起。等回零后再单独试一次。';
-const inference = '表针偏转的几次，穿过 B 的磁通量有什么共同特点？';
+const miss = 'الذراع الأفقية لم تصل إلى الطرف الآخر، فعادت الوشيعة على امتداد الساق إلى موضعها. اسحبها إلى أعلى الساق أو أسفلها ثم أفلت.';
+const overlap = 'المؤشر ما زال يتأرجح، فتراكب انحرافا العمليتين. انتظر حتى يعود إلى الصفر ثم جرّب مرة واحدة منفصلة.';
+const inference = 'في المرات التي انحرف فيها المؤشر، ما الصفة المشتركة للتدفق المغناطيسي عبر B؟';
 const visibleAngle = 0.018;
 const coilPoint = y => new THREE.Vector3(COIL_CENTER[0], y, COIL_CENTER[1]);
 
 // 留下本轮实际画过的最大偏角，便于针回零后比较同一段路快移、慢移的结果。
 function needleMark(angle) {
   const degrees = (angle * 180 / Math.PI).toFixed(1);
-  const reading = Math.abs(angle) < visibleAngle ? '不明显' : angle < 0 ? '左偏' : '右偏';
+  const reading = Math.abs(angle) < visibleAngle ? 'غير واضح' : angle < 0 ? 'انحراف نحو اليسار' : 'انحراف نحو اليمين';
   return '<span style="white-space:nowrap"><svg width="30" height="22" viewBox="0 0 32 22" aria-hidden="true" style="vertical-align:middle">' +
     '<path d="M4 8 Q16 -2 28 8 M16 3v3" fill="none" stroke="#8b8577"/>' +
     '<path d="M16 20V4" fill="none" stroke="#bb4438" stroke-width="2" transform="rotate(' + degrees + ' 16 20)"/></svg>' + reading + '</span>';
@@ -60,18 +60,18 @@ function needleMark(angle) {
 
 export default {
   id: 'mutualinduction',
-  fig: '图13.3-3',
-  title: '探究感应电流产生的条件',
-  stampText: '实验',
+  fig: '',
+  title: 'استقصاء شروط توليد التيار المتحرض',
+  stampText: 'تجربة',
   predict: {
-    q: '线圈 A 接电源，套在它外面的 B 接电流表。合上开关，保持线圈和滑片不动，表针会怎样？',
-    options: ['偏一下，又回到零位', '一直偏在一侧', '始终不偏转'],
+    q: 'الوشيعة A موصولة بالمولّد، والوشيعة B التي تحيط بها موصولة بمقياس التيار. إذا أغلقنا القاطعة، وأبقينا الوشيعتين والزالقة ثابتة، فكيف يتصرف المؤشر؟',
+    options: ['ينحرف قليلاً، ثم يعود إلى الصفر', 'يبقى منحرفاً إلى جهة واحدة', 'لا ينحرف أبداً'],
     answer: 0,
   },
   conclusion: {
     page: 120, rect: [216.49, 182.07, 531.55, 245.23],
     quote: conclusionQuote,
-    src: '课本第 116 页 · 第十三章 第3节 电磁感应现象及应用',
+    src: 'تجارب إضافية · الكهرباء والمغناطيسية',
   },
   create(ctx) {
     const rig = mutualInductionRig(), root = new THREE.Group();
@@ -80,7 +80,7 @@ export default {
     const maxLinkage = model.M * model.voltage / model.primaryR;
     const flux = () => model.M * model.observe().i1 / maxLinkage;
     const angle = () => clamp(model.observe().meter / 0.000044, -1, 1) * scaleLimit;
-    const rows = table(['操作条件', 'B 中磁感线', '最大偏转']);
+    const rows = table(['شروط العملية', 'خطوط الحقل في B', 'أكبر انحراف']);
     const sheet = rows.el.querySelector('table');
     sheet.style.cssText = 'width:100%;table-layout:fixed';
     rows.el.style.cssText = 'max-height:min(32vh,280px);overflow:auto';
@@ -91,13 +91,13 @@ export default {
     const observed = new Set();
     const feedback = h('p', { class: 'status', 'aria-live': 'polite' });
     const writing = h('textarea', { rows: 2, 'aria-label': inference, style: 'width:100%;box-sizing:border-box;font:inherit' });
-    const thinking = h('details', { class: 'how-to' }, h('summary', {}, '写下我的归纳（选做）'), h('label', {}, inference, writing));
+    const thinking = h('details', { class: 'how-to' }, h('summary', {}, 'اكتب تعميمي (اختياري)'), h('label', {}, inference, writing));
     const myWords = h('p', { class: 'why' });
     writing.addEventListener('input', () => {
       myWords.hidden = !writing.value.trim();
-      myWords.textContent = '我的归纳：' + writing.value.trim();
+      myWords.textContent = 'تعميمي:' + writing.value.trim();
     });
-    const fieldLabel = ctx.tag('B 的磁通量（磁感线条数示意）', 'pill').loc(rig.group, COIL_CENTER[0] + 0.087, 0.165, COIL_CENTER[1]);
+    const fieldLabel = ctx.tag('التدفق المغناطيسي عبر B (عدد خطوط الحقل توضيحي)', 'pill').loc(rig.group, COIL_CENTER[0] + 0.087, 0.165, COIL_CENTER[1]);
     fieldLabel.el.style.color = '#126583';
     const switchLabel = ctx.tag('', 'pill').loc(rig.sw.group, 0, 0.002, 0.040);
     const records = [];
@@ -110,7 +110,7 @@ export default {
       const fraction = flux();
       rig.draw(model, fraction, angle());
       fieldLabel.show(!near && fraction > 0.002);
-      switchLabel.text(model.closed ? '开关闭合' : '开关断开').show(!near);
+      switchLabel.text(model.closed ? 'القاطعة مغلقة' : 'القاطعة مفتوحة').show(!near);
     }
     function lift(y) {
       if (y === bottom) return;
@@ -119,19 +119,19 @@ export default {
       model.setCoupling(couplingAtHeight(y));
     }
     function guide() {
-      if (unlocked) return '还可以沿同一段快慢移动滑片，或上下拖动 A 的横柄，观察表针。';
-      if (near) return '点表盘回到全景，继续操作。';
-      if (bottom !== INSERTED_BOTTOM) return '把横柄拖到底端，将 A 插回 B 里。';
-      if (capture) return '观察表针是否偏转，最后停在哪里。';
-      if (!model.closed) return observed.has('close') ? '重新闭合开关，等表针回零。' : '合上开关，观察刚合闸时的表针。';
-      if (!observed.has('steady')) return '保持开关闭合，让线圈和滑片静止，观察表针。';
-      if (!observed.has('open') || !observed.has('close')) return '断开开关，观察刚断开时的表针。';
-      return '保持开关闭合，朝一个方向迅速移动滑片，观察表针。';
+      if (unlocked) return 'ويمكنك أيضاً تحريك الزالقة على الجزء نفسه بسرعة ثم ببطء، أو سحب الذراع الأفقية للوشيعة A للأعلى وللأسفل، ومراقبة المؤشر.';
+      if (near) return 'انقر على اللوحة لتعود إلى المنظر الكامل، وتابع العمل.';
+      if (bottom !== INSERTED_BOTTOM) return 'اسحب الذراع الأفقية إلى الأسفل، لتعيد A داخل B.';
+      if (capture) return 'ارصد هل ينحرف المؤشر، وأين يستقر في النهاية.';
+      if (!model.closed) return observed.has('close') ? 'أغلق القاطعة من جديد، وانتظر حتى يعود المؤشر إلى الصفر.' : 'أغلق القاطعة، وارصد المؤشر لحظة الإغلاق.';
+      if (!observed.has('steady')) return 'أبقِ القاطعة مغلقة، والوشيعتين والزالقة ساكنة، وارصد المؤشر.';
+      if (!observed.has('open') || !observed.has('close')) return 'افتح القاطعة، وارصد المؤشر لحظة الفتح.';
+      return 'أبقِ القاطعة مغلقة، وحرّك الزالقة بسرعة نحو جهة واحدة، وارصد المؤشر.';
     }
     function remember(kind, label, change, peak, still = false, slide = null, condition = null) {
       if (kind === 'steady' && records.some(r => r.label === label)) return;
       const limited = Math.abs(peak) >= scaleLimit;
-      const reading = still ? '不偏转' : needleMark(peak) + (limited ? '<br>' + limitText : '');
+      const reading = still ? 'لا ينحرف' : needleMark(peak) + (limited ? '<br>' + limitText : '');
       const cells = [label, change, reading];
       records.push({ kind, label, change, peak, slide, limited });
       if (condition && !(condition === 'fast' && observed.has('fast'))) {
@@ -166,7 +166,7 @@ export default {
       if (Math.abs(a) > Math.abs(c.peak)) c.peak = a;
       if (!c.mixed && !c.seen && Math.abs(a) >= visibleAngle) {
         c.seen = true;
-        say(a < 0 ? '表针正在向左偏转。' : '表针正在向右偏转。');
+        say(a < 0 ? 'المؤشر ينحرف الآن نحو اليسار.' : 'المؤشر ينحرف الآن نحو اليمين.');
       }
       // 只在磁通累计变到可分辨时改变方向，避免把数值误差记为往返。
       if (Math.abs(f - c.previous) > 0.0001) {
@@ -179,11 +179,11 @@ export default {
       const c = capture;
       capture = null;
       if (c.mixed) { say(overlap); return; }
-      const change = c.up && c.down ? '增减都有' : c.up ? '增多' : c.down ? '减少' : '不变';
+      const change = c.up && c.down ? 'ازدادت ونقصت' : c.up ? 'ازدادت' : c.down ? 'نقصت' : 'لم تتغير';
       let label, slide = null, samePath;
       if (c.kind === 'slide') {
         slide = { from: c.resistance, to: model.resistance, height: c.height, ...slideMotion(c.points, c.pressedAt) };
-        label = (c.closed ? '闭合' : '断开') + '·' + (slide.speed || '移动') + '滑片';
+        label = (c.closed ? 'مغلقة' : 'مفتوحة') + '·' + (slide.speed || 'تحريك') + ' للزالقة';
         const tolerance = Math.min(1, Math.abs(slide.to - slide.from) * 0.03);
         if (c.closed && slide.comparable && Math.abs(c.peak) < scaleLimit && c.up !== c.down)
           samePath = records.slice().reverse().find(r => r.slide?.comparable && !r.limited &&
@@ -191,31 +191,31 @@ export default {
             Math.max(r.slide.rate, slide.rate) > 1.5 * Math.min(r.slide.rate, slide.rate) &&
             Math.abs(r.slide.from - slide.from) < tolerance && Math.abs(r.slide.to - slide.to) < tolerance);
       } else if (c.kind === 'coil') {
-        label = (c.closed ? '通电' : '断电') + '·' + (bottom < c.height ? '插入 A' : '拔出 A');
-      } else label = c.kind === 'close' ? '闭合瞬间' : '断开瞬间';
-      if (c.kind !== 'coil' && c.height === RAISED_BOTTOM) label += '（A 在外）';
-      const zero = change === '不变' && Math.abs(c.peak) < visibleAngle;
+        label = (c.closed ? 'مغذّاة' : 'مقطوعة') + '·' + (bottom < c.height ? 'إدخال A' : 'إخراج A');
+      } else label = c.kind === 'close' ? 'لحظة الإغلاق' : 'لحظة الفتح';
+      if (c.kind !== 'coil' && c.height === RAISED_BOTTOM) label += ' (A في الخارج)';
+      const zero = change === 'لم تتغير' && Math.abs(c.peak) < visibleAngle;
       let condition = null;
       if (c.height === INSERTED_BOTTOM && Math.abs(c.peak) >= visibleAngle) {
         if (c.kind === 'open' || c.kind === 'close') condition = c.kind;
-        if (c.closed && slide?.speed === '快移') condition = 'fast';
+        if (c.closed && slide?.speed === 'تحريك سريع') condition = 'fast';
       }
       remember(c.kind, label, change, c.peak, zero, slide, condition);
-      if (zero) say(model.closed ? '磁感线条数没有明显变化，表针仍在零位附近。' : '开关断着，穿过 B 的磁感线没有变化，表针停在零位。');
+      if (zero) say(model.closed ? 'عدد خطوط الحقل لم يتغير بوضوح، والمؤشر ما زال قرب الصفر.' : 'القاطعة مفتوحة، وخطوط الحقل عبر B لم تتغير، فبقي المؤشر عند الصفر.');
       else if (samePath) {
         const difference = Math.abs(c.peak) - Math.abs(samePath.peak);
-        const comparison = Math.abs(difference) < visibleAngle ? '两次的最大偏转差不多' :
-          '这次' + slide.speed + '的最大偏转比' + samePath.slide.speed + '时' + (difference > 0 ? '大' : '小');
-        say('沿同一段向同一侧移动，' + comparison + '。');
+        const comparison = Math.abs(difference) < visibleAngle ? 'أكبر انحراف في المرتين متقارب' :
+          'أكبر انحراف هذه المرة (' + slide.speed + ') مقارنة بـ(' + samePath.slide.speed + '): ' + (difference > 0 ? 'أكبر' : 'أصغر');
+        say('بالتحريك على الجزء نفسه نحو الجهة نفسها، ' + comparison + '.');
       }
-      else if (Math.abs(c.peak) < visibleAngle) say('穿过 B 的磁感线有变化，但这次表针偏转很小，全景里看不明显。');
-      else say('穿过 B 的磁感线' + (change === '增减都有' ? '先后有增有减' : change + '了') + '，表针' +
-        (c.peak < 0 ? '向左' : '向右') + '偏得最远。');
-      if (c.kind === 'open' && condition) say('刚断开时表针向右偏了一下，随后回到零位。');
-      if (slide && Math.abs(c.peak) >= scaleLimit) say(feedback.textContent + '表针已' + limitText + '。');
+      else if (Math.abs(c.peak) < visibleAngle) say('تغيّرت خطوط الحقل عبر B، لكن انحراف المؤشر هذه المرة صغير جداً، فلا يظهر بوضوح في المنظر الكامل.');
+      else say('خطوط الحقل عبر B ' + (change === 'ازدادت ونقصت' ? 'ازدادت ونقصت بالتتابع' : change + '') + '، وأبعد انحراف للمؤشر كان ' +
+        (c.peak < 0 ? 'نحو اليسار' : 'نحو اليمين') + '.');
+      if (c.kind === 'open' && condition) say('لحظة الفتح انحرف المؤشر قليلاً نحو اليمين، ثم عاد إلى الصفر.');
+      if (slide && Math.abs(c.peak) >= scaleLimit) say(feedback.textContent + 'المؤشر ' + limitText + '.');
       if (slide && !slide.speed) say(feedback.textContent + retrySlide);
       if (c.kind === 'close' && c.height === INSERTED_BOTTOM && Math.abs(c.peak) >= visibleAngle)
-        ui.observePrediction('刚合上开关，B 的表针偏了一下。');
+        ui.observePrediction('لحظة إغلاق القاطعة انحرف مؤشر B قليلاً.');
     }
     function toggle() {
       enter();
@@ -227,7 +227,7 @@ export default {
     const coil = {
       obj: rig.coilPick, anchor: rig.inner.group, keepOffset: true, plane: 'xy', offset: COIL_CENTER[1] - 0.006,
       enabled: () => !returning && !near,
-      hint: () => hint('上下拖：插入或拔出 A'),
+      hint: () => hint('اسحب للأعلى وللأسفل: أدخل A أو أخرجها'),
       onStart() { enter(); hand = { kind: 'coil', from: bottom, moved: false }; },
       onDrag(p) {
         const y = clamp(p.y, INSERTED_BOTTOM, RAISED_BOTTOM);
@@ -245,8 +245,8 @@ export default {
         steadySince = model.time;
       },
       dropzones: [
-        { name: '下端', position: coilPoint(INSERTED_BOTTOM), radius: 0.019, enabled: () => hand?.from === RAISED_BOTTOM },
-        { name: '上端', position: coilPoint(RAISED_BOTTOM), radius: 0.019, enabled: () => hand?.from === INSERTED_BOTTOM },
+        { name: 'الطرف السفلي', position: coilPoint(INSERTED_BOTTOM), radius: 0.019, enabled: () => hand?.from === RAISED_BOTTOM },
+        { name: 'الطرف العلوي', position: coilPoint(RAISED_BOTTOM), radius: 0.019, enabled: () => hand?.from === INSERTED_BOTTOM },
       ],
     };
     function beginSlide(now) {
@@ -269,7 +269,7 @@ export default {
     }
     const slider = {
       obj: rig.sliderPick, anchor: rig.sliderPick, plane: 'xz', offset: 0.038, keepOffset: true, enabled: () => !near && !returning,
-      hint: () => hint('左右拖：快慢移动滑片'),
+      hint: () => hint('اسحب يميناً ويساراً: حرّك الزالقة بسرعة أو ببطء'),
       onStart() { beginSlide(performance.now()); },
       onDrag(p) { moveSlider(p, performance.now()); },
       onEnd() { hand = null; steadySince = model.time; },
@@ -290,8 +290,8 @@ export default {
     const desk = draggable(rig.group, [coil, slider], {
       tip,
       taps: [
-        { obj: rig.switchPick, enabled: () => !near && !returning, hint: () => hint(model.closed ? '点一下：断开开关' : '点一下：闭合开关'), onTap: toggle },
-        { obj: rig.meterPick, hint: () => hint(near ? '点一下：回到全景' : '点一下：近看表针'), onTap: look },
+        { obj: rig.switchPick, enabled: () => !near && !returning, hint: () => hint(model.closed ? 'انقر: افتح القاطعة' : 'انقر: أغلق القاطعة'), onTap: toggle },
+        { obj: rig.meterPick, hint: () => hint(near ? 'انقر: عُد إلى المنظر الكامل' : 'انقر: اقترب من المؤشر'), onTap: look },
       ],
     });
     function reset() {
@@ -304,7 +304,7 @@ export default {
       rig.lift(bottom);
       steadySince = 0; steadyRecorded = unlocked = false;
       rows.clear(); records.length = 0; observed.clear();
-      for (const label of conditions.values()) rows.add([label, '待观察', '—'], { highlight: false });
+      for (const label of conditions.values()) rows.add([label, 'بانتظار الرصد', '—'], { highlight: false });
       rows.el.scrollTop = 0;
       writing.value = ''; myWords.hidden = true; myWords.textContent = '';
       thinking.open = false; thinking.hidden = true;
@@ -334,10 +334,10 @@ export default {
         steadyRecorded = true;
         const lastAction = records[records.length - 1];
         const lastKind = lastAction && Math.abs(lastAction.peak) >= visibleAngle ? lastAction.kind : '';
-        remember('steady', '闭合·保持不动' + (bottom === RAISED_BOTTOM ? '（A 在外）' : ''), '不变', 0, true, null, bottom === INSERTED_BOTTOM ? 'steady' : null);
-        if (records.some(r => r.kind === 'close' && r.label === '闭合瞬间') && bottom === INSERTED_BOTTOM)
-          ui.observePrediction('刚合闸时表针偏转，保持不动后回到零位。');
-        if (lastKind === 'close' && feedback.textContent !== miss && feedback.textContent !== overlap) say('合闸时表针偏了一下。开关仍闭合，磁感线条数稳定下来，表针回到了零位。');
+        remember('steady', 'مغلقة · ثبات' + (bottom === RAISED_BOTTOM ? ' (A في الخارج)' : ''), 'لم تتغير', 0, true, null, bottom === INSERTED_BOTTOM ? 'steady' : null);
+        if (records.some(r => r.kind === 'close' && r.label === 'لحظة الإغلاق') && bottom === INSERTED_BOTTOM)
+          ui.observePrediction('انحرف المؤشر لحظة الإغلاق، وبعد الثبات عاد إلى الصفر.');
+        if (lastKind === 'close' && feedback.textContent !== miss && feedback.textContent !== overlap) say('انحرف المؤشر قليلاً عند الإغلاق. والقاطعة ما زالت مغلقة، فاستقر عدد خطوط الحقل، وعاد المؤشر إلى الصفر.');
       }
       const next = guide();
       if (instruction.textContent !== next) instruction.textContent = next;
@@ -366,7 +366,7 @@ export default {
       return { name, wait: 0, run() {
         const settled = () => !returning && !hand && !capture && (!model.closed || steadyRecorded);
         for (let frame = 0; frame < 600 && !settled(); frame++) update(1 / 60);
-        check(settled(), '器材未归位或表针观察未结束');
+        check(settled(), 'الأدوات لم تعُد أو لم ينتهِ رصد المؤشر');
         verify?.();
       } };
     }
@@ -382,7 +382,7 @@ export default {
         ui.status(goal);
         ui.now.after(h('div', {}, instruction, feedback));
         ui.data.append(rows.el);
-        ui.data.after(thinking, buttons([{ text: '全部重来', ghost: true, onClick: reset }]).el);
+        ui.data.after(thinking, buttons([{ text: 'ابدأ من جديد', ghost: true, onClick: reset }]).el);
         ui.el.querySelector('.answer .src').before(myWords);
         ui.el.querySelector('.answer').style.paddingBottom = '68px';
         ui.observePrediction('');
@@ -392,40 +392,40 @@ export default {
       debug: {
         get state() { return { bottom, closed: model.closed, resistance: model.resistance, fraction: flux(), angle: angle(), records, near }; },
         qa: [
-          dragCoil('横柄只拖到中途', 0.061),
-          afterMotion('核对未到位的回程', () => { check(bottom === INSERTED_BOTTOM && !records.length && feedback.textContent === miss, '短拖未归位或误记'); }),
-          dragSlider('断开时拖滑片', 0.36),
-          afterMotion('断路没有感应电流', () => { check(records.some(r => r.kind === 'slide' && r.change === '不变' && Math.abs(r.peak) < visibleAngle), '断路滑片记录不符'); }),
-          tapSwitch('闭合并等表针回零'),
-          afterMotion('核对合闸和稳态', () => {
-            check(records.some(r => r.kind === 'close' && r.peak < -visibleAngle && r.change === '增多'), '合闸偏转有误');
-            check(records.some(r => r.kind === 'steady') && !unlocked && ui.el.querySelector('.flap.locked') && flux() > 0, '稳恒磁通对照缺失');
+          dragCoil('سُحبت الذراع الأفقية إلى المنتصف فقط', 0.061),
+          afterMotion('تحقق من العودة غير المكتملة', () => { check(bottom === INSERTED_BOTTOM && !records.length && feedback.textContent === miss, 'السحب القصير لم يعُد أو سُجّل خطأً'); }),
+          dragSlider('حرّك الزالقة والقاطعة مفتوحة', 0.36),
+          afterMotion('لا تيار متحرض في الدارة المفتوحة', () => { check(records.some(r => r.kind === 'slide' && r.change === 'لم تتغير' && Math.abs(r.peak) < visibleAngle), 'سجل الزالقة في الدارة المفتوحة غير مطابق'); }),
+          tapSwitch('أغلق وانتظر عودة المؤشر إلى الصفر'),
+          afterMotion('تحقق من الإغلاق والحالة المستقرة', () => {
+            check(records.some(r => r.kind === 'close' && r.peak < -visibleAngle && r.change === 'ازدادت'), 'خطأ في انحراف الإغلاق');
+            check(records.some(r => r.kind === 'steady') && !unlocked && ui.el.querySelector('.flap.locked') && flux() > 0, 'تنقص مقارنة التدفق الثابت');
           }),
-          tapSwitch('断开并观察瞬间'),
-          afterMotion('断开后仍缺快移记录', () => { check(observed.has('open') && !unlocked, '快移前提前解锁'); }),
-          tapSwitch('重新闭合开关'),
-          afterMotion('等重新合闸的表针回零'),
-          dragSlider('合闸时向右拖滑片', 0.82),
-          afterMotion('核对四项均已观察', () => { check(unlocked && observed.size === 4, '课本四项未完成'); }),
-          dragSlider('合闸时向左拖滑片', 0.20),
-          afterMotion('等滑片左移的表针回零'),
-          dragCoil('从 B 中拔出 A', RAISED_BOTTOM),
-          afterMotion('拔出 A 后等表针回零'),
-          dragCoil('把 A 插回 B', INSERTED_BOTTOM),
-          afterMotion('插回 A 后等表针回零'),
-          tapSwitch('断开开关'),
-          afterMotion('核对三种条件的变化方向', () => {
+          tapSwitch('افتح وارصد اللحظة'),
+          afterMotion('بعد الفتح ما زال سجل التحريك السريع ناقصاً', () => { check(observed.has('open') && !unlocked, 'فُتح قبل التحريك السريع'); }),
+          tapSwitch('أغلق القاطعة من جديد'),
+          afterMotion('انتظر عودة المؤشر إلى الصفر بعد الإغلاق الجديد'),
+          dragSlider('حرّك الزالقة نحو اليمين عند الإغلاق', 0.82),
+          afterMotion('تحقق من رصد البنود الأربعة', () => { check(unlocked && observed.size === 4, 'بنود الكتاب الأربعة غير مكتملة'); }),
+          dragSlider('حرّك الزالقة نحو اليسار عند الإغلاق', 0.20),
+          afterMotion('انتظر عودة المؤشر إلى الصفر بعد تحريك الزالقة يساراً'),
+          dragCoil('أخرج A من B', RAISED_BOTTOM),
+          afterMotion('بعد إخراج A انتظر عودة المؤشر إلى الصفر'),
+          dragCoil('أعِد A إلى B', INSERTED_BOTTOM),
+          afterMotion('بعد إعادة A انتظر عودة المؤشر إلى الصفر'),
+          tapSwitch('افتح القاطعة'),
+          afterMotion('تحقق من جهة التغير في الشروط الثلاثة', () => {
             for (const [kind, sign] of [['slide', 1], ['slide', -1], ['coil', 1], ['coil', -1], ['open', 1]])
-              check(records.some(r => r.kind === kind && sign * r.peak > visibleAngle && r.change === (sign > 0 ? '减少' : '增多')), kind + ' 偏向与磁通变化不符');
-            check(!model.closed && bottom === INSERTED_BOTTOM && Math.abs(flux()) < 0.0001, '断电后磁通不为零');
+              check(records.some(r => r.kind === kind && sign * r.peak > visibleAngle && r.change === (sign > 0 ? 'نقصت' : 'ازدادت')), kind + ' جهة الانحراف لا توافق تغير التدفق');
+            check(!model.closed && bottom === INSERTED_BOTTOM && Math.abs(flux()) < 0.0001, 'التدفق ليس صفراً بعد قطع التيار');
           }),
-          { name: '对照课本原文', run() {
+          { name: 'قارن بنص الكتاب', run() {
             ui.go(2);
             ui.el.querySelector('.flap-front').click();
             const answer = ui.el.querySelector('.flap.open .answer');
-            check(answer?.querySelector('.page-crop') || answer?.querySelector('blockquote')?.textContent === conclusionQuote, '原文没有掀开');
+            check(answer?.querySelector('.page-crop') || answer?.querySelector('blockquote')?.textContent === conclusionQuote, 'لم يُكشف النص');
           } },
-          { name: '全部重来', run() { reset(); check(ui.step === 0 && !records.length && !model.closed && bottom === INSERTED_BOTTOM && !unlocked, '没有回到初始状态'); } },
+          { name: 'ابدأ من جديد', run() { reset(); check(ui.step === 0 && !records.length && !model.closed && bottom === INSERTED_BOTTOM && !unlocked, 'لم يعُد إلى الحالة الابتدائية'); } },
         ],
       },
     };

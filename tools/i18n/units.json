@@ -35557,6 +35557,7 @@
   "kind": "str",
   "files": [
    "src/lessons/indicator.js",
+   "src/lessons/kit/resistivityQA.js",
    "src/lessons/period3.js",
    "src/lessons/touhu.js"
   ],
@@ -35566,6 +35567,7 @@
   "kind": "str",
   "files": [
    "src/lessons/indicator.js",
+   "src/lessons/kit/resistivityQA.js",
    "src/lessons/period3.js",
    "src/lessons/touhu.js"
   ],
@@ -43362,9 +43364,12 @@
   "kind": "str",
   "files": [
    "src/lessons/kit/rate-parts.js",
+   "src/lessons/relay.js",
    "src/lessons/zhankai.js"
   ],
-  "risky": []
+  "risky": [
+   "objkey"
+  ]
  },
  "，生成硫、二氧化硫和水。": {
   "kind": "str",
@@ -43398,6 +43403,425 @@
   "kind": "str",
   "files": [
    "src/lessons/kit/rate-parts.js"
+  ],
+  "risky": []
+ },
+ "缺少读数栏 ": {
+  "kind": "str",
+  "files": [
+   "src/lessons/kit/resistivityQA.js"
+  ],
+  "risky": []
+ },
+ "提交": {
+  "kind": "str",
+  "files": [
+   "src/lessons/kit/resistivityQA.js"
+  ],
+  "risky": []
+ },
+ "柱读数": {
+  "kind": "str",
+  "files": [
+   "src/lessons/kit/resistivityQA.js"
+  ],
+  "risky": []
+ },
+ "拿微调钮查零": {
+  "kind": "str",
+  "files": [
+   "src/lessons/kit/resistivityQA.js"
+  ],
+  "risky": []
+ },
+ "从零点特写返回": {
+  "kind": "str",
+  "files": [
+   "src/lessons/kit/resistivityQA.js"
+  ],
+  "risky": []
+ },
+ "未能先选测微器": {
+  "kind": "str",
+  "files": [
+   "src/lessons/kit/resistivityQA.js"
+  ],
+  "risky": []
+ },
+ "退出后仍有待提交读数": {
+  "kind": "str",
+  "files": [
+   "src/lessons/kit/resistivityQA.js"
+  ],
+  "risky": []
+ },
+ "直尺放偏": {
+  "kind": "str",
+  "files": [
+   "src/lessons/kit/resistivityQA.js"
+  ],
+  "risky": []
+ },
+ "检查直尺回位": {
+  "kind": "str",
+  "files": [
+   "src/lessons/kit/resistivityQA.js"
+  ],
+  "risky": []
+ },
+ "错放后未归位": {
+  "kind": "str",
+  "files": [
+   "src/lessons/kit/resistivityQA.js"
+  ],
+  "risky": []
+ },
+ "直尺贴丝": {
+  "kind": "str",
+  "files": [
+   "src/lessons/kit/resistivityQA.js"
+  ],
+  "risky": []
+ },
+ "检查错读可重试": {
+  "kind": "str",
+  "files": [
+   "src/lessons/kit/resistivityQA.js"
+  ],
+  "risky": []
+ },
+ "误收错误读数": {
+  "kind": "str",
+  "files": [
+   "src/lessons/kit/resistivityQA.js"
+  ],
+  "risky": []
+ },
+ "取消右柱读数": {
+  "kind": "str",
+  "files": [
+   "src/lessons/kit/resistivityQA.js"
+  ],
+  "risky": []
+ },
+ "右柱未取消": {
+  "kind": "str",
+  "files": [
+   "src/lessons/kit/resistivityQA.js"
+  ],
+  "risky": []
+ },
+ "重新读两柱": {
+  "kind": "str",
+  "files": [
+   "src/lessons/kit/resistivityQA.js"
+  ],
+  "risky": []
+ },
+ "换一段刻度复测": {
+  "kind": "str",
+  "files": [
+   "src/lessons/kit/resistivityQA.js"
+  ],
+  "risky": []
+ },
+ "放回直尺": {
+  "kind": "str",
+  "files": [
+   "src/lessons/kit/resistivityQA.js"
+  ],
+  "risky": []
+ },
+ "空合测面查零": {
+  "kind": "str",
+  "files": [
+   "src/lessons/kit/resistivityQA.js"
+  ],
+  "risky": []
+ },
+ "提交零点": {
+  "kind": "str",
+  "files": [
+   "src/lessons/kit/resistivityQA.js"
+  ],
+  "risky": []
+ },
+ "零点": {
+  "kind": "str",
+  "files": [
+   "src/lessons/kit/resistivityQA.js"
+  ],
+  "risky": []
+ },
+ "张开测面 ": {
+  "kind": "str",
+  "files": [
+   "src/lessons/kit/resistivityQA.js"
+  ],
+  "risky": []
+ },
+ "尺架对准金属丝 ": {
+  "kind": "str",
+  "files": [
+   "src/lessons/kit/resistivityQA.js"
+  ],
+  "risky": []
+ },
+ "大旋钮靠近 ": {
+  "kind": "str",
+  "files": [
+   "src/lessons/kit/resistivityQA.js"
+  ],
+  "risky": []
+ },
+ "粗调不能夹紧读数": {
+  "kind": "str",
+  "files": [
+   "src/lessons/kit/resistivityQA.js"
+  ],
+  "risky": []
+ },
+ "换小微调钮": {
+  "kind": "str",
+  "files": [
+   "src/lessons/kit/resistivityQA.js"
+  ],
+  "risky": [
+   "call:includes"
+  ]
+ },
+ "未引导换微调": {
+  "kind": "str",
+  "files": [
+   "src/lessons/kit/resistivityQA.js"
+  ],
+  "risky": []
+ },
+ "继续粗调至接触": {
+  "kind": "str",
+  "files": [
+   "src/lessons/kit/resistivityQA.js"
+  ],
+  "risky": []
+ },
+ "检验顶住后直接微调": {
+  "kind": "str",
+  "files": [
+   "src/lessons/kit/resistivityQA.js"
+  ],
+  "risky": []
+ },
+ "提示退开重新轻夹": {
+  "kind": "str",
+  "files": [
+   "src/lessons/kit/resistivityQA.js"
+  ],
+  "risky": []
+ },
+ "退开": {
+  "kind": "str",
+  "files": [
+   "src/lessons/kit/resistivityQA.js"
+  ],
+  "risky": [
+   "call:includes"
+  ]
+ },
+ "粗调顶住后误开读数": {
+  "kind": "str",
+  "files": [
+   "src/lessons/kit/resistivityQA.js"
+  ],
+  "risky": []
+ },
+ "大旋钮退开一点": {
+  "kind": "str",
+  "files": [
+   "src/lessons/kit/resistivityQA.js"
+  ],
+  "risky": []
+ },
+ "微调至棘轮打滑 ": {
+  "kind": "str",
+  "files": [
+   "src/lessons/kit/resistivityQA.js"
+  ],
+  "risky": []
+ },
+ "提交直径 ": {
+  "kind": "str",
+  "files": [
+   "src/lessons/kit/resistivityQA.js"
+  ],
+  "risky": []
+ },
+ "直径": {
+  "kind": "str",
+  "files": [
+   "src/lessons/kit/resistivityQA.js"
+  ],
+  "risky": []
+ },
+ "张开测面取下测微器": {
+  "kind": "str",
+  "files": [
+   "src/lessons/kit/resistivityQA.js"
+  ],
+  "risky": []
+ },
+ "放回测微器": {
+  "kind": "str",
+  "files": [
+   "src/lessons/kit/resistivityQA.js"
+  ],
+  "risky": []
+ },
+ "确认两件量具交接": {
+  "kind": "str",
+  "files": [
+   "src/lessons/kit/resistivityQA.js"
+  ],
+  "risky": []
+ },
+ "不能开始接线": {
+  "kind": "str",
+  "files": [
+   "src/lessons/kit/resistivityQA.js"
+  ],
+  "risky": []
+ },
+ "接线 ": {
+  "kind": "str",
+  "files": [
+   "src/lessons/kit/resistivityQA.js"
+  ],
+  "risky": []
+ },
+ "合闸": {
+  "kind": "str",
+  "files": [
+   "src/lessons/kit/resistivityQA.js"
+  ],
+  "risky": []
+ },
+ "调滑片 ": {
+  "kind": "str",
+  "files": [
+   "src/lessons/kit/resistivityQA.js"
+  ],
+  "risky": []
+ },
+ "试读过低的电压电流": {
+  "kind": "str",
+  "files": [
+   "src/lessons/kit/resistivityQA.js"
+  ],
+  "risky": []
+ },
+ "小偏转不能入图": {
+  "kind": "str",
+  "files": [
+   "src/lessons/kit/resistivityQA.js"
+  ],
+  "risky": []
+ },
+ "不足一小格": {
+  "kind": "str",
+  "files": [
+   "src/lessons/kit/resistivityQA.js"
+  ],
+  "risky": [
+   "call:includes"
+  ]
+ },
+ "低偏转未提示": {
+  "kind": "str",
+  "files": [
+   "src/lessons/kit/resistivityQA.js"
+  ],
+  "risky": []
+ },
+ "近看电流表": {
+  "kind": "str",
+  "files": [
+   "src/lessons/kit/resistivityQA.js"
+  ],
+  "risky": []
+ },
+ "提交估读电流": {
+  "kind": "str",
+  "files": [
+   "src/lessons/kit/resistivityQA.js"
+  ],
+  "risky": []
+ },
+ "电流": {
+  "kind": "str",
+  "files": [
+   "src/lessons/kit/resistivityQA.js"
+  ],
+  "risky": []
+ },
+ "近看电压表": {
+  "kind": "str",
+  "files": [
+   "src/lessons/kit/resistivityQA.js"
+  ],
+  "risky": []
+ },
+ "提交估读电压": {
+  "kind": "str",
+  "files": [
+   "src/lessons/kit/resistivityQA.js"
+  ],
+  "risky": []
+ },
+ "电压": {
+  "kind": "str",
+  "files": [
+   "src/lessons/kit/resistivityQA.js"
+  ],
+  "risky": []
+ },
+ "实验结束断电": {
+  "kind": "str",
+  "files": [
+   "src/lessons/kit/resistivityQA.js"
+  ],
+  "risky": []
+ },
+ "用本组数据计算": {
+  "kind": "str",
+  "files": [
+   "src/lessons/kit/resistivityQA.js"
+  ],
+  "risky": []
+ },
+ "未记录格间估读值": {
+  "kind": "str",
+  "files": [
+   "src/lessons/kit/resistivityQA.js"
+  ],
+  "risky": []
+ },
+ "计算未完成": {
+  "kind": "str",
+  "files": [
+   "src/lessons/kit/resistivityQA.js"
+  ],
+  "risky": []
+ },
+ "揭开课本结论": {
+  "kind": "str",
+  "files": [
+   "src/lessons/kit/resistivityQA.js"
+  ],
+  "risky": []
+ },
+ "结论未揭开": {
+  "kind": "str",
+  "files": [
+   "src/lessons/kit/resistivityQA.js"
   ],
   "risky": []
  },
@@ -66122,6 +66546,26 @@
   ],
   "risky": []
  },
+ "小": {
+  "kind": "idkey",
+  "files": [
+   "src/lessons/relay.js",
+   "src/lessons/river.js"
+  ],
+  "risky": [
+   "objkey"
+  ]
+ },
+ "大": {
+  "kind": "idkey",
+  "files": [
+   "src/lessons/relay.js",
+   "src/lessons/river.js"
+  ],
+  "risky": [
+   "objkey"
+  ]
+ },
  "乌鲁木齐": {
   "kind": "str",
   "files": [
@@ -67088,21 +67532,7 @@
   ],
   "risky": []
  },
- "大": {
-  "kind": "str",
-  "files": [
-   "src/lessons/river.js"
-  ],
-  "risky": []
- },
  "在变小": {
-  "kind": "str",
-  "files": [
-   "src/lessons/river.js"
-  ],
-  "risky": []
- },
- "小": {
   "kind": "str",
   "files": [
    "src/lessons/river.js"

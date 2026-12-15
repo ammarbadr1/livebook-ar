@@ -97,7 +97,7 @@ export function newtonTubeRig() {
   group.add(valve);
   cylinder(valve, 0.009, 0.012, 0, 0, 0, 0x838a8d);
   block(valve, 0.038, 0.006, 0.009, 0, 0.008, 0, 0xb58946);
-  caption(group, '抽气  ·  关  ·  进气', 0.055, 0.006, 0.085, 0.073, 0.013);
+  caption(group, 'سحب  ·  إغلاق  ·  إدخال', 0.055, 0.006, 0.085, 0.073, 0.013);
   wire(
     group,
     [
@@ -138,9 +138,9 @@ export function newtonTubeRig() {
     ctx.fillRect(0, 0, 620, 310);
     ctx.fillStyle = '#30483e';
     ctx.font = '42px sans-serif';
-    ctx.fillText('管内压强   ' + values[0] + ' kPa', 22, 61);
-    ctx.fillText('铁片    ' + values[1], 22, 160);
-    ctx.fillText('羽毛    ' + values[2], 22, 249);
+    ctx.fillText('الضغط داخل الأنبوب   ' + values[0] + ' kPa', 22, 61);
+    ctx.fillText('القطعة المعدنية    ' + values[1], 22, 160);
+    ctx.fillText('الريشة    ' + values[2], 22, 249);
     tex.needsUpdate = true;
   }
   function pieces(end, distIron, distFeather) {

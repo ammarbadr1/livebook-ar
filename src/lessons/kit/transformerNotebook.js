@@ -7,7 +7,7 @@ export function transformerNotebook(panel, { plan, confirm, submit, reset }) {
     width: 320,
     height: 124,
     style: 'width:100%;height:auto',
-    'aria-label': '实验电路图',
+    'aria-label': 'مخطط دارة التجربة',
   });
   const note = { class: 'note', style: 'color:#514a3f;font-size:14px' };
   const caption = h('div', note);
@@ -30,9 +30,9 @@ export function transformerNotebook(panel, { plan, confirm, submit, reset }) {
     for (const side of [left, 1 - left]) {
       const x = coilX(side), dir = side === left ? 1 : -1;
       const turns = side === left ? source?.n : probes?.side === side ? probes.n : null;
-      const role = source ? (side === left ? '原线圈' : '副线圈') : '线圈';
+      const role = source ? (side === left ? 'الوشيعة الابتدائية' : 'الوشيعة الثانوية') : 'الوشيعة';
       g.font = '14px sans-serif';
-      g.fillText(role + (turns ? ' ' + turns + ' 匝' : ''), side === left ? 85 : 235, 12);
+      g.fillText(role + (turns ? ' ' + turns + ' لفة' : ''), side === left ? 85 : 235, 12);
       g.beginPath();
       g.moveTo(x, 27);
       for (let y = 27; y < 99; y += 9) g.bezierCurveTo(x + 12 * dir, y, x + 12 * dir, y + 9, x, y + 9);
@@ -80,44 +80,44 @@ export function transformerNotebook(panel, { plan, confirm, submit, reset }) {
   function preview(n) {
     const leads = [0, 200, 0, n].map((turns, i) => ({ side: i < 2 ? 0 : 1, turns }));
     sketch(leads, { n: 200 }, { side: 1, n });
-    caption.textContent = '方案电路图';
+    caption.textContent = 'مخطط دارة الخطة';
   }
   const first = h(
     'select',
-    { 'aria-label': '首组副线圈匝数' },
-    [100, 200, 400].map((n) => h('option', { value: n }, n + ' 匝')),
+    { 'aria-label': 'عدد لفات الوشيعة الثانوية في المجموعة الأولى' },
+    [100, 200, 400].map((n) => h('option', { value: n }, n + ' لفة')),
   );
   const estimate = h('input', {
     type: 'number',
     step: 'any',
     min: 0,
-    placeholder: '选填',
+    placeholder: 'اختياري',
     style: 'width:5em',
-    'aria-label': '预计副电压',
+    'aria-label': 'الجهد الثانوي المتوقع',
   });
-  const method = h('input', { placeholder: '选填', 'aria-label': '我的测量步骤', style: 'width:10em' });
+  const method = h('input', { placeholder: 'اختياري', 'aria-label': 'خطوات قياسي', style: 'width:10em' });
   const relation = h(
     'label',
     {},
-    '我的关系式 ',
-    h('input', { placeholder: '选填', 'aria-label': '我的关系式', style: 'width:10em' }),
+    'علاقتي ',
+    h('input', { placeholder: 'اختياري', 'aria-label': 'علاقتي', style: 'width:10em' }),
   );
   const planner = h(
     'div',
     {},
-    h('p', note, '两轮都保持原电压约 3 V。第一轮固定原线圈 200 匝，改变副线圈匝数。第二轮固定副线圈 200 匝，改变原线圈匝数。'),
-    h('p', {}, h('label', {}, '我的测量步骤 ', method)),
-    h('p', {}, h('label', {}, '首组副线圈 ', first), '　', h('label', {}, '预计 ', estimate, ' V')),
-    buttons([{ text: '记下方案', onClick: () => plan(+first.value) }]).el,
+    h('p', note, 'في الجولتين نُبقي الجهد الابتدائي نحو \u20663 V\u2069. في الجولة الأولى نثبّت الوشيعة الابتدائية على 200 لفة، ونغيّر عدد لفات الثانوية. وفي الجولة الثانية نثبّت الثانوية على 200 لفة، ونغيّر عدد لفات الابتدائية.'),
+    h('p', {}, h('label', {}, 'خطوات قياسي ', method)),
+    h('p', {}, h('label', {}, 'الثانوية في المجموعة الأولى ', first), '　', h('label', {}, 'المتوقع ', estimate, ' V')),
+    buttons([{ text: 'سجّل الخطة', onClick: () => plan(+first.value) }]).el,
   );
   first.onchange = () => preview(+first.value);
-  const review = buttons([{ text: '接线已核对', onClick: confirm }]);
+  const review = buttons([{ text: 'تم التحقق من الوصل', onClick: confirm }]);
   const value = h('input', {
     type: 'number',
     step: 'any',
     inputmode: 'decimal',
     style: 'width:5em',
-    'aria-label': '电压读数',
+    'aria-label': 'قراءة الجهد',
   });
   const label = h('span');
   const meterNote = h('p', note);
@@ -130,15 +130,15 @@ export function transformerNotebook(panel, { plan, confirm, submit, reset }) {
       },
     },
     h('label', {}, label, ' ', value, ' V　'),
-    h('button', { class: 'go', type: 'submit' }, '记下读数'),
+    h('button', { class: 'go', type: 'submit' }, 'سجّل القراءة'),
   );
   const safety = h(
     'p',
     { class: 'note', style: 'color:#514a3f;font-size:14px' },
-    '只用不超过 12 V 的低压交流电源。通电时，手不能碰裸线和接线柱。',
+    'استعمل فقط منبع تيار متناوب منخفض الجهد لا يتجاوز \u206612 V\u2069. وعند التشغيل لا تلمس يدك الأسلاك العارية ولا مرابط الوصل.',
   );
   const result = h('p', { class: 'note', 'aria-live': 'polite' });
-  const record = table(['原匝数', '原电压/V', '副匝数', '副电压/V']);
+  const record = table(['لفات الابتدائية', 'الجهد الابتدائي \u2066/V\u2069', 'لفات الثانوية', 'الجهد الثانوي \u2066/V\u2069']);
   const dots = [];
   const graph = chart({
     x: { label: 'n₂/n₁', min: 0, max: 2.25, ticks: [0, 0.5, 1, 1.5, 2] },
@@ -149,7 +149,7 @@ export function transformerNotebook(panel, { plan, confirm, submit, reset }) {
   const forecast = h('p', { class: 'note' });
   panel.controls.append(caption, diagram, goal, planner, forecast, review.el, meterNote, form, h('div', {}, safety));
   panel.data.append(record.el, result, graph.el, relation);
-  panel.notes.append(buttons([{ text: '全部重做', onClick: reset }]).el);
+  panel.notes.append(buttons([{ text: 'أعِد كل شيء', onClick: reset }]).el);
   function clear() {
     first.value = '100';
     value.value = estimate.value = '';
@@ -171,16 +171,16 @@ export function transformerNotebook(panel, { plan, confirm, submit, reset }) {
     result,
     record,
     diagram(leads, source, probes, target) {
-      caption.textContent = '当前接线';
+      caption.textContent = 'الوصل الحالي';
       goal.hidden = !target;
-      if (target) goal.textContent = '本组目标：原 ' + target[0] + ' 匝，副 ' + target[1] + ' 匝。';
+      if (target) goal.textContent = 'هدف هذه المجموعة: الابتدائية ' + target[0] + ' لفة، والثانوية ' + target[1] + ' لفة.';
       sketch(leads, source, probes);
     },
     clear,
     planned(n) {
       forecast.textContent = [
         method.value,
-        estimate.value === '' ? '' : '首组预测：副线圈 ' + n + ' 匝，约 ' + estimate.value + ' V。',
+        estimate.value === '' ? '' : 'توقع المجموعة الأولى: الثانوية ' + n + ' لفة، نحو ' + estimate.value + ' V.',
       ]
         .filter(Boolean)
         .join('　');
@@ -191,9 +191,9 @@ export function transformerNotebook(panel, { plan, confirm, submit, reset }) {
       review.el.hidden = !check;
       form.hidden = !reading;
       meterNote.hidden = !range;
-      if (range) meterNote.textContent = '模拟交流有效值 · ' + range + ' V 挡。黑色内圈示数 × ' +
-        range / 10 + ' 即为电压（V），每小格 ' + range / 50 + ' V，估读到 ' + 10 ** -digits + ' V。';
-      label.textContent = primary ? '原线圈读数' : '副线圈读数';
+      if (range) meterNote.textContent = 'قيمة فعّالة لتيار متناوب محاكى · تدريجة ' + range + ' V. قراءة الحلقة الداخلية السوداء × ' +
+        range / 10 + ' هي الجهد \u2066(V)\u2069، وكل قسم صغير ' + range / 50 + ' V، والتقدير حتى ' + 10 ** -digits + ' V.';
+      label.textContent = primary ? 'قراءة الوشيعة الابتدائية' : 'قراءة الوشيعة الثانوية';
       if (!reading) value.value = '';
     },
     add(n1, u1, n2, u2) {
@@ -202,19 +202,19 @@ export function transformerNotebook(panel, { plan, confirm, submit, reset }) {
       graph.el.hidden = false;
       graph.draw();
       result.textContent =
-        '匝数比 ' +
+        'نسبة اللفات ' +
         n2 +
         ' / ' +
         n1 +
         ' = ' +
         n2 / n1 +
-        '，电压比 ' +
+        '، ونسبة الجهود ' +
         u2 +
         ' / ' +
         u1 +
         ' ≈ ' +
         (u2 / u1).toFixed(2) +
-        '。';
+        '.';
     },
   };
 }

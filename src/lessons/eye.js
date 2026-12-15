@@ -14,18 +14,18 @@ const NEAR = 0.12, FAR = 1.2;           // 模型里的“近处”和“远处�
 
 export default {
   id: 'eye',
-  fig: '图5.4-3',
-  title: '近视眼及其矫正',
+  fig: '',
+  title: 'قصر النظر وتصحيحه',
   predict: {
-    q: '近视眼看不清远处的物体。<br>要矫正近视，应该戴什么样的眼镜？',
-    hint: '课本第 126–127 页',
-    options: ['凸透镜（中间厚、边缘薄）', '凹透镜（中间薄、边缘厚）', '平板玻璃'],
+    q: 'العين القصيرة النظر لا ترى الأجسام البعيدة بوضوح.<br>لتصحيح قصر النظر، أي نظارة يجب أن نلبس؟',
+    hint: 'تجارب إضافية · البصريات',
+    options: ['عدسة محدبة (سميكة في الوسط، رقيقة عند الحواف)', 'عدسة مقعرة (رقيقة في الوسط، سميكة عند الحواف)', 'لوح زجاجي مستوٍ'],
     answer: 1,
   },
   conclusion: {
-    quote: '形成近视眼的原因是晶状体太厚，折光能力太强，或者眼球在前后方向上太长，因此来自远处某点的光会聚在视网膜前，到达视网膜时已经不是一点而是一个模糊的光斑了。',
-    why: '利用凹透镜能使光发散的特点，在眼睛前面放一个合适的<b>凹透镜</b>，就能使来自远处物体的光会聚在视网膜上。远视眼正好相反：来自近处某点的光还没有会聚成一点就到达视网膜了，要戴<b>凸透镜</b>矫正。正常的眼睛靠睫状体改变晶状体的形状：看远处时晶状体比较薄，看近处时晶状体变厚。',
-    src: '课本第 126–128 页 · 第五章 第4节 眼睛和眼镜',
+    quote: 'سبب قصر النظر أن الجسيم البلوري سميك جداً وقدرته على كسر الضوء كبيرة جداً، أو أن كرة العين طويلة جداً من الأمام إلى الخلف، لذا يتجمع الضوء الآتي من نقطة بعيدة أمام الشبكية، وعندما يصل إليها لا يكون نقطة بل بقعة ضبابية.',
+    why: 'بالاستفادة من أن العدسة المقعرة تفرّق الضوء، نضع أمام العين <b>عدسة مقعرة</b> مناسبة، فيتجمع الضوء الآتي من الأجسام البعيدة على الشبكية. ومد النظر عكس ذلك تماماً: فالضوء الآتي من نقطة قريبة يصل إلى الشبكية قبل أن يتجمع في نقطة، فيُصحَّح بـ<b>عدسة محدبة</b>. والعين السليمة تغيّر شكل الجسيم البلوري بالجسم الهدبي: فعند النظر إلى البعيد يكون الجسيم البلوري رقيقاً، وعند النظر إلى القريب يصبح سميكاً.',
+    src: 'تجارب إضافية · البصريات',
   },
 
   create({ tag }) {
@@ -61,12 +61,12 @@ export default {
 
     const rays = new RayView({ width: 1.8, glow: 6 });
     group.add(rays.group);
-    const tRet = tag('视网膜', 'pill'), tLens = tag('晶状体', 'pill'), tObj = tag('', 'pill'), tGl = tag('', 'pill');
+    const tRet = tag('الشبكية', 'pill'), tLens = tag('الجسيم البلوري', 'pill'), tObj = tag('', 'pill'), tGl = tag('', 'pill');
 
     const S = { eye: 'normal', near: false, accommodate: 0, accT: 0, glasses: 0, seen: new Set(), drag: null, dragPos: new THREE.Vector3() };
     // 桌上的两副“眼镜片”：拖到眼睛前面就戴上，拖开就摘下
     const tray = [1, 2].map((k) => { const g = new THREE.Group(); g.add(lensMesh({ r: 0.022, convex: k === 2, thick: 0.01, color: 0xcfe8f5 })); g.userData.home = new THREE.Vector3(k === 1 ? -0.2 : -0.14, Y - 0.067, 0); g.position.copy(g.userData.home); group.add(g); return g; });
-    tag('凹透镜', 'pill').loc(group, -0.2, Y - 0.1, 0); tag('凸透镜', 'pill').loc(group, -0.14, Y - 0.1, 0);
+    tag('عدسة مقعرة', 'pill').loc(group, -0.2, Y - 0.1, 0); tag('عدسة محدبة', 'pill').loc(group, -0.14, Y - 0.1, 0);
     let G = null;
     const sc = new OpticsScene();
 
@@ -113,7 +113,7 @@ export default {
       star.position.set(Math.max(objX, -0.3), Y + (S.near ? 0.012 : 0), 0);
       star.visible = true;
       if (S.drag === 'star') star.position.copy(S.dragPos);
-      tObj.loc(group, S.near ? objX : -0.28, Y + 0.035, 0).text(S.near ? '近处的物体' : '← 来自远处物体的光（几乎平行）');
+      tObj.loc(group, S.near ? objX : -0.28, Y + 0.035, 0).text(S.near ? 'جسم قريب' : 'الضوء الآتي من جسم بعيد (شبه متوازٍ) →');
       // 光线
       sc.lenses.length = 0;
       const gl = [0, -0.6, 0.6][S.glasses];         // 眼镜的折光本领（模型里放大了）
@@ -138,7 +138,7 @@ export default {
       // 眼镜模型
       glasses.clear();
       tray.forEach((t, i) => { if (S.drag === t) t.position.copy(S.dragPos); else if (S.glasses === i + 1) t.position.set(-0.055, Y, 0); else t.position.copy(t.userData.home); });
-      tGl.loc(group, -0.055, Y + 0.05, 0).text(S.glasses === 1 ? '凹透镜' : S.glasses === 2 ? '凸透镜' : '').show(!!S.glasses);
+      tGl.loc(group, -0.055, Y + 0.05, 0).text(S.glasses === 1 ? 'عدسة مقعرة' : S.glasses === 2 ? 'عدسة محدبة' : '').show(!!S.glasses);
       tLens.loc(eyeG, 0.0, 0.03, 0);
       // 看到的样子
       const g = viewTex.canvas.getContext('2d');
@@ -160,8 +160,8 @@ export default {
         // 为什么模糊
         if (!sharp) {
           const conv = convergePoint(paths);
-          if (S.accT === 0) G.status(conv == null ? `看不清：光没有会聚在视网膜上。${S.glasses ? '' : '试试从桌上拖一片眼镜片到眼睛前面。'}` : `${S.eye === 'normal' ? '' : '晶状体已经尽力调节了，还是看不清：'}光会聚在<b>视网膜${conv < ret - 0.002 ? '前' : '后'}</b>，到达视网膜时是一个模糊的光斑。${S.glasses ? '' : '试试从桌上拖一片眼镜片到眼睛前面。'}`);
-        } else if (S.accT === 0) G.status(`光会聚在视网膜上，看得清楚。${S.eye === 'normal' ? (S.near ? '看近处时，睫状体收缩，晶状体<b>变厚</b>了。' : '看远处时，睫状体放松，晶状体比较<b>薄</b>。') : ''}`);
+          if (S.accT === 0) G.status(conv == null ? `لا ترى بوضوح: لم يتجمع الضوء على الشبكية. ${S.glasses ? '' : 'جرّب سحب عدسة نظارة من الطاولة إلى أمام العين.'}` : `${S.eye === 'normal' ? '' : 'بذل الجسيم البلوري أقصى ما يستطيع من التكيّف، ومع ذلك لا ترى بوضوح: '}يتجمع الضوء <b>${conv < ret - 0.002 ? 'أمام' : 'خلف'} الشبكية</b>، فيصل إليها بقعة ضبابية. ${S.glasses ? '' : 'جرّب سحب عدسة نظارة من الطاولة إلى أمام العين.'}`);
+        } else if (S.accT === 0) G.status(`يتجمع الضوء على الشبكية، فترى بوضوح. ${S.eye === 'normal' ? (S.near ? 'عند النظر إلى القريب، ينقبض الجسم الهدبي، فـ<b>يصبح</b> الجسيم البلوري <b>سميكاً</b>.' : 'عند النظر إلى البعيد، يرتخي الجسم الهدبي، ويكون الجسيم البلوري <b>رقيقاً</b>.') : ''}`);
         void key;
       }
     };
@@ -189,8 +189,8 @@ export default {
     retarget();
 
     const pointer = draggable(group, [
-      { obj: star, plane: 'xy', offset: 0, hint: '左右拖：把物体放近、放远', onStart: () => { S.drag = 'star'; S.dragPos.copy(star.position); }, onDrag: (p) => S.dragPos.set(clamp(p.x, -0.3, -0.08), Y + 0.006, 0), onEnd: () => { S.drag = null; S.near = S.dragPos.x > -0.2; G?.syncObj?.(); retarget(); } },
-      ...tray.map((t, i) => ({ obj: t, plane: 'xy', offset: 0, hint: () => (S.glasses === i + 1 ? '拖开：摘下眼镜' : '拖到眼睛前面：戴上'), onStart: () => { if (S.glasses === i + 1) S.glasses = 0; S.drag = t; S.dragPos.copy(t.position); }, onDrag: (p) => S.dragPos.set(p.x, p.y, 0), onEnd: () => { S.drag = null; if (Math.hypot(S.dragPos.x + 0.055, S.dragPos.y - Y) < 0.04) S.glasses = i + 1; G?.syncGl?.(); retarget(); } })),
+      { obj: star, plane: 'xy', offset: 0, hint: 'اسحب يميناً ويساراً: قرّب الجسم أو أبعده', onStart: () => { S.drag = 'star'; S.dragPos.copy(star.position); }, onDrag: (p) => S.dragPos.set(clamp(p.x, -0.3, -0.08), Y + 0.006, 0), onEnd: () => { S.drag = null; S.near = S.dragPos.x > -0.2; G?.syncObj?.(); retarget(); } },
+      ...tray.map((t, i) => ({ obj: t, plane: 'xy', offset: 0, hint: () => (S.glasses === i + 1 ? 'اسحبها بعيداً: انزع النظارة' : 'اسحبها إلى أمام العين: البسها'), onStart: () => { if (S.glasses === i + 1) S.glasses = 0; S.drag = t; S.dragPos.copy(t.position); }, onDrag: (p) => S.dragPos.set(p.x, p.y, 0), onEnd: () => { S.drag = null; if (Math.hypot(S.dragPos.x + 0.055, S.dragPos.y - Y) < 0.04) S.glasses = i + 1; G?.syncGl?.(); retarget(); } })),
     ], { tip: tag('', 'pill') });
 
     return {
@@ -199,14 +199,14 @@ export default {
       size: { w: 0.46, d: 0.14, h: 0.18 },
       view: { elev: 8, azim: -6, lookY: 0.5, margin: 0.72 },
       mount(ui) {
-        const eyeSel = seg('眼睛', ['正常的眼睛', '近视眼', '远视眼'], (_, k) => { S.eye = ['normal', 'myopia', 'hyperopia'][k]; retarget(); });
-        const objSel = seg('看什么', ['看远处', '看近处'], (_, k) => { S.near = k === 1; retarget(); });
-        const gl = seg('戴眼镜', ['不戴', '凹透镜', '凸透镜'], (_, k) => { S.glasses = k; retarget(); });
+        const eyeSel = seg('العين', ['عين سليمة', 'عين قصيرة النظر', 'عين مديدة النظر'], (_, k) => { S.eye = ['normal', 'myopia', 'hyperopia'][k]; retarget(); });
+        const objSel = seg('إلى ماذا تنظر', ['إلى البعيد', 'إلى القريب'], (_, k) => { S.near = k === 1; retarget(); });
+        const gl = seg('لبس النظارة', ['دون نظارة', 'عدسة مقعرة', 'عدسة محدبة'], (_, k) => { S.glasses = k; retarget(); });
         const view = h('canvas', { width: 120, height: 120, style: 'width:80px;height:80px;border-radius:50%;border:2px solid #e6dcc8;display:block;margin:4px auto 8px' });
-        ui.controls.append(note('<b>拖远处的光点</b>放近、放远（眼睛会自己调节晶状体）；<b>把桌上的镜片拖到眼睛前面</b>就戴上，拖开就摘下。'), eyeSel.el, objSel.el, gl.el, h('div', { class: 'ctl-label' }, '眼睛看到的'), view, note('近视眼、远视眼的晶状体调节能力有限：调到头也看不清时，就要戴眼镜。'));
+        ui.controls.append(note('<b>اسحب النقطة المضيئة البعيدة</b> لتقرّبها أو تبعدها (والعين تكيّف جسيمها البلوري وحدها)؛ و<b>اسحب العدسة من الطاولة إلى أمام العين</b> لتلبسها، واسحبها بعيداً لتنزعها.'), eyeSel.el, objSel.el, gl.el, h('div', { class: 'ctl-label' }, 'ما تراه العين'), view, note('قدرة الجسيم البلوري على التكيّف في العين القصيرة النظر والمديدة النظر محدودة: فإذا بلغ التكيّف نهايته ولم ترَ بوضوح، يجب لبس النظارة.'));
         G = {
           view, status: (m) => ui.status(m), syncObj: () => objSel.set(S.near ? 1 : 0), syncGl: () => gl.set(S.glasses),
-          goal: goals(ui, [['near', '正常的眼睛：看近处，看晶状体怎样变化'], ['myopia', '近视眼：选一片眼镜，看清远处'], ['hyper', '远视眼：选一片眼镜，看清近处'], ['wrong', '试试戴错的镜片会怎样']]),
+          goal: goals(ui, [['near', 'العين السليمة: انظر إلى القريب، وراقب كيف يتغير الجسيم البلوري'], ['myopia', 'العين القصيرة النظر: اختر عدسة نظارة، لترى البعيد بوضوح'], ['hyper', 'العين المديدة النظر: اختر عدسة نظارة، لترى القريب بوضوح'], ['wrong', 'جرّب ماذا يحدث إذا لبست عدسة خاطئة']]),
         };
         // 近视/远视眼的调节范围有限
         layout();

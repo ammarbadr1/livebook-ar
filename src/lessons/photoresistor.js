@@ -8,23 +8,23 @@ import { lessonBar } from './kit/lessonbar.js';
 import { h, note, table, buttons } from './kit/ui.js';
 
 const CONDITIONS = ['room', 'shade', 'bright'];
-const LABELS = { room: '室内自然光', shade: '手掌遮光', bright: '强光照射' };
+const LABELS = { room: 'ضوء الغرفة الطبيعي', shade: 'حجب الضوء براحة اليد', bright: 'إضاءة قوية' };
 export default {
   id: 'photoresistor',
-  fig: '图5.2-2',
-  title: '光照怎样改变电阻',
-  stampText: '测量',
+  fig: '',
+  title: 'كيف تغيّر الإضاءة المقاومة',
+  stampText: 'قياس',
   predict: {
-    q: '用手遮住光敏电阻，再移开手，欧姆表的指针会怎样变化？',
-    options: ['遮光时偏向高阻端，移开后回落', '遮光时偏向零欧姆端', '所有电阻都不随光照改变'],
+    q: 'إذا حجبنا المقاومة الضوئية باليد، ثم أبعدنا اليد، فكيف يتغير مؤشر مقياس الأوم؟',
+    options: ['عند الحجب ينحرف نحو طرف المقاومة الكبيرة، وبعد إبعاد اليد يعود', 'عند الحجب ينحرف نحو طرف الصفر أوم', 'كل المقاومات لا تتغير بالإضاءة'],
     answer: 0,
-    hint: '这里观察的是电阻值，欧姆表的零刻度在右端。',
+    hint: 'نرصد هنا قيمة المقاومة، وصفر تدريج مقياس الأوم في الطرف الأيمن.',
   },
   conclusion: {
     page: 102, rect: [216.5, 56.12, 531.56, 119.23],
-    quote: '光敏电阻在被光照射时电阻发生变化，原因是： 硫化镉是一种半导体材料，无光照时，载流子极少，导电性能差； 随着光照的增强，载流子增多，导电性变好。',
-    why: '同一光敏元件在遮光、室内光、强光下呈现不同阻值；普通电阻露出一小块导电膜后，在温度近似不变时对照，没有同样明显的变化。高阻端的刻线很密，不能把遮光读数当成断路或精确数值。',
-    src: '课本第 98 页 · 第五章 第2节 常见传感器的工作原理及应用',
+    quote: 'تتغير مقاومة المقاومة الضوئية عند إضاءتها، والسبب: أن كبريتيد الكادميوم مادة نصف ناقلة، ففي غياب الضوء تكون حاملات الشحنة قليلة جداً، والناقلية ضعيفة؛ وبازدياد شدة الإضاءة تكثر حاملات الشحنة، فتتحسن الناقلية.',
+    why: 'يُظهر العنصر الضوئي نفسه قيماً مختلفة للمقاومة عند الحجب وفي ضوء الغرفة وتحت الضوء القوي؛ أما المقاومة العادية، فبعد كشف جزء صغير من غشائها الناقل، لا يظهر فيها تغيّر واضح مماثل عند المقارنة بدرجة حرارة ثابتة تقريباً. وخطوط التدريج عند طرف المقاومة الكبيرة متقاربة جداً، فلا تعدّ قراءة الحجب دارة مفتوحة أو قيمة دقيقة.',
+    src: 'تجارب إضافية · الكهرباء',
   },
   create(ctx) {
     const look = ctx.look;
@@ -52,12 +52,12 @@ export default {
       group,
       back: leave,
       steps: [
-        { id: 'zero', title: '调零', todo: '先机械调零，再选×100挡短接调零。', target: () => aim },
-        { id: 'photo', title: '测光敏电阻', todo: '同一元件分别遮光、移开手、照强光，读原表针。', target: () => aim },
-        { id: 'prepare', title: '普通电阻去漆', todo: '用细砂纸轻磨普通电阻，露出一小块导电膜。', target: () => aim },
-        { id: 'regular', title: '普通电阻对照', todo: '移接两支表笔，重复三种光照。', target: () => aim },
-        { id: 'compare', title: '比较记录', todo: '打开原笔记本，比较两种电阻的六次读数。', target: () => aim },
-        { id: 'off', title: '收表', todo: '关光源、移开表笔，转回OFF。', target: () => aim },
+        { id: 'zero', title: 'ضبط الصفر', todo: 'اضبط الصفر الميكانيكي أولاً، ثم اختر الوضع ×100 واضبط الصفر بقصر المسبارين.', target: () => aim },
+        { id: 'photo', title: 'قِس المقاومة الضوئية', todo: 'احجب العنصر نفسه، ثم أبعد اليد، ثم سلّط عليه ضوءاً قوياً، واقرأ المؤشر الأصلي.', target: () => aim },
+        { id: 'prepare', title: 'أزِل طلاء المقاومة العادية', todo: 'اصنفر المقاومة العادية بلطف بورق صنفرة ناعم، لتكشف جزءاً صغيراً من الغشاء الناقل.', target: () => aim },
+        { id: 'regular', title: 'مقارنة بالمقاومة العادية', todo: 'انقل المسبارين، وكرّر شروط الإضاءة الثلاثة.', target: () => aim },
+        { id: 'compare', title: 'قارن السجلات', todo: 'افتح الدفتر الأصلي، وقارن القراءات الست للمقاومتين.', target: () => aim },
+        { id: 'off', title: 'أعِد المقياس', todo: 'أطفئ المنبع الضوئي، وأبعد المسبارين، وأعِد المفتاح إلى OFF.', target: () => aim },
       ],
     });
     function say(msg, obj = null) {
@@ -95,64 +95,64 @@ export default {
       return CONDITIONS.find((c) => !records[name][c]);
     }
     function guide() {
-      if (!zeroed) return say('点表盘近看。OFF挡拖定位螺丝，让针尖对准左端0。', meter.zero);
+      if (!zeroed) return say('انقر على اللوحة لتقترب. وعلى الوضع OFF اسحب برغي الضبط، ليشير رأس المؤشر إلى الصفر في الطرف الأيسر.', meter.zero);
       if (bar.has('compare')) {
-        if (near) return say('读数已比较。先回到全景收表。');
-        if (on) return say('关掉强光源的棕色开关。', power);
+        if (near) return say('قُورنت القراءات. عُد أولاً إلى المنظر الكامل لتعيد المقياس.');
+        if (on) return say('أطفئ المفتاح البني للمنبع الضوئي القوي.', power);
         const p = pair.probes.red.target || pair.shorted ? pair.probes.red : pair.probes.black;
         if (pair.probes.red.target || pair.probes.black.target || pair.shorted)
-          return say('把两支表笔移到空桌面，彼此分开。', p.handle);
-        if (meter.stop !== 0) return say('转动选择开关回到OFF。', meter.selector);
+          return say('انقل المسبارين إلى سطح الطاولة الفارغ، وافصلهما.', p.handle);
+        if (meter.stop !== 0) return say('أدِر مفتاح الاختيار ليعود إلى OFF.', meter.selector);
         bar.done('off');
-        return say('六次读数已保留，表笔和电源已收好。');
+        return say('حُفظت القراءات الست، وأُعيد المسباران والتغذية.');
       }
-      if (meter.stop !== 3) return say('本次用×100电阻挡。转动原选择开关，或点它旁边的×100字样。', meter.selector);
+      if (meter.stop !== 3) return say('نستعمل هذه المرة وضع المقاومة ×100. أدِر مفتاح الاختيار الأصلي، أو انقر على الكتابة ×100 بجانبه.', meter.selector);
       if (!calibrated) {
-        if (near && !pair.shorted) return say('先回到全景，把两表笔金属尖端碰在一起。');
-        if (!pair.shorted) return say('把两支表笔移离接线柱，让红黑金属尖端相碰。', pair.probes.red.handle);
-        return say('短接后点表盘近看，向左慢拖Ω调零旋钮，使针尖指到右端0。', meter.trim);
+        if (near && !pair.shorted) return say('عُد أولاً إلى المنظر الكامل، ثم اجعل الرأسين المعدنيين للمسبارين يتلامسان.');
+        if (!pair.shorted) return say('أبعد المسبارين عن المربطين، واجعل الرأسين المعدنيين الأحمر والأسود يتلامسان.', pair.probes.red.handle);
+        return say('بعد القصر انقر على اللوحة لتقترب، واسحب زر ضبط صفر الأوم ببطء نحو اليسار، ليشير رأس المؤشر إلى الصفر في الطرف الأيمن.', meter.trim);
       }
       if (bar.has('photo') && wear < 1) {
-        if (near) return say('三种光照已测。回到全景，用细砂纸轻磨普通电阻的漆层。');
-        if (on) return say('先关强光源，再准备普通电阻对照。', power);
+        if (near) return say('قِيست شروط الإضاءة الثلاثة. عُد إلى المنظر الكامل، واصنفر طبقة طلاء المقاومة العادية بلطف بورق الصنفرة الناعم.');
+        if (on) return say('أطفئ المنبع الضوئي القوي أولاً، ثم استعد للمقارنة بالمقاومة العادية.', power);
         if ([pair.probes.red.target, pair.probes.black.target].some((t) => t?.startsWith('R.')))
           return say(
-            '去漆前先将表笔移离普通电阻。',
+            'قبل إزالة الطلاء أبعد المسبارين عن المقاومة العادية.',
             pair.probes.red.target?.startsWith('R.') ? pair.probes.red.handle : pair.probes.black.handle,
           );
-        return say('把细砂纸拖到台前普通电阻上，贴住漆层轻轻来回磨。', sandpaper);
+        return say('اسحب ورق الصنفرة الناعم إلى المقاومة العادية في مقدمة الطاولة، وألصقه بطبقة الطلاء وافرك بلطف ذهاباً وإياباً.', sandpaper);
       }
-      if (bar.has('photo') && bar.has('regular')) return say('打开左边笔记本，比较六次记录并选择结论。');
+      if (bar.has('photo') && bar.has('regular')) return say('افتح الدفتر على اليسار، وقارن السجلات الست واختر الاستنتاج.');
       const name = !bar.has('photo') ? 'P' : 'R',
         part = name === 'P' ? photo : regular,
         need = needed(name);
       if (near && connected() !== name)
-        return say('先回到全景，再把两笔接到' + (name === 'P' ? '光敏' : '普通') + '电阻的两端。');
+        return say('عُد أولاً إلى المنظر الكامل، ثم صِل المسبارين بطرفي المقاومة ' + (name === 'P' ? 'الضوئية' : 'العادية') + '.');
       if (connected() !== name) {
         const p =
           [pair.probes.red, pair.probes.black].find((p) => !p.target?.startsWith(name + '.')) || pair.probes.black;
-        return say('把红黑表笔分别拖到' + (name === 'P' ? '后排光敏' : '台前普通') + '电阻的两个金属接点。', p.handle);
+        return say('اسحب المسبارين الأحمر والأسود إلى نقطتي التماس المعدنيتين للمقاومة ' + (name === 'P' ? 'الضوئية في الصف الخلفي' : 'العادية في مقدمة الطاولة') + '.', p.handle);
       }
-      if (name === 'R' && paperOnR()) return say('把砂纸移回台前空处，露出刚磨出的导电膜。', sandpaper);
+      if (name === 'R' && paperOnR()) return say('أعِد ورق الصنفرة إلى مكان فارغ في مقدمة الطاولة، ليظهر الغشاء الناقل الذي كُشف للتو.', sandpaper);
       const current = condition(part);
       if (current && !records[name][current])
         return say(
           near
-            ? '沿针尖点外圈红色Ω刻度。读数乘100；靠近∞端只记高阻范围。'
-            : LABELS[current] + '已就位。点表盘近看，读原指针。',
+            ? 'انقر على تدريج الأوم الأحمر الخارجي عند رأس المؤشر. واضرب القراءة في 100؛ وقرب الطرف ∞ سجّل مجال المقاومة الكبيرة فقط.'
+            : LABELS[current] + 'في الموضع. انقر على اللوحة لتقترب، واقرأ المؤشر الأصلي.',
           meter.face,
         );
-      if (near) return say('这一条件已有记录。回到全景，改变原元件的光照再测。');
-      if (need !== 'bright' && on) return say('先关掉棕色开关，去掉附加强光。', power);
-      if (need === 'shade') return say('把遮光手的掌心移到正在测量的元件正上方。', hand);
-      if (light(part, false) <= 490) return say('把遮光手移到右侧空处，让元件露出来。', hand);
+      if (near) return say('سُجّل هذا الشرط من قبل. عُد إلى المنظر الكامل، وغيّر إضاءة العنصر الأصلي ثم قِس.');
+      if (need !== 'bright' && on) return say('أطفئ المفتاح البني أولاً، لتزيل الضوء القوي الإضافي.', power);
+      if (need === 'shade') return say('انقل راحة اليد الحاجبة إلى فوق العنصر المقيس مباشرة.', hand);
+      if (light(part, false) <= 490) return say('انقل اليد الحاجبة إلى مكان فارغ على اليمين، ليظهر العنصر.', hand);
       if (need === 'bright') {
         if (Math.hypot(lamp.position.x - part.group.position.x, lamp.position.z - part.group.position.z) > 0.02)
-          return say('拖动灯座，把灯头移到正在测量的元件上方。', lampBase);
-        if (!on) return say('点灯座上的棕色开关，让强光照射元件。', power);
-        return say('把灯头移近元件正上方，保证强光照到表面。', lampBase);
+          return say('اسحب قاعدة المصباح، لتنقل رأسه إلى فوق العنصر المقيس.', lampBase);
+        if (!on) return say('انقر على المفتاح البني في قاعدة المصباح، ليضيء الضوء القوي العنصر.', power);
+        return say('قرّب رأس المصباح إلى فوق العنصر مباشرة، ليصل الضوء القوي إلى سطحه.', lampBase);
       }
-      return say('移开手、关闭强光，恢复室内自然光后再读表。', hand);
+      return say('أبعد اليد، وأطفئ الضوء القوي، واستعد ضوء الغرفة الطبيعي ثم اقرأ المقياس.', hand);
     }
     pair = meterProbes(circuit, ['P.a', 'P.b', 'R.a', 'R.b'], {
       obstacles: [sandpaper, lampBase],
@@ -193,7 +193,7 @@ export default {
     function choose(index) {
       enter();
       if (index === meter.stop) return guide();
-      if (!zeroed && index !== 0) return say('先在OFF挡调定位螺丝，让针尖回到左端0。', meter.zero);
+      if (!zeroed && index !== 0) return say('اضبط أولاً برغي الضبط على الوضع OFF، ليعود رأس المؤشر إلى الصفر في الطرف الأيسر.', meter.zero);
       calibrated = false;
       stable = 0;
       meter.trimOffset = adjustment + ({ 1: 0.13, 10: -0.11, 100: 0.08 }[METER_STOPS[index].multiplier] || 0);
@@ -203,21 +203,21 @@ export default {
     function read(point) {
       if (!zeroed || !calibrated || meter.stop !== 3) return guide();
       const name = connected();
-      if (!name) return say('两笔须接同一电阻的两端；短接或悬空都不能记录元件阻值。');
+      if (!name) return say('يجب أن يوصل المسباران بطرفي المقاومة نفسها؛ فلا تُسجَّل مقاومة العنصر والمسباران مقصوران أو معلّقان.');
       if (name === 'R' && (wear < 1 || paperOnR()))
-        return say('普通电阻要先露出一小块导电膜，并移开砂纸，再做光照对照。');
+        return say('يجب أولاً كشف جزء صغير من الغشاء الناقل في المقاومة العادية، وإبعاد ورق الصنفرة، ثم إجراء المقارنة بالإضاءة.');
       const c = condition(name === 'P' ? photo : regular);
-      if (!c) return say('当前光照介于两种条件之间。回全景把掌心或灯头对准，再读数。');
-      if (stable < 0.45) return say('指针还在变化，稍等稳定后再读。');
+      if (!c) return say('الإضاءة الحالية بين شرطين. عُد إلى المنظر الكامل وصوّب راحة اليد أو رأس المصباح، ثم اقرأ.');
+      if (stable < 0.45) return say('المؤشر ما زال يتغير، فانتظر قليلاً حتى يستقر ثم اقرأ.');
       const mark = meter.pickScale(point);
-      if (!mark || mark.scale !== 'ohm') return say('读外圈红色Ω刻度，不读内圈电压刻度。');
-      if (Math.abs(mark.fraction - meter.display) > 0.017) return say('沿原指针的方向找到外圈刻度，再点一次。');
+      if (!mark || mark.scale !== 'ohm') return say('اقرأ تدريج الأوم الأحمر الخارجي، لا تدريج التوتر الداخلي.');
+      if (Math.abs(mark.fraction - meter.display) > 0.017) return say('اتبع اتجاه المؤشر الأصلي حتى التدريج الخارجي، وانقر مرة أخرى.');
       // 200以外已没有细分刻度，不能按光照模型反算伪精确结果。
       const high = meter.display < 20 / 220,
         estimate = ohmScaleValue(mark.fraction),
         scale = estimate < 10 ? 10 : 1,
         raw = high ? null : Math.round(estimate * scale) / scale;
-      const value = high ? '大于20 kΩ（高阻端）' : raw * 100 + ' Ω';
+      const value = high ? 'أكبر من \u206620 kΩ\u2069 (طرف المقاومة الكبيرة)' : raw * 100 + ' Ω';
       records[name][c] = { raw, value };
       renderRows();
       bar.undo('compare', 'off');
@@ -226,11 +226,11 @@ export default {
       leave();
       const next = instruction;
       say(
-        (name === 'P' ? '光敏电阻' : '普通电阻') +
+        (name === 'P' ? 'المقاومة الضوئية' : 'المقاومة العادية') +
           '·' +
           LABELS[c] +
-          '：' +
-          (high ? '只能读出大于20 kΩ，不是断路。' : `${raw}×100＝${value}。`) +
+          ': ' +
+          (high ? 'لا يمكن إلا قراءة أنها أكبر من \u206620 kΩ\u2069، وهذه ليست دارة مفتوحة.' : `${raw}×100＝${value}.`) +
           next,
         aim,
       );
@@ -243,9 +243,9 @@ export default {
           const r = records[name][c];
           if (r)
             rows.add([
-              name === 'P' ? '光敏电阻' : '普通电阻',
+              name === 'P' ? 'المقاومة الضوئية' : 'المقاومة العادية',
               LABELS[c],
-              r.raw === null ? '超过200刻线' : String(r.raw),
+              r.raw === null ? 'تتجاوز خط التدريج 200' : String(r.raw),
               r.value,
             ]);
         }
@@ -257,7 +257,7 @@ export default {
         obj,
         plane: 'xz',
         offset: meter.selector.position.y,
-        hint: isZero ? '拖动机械调零螺丝' : '拖动欧姆调零旋钮',
+        hint: isZero ? 'اسحب برغي الضبط الميكانيكي للصفر' : 'اسحب زر ضبط صفر الأوم',
         onStart() {
           enter();
           grab = isZero ? meter.mechanical : adjustment;
@@ -266,13 +266,13 @@ export default {
           if (!from) return;
           if (isZero) {
             if (meter.stop !== 0 || pair.shorted || pair.probes.red.target || pair.probes.black.target)
-              return say('先把表笔分开、移离元件，并转至OFF。');
+              return say('افصل المسبارين أولاً، وأبعدهما عن العنصر، وأدِر إلى OFF.');
             let v = clamp(grab + (p.x - from.x) * 2.5, -0.12, 0.12);
             if (Math.abs(v) < 0.005) v = 0;
             meter.mechanical = v;
             meter.zero.rotation.y = v * 8;
           } else {
-            if (meter.stop !== 3 || !pair.shorted) return say('先选×100挡，并让两表笔尖端相碰。');
+            if (meter.stop !== 3 || !pair.shorted) return say('اختر أولاً الوضع ×100، واجعل رأسي المسبارين يتلامسان.');
             adjustment = clamp(grab + (p.x - from.x) * 10, -0.3, 0.3);
             if (Math.abs(adjustment + 0.08) < 0.015) adjustment = -0.08;
             meter.trimOffset = adjustment + 0.08;
@@ -302,7 +302,7 @@ export default {
           obj: meter.selector,
           plane: 'xz',
           offset: meter.selector.position.y,
-          hint: '转动选择开关',
+          hint: 'أدِر مفتاح الاختيار',
           onDrag(p) {
             choose(meter.pickStop(meter.group.worldToLocal(group.localToWorld(p.clone()))));
           },
@@ -313,7 +313,7 @@ export default {
           plane: 'xz',
           offset: HAND_HOME[1] + 0.007,
           keepOffset: true,
-          hint: '移动手掌遮住或露出元件',
+          hint: 'حرّك راحة اليد لتحجب العنصر أو تكشفه',
           onStart: enter,
           onDrag(p) {
             hand.position.set(clamp(p.x, -0.025, 0.22), HAND_HOME[1], clamp(p.z, -0.1, 0.14));
@@ -328,7 +328,7 @@ export default {
           plane: 'xz',
           offset: 0.012,
           keepOffset: true,
-          hint: '拖灯座移动照射位置',
+          hint: 'اسحب قاعدة المصباح لتغيّر موضع الإضاءة',
           onStart: enter,
           onDrag(p) {
             lamp.position.set(clamp(p.x, 0.02, 0.17), 0, clamp(p.z, -0.09, 0.09));
@@ -342,14 +342,14 @@ export default {
           plane: 'xz',
           offset: 0.035,
           keepOffset: true,
-          hint: '把砂纸贴着普通电阻轻轻来回磨',
+          hint: 'ألصق ورق الصنفرة بالمقاومة العادية وافرك بلطف ذهاباً وإياباً',
           onStart() {
             enter();
             previousPaper = sandpaper.position.clone();
           },
           onDrag(p) {
             if ([pair.probes.red.target, pair.probes.black.target].some((t) => t?.startsWith('R.')))
-              return say('先把表笔移离普通电阻，再轻磨漆层。');
+              return say('أبعد المسبارين أولاً عن المقاومة العادية، ثم اصنفر طبقة الطلاء بلطف.');
             const x = clamp(p.x, -0.04, 0.18),
               z = clamp(p.z, -0.02, 0.15),
               rx = regular.group.position.x,
@@ -368,8 +368,8 @@ export default {
             sandpaper.position.set(x, Math.abs(x - rx) < 0.032 && Math.abs(z - rz) < 0.02 ? 0.0271 : 0.004, z);
             previousPaper.copy(sandpaper.position);
             if (wear >= 1) bar.done('prepare');
-            if (wear >= 1) say('已露出一小块导电膜。把砂纸移回台前空处，再把两笔移接普通电阻。', sandpaper);
-            else say('砂纸须贴在普通电阻漆层上，轻轻来回移动。', sandpaper);
+            if (wear >= 1) say('كُشف جزء صغير من الغشاء الناقل. أعِد ورق الصنفرة إلى مكان فارغ في مقدمة الطاولة، ثم انقل المسبارين إلى المقاومة العادية.', sandpaper);
+            else say('يجب أن يلتصق ورق الصنفرة بطبقة طلاء المقاومة العادية، ويتحرك بلطف ذهاباً وإياباً.', sandpaper);
           },
           onEnd: guide,
         },
@@ -379,7 +379,7 @@ export default {
         taps: [
           {
             obj: power,
-            hint: '开关强光源',
+            hint: 'شغّل المنبع الضوئي القوي أو أطفئه',
             onTap() {
               enter();
               on = !on;
@@ -390,7 +390,7 @@ export default {
           },
           {
             obj: meter.face,
-            hint: '近看原表盘并读外圈刻度',
+            hint: 'اقترب من اللوحة الأصلية واقرأ التدريج الخارجي',
             onTap(ray) {
               const hit = ray.intersectObject(meter.face)[0];
               if (!hit) return;
@@ -405,8 +405,8 @@ export default {
       },
     );
     function compare() {
-      if (!bar.has('photo') || !bar.has('regular')) return say('先完成两种电阻在三种光照下的六次记录。');
-      if (choice.value !== 'photo') return say('比较同一行条件改变前后的记录：哪种元件的阻值明显随光照改变？');
+      if (!bar.has('photo') || !bar.has('regular')) return say('أكمل أولاً التسجيلات الست للمقاومتين في شروط الإضاءة الثلاثة.');
+      if (choice.value !== 'photo') return say('قارن السجلات قبل تغيير الشرط في السطر نفسه وبعده: أي العنصرين تتغير مقاومته بوضوح مع الإضاءة؟');
       bar.done('compare');
       leave();
     }
@@ -454,30 +454,30 @@ export default {
       mount(panel) {
         ui = panel;
         bar.attach(ui);
-        rows = table(['元件', '光照条件', '外圈Ω刻度', '×100后阻值']);
+        rows = table(['العنصر', 'شرط الإضاءة', 'تدريج الأوم الخارجي', 'المقاومة بعد الضرب ×100']);
         choice = h(
           'select',
           {
-            'aria-label': '光照对电阻的影响',
+            'aria-label': 'أثر الإضاءة في المقاومة',
             onchange() {
               bar.undo('compare', 'off');
             },
           },
-          h('option', { value: '' }, '按记录选择'),
-          h('option', { value: 'photo' }, '光敏电阻变化明显；普通电阻基本不变'),
-          h('option', { value: 'both' }, '两种电阻都明显减小'),
-          h('option', { value: 'none' }, '两种电阻都不变'),
+          h('option', { value: '' }, 'اختر بحسب السجل'),
+          h('option', { value: 'photo' }, 'المقاومة الضوئية تتغير بوضوح؛ والمقاومة العادية لا تتغير تقريباً'),
+          h('option', { value: 'both' }, 'المقاومتان كلتاهما تنقصان بوضوح'),
+          h('option', { value: 'none' }, 'المقاومتان كلتاهما لا تتغيران'),
         );
         ui.data.append(
           rows.el,
-          h('div', { class: 'read-row' }, h('label', {}, '比较光照影响', choice)),
-          buttons([{ text: '核对比较', onClick: compare }]).el,
+          h('div', { class: 'read-row' }, h('label', {}, 'قارن أثر الإضاءة', choice)),
+          buttons([{ text: 'تحقق من المقارنة', onClick: compare }]).el,
         );
         ui.notes.append(
           note(
-            '外圈Ω刻度乘100。高于200刻线只记“大于20 kΩ”，不能当作断路。强光源代替阳光作定性对照；温度近似不变，不模拟照射升温。',
+            'اضرب تدريج الأوم الخارجي في 100. وما يتجاوز خط التدريج 200 يُسجَّل «أكبر من ⁦20 kΩ⁩» فقط، ولا يُعدّ دارة مفتوحة. والمنبع الضوئي القوي يقوم مقام ضوء الشمس في مقارنة نوعية؛ ودرجة الحرارة ثابتة تقريباً، ولا نحاكي ارتفاع الحرارة بالإضاءة.',
           ),
-          buttons([{ text: '全部重做', onClick: reset }]).el,
+          buttons([{ text: 'أعِد كل شيء', onClick: reset }]).el,
         );
         reset();
       },

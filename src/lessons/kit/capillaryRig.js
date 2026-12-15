@@ -54,7 +54,7 @@ export function capillaryRig() {
     const grip = block(assembly, 0.024, 0.022, 0.022, 0, 0.102, -0.078, k ? 0x5c7764 : 0x5b6b7a);
     grip.name = k ? 'plastic-grip' : 'glass-grip';
     assemblies.push({ group: assembly, grip });
-    const tag = label(k ? 'PP笔芯' : '洁净玻璃', x, 0.262, -0.078, 0.1, 0.016);
+    const tag = label(k ? 'أنبوب قلم PP' : 'زجاج نظيف', x, 0.262, -0.078, 0.1, 0.016);
     tag.material.depthTest = true;
     const tex = canvasTex(160, 960, (c, W, H) => {
       c.fillStyle = '#eee9d6';
@@ -147,9 +147,9 @@ export function capillaryRig() {
     tube.add(hit);
     tubes.push({ group: tube, liquid, surface, r });
   }
-  const info = label('管径径向放大4倍；高度不放大', 0, 0.0005, 0.115, 0.29, 0.016);
+  const info = label('قطر الأنبوب مكبّر 4 مرات؛ والارتفاع غير مكبّر', 0, 0.0005, 0.115, 0.29, 0.016);
   info.rotation.x = -Math.PI / 2;
-  const diam = label('编号后为内径 / mm', 0, 0.0005, 0.14, 0.19, 0.014);
+  const diam = label('بعد الرقم: القطر الداخلي \u2066/ mm\u2069', 0, 0.0005, 0.14, 0.19, 0.014);
   diam.rotation.x = -Math.PI / 2;
   function water(models) {
     const key = models.map((m) => m.bottom.toFixed(5)).join();

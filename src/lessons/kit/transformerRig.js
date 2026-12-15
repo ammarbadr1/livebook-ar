@@ -160,7 +160,7 @@ export function transformerRig() {
   );
   indicator.position.set(0.031, 0.038, -0.004);
   source.add(indicator);
-  const powerLabels = ['断电', '通电'].map((t) => legend(source, t, 0.026, 0.0366, 0.009, 0.035, 0.013, 164));
+  const powerLabels = ['مفصول', 'موصول'].map((t) => legend(source, t, 0.026, 0.0366, 0.009, 0.035, 0.013, 164));
   const meter = multimeterTool({ stops: AC_STOPS, ac: true, largeSelector: true });
   meter.mechanical = 0;
   meter.group.position.set(0.155, 0, -0.018);

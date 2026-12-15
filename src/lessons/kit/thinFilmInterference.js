@@ -21,7 +21,7 @@ export function filmReflectance(thickness, cosine = 1, wavelength = THIN_FILM.wa
     wavelength <= 0 ||
     index <= 1
   )
-    throw new RangeError('薄膜光学参数无效');
+    throw new RangeError('ثوابت الغشاء الرقيق الضوئية غير صالحة');
   if (thickness === 0) return 0;
   const c = Math.max(1e-8, cosine),
     ct = Math.sqrt(1 - (1 - c * c) / (index * index)),
@@ -78,7 +78,7 @@ export class ThinFilmInterference {
     this.draws = 0;
   }
   setHeight(y) {
-    if (!Number.isFinite(y)) throw new RangeError('环高度无效');
+    if (!Number.isFinite(y)) throw new RangeError('ارتفاع الحلقة غير صالح');
     this.height = Math.max(THIN_FILM.low, Math.min(THIN_FILM.high, y));
     if (this.height + THIN_FILM.radius < THIN_FILM.waterLevel) {
       this.wet = true;
@@ -90,7 +90,7 @@ export class ThinFilmInterference {
     }
   }
   advance(dt) {
-    if (!Number.isFinite(dt) || dt < 0) throw new RangeError('时间步无效');
+    if (!Number.isFinite(dt) || dt < 0) throw new RangeError('خطوة الزمن غير صالحة');
     if (this.film) this.age += dt;
   }
   get volume() {

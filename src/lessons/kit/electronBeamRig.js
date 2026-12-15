@@ -137,7 +137,7 @@ export function electronBeamRig() {
     0.008,
   );
   group.add(fieldArrow);
-  const fieldLabels = ['⊗ 磁场向里（示意）', '⊙ 磁场向外（示意）'].map(text => {
+  const fieldLabels = ['⊗ الحقل نحو الداخل (توضيحي)', '⊙ الحقل نحو الخارج (توضيحي)'].map(text => {
     const plate = textPlate(text, { w: 0.115, h: 0.021, font: 'bold 53px sans-serif', bg: '#fff5df', color: '#214859' });
     plate.position.set(0, CENTER + 0.112, 0.04);
     group.add(plate);
@@ -204,11 +204,11 @@ export function electronBeamRig() {
       g.fillStyle = '#19383d'; g.font = 'bold 68px sans-serif';
       g.fillText(value, px, 140);
     };
-    label(power.position.x, '电源', on ? '开' : '关');
-    label(voltage.position.x, '加速电压', (on ? volts : 0) + ' V');
-    label(current.position.x, '励磁电流', (on ? amps : 0).toFixed(2) + ' A');
-    label(turn.position.x, '枪口转角', angle + '°');
-    label(polarity.position.x, '换向档', direction < 0 ? '向里' : '向外');
+    label(power.position.x, 'التغذية', on ? 'تشغيل' : 'إيقاف');
+    label(voltage.position.x, 'توتر التسريع', (on ? volts : 0) + ' V');
+    label(current.position.x, 'تيار التهييج', (on ? amps : 0).toFixed(2) + ' A');
+    label(turn.position.x, 'زاوية الفوهة', angle + '°');
+    label(polarity.position.x, 'عاكس الاتجاه', direction < 0 ? 'نحو الداخل' : 'نحو الخارج');
     displayTex.needsUpdate = true;
   }
   return {

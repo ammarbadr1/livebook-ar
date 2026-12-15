@@ -42,7 +42,7 @@ export function microscopeRig() {
   tube(turret, [0, 0, 0], [0, 0.012, 0], 0.018, 0x525b60);
   for (const [i, c] of [0x597e99, 0x5b676e].entries()) {
     const obj = tube(turret, [i * 0.014 - 0.007, 0, 0], [i * 0.014 - 0.007, -0.036 - i * 0.005, 0], 0.0058, c);
-    obj.name = i ? '100×物镜' : '40×物镜';
+    obj.name = i ? 'عدسة شيئية \u2066100×\u2069' : 'عدسة شيئية \u206640×\u2069';
   }
   tube(group, [-0.094, 0.173, -0.012], [-0.094, 0.212, -0.035], 0.012, 0xbfc0b9);
   for (const s of [-1, 1])

@@ -14,21 +14,21 @@ const S_LEGS = 4 * LW * LW, S_TOP = TW * TD;
 
 export default {
   id: 'pressure',
-  fig: '图9.1-3',
-  title: '压力和受力面积对海绵形变的影响',
-  stampText: '观察',
+  fig: '',
+  title: 'أثر قوة الضغط ومساحة السطح في تشوّه الإسفنج',
+  stampText: 'رصد',
   predict: {
-    q: '桌面上放同样一个钩码。小桌<b>桌腿朝下</b>放在海绵上，和<b>桌面朝下</b>放在海绵上——<br>哪一次海绵凹陷得深？',
-    hint: '课本第 41 页「演示」',
-    options: ['桌腿朝下', '桌面朝下', '一样深'],
+    q: 'نضع على الطاولة الصغيرة ثقلاً واحداً نفسه. إذا وُضعت الطاولة على الإسفنج <b>وأرجلها نحو الأسفل</b>، ثم <b>وسطحها نحو الأسفل</b>،<br>ففي أي مرة يتقعّر الإسفنج أكثر؟',
+    hint: 'تجارب إضافية · الموائع',
+    options: ['الأرجل نحو الأسفل', 'السطح نحو الأسفل', 'التقعّر نفسه'],
     answer: 0,
   },
   conclusion: {
     page: 45, rect: [62, 393, 360, 560],       // 课本第 41 页
-    quote: '实验结果表明，海绵在压力作用下的形变情况不仅跟压力的大小有关，而且跟受力面积有关。在物理学中，物体所受压力的大小与受力面积之比叫作压强。',
+    quote: 'تبيّن نتيجة التجربة أن تشوّه الإسفنج تحت تأثير قوة الضغط لا يتعلق بشدة قوة الضغط فقط، بل يتعلق أيضاً بمساحة السطح الذي تؤثر فيه. وفي الفيزياء نسمّي نسبة شدة قوة الضغط المؤثرة في جسم إلى مساحة السطح الذي تؤثر فيه: الضغط.',
     formula: '<i>p</i> = <i>F</i> / <i>S</i>',
-    why: '甲和乙：受力面积相同（都是四条桌腿），乙的压力大，海绵凹陷得深。乙和丙：压力相同（小桌和一个钩码），丙的受力面积大得多，海绵几乎看不出凹陷。所以压力的作用效果（海绵形变的程度）与压力和受力面积都有关——压力越大、受力面积越小，作用效果越明显。这就是压强 p = F/S。',
-    src: '课本第 41 页 · 第九章 第1节 压强',
+    why: '(أ) و(ب): مساحة السطح واحدة (الأرجل الأربع في الحالتين)، وقوة الضغط في (ب) أكبر، فيتقعّر الإسفنج أكثر. (ب) و(ج): قوة الضغط واحدة (الطاولة الصغيرة وثقل واحد)، ومساحة السطح في (ج) أكبر بكثير، فلا يكاد يُرى تقعّر في الإسفنج. لذا فأثر قوة الضغط (درجة تشوّه الإسفنج) يتعلق بقوة الضغط وبمساحة السطح كليهما؛ فكلما كبرت قوة الضغط وصغرت مساحة السطح كان الأثر أوضح. وهذا هو الضغط \u2066p = F/S\u2069.',
+    src: 'تجارب إضافية · الموائع',
   },
 
   create({ tag }) {
@@ -97,17 +97,17 @@ export default {
       S.on.forEach((w, i) => w.position.set((i - (S.n - 1) / 2) * 0.03, topY + w.height + (S.flipT < 1 ? 0.06 : 0), 0));
       let k = 0;
       weights.forEach((w) => { if (w === S.drag) w.position.copy(S.dragPos); else if (!S.on.includes(w)) { w.position.set(SW / 2 + 0.03 + k * 0.032, w.height, 0.02); k++; } });
-      dTag.loc(group, SW / 2 - 0.02, SH + 0.02, SD / 2).text(`凹陷约 ${(S.d * 1000).toFixed(1)} mm`);
+      dTag.loc(group, SW / 2 - 0.02, SH + 0.02, SD / 2).text(`التقعّر نحو \u2066${(S.d * 1000).toFixed(1)} mm\u2069`);
     };
     deform(); layout();
     // 直接动手：拖钩码放到小桌上 / 拿下来；点小桌把它翻过来
     const pointer = draggable(group, [
-      ...weights.map((w) => ({ obj: w, plane: 'xy', offset: 0, keepOffset: true, hint: () => (S.on.includes(w) ? '拖开就拿下来' : '拖到小桌上'),
+      ...weights.map((w) => ({ obj: w, plane: 'xy', offset: 0, keepOffset: true, hint: () => (S.on.includes(w) ? 'اسحبه بعيداً لتنزعه' : 'اسحبه إلى الطاولة الصغيرة'),
         onStart: () => { S.on = S.on.filter((x) => x !== w); S.drag = w; S.dragPos.copy(w.position); S.settle = 0; },
         onDrag: (p) => S.dragPos.copy(p),
         onEnd: () => { S.drag = null; if (Math.abs(S.dragPos.x) < TW / 2 + 0.01 && S.dragPos.y > SH && S.dragPos.y < SH + LEG + 0.09) { S.on.push(w); S.settle = 0; } } })),
-    ], { tip: tag('', 'pill'), taps: [{ obj: tbl, hint: () => (S.flip ? '点一下：翻回来（桌腿朝下）' : '点一下：把小桌翻过来（桌面朝下）'), onTap: () => { if (S.flipT < 1) return; S.flip = !S.flip; S.flipT = 0; S.settle = 0; } }] });
-    const name = () => (S.flip ? '丙' : S.n ? '乙' : '甲');
+    ], { tip: tag('', 'pill'), taps: [{ obj: tbl, hint: () => (S.flip ? 'انقر: أعِدها (الأرجل نحو الأسفل)' : 'انقر: اقلب الطاولة الصغيرة (السطح نحو الأسفل)'), onTap: () => { if (S.flipT < 1) return; S.flip = !S.flip; S.flipT = 0; S.settle = 0; } }] });
+    const name = () => (S.flip ? '(ج)' : S.n ? '(ب)' : '(أ)');
 
     return {
       group,
@@ -115,26 +115,26 @@ export default {
       size: { w: 0.36, d: 0.16, h: 0.1 },
       view: { elev: 24, azim: 0, lookY: 0.35, margin: 1.15 },
       mount(ui) {
-        const out = readout([{ key: 'f', label: '压力 F', unit: 'N' }, { key: 's', label: '受力面积 S', unit: 'cm²' }, { key: 'd', label: '海绵凹陷（模拟值）', unit: 'mm' }]);
-        const tb = table(['', '小桌', '压力 F/N', '受力面积', '海绵凹陷'], { note: '凹陷的毫米数是按海绵软硬估算的模拟值；课本上只比较“深、浅”。' });
-        const flip = seg('小桌', ['桌腿朝下', '桌面朝下'], (_, k) => { if (!!k !== S.flip && S.flipT >= 1) { S.flip = !!k; S.flipT = 0; S.settle = 0; } });
-        const nw = seg('桌上的钩码', ['不放', '1 个', '2 个'], (_, k) => { S.on = weights.slice(0, k); S.settle = 0; });
+        const out = readout([{ key: 'f', label: 'قوة الضغط F', unit: 'N' }, { key: 's', label: 'مساحة السطح S', unit: 'cm²' }, { key: 'd', label: 'تقعّر الإسفنج (قيمة محاكاة)', unit: 'mm' }]);
+        const tb = table(['', 'الطاولة الصغيرة', 'قوة الضغط \u2066F/N\u2069', 'مساحة السطح', 'تقعّر الإسفنج'], { note: 'عدد المليمترات للتقعّر قيمة محاكاة مقدّرة بحسب ليونة الإسفنج؛ والكتاب يقارن فقط «عميق وضحل».' });
+        const flip = seg('الطاولة الصغيرة', ['الأرجل نحو الأسفل', 'السطح نحو الأسفل'], (_, k) => { if (!!k !== S.flip && S.flipT >= 1) { S.flip = !!k; S.flipT = 0; S.settle = 0; } });
+        const nw = seg('الثقل على الطاولة', ['لا شيء', 'ثقل واحد', 'ثقلان'], (_, k) => { S.on = weights.slice(0, k); S.settle = 0; });
         S.sync = () => { flip.set(S.flip ? 1 : 0); nw.set(S.on.length); };
-        ui.controls.append(flip.el, nw.el, note('也可以直接动手：<b>把旁边的钩码拖到小桌上</b>（拖开就拿下来）；<b>点小桌</b>把它翻过来。'), out.el, note('小桌重 1 N，每个钩码重 2 N。桌腿 4 条，每条底面 0.81 cm²；桌面 59 cm²。'));
+        ui.controls.append(flip.el, nw.el, note('ويمكنك التنفيذ بيدك مباشرة: <b>اسحب الثقل المجاور إلى الطاولة الصغيرة</b> (واسحبه بعيداً لتنزعه)؛ و<b>انقر على الطاولة الصغيرة</b> لتقلبها.'), out.el, note('ثقل الطاولة الصغيرة \u20661 N\u2069، وثقل كل ثقل \u20662 N\u2069. للطاولة 4 أرجل، مساحة قاعدة كل منها \u20660.81 cm²\u2069؛ ومساحة سطحها \u206659 cm²\u2069.'));
         ui.data.append(tb.el);
         const cq = buttons([0, 1, 2].map(() => ({ text: '', ghost: true, onClick: () => {} })));
         cq.el.hidden = true;
         ui.controls.prepend(cq.el);
         const CMP = {
-          ab: { q: '比较甲、乙：<b>受力面积相同</b>（都是桌腿朝下），乙的压力大。看海绵——', opts: ['压力越大，海绵凹陷越深', '压力越大，海绵凹陷越浅', '凹陷一样深，和压力无关'], ok: '对：受力面积相同时，<b>压力越大</b>，压力的作用效果越明显。现在把小桌翻过来（桌面朝下），保持一个钩码。' },
-          bc: { q: '比较乙、丙：<b>压力相同</b>（都是一个钩码），丙是桌面朝下、受力面积大。看海绵——', opts: ['受力面积越小，海绵凹陷越深', '受力面积越大，海绵凹陷越深', '凹陷一样深，和受力面积无关'], ok: '对：压力相同时，<b>受力面积越小</b>，压力的作用效果越明显。' },
+          ab: { q: 'قارن (أ) و(ب): <b>مساحة السطح واحدة</b> (الأرجل نحو الأسفل في الحالتين)، وقوة الضغط في (ب) أكبر. انظر إلى الإسفنج:', opts: ['كلما كبرت قوة الضغط، ازداد تقعّر الإسفنج', 'كلما كبرت قوة الضغط، قلّ تقعّر الإسفنج', 'التقعّر نفسه، ولا علاقة له بقوة الضغط'], ok: 'صحيح: عند تساوي مساحة السطح، <b>كلما كبرت قوة الضغط</b> كان أثرها أوضح. اقلب الآن الطاولة الصغيرة (السطح نحو الأسفل)، وأبقِ ثقلاً واحداً.' },
+          bc: { q: 'قارن (ب) و(ج): <b>قوة الضغط واحدة</b> (ثقل واحد في الحالتين)، وفي (ج) السطح نحو الأسفل، فمساحة السطح كبيرة. انظر إلى الإسفنج:', opts: ['كلما صغرت مساحة السطح، ازداد تقعّر الإسفنج', 'كلما كبرت مساحة السطح، ازداد تقعّر الإسفنج', 'التقعّر نفسه، ولا علاقة له بمساحة السطح'], ok: 'صحيح: عند تساوي قوة الضغط، <b>كلما صغرت مساحة السطح</b> كان أثرها أوضح.' },
         };
         W = { askCmp: (id) => {
           const c = CMP[id], sh = [0, 1, 2].sort(() => Math.random() - 0.5);
-          cq.btns.forEach((b, j) => { b.textContent = c.opts[sh[j]]; b.onclick = () => { if (sh[j]) return ui.status('再看看表格里这两行海绵的凹陷，和两次不同的地方。'); cq.el.hidden = true; W.goal.done(id); ui.status(c.ok); }; });
+          cq.btns.forEach((b, j) => { b.textContent = c.opts[sh[j]]; b.onclick = () => { if (sh[j]) return ui.status('انظر مرة أخرى إلى تقعّر الإسفنج في هذين السطرين من الجدول، وإلى ما يختلف بين المرتين.'); cq.el.hidden = true; W.goal.done(id); ui.status(c.ok); }; });
           cq.el.hidden = false; ui.status(c.q);
-        }, out, tb, status: (m) => ui.status(m), goal: goals(ui, [['ab', '比较甲、乙：受力面积相同，压力不同'], ['bc', '比较乙、丙：压力相同，受力面积不同']]) };
-        ui.status('图甲：小桌桌腿朝下放在海绵上。把一个钩码<b>拖到小桌上</b>（图乙），再<b>点小桌</b>把它翻过来（图丙），比较海绵的凹陷。');
+        }, out, tb, status: (m) => ui.status(m), goal: goals(ui, [['ab', 'قارن (أ) و(ب): مساحة السطح واحدة، وقوة الضغط مختلفة'], ['bc', 'قارن (ب) و(ج): قوة الضغط واحدة، ومساحة السطح مختلفة']]) };
+        ui.status('الحالة (أ): الطاولة الصغيرة على الإسفنج وأرجلها نحو الأسفل. <b>اسحب</b> ثقلاً <b>إلى الطاولة الصغيرة</b> (الحالة ب)، ثم <b>انقر على الطاولة الصغيرة</b> لتقلبها (الحالة ج)، وقارن تقعّر الإسفنج.');
       },
       update(dt) {
         S.flipT = Math.min(1, S.flipT + dt * 1.6);
@@ -146,13 +146,13 @@ export default {
         W.out.set('f', F(), 0); W.out.set('s', area() * 1e4, 1); W.out.set('d', S.d * 1000, 1);
         if (S.settle > 1 && S.flipT >= 1 && !S.drag && !S.seen.has(`${S.flip}|${S.n}`)) {
           S.seen.set(`${S.flip}|${S.n}`, true);
-          const lab = !S.flip && S.n === 0 ? '甲' : !S.flip && S.n === 1 ? '乙' : S.flip && S.n === 1 ? '丙' : '—';
-          W.tb.add([lab, S.flip ? '桌面朝下' : '桌腿朝下', F().toFixed(0), S.flip ? '大（桌面）' : '小（四条腿）', `${(S.d * 1000).toFixed(1)} mm`], { highlight: false });
+          const lab = !S.flip && S.n === 0 ? '(أ)' : !S.flip && S.n === 1 ? '(ب)' : S.flip && S.n === 1 ? '(ج)' : '—';
+          W.tb.add([lab, S.flip ? 'السطح نحو الأسفل' : 'الأرجل نحو الأسفل', F().toFixed(0), S.flip ? 'كبيرة (السطح)' : 'صغيرة (الأرجل الأربع)', `${(S.d * 1000).toFixed(1)} mm`], { highlight: false });
           const has = (f, n) => S.seen.has(`${f}|${n}`);
           // 有了能比较的两组，就让学生自己比
           if (has(false, 0) && has(false, 1) && !S.asked.ab) { S.asked.ab = true; W.askCmp('ab'); return; }
           if (has(false, 1) && has(true, 1) && !S.asked.bc) { S.asked.bc = true; W.askCmp('bc'); return; }
-          W.status(`图${name()}：压力 ${F()} N，${S.flip ? '桌面' : '四条桌腿'}压在海绵上，海绵凹陷约 ${(S.d * 1000).toFixed(1)} mm。${has(false, 0) && has(false, 1) && !has(true, 1) ? '现在把小桌翻过来（桌面朝下），保持一个钩码。' : ''}`);
+          W.status(`الحالة ${name()}: قوة الضغط \u2066${F()} N\u2069، و${S.flip ? 'سطح الطاولة' : 'الأرجل الأربع'} على الإسفنج، وتقعّر الإسفنج نحو \u2066${(S.d * 1000).toFixed(1)} mm\u2069. ${has(false, 0) && has(false, 1) && !has(true, 1) ? 'اقلب الآن الطاولة الصغيرة (السطح نحو الأسفل)، وأبقِ ثقلاً واحداً.' : ''}`);
         }
       },
       debug: { S, weights, tbl },

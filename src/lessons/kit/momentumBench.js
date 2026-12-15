@@ -74,7 +74,7 @@ export function momentumBench() {
       c.font = 'bold 83px sans-serif';
       c.textAlign = 'center';
       c.textBaseline = 'middle';
-      c.fillText(i ? '乙' : '甲', w / 2, h / 2);
+      c.fillText(i ? 'ب' : 'أ', w / 2, h / 2);
     });
     badge.rotation.x = -Math.atan(0.024 / 0.031);
     return pad;
@@ -138,7 +138,7 @@ export function momentumBench() {
     c.textBaseline = 'middle';
     c.fillStyle = '#dae4cc';
     c.font = 'bold 70px sans-serif';
-    c.fillText((i ? '右门' : '左门') + '     Δt / ms', 42, 63);
+    c.fillText((i ? 'البوابة اليمنى' : 'البوابة اليسرى') + '     Δt / ms', 42, 63);
     c.fillStyle = '#a0b5a7';
     c.font = '60px sans-serif';
     if (!entries.length) c.fillText('—', 55, 239);

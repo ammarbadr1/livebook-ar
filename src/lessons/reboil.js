@@ -20,20 +20,20 @@ const FILL = 0.4;                                                               
 
 export default {
   id: 'reboil',
-  fig: '绪言 图1',
-  title: '重新沸腾的水',
-  stampText: '演示',
+  fig: '',
+  title: 'الماء الذي يغلي من جديد',
+  stampText: 'عرض',
   predict: {
-    q: '水烧开后把烧瓶从酒精灯上拿开，水停止沸腾。迅速塞上瓶塞，把烧瓶倒过来，向瓶底浇<b>冷水</b>。<br>会发生什么？',
-    hint: '课本第 2 页「演示」',
-    options: ['水温降低，水更不会沸腾了', '水又重新沸腾起来', '什么变化也没有'],
+    q: 'بعد أن يغلي الماء نبعد الدورق عن المصباح الكحولي، فيتوقف الغليان. نسدّه بسرعة، ونقلبه، ونصبّ على قاعدته <b>ماءً بارداً</b>.<br>ماذا يحدث؟',
+    hint: 'تجارب إضافية · الحرارة والجزيئات',
+    options: ['تنخفض حرارة الماء، فلا يغلي أبداً', 'يغلي الماء من جديد', 'لا يحدث أي تغيّر'],
     answer: 1,
   },
   conclusion: {
     crops: [{ page: 8, rect: [52, 444, 278, 536] }, { page: 9, rect: [52, 52, 420, 90] }],
-    quote: '上面的实验现象和你想象的一样吗？你想知道其中的道理吗？',
-    why: '浇冷水时，瓶里的水蒸气遇到冰冷的瓶壁液化成水，瓶内的气压一下子变小了。<b>水的沸点跟气压有关：气压越低，沸点越低</b>（八年级下册第九章会学到）。气压低到一定程度，沸点就降到比此时的水温还低——所以水温虽然在下降，却又沸腾起来。生活中，高原上气压低，水不到 100 ℃ 就沸腾了，饭煮不熟，要用高压锅。<br>物理学就是要找出这些有趣现象背后的道理。',
-    src: '课本第 2–3 页 · 绪言 开启科学探索之旅',
+    quote: 'هل كانت الظاهرة في التجربة السابقة كما تخيلتها؟ هل تريد أن تعرف السبب؟',
+    why: 'عند صب الماء البارد يتكاثف بخار الماء داخل الدورق عند ملامسته الجدار البارد، فينخفض الضغط داخله فجأة. <b>درجة غليان الماء تتعلق بالضغط: فكلما انخفض الضغط انخفضت درجة الغليان</b>. فإذا انخفض الضغط بما يكفي، صارت درجة الغليان أدنى من حرارة الماء عندئذ؛ لذا يغلي الماء من جديد مع أن حرارته تنخفض. وفي الحياة، يكون الضغط في المرتفعات منخفضاً، فيغلي الماء قبل \u2066100 ℃\u2069، ولا ينضج الطعام، فنستعمل طنجرة الضغط.<br>وهدف الفيزياء أن تكشف السبب وراء هذه الظواهر المثيرة.',
+    src: 'تجارب إضافية · الحرارة والجزيئات',
   },
 
   create({ tag, look, back, camera }) {
@@ -140,34 +140,34 @@ export default {
     const A = {
       lamp() {
         ensureSound();
-        if (S.lamp) { S.lamp = false; return status('盖上灯帽，酒精灯熄灭了。看看瓶里的水，还在沸腾吗？'); }
-        if (S.u > 0.02) return status('烧瓶已经从酒精灯上拿开了。');
-        if (S.plug === 'in') return status('塞着瓶塞的烧瓶<b>不能加热</b>——瓶里的气压会越来越大，很危险。');
-        S.lamp = true; status('点燃了酒精灯，继续给水加热。');
+        if (S.lamp) { S.lamp = false; return status('غطّيت المصباح بغطائه فانطفأ. انظر إلى الماء في الدورق: هل ما زال يغلي؟'); }
+        if (S.u > 0.02) return status('أُبعد الدورق عن المصباح الكحولي.');
+        if (S.plug === 'in') return status('<b>لا يجوز تسخين</b> الدورق المسدود؛ فالضغط داخله يزداد باستمرار، وهذا خطير.');
+        S.lamp = true; status('أُشعل المصباح الكحولي، وتابع تسخين الماء.');
       },
       plugIn() {
         ensureSound();
         if (S.plug === 'in') return;
-        if (S.lamp) { S.plug = 'table'; return status('水还在加热、沸腾。先<b>熄灭酒精灯</b>，等水不沸腾了再塞瓶塞。'); }
+        if (S.lamp) { S.plug = 'table'; return status('الماء ما زال يُسخَّن ويغلي. <b>أطفئ المصباح الكحولي</b> أولاً، وانتظر حتى يتوقف الغليان ثم سُدّ الدورق.'); }
         if (S.u > 0.02) { S.plug = 'table'; return; }
         S.plug = 'in'; W?.goal.done('cork0');
-        status('<b>迅速塞上瓶塞</b>，塞紧了。现在把烧瓶倒过来：<b>按住烧瓶往右拖</b>。');
+        status('<b>سُدّ الدورق بسرعة</b> بإحكام. اقلبه الآن: <b>اضغط على الدورق واسحبه نحو اليمين</b>.');
       },
       invert(v = 1) {
         ensureSound();
-        if (v && S.plug !== 'in') return status('不塞上瓶塞就倒过来，水会全流出来。先把<b>瓶塞</b>拖到瓶口。');
-        if (v && S.lamp) return status('先熄灭酒精灯。');
+        if (v && S.plug !== 'in') return status('إذا قلبته دون سدّه، سيسيل الماء كله. اسحب <b>السدادة</b> أولاً إلى فوهة الدورق.');
+        if (v && S.lamp) return status('أطفئ المصباح الكحولي أولاً.');
         S.uTo = v;
       },
       pour(on) {
         ensureSound();
-        if (on && S.u < 0.95) { S.pourHold = false; return status('先塞上瓶塞、把烧瓶倒过来，再向瓶底（现在朝上）浇冷水。'); }
+        if (on && S.u < 0.95) { S.pourHold = false; return status('سُدّ الدورق أولاً واقلبه، ثم صبّ الماء البارد على قاعدته (المتجهة الآن نحو الأعلى).'); }
         S.pourHold = on;
       },
       reset() {
         Object.assign(S, { u: 0, uTo: 0, lamp: true, plug: 'table', T: 100, Tw: 100, P: 101.3, b: 1, pour: 0, pourHold: false, phase: 'boil', quietT: 0 });
         bubs.clear(); stream.clear(); trayWater.scale.y = 0.0005;
-        status('重新烧开了一瓶水。先熄灭酒精灯，看看会怎样。');
+        status('سُخّن دورق ماء جديد حتى الغليان. أطفئ المصباح الكحولي أولاً، وانظر ماذا يحدث.');
       },
     };
 
@@ -182,14 +182,14 @@ export default {
       return seen.copy(eye).lerp(mouth, t).clone();
     };
     const pointer = draggable(group, [
-      { obj: plug, plane: 'xy', offset: PLUG_HOME.z, keepOffset: true, hint: () => (S.plug === 'in' ? '' : '拖到瓶口，塞上瓶塞'),
+      { obj: plug, plane: 'xy', offset: PLUG_HOME.z, keepOffset: true, hint: () => (S.plug === 'in' ? '' : 'اسحبها إلى فوهة الدورق لتسدّه'),
         enabled: () => S.plug !== 'in',
         onStart: () => { S.plug = 'hand'; },
         onDrag: (p) => { plug.position.set(p.x, Math.max(0.011, p.y), PLUG_HOME.z); },
         // 靠近瓶口就轻轻吸过去对准，松手就塞上；离得远松手，瓶塞回到桌上
-        dropzones: [{ name: '瓶口', position: mouthSeen, radius: 0.03, enabled: () => S.u < 0.02, onDrop: () => A.plugIn() }],
+        dropzones: [{ name: 'فوهة الدورق', position: mouthSeen, radius: 0.03, enabled: () => S.u < 0.02, onDrop: () => A.plugIn() }],
         onEnd: () => { if (S.plug !== 'in') { S.plug = 'table'; plug.position.copy(PLUG_HOME); } } },
-      { obj: pick, plane: 'xy', offset: 0, hint: () => (S.u < 0.5 ? '按住往右拖：把烧瓶倒过来' : '往左拖：正过来'),
+      { obj: pick, plane: 'xy', offset: 0, hint: () => (S.u < 0.5 ? 'اضغط واسحب نحو اليمين: اقلب الدورق' : 'اسحب نحو اليسار: أعِده معتدلاً'),
         onStart: (p) => { S.drag0 = p ? { x: p.x, u: S.u } : null; S.dragging = false; },
         onDrag: (p) => {
           if (!S.drag0) return;
@@ -198,8 +198,8 @@ export default {
           S.dragging = true; S.u = want; S.uTo = want;
         },
         onEnd: () => { if (S.dragging) S.uTo = S.u > 0.5 ? 1 : 0; S.dragging = false; } },
-      { obj: cup, plane: 'xy', offset: 0, hint: '按住：向瓶底浇冷水', onStart: () => A.pour(true), onDrag: () => {}, onEnd: () => A.pour(false) },
-    ], { tip: tag('', 'pill'), taps: [{ obj: lamp, hint: () => (S.lamp ? '点一下：盖上灯帽，熄灭' : '点一下：点燃'), onTap: () => A.lamp() }] });
+      { obj: cup, plane: 'xy', offset: 0, hint: 'اضغط: صبّ الماء البارد على قاعدة الدورق', onStart: () => A.pour(true), onDrag: () => {}, onEnd: () => A.pour(false) },
+    ], { tip: tag('', 'pill'), taps: [{ obj: lamp, hint: () => (S.lamp ? 'انقر: غطِّ المصباح بغطائه لتطفئه' : 'انقر: أشعله'), onTap: () => A.lamp() }] });
 
     // ---------------- 每帧：摆放器材、算水面 ----------------
     const tmp = new THREE.Vector3(), m4 = new THREE.Matrix4();
@@ -240,7 +240,7 @@ export default {
       S.capT = (S.capT ?? 0) + ((S.lamp ? 0 : 1) - (S.capT ?? 0)) * 0.2;
       cap.position.set(0.05 * (1 - S.capT), 0.031 + S.capT * 0.06, 0.03 * (1 - S.capT));
       cap.visible = true;
-      tags.lamp.loc(group, -0.04, 0.03, 0.06).text(S.u < 0.02 ? (S.lamp ? '酒精灯' : '已熄灭') : '');
+      tags.lamp.loc(group, -0.04, 0.03, 0.06).text(S.u < 0.02 ? (S.lamp ? 'المصباح الكحولي' : 'منطفئ') : '');
     };
     place();
 
@@ -324,29 +324,29 @@ export default {
       size: { w: 0.42, d: 0.14, h: 0.36 },
       view: { elev: 12, azim: -14, lookY: 0.5, margin: 1.06 },
       mount(ui) {
-        const out = readout([{ key: 'T', label: '水温', unit: '℃' }, { key: 'b', label: '此时水的沸点', unit: '℃' }, { key: 'p', label: '瓶内气压', unit: 'kPa', span: true }]);
+        const out = readout([{ key: 'T', label: 'حرارة الماء', unit: '℃' }, { key: 'b', label: 'درجة غليان الماء الآن', unit: '℃' }, { key: 'p', label: 'الضغط داخل الدورق', unit: 'kPa', span: true }]);
         out.el.hidden = true;
-        const showSel = seg('瓶里的情况', ['不看', '看看瓶里（示意）'], (_, k) => { S.show = !!k; out.el.hidden = !k; });
-        const q = buttons(['比刚才拿开酒精灯时<b>低</b>', '比刚才<b>高</b>', '和刚才一样'].map((t, j) => ({ text: '', ghost: true, onClick: () => {
-          if (j) return status('想一想：没有再加热，还一直有冷水浇着，水温会升高吗？');
+        const showSel = seg('ما داخل الدورق', ['لا تعرض', 'اعرض ما داخل الدورق (توضيحي)'], (_, k) => { S.show = !!k; out.el.hidden = !k; });
+        const q = buttons(['<b>أخفض</b> مما كانت عند إبعاد المصباح', '<b>أعلى</b> مما كانت', 'كما كانت'].map((t, j) => ({ text: '', ghost: true, onClick: () => {
+          if (j) return status('فكّر: لم نسخّن الماء مرة أخرى، والماء البارد يُصب باستمرار، فهل ترتفع حرارة الماء؟');
           q.el.hidden = true; W.goal.done('why');
-          status('对：水温<b>更低了</b>，却又沸腾了——说明水的<b>沸点降低了</b>。浇冷水让瓶里的水蒸气液化，瓶内的气压变小，沸点就跟着降低。可以选“看看瓶里”，再浇一次，看看气压和沸点怎么变。');
+          status('صحيح: صارت حرارة الماء <b>أخفض</b>، ومع ذلك غلى من جديد؛ وهذا يدل على أن <b>درجة غليان الماء انخفضت</b>. فصبّ الماء البارد جعل بخار الماء داخل الدورق يتكاثف، فانخفض الضغط داخله، فانخفضت درجة الغليان معه. ويمكنك اختيار «اعرض ما داخل الدورق»، وصبّ الماء مرة أخرى، لترى كيف يتغير الضغط ودرجة الغليان.');
         } })));
-        q.btns.forEach((b, j) => (b.innerHTML = ['比刚才拿开酒精灯时<b>低</b>', '比刚才<b>高</b>', '和刚才一样'][j]));
+        q.btns.forEach((b, j) => (b.innerHTML = ['<b>أخفض</b> مما كانت عند إبعاد المصباح', '<b>أعلى</b> مما كانت', 'كما كانت'][j]));
         q.el.hidden = true;
         const btns = buttons([
-          { text: '熄灭 / 点燃酒精灯', ghost: true, onClick: () => A.lamp() },
-          { text: '塞上瓶塞', ghost: true, onClick: () => A.plugIn() },
-          { text: '把烧瓶倒过来', ghost: true, onClick: () => A.invert(1) },
-          { text: '浇冷水', ghost: true, onClick: () => { A.pour(true); setTimeout(() => A.pour(false), 1800); } },
-          { text: '再做一次', ghost: true, onClick: () => A.reset() },
+          { text: 'أطفئ المصباح الكحولي / أشعله', ghost: true, onClick: () => A.lamp() },
+          { text: 'سُدّ الدورق', ghost: true, onClick: () => A.plugIn() },
+          { text: 'اقلب الدورق', ghost: true, onClick: () => A.invert(1) },
+          { text: 'صبّ الماء البارد', ghost: true, onClick: () => { A.pour(true); setTimeout(() => A.pour(false), 1800); } },
+          { text: 'أعِد التجربة', ghost: true, onClick: () => A.reset() },
         ]);
         ui.controls.append(q.el, btns.el, showSel.el, out.el);
         W = {
           out, q, status: (m) => ui.status(m),
-          goal: goals(ui, [['stop', '熄灭酒精灯，看水还沸腾吗'], ['cork', '塞上瓶塞，把烧瓶倒过来'], ['pour', '向瓶底浇冷水，看看会怎样'], ['why', '想一想：重新沸腾时，水温是高了还是低了']]),
+          goal: goals(ui, [['stop', 'أطفئ المصباح الكحولي، وانظر هل ما زال الماء يغلي'], ['cork', 'سُدّ الدورق، واقلبه'], ['pour', 'صبّ الماء البارد على قاعدة الدورق، وانظر ماذا يحدث'], ['why', 'فكّر: عندما غلى الماء من جديد، هل كانت حرارته أعلى أم أخفض؟']]),
         };
-        ui.status('烧瓶里的水正在<b>沸腾</b>。先<b>点一下酒精灯</b>（盖上灯帽），看看会怎样。');
+        ui.status('الماء في الدورق <b>يغلي</b>. <b>انقر على المصباح الكحولي</b> أولاً (لتغطيه بغطائه)، وانظر ماذا يحدث.');
       },
       update(dt, t) {
         pointer.update(dt);
@@ -359,11 +359,11 @@ export default {
         const tb = tBoil(S.P);
         W.out.set('T', S.T, 1); W.out.set('b', tb, 1); W.out.set('p', S.P, 0);
         // 进度
-        if (!S.lamp && S.b < 0.03 && S.u < 0.02 && !S.seen.has('stop')) { S.quietT += dt; if (S.quietT > 1) { S.seen.add('stop'); W.goal.done('stop'); S.T0 = S.T; status('拿开热源，水<b>停止沸腾</b>了（水温略低于 100 ℃）。现在<b>迅速塞上瓶塞</b>：把桌上的瓶塞拖到瓶口。'); } }
-        if (S.u > 0.99 && S.plug === 'in' && !S.seen.has('cork')) { S.seen.add('cork'); W.goal.done('cork'); status('烧瓶倒过来了，瓶底朝上。现在<b>按住右边那杯冷水</b>，向瓶底浇冷水，盯着瓶里的水。'); }
+        if (!S.lamp && S.b < 0.03 && S.u < 0.02 && !S.seen.has('stop')) { S.quietT += dt; if (S.quietT > 1) { S.seen.add('stop'); W.goal.done('stop'); S.T0 = S.T; status('أُبعد مصدر الحرارة، فـ<b>توقف</b> الماء <b>عن الغليان</b> (وحرارته أقل قليلاً من \u2066100 ℃\u2069). الآن <b>سُدّ الدورق بسرعة</b>: اسحب السدادة من الطاولة إلى فوهة الدورق.'); } }
+        if (S.u > 0.99 && S.plug === 'in' && !S.seen.has('cork')) { S.seen.add('cork'); W.goal.done('cork'); status('انقلب الدورق، وقاعدته نحو الأعلى. الآن <b>اضغط على كأس الماء البارد على اليمين</b>، لتصب الماء البارد على قاعدة الدورق، وراقب الماء داخله.'); }
         if (S.seen.has('cork') && S.u > 0.99 && S.b > 0.35 && S.pourT > 0.2 && !S.seen.has('pour')) {
           S.seen.add('pour'); W.goal.done('pour'); S.Tre = S.T;
-          setTimeout(() => { W.q.el.hidden = false; status(`水<b>又沸腾了</b>！它刚才停止沸腾时大约 ${Math.round(S.T0 ?? 98)} ℃。现在重新沸腾，水温比那时——`); }, 1800);
+          setTimeout(() => { W.q.el.hidden = false; status(`<b>غلى الماء من جديد</b>! كانت حرارته عندما توقف عن الغليان نحو \u2066${Math.round(S.T0 ?? 98)} ℃\u2069. والآن وقد غلى من جديد، فإن حرارته بالمقارنة مع تلك اللحظة…`); }, 1800);
         }
       },
       dispose() { pointer.dispose(); bubs.dispose(); fog.dispose(); stream.dispose(); sound?.stop(); splash?.stop(); },
@@ -371,21 +371,21 @@ export default {
         S, A,
         qa: [
           ...qaFlow(pointer, [
-            { name: '灯还亮着就塞瓶塞', drag: plug, to: mouthSeen, wait: 0.5 },
-            { name: '核对：没熄灯塞不上', run: () => { if (S.plug !== 'table') throw new Error('酒精灯还亮着，瓶塞却塞上了'); if (plug.position.distanceTo(PLUG_HOME) > 1e-6) throw new Error('瓶塞没回到桌上'); } },
+            { name: 'سدّ الدورق والمصباح ما زال مشتعلاً', drag: plug, to: mouthSeen, wait: 0.5 },
+            { name: 'تحقق: لا يُسدّ دون إطفاء المصباح', run: () => { if (S.plug !== 'table') throw new Error('المصباح الكحولي ما زال مشتعلاً، ومع ذلك سُدّ الدورق'); if (plug.position.distanceTo(PLUG_HOME) > 1e-6) throw new Error('السدادة لم تعُد إلى الطاولة'); } },
           ]),
           // 酒精灯是一组零件：真鼠标点它的玻璃灯身
-          { name: '熄灭酒精灯', wait: 3, mouse: { kind: 'tap', obj: lamp.children[0] }, run: () => A.lamp() },
+          { name: 'أطفئ المصباح الكحولي', wait: 3, mouse: { kind: 'tap', obj: lamp.children[0] }, run: () => A.lamp() },
           ...qaFlow(pointer, [
-            { name: '核对：灯灭了', run: () => { if (S.lamp) throw new Error('点酒精灯没熄灭'); } },
-            { name: '瓶塞拖到瓶口旁边（差一点）', drag: plug, to: () => mouthSeen().add(new THREE.Vector3(0, 0.06, 0)), wait: 0.5 },
-            { name: '核对：离瓶口远，瓶塞回桌上', run: () => { if (S.plug !== 'table') throw new Error('离瓶口很远也塞上了'); } },
-            { name: '瓶塞拖到瓶口', drag: plug, to: mouthSeen },
-            { name: '核对：塞上了', run: () => { if (S.plug !== 'in') throw new Error('瓶塞拖到瓶口没塞上'); } },
-            { name: '把烧瓶倒过来', run: () => A.invert(1), wait: 2 },
-            { name: '向瓶底浇冷水', hold: cup, wait: 3 },
-            { name: '停止浇水', release: cup, wait: 2.5 },
-            { name: '核对：又沸腾了', run: () => { if (!S.seen.has('pour')) throw new Error('浇冷水后没有重新沸腾'); } },
+            { name: 'تحقق: انطفأ المصباح', run: () => { if (S.lamp) throw new Error('النقر على المصباح لم يطفئه'); } },
+            { name: 'اسحب السدادة إلى جانب فوهة الدورق (لم تصل تماماً)', drag: plug, to: () => mouthSeen().add(new THREE.Vector3(0, 0.06, 0)), wait: 0.5 },
+            { name: 'تحقق: بعيداً عن الفوهة تعود السدادة إلى الطاولة', run: () => { if (S.plug !== 'table') throw new Error('سُدّ رغم البعد الكبير عن الفوهة'); } },
+            { name: 'اسحب السدادة إلى فوهة الدورق', drag: plug, to: mouthSeen },
+            { name: 'تحقق: سُدّ', run: () => { if (S.plug !== 'in') throw new Error('سُحبت السدادة إلى الفوهة ولم يُسدّ'); } },
+            { name: 'اقلب الدورق', run: () => A.invert(1), wait: 2 },
+            { name: 'صبّ الماء البارد على قاعدة الدورق', hold: cup, wait: 3 },
+            { name: 'توقف عن صب الماء', release: cup, wait: 2.5 },
+            { name: 'تحقق: غلى من جديد', run: () => { if (!S.seen.has('pour')) throw new Error('لم يغلِ من جديد بعد صب الماء البارد'); } },
           ]),
         ],
       },

@@ -17,7 +17,7 @@ export function thermistorMove(from, to) {
     Math.abs(to.z - W.z) > 1e-8 ||
     !free(from.x, from.y)
   )
-    throw new RangeError('感温头须从装置竖直面内的无碰撞位置移动');
+    throw new RangeError('يجب أن يتحرك رأس الحسّاس من موضع خالٍ من التصادم ضمن المستوي الشاقولي للجهاز');
   const tx = clamp(to.x, -0.045, 0.22),
     ty = clamp(to.y, R + 0.001, 0.16);
   let x = from.x,
