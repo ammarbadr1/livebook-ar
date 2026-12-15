@@ -9,28 +9,28 @@ import { paint, inked, hull, arrow, MAGENTA } from '../live/ink.js';
 
 const R = 0.022, L = 0.06, BORE = 0.05, TOP = 0.185;        // 曲柄半径、连杆长、缸径、气缸顶
 const STROKES = [
-  { name: '吸气冲程', valve: [1, 0], dir: '向下', gas: 0x8fc4ea, desc: '进气门打开，排气门关闭，活塞向下运动，汽油和空气的混合物进入气缸。' },
-  { name: '压缩冲程', valve: [0, 0], dir: '向上', gas: 0x6fa8d8, desc: '进气门和排气门都关闭，活塞向上运动，燃料混合物被压缩——机械能转化为内能，温度升高。' },
-  { name: '做功冲程', valve: [0, 0], dir: '向下', gas: 0xff8a3a, desc: '压缩冲程结束时火花塞产生电火花，燃料猛烈燃烧，产生高温高压的气体，推动活塞向下运动，通过连杆带动曲轴转动——内能转化为机械能。' },
-  { name: '排气冲程', valve: [0, 1], dir: '向上', gas: 0x9a9a9a, desc: '进气门保持关闭，排气门打开，活塞向上运动，把废气排出气缸。' },
+  { name: 'شوط السحب', valve: [1, 0], dir: 'نحو الأسفل', gas: 0x8fc4ea, desc: 'صمام الدخول مفتوح وصمام الخروج مغلق، والمكبس يتحرك نحو الأسفل، فيدخل مزيج البنزين والهواء إلى الأسطوانة.' },
+  { name: 'شوط الضغط', valve: [0, 0], dir: 'نحو الأعلى', gas: 0x6fa8d8, desc: 'الصمامان مغلقان، والمكبس يتحرك نحو الأعلى، فيُضغط مزيج الوقود؛ فتتحول الطاقة الميكانيكية إلى طاقة داخلية، وترتفع الحرارة.' },
+  { name: 'شوط القدرة', valve: [0, 0], dir: 'نحو الأسفل', gas: 0xff8a3a, desc: 'في نهاية شوط الضغط تُطلق الشمعة شرارة كهربائية، فيحترق الوقود بشدة، ويتولد غاز ذو حرارة وضغط مرتفعين، يدفع المكبس نحو الأسفل، فيدير عمود المرفق عبر ذراع التوصيل؛ فتتحول الطاقة الداخلية إلى طاقة ميكانيكية.' },
+  { name: 'شوط العادم', valve: [0, 1], dir: 'نحو الأعلى', gas: 0x9a9a9a, desc: 'صمام الدخول يبقى مغلقاً، وصمام الخروج مفتوح، والمكبس يتحرك نحو الأعلى، فيطرد غازات العادم من الأسطوانة.' },
 ];
 
 export default {
   id: 'engine',
-  fig: '图14.2-5',
-  title: '四冲程汽油机',
-  stampText: '观察',
+  fig: '',
+  title: 'محرك البنزين الرباعي الأشواط',
+  stampText: 'رصد',
   predict: {
-    q: '汽油机的一个工作循环有四个冲程。<br>哪个冲程使汽车获得动力（内能转化为机械能）？',
-    hint: '课本第 27 页',
-    options: ['压缩冲程', '做功冲程', '排气冲程'],
+    q: 'دورة العمل الواحدة لمحرك البنزين فيها أربعة أشواط.<br>في أي شوط تكتسب السيارة قوة الدفع (تتحول الطاقة الداخلية إلى طاقة ميكانيكية)؟',
+    hint: 'تجارب إضافية · الحرارة والجزيئات',
+    options: ['شوط الضغط', 'شوط القدرة', 'شوط العادم'],
     answer: 1,
   },
   conclusion: {
     crops: [{ page: 32, rect: [160, 555, 460, 664] }, { page: 33, rect: [60, 70, 480, 278] }],
-    quote: '活塞在气缸内往复运动时，从气缸的一端运动到另一端的过程，叫作一个冲程。多数汽油机是由吸气、压缩、做功、排气四个冲程的不断循环来保证连续工作的。',
-    why: '判断冲程看两样：气门的开闭和活塞的运动方向。进气门开、活塞向下——吸气；两个气门都关、活塞向上——压缩（机械能转化为内能）；两个都关、火花塞点火、活塞向下——做功（内能转化为机械能，汽车获得动力）；排气门开、活塞向上——排气。一个工作循环曲轴转 2 圈、活塞往复 2 次、对外做功 1 次；另外三个冲程靠飞轮的惯性来完成。',
-    src: '课本第 26–27 页 · 第十四章 第2节 热机的效率（四冲程汽油机）',
+    quote: 'عندما يتحرك المكبس ذهاباً وإياباً في الأسطوانة، تُسمّى حركته من أحد طرفي الأسطوانة إلى الطرف الآخر شوطاً. ومعظم محركات البنزين تعمل باستمرار بتكرار أربعة أشواط: السحب والضغط والقدرة والعادم.',
+    why: 'نعرف الشوط من أمرين: فتح الصمامين وإغلاقهما، وجهة حركة المكبس. صمام الدخول مفتوح والمكبس ينزل: سحب؛ والصمامان مغلقان والمكبس يصعد: ضغط (تتحول الطاقة الميكانيكية إلى داخلية)؛ والصمامان مغلقان والشمعة تشعل والمكبس ينزل: قدرة (تتحول الطاقة الداخلية إلى ميكانيكية، وتكتسب السيارة قوة الدفع)؛ وصمام الخروج مفتوح والمكبس يصعد: عادم. وفي دورة العمل الواحدة يدور عمود المرفق دورتين، ويتحرك المكبس ذهاباً وإياباً مرتين، ويُبذل عمل خارجي مرة واحدة؛ أما الأشواط الثلاثة الأخرى فتتم بعطالة الحذافة.',
+    src: 'تجارب إضافية · الحرارة والجزيئات',
   },
 
   create({ tag }) {
@@ -51,7 +51,7 @@ export default {
       const port = new THREE.Mesh(new THREE.BoxGeometry(0.012, 0.01, 0.03), paint(s < 0 ? 0x5aa9d6 : 0x8a8a8a)); port.position.set(s * 0.03, TOP + 0.018, 0); group.add(port);
       return g;
     });
-    tag('进气门', 'pill').loc(group, -0.04, TOP + 0.035, 0); tag('排气门', 'pill').loc(group, 0.04, TOP + 0.035, 0);
+    tag('صمام الدخول', 'pill').loc(group, -0.04, TOP + 0.035, 0); tag('صمام الخروج', 'pill').loc(group, 0.04, TOP + 0.035, 0);
     // 气门打开时的气流：混合气从进气口流进缸里，废气从排气口流出去（一串小箭头）
     const flows = [-1, 1].map((s) => {
       const g = new THREE.Group();
@@ -67,7 +67,7 @@ export default {
       return t < 0.5 ? P0.clone().lerp(P1, t * 2) : P1.clone().lerp(P2, (t - 0.5) * 2);
     };
     const plug = hull(new THREE.Mesh(new THREE.CylinderGeometry(0.003, 0.003, 0.02, 8), paint(0xf2f2f2)), 0.001); plug.position.set(0, TOP + 0.016, 0); group.add(plug);
-    tag('火花塞', 'pill').loc(group, 0, TOP + 0.045, 0);
+    tag('الشمعة', 'pill').loc(group, 0, TOP + 0.045, 0);
     const spark = new THREE.Mesh(new THREE.SphereGeometry(0.006, 12, 8), new THREE.MeshBasicMaterial({ color: 0xfff2a0, transparent: true, opacity: 0 })); spark.position.set(0, TOP - 0.003, 0); group.add(spark);
     // 缸内气体
     const gasMat = new THREE.MeshBasicMaterial({ color: 0x8fc4ea, transparent: true, opacity: 0.7, depthWrite: false });
@@ -90,7 +90,7 @@ export default {
     const axle = new THREE.Mesh(new THREE.CylinderGeometry(0.003, 0.003, 0.05, 10), paint(0x5b6272)); axle.rotation.x = Math.PI / 2; axle.position.set(0, CY, -0.02);
     for (const sx of [-1, 1]) { const leg = inked(new THREE.Mesh(new THREE.BoxGeometry(0.006, TOP - 0.1 - 0.006, 0.006), standMat), { width: 1 }); leg.position.set(sx * (BORE / 2 + 0.005), 0.006 + (TOP - 0.1 - 0.006) / 2, 0.012); group.add(leg); }
     group.add(stand, foot, axle);
-    tag('飞轮', 'pill').loc(group, 0.06, CY - 0.04, -0.03);
+    tag('الحذافة', 'pill').loc(group, 0.06, CY - 0.04, -0.03);
     const pArrow = arrow(MAGENTA, 0.002); group.add(pArrow);
     const strokeTag = tag('', 'pill');
 
@@ -124,11 +124,11 @@ export default {
       const dirDown = k === 0 || k === 2;
       pArrow.visible = Math.abs(S.w) > 0.05 || S.auto;
       pArrow.set(new THREE.Vector3(BORE / 2 + 0.02, yPin, 0.02), new THREE.Vector3(0, dirDown ? -0.025 : 0.025, 0));
-      strokeTag.loc(group, -BORE / 2 - 0.05, TOP - 0.05, 0).text(S.shown ? st.name : '这是哪个冲程？');
+      strokeTag.loc(group, -BORE / 2 - 0.05, TOP - 0.05, 0).text(S.shown ? st.name : 'أي شوط هذا؟');
     };
     layout();
     let a0 = null;
-    const pointer = draggable(group, [{ obj: wheel, plane: 'xy', offset: -0.035, hint: '拖着飞轮转（顺时针）',
+    const pointer = draggable(group, [{ obj: wheel, plane: 'xy', offset: -0.035, hint: 'اسحب الحذافة لتديرها (باتجاه عقارب الساعة)',
       onStart: (p) => { S.auto = false; a0 = p ? Math.atan2(p.x, p.y - CY) - S.a : null; },
       onDrag: (p) => { if (a0 == null) return; let na = Math.atan2(p.x, p.y - CY) - a0; while (na - S.a > Math.PI) na -= 2 * Math.PI; while (na - S.a < -Math.PI) na += 2 * Math.PI; if (na > S.a) S.a = na; } }], { tip: tag('', 'pill') });
 
@@ -138,28 +138,28 @@ export default {
       view: { elev: 8, azim: 0, lookY: 0.5, margin: 1.15 },
       pointer,
       mount(ui) {
-        const run = seg('运转', ['停', '慢', '快'], (_, k) => { S.auto = k > 0; S.speed = k === 2 ? 6 : 1.2; });
-        const names = seg('显示冲程名称', ['显示', '不显示（自己判断）'], (_, k) => { S.shown = !k; });
+        const run = seg('تشغيل', ['إيقاف', 'بطيء', 'سريع'], (_, k) => { S.auto = k > 0; S.speed = k === 2 ? 6 : 1.2; });
+        const names = seg('أظهر اسم الشوط', ['أظهر', 'أخفِ (احكم بنفسك)'], (_, k) => { S.shown = !k; });
         const quiz = buttons(STROKES.map((st, i) => ({ text: st.name, ghost: true, onClick: () => answer(i) })));
         quiz.el.hidden = true;
         const answer = (i) => {
           const k = stroke();
-          if (i !== k) return ui.status(`不对。看气门：进气门${STROKES[k].valve[0] ? '开' : '关'}、排气门${STROKES[k].valve[1] ? '开' : '关'}；活塞正在${STROKES[k].dir}运动。`);
+          if (i !== k) return ui.status(`غير صحيح. انظر إلى الصمامين: صمام الدخول ${STROKES[k].valve[0] ? 'مفتوح' : 'مغلق'}، وصمام الخروج ${STROKES[k].valve[1] ? 'مفتوح' : 'مغلق'}؛ والمكبس يتحرك ${STROKES[k].dir}.`);
           quiz.el.hidden = true; S.seen.add(`q${k}`);
-          ui.status(`对，是<b>${STROKES[k].name}</b>：${STROKES[k].desc}`);
+          ui.status(`صحيح، إنه <b>${STROKES[k].name}</b>: ${STROKES[k].desc}`);
           if ([0, 1, 2, 3].every((j) => S.seen.has(`q${j}`))) W.goal.done('quiz');
         };
-        const btns = buttons([{ text: '随机停在一个位置，考考我', onClick: () => { S.auto = false; run.set(0); const left = [0, 1, 2, 3].filter((j) => !S.seen.has(`q${j}`)); const k = (left.length ? left : [0, 1, 2, 3])[Math.floor(Math.random() * (left.length || 4))]; S.a = k * Math.PI + (0.3 + Math.random() * 0.3) * Math.PI; layout(); names.set(1); S.shown = false; quiz.el.hidden = false; ui.status('看气门的开闭和活塞运动的方向（往前拖一点飞轮看看活塞往哪走）：这是哪个冲程？'); } }]);
-        ui.controls.append(note('<b>拖着飞轮</b>慢慢转，看活塞、气门、缸内气体；也可以让它自己运转。'), run.el, names.el, btns.el, quiz.el);
-        W = { status: (m) => ui.status(m), goal: goals(ui, [['cycle', '拖着飞轮转完一个工作循环（两圈）'], ['quiz', '四个冲程各认对一次']]) };
-        ui.status('<b>拖着飞轮</b>顺时针转，看一个工作循环里发生了什么。');
+        const btns = buttons([{ text: 'توقّف عند موضع عشوائي، واختبرني', onClick: () => { S.auto = false; run.set(0); const left = [0, 1, 2, 3].filter((j) => !S.seen.has(`q${j}`)); const k = (left.length ? left : [0, 1, 2, 3])[Math.floor(Math.random() * (left.length || 4))]; S.a = k * Math.PI + (0.3 + Math.random() * 0.3) * Math.PI; layout(); names.set(1); S.shown = false; quiz.el.hidden = false; ui.status('انظر إلى فتح الصمامين وإغلاقهما وإلى جهة حركة المكبس (اسحب الحذافة قليلاً إلى الأمام لترى إلى أين يتجه المكبس): أي شوط هذا؟'); } }]);
+        ui.controls.append(note('<b>اسحب الحذافة</b> لتديرها ببطء، وانظر إلى المكبس والصمامين والغاز داخل الأسطوانة؛ ويمكنك أيضاً تشغيلها لتدور وحدها.'), run.el, names.el, btns.el, quiz.el);
+        W = { status: (m) => ui.status(m), goal: goals(ui, [['cycle', 'اسحب الحذافة لتكمل دورة عمل واحدة (دورتين)'], ['quiz', 'تعرّف كل شوط من الأشواط الأربعة مرة واحدة']]) };
+        ui.status('<b>اسحب الحذافة</b> باتجاه عقارب الساعة، وانظر ماذا يحدث في دورة عمل واحدة.');
       },
       update(dt) {
         if (S.auto) S.a += dt * S.speed * Math.PI;
         layout();
         const k = stroke();
         if (k !== S.lastStroke) {
-          if (S.shown && W) W.status(`<b>${STROKES[k].name}</b>：${STROKES[k].desc}`);
+          if (S.shown && W) W.status(`<b>${STROKES[k].name}</b>: ${STROKES[k].desc}`);
           S.seen.add(`s${k}`); S.lastStroke = k;
           if ([0, 1, 2, 3].every((j) => S.seen.has(`s${j}`)) && S.a > 4 * Math.PI) W?.goal.done('cycle');
         }

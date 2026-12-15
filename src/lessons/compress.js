@@ -14,20 +14,20 @@ const T0 = 20, IGN = 180, TH = 0.16, TB = 0.02;     // 室温、脱脂棉燃点�
 
 export default {
   id: 'compress',
-  fig: '图13.3-5',
-  title: '做功改变物体的内能',
-  stampText: '观察',
+  fig: '',
+  title: 'تغيير الطاقة الداخلية لجسم بالعمل',
+  stampText: 'رصد',
   predict: {
-    q: '厚玻璃筒里放一小团脱脂棉，把活塞<b>迅速</b>压下去。<br>会发生什么？',
-    hint: '课本第 16 页「演示」',
-    options: ['什么也不会发生', '脱脂棉燃烧起来', '玻璃筒变冷'],
+    q: 'نضع في أسطوانة زجاجية سميكة قطعة صغيرة من القطن، ونضغط المكبس <b>بسرعة</b>.<br>ماذا يحدث؟',
+    hint: 'تجارب إضافية · الحرارة والجزيئات',
+    options: ['لا يحدث شيء', 'يحترق القطن', 'تبرد الأسطوانة الزجاجية'],
     answer: 1,
   },
   conclusion: {
     page: 22, rect: [160, 440, 460, 656],
-    quote: '在图13.3-5甲所示的实验中，脱脂棉燃烧起来，是因为活塞压缩气体做功，使空气的内能增加，温度升高，达到脱脂棉的燃点。……当瓶塞跳起时，可以看到瓶内出现白雾……在这个过程中，气体膨胀对外做功，内能减少，温度降低。……做功也可以改变物体的内能。',
-    why: '对物体做功，物体的内能增加；物体对外做功，它的内能减少。压活塞时，人对筒内空气做功，空气的内能增加、温度升高；压得快，热量来不及散失，温度能升到脱脂棉的燃点；压得慢，热一边产生一边散走，棉花就点不着。打气后瓶塞跳起，是瓶内气体推动瓶塞做功，气体内能减少、温度降低，瓶内的水蒸气遇冷液化成小水滴——白雾。',
-    src: '课本第 15–16 页 · 第十三章 第2节 内能',
+    quote: 'في التجربة الأولى يحترق القطن، لأن المكبس يبذل عملاً بضغط الغاز، فتزداد الطاقة الداخلية للهواء، وترتفع حرارته، حتى تبلغ درجة اشتعال القطن. … وعندما يقفز سدادة القارورة، نرى ضباباً أبيض داخلها… ففي هذه العملية يتمدد الغاز ويبذل عملاً على الخارج، فتنقص طاقته الداخلية، وتنخفض حرارته. … فالعمل أيضاً يمكن أن يغيّر الطاقة الداخلية لجسم.',
+    why: 'إذا بُذل عمل على جسم ازدادت طاقته الداخلية؛ وإذا بذل الجسم عملاً على الخارج نقصت طاقته الداخلية. عند ضغط المكبس يبذل الشخص عملاً على الهواء داخل الأسطوانة، فتزداد طاقته الداخلية وترتفع حرارته؛ وإذا كان الضغط سريعاً لم تجد الحرارة وقتاً لتتسرب، فتبلغ درجة اشتعال القطن؛ وإذا كان بطيئاً، تتسرب الحرارة أولاً بأول، فلا يشتعل القطن. وبعد ضخ الهواء تقفز السدادة، لأن الغاز داخل القارورة يدفعها فيبذل عملاً، فتنقص طاقته الداخلية وتنخفض حرارته، فيتكاثف بخار الماء داخلها إلى قطيرات صغيرة؛ وهي الضباب الأبيض.',
+    src: 'تجارب إضافية · الحرارة والجزيئات',
   },
 
   create({ tag, reframe }) {
@@ -52,7 +52,7 @@ export default {
     const fireS = new THREE.Sprite(new THREE.SpriteMaterial({ map: glowTexture(), color: 0xff8a2a, transparent: true, opacity: 0, depthWrite: false, blending: THREE.AdditiveBlending })); fireS.position.y = 0.022; fireS.scale.setScalar(0.05);
     const air = new THREE.Mesh(new THREE.CylinderGeometry(0.0115, 0.0115, 1, 20), new THREE.MeshBasicMaterial({ color: 0xff7a3a, transparent: true, opacity: 0, depthWrite: false })); air.geometry.translate(0, 0.5, 0); air.position.y = 0.012;
     tubeG.add(base, glass, cap, piston, cotton, fireS, air);
-    tag('脱脂棉', 'pill').loc(tubeG, 0.04, 0.017, 0);
+    tag('قطن', 'pill').loc(tubeG, 0.04, 0.017, 0);
     group.add(tubeG);
     const tT = tag('', 'pill');
 
@@ -75,7 +75,7 @@ export default {
     pumpG.add(barrel, pfoot, pumpTop);
     const hose = new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3([new THREE.Vector3(0.09, 0.01, 0.012), new THREE.Vector3(0.06, 0.005, 0.04), new THREE.Vector3(0.012, 0.15, 0.02), new THREE.Vector3(0, 0.125, 0.0)]), 30, 0.0018, 6, false), paint(0xeeeeee));
     flaskG.add(pumpG, hose);
-    tag('打气筒（上下拖手柄）', 'pill').loc(flaskG, 0.09, 0.0, 0.03);
+    tag('منفاخ (اسحب المقبض للأعلى وللأسفل)', 'pill').loc(flaskG, 0.09, 0.0, 0.03);
     group.add(flaskG);
     const mist = new Particles({ max: 120, sprite: true, color: 0xffffff }); flaskG.add(mist.mesh);
 
@@ -84,8 +84,8 @@ export default {
     const pump = () => { if (S.popped) return; S.p += 0.12; S.flaskT += 1.5; };
     const resetFlask = () => { S.p = 1; S.popped = false; S.fog = 0; S.flaskT = T0; S.stopY = 0; };
     const pointer = draggable(group, [
-      { obj: handle, anchor: piston, plane: 'xy', offset: 0, keepOffset: true, hint: '按住往下压（快压、慢压都试试）', onStart: () => { S.lastY = S.py; S.lastT = performance.now(); }, onDrag: (p) => { S.py = clamp(p.y, TB, TH - 0.008); } },
-      { obj: ph, anchor: pumpTop, plane: 'xy', offset: 0, keepOffset: true, hint: '上下拖：打气', onDrag: (p) => { const y = clamp(p.y - 0.12, 0, 0.04); if (y > 0.014) S.armed = true; if (S.armed && y < 0.006) { S.armed = false; pump(); } S.pumpLast = y; S.pump = y; } },
+      { obj: handle, anchor: piston, plane: 'xy', offset: 0, keepOffset: true, hint: 'اضغط نحو الأسفل (جرّب الضغط السريع والبطيء)', onStart: () => { S.lastY = S.py; S.lastT = performance.now(); }, onDrag: (p) => { S.py = clamp(p.y, TB, TH - 0.008); } },
+      { obj: ph, anchor: pumpTop, plane: 'xy', offset: 0, keepOffset: true, hint: 'اسحب للأعلى وللأسفل: انفخ الهواء', onDrag: (p) => { const y = clamp(p.y - 0.12, 0, 0.04); if (y > 0.014) S.armed = true; if (S.armed && y < 0.006) { S.armed = false; pump(); } S.pumpLast = y; S.pump = y; } },
     ], { tip: tag('', 'pill') });
 
     return {
@@ -94,13 +94,13 @@ export default {
       view: { elev: 10, azim: 0, lookY: 0.5, margin: 1.1 },
       pointer,
       mount(ui) {
-        const sc = seg('做哪个', ['甲 压缩空气', '乙 打气，瓶塞跳起'], (_, k) => { setScene(k ? 'flask' : 'tube'); status(k ? '烧瓶里有少量水，盖紧了瓶塞。<b>上下拖打气筒的手柄</b>往瓶里打气，看瓶塞跳起时瓶里有什么变化。' : '按住活塞的红色手柄<b>往下压</b>。'); });
+        const sc = seg('ماذا تفعل', ['(أ) ضغط الهواء', '(ب) نفخ الهواء حتى تقفز السدادة'], (_, k) => { setScene(k ? 'flask' : 'tube'); status(k ? 'في القارورة قليل من الماء، وسدادتها محكمة. <b>اسحب مقبض المنفاخ للأعلى وللأسفل</b> لتنفخ الهواء في القارورة، وانظر ماذا يتغير داخلها عندما تقفز السدادة.' : 'أمسك المقبض الأحمر للمكبس و<b>اضغطه نحو الأسفل</b>.'); });
         const btns = buttons([
-          { text: '快压', ghost: true, onClick: () => { S.auto = { to: TB, v: 1.2 }; } },
-          { text: '慢压', ghost: true, onClick: () => { S.auto = { to: TB, v: 0.03 }; } },
-          { text: '拉起、换棉花', ghost: true, onClick: () => { S.py = TH - 0.008; S.T = T0; S.burnt = false; S.fire = 0; S.maxT = T0; } },
-          { text: '打气', ghost: true, onClick: pump },
-          { text: '塞好瓶塞', ghost: true, onClick: resetFlask },
+          { text: 'ضغط سريع', ghost: true, onClick: () => { S.auto = { to: TB, v: 1.2 }; } },
+          { text: 'ضغط بطيء', ghost: true, onClick: () => { S.auto = { to: TB, v: 0.03 }; } },
+          { text: 'ارفعه وغيّر القطن', ghost: true, onClick: () => { S.py = TH - 0.008; S.T = T0; S.burnt = false; S.fire = 0; S.maxT = T0; } },
+          { text: 'انفخ', ghost: true, onClick: pump },
+          { text: 'أحكِم السدادة', ghost: true, onClick: resetFlask },
         ]);
         // 学生自己解释看到的现象
         const q = buttons([0, 1, 2].map(() => ({ text: '', ghost: true, onClick: () => {} })));
@@ -110,14 +110,14 @@ export default {
           q.btns.forEach((b, j) => { b.textContent = opts[sh[j]]; b.onclick = () => { if (sh[j]) return ui.status(hint); q.el.hidden = true; ok(); }; });
           q.el.hidden = false; ui.status(text);
         };
-        ui.controls.append(q.el, sc.el, note('<b>甲</b>：按住红色手柄往下拖，拖得快慢由你。<b>乙</b>：上下拖打气筒的手柄。面板按钮也可以。'), btns.el);
+        ui.controls.append(q.el, sc.el, note('<b>(أ)</b>: أمسك المقبض الأحمر واسحبه نحو الأسفل، بالسرعة التي تختارها. <b>(ب)</b>: اسحب مقبض المنفاخ للأعلى وللأسفل. ويمكنك أيضاً استعمال أزرار اللوحة.'), btns.el);
         W = { askTube: () => {
           if (!S.seen.has('fast') || !S.seen.has('slow') || S.seen.has('tubeQ')) return;
           S.seen.add('tubeQ');
-          ask('快压点着了，慢压没点着。为什么？', ['快压时活塞对空气做功，空气内能增加、温度升得很高；慢压时热量边压边散失了', '快压时活塞和筒壁摩擦生热，点着了棉花', '慢压时空气没有被压缩'], '想一想：被压缩的是筒里的什么？是谁对谁做了功？慢压时温度为什么升不上去？', () => { W.goal.done('why'); ui.status('对：<b>对物体做功，物体的内能增加</b>（机械能转化为内能）。压得快，热量来不及散失，空气温度达到了棉花的燃点。'); });
-        }, askFog: () => ask('瓶塞跳起来了，瓶里出现了<b>白雾</b>。这是因为——', ['瓶内气体推动瓶塞做功，内能减少、温度降低，水蒸气液化成小水滴', '打进去的空气太多，挤出了白烟', '瓶塞跳起时瓶内温度升高，水沸腾了'], '想一想：瓶塞被推出去，是谁对谁做了功？做功以后瓶里的气体温度升高还是降低？', () => { W.goal.done('pop'); ui.status('对：<b>物体对外做功，内能减少</b>，温度降低，水蒸气遇冷<b>液化</b>成小水滴——这就是白雾。'); }),
-          status: (m) => ui.status(m), goal: goals(ui, [['fast', '甲：迅速压下活塞'], ['slow', '甲：慢慢压下活塞，比较'], ['why', '甲：说说为什么快压能点着'], ['pop', '乙：打气直到瓶塞跳起，观察瓶内']]) };
-        ui.status('甲：厚玻璃筒底部放了一小团脱脂棉。按住活塞的红色手柄<b>往下压</b>。');
+          ask('اشتعل القطن بالضغط السريع، ولم يشتعل بالضغط البطيء. لماذا؟', ['في الضغط السريع يبذل المكبس عملاً على الهواء، فتزداد طاقته الداخلية وترتفع حرارته كثيراً؛ وفي الضغط البطيء تتسرب الحرارة أثناء الضغط', 'في الضغط السريع يتولد بالاحتكاك بين المكبس والجدار حرارة تشعل القطن', 'في الضغط البطيء لا يُضغط الهواء'], 'فكّر: ما الذي يُضغط داخل الأسطوانة؟ ومن بذل عملاً على من؟ ولماذا لا ترتفع الحرارة في الضغط البطيء؟', () => { W.goal.done('why'); ui.status('صحيح: <b>إذا بُذل عمل على جسم ازدادت طاقته الداخلية</b> (تتحول الطاقة الميكانيكية إلى طاقة داخلية). وفي الضغط السريع لا تجد الحرارة وقتاً لتتسرب، فتبلغ حرارة الهواء درجة اشتعال القطن.'); });
+        }, askFog: () => ask('قفزت السدادة، وظهر داخل القارورة <b>ضباب أبيض</b>. والسبب أن…', ['الغاز داخل القارورة دفع السدادة فبذل عملاً، فنقصت طاقته الداخلية وانخفضت حرارته، فتكاثف بخار الماء إلى قطيرات صغيرة', 'الهواء المنفوخ كثير جداً، فأخرج دخاناً أبيض', 'عندما قفزت السدادة ارتفعت الحرارة داخل القارورة، فغلى الماء'], 'فكّر: دُفعت السدادة إلى الخارج، فمن بذل عملاً على من؟ وبعد بذل العمل هل ارتفعت حرارة الغاز داخل القارورة أم انخفضت؟', () => { W.goal.done('pop'); ui.status('صحيح: <b>إذا بذل الجسم عملاً على الخارج نقصت طاقته الداخلية</b>، فتنخفض حرارته، ويبرد بخار الماء فـ<b>يتكاثف</b> إلى قطيرات صغيرة؛ وهذا هو الضباب الأبيض.'); }),
+          status: (m) => ui.status(m), goal: goals(ui, [['fast', '(أ): اضغط المكبس بسرعة'], ['slow', '(أ): اضغط المكبس ببطء، وقارن'], ['why', '(أ): فسّر لماذا يشعل الضغط السريع القطن'], ['pop', '(ب): انفخ الهواء حتى تقفز السدادة، وارصد داخل القارورة']]) };
+        ui.status('(أ): في قاع الأسطوانة الزجاجية السميكة قطعة صغيرة من القطن. أمسك المقبض الأحمر للمكبس و<b>اضغطه نحو الأسفل</b>.');
       },
       update(dt) {
         const h = Math.min(dt, 1 / 30);
@@ -134,19 +134,19 @@ export default {
         if (dy < 0) S.pressT += h;
         piston.position.y = S.py;
         air.scale.y = Math.max(0.001, S.py - 0.016); air.material.opacity = Math.min(0.5, Math.max(0, (S.T - 40) / 400));
-        if (!S.burnt && S.T > IGN) { S.burnt = true; S.fire = 1; S.seen.add('fast'); W?.goal.done('fast'); if (S.scene === 'tube') status(S.seen.has('slow') ? '脱脂棉<b>燃烧起来了</b>！' : '脱脂棉<b>燃烧起来了</b>！拉起活塞、换一团棉花，再<b>慢慢</b>压下去试试。'); W?.askTube?.(); }
+        if (!S.burnt && S.T > IGN) { S.burnt = true; S.fire = 1; S.seen.add('fast'); W?.goal.done('fast'); if (S.scene === 'tube') status(S.seen.has('slow') ? '<b>اشتعل</b> القطن!' : '<b>اشتعل</b> القطن! ارفع المكبس، وغيّر قطعة القطن، ثم اضغط <b>ببطء</b> وجرّب.'); W?.askTube?.(); }
         if (S.fire > 0) { S.fire -= h * 0.5; fireS.material.opacity = Math.max(0, S.fire) * (0.7 + 0.3 * Math.sin(performance.now() / 40)); cotton.material.color.setRGB(0.3 + S.fire * 0.5, 0.25, 0.2); } else fireS.material.opacity = 0;
         if (S.burnt && S.fire <= 0) cotton.visible = false; else cotton.visible = true;
-        if (!S.burnt && S.py <= TB + 0.002 && S.pressT > 1.2 && !S.seen.has('slow')) { S.seen.add('slow'); W?.goal.done('slow'); if (S.scene === 'tube') status(`慢慢压下去，筒里的空气最高只到约 ${Math.round(S.maxT)} ℃，脱脂棉没有点着。`); W?.askTube?.(); }
+        if (!S.burnt && S.py <= TB + 0.002 && S.pressT > 1.2 && !S.seen.has('slow')) { S.seen.add('slow'); W?.goal.done('slow'); if (S.scene === 'tube') status(`عند الضغط البطيء لم تتجاوز حرارة الهواء داخل الأسطوانة نحو \u2066${Math.round(S.maxT)} ℃\u2069، فلم يشتعل القطن.`); W?.askTube?.(); }
         if (S.py > TH - 0.02) { S.pressT = 0; S.maxT = S.T; }
-        if (S.scene === 'tube') tT.loc(group, 0.05, 0.08, 0).text(dy === 0 && S.maxT > T0 + 5 ? `筒内空气约 ${Math.round(S.T)} ℃，刚才最高约 ${Math.round(S.maxT)} ℃（示意）` : `筒内空气约 ${Math.round(S.T)} ℃（示意）`); else tT.loc(group, 0, -9, 0);
+        if (S.scene === 'tube') tT.loc(group, 0.05, 0.08, 0).text(dy === 0 && S.maxT > T0 + 5 ? `حرارة الهواء داخل الأسطوانة نحو \u2066${Math.round(S.T)} ℃\u2069، وأعلى قيمة قبل قليل نحو \u2066${Math.round(S.maxT)} ℃\u2069 (توضيحي)` : `حرارة الهواء داخل الأسطوانة نحو \u2066${Math.round(S.T)} ℃\u2069 (توضيحي)`); else tT.loc(group, 0, -9, 0);
         // ---- 乙 ----
         pumpTop.position.y = 0.1 + S.pump + 0.02;
         if (!S.popped && S.p > 2.2) { S.popped = true; S.flaskT -= 25; S.fog = 1; S.seen.add('pop'); W?.askFog?.(); for (let k = 0; k < 60; k++) mist.spawn({ p: new THREE.Vector3((Math.random() - 0.5) * 0.04, 0.03 + Math.random() * 0.04, (Math.random() - 0.5) * 0.04), v: new THREE.Vector3(0, 0.01, 0), size: 0.02, life: 4, alpha: 0.6 }); }
         if (S.popped) { S.stopY += h * 0.25; stopper.position.set(S.stopY * 0.4, 0.118 + Math.min(0.06, S.stopY), 0); stopper.rotation.z = S.stopY * 6; } else stopper.position.set(0, 0.118, 0);
         S.fog = Math.max(0, S.fog - h * 0.15); fogM.material.opacity = S.fog * 0.5;
         mist.update(h, (p, d) => { p.p.addScaledVector(p.v, d); p.alpha = 0.6 * (1 - p.age / p.life); });
-        if (S.scene === 'flask' && !S.popped) tT.loc(group, -0.06, 0.1, 0).text(`瓶内气压约 ${S.p.toFixed(1)} 个大气压（示意）`);
+        if (S.scene === 'flask' && !S.popped) tT.loc(group, -0.06, 0.1, 0).text(`ضغط الغاز داخل القارورة نحو \u2066${S.p.toFixed(1)}\u2069 ضغط جوي (توضيحي)`);
       },
       dispose() { mist.dispose?.(); },
       debug: { S },

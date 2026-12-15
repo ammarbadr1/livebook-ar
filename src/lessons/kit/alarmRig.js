@@ -278,8 +278,8 @@ export function alarmRig() {
   glow.position.set(lamp.position.x, 0.011, lamp.position.z);
   glow.rotation.x = -Math.PI / 2;
   group.add(glow);
-  const openLabel = label('S 断开', 0.203, -0.071, 0.04);
-  const closedLabel = label('S 闭合', 0.203, -0.071, 0.04);
+  const openLabel = label('S مفتوحة', 0.203, -0.071, 0.04);
+  const closedLabel = label('S مغلقة', 0.203, -0.071, 0.04);
   const switchPick = new THREE.Mesh(
     new THREE.BoxGeometry(0.057, 0.042, 0.024),
     new THREE.MeshBasicMaterial({ visible: false }),
@@ -356,7 +356,7 @@ export function alarmNotebook(canvas) {
     previous = key;
     canvas.height = mounted ? 170 : 90;
     pen.clearRect(0, 0, 310, canvas.height);
-    text(live ? '电路实况 · 触点位置示意' : mounted ? '接线参考 · 图 5.3-2' : '干簧管 SA · 簧片放大示意', 8, 21);
+    text(live ? 'حالة الدارة · موضع نقاط التماس (توضيحي)' : mounted ? 'مرجع الوصل' : 'القاطعة القصبية SA · الصفيحتان مكبّرتان (توضيحي)', 8, 21);
     if (!mounted) {
       pen.fillStyle = '#d5e7df';
       pen.beginPath();

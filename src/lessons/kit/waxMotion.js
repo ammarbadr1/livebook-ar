@@ -18,15 +18,15 @@ export function waxMotion({
     waxLength >= length ||
     ![linearDrag, quadraticDrag].every((v) => finite(v) && v >= 0)
   )
-    throw new RangeError('管长、密度、重力须为正数，阻力非负，蜡块短于管长');
+    throw new RangeError('يجب أن يكون طول الأنبوب والكثافة والجاذبية أعداداً موجبة، والمقاومة غير سالبة، وقطعة الشمع أقصر من الأنبوب');
   const limit = (length - waxLength) / 2;
   let s = initialPosition ?? limit,
     v = 0,
     time = 0;
-  if (!finite(s) || Math.abs(s) > limit) throw new RangeError('蜡块须在管内');
+  if (!finite(s) || Math.abs(s) > limit) throw new RangeError('يجب أن تكون قطعة الشمع داخل الأنبوب');
   function poseAt(pose = {}) {
     const p = { x: 0, y: 0, angle: 0, vx: 0, vy: 0, omega: 0, ax: 0, ay: 0, ...pose };
-    if (!Object.values(p).every(finite)) throw new RangeError('姿态和运动量须为有限数');
+    if (!Object.values(p).every(finite)) throw new RangeError('يجب أن تكون الوضعية وكميات الحركة أعداداً منتهية');
     return p;
   }
   function acceleration(position, velocity, pose) {
@@ -54,7 +54,7 @@ export function waxMotion({
     };
   }
   function step(dt, pose = {}) {
-    if (!finite(dt) || dt < 0) throw new RangeError('时间增量须为非负有限数');
+    if (!finite(dt) || dt < 0) throw new RangeError('يجب أن تكون زيادة الزمن عدداً منتهياً غير سالب');
     const getPose = typeof pose === 'function' ? pose : () => pose;
     // 分步 RK4；控制函数按仿真绝对时间取值，不能把终点姿态用于整个翻转过程。
     const n = Math.max(1, Math.ceil(dt * 240)),

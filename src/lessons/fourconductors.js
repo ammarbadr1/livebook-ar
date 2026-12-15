@@ -7,23 +7,23 @@ import { h, note, buttons } from './kit/ui.js';
 
 export default {
   id: 'fourconductors',
-  fig: '图11.2-2',
-  title: '用串联电压比研究导体电阻',
-  stampText: '实验',
+  fig: '',
+  title: 'دراسة مقاومة النواقل بنسب التوتر في الوصل على التسلسل',
+  stampText: 'تجربة',
   predict: {
-    q: '四根导体串联，怎样比较它们的电阻，而不必先求出电流？',
-    options: ['比较各段两端的电压', '比较各段电流大小', '只比较导体的颜色'],
+    q: 'أربعة نواقل على التسلسل، فكيف نقارن مقاوماتها دون أن نحسب شدة التيار أولاً؟',
+    options: ['نقارن التوتر بين طرفي كل جزء', 'نقارن شدة التيار في كل جزء', 'نقارن لون النواقل فقط'],
     answer: 0,
-    hint: '串联各段电流近似相同，电压之比反映电阻之比。',
+    hint: 'في الوصل على التسلسل تكون شدة التيار في الأجزاء متساوية تقريباً، فنسبة التوترات تعكس نسبة المقاومات.',
   },
   conclusion: {
     crops: [
       { page: 62, rect: [240.5, 744.41, 531.5, 767.44] },
       { page: 63, rect: [63.77, 54.2, 378.78, 132.5] },
     ],
-    quote: '通过上述实验可知：同种材料的导体，其电阻 R 与它的长度 l 成正比，与它的横截面积 S 成反比；导体电阻还与构成它的材料有关。',
-    why: 'a/b只改变长度，a/c只改变横截面积，a/d只改变材料。同一滑片位置分别测四段电压，以电压比近似表示电阻比；换滑片改变电流后，比值仍近似相同。材料也影响电阻。电压表有有限输入电阻，造成很小的分流。',
-    src: '课本第 58–59 页 · 第十一章 第2节 导体的电阻',
+    quote: 'نستنتج من التجربة السابقة: أن مقاومة ناقل R من مادة واحدة تتناسب طرداً مع طوله l، وعكساً مع مساحة مقطعه S؛ وتتعلق مقاومة الناقل أيضاً بالمادة المصنوع منها.',
+    why: 'a/b يختلفان في الطول فقط، وa/c في مساحة المقطع فقط، وa/d في المادة فقط. عند موضع واحد للزالقة نقيس التوتر بين طرفي كل جزء من الأجزاء الأربعة، ونعدّ نسبة التوترات تقريباً لنسبة المقاومات؛ وبعد تغيير موضع الزالقة لتتغير شدة التيار تبقى النسب متقاربة. والمادة تؤثر في المقاومة أيضاً. ولمقياس الفولت مقاومة دخل محدودة، فتسبب تفرعاً صغيراً جداً للتيار.',
+    src: 'تجارب إضافية · الكهرباء',
   },
   create(ctx) {
     const rig = fourConductorRig(),
@@ -47,11 +47,11 @@ export default {
       ...ctx,
       group,
       steps: [
-        { id: 'one', title: '第一组电压', todo: '合闸，把红黑表笔接到a两端，点数字表读数。', target: () => aim },
-        { id: 'two', title: '改变电流复测', todo: '调原滑片，保持它不动，再读四段电压。', target: () => aim },
-        { id: 'three', title: '再测一组', todo: '换第三个滑片位置，重复读数。', target: () => aim },
-        { id: 'compare', title: '比较电压比', todo: '打开笔记本，用实际读数比较三个条件。', target: () => aim },
-        { id: 'off', title: '断电收尾', todo: '断开原开关，保留读数。', target: () => aim },
+        { id: 'one', title: 'المجموعة الأولى من التوترات', todo: 'أغلق القاطعة، وصِل المسبارين الأحمر والأسود بطرفي a، وانقر على المقياس الرقمي لتقرأ.', target: () => aim },
+        { id: 'two', title: 'غيّر شدة التيار وقِس مجدداً', todo: 'حرّك الزالقة الأصلية، وأبقِها ثابتة، ثم اقرأ توترات الأجزاء الأربعة.', target: () => aim },
+        { id: 'three', title: 'قِس مجموعة أخرى', todo: 'انتقل إلى موضع ثالث للزالقة، وكرّر القراءات.', target: () => aim },
+        { id: 'compare', title: 'قارن نسب التوتر', todo: 'افتح الدفتر، وقارن الشروط الثلاثة بالقراءات الفعلية.', target: () => aim },
+        { id: 'off', title: 'اقطع التيار في الختام', todo: 'افتح القاطعة الأصلية، واحتفظ بالقراءات.', target: () => aim },
       ],
     });
     function say(text, obj = null) {
@@ -69,32 +69,32 @@ export default {
     const contact = () => sampleContact(pair.probes.red.target, pair.probes.black.target);
     function guide() {
       if (bar.has('compare')) {
-        if (sw.closed) return say('比较已完成。点原开关断电，结束本次实验。', sw.group);
+        if (sw.closed) return say('اكتملت المقارنة. انقر على القاطعة الأصلية لتقطع التيار، وتنهي هذه التجربة.', sw.group);
         bar.done('off');
-        return say('三组原读数已保存，电路已断开。');
+        return say('حُفظت المجموعات الثلاث من القراءات الأصلية، والدارة مفتوحة.');
       }
-      if (complete().length >= 3) return say('三组读数已保存。打开笔记本，算电压比并比较导体条件。');
-      if (!sw.closed) return say('点台后右侧开关合闸；四根导体始终串联在同一电路里。', sw.group);
+      if (complete().length >= 3) return say('حُفظت المجموعات الثلاث. افتح الدفتر، واحسب نسب التوتر وقارن شروط النواقل.');
+      if (!sw.closed) return say('انقر على القاطعة يمين خلف الطاولة لتغلقها؛ والنواقل الأربعة موصولة دائماً على التسلسل في الدارة نفسها.', sw.group);
       if (!round && complete().some((r) => Math.abs(r.pos - rheostat.pos) < 0.15))
-        return say('这个滑片位置已测过。沿原滑杆移动约五分之一长度，换一组电流。', rheostat.slider);
+        return say('قِيس هذا الموضع للزالقة من قبل. حرّكها على امتداد ساقها نحو خُمس الطول، لتتغير شدة التيار.', rheostat.slider);
       const id = FOUR_SAMPLES.find((s) => !round?.values[s.id])?.id || 'a';
       const wanted = rig.samples.find((s) => s.name === id);
       const left = circuit.terminalWorld(id + '.a').x < wanted.group.position.x;
       if (contact() === id && meter.value < -0.005)
-        return say('电压显示负号，两笔接反了。交换红黑表笔后再读。', pair.probes.red.handle);
+        return say('التوتر يظهر بإشارة سالبة، فالمسباران معكوسان. بدّل المسبارين الأحمر والأسود ثم اقرأ.', pair.probes.red.handle);
       if (contact() !== id) {
         // Other unread conductors are allowed; the guide suggests a consistent order only.
         const actual = contact();
         if (actual && !round?.values[actual] && meter.value > 0.005)
-          return say(`当前跨接${actual}。保持滑片不动，点数字表保存这个读数。`, digital.screen);
+          return say(`المسباران الآن بين ${actual}. أبقِ الزالقة ثابتة، وانقر على المقياس الرقمي لتحفظ هذه القراءة.`, digital.screen);
         const red = pair.probes.red.target === id + '.a';
         return say(
-          `按底板正面接${id}段：红笔到${left ? '左' : '右'}柱，黑笔到${left ? '右' : '左'}柱。拖表笔让金属尖端接触柱顶。`,
+          `صِل الجزء ${id} كما في الوجه الأمامي للوحة: المسبار الأحمر إلى المربط ${left ? 'الأيسر' : 'الأيمن'}، والأسود إلى المربط ${left ? 'الأيمن' : 'الأيسر'}. اسحب المسبار ليلامس رأسه المعدني أعلى المربط.`,
           red ? pair.probes.black.handle : pair.probes.red.handle,
         );
       }
-      if (stable < 0.3) return say('保持滑片和表笔不动，等数字表显示稳定。', digital.screen);
-      say(`正在测${id}段。点原数字表，把当前显示值记入笔记本。`, digital.screen);
+      if (stable < 0.3) return say('أبقِ الزالقة والمسبارين ثابتة، وانتظر حتى تستقر قراءة المقياس الرقمي.', digital.screen);
+      say(`يُقاس الآن الجزء ${id}. انقر على المقياس الرقمي الأصلي، لتسجّل القيمة الظاهرة في الدفتر.`, digital.screen);
     }
     function changed(reason) {
       stable = 0;
@@ -156,28 +156,28 @@ export default {
     function read() {
       enter();
       if (!sw.closed) return guide();
-      if (stable < 0.3) return say('等显示稳定，再点表保存读数。', digital.screen);
+      if (stable < 0.3) return say('انتظر حتى تستقر القراءة، ثم انقر على المقياس لتحفظها.', digital.screen);
       if (complete().length >= 3) return guide();
       const id = contact();
       if (!id)
-        return say('两笔需要跨在同一根导体的两端；跨多段、同一点或悬空都不能记作单段电压。', pair.probes.red.handle);
+        return say('يجب أن يكون المسباران على طرفي ناقل واحد؛ فلا يُعدّ توتراً لجزء واحد إذا امتدا على عدة أجزاء أو كانا على النقطة نفسها أو معلّقين.', pair.probes.red.handle);
       if (meter.value < -0.005)
-        return say('表显示负号，两笔接反了。交换红黑表笔，保留正向压降读数。', pair.probes.red.handle);
+        return say('المقياس يُظهر إشارة سالبة، فالمسباران معكوسان. بدّل المسبارين الأحمر والأسود، واحتفظ بقراءة هبوط التوتر الموجبة.', pair.probes.red.handle);
       if (!round && complete().some((r) => Math.abs(r.pos - rheostat.pos) < 0.15)) return guide();
       if (round?.values[id]) return guide();
       if (!round) round = newRound();
       const value = Number(digital.digits);
-      if (!(value > 0)) return say('当前没有可用读数，检查两笔是否接触同一导体的两端。');
+      if (!(value > 0)) return say('لا توجد الآن قراءة صالحة، فتحقق هل يلامس المسباران طرفي الناقل نفسه.');
       round.values[id] = { value, text: digital.digits };
       round.cells[FOUR_SAMPLES.findIndex((s) => s.id === id)].textContent = digital.digits;
-      feedback = `已记${id}：${digital.digits} V。`;
+      feedback = `سُجّل ${id}: \u2066${digital.digits} V\u2069.`;
       if (FOUR_SAMPLES.every((s) => round.values[s.id])) {
         round.complete = true;
         round = null;
         bar.done(['one', 'two', 'three'][complete().length - 1]);
         if (complete().length === 3) {
           report.hidden = false;
-          analysisTitle.textContent = `用第${complete()[0].number}组的实际电压计算三个比值，保留两位小数。三组都在同一套器材上测得。`;
+          analysisTitle.textContent = `احسب النسب الثلاث بالتوترات الفعلية للمجموعة ${complete()[0].number}، إلى رقمين بعد الفاصلة. والمجموعات الثلاث قِيست بالأدوات نفسها.`;
         }
       }
       guide();
@@ -188,7 +188,7 @@ export default {
       if (round && Math.abs(round.pos - rheostat.pos) > 0.005) {
         round.aborted = true;
         round.num.textContent = round.number + '*';
-        feedback = `滑片已改变，未读完的第${round.number}组保留为${round.number}*。从新一组重新测。`;
+        feedback = `تغيّر موضع الزالقة، فبقيت المجموعة ${round.number} غير المكتملة باسم ${round.number}*. ابدأ مجموعة جديدة من البداية.`;
         round = null;
       }
       changed();
@@ -259,7 +259,7 @@ export default {
             h(
               'tr',
               {},
-              ['组', 'a / V', 'b / V', 'c / V', 'd / V'].map((t) => h('th', {}, t)),
+              ['المجموعة', 'a / V', 'b / V', 'c / V', 'd / V'].map((t) => h('th', {}, t)),
             ),
           ),
           body,
@@ -270,11 +270,11 @@ export default {
         );
         relation = h(
           'select',
-          { 'aria-label': '导体电阻的关系' },
-          h('option', { value: '' }, '比较长度、截面积和材料'),
-          h('option', { value: 'right' }, 'R与l成正比、与S成反比，材料也影响R'),
-          h('option', { value: 'both' }, 'R与l、S都成正比'),
-          h('option', { value: 'current' }, '改变电流才改变导体电阻'),
+          { 'aria-label': 'علاقة مقاومة الناقل' },
+          h('option', { value: '' }, 'قارن الطول ومساحة المقطع والمادة'),
+          h('option', { value: 'right' }, 'R تتناسب طرداً مع l وعكساً مع S، والمادة تؤثر في R أيضاً'),
+          h('option', { value: 'both' }, 'R تتناسب طرداً مع l ومع S'),
+          h('option', { value: 'current' }, 'تغيير شدة التيار وحده يغيّر مقاومة الناقل'),
         );
         for (const el of [...ratioInputs, relation])
           el.addEventListener('input', () => {
@@ -286,11 +286,11 @@ export default {
           'div',
           {},
           analysisTitle,
-          ...ratioInputs.map((el, i) => h('label', { class: 'read-row' }, ['Ub/Ua：', 'Uc/Ua：', 'Ud/Ua：'][i], el)),
+          ...ratioInputs.map((el, i) => h('label', { class: 'read-row' }, ['Ub/Ua: ', 'Uc/Ua: ', 'Ud/Ua: '][i], el)),
           h('div', { class: 'read-row' }, relation),
           buttons([
             {
-              text: '核对比较',
+              text: 'تحقق من المقارنة',
               onClick() {
                 enter();
                 if (complete().length < 3) return guide();
@@ -301,10 +301,10 @@ export default {
                     v = Number(raw),
                     expected = values[id].value / values.a.value;
                   if (!raw || !Number.isFinite(v) || Math.abs(v - expected) > 0.025)
-                    return say(`用第${complete()[0].number}组${id}的电压除以a的电压，填写实际比值；不要直接填理论值。`);
+                    return say(`اقسم توتر ${id} في المجموعة ${complete()[0].number} على توتر a، واكتب النسبة الفعلية؛ ولا تكتب القيمة النظرية مباشرة.`);
                 }
                 if (relation.value !== 'right')
-                  return say('a/b只差长度，a/c只差横截面积，a/d只差材料。结合你测得的三个比值比较。');
+                  return say('a/b يختلفان في الطول فقط، وa/c في مساحة المقطع فقط، وa/d في المادة فقط. قارن بالنسب الثلاث التي قستها.');
                 bar.done('compare');
                 guide();
               },
@@ -312,17 +312,17 @@ export default {
           ]).el,
         );
         report.hidden = true;
-        ui.data.append(data, note('带*的组在读完前移动了滑片，保留已有读数，不用于同电流下的比值比较。'), report);
+        ui.data.append(data, note('في المجموعة الموسومة بـ * حُرّكت الزالقة قبل اكتمال القراءات، فتبقى القراءات الموجودة، ولا تُستعمل في مقارنة النسب عند شدة التيار نفسها.'), report);
         ui.notes.append(
           note(
-            '四根丝一直串联。合闸，拖红黑表笔依次跨在各段两端，点数字表留读数；也可以从其他段开始。每组测四段时保持滑片不动，测完再换滑片位置。电压表可带电移动表笔；不要把表笔跨多段当成一段。',
+            'الأسلاك الأربعة موصولة دائماً على التسلسل. أغلق القاطعة، واسحب المسبارين الأحمر والأسود ليمتدا على طرفي كل جزء بالترتيب، وانقر على المقياس الرقمي لتحفظ القراءة؛ ويمكنك البدء بأي جزء. وفي كل مجموعة أبقِ الزالقة ثابتة أثناء قياس الأجزاء الأربعة، ثم غيّر موضعها. ويمكن تحريك مسباري مقياس الفولت والدارة مغذّاة؛ ولا تعدّ امتداد المسبارين على عدة أجزاء جزءاً واحداً.',
           ),
-          buttons([{ text: '全部重做', onClick: reset }]).el,
+          buttons([{ text: 'أعِد كل شيء', onClick: reset }]).el,
           note(
-            '标签中的l=24 cm、S=0.0314 mm²；b长2l，c截面积2S（直径为√2倍），d换成锰铜。细丝直径放大4倍显示，长短与相对粗细保留；不用显示宽度测实际丝径。两种材料的20℃电阻率取教材表；长度、截面和电源为本活页名义配置。',
+            'في البطاقات \u2066l = 24 cm\u2069 و\u2066S = 0.0314 mm²\u2069؛ وطول b هو \u20662l\u2069، ومساحة مقطع c هي \u20662S\u2069 (قطرها \u2066√2\u2069 مرة)، وd من المنغنين. وقطر الأسلاك الرفيعة معروض مكبّراً 4 مرات، مع الحفاظ على الطول والسماكة النسبية؛ فلا تقِس قطر السلك الفعلي بعرض العرض. والمقاومية النوعية للمادتين عند \u206620 ℃\u2069 مأخوذة من جدول الكتاب؛ والطول والمقطع والمولّد إعدادات اسمية لهذا النموذج.',
           ),
           note(
-            '采用20℃定温、短时通电的欧姆导体近似，忽略自热。电源3 V、内阻0.30 Ω；变阻器20 Ω；电压表输入1 MΩ、显示0.01 V。有限表负载造成微小分流，比值近似反映电阻比；不将数字表取整造成的偏差改成标准答案。',
+            'نعتمد تقريب الناقل الأومي بدرجة حرارة ثابتة \u206620 ℃\u2069 وتغذية قصيرة، ونهمل التسخين الذاتي. المولّد \u20663 V\u2069، ومقاومته الداخلية \u20660.30 Ω\u2069؛ والمقاومة المتغيرة \u206620 Ω\u2069؛ ودخل مقياس الفولت \u20661 MΩ\u2069، ويعرض حتى \u20660.01 V\u2069. والحمل المحدود للمقياس يسبب تفرعاً ضئيلاً، فتعكس النسب نسبة المقاومات تقريباً؛ ولا نحوّل الانحراف الناتج عن تقريب المقياس الرقمي إلى جواب نموذجي.',
           ),
         );
         guide();

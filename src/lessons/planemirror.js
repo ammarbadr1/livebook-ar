@@ -8,18 +8,18 @@ import { paint, polyline } from '../live/ink.js';
 
 export default {
   id: 'planemirror',
-  fig: '图4.3-2',
-  title: '探究平面镜成像的特点',
+  fig: '',
+  title: 'استقصاء خصائص الخيال في المرآة المستوية',
   predict: {
-    q: '点燃的蜡烛 A 慢慢远离玻璃板，它在玻璃板后面的像会怎样？',
-    hint: '课本第 98 页「实验」',
-    options: ['像也远离玻璃板，而且大小不变', '像变小了', '像的位置不变'],
+    q: 'نبعد الشمعة المشتعلة A ببطء عن اللوح الزجاجي، فكيف يتغير خيالها خلف اللوح؟',
+    hint: 'تجارب إضافية · البصريات',
+    options: ['يبتعد الخيال أيضاً عن اللوح، ويبقى حجمه نفسه', 'يصغر الخيال', 'يبقى موضع الخيال نفسه'],
     answer: 0,
   },
   conclusion: {
-    quote: '平面镜所成的像为虚像，其大小与物体的大小相等，像和物体到平面镜的距离相等，像和物体的连线与镜面垂直。',
-    why: '用一支和 A 完全一样的蜡烛 B 去和像重合，就能找到像的位置、比较像的大小。在像的位置放光屏，光屏上接不到像，说明它是<b>虚像</b>。也可以说：平面镜所成的像与物体关于镜面对称。',
-    src: '课本第 98–100 页 · 第四章 第3节 平面镜成像',
+    quote: 'الخيال في المرآة المستوية خيال وهمي، حجمه يساوي حجم الجسم، وبعدا الخيال والجسم عن المرآة متساويان، والمستقيم الواصل بين الخيال والجسم عمودي على سطح المرآة.',
+    why: 'باستعمال شمعة B مماثلة تماماً لـ A لتنطبق على الخيال، نجد موضع الخيال ونقارن حجمه. وإذا وضعنا حاجزاً في موضع الخيال، لم نلتقط عليه الخيال، وهذا يدل على أنه <b>خيال وهمي</b>. ويمكن القول أيضاً: إن الخيال في المرآة المستوية والجسم متناظران بالنسبة إلى سطح المرآة.',
+    src: 'تجارب إضافية · البصريات',
   },
 
   create({ tag, look, back, camera }) {
@@ -39,7 +39,7 @@ export default {
       g.strokeStyle = '#2b3345'; g.lineWidth = 4;
       g.beginPath(); g.moveTo(40, W / 2); g.lineTo(W - 40, W / 2); g.stroke();
       g.font = '28px PingFang SC, sans-serif'; g.fillStyle = '#2b3345';
-      g.fillText('镜面位置', 50, W / 2 - 14);
+      g.fillText('موضع سطح المرآة', 50, W / 2 - 14);
       for (const m of marks) {
         const ax = W / 2 + m.x * px, az = W / 2 + m.z * px, bz = W / 2 - m.zb * px;
         g.strokeStyle = m.color; g.fillStyle = m.color; g.lineWidth = 3;
@@ -111,8 +111,8 @@ export default {
     const ruler = new THREE.Mesh(new THREE.BoxGeometry(RW, 0.002, RL), [0, 0, new THREE.MeshLambertMaterial({ map: rulerTex }), 0, 0, 0].map((m) => m || paint(0xe2cf98)));
     ruler.position.set(0.15, 0.0018, 0);
     group.add(ruler);
-    const tR = tag('刻度尺', 'pill').loc(group, 0.15, 0.01, 0.16);
-    const tA = tag('蜡烛 A', 'pill'), tB = tag('蜡烛 B', 'pill'), tImg = tag('A 的像', 'pill');
+    const tR = tag('المسطرة', 'pill').loc(group, 0.15, 0.01, 0.16);
+    const tA = tag('الشمعة A', 'pill'), tB = tag('الشمعة B', 'pill'), tImg = tag('خيال A', 'pill');
     const S = { ax: 0.02, az: 0.09, bx: -0.05, bz: 0.13, size: 0, screen: false, rows: [], sizeTried: new Set([0]) };
     let G = null;
 
@@ -126,11 +126,11 @@ export default {
       screen.visible = S.screen;
       if (S.screen) screen.position.set(S.ax, 0.045, -S.az);
       tA.loc(group, S.ax, sizes[S.size] + 0.045, S.az);
-      tB.loc(group, S.bx, 0.12, -S.bz).text(ok ? '蜡烛 B ✓ 与像重合' : '蜡烛 B').show(!S.screen);
+      tB.loc(group, S.bx, 0.12, -S.bz).text(ok ? 'الشمعة B ✓ تنطبق على الخيال' : 'الشمعة B').show(!S.screen);
       tImg.loc(group, S.ax, sizes[S.size] + 0.045, -S.az);
       if (G) {
         G.out.set('a', S.az * 100, 1); G.out.set('b', S.bz * 100, 1);
-        G.out.set('ok', ok ? '重合了 ✓' : err < 0.02 ? '快重合了' : '没有重合');
+        G.out.set('ok', ok ? 'انطبقت ✓' : err < 0.02 ? 'أوشكت أن تنطبق' : 'لم تنطبق');
         G.canRecord(ok);
       }
       return ok;
@@ -152,7 +152,7 @@ export default {
         layout();
       } },
       { obj: A, plane: 'xz', keepOffset: true, onDrag: (p) => { S.ax = clamp(p.x, -0.12, 0.12); S.az = Math.round(clamp(p.z, 0.03, 0.16) * 200) / 200; G?.drop(); layout(); } },     // A 放在半厘米的位置上，方便读
-      { obj: ruler, plane: 'xz', offset: 0.0018, keepOffset: true, hint: '左右拖刻度尺，靠到纸上的记号旁边', onDrag: (p) => { ruler.position.x = clamp(p.x, -0.16, 0.16); tR.loc(group, ruler.position.x, 0.01, 0.16); } },
+      { obj: ruler, plane: 'xz', offset: 0.0018, keepOffset: true, hint: 'اسحب المسطرة يميناً ويساراً، وضعها بجانب العلامة على الورقة', onDrag: (p) => { ruler.position.x = clamp(p.x, -0.16, 0.16); tR.loc(group, ruler.position.x, 0.01, 0.16); } },
     ]);
 
     return {
@@ -162,31 +162,31 @@ export default {
       card: false,
       pointer,
       mount(ui) {
-        const out = readout([{ key: 'a', label: '蜡烛 A 到镜面的距离', unit: 'cm', secret: true }, { key: 'b', label: '蜡烛 B 到镜面的距离', unit: 'cm', secret: true }, { key: 'ok', label: 'B 与像', span: true }]);
-        const size = seg('蜡烛的长度', ['长蜡烛', '短蜡烛'], (_, k) => setSize(k));
-        const behindBtn = buttons([{ text: '绕到玻璃板后面，直接看光屏', ghost: true, onClick: () => setBehind(!S.behind) }]);
+        const out = readout([{ key: 'a', label: 'بعد الشمعة A عن سطح المرآة', unit: 'cm', secret: true }, { key: 'b', label: 'بعد الشمعة B عن سطح المرآة', unit: 'cm', secret: true }, { key: 'ok', label: 'B والخيال', span: true }]);
+        const size = seg('طول الشمعة', ['شمعة طويلة', 'شمعة قصيرة'], (_, k) => setSize(k));
+        const behindBtn = buttons([{ text: 'دُر إلى خلف اللوح الزجاجي، وانظر إلى الحاجز مباشرة', ghost: true, onClick: () => setBehind(!S.behind) }]);
         behindBtn.el.hidden = true;
         const setBehind = (on) => {
           S.behind = on;
           if (on) {
             look([S.ax, 0.045, -S.az], [0.35, 0.25, -1], 0.36, () => setBehind(false));
-            ui.status('绕到玻璃板后面直接看光屏：屏上<b>什么也没有</b>。光屏接不到这个像——平面镜成的是<b>虚像</b>。');
+            ui.status('عندما تنظر إلى الحاجز مباشرة من خلف اللوح الزجاجي: <b>لا شيء</b> على الحاجز. فالحاجز لا يلتقط هذا الخيال؛ والخيال في المرآة المستوية <b>وهمي</b>.');
             G.goal.done('screen');
-          } else { back(); if (S.screen) ui.status('回到前面，透过玻璃板看：像还在光屏的位置。可是光屏上真的有它吗？'); }
-          behindBtn.btns[0].textContent = on ? '↩ 回到前面，透过玻璃板看' : '绕到玻璃板后面，直接看光屏';
+          } else { back(); if (S.screen) ui.status('عُد إلى الأمام، وانظر عبر اللوح الزجاجي: ما زال الخيال في موضع الحاجز. لكن هل هو فعلاً على الحاجز؟'); }
+          behindBtn.btns[0].textContent = on ? '↩ عُد إلى الأمام، وانظر عبر اللوح الزجاجي' : 'دُر إلى خلف اللوح الزجاجي، وانظر إلى الحاجز مباشرة';
           layout();
         };
-        const scr = seg('在像的位置', ['放蜡烛 B', '放光屏'], (_, k) => {
+        const scr = seg('في موضع الخيال', ['ضع الشمعة B', 'ضع الحاجز'], (_, k) => {
           S.screen = k === 1; behindBtn.el.hidden = !S.screen;
           if (!S.screen && S.behind) setBehind(false);
           layout();
-          if (S.screen) ui.status('拿走蜡烛 B，在像的位置放一块光屏。透过玻璃板看，像好像还在那里——光屏上接到了吗？');
+          if (S.screen) ui.status('خذ الشمعة B، وضع حاجزاً في موضع الخيال. إذا نظرت عبر اللوح الزجاجي يبدو الخيال ما زال هناك؛ فهل التقطه الحاجز؟');
         });
-        const tb = table(['序号', '蜡烛到平面镜的距离/cm', '蜡烛的像到平面镜的距离/cm'], { note: '表格和课本第 99 页的一样。纸上会留下每次 A、B 的位置记号。' });
-        const rec = buttons([{ text: '在纸上记下位置', onClick: () => {
-          if (G.busy()) return ui.status('先量完这一次的两段距离。');
-          if (!layout()) return ui.status('先移动蜡烛 B，让它和 A 的像完全重合。');
-          if (S.rows.some((r) => Math.abs(r - S.az) < 0.01)) return ui.status('换一个距离再试：把蜡烛 A 前后移一移。');
+        const tb = table(['الرقم', 'بعد الشمعة عن المرآة المستوية \u2066/cm\u2069', 'بعد خيال الشمعة عن المرآة المستوية \u2066/cm\u2069'], { note: 'جدول القياس. وتبقى على الورقة علامات موضعي A وB في كل مرة.' });
+        const rec = buttons([{ text: 'سجّل الموضعين على الورقة', onClick: () => {
+          if (G.busy()) return ui.status('قِس المسافتين لهذه المرة أولاً.');
+          if (!layout()) return ui.status('حرّك الشمعة B أولاً، لتنطبق تماماً على خيال A.');
+          if (S.rows.some((r) => Math.abs(r - S.az) < 0.01)) return ui.status('جرّب بعداً آخر: حرّك الشمعة A إلى الأمام أو الخلف قليلاً.');
           S.rows.push(S.az);
           marks.push({ x: S.ax, z: S.az, zb: S.bz, color: ['#d33a2c', '#2f6fd0', '#2e9b4f', '#a24bd0'][marks.length % 4], n: marks.length + 1 });
           paintPaper();
@@ -201,25 +201,25 @@ export default {
           mcur.opts = [...new Set([v, v + 1, v - 1])].sort(() => Math.random() - 0.5);
           mq.btns.forEach((b, k) => { b.hidden = k >= mcur.opts.length; b.textContent = `${mcur.opts[k].toFixed(1)} cm`; });
           mq.el.hidden = false;
-          ui.status(`纸上画好了第 ${mcur.n} 次的记号。<b>把刻度尺拖到记号旁边</b>（0 刻度对着镜面那条线）量一量：${mcur.step === 'a' ? '蜡烛 A' : '蜡烛 B（像）'} 到镜面的距离是多少？`);
+          ui.status(`رُسمت على الورقة علامات المرة ${mcur.n}. <b>اسحب المسطرة إلى جانب العلامة</b> (صفرها مقابل خط سطح المرآة) وقِس: كم بعد ${mcur.step === 'a' ? 'الشمعة A' : 'الشمعة B (الخيال)'} عن سطح المرآة؟`);
         };
         const mAnswer = (j) => {
           if (!mcur) return;
           const v = mcur.step === 'a' ? mcur.a : mcur.b;
-          if (mcur.opts[j] !== v) return ui.status('再量一量：从镜面那条线（尺上的红线、0 刻度）量到记号，每小格 1 mm。可以点“凑近看刻度尺”。');
+          if (mcur.opts[j] !== v) return ui.status('قِس مرة أخرى: من خط سطح المرآة (الخط الأحمر على المسطرة، والصفر) حتى العلامة، وكل قسم صغير \u20661 mm\u2069. ويمكنك النقر على «اقترب من المسطرة».');
           if (mcur.step === 'a') { mcur.step = 'b'; return mAsk(); }
           mq.el.hidden = true;
           tb.add([mcur.n, mcur.a.toFixed(1), mcur.b.toFixed(1)]);
           out.reveal('a'); out.reveal('b');
           if (tb.rows.length >= 3) G.goal.done('rows');
-          ui.status(`记下了：A 到镜面 ${mcur.a.toFixed(1)} cm，像到镜面 ${mcur.b.toFixed(1)} cm。${tb.rows.length < 3 ? '挪动蜡烛 A，再找一次。' : '比一比表格里的三组数据。'}`);
+          ui.status(`سُجّل: بعد A عن سطح المرآة \u2066${mcur.a.toFixed(1)} cm\u2069، وبعد الخيال عن سطح المرآة \u2066${mcur.b.toFixed(1)} cm\u2069. ${tb.rows.length < 3 ? 'حرّك الشمعة A، وجِد الخيال مرة أخرى.' : 'قارن المجموعات الثلاث في الجدول.'}`);
           mcur = null;
         };
-        const nearR = buttons([{ text: '凑近看刻度尺', ghost: true, onClick: () => look([ruler.position.x, 0, mcur ? (mcur.step === 'a' ? mcur.a : -mcur.b) / 200 : 0], [0.1, 1, 0.3], 0.3, () => back()) }]);
-        ui.controls.append(note('拖动后面的蜡烛 B，让它与 A 的像完全重合；也可以拖动蜡烛 A。记下位置后，<b>拖刻度尺</b>到纸上的记号旁边量距离。'), out.el, rec.el, mq.el, nearR.el, size.el, scr.el, behindBtn.el);
+        const nearR = buttons([{ text: 'اقترب من المسطرة', ghost: true, onClick: () => look([ruler.position.x, 0, mcur ? (mcur.step === 'a' ? mcur.a : -mcur.b) / 200 : 0], [0.1, 1, 0.3], 0.3, () => back()) }]);
+        ui.controls.append(note('اسحب الشمعة B في الخلف، لتنطبق تماماً على خيال A؛ ويمكنك أيضاً سحب الشمعة A. وبعد تسجيل الموضعين، <b>اسحب المسطرة</b> إلى جانب العلامة على الورقة وقِس البعد.'), out.el, rec.el, mq.el, nearR.el, size.el, scr.el, behindBtn.el);
         ui.data.append(tb.el);
-        G = { busy: () => !!mcur, measure: (m) => { mcur = { ...m, step: 'a' }; mAsk(); }, drop: () => { if (mcur) { mcur = null; mq.el.hidden = true; S.rows.pop(); marks.pop(); paintPaper(); ui.status('蜡烛动了，刚才那次的记号作废。重新让 B 和像重合，再记一次。'); } }, out, canRecord: (ok) => { rec.btns[0].disabled = !ok; }, goal: goals(ui, [['rows', '在 3 个不同位置找到像并记录'], ['size', '换一支长度不同的蜡烛'], ['screen', '放光屏，再绕到玻璃板后面直接看光屏']]) };
-        ui.status('玻璃板后面看到了 A 的像。拖动蜡烛 B 去找它。');
+        G = { busy: () => !!mcur, measure: (m) => { mcur = { ...m, step: 'a' }; mAsk(); }, drop: () => { if (mcur) { mcur = null; mq.el.hidden = true; S.rows.pop(); marks.pop(); paintPaper(); ui.status('تحركت الشمعة، فأُلغيت علامات المرة السابقة. اجعل B تنطبق على الخيال من جديد، ثم سجّل مرة أخرى.'); } }, out, canRecord: (ok) => { rec.btns[0].disabled = !ok; }, goal: goals(ui, [['rows', 'جِد الخيال في 3 مواضع مختلفة وسجّله'], ['size', 'استبدل بها شمعة مختلفة الطول'], ['screen', 'ضع الحاجز، ثم دُر إلى خلف اللوح الزجاجي وانظر إلى الحاجز مباشرة']]) };
+        ui.status('رُئي خيال A خلف اللوح الزجاجي. اسحب الشمعة B لتجده.');
         layout();
       },
       update(dt, t) {
@@ -237,7 +237,7 @@ export default {
           }
           throughGlass = clipPlanes.every((plane) => plane.distanceToPoint(imageCenter) >= 0);
         }
-        tImg.show(throughGlass || (!front && S.screen)).text(S.screen ? (front ? '透过玻璃看：像还在光屏这里' : '光屏上什么也没有') : 'A 的像');
+        tImg.show(throughGlass || (!front && S.screen)).text(S.screen ? (front ? 'عبر الزجاج: ما زال الخيال هنا على الحاجز' : 'لا شيء على الحاجز') : 'خيال A');
         A.flame.update(t); B.flame.update(t + 0.3); img.flame.update(t);
       },
     };

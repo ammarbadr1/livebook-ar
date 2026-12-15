@@ -6,7 +6,7 @@ import { PHYSICS, CHEMISTRY } from './syria.js';
 
 // 物理、化学按叙利亚课程（年级 → 单元 → 实验）排；数学、地理还按书排
 const SYRIA = { wuli: PHYSICS, huaxue: CHEMISTRY };
-const GRADE = { 7: 'الصف السابع', 8: 'الصف الثامن', 9: 'الصف التاسع', 10: 'الصف العاشر', 11: 'الصف الحادي عشر', 12: 'الصف الثاني عشر (البكالوريا)' };
+const GRADE = { 7: 'الصف السابع', 8: 'الصف الثامن', 9: 'الصف التاسع', 10: 'الصف العاشر', 11: 'الصف الحادي عشر', 12: 'الصف الثاني عشر (البكالوريا)', 13: 'تجارب إضافية' };
 
 const SUBJECTS = [
   { key: 'wuli', name: 'الفيزياء', color: '#2f7bb5', icon: '⚛' },
@@ -41,10 +41,10 @@ export async function bootHomeAr() {
     if (SYRIA[s.key]) {
       const where = {};
       for (const b of books) for (const id of Object.keys(getBook(b.id).lessons)) where[id] ??= b.id;
-      const list = SYRIA[s.key], ok = list.filter((x) => x.id && where[x.id]).length;
+      const list = SYRIA[s.key], cur = list.filter((x) => x.g <= 12), ok = cur.filter((x) => x.id && where[x.id]).length, extra = list.filter((x) => x.g > 12 && x.id && where[x.id]).length;          // g 13 = تجارب إضافية
       const grades = [...new Set(list.map((x) => x.g))];
       return el('section', { class: 'arh-subject', id: s.key, style: `--c:${s.color}` },
-        el('h2', {}, el('span', { class: 'arh-icon' }, s.icon), s.name + ' · المنهاج السوري', el('small', {}, `${ok} تجربة متاحة من ${list.length}`)),
+        el('h2', {}, el('span', { class: 'arh-icon' }, s.icon), s.name + ' · المنهاج السوري', el('small', {}, `${ok} تجربة متاحة من ${cur.length}` + (extra ? ` · و${extra} تجربة إضافية` : ''))),
         el('nav', { class: 'arh-grades' }, grades.map((g) => el('a', { href: `#${s.key}-${g}`, onclick: (e) => { e.preventDefault(); document.getElementById(`${s.key}-${g}`).scrollIntoView({ behavior: 'smooth' }); } }, GRADE[g].replace(' (البكالوريا)', '')))),
         grades.map((g) => {
           const items = list.filter((x) => x.g === g), units = [...new Set(items.map((x) => x.unit))];

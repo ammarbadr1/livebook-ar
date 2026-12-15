@@ -100,7 +100,7 @@ export function shieldingRig(model) {
   });
   scopePick.rotation.x = Math.PI / 2;
   scopePick.userData.pick = true;
-  label('验电器', -0.102, 0.035, 0.075);
+  label('الكشّاف الكهربائي', -0.102, 0.035, 0.075);
 
   // A friction hinge and two insulating arms carry the actual cage. Rotation
   // is about the exact same axis used by the electrostatic model.
@@ -139,7 +139,7 @@ export function shieldingRig(model) {
     visible: false,
   });
   coverPick.userData.pick = true;
-  label('翻开 / 盖回', -0.105, -0.34, 0.115);
+  label('افتح / أغلق', -0.105, -0.34, 0.115);
 
   // The charged sphere rests on an insulating sliding holder. The wooden
   // guide fixes height and lateral position so both comparisons use one path.
@@ -156,9 +156,9 @@ export function shieldingRig(model) {
   for (const x of [-0.029, 0.029]) mesh(group, new THREE.BoxGeometry(0.004, 0.004, 0.365), 0xa39375, [x, 0.002, 0.305]);
   for (const z of [0.15, 0.46])
     mesh(group, new THREE.BoxGeometry(0.055, 0.004, 0.006), 0x95836a, [0, 0.002, z + (z > 0.3 ? 0.027 : -0.027)]);
-  label('近处', 0.084, 0.15, 0.065);
-  label('远处', 0.084, 0.46, 0.065);
-  label('带正电的球', 0, 0.52, 0.13);
+  label('قريب', 0.084, 0.15, 0.065);
+  label('بعيد', 0.084, 0.46, 0.065);
+  label('كرة مشحونة بشحنة موجبة', 0, 0.52, 0.13);
   function pose() {
     source.position.z = model.source[2];
     cage.position.copy(H).add(new THREE.Vector3(...model.cageOffset));

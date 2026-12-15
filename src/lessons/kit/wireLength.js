@@ -23,19 +23,19 @@ export function wireLengthStation(group, circuit, { look, back, say, enter, ask,
   const aligned = () => Math.abs(ruler.position.z - alignedZ) < 0.001;
   const expected = () => (ends[end].x - ruler.position.x + span / 2) * 1000;
   function guide() {
-    say(count === 2 ? '两次长度已取平均。把尺拖回台前，腾出金属丝。'
-      : count ? '沿丝把尺平移半厘米以上，用另一段刻度复测两柱间距。'
-      : '把刻度尺拖到丝旁，量两接线柱之间通电的一段。柱外的丝头也看得见。', grip);
+    say(count === 2 ? 'أُخذ متوسط الطولين. اسحب المسطرة عائداً إلى مقدمة الطاولة، لتُخلي السلك المعدني.'
+      : count ? 'انقل المسطرة على امتداد السلك أكثر من نصف سنتيمتر، وأعِد قياس المسافة بين العمودين بجزء آخر من التدريج.'
+      : 'اسحب المسطرة إلى جانب السلك، وقِس الجزء الذي يمر فيه التيار بين مربطي الوصل. وطرفا السلك خارج المربطين ظاهران أيضاً.', grip);
   }
   function inspect() {
     if (!aligned() || count === 2 || (previous !== null && Math.abs(previous - ruler.position.x) < 0.005)) return guide();
     end = left === null ? 0 : 1;
-    const side = end ? '右' : '左';
+    const side = end ? 'الأيمن' : 'الأيسر';
     look([ends[end].x, 0.005, alignedZ - 0.002], [0, 1, 0.012], 0.16);
-    say((end ? '左柱读到 ' + left + ' mm。' : '') + '读' + side + '柱中心细线所对的刻度。尺上数字是厘米，每小格是 1 mm。');
-    ask(side + '柱位置 / mm', value => {
+    say((end ? 'قراءة المربط الأيسر ' + left + ' mm.' : '') + 'اقرأ التدريج المقابل للخط الرفيع في مركز المربط ' + side + '. الأرقام على المسطرة بالسنتيمتر، وكل قسم صغير \u20661 mm\u2069.');
+    ask(side + 'موضع المربط \u2066/ mm\u2069', value => {
       if (!Number.isFinite(value) || Math.abs(value - expected()) > 0.55)
-        return say('看接线柱中心的细线，从有数字的厘米线数小格，再换算成毫米。');
+        return say('انظر إلى الخط الرفيع في مركز مربط الوصل، وعدّ الأقسام الصغيرة من خط السنتيمتر المرقّم، ثم حوّل إلى ميليمترات.');
       if (end === 0) { left = value; inspect(); return; }
       previous = ruler.position.x;
       count++;
@@ -47,7 +47,7 @@ export function wireLengthStation(group, circuit, { look, back, say, enter, ask,
   }
   const pointer = draggable(group, [{
     obj: ruler, plane: 'xz', offset: 0.0015, keepOffset: true, enabled: () => end === null && !returning,
-    hint: '拖尺：贴近金属丝',
+    hint: 'اسحب المسطرة: قرّبها من السلك',
     onStart() { enter(); origin = ruler.position.clone(); },
     onDrag(p) {
       ruler.position.set(clamp(p.x, -0.06, 0.06), 0.0015, clamp(p.z, alignedZ - 0.025, park + 0.015));
@@ -66,7 +66,7 @@ export function wireLengthStation(group, circuit, { look, back, say, enter, ask,
         finish();
       } else {
         returning = { start: ruler.position.clone(), t: 0 };
-        say(count === 2 ? '尺还在丝旁，向台前再拖远一点。' : '尺边还没贴到丝旁，重新把刻线边拖到两柱前。', grip);
+        say(count === 2 ? 'المسطرة ما زالت بجانب السلك، فاسحبها أبعد قليلاً نحو مقدمة الطاولة.' : 'حافة المسطرة لم تلاصق السلك بعد، فاسحب حافة التدريج من جديد إلى أمام العمودين.', grip);
       }
     },
   }], { tip });
@@ -80,7 +80,7 @@ export function wireLengthStation(group, circuit, { look, back, say, enter, ask,
   return { ruler, grip, alignedZ, park, pointer, expected, guide, reset,
     get near() { return end !== null; },
     get stowed() { return !returning && ruler.position.z === park; },
-    leave() { end = left = null; back(); say('点尺面，继续读接线柱的位置。', grip); },
+    leave() { end = left = null; back(); say('انقر على وجه المسطرة، لتتابع قراءة موضع مربط الوصل.', grip); },
     update(dt) {
       if (!returning) return;
       returning.t = Math.min(1, returning.t + dt / 0.38);

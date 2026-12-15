@@ -11,7 +11,7 @@ import { paint, inked, hull } from '../live/ink.js';
 const K = 1;                                   // 场景 1 单位 = 1 m；标度杆 8 cm 画成真实大小再放大
 const SC = 2.2;                                // 放大倍数（器材很小）
 const ROD = 0.11, A = 0.07e-4, BALL_R = 0.006, BALL_Y = 0.025, M_ROD = 0.62e-3, M_BALL = 0.02e-3, CU_TURN = 0.06e-3, RHO_CU = 8.9e3;
-const BOTTLES = [{ k: 'water', label: '水', rho: 1.0 }, { k: 'std', label: '标准消毒酒精', rho: 0.87 }, { k: 'a', label: '酒精 甲', rho: 0.87 }, { k: 'b', label: '酒精 乙', rho: 0.83 }, { k: 'c', label: '酒精 丙', rho: 0.92 }];
+const BOTTLES = [{ k: 'water', label: 'ماء', rho: 1.0 }, { k: 'std', label: 'كحول تعقيم نظامي', rho: 0.87 }, { k: 'a', label: 'الكحول (أ)', rho: 0.87 }, { k: 'b', label: 'الكحول (ب)', rho: 0.83 }, { k: 'c', label: 'الكحول (ج)', rho: 0.92 }];
 const BH = 0.22, BRAD = 0.02;                 // 瓶子（真实尺寸的放大后）
 
 // 浸入深度 d（从杆底量）时排开液体的体积（m³）
@@ -24,20 +24,20 @@ function vSub(d, cuV) {
 
 export default {
   id: 'hydrometer',
-  fig: '图10.4-5',
-  title: '制作微型密度计',
-  stampText: '测量',
+  fig: '',
+  title: 'صنع مكثاف صغير',
+  stampText: 'قياس',
   predict: {
-    q: '同一个密度计，漂浮在密度<b>较小</b>的酒精里，和漂浮在密度较大的酒精里相比——',
-    hint: '课本第 77–80 页',
-    options: ['浸入得深一些（液面在标度杆上的位置高）', '浸入得浅一些', '一样深'],
+    q: 'المكثاف نفسه، إذا طفا في كحول كثافته <b>أصغر</b>، فبالمقارنة مع طفوه في كحول كثافته أكبر…',
+    hint: 'تجارب إضافية · الموائع',
+    options: ['ينغمر أعمق (يكون السطح أعلى على ساق التدريج)', 'ينغمر أقل', 'ينغمر بالعمق نفسه'],
     answer: 0,
   },
   conclusion: {
     page: 82, rect: [160, 46, 460, 262],
-    quote: '密度计所受浮力的大小等于它所受的重力，浮力的大小决定了排开酒精的体积。……可以认为消毒酒精的密度为 0.86×10³～0.88×10³ kg/m³ 是合格的。',
-    why: '密度计漂浮时，浮力等于它的重力，不论放在哪种液体里浮力都一样大。由 F浮 = ρ液 g V排，液体的密度越小，排开液体的体积越大，密度计浸入得越深——所以液面落在标准记号<b>上方</b>的酒精密度偏小，落在记号<b>下方</b>的密度偏大。标度杆细，液体密度改变一点，液面位置就变化明显，读起来更灵敏；配重放在最下面，密度计才能竖直漂浮。',
-    src: '课本第 77–80 页 · 第十章 第4节 跨学科实践：制作微型密度计',
+    quote: 'شدة الدافعة المؤثرة في المكثاف تساوي ثقله، وشدة الدافعة تحدد حجم الكحول المزاح. … ويمكن عدّ كحول التعقيم مطابقاً للمواصفة إذا كانت كثافته بين \u20660.86×10³\u2069 و\u20660.88×10³ kg/m³\u2069.',
+    why: 'عندما يطفو المكثاف تساوي الدافعة ثقله، فهي واحدة في أي سائل. ومن \u2066F = ρgV\u2069، كلما صغرت كثافة السائل كبر حجم السائل المزاح، فانغمر المكثاف أعمق؛ لذا فالكحول الذي يقع سطحه <b>فوق</b> العلامة النظامية كثافته أقل من اللازم، والذي يقع سطحه <b>تحت</b> العلامة كثافته أكبر. وساق التدريج رفيعة، فإذا تغيّرت كثافة السائل قليلاً تغيّر موضع السطح بوضوح، فتكون القراءة أكثر حساسية؛ ويوضع الثقل في الأسفل ليطفو المكثاف شاقولياً.',
+    src: 'تجارب إضافية · الموائع',
   },
 
   create({ tag, look, back }) {
@@ -71,9 +71,9 @@ export default {
     const setTurns = (n) => {
       n = Math.max(0, Math.min(16, n)); if (n === S.turns) return;
       S.turns = n; buildCu();
-      if (S.mark != null) { S.mark = null; tape.visible = false; S.judged = {}; W?.hideAsk?.(); W?.restart?.(); return status(`铜丝 ${n} 圈。配重变了，原来贴的记号<b>作废</b>，上面的判断也不能算了——在标准酒精里重新贴记号，再判断三瓶。`); }
+      if (S.mark != null) { S.mark = null; tape.visible = false; S.judged = {}; W?.hideAsk?.(); W?.restart?.(); return status(`لفات السلك النحاسي ${n}. تغيّر الثقل، فـ<b>أُلغيت</b> العلامة الملصقة سابقاً، وأُلغيت الأحكام أعلاه أيضاً؛ فألصق العلامة من جديد في الكحول النظامي، ثم احكم على القوارير الثلاث.`); }
       if (S.in) return dropInto(S.in);
-      status(`铜丝 ${n} 圈。`);
+      status(`لفات السلك النحاسي ${n}.`);
     };
     const mass = () => M_ROD + M_BALL + S.turns * CU_TURN;
     const cuV = () => (S.turns * CU_TURN) / RHO_CU;
@@ -86,29 +86,29 @@ export default {
       S.in = b; S.d = 0;
       const dd = depth(b.rho);
       if (b.k === 'water') {
-        if (dd === Infinity) return status('密度计<b>沉底</b>了：配重太重。点“减一圈铜丝”。');
-        if (dd < BALL_Y + BALL_R) return status('浮子没有浸没，密度计浮得太高，放到酒精里也看不出差别。<b>多缠几圈铜丝</b>（点铜丝）。');
-        W?.goal.done('water'); status(`调好了：浮子浸没在水中，水面上方露出 ${((ROD - dd) * 100).toFixed(1)} cm 标度杆。现在把它放进<b>标准消毒酒精</b>里。`);
+        if (dd === Infinity) return status('<b>غاص</b> المكثاف إلى القاع: الثقل كبير جداً. انقر «أنقص لفة من السلك النحاسي».');
+        if (dd < BALL_Y + BALL_R) return status('العوّامة لم تنغمر، والمكثاف يطفو عالياً جداً، فلا يظهر الفرق حتى في الكحول. <b>لفّ بضع لفات أخرى من السلك النحاسي</b> (انقر على السلك).');
+        W?.goal.done('water'); status(`ضُبط: العوّامة منغمرة في الماء، ويظهر فوق سطح الماء \u2066${((ROD - dd) * 100).toFixed(1)} cm\u2069 من ساق التدريج. ضعه الآن في <b>كحول التعقيم النظامي</b>.`);
       } else if (b.k === 'std') {
         if (!S.seen.has('waterOK') && !W?.goal.has?.('water')) {}
-        status(dd === Infinity ? '在酒精里沉底了：配重太重，回到水里调一调。' : '待密度计静止，<b>点标度杆上液面的位置</b>，贴上红色胶布做记号。');
+        status(dd === Infinity ? 'غاص إلى القاع في الكحول: الثقل كبير جداً، فعُد إلى الماء واضبطه.' : 'انتظر حتى يسكن المكثاف، ثم <b>انقر على موضع السطح على ساق التدريج</b>، لتلصق شريطاً أحمر علامةً.');
       } else {
-        if (S.mark == null) return status('先在标准消毒酒精里做好记号。');
+        if (S.mark == null) return status('ضع العلامة أولاً في كحول التعقيم النظامي.');
         W?.ask(b, dd);
       }
     };
     const pointer = draggable(group, [
-      { obj: rod, anchor: hm, plane: 'xy', offset: 0, keepOffset: true, hint: '拖起来，放进一个瓶子', onStart: () => { S.held = true; S.in = null; W?.hideAsk?.(); }, onDrag: (p) => { S.pos.set(clamp(p.x, -0.2, 0.26), clamp(p.y, 0, 0.3), 0); },
+      { obj: rod, anchor: hm, plane: 'xy', offset: 0, keepOffset: true, hint: 'اسحبه وضعه في إحدى القوارير', onStart: () => { S.held = true; S.in = null; W?.hideAsk?.(); }, onDrag: (p) => { S.pos.set(clamp(p.x, -0.2, 0.26), clamp(p.y, 0, 0.3), 0); },
         onEnd: () => { S.held = false; const b = bottles.find((x) => Math.abs(x.g.position.x - S.pos.x) < 0.03); if (b) dropInto(b); else { S.pos.copy(home); } } },
     ], { tip: tag('', 'pill'), taps: [
-      { obj: cuPick, hint: '点一下：多缠一圈铜丝', onTap: () => setTurns(S.turns + 1) },
+      { obj: cuPick, hint: 'انقر: لفّ لفة أخرى من السلك النحاسي', onTap: () => setTurns(S.turns + 1) },
     ] });
     // 贴胶布：点标度杆（在标准酒精里时）
     const markTap = { down: (ray, e) => {
       if (S.in?.k === 'std' && S.mark == null && ray.intersectObject(rod, false).length && !S.held) {     // 贴好以后再按住标度杆就是拖走它
         const dd = depth(S.in.rho); if (dd === Infinity) return true;
         S.mark = dd; tape.visible = true; tape.position.y = dd * SC; W?.goal.done('mark');
-        status('贴好了记号（红色胶布）。现在把密度计分别放进<b>甲、乙、丙</b>三瓶酒精里，看液面在记号的上方还是下方。');
+        status('أُلصقت العلامة (شريط أحمر). ضع المكثاف الآن في كل من قوارير الكحول الثلاث <b>(أ) و(ب) و(ج)</b>، وانظر هل السطح فوق العلامة أم تحتها.');
         return true;
       }
       return pointer.down(ray, e);
@@ -120,31 +120,31 @@ export default {
       view: { elev: 8, azim: 0, lookY: 0.5, margin: 1.05 },
       pointer: markTap,
       mount(ui) {
-        const tb = table(['酒精', '液面在记号的', '判断']);
+        const tb = table(['الكحول', 'السطح بالنسبة إلى العلامة', 'الحكم']);
         const pick = buttons([0, 1, 2].map(() => ({ text: '', ghost: true, onClick: () => {} })));
         pick.el.hidden = true;
         W = { status: (m) => ui.status(m), hideAsk: () => (pick.el.hidden = true), restart: () => { tb.clear(); W.goal.undo('mark', 'judge'); } };
         W.ask = (b, dd) => {
-          if (S.judged[b.k]) return ui.status(`${b.label}已经判断过了。`);
-          const right = Math.abs(b.rho - 0.87) < 0.005 ? '合格' : b.rho < 0.87 ? '密度偏小' : '密度偏大';
-          const opts = ['合格', '密度偏小', '密度偏大'];
+          if (S.judged[b.k]) return ui.status(`حُكم على ${b.label} من قبل.`);
+          const right = Math.abs(b.rho - 0.87) < 0.005 ? 'مطابق' : b.rho < 0.87 ? 'كثافته أقل من اللازم' : 'كثافته أكبر من اللازم';
+          const opts = ['مطابق', 'كثافته أقل من اللازم', 'كثافته أكبر من اللازم'];
           pick.btns.forEach((bt, j) => { bt.textContent = opts[j]; bt.onclick = () => {
-            if (opts[j] !== right) return ui.status('再看看：液面在红色记号的上方（浸得更深）还是下方（浸得更浅）？浸得越深，液体的密度越小。');
-            if (S.mark == null) { pick.el.hidden = true; return ui.status('配重改过了，记号作废——先回标准酒精里重新贴记号。'); }
+            if (opts[j] !== right) return ui.status('انظر مرة أخرى: هل السطح فوق العلامة الحمراء (انغمر أعمق) أم تحتها (انغمر أقل)؟ كلما انغمر أعمق كانت كثافة السائل أصغر.');
+            if (S.mark == null) { pick.el.hidden = true; return ui.status('تغيّر الثقل، فأُلغيت العلامة؛ عُد أولاً إلى الكحول النظامي وألصق العلامة من جديد.'); }
             pick.el.hidden = true; S.judged[b.k] = true;
-            tb.add([b.label, Math.abs(dd - S.mark) < 0.0004 ? '正好在记号处' : dd > S.mark ? '上方' : '下方', right]);
+            tb.add([b.label, Math.abs(dd - S.mark) < 0.0004 ? 'عند العلامة تماماً' : dd > S.mark ? 'فوق' : 'تحت', right]);
             if (Object.keys(S.judged).length >= 3) W.goal.done('judge');
             back();
-            ui.status(`${b.label}：${right}。${Object.keys(S.judged).length < 3 ? '把密度计拖到下一瓶酒精里。' : ''}`);
+            ui.status(`${b.label}: ${right}.${Object.keys(S.judged).length < 3 ? 'اسحب المكثاف إلى قارورة الكحول التالية.' : ''}`);
           }; });
           pick.el.hidden = false;
           look([b.g.position.x, b.top + 0.01, 0], [0, 0.1, 1], 0.12, () => back());
-          ui.status(`凑近看：${b.label}的液面在红线的上方还是下方？这瓶酒精——`);
+          ui.status(`اقترب وانظر: هل سطح ${b.label} فوق الخط الأحمر أم تحته؟ هذا الكحول…`);
         };
-        ui.controls.append(note('<b>拖密度计</b>放进一个瓶子；<b>点铜丝</b>多缠一圈；在标准酒精里时<b>点标度杆</b>贴记号。'), buttons([{ text: '多缠一圈铜丝', ghost: true, onClick: () => setTurns(S.turns + 1) }, { text: '减一圈铜丝', ghost: true, onClick: () => setTurns(S.turns - 1) }, { text: '拿出来', ghost: true, onClick: () => { S.in = null; S.pos.copy(home); pick.el.hidden = true; } }]).el, pick.el);
+        ui.controls.append(note('<b>اسحب المكثاف</b> وضعه في قارورة؛ و<b>انقر على السلك النحاسي</b> لتلفّ لفة أخرى؛ وفي الكحول النظامي <b>انقر على ساق التدريج</b> لتلصق العلامة.'), buttons([{ text: 'لفّ لفة أخرى من السلك النحاسي', ghost: true, onClick: () => setTurns(S.turns + 1) }, { text: 'أنقص لفة من السلك النحاسي', ghost: true, onClick: () => setTurns(S.turns - 1) }, { text: 'أخرجه', ghost: true, onClick: () => { S.in = null; S.pos.copy(home); pick.el.hidden = true; } }]).el, pick.el);
         ui.data.append(tb.el);
-        W.goal = goals(ui, [['water', '① 在水中调好配重：浮子浸没，露出一段标度杆'], ['mark', '② 在标准消毒酒精中贴记号'], ['judge', '③ 判断甲、乙、丙三瓶酒精']]);
-        ui.status('先调配重：把密度计<b>拖进水里</b>，看它浮得怎么样。');
+        W.goal = goals(ui, [['water', '① اضبط الثقل في الماء: تنغمر العوّامة، ويظهر جزء من ساق التدريج'], ['mark', '② ألصق العلامة في كحول التعقيم النظامي'], ['judge', '③ احكم على قوارير الكحول الثلاث (أ) و(ب) و(ج)']]);
+        ui.status('اضبط الثقل أولاً: <b>اسحب المكثاف إلى الماء</b>، وانظر كيف يطفو.');
       },
       update(dt) {
         let target;

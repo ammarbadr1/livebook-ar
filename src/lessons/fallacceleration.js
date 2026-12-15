@@ -15,20 +15,20 @@ const DRAG = 0.015,
   T = STRIDE * PERIOD;
 export default {
   id: 'fallacceleration',
-  fig: '图2.4-2',
-  title: '用纸带研究自由落体运动',
-  stampText: '测量',
+  fig: '',
+  title: 'دراسة السقوط الحر بشريط المؤقّت',
+  stampText: 'قياس',
   predict: {
-    q: '重物从静止开始下落，它的加速度会越来越大吗？',
-    options: ['越来越大', '基本不变', '越来越小'],
+    q: 'يسقط ثقل من السكون، فهل يزداد تسارعه أكثر فأكثر؟',
+    options: ['يزداد أكثر فأكثر', 'يبقى ثابتاً تقريباً', 'ينقص أكثر فأكثر'],
     answer: 1,
-    hint: '用纸带测一测，再换一个更重的重物比较。',
+    hint: 'قِسه بشريط المؤقّت، ثم استبدل به ثقلاً أثقل وقارن.',
   },
   conclusion: {
     page: 53, rect: [57.78, 98.12, 378.84, 182.5],
-    quote: '对不同物体进行的实验结果表明，在同一地点，一切物体自由下落的加速度都相同，这个加速度叫作自由落体加速度（free-fall acceleration），也叫作重力加速度（gravitational acceleration），通常用g表示。',
-    why: '两条纸带测出的速度都随时间近似均匀地增加。换了质量，测得的加速度仍接近。纸带有阻力，测量近似反映自由落体运动。',
-    src: '课本第 49 页 · 第二章 第4节 自由落体运动',
+    quote: 'تبيّن نتائج التجارب على أجسام مختلفة أن تسارع السقوط الحر لكل الأجسام واحد في المكان نفسه، ويُسمّى هذا التسارع تسارع السقوط الحر، أو تسارع الجاذبية، ويُرمز له عادة بـ g.',
+    why: 'في الشريطين تزداد السرعة المقيسة بانتظام تقريباً مع الزمن. وبعد تغيير الكتلة يبقى التسارع المقيس متقارباً. وللشريط مقاومة، فالقياس يعكس السقوط الحر تقريبياً.',
+    src: 'تجارب إضافية · الميكانيك',
   },
   create(ctx) {
     const rig = fallingRig({ mass: 150, powerSwitch: true, onPage: true });
@@ -102,7 +102,7 @@ export default {
     pen.fillText('mm', cv.width * 0.96, cv.height * 0.93);
     rulerMap.needsUpdate = true;
 
-    const phases = [['drop', '打出第一条纸带'], ['read', '测下落加速度'], ['change', '换重物再打点'], ['compare', '比较两次测量']];
+    const phases = [['drop', 'اطبع الشريط الأول'], ['read', 'قِس تسارع السقوط'], ['change', 'استبدل الثقل واطبع من جديد'], ['compare', 'قارن القياسين']];
     let ui, target, phase, run, on = false, added = false, near = false, released, powerAt;
     let start = null, restStamp = false, returning = null, dragRay, tapeOffset;
     const sets = [[], []];
@@ -111,15 +111,15 @@ export default {
     const mass = () => added ? 250 : 150;
     const pointMM = k => run.marks[start + k * STRIDE].x * 1000;
     const bar = lessonBar({ ...ctx, group, back: leave, steps: phases.map(([id, title]) => ({ id, title, todo: title, target: () => target })) });
-    const rows = table(['重物', 'P₀', 'P₁', 'P₂', 'P₃']);
+    const rows = table(['الثقل', 'P₀', 'P₁', 'P₂', 'P₃']);
     const series = ['#27636c', '#a15338'].map((color, i) => ({ points: [], dots: true, color, dash: !!i }));
     const graph = chart({ x: { label: 't / s', min: 0, max: 0.18, ticks: [0, 0.03, 0.09, 0.15] },
       y: { label: 'v / (m/s)', min: 0, max: 2.5, ticks: [0, 1, 2] }, series, height: 135 });
     const formula = h('div', { style: 'font-size:14px;line-height:1.55;font-variant-numeric:tabular-nums' });
     const field = h('input', { type: 'number', inputmode: 'decimal', step: 'any', required: true, style: 'width:6em;margin:0 8px;padding:4px' });
     const label = h('span');
-    const reread = h('button', { class: 'go ghost', hidden: true, onclick: rereadTape }, '重读这条纸带');
-    const submit = h('button', { type: 'submit', class: 'go', style: 'width:auto;margin:0' }, '记下');
+    const reread = h('button', { class: 'go ghost', hidden: true, onclick: rereadTape }, 'أعِد قراءة هذا الشريط');
+    const submit = h('button', { type: 'submit', class: 'go', style: 'width:auto;margin:0' }, 'سجّل');
     const detail = h('canvas', { width: 336, height: 144, style: 'display:block;width:100%;height:auto;margin:0 0 4px' });
     const form = h('form', { hidden: true, onsubmit(e) { e.preventDefault(); read(field.valueAsNumber); } }, detail, h('label', {}, label, field), submit);
     function recordSheet() {
@@ -134,7 +134,7 @@ export default {
         rows.add([g + ' g', ...Array.from({ length: 4 }, (_, k) => positions[k] === undefined ? '—' : String(positions[k]))]);
         if (positions.length === 4) {
           const a = (estimates[0] + estimates[1]) / 2;
-          formula.append(h('p', {}, h('b', {}, g + ' g'), '　等时位移 ' + steps.map(s => +s.toFixed(1)).join('、') + ' mm', h('br'),
+          formula.append(h('p', {}, h('b', {}, g + ' g'), '　الانتقالات في أزمنة متساوية ' + steps.map(s => +s.toFixed(1)).join('، ') + ' mm', h('br'),
             'a = (s₃ − s₁)/(2T²) ≈ (' + (+steps[2].toFixed(1)) + ' − ' + (+steps[0].toFixed(1)) + ') × 10⁻³ / (2 × 0.06²) ≈ ' + a.toFixed(2) + ' m/s²'));
         }
       });
@@ -143,22 +143,22 @@ export default {
     function guide(text, obj = null) { target = obj; bar.say(text); }
     function next() {
       if (phase === 'ready') {
-        if (sets[0].length === 4 && !added) return guide('把 100 g 配重拖到重物上，用同一高度再测一次。', ringPick);
-        return on ? guide('绿灯亮了。点上端夹子松开纸带，让重物从静止下落。', clipPick)
-          : guide('点计时器上的开关。绿灯亮起后再松手，才能记下下落过程。', switchPick);
+        if (sets[0].length === 4 && !added) return guide('اسحب الثقل الإضافي \u2066100 g\u2069 إلى الثقل، وقِس مرة أخرى من الارتفاع نفسه.', ringPick);
+        return on ? guide('أضاء المصباح الأخضر. انقر على الملقط العلوي لتحرّر الشريط، فيسقط الثقل من السكون.', clipPick)
+          : guide('انقر على قاطعة المؤقّت. وبعد أن يضيء المصباح الأخضر أفلت، لتسجّل عملية السقوط.', switchPick);
       }
-      if (phase === 'fall') return guide(on ? '重物拉着纸带下落，计时器每隔 0.02 s 打一个点。' : '计时器没通电，纸带经过时没有留下点。');
+      if (phase === 'fall') return guide(on ? 'يسقط الثقل جاراً الشريط، ويطبع المؤقّت نقطة كل \u20660.02 s\u2069.' : 'المؤقّت غير مشغّل، فلم يترك الشريط نقاطاً عند مروره.');
       if (phase === 'landed') {
-        if (on) return guide('重物已落到垫上。现在关掉计时器，结束打点。', switchPick);
-        return guide((run.marks.length ? '打点结束。' : '纸带上没有下落的点迹。') + '把纸带中段拖到尺边的浅色槽里。', tapePick);
+        if (on) return guide('سقط الثقل على الوسادة. أطفئ المؤقّت الآن، لتنهي الطباعة.', switchPick);
+        return guide((run.marks.length ? 'انتهت الطباعة.' : 'لا توجد على الشريط نقاط للسقوط.') + 'اسحب الجزء الأوسط من الشريط إلى المجرى الفاتح بجانب المسطرة.', tapePick);
       }
-      if (start === null) return guide((run.marks.length ? '连续的点太少，量不出三段位移。' : '这条纸带没有下落记录。') + '向上拖回重物换新带，先通电再松手。', weightPick);
+      if (start === null) return guide((run.marks.length ? 'النقاط المتتالية قليلة جداً، فلا يمكن قياس ثلاثة انتقالات.' : 'لا يوجد على هذا الشريط تسجيل للسقوط.') + 'اسحب الثقل نحو الأعلى عائداً، واستبدل الشريط، وشغّل المؤقّت أولاً ثم أفلت.', weightPick);
       if (values().length === 4) {
-        if (added) return guide('两次的速度图线斜率接近：重物变重，下落加速度仍基本相同。可以掀开结论了。');
-        return guide('三个速度点接近一条直线，下落加速度基本不变。向上拖回重物，准备换质量。', weightPick);
+        if (added) return guide('ميلا خطي السرعة في المرتين متقاربان: صار الثقل أثقل، وبقي تسارع السقوط نفسه تقريباً. يمكنك كشف الاستنتاج.');
+        return guide('نقاط السرعة الثلاث قريبة من مستقيم واحد، فتسارع السقوط ثابت تقريباً. اسحب الثقل نحو الأعلى عائداً، واستعد لتغيير الكتلة.', weightPick);
       }
-      if (near) return guide('读 P' + values().length + ' 指线对着的毫米刻度，估读到 0.1 mm。');
-      guide('每隔三个打点间隔取一点。点纸带近看，读出四个位置，比较三个 0.06 s 内的位移。', tape);
+      if (near) return guide('اقرأ التدريجة المليمترية التي يشير إليها خط P' + values().length + '، وقدّر حتى ⁦0.1 mm⁩.');
+      guide('خذ نقطة كل ثلاث فترات طباعة. انقر على الشريط لتقترب، واقرأ أربعة مواضع، وقارن الانتقالات في ثلاث فترات مدة كل منها \u20660.06 s\u2069.', tape);
     }
     function draw() {
       const { width: w, height: h } = tex.canvas;
@@ -230,7 +230,7 @@ export default {
     }
     function inspect() {
       near = true; bar.near(true); form.hidden = false; field.value = '';
-      label.textContent = 'P' + values().length + ' 的位置 / mm';
+      label.textContent = 'P' + values().length + ': الموضع \u2066/ mm\u2069';
       // 从这次打出的纸带和实尺贴图截取同一段；主镜头始终容纳整套装置。
       const span = 0.1;
       // 窗口两边落在半厘米处，整十刻度的数字不会被切半。
@@ -258,20 +258,20 @@ export default {
       if (!near || !Number.isFinite(value)) return;
       const k = values().length, diff = value - pointMM(k);
       if (Math.abs(diff) > 0.3) {
-        guide('读数偏' + (diff > 0 ? '大' : '小') + '。从 P' + k + ' 左侧的整十刻线数起，每小格是 1 mm。');
+        guide('قراءتك ' + (diff > 0 ? 'أكبر من الصحيح' : 'أصغر من الصحيح') + '. ابدأ العدّ من خط العشرات الكامل يسار P' + k + '، وكل قسم صغير ⁦1 mm⁩.');
         field.select(); return;
       }
       values().push(Math.round(value * 10) / 10);
       draw(); recordSheet();
       if (k === 3) { bar.done(added ? 'compare' : 'read'); leave(); }
-      else { inspect(); guide('已记下 P' + k + '。读 P' + (k + 1) + ' 指线对着的毫米刻度。'); }
+      else { inspect(); guide('سُجّل P' + k + '. اقرأ التدريجة المليمترية التي يشير إليها خط P' + (k + 1) + '.'); }
     }
     const waitingMass = () => !added && sets[0].length === 4 && phase === 'ready';
     const available = () => !near && !returning;
     const tapeDrag = {
       obj: tapePick, anchor: tape, plane: 'xy', keepOffset: true,
       enabled: () => available() && phase === 'landed' && !on,
-      hint: '拖中段：把纸带放到尺边',
+      hint: 'اسحب الجزء الأوسط: ضع الشريط بجانب المسطرة',
       onStart() { const p = rayPoint(); tapeOffset = p && tape.position.clone().sub(p); },
       onDrag(p) {
         const hit = rayPoint();
@@ -283,7 +283,7 @@ export default {
       },
       onEnd(moved) {
         if (!moved) return;
-        if (tape.position.distanceTo(laid) > 0.033) return putBack(tape, hanging, '纸带还没放平。抓住中段，放在尺边浅色槽的中央。');
+        if (tape.position.distanceTo(laid) > 0.033) return putBack(tape, hanging, 'الشريط لم يوضع مستوياً بعد. أمسك جزأه الأوسط، وضعه في منتصف المجرى الفاتح بجانب المسطرة.');
         setTape(laid); tape.quaternion.copy(flat);
         phase = 'bench';
         const starts = fallQuartets(run.marks);
@@ -295,33 +295,33 @@ export default {
     const lift = {
       obj: weightPick, anchor: weight, plane: 'xy', keepOffset: true,
       enabled: () => available() && phase === 'bench' && (start === null || (!added && values().length === 4)),
-      hint: '向上拖：提回重物换纸带',
+      hint: 'اسحب نحو الأعلى: ارفع الثقل واستبدل الشريط',
       onDrag(p) { weight.position.y = clamp(p.y, rest.y, BASE); placeRing(); },
       onEnd(moved) {
         if (!moved) return;
-        if (weight.position.y < BASE - 0.022) return putBack(weight, rest, '重物还没提到计时器下方。再向上提到原来的高度。');
+        if (weight.position.y < BASE - 0.022) return putBack(weight, rest, 'الثقل لم يُرفع بعد إلى ما تحت المؤقّت. ارفعه أكثر إلى الارتفاع الأصلي.');
         fresh();
       },
     };
     const change = {
       obj: ringPick, anchor: ring, plane: 'xy', keepOffset: true,
       enabled: () => available() && !on && !added && phase === 'ready',
-      hint: '拖配重：套到重物上',
+      hint: 'اسحب الثقل الإضافي: ركّبه على الثقل',
       onDrag(p) { ring.position.set(clamp(p.x, -0.26, 0.25), clamp(p.y, rack.y, BASE + 0.06), 0); },
       onEnd(moved) {
         if (!moved) return;
-        if (!waitingMass()) return putBack(ring, rack, '先测原来 150 g 的重物，留下比较的依据。');
-        if (ring.position.distanceTo(seat()) > 0.033) return putBack(ring, rack, '配重没套上。把配重的孔对准重物再松手。');
+        if (!waitingMass()) return putBack(ring, rack, 'قِس أولاً الثقل الأصلي \u2066150 g\u2069، لتترك أساساً للمقارنة.');
+        if (ring.position.distanceTo(seat()) > 0.033) return putBack(ring, rack, 'الثقل الإضافي لم يُركّب. صوّب ثقبه نحو الثقل ثم أفلته.');
         added = true; fresh();
-        guide('总质量变为 250 g。接通电源，从相同高度再打一次纸带。', switchPick);
+        guide('صارت الكتلة الكلية \u2066250 g\u2069. شغّل التيار، واطبع شريطاً آخر من الارتفاع نفسه.', switchPick);
       },
     };
     const pointer = draggable(group, [tapeDrag, lift, change], { tip: ctx.tag('', 'pill'), taps: [
       { obj: switchPick, enabled: () => available() && !waitingMass() && (phase === 'ready' || phase === 'fall' || on),
-        hint: () => on ? '点一下：断开电源' : '点一下：接通电源', onTap: switchPower },
-      { obj: clipPick, enabled: () => available() && phase === 'ready' && !waitingMass(), hint: '点夹子：释放纸带', onTap: release },
+        hint: () => on ? 'انقر: افصل التيار' : 'انقر: صِل التيار', onTap: switchPower },
+      { obj: clipPick, enabled: () => available() && phase === 'ready' && !waitingMass(), hint: 'انقر على الملقط: حرّر الشريط', onTap: release },
       { obj: tape, enabled: () => available() && phase === 'bench' && start !== null && values().length < 4,
-        hint: '点纸带：凑近读尺', onTap: inspect },
+        hint: 'انقر على الشريط: اقترب واقرأ المسطرة', onTap: inspect },
     ] });
     function reset() {
       if (near) leave();
@@ -352,16 +352,16 @@ export default {
       detailPress = null;
     }
     fresh();
-    const qaRead = (k, wrong = false) => ({ name: wrong ? '错读后检查反馈' : '记录 P' + k, run() {
-      if (!near || values().length !== k) throw Error('没有进入当前点的读数');
+    const qaRead = (k, wrong = false) => ({ name: wrong ? 'تحقق من التغذية الراجعة بعد القراءة الخاطئة' : 'سجّل P' + k, run() {
+      if (!near || values().length !== k) throw Error('لم تُفتح قراءة النقطة الحالية');
       field.value = String(Math.round(pointMM(k) * 10) / 10 + (wrong ? 10 : 0)); submit.click();
-      if (values().length !== (wrong ? k : k + 1)) throw Error('读数记录有误');
+      if (values().length !== (wrong ? k : k + 1)) throw Error('خطأ في سجل القراءة');
     } });
-    const lay = { name: '把纸带铺到尺边', drag: tapePick, to: laid };
-    const raise = { name: '提起重物换新带', drag: weightPick, to: top };
-    const power = { name: '操作电源开关', tap: switchPick };
-    const drop = { name: '松开纸带', tap: clipPick };
-    const measure = [power, drop, power, lay, { name: '观察纸带和刻度', tap: tape }];
+    const lay = { name: 'افرد الشريط بجانب المسطرة', drag: tapePick, to: laid };
+    const raise = { name: 'ارفع الثقل واستبدل الشريط', drag: weightPick, to: top };
+    const power = { name: 'حرّك قاطعة التيار', tap: switchPick };
+    const drop = { name: 'حرّر الشريط', tap: clipPick };
+    const measure = [power, drop, power, lay, { name: 'ارصد الشريط والتدريج', tap: tape }];
     return {
       group: root, reset, size: { w: 0.57, d: 0.38, h: 0.71 },
       view: { elev: 18, azim: 4, lookY: 0.5, get frameMargin() { return innerWidth <= 760 ? 1.30 : 1.17; } },
@@ -384,10 +384,10 @@ export default {
         ui.el.append(mobileLayout); fitSteps.observe(stepBar);
         bar.attach({ need: () => ui.need(''), unlock() { ui.unlock(); ui.need(''); } });
         ui.controls.append(form);
-        ui.data.append(note('位置 / mm　　相邻计数点间隔 T = 0.06 s'), rows.el, graph.el,
-          note('速度图　蓝实线 150 g，棕虚线 250 g。以 P₀ 为计时起点，向下为正。每段位移除以 T 得平均速度，标在该段中间时刻。'), formula);
-        ui.notes.append(reread, note('上端夹子代替手捏纸带。模型取 g = 9.8 m/s²，纸带阻力取 0.015 N。'),
-          h('button', { class: 'go ghost', onclick: reset }, '全部重来'));
+        ui.data.append(note('الموضع \u2066/ mm\u2069　　الفاصل بين نقطتي عدّ متجاورتين \u2066T = 0.06 s\u2069'), rows.el, graph.el,
+          note('مخطط السرعة　الخط الأزرق المتصل \u2066150 g\u2069، والخط البني المتقطع \u2066250 g\u2069. نعدّ \u2066P₀\u2069 بداية التوقيت، والاتجاه نحو الأسفل موجباً. نقسم كل انتقال على T فنحصل على السرعة الوسطية، ونضعها عند منتصف فترتها.'), formula);
+        ui.notes.append(reread, note('يقوم الملقط العلوي مقام اليد في إمساك الشريط. يفترض النموذج \u2066g = 9.8 m/s²\u2069، ومقاومة الشريط \u20660.015 N\u2069.'),
+          h('button', { class: 'go ghost', onclick: reset }, 'ابدأ من جديد'));
         const source = ui.el.querySelector('.answer .src');
         source.style.cssText = 'padding-right:82px;min-height:52px';
         recordSheet(); next();
@@ -420,12 +420,12 @@ export default {
         pointer.dispose(); bar.dispose(); tex.dispose();
       },
       debug: { bar, qa: qaFlow(pointer, [
-        drop, lay, { name: '检查空白纸带', run() { if (phase !== 'bench' || run.marks.length || bar.has('drop')) throw Error('断电打出了有效纸带'); } }, raise,
+        drop, lay, { name: 'تحقق من الشريط الفارغ', run() { if (phase !== 'bench' || run.marks.length || bar.has('drop')) throw Error('طُبع شريط صالح دون تيار'); } }, raise,
         ...measure, qaRead(0, true), ...[0, 1, 2, 3].map(k => qaRead(k)), raise,
-        { name: '配重未套准', drag: ringPick, to: v(-0.06, 0.14, 0) },
-        { name: '套上配重', drag: ringPick, to: seat }, ...measure, ...[0, 1, 2, 3].map(k => qaRead(k)),
-        { name: '核对结果并掀开课本', run() {
-          if (!bar.finished || series.some(s => s.points.length !== 3) || rows.rows.length !== 2) throw Error('两组测量未完成');
+        { name: 'الثقل الإضافي لم يُركّب بدقة', drag: ringPick, to: v(-0.06, 0.14, 0) },
+        { name: 'ركّب الثقل الإضافي', drag: ringPick, to: seat }, ...measure, ...[0, 1, 2, 3].map(k => qaRead(k)),
+        { name: 'تحقق من النتيجة واكشف الكتاب', run() {
+          if (!bar.finished || series.some(s => s.points.length !== 3) || rows.rows.length !== 2) throw Error('لم يكتمل القياسان');
           ui.go(2); ui.el.querySelector('.flap-front').click();
         } },
       ]) },

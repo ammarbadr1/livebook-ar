@@ -3,10 +3,10 @@
 // 固定温度的欧姆导体近似；用于短时通电比较，不模拟自热。
 export const FOUR_SAMPLES = Object.freeze(
   [
-    { id: 'a', length: 0.24, area: Math.PI * 1e-8, rho: 1e-6, material: '镍铬', label: 'a  镍铬 · l · S' },
-    { id: 'b', length: 0.48, area: Math.PI * 1e-8, rho: 1e-6, material: '镍铬', label: 'b  镍铬 · 2l · S' },
-    { id: 'c', length: 0.24, area: Math.PI * 2e-8, rho: 1e-6, material: '镍铬', label: 'c  镍铬 · l · 2S' },
-    { id: 'd', length: 0.24, area: Math.PI * 1e-8, rho: 4.4e-7, material: '锰铜', label: 'd  锰铜 · l · S' },
+    { id: 'a', length: 0.24, area: Math.PI * 1e-8, rho: 1e-6, material: 'نيكل-كروم', label: 'a  نيكل-كروم · l · S' },
+    { id: 'b', length: 0.48, area: Math.PI * 1e-8, rho: 1e-6, material: 'نيكل-كروم', label: 'b  نيكل-كروم · 2l · S' },
+    { id: 'c', length: 0.24, area: Math.PI * 2e-8, rho: 1e-6, material: 'نيكل-كروم', label: 'c  نيكل-كروم · l · 2S' },
+    { id: 'd', length: 0.24, area: Math.PI * 1e-8, rho: 4.4e-7, material: 'منغنين', label: 'd  منغنين · l · S' },
   ].map(Object.freeze),
 );
 export const FOUR_SOURCE = Object.freeze({ cells: 2, emf: 1.5, r: 0.15 });
@@ -24,7 +24,7 @@ export const FOUR_WIRING = Object.freeze(
   ].map(Object.freeze),
 );
 export function sampleResistance({ rho, length, area }) {
-  if (![rho, length, area].every((v) => Number.isFinite(v) && v > 0)) throw new RangeError('导体参数必须为正有限数');
+  if (![rho, length, area].every((v) => Number.isFinite(v) && v > 0)) throw new RangeError('يجب أن تكون ثوابت الناقل أعداداً منتهية موجبة');
   return (rho * length) / area;
 }
 export function sampleContact(red, black) {

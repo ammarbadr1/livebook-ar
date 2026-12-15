@@ -17,19 +17,19 @@ const MASS = 0.05,
   PITCH = 0.033;
 export default {
   id: 'hookelaw',
-  fig: '图3.1-8',
-  title: '探究弹簧弹力与形变量的关系',
-  stampText: '探究',
+  fig: '',
+  title: 'استقصاء العلاقة بين قوة توتر النابض واستطالته',
+  stampText: 'استقصاء',
   predict: {
-    q: '探究弹簧弹力与形变量的关系，需要测量多组弹簧弹力和形变量的数据，如何测量？',
-    options: ['只读挂码后的弹簧长度', '先读原长，再逐次挂码读长度', '只记录每次挂了多少钩码'],
+    q: 'لاستقصاء العلاقة بين قوة توتر النابض واستطالته، نحتاج إلى قياس عدة مجموعات من بيانات القوة والاستطالة، فكيف نقيسها؟',
+    options: ['نقرأ فقط طول النابض بعد تعليق الأثقال', 'نقرأ أولاً الطول الأصلي، ثم الطول بعد كل ثقل نضيفه', 'نسجّل فقط كم ثقلاً علّقنا في كل مرة'],
     answer: 1,
   },
   conclusion: {
     page: 65, rect: [63.76, 178.96, 378.77, 273.39],
-    quote: '英国科学家胡克经过研究发现，在弹性限度内，弹簧发生弹性形变时，弹力F 的大小跟弹簧伸长（或缩短）的长度 x成正比， 即F ＝kx',
-    why: '先记自由下垂时下端的位置。挂上钩码，静止后再读同一点，两次位置之差就是伸长量 x。钩码平衡时 F = mg；在 F–x 图上，直线斜率表示劲度系数 k，单位 N/m。',
-    src: '课本第 61 页 · 第三章 第1节 重力与弹力',
+    quote: 'اكتشف العالم الإنكليزي هوك بعد البحث أن شدة قوة التوتر F في النابض، ضمن حد المرونة وعند حدوث تشوّه مرن، تتناسب طرداً مع مقدار استطالته (أو انضغاطه) x، أي \u2066F = kx\u2069',
+    why: 'نسجّل أولاً موضع الطرف السفلي والنابض متدلٍّ بحرية. ثم نعلّق الأثقال، وبعد السكون نقرأ النقطة نفسها، فالفرق بين الموضعين هو الاستطالة x. وعند توازن الثقل \u2066F = mg\u2069؛ وفي المخطط \u2066F–x\u2069 يمثل ميل المستقيم ثابت صلابة النابض k، بوحدة \u2066N/m\u2069.',
+    src: 'تجارب إضافية · الميكانيك',
   },
   create(ctx) {
     const group = new THREE.Group(),
@@ -167,9 +167,9 @@ export default {
     const bottomY = () => TOP - FREE - extension;
     const hookAt = (i) => new THREE.Vector3(0, bottomY() - 0.010 - i * PITCH, 0);
     const lastWeight = () => hung[hung.length - 1];
-    const swinging = '红线还在动，停稳后再读。';
-    const balanced = '钩码静止，弹簧弹力与钩码重力大小相等。';
-    const modelNote = '模拟数据：按弹性限度内的理想弹簧计算';
+    const swinging = 'الخط الأحمر ما زال يتحرك، فانتظر حتى يستقر ثم اقرأ.';
+    const balanced = 'الثقل ساكن، فقوة توتر النابض تساوي ثقل الأثقال في الشدة.';
+    const modelNote = 'بيانات محاكاة: محسوبة لنابض مثالي ضمن حد المرونة';
     const canHang = () => settled && (!hung.length || (baseline !== null && hung.length < points.length));
     function aligned(w) {
       const support = lastWeight()?.bottom ?? hook;
@@ -200,18 +200,18 @@ export default {
     const bar = lessonBar({
       ...ctx, back: leave, group,
       steps: [
-        { id: 'reference', title: '读原长', todo: '点尺子读空载红线，记下原长 l₀，后面用它算伸长量。', target },
-        { id: 'load', title: '挂钩码', todo: '每次加挂一个钩码，静止后读同一条红线，测出四组伸长量和弹力。', target },
-        { id: 'slope', title: '看图得结论', todo: '点开 F–x 图，看各点怎样排列，再用弹力差除以伸长量之差求斜率。' },
+        { id: 'reference', title: 'اقرأ الطول الأصلي', todo: 'انقر على المسطرة لتقرأ الخط الأحمر دون حمل، وسجّل الطول الأصلي \u2066l₀\u2069، لتحسب به الاستطالة لاحقاً.', target },
+        { id: 'load', title: 'علّق الأثقال', todo: 'أضف ثقلاً واحداً كل مرة، وبعد السكون اقرأ الخط الأحمر نفسه، لتقيس أربع مجموعات من الاستطالة والقوة.', target },
+        { id: 'slope', title: 'استنتج من المخطط', todo: 'افتح المخطط \u2066F–x\u2069، وانظر كيف تترتب النقاط، ثم احسب الميل بقسمة فرق القوتين على فرق الاستطالتين.' },
       ],
     });
     function refreshGuide() {
       let text = '';
       if (!settled) text = swinging;
-      else if (drag && !detached && canHang() && aligned(drag)) text = '圆环已对准挂钩，可以松手。';
-      else if (baseline === null && hung.length) text = '把钩码拖回架上，让弹簧自由下垂，再读原长。';
-      else if (near) text = '读红线中心对着的刻度，在面板选出读数。每小格是 0.1 cm。';
-      else if (hung.length && hung.length >= points.length) text = '点尺子读同一条红线，用这次的长度减去原长，得到伸长量。';
+      else if (drag && !detached && canHang() && aligned(drag)) text = 'الحلقة مصوّبة نحو الخطاف، فيمكنك الإفلات.';
+      else if (baseline === null && hung.length) text = 'اسحب الأثقال عائداً إلى الحامل، ليتدلى النابض بحرية، ثم اقرأ الطول الأصلي.';
+      else if (near) text = 'اقرأ التدريجة التي يقابلها مركز الخط الأحمر، واختر القراءة في اللوحة. كل قسم صغير \u20660.1 cm\u2069.';
+      else if (hung.length && hung.length >= points.length) text = 'انقر على المسطرة لتقرأ الخط الأحمر نفسه، واطرح الطول الأصلي من هذا الطول، فتحصل على الاستطالة.';
       bar.say(text);
     }
     function leave() {
@@ -230,7 +230,7 @@ export default {
       near = true;
       bar.near(true);
       ctx.look([group.position.x + 0.039, bottomY(), 0.005], [0, 0, 1], 0.20, leave);
-      message(hung.length ? `钩码已静止，总质量 ${hung.length * 50} g。` : '弹簧自由下垂，红线标出下端的位置。');
+      message(hung.length ? `سكنت الأثقال، والكتلة الكلية \u2066${hung.length * 50} g\u2069.` : 'النابض متدلٍّ بحرية، والخط الأحمر يحدد موضع طرفه السفلي.');
       const expected = mmAtLine();
       const start = expected - ((hung.length + 1) % 3);
       choices.btns.forEach((b, i) => {
@@ -244,7 +244,7 @@ export default {
       if (!near || !settled) return;
       const diff = value - mmAtLine();
       if (diff) {
-        message(`读数偏${diff > 0 ? '大' : '小'} ${cm(Math.abs(diff))} cm，再看红线中心。`);
+        message(`قراءتك ${diff > 0 ? 'أكبر' : 'أصغر'} من الصحيح بمقدار \u2066${cm(Math.abs(diff))} cm\u2069، فانظر مرة أخرى إلى مركز الخط الأحمر.`);
         return;
       }
       leave();
@@ -256,12 +256,12 @@ export default {
         records.add(['0', cm(value), '0.0', '0.00']);
         graph.draw();
         bar.done('reference');
-        message(`读对了，原长 l₀ = ${cm(value)} cm，以后每次都从这个长度算起。`);
+        message(`قراءتك صحيحة، فالطول الأصلي \u2066l₀ = ${cm(value)} cm\u2069، ومنه تُحسب الاستطالة في كل مرة.`);
         return;
       }
       const n = hung.length;
       if (n < points.length) {
-        message(`读对了，${n * 50} g 时的读数 ${cm(value)} cm 已经记在表里。`);
+        message(`قراءتك صحيحة، فقد سُجّلت في الجدول القراءة \u2066${cm(value)} cm\u2069 عند \u2066${n * 50} g\u2069.`);
         return;
       }
       const x = value - baseline, f = n * MASS * G;
@@ -271,7 +271,7 @@ export default {
       graph.draw();
       if (n === weights.length) bar.done('load');
       refreshGuide();
-      message(`读对了，这次伸长 ${cm(x)} cm，比上一组多挂 50 g，多伸长 ${cm(x - previous)} cm。`);
+      message(`قراءتك صحيحة، فالاستطالة هذه المرة \u2066${cm(x)} cm\u2069، وبتعليق \u206650 g\u2069 زيادة على المجموعة السابقة زادت الاستطالة \u2066${cm(x - previous)} cm\u2069.`);
     }
     function showSlope() {
       const paper = graph.canvas.closest('.chart-zoom-paper');
@@ -282,7 +282,7 @@ export default {
       line.splice(0, line.length, points[0], points[points.length - 1]);
       graph.draw();
       const formula = `k = ΔF/Δx = ${f.toFixed(2)} N ÷ ${x.toFixed(3)} m ≈ ${(f / x).toFixed(1)} N/m`;
-      const relation = '本次的模拟数据在 F–x 图上排成一条过原点的直线，弹力 F 与伸长量 x 成正比。';
+      const relation = 'بيانات المحاكاة هذه المرة تترتب في المخطط \u2066F–x\u2069 على مستقيم يمر بالمبدأ، فقوة التوتر F تتناسب طرداً مع الاستطالة x.';
       result.textContent = formula;
       result.hidden = false;
       paper.insertBefore(h('p', { style: 'font-size:clamp(14px,1.4vw,20px);line-height:1.5;margin:6px 0' },
@@ -297,7 +297,7 @@ export default {
       const enabled = () => !near && !returning && (hung.indexOf(w) < 0 || w === lastWeight());
       return {
         obj: w.pick, anchor: w.mesh, plane: 'xy', offset: 0, keepOffset: true,
-        enabled, hint: () => ui?.step !== 1 || !enabled() ? '' : hung.includes(w) ? '拖：放回钩码架' : '拖：挂到弹簧下端',
+        enabled, hint: () => ui?.step !== 1 || !enabled() ? '' : hung.includes(w) ? 'اسحب: أعِده إلى حامل الأثقال' : 'اسحب: علّقه بالطرف السفلي للنابض',
         onStart() { begin(); drag = w; detached = false; message(''); },
         onDrag(p) {
           if (w === lastWeight()) {
@@ -320,17 +320,17 @@ export default {
             detached = false;
             if (pos.distanceTo(w.home) <= 0.03) {
               w.mesh.position.copy(w.home);
-              message(`取下一个钩码，弹簧上的质量减到 ${hung.length * 50} g。`);
+              message(`نُزع ثقل، فنقصت الكتلة على النابض إلى \u2066${hung.length * 50} g\u2069.`);
             } else {
               returnTo(w, () => hookAt(hung.length), true);
-              message('圆环没放到原来的架钉上，钩码回到了挂钩。');
+              message('الحلقة لم توضع على مسمار الحامل الأصلي، فعاد الثقل إلى الخطاف.');
             }
           } else if (!aligned(w)) {
             returnTo(w, () => w.home);
-            message('圆环没挂住，钩码回到了架上。');
+            message('الحلقة لم تُعلَّق، فعاد الثقل إلى الحامل.');
           } else if (!canHang()) {
             returnTo(w, () => w.home);
-            message('这一组还没读数，刚拿起的钩码放回架上。');
+            message('لم تُقرأ هذه المجموعة بعد، فأُعيد الثقل الذي رُفع للتو إلى الحامل.');
           } else {
             hung.push(w);
             settled = false;
@@ -343,9 +343,9 @@ export default {
     });
     const pointer = draggable(group, drags, {
       tip: ctx.tag('', 'pill'),
-      taps: [{ obj: scale, enabled: () => !near && !returning, hint: () => ui?.step !== 1 || near || returning ? '' : '点一下：凑近读尺', onTap: inspect }],
+      taps: [{ obj: scale, enabled: () => !near && !returning, hint: () => ui?.step !== 1 || near || returning ? '' : 'انقر: اقترب واقرأ المسطرة', onTap: inspect }],
     });
-    const initial = '尺的零刻度对齐弹簧上端，每个钩码的质量是 50 g。';
+    const initial = 'صفر المسطرة يحاذي الطرف العلوي للنابض، وكتلة كل ثقل \u206650 g\u2069.';
     function reset() {
       hung.length = points.length = line.length = 0;
       baseline = drag = returning = null;
@@ -367,9 +367,9 @@ export default {
     }
     const qaRead = (expected, wrong = false) => () => {
       const b = choices.btns.find((b) => (Number(b.value) === expected) !== wrong);
-      if (!near || !b) throw new Error('没有对应的读尺选项');
+      if (!near || !b) throw new Error('لا يوجد خيار مقابل لقراءة المسطرة');
       b.click();
-      if (near !== wrong) throw new Error('读数反馈状态错误');
+      if (near !== wrong) throw new Error('حالة التغذية الراجعة للقراءة خاطئة');
     };
     draw();
     return {
@@ -391,7 +391,7 @@ export default {
         choices.el.hidden = true;
         choices.el.dataset.keep = '1';
         ui.controls.append(choices.el);
-        records = table(['质量 m/g', '长度 l/cm', '伸长 x/cm', '弹力 F/N']);
+        records = table(['الكتلة \u2066m/g\u2069', 'الطول \u2066l/cm\u2069', 'الاستطالة \u2066x/cm\u2069', 'قوة التوتر \u2066F/N\u2069']);
         graph = chart({
           x: { label: 'x / m', min: 0, max: 0.09, ticks: [0, 0.02, 0.04, 0.06, 0.08] },
           y: { label: 'F / N', min: 0, max: 2.1, ticks: [0, 0.5, 1, 1.5, 2] },
@@ -403,8 +403,8 @@ export default {
         graph.canvas.addEventListener('click', showSlope);
         result = h('p', { class: 'note', hidden: true });
         ui.data.append(h('p', { class: 'note' }, modelNote), records.el,
-          h('p', { class: 'note' }, 'x = l − l₀　钩码平衡时 F = mg（g 取 9.8 N/kg）'), graph.el, result);
-        ui.notes.append(buttons([{ text: '全部重做', onClick: reset }]).el);
+          h('p', { class: 'note' }, '\u2066x = l − l₀\u2069　عند توازن الثقل \u2066F = mg\u2069 (نأخذ \u2066g = 9.8 N/kg\u2069)'), graph.el, result);
+        ui.notes.append(buttons([{ text: 'أعِد كل شيء', onClick: reset }]).el);
       },
       update(dt) {
         dt *= bar.update(dt);
@@ -443,7 +443,7 @@ export default {
           extension = target;
           velocity = 0;
           settled = true;
-          if (!drag && !returning) message(hung.length ? balanced : '弹簧恢复了原长。');
+          if (!drag && !returning) message(hung.length ? balanced : 'عاد النابض إلى طوله الأصلي.');
           refreshGuide();
         }
         draw();
@@ -451,26 +451,26 @@ export default {
       debug: {
         bar,
         qa: qaFlow(pointer, [
-          { name: '拿起钩码，未挂准', drag: weights[3].pick, to: () => hookAt(0).setX(0.016) },
-          { name: '检查归位', run: () => { if (!weights[3].mesh.position.equals(weights[3].home)) throw new Error('钩码未归位'); } },
-          { name: '近看原长', tap: scale },
-          { name: '错读原长', run: qaRead(128, true) },
-          { name: '记下原长', run: qaRead(128) },
+          { name: 'رُفع الثقل ولم يُعلَّق بدقة', drag: weights[3].pick, to: () => hookAt(0).setX(0.016) },
+          { name: 'تحقق من العودة', run: () => { if (!weights[3].mesh.position.equals(weights[3].home)) throw new Error('الثقل لم يعُد'); } },
+          { name: 'اقترب من الطول الأصلي', tap: scale },
+          { name: 'قراءة خاطئة للطول الأصلي', run: qaRead(128, true) },
+          { name: 'سجّل الطول الأصلي', run: qaRead(128) },
           ...weights.flatMap((w, i) => [
-            { name: '挂第' + (i + 1) + '个钩码', drag: w.pick, to: () => hookAt(i), wait: 2 },
-            { name: '近看挂码后的红线', tap: scale },
-            { name: '记录第' + (i + 1) + '组', run: qaRead(148 + 20 * i) },
+            { name: 'علّق الثقل رقم ' + (i + 1) + '', drag: w.pick, to: () => hookAt(i), wait: 2 },
+            { name: 'اقترب من الخط الأحمر بعد التعليق', tap: scale },
+            { name: 'سجّل المجموعة ' + (i + 1) + '', run: qaRead(148 + 20 * i) },
           ]),
-          { name: '看图求斜率', run: () => {
+          { name: 'احسب الميل من المخطط', run: () => {
             graph.canvas.click();
-            if (!bar.finished || points.length !== 5 || !result.textContent.includes('24.5 N/m')) throw new Error('图表或斜率有误');
+            if (!bar.finished || points.length !== 5 || !result.textContent.includes('24.5 N/m')) throw new Error('خطأ في المخطط أو الميل');
           } },
-          { name: '回到记录', run: () => document.querySelector('.chart-zoom').click() },
-          { name: '将最下端钩码放回架上', drag: weights[3].pick, to: weights[3].home, wait: 2 },
-          { name: '复读卸载后的刻度', tap: scale },
-          { name: '原有记录不重复', run: () => {
+          { name: 'عُد إلى السجل', run: () => document.querySelector('.chart-zoom').click() },
+          { name: 'أعِد الثقل الأسفل إلى الحامل', drag: weights[3].pick, to: weights[3].home, wait: 2 },
+          { name: 'أعِد قراءة التدريج بعد الإزالة', tap: scale },
+          { name: 'لا تتكرر السجلات الموجودة', run: () => {
             qaRead(188)();
-            if (hung.length !== 3 || points.length !== 5 || records.rows.length !== 5) throw new Error('卸载或重复读数有误');
+            if (hung.length !== 3 || points.length !== 5 || records.rows.length !== 5) throw new Error('خطأ في الإزالة أو القراءة المكررة');
           } },
         ]),
       },

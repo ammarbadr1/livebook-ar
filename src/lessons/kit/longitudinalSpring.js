@@ -38,7 +38,7 @@ export class LongitudinalSpring {
       p.maxHandSpeed <= 0 ||
       p.handResponse <= 0
     )
-      throw new RangeError('需要有限、有效的弹簧尺寸、质量、刚度和驱动范围');
+      throw new RangeError('يلزم أن تكون أبعاد النابض وكتلته وصلابته ومجال التحريض منتهية وصالحة');
     this.pitch = p.length / p.segments;
     this.nodeMass = p.mass / p.segments;
     this.linkStiffness = p.stiffness * p.segments;
@@ -72,7 +72,7 @@ export class LongitudinalSpring {
   }
 
   setHand(q) {
-    if (!Number.isFinite(q)) throw new RangeError('手的位置必须有限');
+    if (!Number.isFinite(q)) throw new RangeError('يجب أن يكون موضع اليد منتهياً');
     const limit = this.parameters.maxDisplacement;
     this.target = Math.max(-limit, Math.min(limit, q));
   }
@@ -121,7 +121,7 @@ export class LongitudinalSpring {
   }
 
   advance(dt) {
-    if (!Number.isFinite(dt) || dt < 0) throw new RangeError('时间步长必须有限且非负');
+    if (!Number.isFinite(dt) || dt < 0) throw new RangeError('يجب أن تكون خطوة الزمن منتهية وغير سالبة');
     this.accumulator += dt;
     const h = this.step,
       q = this.q,

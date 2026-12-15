@@ -10,24 +10,24 @@ import { qaFlow } from './kit/chemlesson.js';
 
 const mid = (LEGS[0] + LEGS[1]) / 2;
 const point = (x, y, z) => new THREE.Vector3(x, y, z);
-const titles = { plan: '定方案', core: '装铁芯', secondary: '固定原匝数', primary: '固定副匝数' };
+const titles = { plan: 'حدّد الخطة', core: 'ركّب النواة الحديدية', secondary: 'ثبّت لفات الابتدائية', primary: 'ثبّت لفات الثانوية' };
 export default {
   id: 'transformer',
-  fig: '图3.3-2',
-  title: '探究变压器原、副线圈电压与匝数的关系',
-  stampText: '探究',
+  fig: '',
+  title: 'استقصاء العلاقة بين جهدي الوشيعتين الابتدائية والثانوية للمحوّل وعدد لفاتهما',
+  stampText: 'استقصاء',
   predict: {
-    q: '原线圈接同一低压交流电源，原线圈匝数不变，把副线圈的有效匝数增加一倍，副线圈的电压会怎样？',
-    options: ['约为原来的两倍', '约为原来的一半', '保持不变'],
+    q: 'إذا وُصلت الوشيعة الابتدائية بمنبع التيار المتناوب المنخفض نفسه، وبقي عدد لفاتها ثابتاً، وضاعفنا عدد اللفات الفعّالة للوشيعة الثانوية، فكيف يصبح جهد الثانوية؟',
+    options: ['نحو ضعف قيمته الأصلية', 'نحو نصف قيمته الأصلية', 'يبقى ثابتاً'],
     answer: 0,
-    hint: '变压器原、副线圈两端的电压与线圈匝数之间有什么关系？',
+    hint: 'ما العلاقة بين جهدي طرفي الوشيعتين الابتدائية والثانوية للمحوّل وعدد لفات كل منهما؟',
   },
   conclusion: {
     page: 64,
     rect: [217.04, 329.12, 531.48, 421.9],
-    quote: '实验和理论分析都表明，理想变压器原、副线圈的电压之比，等于原、副线圈的匝数之比，即',
-    why: '共同的交变磁通在各匝中产生感应电动势。匝数越多，感应电动势越大。实际读数受绕组电阻、漏磁和电表负载影响。',
-    src: '课本第 60 页 · 第三章 第3节 变压器',
+    quote: 'تدل التجربة والتحليل النظري على أن نسبة جهدي الوشيعتين الابتدائية والثانوية للمحوّل المثالي تساوي نسبة عددي لفاتهما، أي',
+    why: 'التدفق المغناطيسي المتناوب المشترك يولّد في كل لفة قوة محركة كهربائية متحرّضة. وكلما ازداد عدد اللفات ازدادت القوة المحركة المتحرّضة. والقراءات الفعلية تتأثر بمقاومة اللفات وتسرّب التدفق وحمل جهاز القياس.',
+    src: 'تجارب إضافية · الكهرباء والمغناطيسية',
   },
   create(ctx) {
     const rig = transformerRig(),
@@ -124,24 +124,24 @@ export default {
       return leads[start + (correct(a) && (!correct(b) || a.turns === b.turns) ? 1 : 0)].obj;
     }
     function guidance() {
-      if (!trials.length) return ['选首组副线圈匝数，点“记下方案”后装线圈。步骤和预测可选填。'];
+      if (!trials.length) return ['اختر عدد لفات الثانوية في المجموعة الأولى، وانقر «سجّل الخطة» ثم ركّب الوشيعتين. والخطوات والتوقع اختيارية.'];
       if (seated.includes(null)) {
         const i = seated.indexOf(null);
         return i === 2
-          ? ['把横铁轭拖到两柱顶端，让铁芯闭合。', parts[i]]
-          : ['把线圈的方孔对准空铁芯柱顶，再松手套下。', parts[i]];
+          ? ['اسحب النير الأفقي إلى أعلى العمودين، لتنغلق النواة الحديدية.', parts[i]]
+          : ['وجّه الثقب المربع للوشيعة نحو رأس عمود النواة الفارغ، ثم أفلت لتنزل عليه.', parts[i]];
       }
       if (index === trials.length)
         return on
-          ? ['五组已记全。断开低压交流电源，再对照课本。', rig.power]
-          : ['五组读数中，电压比都接近匝数比。掀开结论，对照理想变压器的关系式。'];
+          ? ['سُجّلت المجموعات الخمس كاملة. افصل منبع التيار المتناوب المنخفض، ثم قارن بالكتاب.', rig.power]
+          : ['في القراءات الخمس، كانت نسبة الجهود قريبة دائماً من نسبة اللفات. افتح الاستنتاج، وقارن بعلاقة المحوّل المثالي.'];
       const [n1, n2] = trials[index],
         src = pair(0),
         probe = pair(2);
-      if (on && !matchesPlan()) return ['先断电，再按下一次测量的接法移线。', rig.power];
+      if (on && !matchesPlan()) return ['افصل التيار أولاً، ثم انقل الأسلاك بحسب وصل القياس التالي.', rig.power];
       if (!src || src.n !== n1) {
         const side = leads[0].side ?? leads[1].side ?? 0;
-        return ['把两根电源线接到同一线圈的 0 和 ' + n1 + ' 匝柱。', nextLead(0, side, n1)];
+        return ['صِل سلكي المنبع بمربطي \u20660\u2069 و' + n1 + ' لفة للوشيعة نفسها.', nextLead(0, side, n1)];
       }
       const primary = needPrimary(),
         side = primary ? src.side : 1 - src.side,
@@ -149,24 +149,24 @@ export default {
       const wired = primary ? probe?.key === src.key : probe?.side === side && probe.n === n;
       if (!wired)
         return [
-          primary ? '把两支表笔并接在电源所接的两柱，测原电压。' : '把表笔接到副线圈的 0 和 ' + n2 + ' 匝柱。',
+          primary ? 'صِل المجسّين على التفرع بالمربطين الموصولين بالمنبع، لتقيس الجهد الابتدائي.' : 'صِل المجسّين بمربطي \u20660\u2069 و' + n2 + ' لفة للوشيعة الثانوية.',
           nextLead(2, side, n),
         ];
-      if (!checked) return ['对照电路图，逐根核对电源线和表笔，再确认。'];
+      if (!checked) return ['قارن بمخطط الدارة، وتحقق من سلكي المنبع والمجسّين واحداً واحداً، ثم أكّد.'];
       if (!on && meter.stop !== 3)
         return [
-          near ? '点 50 V ~ 挡，先用最大量程试测。' : '点表面近看，选最大交流电压挡试测。',
+          near ? 'انقر تدريجة \u206650 V ~\u2069، وقِس أولاً بأكبر مجال.' : 'انقر على المينا لتقترب، واختر أكبر تدريجة جهد متناوب للقياس التجريبي.',
           near ? meter.selector : meter.face,
         ];
-      if (!on && near) return ['已选最大量程。回到全景，接通电源。'];
-      if (!on) return ['核对完毕。接通 3 V 交流电源，看指针偏转。', rig.power];
-      if (!sampled) return ['先看最大量程上的偏转，等指针稳定。', near ? null : meter.face];
-      if (!near) return ['点表面近看，根据试测偏转选择合适量程。', meter.face];
-      if (!meter.stop) return ['电表已关闭。选择交流电压挡，观察指针。'];
-      if (readings().meterV > AC_STOPS[meter.stop].range) return ['指针超过满刻度。改用更大的交流电压挡。'];
-      if (meter.stop !== best()) return ['指针偏转太小。点较小且不会超量程的交流电压挡。'];
-      if (!settled) return ['等指针停稳，再读黑色内圈。'];
-      return ['读黑色内圈，按所选量程换算成伏，再记下读数。'];
+      if (!on && near) return ['اخترت أكبر مجال. عُد إلى المنظر الكامل، وشغّل المنبع.'];
+      if (!on) return ['انتهى التحقق. شغّل منبع التيار المتناوب \u20663 V\u2069، وانظر انحراف المؤشر.', rig.power];
+      if (!sampled) return ['انظر أولاً إلى الانحراف على أكبر مجال، وانتظر حتى يستقر المؤشر.', near ? null : meter.face];
+      if (!near) return ['انقر على المينا لتقترب، واختر المجال المناسب بحسب انحراف القياس التجريبي.', meter.face];
+      if (!meter.stop) return ['جهاز القياس مطفأ. اختر تدريجة الجهد المتناوب، وراقب المؤشر.'];
+      if (readings().meterV > AC_STOPS[meter.stop].range) return ['تجاوز المؤشر نهاية التدريج. استعمل تدريجة جهد متناوب أكبر.'];
+      if (meter.stop !== best()) return ['انحراف المؤشر صغير جداً. انقر تدريجة جهد متناوب أصغر لا يتجاوزها المؤشر.'];
+      if (!settled) return ['انتظر حتى يستقر المؤشر، ثم اقرأ الحلقة الداخلية السوداء.'];
+      return ['اقرأ الحلقة الداخلية السوداء، وحوّلها إلى فولط بحسب المجال المختار، ثم سجّل القراءة.'];
     }
     function guide(prefix = '') {
       const [msg, target] = guidance();
@@ -219,7 +219,7 @@ export default {
         ]);
       book.planned(first);
       bar.done('plan');
-      guide('先保持原线圈 200 匝。');
+      guide('أبقِ الوشيعة الابتدائية أولاً على 200 لفة.');
     }
     const hint = (enabled, text) => () => (ui?.step === 1 && enabled() ? text : '');
     // 拖动平面经过起点和柱顶（或接线柱）。抓住器材的哪一点，就一直从那一点跟手。
@@ -259,13 +259,13 @@ export default {
         keepOffset: true,
         plane: 'xz',
         enabled,
-        hint: hint(enabled, i === 2 ? '拖动：合上铁轭' : '拖动：套上线圈'),
+        hint: hint(enabled, i === 2 ? 'اسحب: أغلق النير' : 'اسحب: أدخل الوشيعة'),
         onStart() {
           plannedAtPickup = trials.length > 0;
           move = carried(obj, seat(i, i === 2 ? 0 : i, true), i === 2 ? 0.09 : 0.05);
         },
         onDrag(p) {
-          if (i === 2 && seated.slice(0, 2).includes(null)) return warn('先把两只线圈套到柱上，再合上铁轭。');
+          if (i === 2 && seated.slice(0, 2).includes(null)) return warn('أدخل الوشيعتين على العمودين أولاً، ثم أغلق النير.');
           move(p);
         },
         onEnd(moved) {
@@ -282,7 +282,7 @@ export default {
             () => {
               if (fits) seated[i] = leg;
               if (seated[2] !== null) bar.done('core');
-              guide(fits ? (i === 2 ? '铁芯已闭合。' : '线圈已套稳。') : '没有对准柱顶，器材已放回。');
+              guide(fits ? (i === 2 ? 'انغلقت النواة الحديدية.' : 'استقرت الوشيعة في مكانها.') : 'لم تكن موجّهة نحو رأس العمود، فأُعيدت القطعة.');
             },
             null,
             fits && i !== 2,
@@ -300,13 +300,13 @@ export default {
         keepOffset: true,
         plane: 'xz',
         enabled,
-        hint: hint(enabled, i < 2 ? '拖动：改接电源线' : '拖动：改接表笔'),
+        hint: hint(enabled, i < 2 ? 'اسحب: غيّر وصل سلك المنبع' : 'اسحب: غيّر وصل المجسّ'),
         onStart() {
           from = l.obj.position.clone();
           move = carried(l.obj, rig.tap(0, 0));
         },
         onDrag(p) {
-          if (on) return warn('通电时不能碰接线柱。先断电，再改接。', rig.power);
+          if (on) return warn('لا تلمس مرابط الوصل والتيار موصول. افصل التيار أولاً، ثم غيّر الوصل.', rig.power);
           move(p);
           rig.drawLead(i);
         },
@@ -327,7 +327,7 @@ export default {
             return settle(
               l.obj,
               from,
-              () => guide('没有碰到接线柱，已放回原处。'),
+              () => guide('لم يلامس مربط وصل، فأُعيد إلى مكانه.'),
               () => rig.drawLead(i),
             );
           const mate = leads[i ^ 1];
@@ -336,7 +336,7 @@ export default {
               l.obj,
               from,
               () =>
-                guide(i < 2 ? '两根电源线不能接同一柱，会造成短路。' : '两支表笔在同一柱，测不到线圈两端的电压。'),
+                guide(i < 2 ? 'لا يجوز وصل سلكي المنبع بالمربط نفسه، فهذا يسبب دارة قصيرة.' : 'المجسّان على المربط نفسه، فلا يمكن قياس الجهد بين طرفي الوشيعة.'),
               () => rig.drawLead(i),
             );
           const old = pair(0)?.key;
@@ -353,27 +353,27 @@ export default {
       };
     }
     function confirm() {
-      if (!matchesPlan()) return guide('接线与本次测量不符。');
+      if (!matchesPlan()) return guide('الوصل لا يطابق هذا القياس.');
       checked = true;
-      guide('接线符合方案。');
+      guide('الوصل يطابق الخطة.');
     }
     function toggle() {
       if (on) {
         on = checked = sampled = settled = false;
         stable = 0;
         if (index === trials.length) bar.done('primary');
-        guide(index === 3 && !needPrimary() && pair(0)?.n === 200 ? '两轮共用原、副各 200 匝的记录。' : '电源已断开。');
+        guide(index === 3 && !needPrimary() && pair(0)?.n === 200 ? 'الجولتان تشتركان في تسجيل \u2066200\u2069 لفة للابتدائية و\u2066200\u2069 للثانوية.' : 'فُصل المنبع.');
         return;
       }
-      if (!trials.length || seated[2] === null) return guide('电源保持断开。');
-      if (!checked) return guide('尚未核对接线，电源保持断开。');
-      if (meter.stop !== 3) return guide('先选最大量程，保护电表。');
+      if (!trials.length || seated[2] === null) return guide('يبقى المنبع مفصولاً.');
+      if (!checked) return guide('لم يُتحقق من الوصل بعد، فيبقى المنبع مفصولاً.');
+      if (meter.stop !== 3) return guide('اختر أولاً أكبر مجال، لحماية جهاز القياس.');
       on = true;
       stable = 0;
-      guide('指示灯亮了。');
+      guide('أضاء المصباح الدال.');
     }
     function range(i) {
-      if (on && !sampled && i !== 3) return warn('先在最大量程看清偏转，再换挡。');
+      if (on && !sampled && i !== 3) return warn('انظر أولاً إلى الانحراف بوضوح على أكبر مجال، ثم غيّر التدريجة.');
       if (i !== meter.stop) settled = false;
       meter.setStop(i);
       if (!on && near && checked && i === 3) leave();
@@ -384,17 +384,17 @@ export default {
       const { range: full, digits } = AC_STOPS[meter.stop];
       const div = full / 50;
       const v = Number(readings().meterV.toFixed(digits));
-      if (!Number.isFinite(value)) return warn('先填入读到的电压，单位是伏。');
+      if (!Number.isFinite(value)) return warn('أدخل أولاً الجهد الذي قرأته، بالفولط.');
       const record = value.toFixed(digits);
       if (Math.abs(Number(record) - v) > div / 2 + 1e-9) {
         if (full !== 10 && Math.abs(value - (v * 10) / full) < 0.15)
-          return warn('内圈刻度读对了。用刻度数乘以 ' + full + ' / 10，换算成伏。');
-        return warn('读数偏' + (value > v ? '大' : '小') + '。看针尖经过的黑色刻线，每小格是 ' + div + ' V。');
+          return warn('قرأت تدريج الحلقة الداخلية صحيحاً. اضرب رقم التدريج بـ ' + full + ' / 10، لتحوّله إلى فولط.');
+        return warn('القراءة ' + (value > v ? 'أكبر من اللازم' : 'أصغر من اللازم') + '. انظر إلى الخطوط السوداء التي يمر بها رأس المؤشر، فكل قسم صغير ' + div + ' V.');
       }
       if (needPrimary()) {
         primaryRead = { key: pair(0).key, value: record };
         leave();
-        guide('原电压约 ' + record + ' V，已记下。');
+        guide('الجهد الابتدائي نحو ' + record + ' V، وقد سُجّل.');
         return;
       }
       const [n1, n2] = trials[index];
@@ -402,10 +402,10 @@ export default {
       index++;
       if (index === 3) bar.done('secondary');
       leave();
-      if (index === trials.length) return guide('原电压约 3 V、副线圈固定 200 匝时，原匝数越多，副电压越低。');
+      if (index === trials.length) return guide('عندما يكون الجهد الابتدائي نحو \u20663 V\u2069 والثانوية مثبتة على 200 لفة، كلما ازداد عدد لفات الابتدائية انخفض الجهد الثانوي.');
       const feedback = index === 3
-        ? '原电压约 3 V、原线圈固定 200 匝时，副匝数越多，副电压越高。'
-        : '本组副电压约 ' + record + ' V。';
+        ? 'عندما يكون الجهد الابتدائي نحو \u20663 V\u2069 والابتدائية مثبتة على 200 لفة، كلما ازداد عدد لفات الثانوية ارتفع الجهد الثانوي.'
+        : 'الجهد الثانوي لهذه المجموعة نحو ' + record + ' V.';
       guide(feedback);
     }
     const powerEnabled = () => !near && !bar.finished;
@@ -425,7 +425,7 @@ export default {
           plane: 'xz',
           offset: 0.022,
           enabled: selectorEnabled,
-          hint: hint(selectorEnabled, '转动：选择量程'),
+          hint: hint(selectorEnabled, 'أدِر: اختر المجال'),
           onDrag(p) {
             range(meter.pickStop(meter.group.worldToLocal(group.localToWorld(p.clone()))));
           },
@@ -438,14 +438,14 @@ export default {
           {
             obj: rig.power,
             enabled: powerEnabled,
-            hint: () => (ui?.step === 1 && powerEnabled() ? (on ? '点一下：断开电源' : '点一下：接通电源') : ''),
+            hint: () => (ui?.step === 1 && powerEnabled() ? (on ? 'انقر: افصل المنبع' : 'انقر: شغّل المنبع') : ''),
             onTap: toggle,
           },
-          { obj: meter.face, enabled: faceEnabled, hint: hint(faceEnabled, '点一下：凑近读表'), onTap: inspect },
+          { obj: meter.face, enabled: faceEnabled, hint: hint(faceEnabled, 'انقر: اقترب لقراءة الجهاز'), onTap: inspect },
           ...dial.map((obj, i) => ({
             obj,
             enabled: selectorEnabled,
-            hint: hint(selectorEnabled, '点一下：选择量程'),
+            hint: hint(selectorEnabled, 'انقر: اختر المجال'),
             onTap() {
               range(i);
               inspectScale();
@@ -540,64 +540,64 @@ export default {
       if (!condition) throw new Error(message);
     }
     function readTrial(primary, value, stop, wrong) {
-      action('独立复核', () => {
-        check(!book.review.el.hidden, '未能复核接线');
+      action('تحقق مستقل', () => {
+        check(!book.review.el.hidden, 'تعذّر التحقق من الوصل');
         book.review.btns[0].click();
       });
-      tap('看量程', meter.face);
-      tap('选最大交流挡', dial[3]);
-      tap('接通低压电源', rig.power, 2.4);
+      tap('انظر إلى المجال', meter.face);
+      tap('اختر أكبر تدريجة متناوبة', dial[3]);
+      tap('شغّل المنبع المنخفض', rig.power, 2.4);
       if (primary && wrong) {
-        drag('通电时试移表笔', plugs[2], () => rig.tap(1, 0));
-        action('带电接线保持原位', () => check(on && pair(0).key === pair(2).key, '带电时接线被改变'));
+        drag('جرّب نقل المجسّ والتيار موصول', plugs[2], () => rig.tap(1, 0));
+        action('بقي الوصل في مكانه أثناء التشغيل', () => check(on && pair(0).key === pair(2).key, 'تغيّر الوصل أثناء التشغيل'));
       }
-      tap('近看试测偏转', meter.face);
+      tap('اقترب من انحراف القياس التجريبي', meter.face);
       if (primary && wrong) {
-        tap('试选过小量程', dial[1]);
-        action('核对超量程', () => check(meter.fraction > 1 && book.form.hidden, '超量程仍可记录'));
+        tap('جرّب مجالاً صغيراً جداً', dial[1]);
+        action('تحقق من تجاوز المجال', () => check(meter.fraction > 1 && book.form.hidden, 'يمكن التسجيل رغم تجاوز المجال'));
       }
-      tap('选合适量程', dial[stop]);
+      tap('اختر المجال المناسب', dial[stop]);
       function enter(n) {
-        check(!book.form.hidden, '未出现读数栏');
+        check(!book.form.hidden, 'لم يظهر حقل القراءة');
         book.value.value = n;
         book.form.querySelector('button').click();
       }
       if (wrong)
-        action('试一次错读', () => {
+        action('جرّب قراءة خاطئة مرة', () => {
           enter(wrong);
-          check(near && !book.form.hidden, '错读被记录');
+          check(near && !book.form.hidden, 'سُجّلت القراءة الخاطئة');
         });
-      action(primary ? '记下原电压' : '记下副电压', () => {
+      action(primary ? 'سجّل الجهد الابتدائي' : 'سجّل الجهد الثانوي', () => {
         enter(value);
-        check(!near, '有效读数未被记录');
+        check(!near, 'لم تُسجّل القراءة الصالحة');
       });
       if (primary && wrong)
-        action('原读数不能重复记为副电压', () => {
+        action('لا يجوز تسجيل القراءة الابتدائية مكرراً جهداً ثانوياً', () => {
           check(
             !matchesPlan() && !faceEnabled() && book.form.hidden && book.record.rows.length === 0,
-            '表笔未移却可以记录副电压',
+            'يمكن تسجيل الجهد الثانوي دون نقل المجسّين',
           );
         });
-      tap('断开电源', rig.power);
+      tap('افصل المنبع', rig.power);
     }
     function connect(i, side, n) {
-      drag('接到 ' + n + ' 匝柱', plugs[i], () => rig.tap(side, n));
+      drag('صِل بمربط ' + n + ' لفة', plugs[i], () => rig.tap(side, n));
     }
-    drag('确认前试放线圈', partsPick[0], seat(0, 0, true));
-    action('确认方案仍可填写', () =>
+    drag('جرّب وضع الوشيعة قبل التأكيد', partsPick[0], seat(0, 0, true));
+    action('يمكن ملء الخطة بعد التأكيد', () =>
       check(!trials.length && !book.planner.hidden && seated[0] === null && parts[0].position.equals(homes[0]),
-        '试拖跳过了方案确认'),
+        'تجاوز السحب التجريبي تأكيد الخطة'),
     );
-    action('记下实验方案', () => book.planner.querySelector('button').click());
-    drag('试放在柱外', partsPick[0], point(-0.19, 0.06, 0.01));
-    action('检查归位', () => check(parts[0].position.equals(homes[0]), '线圈未归位'));
-    parts.forEach((o, i) => drag('装' + (i === 2 ? '铁轭' : '线圈'), partsPick[i], seat(i, i === 2 ? 0 : i, true)));
+    action('سجّل خطة التجربة', () => book.planner.querySelector('button').click());
+    drag('جرّب الوضع خارج العمود', partsPick[0], point(-0.19, 0.06, 0.01));
+    action('تحقق من العودة إلى المكان', () => check(parts[0].position.equals(homes[0]), 'لم تعد الوشيعة إلى مكانها'));
+    parts.forEach((o, i) => drag('ركّب ' + (i === 2 ? 'النير' : 'الوشيعة'), partsPick[i], seat(i, i === 2 ? 0 : i, true)));
     connect(0, 0, 0);
     connect(1, 0, 200);
     connect(2, 0, 0);
     connect(3, 0, 200);
-    tap('未经核对试合闸', rig.power);
-    action('核对安全联锁', () => check(!on && !checked, '未经检查就通电'));
+    tap('جرّب التشغيل دون تحقق', rig.power);
+    action('تحقق من القفل الأمني', () => check(!on && !checked, 'شُغّل دون فحص'));
     readTrial(true, 3, 2, 8);
     connect(2, 1, 0);
     connect(3, 1, 100);
@@ -618,8 +618,8 @@ export default {
       connect(3, 1, 200);
       readTrial(false, v, stop);
     }
-    action('检查五组记录', () =>
-      check(!on && bar.finished && book.record.rows.length === 5, '五组数据或断电收尾不完整'),
+    action('افحص تسجيلات المجموعات الخمس', () =>
+      check(!on && bar.finished && book.record.rows.length === 5, 'بيانات المجموعات الخمس أو الفصل الختامي ناقصة'),
     );
     return {
       group: new THREE.Group().add(group),

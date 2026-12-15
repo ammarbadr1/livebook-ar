@@ -53,20 +53,20 @@ function crackle(gain = 0.05, dur = 0.03) {
 
 export default {
   id: 'electroscope',
-  fig: '图15.1-3',
-  title: '两种电荷 · 验电器',
-  stampText: '观察',
+  fig: '',
+  title: 'نوعا الشحنة · الكشّاف الكهربائي',
+  stampText: 'رصد',
   predict: {
-    q: '用丝绸摩擦过的玻璃棒，接触验电器的金属球。<br>验电器下面的两片金属箔会——',
-    hint: '课本第 41 页',
-    options: ['张开', '合得更紧', '没有变化'],
+    q: 'نلمس بساق زجاجية مدلوكة بالحرير الكرة المعدنية للكشّاف الكهربائي.<br>فإن الورقتين المعدنيتين في أسفل الكشّاف…',
+    hint: 'تجارب إضافية · الكهرباء',
+    options: ['تنفرجان', 'تنطبقان أكثر', 'لا تتغيران'],
     answer: 0,
   },
   conclusion: {
     crops: [{ page: 47, rect: [62, 116, 362, 262] }, { page: 47, rect: [62, 344, 362, 430] }],   // 课本第 41 页
-    quote: '自然界只有两种电荷。人们把用丝绸摩擦过的玻璃棒带的电荷叫作正电荷，把用毛皮摩擦过的橡胶棒带的电荷叫作负电荷。同种电荷互相排斥，异种电荷互相吸引。……用带电体接触验电器的金属球，就有一部分电荷转移到验电器的两片金属箔上，这两片金属箔带同种电荷，由于互相排斥而张开。',
-    why: '两根丝绸摩擦过的玻璃棒带同种电荷，靠近时吊着的那根被推开；毛皮摩擦过的橡胶棒带另一种电荷，靠近时把玻璃棒吸过来。验电器的金属球、金属杆、金属箔都是导体，带电体一接触金属球，电荷就传到两片金属箔上，同种电荷相互排斥，箔片张开；带的电荷越多，张角越大。如果再用带异种电荷的棒接触，两种电荷相互抵消，箔片先合拢。用手摸金属球，电荷经人体导入大地，箔片合拢。（画面里的“+”“−”是帮助理解的示意，实际电荷看不见。）',
-    src: '课本第 40–41 页 · 第十五章 第1节 两种电荷',
+    quote: 'في الطبيعة نوعان فقط من الشحنة. سمّى العلماء الشحنة التي تحملها ساق زجاجية مدلوكة بالحرير شحنة موجبة، والشحنة التي تحملها ساق مطاطية مدلوكة بالفرو شحنة سالبة. الشحنات المتماثلة تتنافر، والمختلفة تتجاذب. … وإذا لمسنا الكرة المعدنية للكشّاف بجسم مشحون، انتقل جزء من الشحنة إلى ورقتيه المعدنيتين، فتحمل الورقتان شحنة من نوع واحد، فتنفرجان لتنافرهما.',
+    why: 'ساقان زجاجيتان مدلوكتان بالحرير تحملان شحنة من نوع واحد، فعند تقريبهما تُدفع الساق المعلّقة بعيداً؛ أما الساق المطاطية المدلوكة بالفرو فتحمل النوع الآخر، فعند تقريبها تجذب الساق الزجاجية. والكرة المعدنية والساق المعدنية والورقتان المعدنيتان في الكشّاف كلها نواقل، فما إن يلمس جسم مشحون الكرة حتى تنتقل الشحنة إلى الورقتين، فتتنافر الشحنات المتماثلة وتنفرج الورقتان؛ وكلما زادت الشحنة زادت زاوية الانفراج. وإذا لمسناها بعد ذلك بساق تحمل شحنة مختلفة، تعادلت الشحنتان، فتنطبق الورقتان أولاً. وإذا لمسنا الكرة باليد، انتقلت الشحنة عبر الجسم إلى الأرض، فانطبقت الورقتان. (علامتا «+» و«−» في الصورة توضيحيتان، فالشحنات الحقيقية لا تُرى.)',
+    src: 'تجارب إضافية · الكهرباء',
   },
 
   create({ tag }) {
@@ -150,7 +150,7 @@ export default {
     group.add(tray, silk, fur);
     const clothMarks = { glass: marks(6, 0.007), rubber: marks(6, 0.007) };
     group.add(clothMarks.glass, clothMarks.rubber);
-    const tSilk = tag('丝绸', 'pill'), tFur = tag('毛皮', 'pill'), tHint = tag('', 'pill');
+    const tSilk = tag('حرير', 'pill'), tFur = tag('فرو', 'pill'), tHint = tag('', 'pill');
 
     const S = { type: 'glass', q: 0, cq: { glass: 0, rubber: 0 }, hangQ: 2, Qe: 0, ang: -0.75, av: 0, touching: false, rubbing: 0, grabOff: 0.06, lastX: null, spark: 0, finger: 0, seen: new Set(), show: true, wrongT: 0, rubDrag: { glass: 0, rubber: 0 } };
     let W = null;
@@ -169,7 +169,7 @@ export default {
     const hint = (t, x, y, z) => (t ? tHint.loc(group, x, y, z).text(t) : tHint.loc(group, 0, -9, 0));
     const tip = () => held.position;
     const ballPos = () => new THREE.Vector3(PE.x, H - 0.002, PE.z);
-    const qText = () => (Math.abs(S.q) < 0.15 ? '不带电' : `带${S.q > 0 ? '正' : '负'}电荷（${'●'.repeat(Math.max(1, Math.round(Math.abs(S.q))))}）`);
+    const qText = () => (Math.abs(S.q) < 0.15 ? 'غير مشحونة' : `تحمل شحنة ${S.q > 0 ? 'موجبة' : 'سالبة'} (${'●'.repeat(Math.max(1, Math.round(Math.abs(S.q))))})`);
     // 拖动：棒在面前的竖直平面里移动；碰到金属球就停在球面上；不会穿进桌面和托盘
     const drag = { obj: pick, anchor: held, plane: 'xy', offset: 0, keepOffset: true, onDrag: (p) => {
       const x = clamp(p.x, -0.2, 0.2), y = clamp(p.y, CLOTH_Y + 0.0045 + 0.004, 0.22);
@@ -192,19 +192,19 @@ export default {
           if (Math.random() < Math.min(0.9, Math.abs(dx) * 60)) crackle(0.03 + Math.random() * 0.03);
           if (Math.floor(Math.abs(S.q) * 2) > Math.floor(before * 2)) W?.out.set('q', qText());
           S.rubbing = 0.4;
-        } else if (S.wrongT <= 0) { S.wrongT = 2; status(S.type === 'glass' ? '课本上是用<b>丝绸</b>摩擦玻璃棒。把它拖到丝绸上蹭。' : '课本上是用<b>毛皮</b>摩擦橡胶棒。把它拖到毛皮上蹭。'); }
+        } else if (S.wrongT <= 0) { S.wrongT = 2; status(S.type === 'glass' ? 'في الكتاب نَدلك الساق الزجاجية بـ<b>الحرير</b>. اسحبها إلى الحرير وافركها.' : 'في الكتاب نَدلك الساق المطاطية بـ<b>الفرو</b>. اسحبها إلى الفرو وافركها.'); }
       }
     }, onStart: (p0) => { S.lastX = held.position.x; S.grabOff = p0 ? p0.x - held.position.x : 0.06; }, onEnd: () => { S.lastX = null; } };
     const touchBall = () => {
       S.finger = 1; S.askAway = false; W?.hideAsk?.();
       const had = Math.abs(S.Qe) > 0.05;
-      setTimeout(() => { S.Qe = 0; crackle(0.06, 0.02); if (had) { W?.goal.done('ground'); status('用手摸金属球：电荷经过人体导入大地，验电器不带电了，金属箔<b>合拢</b>。'); } else status('验电器本来就不带电，金属箔没有变化。'); }, 250);
+      setTimeout(() => { S.Qe = 0; crackle(0.06, 0.02); if (had) { W?.goal.done('ground'); status('لمست الكرة المعدنية باليد: انتقلت الشحنة عبر الجسم إلى الأرض، فلم يعد الكشّاف مشحوناً، و<b>انطبقت</b> الورقتان.'); } else status('الكشّاف غير مشحون أصلاً، فلم تتغير الورقتان.'); }, 250);
     };
-    drag.hint = () => (Math.abs(S.q) < 0.3 ? `按住，拖到${S.type === 'glass' ? '丝绸' : '毛皮'}上来回蹭` : '拖过去：靠近吊着的玻璃棒，或碰验电器的金属球');
+    drag.hint = () => (Math.abs(S.q) < 0.3 ? `اضغط واسحب إلى ${S.type === 'glass' ? 'الحرير' : 'الفرو'} وافرك ذهاباً وإياباً` : 'اسحبها: قرّبها من الساق الزجاجية المعلّقة، أو المس بها الكرة المعدنية للكشّاف');
     const pointer = draggable(group, [drag], {
       tip: tag('', 'pill'),
-      taps: [{ obj: ball, hint: '点一下＝用手摸金属球', onTap: () => touchBall() },
-        ...['glass', 'rubber'].map((k) => ({ obj: spare[k], hint: k === 'glass' ? '点一下：换成玻璃棒' : '点一下：换成橡胶棒', onTap: () => { setType(k); S.typeSeg?.set(k === 'glass' ? 0 : 1); resetHeld(); W?.out.set('q', qText()); status(k === 'rubber' ? '换成了橡胶棒。把它拖到<b>毛皮</b>上来回蹭几下。' : '换成了玻璃棒。把它拖到<b>丝绸</b>上来回蹭几下。'); } }))],
+      taps: [{ obj: ball, hint: 'انقر = المس الكرة المعدنية باليد', onTap: () => touchBall() },
+        ...['glass', 'rubber'].map((k) => ({ obj: spare[k], hint: k === 'glass' ? 'انقر: خذ الساق الزجاجية' : 'انقر: خذ الساق المطاطية', onTap: () => { setType(k); S.typeSeg?.set(k === 'glass' ? 0 : 1); resetHeld(); W?.out.set('q', qText()); status(k === 'rubber' ? 'أخذت الساق المطاطية. اسحبها إلى <b>الفرو</b> وافركها ذهاباً وإياباً بضع مرات.' : 'أخذت الساق الزجاجية. اسحبها إلى <b>الحرير</b> وافركها ذهاباً وإياباً بضع مرات.'); } }))],
     });
     setType('glass');
 
@@ -214,28 +214,28 @@ export default {
       view: { elev: 28, azim: 0, lookY: 0.42, margin: 1.15 },
       pointer,
       mount(ui) {
-        const out = readout([{ key: 'q', label: '手里的棒', span: true }, { key: 'e', label: '验电器的金属箔', span: true }]);
-        const type = seg('手里拿', ['玻璃棒', '橡胶棒'], (_, k) => { setType(k ? 'rubber' : 'glass'); resetHeld(); W.out.set('q', qText()); status(k ? '换成了橡胶棒。把它拖到<b>毛皮</b>上来回蹭几下。' : '换成了玻璃棒。把它拖到<b>丝绸</b>上来回蹭几下。'); });
+        const out = readout([{ key: 'q', label: 'الساق في يدك', span: true }, { key: 'e', label: 'ورقتا الكشّاف المعدنيتان', span: true }]);
+        const type = seg('في اليد', ['ساق زجاجية', 'ساق مطاطية'], (_, k) => { setType(k ? 'rubber' : 'glass'); resetHeld(); W.out.set('q', qText()); status(k ? 'أخذت الساق المطاطية. اسحبها إلى <b>الفرو</b> وافركها ذهاباً وإياباً بضع مرات.' : 'أخذت الساق الزجاجية. اسحبها إلى <b>الحرير</b> وافركها ذهاباً وإياباً بضع مرات.'); });
         S.typeSeg = type;
-        const showQ = seg('电荷（示意）', ['显示', '不显示'], (_, k) => { S.show = !k; });
-        ui.controls.append(note('桌上左边是吊着的玻璃棒，中间是验电器，右边是丝绸和毛皮，托盘前面放着另一根棒（点它换着拿）。<b>按住手里的棒拖动</b>，先在布上来回蹭，再拖过去试。<b>点一下金属球</b>＝用手摸它。'), type.el, out.el, showQ.el, buttons([{ text: '摩擦一下', ghost: true, onClick: () => { S.q = clamp(S.q + (S.type === 'glass' ? 1 : -1), -QMAX, QMAX); S.cq[S.type] = -S.q; crackle(0.05); W.out.set('q', qText()); status(S.type === 'glass' ? '玻璃棒带上了<b>正</b>电荷（丝绸带上等量的负电荷）。拖着它去靠近吊着的玻璃棒，或者碰验电器的金属球。' : '橡胶棒带上了<b>负</b>电荷（毛皮带上等量的正电荷）。拖着它去试试。'); } }, { text: '用手摸金属球', ghost: true, onClick: () => touchBall() }]).el, buttons([{ text: '换一根不带电的棒', ghost: true, onClick: () => { setType(S.type); resetHeld(); W.out.set('q', qText()); } }]).el);
-        const away = buttons(['金属箔仍然张开', '金属箔合拢了', '张得比碰着时更大'].map((t, j) => ({ text: t, ghost: true, onClick: () => {
-          if (j !== 0) return status('再看看验电器下面的两片金属箔。');
+        const showQ = seg('الشحنات (توضيحي)', ['أظهر', 'أخفِ'], (_, k) => { S.show = !k; });
+        ui.controls.append(note('على يسار الطاولة ساق زجاجية معلّقة، وفي الوسط الكشّاف الكهربائي، وعلى اليمين الحرير والفرو، وأمام الصينية ساق أخرى (انقر عليها لتبدّل بينهما). <b>اضغط على الساق التي في يدك واسحبها</b>، وافركها أولاً بالقماش ذهاباً وإياباً، ثم اسحبها وجرّب. و<b>النقر على الكرة المعدنية</b> = لمسها باليد.'), type.el, out.el, showQ.el, buttons([{ text: 'ادلكها', ghost: true, onClick: () => { S.q = clamp(S.q + (S.type === 'glass' ? 1 : -1), -QMAX, QMAX); S.cq[S.type] = -S.q; crackle(0.05); W.out.set('q', qText()); status(S.type === 'glass' ? 'صارت الساق الزجاجية تحمل شحنة <b>موجبة</b> (والحرير شحنة سالبة مساوية). اسحبها وقرّبها من الساق الزجاجية المعلّقة، أو المس بها الكرة المعدنية للكشّاف.' : 'صارت الساق المطاطية تحمل شحنة <b>سالبة</b> (والفرو شحنة موجبة مساوية). اسحبها وجرّب.'); } }, { text: 'المس الكرة المعدنية باليد', ghost: true, onClick: () => touchBall() }]).el, buttons([{ text: 'خذ ساقاً غير مشحونة', ghost: true, onClick: () => { setType(S.type); resetHeld(); W.out.set('q', qText()); } }]).el);
+        const away = buttons(['الورقتان ما زالتا منفرجتين', 'انطبقت الورقتان', 'انفرجتا أكثر مما عند اللمس'].map((t, j) => ({ text: t, ghost: true, onClick: () => {
+          if (j !== 0) return status('انظر مرة أخرى إلى الورقتين المعدنيتين أسفل الكشّاف.');
           away.el.hidden = true; S.hideLeaf = false; W.goal.done('open'); S.seen.add('open');
-          status(`对：棒拿开以后，箔片<b>仍然张开</b>——碰的时候电荷从棒转移到了验电器上，两片金属箔带上<b>同种</b>电荷，互相排斥。${S.sawNear ? '（刚才只靠近、没碰时箔片也张开一点，棒一拿开就合拢——那是电荷在验电器里被吸引、排斥而重新分布，并没有转移过来。）' : ''}现在点金属球，用手摸一下。`);
+          status(`صحيح: بعد إبعاد الساق <b>بقيت</b> الورقتان <b>منفرجتين</b>؛ فعند اللمس انتقلت الشحنة من الساق إلى الكشّاف، فحملت الورقتان شحنة من <b>نوع واحد</b>، فتنافرتا. ${S.sawNear ? '(قبل قليل عندما قرّبت الساق دون لمس انفرجت الورقتان قليلاً، ثم انطبقتا عند إبعادها؛ فذلك كان إعادة توزّع للشحنات داخل الكشّاف بالجذب والتنافر، ولم تنتقل إليه شحنة.) ' : ''}انقر الآن على الكرة المعدنية، لتلمسها باليد.`);
         } })));
         away.el.hidden = true;
         ui.controls.append(away.el);
-        W = { hideAsk: () => { away.el.hidden = true; S.hideLeaf = false; }, ask: () => { away.el.hidden = false; S.hideLeaf = true; status('棒拿开了。金属箔现在怎样？'); }, out, status: (m) => ui.status(m), goal: goals(ui, [['repel', '用丝绸摩擦过的玻璃棒靠近吊着的玻璃棒'], ['attract', '用毛皮摩擦过的橡胶棒靠近吊着的玻璃棒'], ['open', '让验电器的金属箔张开'], ['ground', '用手摸金属球，让金属箔合拢']]) };
-        W.out.set('q', qText()); W.out.set('e', '合拢');
+        W = { hideAsk: () => { away.el.hidden = true; S.hideLeaf = false; }, ask: () => { away.el.hidden = false; S.hideLeaf = true; status('أُبعدت الساق. كيف حال الورقتين الآن؟'); }, out, status: (m) => ui.status(m), goal: goals(ui, [['repel', 'قرّب ساقاً زجاجية مدلوكة بالحرير من الساق الزجاجية المعلّقة'], ['attract', 'قرّب ساقاً مطاطية مدلوكة بالفرو من الساق الزجاجية المعلّقة'], ['open', 'اجعل ورقتي الكشّاف تنفرجان'], ['ground', 'المس الكرة المعدنية باليد، لتنطبق الورقتان']]) };
+        W.out.set('q', qText()); W.out.set('e', 'منطبقتان');
         resetHeld(); layoutCloths();
-        status('你手里拿着一根玻璃棒。<b>按住它，拖到右下角的丝绸上，左右来回蹭几下</b>，让它带电。');
+        status('في يدك ساق زجاجية. <b>اضغط عليها، واسحبها إلى الحرير في الزاوية اليمنى السفلى، وافركها يميناً ويساراً بضع مرات</b>، لتُشحن.');
       },
       update(dt) {
         S.wrongT -= dt;
         for (const k of Object.keys(S.rubDrag)) S.rubDrag[k] *= 1 - Math.min(1, dt * 6);
         layoutCloths();
-        if (S.rubbing > 0) { S.rubbing -= dt; if (S.rubbing <= 0 && Math.abs(S.q) > 0.5 && held.position.y < 0.05) status(`${S.type === 'glass' ? '玻璃棒带上了<b>正</b>电荷，丝绸带上了等量的负电荷' : '橡胶棒带上了<b>负</b>电荷，毛皮带上了等量的正电荷'}。现在拖着棒过去：靠近左边<b>吊着的玻璃棒</b>的一端，或者碰一下<b>验电器</b>顶上的金属球。`); }
+        if (S.rubbing > 0) { S.rubbing -= dt; if (S.rubbing <= 0 && Math.abs(S.q) > 0.5 && held.position.y < 0.05) status(`${S.type === 'glass' ? 'صارت الساق الزجاجية تحمل شحنة <b>موجبة</b>، والحرير شحنة سالبة مساوية' : 'صارت الساق المطاطية تحمل شحنة <b>سالبة</b>، والفرو شحنة موجبة مساوية'}. اسحب الساق الآن: قرّبها من طرف <b>الساق الزجاجية المعلّقة</b> على اليسار، أو المس بها الكرة المعدنية في أعلى <b>الكشّاف</b>.`); }
         const T = tip();
         // ---- 吊棒的转动：两端各带一半电荷，受手中棒尖附近电荷的力 ----
         {
@@ -269,14 +269,14 @@ export default {
           if (gap(S.ang) < 0.0085 && gap(S.ang) < gap(prev)) {
             S.ang = gap(prev) >= 0.0085 ? prev : [prev + 0.03, prev - 0.03].sort((x, y) => gap(y) - gap(x))[0];
             S.av = 0;
-            if (Math.abs(S.q) > 0.4 && S.q * S.hangQ < 0 && !S.seen.has('attract')) { S.seen.add('attract'); W?.goal.done('attract'); status('吊着的玻璃棒被<b>吸过来</b>，贴到了手里的橡胶棒上：它们带<b>异种</b>电荷，互相吸引。'); }
+            if (Math.abs(S.q) > 0.4 && S.q * S.hangQ < 0 && !S.seen.has('attract')) { S.seen.add('attract'); W?.goal.done('attract'); status('<b>انجذبت</b> الساق الزجاجية المعلّقة حتى التصقت بالساق المطاطية في يدك: فهما تحملان شحنتين <b>مختلفتين</b>، فتتجاذبان.'); }
           }
           const src = srcs[0];
           hang.rotation.y = S.ang;
           const near = Math.min(...[1, -1].map((sg) => PH.clone().add(dir.clone().multiplyScalar((sg * ROD) / 2)).distanceTo(src)));
           if (near < 0.06 && Math.abs(S.av) > 0.25 && Math.abs(S.q) > 0.4) {
             const rep = S.q * S.hangQ > 0, key = rep ? 'repel' : 'attract';
-            if (!S.seen.has(key)) { S.seen.add(key); W?.goal.done(key); status(rep ? '吊着的玻璃棒被<b>推开</b>了：两根用丝绸摩擦过的玻璃棒带<b>同种</b>电荷，互相排斥。再换橡胶棒（用毛皮摩擦）试试。' : '吊着的玻璃棒被<b>吸过来</b>了：毛皮摩擦过的橡胶棒和丝绸摩擦过的玻璃棒带<b>异种</b>电荷，互相吸引。'); }
+            if (!S.seen.has(key)) { S.seen.add(key); W?.goal.done(key); status(rep ? '<b>دُفعت</b> الساق الزجاجية المعلّقة بعيداً: فالساقان الزجاجيتان المدلوكتان بالحرير تحملان شحنة من <b>نوع واحد</b>، فتتنافران. جرّب الآن الساق المطاطية (المدلوكة بالفرو).' : '<b>انجذبت</b> الساق الزجاجية المعلّقة: فالساق المطاطية المدلوكة بالفرو والساق الزجاجية المدلوكة بالحرير تحملان شحنتين <b>مختلفتين</b>، فتتجاذبان.'); }
           }
           const [e1, e2] = [1, -1].map((sg) => PH.clone().add(dir.clone().multiplyScalar(((sg * ROD) / 2) * 0.9)));
           hangMarks.visible = S.show; hangMarks.show(S.hangQ, e1, e2);
@@ -291,16 +291,16 @@ export default {
             S.Qe = tot * 0.4; S.q = tot * 0.6;
             if (Math.abs(tot) > 0.1) { crackle(0.08, 0.02); S.spark = 1; }
             W?.out.set('q', qText());
-            if (Math.abs(S.Qe) > 0.2) { if (!S.seen.has('open')) { S.askAway = true; S.hideLeaf = true; } status(Math.abs(before) > 0.2 && Math.sign(before) !== Math.sign(tot) ? '验电器原来带的电荷和棒上的异种电荷相互抵消了一部分，箔片先合拢，又张开了。' : '棒碰到了金属球，金属箔张开了。现在<b>把棒拿开</b>，看着金属箔。'); }
-            else if (Math.abs(before) > 0.2) status('两种电荷相互抵消，金属箔合拢了。');
-            else if (Math.abs(tot) <= 0.1) status('这根棒不带电，验电器的金属箔不动。先去摩擦一下。');
+            if (Math.abs(S.Qe) > 0.2) { if (!S.seen.has('open')) { S.askAway = true; S.hideLeaf = true; } status(Math.abs(before) > 0.2 && Math.sign(before) !== Math.sign(tot) ? 'تعادل جزء من شحنة الكشّاف الأصلية مع الشحنة المختلفة على الساق، فانطبقت الورقتان أولاً ثم انفرجتا من جديد.' : 'لمست الساق الكرة المعدنية، فانفرجت الورقتان. <b>أبعد الساق</b> الآن، وراقب الورقتين.'); }
+            else if (Math.abs(before) > 0.2) status('تعادلت الشحنتان، فانطبقت الورقتان.');
+            else if (Math.abs(tot) <= 0.1) status('هذه الساق غير مشحونة، فلا تتحرك ورقتا الكشّاف. ادلكها أولاً.');
           }
           S.touching = touch;
           const ind = touch ? 0 : S.q * Math.min(0.25, Math.pow(0.02 / Math.max(0.014, db), 3)) * 0.4;     // 感应：比接触后小得多
           const leafQ = S.Qe + ind;
           const target = Math.min(0.85, 0.5 * Math.sqrt(Math.max(0, Math.abs(leafQ) - 0.02)));
           for (const l of leaves) l.rotation.z += (l.userData.s * target - l.rotation.z) * Math.min(1, dt * 6);
-          W?.out.set('e', S.hideLeaf ? '看验电器下面的金属箔' : target < 0.05 ? '合拢' : `张开（约 ${Math.round((target * 2 * 180) / Math.PI)}°）`);
+          W?.out.set('e', S.hideLeaf ? 'انظر إلى الورقتين أسفل الكشّاف' : target < 0.05 ? 'منطبقتان' : `منفرجتان (نحو \u2066${Math.round((target * 2 * 180) / Math.PI)}°\u2069)`);
           if (Math.abs(S.Qe) < 0.05 && target > 0.08 && !touch) S.sawNear = true;         // 只靠近、没碰：也会张开一点（感应）
           // 碰过球、把棒拿开以后，让学生自己说箔片怎样
           if (S.askAway && db > 0.05 && Math.abs(S.Qe) > 0.2) { S.askAway = false; W?.ask(); }
@@ -309,8 +309,8 @@ export default {
           ballMarks.show(touch ? 0 : -ind * 0.8 + S.Qe * 0.3, bp.clone().add(new THREE.Vector3(-0.006, 0.006, 0)), bp.clone().add(new THREE.Vector3(0.006, 0.006, 0)), new THREE.Vector3(0, 0.004, 0.006));
           leaves.forEach((l, i) => { const a = l.rotation.z; leafMarks[i].show(leafQ * 0.5, lb.clone().add(new THREE.Vector3(Math.sin(a) * 0.01, -Math.cos(a) * 0.01, 0.004)), lb.clone().add(new THREE.Vector3(Math.sin(a) * 0.024, -Math.cos(a) * 0.024, 0.004)), new THREE.Vector3(l.userData.s * 0.004, 0, 0)); });
           // 提示：带了电、棒尖离哪个近就提示哪个
-          if (Math.abs(S.q) > 0.4 && db < 0.09 && db > 0.03 && db < S.nearH) hint('碰这里（金属球）', PE.x, H + 0.03, 0);
-          else if (Math.abs(S.q) > 0.4 && S.nearH < 0.1 && S.nearH > 0.05) hint('棒尖靠近这一端', PH.x + 0.05, H + 0.03, 0);
+          if (Math.abs(S.q) > 0.4 && db < 0.09 && db > 0.03 && db < S.nearH) hint('المس هنا (الكرة المعدنية)', PE.x, H + 0.03, 0);
+          else if (Math.abs(S.q) > 0.4 && S.nearH < 0.1 && S.nearH > 0.05) hint('قرّب رأس الساق من هذا الطرف', PH.x + 0.05, H + 0.03, 0);
           else hint('');
         }
         // 火花、手指

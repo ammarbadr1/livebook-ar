@@ -12,20 +12,20 @@ import { table, chart, note, h, buttons } from './kit/ui.js';
 const mean = (values) => values.reduce((sum, n) => sum + n, 0) / values.length;
 export default {
   id: 'resistivity',
-  fig: '图11.3-7',
-  title: '金属丝电阻率的测量',
-  stampText: '测量',
+  fig: '',
+  title: 'قياس المقاومية لسلك معدني',
+  stampText: 'قياس',
   predict: {
-    q: '金属丝两端各伸出接线柱一小截。计算电阻率时，应取哪段长度？',
-    options: ['两个接线点之间', '从一个丝头到另一个丝头', '接线柱外的两截'],
+    q: 'يبرز من طرفي السلك المعدني جزء صغير خارج كل مربط. عند حساب المقاومية، أي طول يجب أن نأخذ؟',
+    options: ['ما بين نقطتي الوصل', 'من أحد طرفي السلك إلى الطرف الآخر', 'الجزأين الخارجين عن المربطين'],
     answer: 0,
-    hint: '看电流由哪里流入，又由哪里流出。',
+    hint: 'انظر من أين يدخل التيار، ومن أين يخرج.',
   },
   conclusion: {
     page: 69, rect: [63.77, 412.21, 378.8, 530.94],
-    quote: '可以用图 11.3-7的实验电路做此实验。取一段金属电阻丝连接到实验电路中，只要测出电阻丝的电阻R、长度l和直径d……就可以计算出该电阻丝所用材料的电阻率……',
-    why: '在温度基本不变、金属丝粗细均匀时，U–I 图线的斜率给出电阻 R。用接线点间的平均长度 l 和三个位置的平均直径 d，按 ρ = πd²R/(4l) 计算。电压表跨接金属丝，电流表包含很小的电压表电流。',
-    src: '课本第 65 页 · 第十一章 第3节 实验：导体电阻率的测量',
+    quote: 'يمكن إجراء هذه التجربة بالدارة التجريبية. نأخذ جزءاً من سلك مقاومة معدني ونصله بالدارة، فيكفي أن نقيس مقاومة السلك R وطوله l وقطره d… لنحسب المقاومية للمادة المصنوع منها السلك…',
+    why: 'عندما تبقى درجة الحرارة ثابتة تقريباً ويكون السلك المعدني منتظم السماكة، يعطي ميل المخطط \u2066U–I\u2069 المقاومة R. ونستعمل متوسط الطول بين نقطتي الوصل l، ومتوسط القطر في ثلاثة مواضع d، فنحسب \u2066ρ = πd²R/(4l)\u2069. ومقياس الفولت موصول بين طرفي السلك، ومقياس الأمبير يتضمن تيار مقياس الفولت الصغير جداً.',
+    src: 'تجارب إضافية · الكهرباء',
   },
   create(ctx) {
     const { circuit, sw, divider, sample, ammeter, voltmeter, fixed, leads } = resistivityBench();
@@ -50,11 +50,11 @@ export default {
       group,
       back: leave,
       steps: [
-        { id: 'first', title: '选量具测尺寸', todo: '量两柱间距与丝径。先拿适合其中一项的量具。', target: () => aim },
-        { id: 'both', title: '测另一种尺寸', todo: '留下长度和直径两组测量记录。', target: () => aim },
-        { id: 'circuit', title: '接表调压', todo: '按图接入电流表和电压表，从零输出开始。', target: () => aim },
-        { id: 'points', title: '读 U、I', todo: '调节分压滑片，读取多组 U、I。', target: () => aim },
-        { id: 'rho', title: '计算电阻率', todo: '断电，读图求电阻，再用实测尺寸计算电阻率。', target: () => aim },
+        { id: 'first', title: 'اختر أداة القياس وقِس الأبعاد', todo: 'قِس المسافة بين المربطين وقطر السلك. خذ أولاً الأداة المناسبة لأحدهما.', target: () => aim },
+        { id: 'both', title: 'قِس البعد الآخر', todo: 'اترك سجلين للطول والقطر.', target: () => aim },
+        { id: 'circuit', title: 'صِل المقياسين واضبط التوتر', todo: 'صِل مقياس الأمبير ومقياس الفولت بحسب المخطط، وابدأ من خرج صفري.', target: () => aim },
+        { id: 'points', title: 'اقرأ U وI', todo: 'اضبط زالقة مقسّم التوتر، واقرأ عدة مجموعات من U وI.', target: () => aim },
+        { id: 'rho', title: 'احسب المقاومية', todo: 'اقطع التيار، واحسب المقاومة من المخطط، ثم احسب المقاومية بالأبعاد المقيسة.', target: () => aim },
       ],
     });
     const say = (s, obj = null) => {
@@ -74,7 +74,7 @@ export default {
         e.preventDefault();
         onReading?.(readingInput.valueAsNumber);
       },
-    }, h('label', {}, readingLabel, ' ', readingInput), h('button', { class: 'go', type: 'submit' }, '提交读数'));
+    }, h('label', {}, readingLabel, ' ', readingInput), h('button', { class: 'go', type: 'submit' }, 'سلّم القراءة'));
     const nearCtx = {
       look(target, dir, dist) {
         bar.near(true);
@@ -109,12 +109,12 @@ export default {
         lengthLog.el.hidden = false;
         lengthLog.add([String(a), String(b), String(b - a)]);
         say(
-          '本次有效长度 ' +
+          'الطول الفعال هذه المرة ⁦' +
             (b - a) +
-            ' mm。' +
+            ' mm\u2069.' +
             (lengths.length === 1
-              ? '把尺沿丝挪动半厘米以上，再读两端。'
-              : '把直尺放回台前。两柱间距超过了测微器的 25 mm 量程。'),
+              ? 'انقل المسطرة على امتداد السلك أكثر من نصف سنتيمتر، ثم اقرأ الطرفين.'
+              : 'أعِد المسطرة إلى مقدمة الطاولة. فالمسافة بين المربطين تتجاوز مجال الميكرومتر \u206625 mm\u2069.'),
           length.grip,
         );
       },
@@ -126,12 +126,12 @@ export default {
         diameterLog.el.hidden = false;
         diameterLog.add([String(Math.round((x - sample.terminals.a[0]) * 1000)), d.toFixed(3)]);
         say(
-          '距左接线点 ' +
+          'على بعد ⁦' +
             Math.round((x - sample.terminals.a[0]) * 1000) +
-            ' mm 处读到 ' +
+            ' mm⁩ من نقطة الوصل اليسرى قُرئ ⁦' +
             d.toFixed(3) +
-            ' mm。' +
-            (diameters.length < 3 ? '张开测面，提起尺架换一处再测。' : '张开测面，将尺架提离金属丝放回台前。'),
+            ' mm\u2069.' +
+            (diameters.length < 3 ? 'افتح سطحي القياس، وارفع الحامل وقِس في موضع آخر.' : 'افتح سطحي القياس، وارفع الحامل عن السلك وأعِده إلى مقدمة الطاولة.'),
         );
       },
     });
@@ -149,9 +149,9 @@ export default {
     }
     function guide() {
       const stage = phase();
-      if (!stage) return say('要量两接线点间距和细丝直径。台前直尺每小格 1 mm，测微器量程 25 mm。选一把先测。');
+      if (!stage) return say('يجب قياس المسافة بين نقطتي الوصل وقطر السلك الرفيع. كل قسم صغير في المسطرة المستقيمة أمام الطاولة \u20661 mm\u2069، ومجال الميكرومتر \u206625 mm\u2069. اختر أداة وابدأ القياس.');
       if (stage === 'length') {
-        if (lengths.length >= 2) say('两次长度已读。把直尺往台前拖开，腾出金属丝。', length.grip);
+        if (lengths.length >= 2) say('قُرئ الطول مرتين. اسحب المسطرة نحو مقدمة الطاولة، لتحرّر السلك المعدني.', length.grip);
         else length.guide();
       } else if (stage === 'diameter') diameter.guide();
       else guideElectrical();
@@ -165,34 +165,34 @@ export default {
     function guideElectrical() {
       const { missing, extra } = topology();
       if (extra || missing) {
-        if (sw.closed) return say('接线还需调整。先断开开关，再改接。', sw.group);
-        if (extra) return say('有导线旁路了器材或接到了另一量程。点多余的导线拆下。');
+        if (sw.closed) return say('الوصل يحتاج إلى تعديل. افتح القاطعة أولاً، ثم غيّر الوصل.', sw.group);
+        if (extra) return say('أحد الأسلاك يتجاوز أداة أو موصول بمجال آخر. انقر على السلك الزائد لتنزعه.');
         const i = leads.indexOf(missing),
           post = bench.posts.find((p) => p.id === missing[0]);
         return say(
           [
-            '从金属丝右柱拖线到电流表 0.6 A 柱，使电流表串入支路。',
-            '把金属丝左柱接电压表 3 V 柱。',
-            '把金属丝右柱接电压表黑柱，使它跨在被测段两端。',
+            'اسحب سلكاً من المربط الأيمن للسلك المعدني إلى مربط \u20660.6 A\u2069 في مقياس الأمبير، ليصبح مقياس الأمبير على التسلسل في الفرع.',
+            'صِل المربط الأيسر للسلك المعدني بمربط \u20663 V\u2069 في مقياس الفولت.',
+            'صِل المربط الأيمن للسلك المعدني بالمربط الأسود لمقياس الفولت، ليمتد بين طرفي الجزء المقيس.',
           ][i],
           post?.ring,
         );
       }
       if (!sw.closed) {
-        if (bar.has('points')) return say('已断电。展开笔记本，用 U–I 图和实测尺寸计算电阻率。');
-        if (divider.pos > 0.025) return say('先将滑片拖到最左端，使被测丝两端的起始电压接近零。', divider.slider);
-        return say('两表已接好。点开关合闸，从零输出开始。', sw.group);
+        if (bar.has('points')) return say('قُطع التيار. افتح الدفتر، واحسب المقاومية بالمخطط \u2066U–I\u2069 والأبعاد المقيسة.');
+        if (divider.pos > 0.025) return say('اسحب الزالقة أولاً إلى أقصى اليسار، ليكون التوتر الابتدائي بين طرفي السلك المقيس قريباً من الصفر.', divider.slider);
+        return say('وُصل المقياسان. انقر على القاطعة لتغلقها، وابدأ من خرج صفري.', sw.group);
       }
       if (!bar.has('circuit')) {
-        if (divider.pos > 0.025) return say('先断电，将滑片移回最左端再合闸。', sw.group);
+        if (divider.pos > 0.025) return say('اقطع التيار أولاً، وأعِد الزالقة إلى أقصى اليسار ثم أغلق.', sw.group);
         bar.done('circuit');
       }
       if (ammeter.over || voltmeter.over || ammeter.reverse || voltmeter.reverse)
-        return say('表针超量程或反偏。先断电检查。', sw.group);
-      if (bar.has('points')) return say('已记下四组不同读数。断开开关，到笔记本读图。', sw.group);
-      if (lowReading()) return say('指针偏转不足一小格。把滑片向右移，等两块表都看得清再读。', divider.slider);
+        return say('تجاوز المؤشر المجال أو انحرف بالاتجاه المعاكس. اقطع التيار أولاً وتحقق.', sw.group);
+      if (bar.has('points')) return say('سُجّلت أربع مجموعات مختلفة من القراءات. افتح القاطعة، واقرأ المخطط في الدفتر.', sw.group);
+      if (lowReading()) return say('انحراف المؤشر أقل من قسم صغير. حرّك الزالقة نحو اليمين، وانتظر حتى يتضح المقياسان ثم اقرأ.', divider.slider);
       say(
-        current === null ? '点电流表近看，估读指针的位置。' : '保持滑片不动，点电压表读同一组电压。',
+        current === null ? 'انقر على مقياس الأمبير لتقترب، وقدّر موضع المؤشر.' : 'أبقِ الزالقة ثابتة، وانقر على مقياس الفولت لتقرأ توتر المجموعة نفسها.',
         current === null ? ammeter.group : voltmeter.group,
       );
     }
@@ -224,19 +224,19 @@ export default {
           return true;
         }
         if (part === voltmeter && current === null) {
-          say('先读电流表，让两个读数来自同一滑片位置。', ammeter.group);
+          say('اقرأ مقياس الأمبير أولاً، لتكون القراءتان من موضع الزالقة نفسه.', ammeter.group);
           return true;
         }
         meter = part;
         const p = group.worldToLocal(part.dial.getWorldPosition(new THREE.Vector3()));
         nearCtx.look(p.toArray(), [0, 0.01, 1], 0.13);
         const isCurrent = part === ammeter;
-        say(isCurrent ? '电流表每小格 0.02 A，估读到 0.001 A。' : '电压表每小格 0.1 V，估读到 0.01 V。');
-        nearCtx.ask(isCurrent ? '电流 I / A' : '电压 U / V', value => {
+        say(isCurrent ? 'كل قسم صغير في مقياس الأمبير \u20660.02 A\u2069، وقدّر حتى \u20660.001 A\u2069.' : 'كل قسم صغير في مقياس الفولت \u20660.1 V\u2069، وقدّر حتى \u20660.01 V\u2069.');
+        nearCtx.ask(isCurrent ? 'شدة التيار \u2066I / A\u2069' : 'التوتر \u2066U / V\u2069', value => {
           const digits = isCurrent ? 3 : 2;
           if (!Number.isFinite(value) || Number(value.toFixed(digits)) !== value ||
               Math.abs(value - part.value) > 0.25 * part.range / 30) {
-            return say('先按所接量程读刻度，再估计指针在相邻刻线之间的位置。');
+            return say('اقرأ التدريج أولاً بحسب المجال الموصول، ثم قدّر موضع المؤشر بين خطين متجاورين.');
           }
           leave();
           recordMeter(part, value);
@@ -254,7 +254,7 @@ export default {
       const i = current;
       current = null;
       if (points.some((p) => p[0] === i)) {
-        say('这个电流已经记过。移动滑片再测。', divider.slider);
+        say('سُجّلت شدة التيار هذه من قبل. حرّك الزالقة ثم قِس.', divider.slider);
         return;
       }
       points.push([i, value]);
@@ -270,26 +270,26 @@ export default {
       }
       plot.draw();
       say(
-        '已读 ' +
+        'قُرئ ⁦' +
           i.toFixed(3) +
-          ' A、' +
+          ' A، ' +
           value.toFixed(2) +
-          ' V。' +
-          (bar.has('points') ? '断开开关，展开笔记本读图。' : '移动滑片，换一组相隔较远的读数。'),
+          ' V\u2069.' +
+          (bar.has('points') ? 'افتح القاطعة، واقرأ المخطط في الدفتر.' : 'حرّك الزالقة، وخذ مجموعة قراءات متباعدة.'),
         bar.has('points') ? sw.group : divider.slider,
       );
     }
     const slope = () => points.reduce((s, [i, u]) => s + i * u, 0) / points.reduce((s, [i]) => s + i * i, 0);
     function accept() {
-      if (sw.closed || !bar.has('points')) return say('先断电，保留自己的测量数据再计算。', sw.group);
+      if (sw.closed || !bar.has('points')) return say('اقطع التيار أولاً، واحتفظ ببيانات قياسك ثم احسب.', sw.group);
       const [R, rho] = inputs.map((el) => el.valueAsNumber);
       if (!Number.isFinite(R) || Math.abs(R / slope() - 1) > 0.06)
-        return say('在 U–I 直线上取相距较远的两点，用电压差除以电流差。');
+        return say('خذ على المستقيم \u2066U–I\u2069 نقطتين متباعدتين، واقسم فرق التوتر على فرق شدة التيار.');
       const value = (R * Math.PI * (mean(diameters) * 1e-3) ** 2) / (4 * mean(lengths) * 1e-3);
       if (!Number.isFinite(rho) || Math.abs(rho / (value * 1e6) - 1) > 0.045)
-        return say('用平均直径算圆截面积，除以平均有效长度。注意单位换算。');
+        return say('احسب مساحة المقطع الدائري من متوسط القطر، واقسمها على متوسط الطول الفعال. وانتبه إلى تحويل الوحدات.');
       bar.done('rho');
-      say('根据本组读数，R ≈ ' + R.toFixed(2) + ' Ω，ρ ≈ ' + rho.toFixed(2) + ' × 10⁻⁶ Ω·m。');
+      say('بحسب قراءات هذه المجموعة، ⁦R ≈ ' + R.toFixed(2) + ' Ω، ρ ≈ ' + rho.toFixed(2) + ' × 10⁻⁶ Ω·m\u2069.');
     }
     function reset() {
       leave();
@@ -323,7 +323,7 @@ export default {
           enter();
           if (sw.closed && (bench.drag?.from || bench.drag?.wire)) {
             bench.drag = null;
-            say('先断电，再改接导线。', sw.group);
+            say('اقطع التيار أولاً، ثم غيّر وصل الأسلاك.', sw.group);
           }
           return true;
         }
@@ -397,8 +397,8 @@ export default {
         ui = panel;
         bar.attach(ui);
         ui.controls.append(readingForm);
-        lengthLog = table(['左端 / mm', '右端 / mm', '有效长度 / mm']);
-        diameterLog = table(['距左柱 / mm', '实测直径 / mm']);
+        lengthLog = table(['الطرف الأيسر \u2066/ mm\u2069', 'الطرف الأيمن \u2066/ mm\u2069', 'الطول الفعال \u2066/ mm\u2069']);
+        diameterLog = table(['البعد عن المربط الأيسر \u2066/ mm\u2069', 'القطر المقيس \u2066/ mm\u2069']);
         viLog = table(['I / A', 'U / V']);
         plot = chart({
           x: { label: 'I / A', min: 0, max: 0.6 },
@@ -407,23 +407,23 @@ export default {
             { points, dots: true, line: false },
             { points: line, color: '#a95332' },
           ],
-          legend: '圆点来自两表实读。直线按通过原点拟合，斜率为被测段电阻的估计值。',
+          legend: 'النقاط من قراءات المقياسين الفعلية. والمستقيم موافق يمر بالمبدأ، وميله تقدير لمقاومة الجزء المقيس.',
         });
-        inputs = ['电阻 R / Ω', '电阻率 / (10⁻⁶ Ω·m)'].map((s) =>
+        inputs = ['المقاومة \u2066R / Ω\u2069', 'المقاومية \u2066/ (10⁻⁶ Ω·m)\u2069'].map((s) =>
           h('input', { type: 'number', step: 'any', 'aria-label': s, style: 'width:6em' }),
         );
         report = h(
           'div',
           {},
-          note('从拟合直线求 R。取表中长度和直径的平均值，代入 ρ = πd²R/(4l)。'),
+          note('احسب R من المستقيم الموافق. وخذ متوسطي الطول والقطر في الجدول، وعوّض في \u2066ρ = πd²R/(4l)\u2069.'),
           ...inputs.map((el, i) => h('label', {}, el.getAttribute('aria-label') + ' ', el)),
-          buttons([{ text: '核对测量结果', onClick: accept }]).el,
+          buttons([{ text: 'تحقق من نتيجة القياس', onClick: accept }]).el,
         );
         for (const el of [lengthLog.el, diameterLog.el, viLog.el, plot.el, report]) el.hidden = true;
         ui.data.append(lengthLog.el, diameterLog.el, viLog.el, plot.el, report);
         ui.notes.append(
-          note('先在断电状态测尺寸。图中分压器的两个固定端已跨接电源，从滑片取出可变电压。'),
-          buttons([{ text: '全部重做', onClick: reset }]).el,
+          note('قِس الأبعاد أولاً والتيار مقطوع. والطرفان الثابتان لمقسّم التوتر في المخطط موصولان بالمولّد، ونأخذ توتراً متغيراً من الزالقة.'),
+          buttons([{ text: 'أعِد كل شيء', onClick: reset }]).el,
         );
         guide();
       },

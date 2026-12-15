@@ -154,7 +154,7 @@ export function doubleSlitRig() {
     block(filter, 0, -0.023, 0, 0.006, 0.007, 0.05, 0x45545b);
     cards.push(filter);
   }
-  const labels = ['单缝', '0.36 mm', '0.18 mm', '红滤光片', '蓝滤光片'];
+  const labels = ['شق واحد', '0.36 mm', '0.18 mm', 'مرشّح أحمر', 'مرشّح أزرق'];
   const homes = cards.map((card, i) => {
     const x = -0.435 + i * 0.18, z = 0.16;
     block(group, x, 0.011, z, 0.053, 0.022, 0.068, 0xae9875);
@@ -188,7 +188,7 @@ export function drawAlignment(canvas, scope, single, double, narrow) {
   g.font = '15px sans-serif';
   g.fillStyle = '#453f37';
   if (!single) {
-    g.fillText('毛玻璃屏', 37, 59);
+    g.fillText('حاجز زجاجي مصنفر', 37, 59);
     g.translate(185, 56);
     g.beginPath(); g.arc(0, 0, 47, 0, 2 * Math.PI); g.fill(); g.clip();
     g.drawImage(scope.screen.material.map.canvas, -45, -45, 90, 90);
@@ -196,7 +196,7 @@ export function drawAlignment(canvas, scope, single, double, narrow) {
     g.beginPath(); g.moveTo(-45, 0); g.lineTo(45, 0);
     g.moveTo(0, -45); g.lineTo(0, 45); g.stroke();
   } else {
-    const seats = [[77, 48, true, '单缝'], [192, 63, double, '双缝']];
+    const seats = [[77, 48, true, 'شق واحد'], [192, 63, double, 'شقان']];
     for (const [x, y, loaded, label] of seats) {
       g.save();
       g.translate(x, y);
@@ -205,7 +205,7 @@ export function drawAlignment(canvas, scope, single, double, narrow) {
         g.fillStyle = '#46545c'; g.fillRect(-21, -24, 42, 48);
         g.fillStyle = '#fff3d2';
         const gap = narrow ? 3 : 5;
-        for (const z of label === '单缝' ? [0] : [-gap, gap]) g.fillRect(z - 1.3, -16, 2.6, 32);
+        for (const z of label === 'شق واحد' ? [0] : [-gap, gap]) g.fillRect(z - 1.3, -16, 2.6, 32);
       }
       g.fillStyle = '#78858a'; g.fillRect(-24, 21, 48, 6);
       g.restore();
@@ -215,8 +215,8 @@ export function drawAlignment(canvas, scope, single, double, narrow) {
     }
     g.setLineDash([4, 3]); g.strokeStyle = '#ba7848'; g.lineWidth = 1.5;
     g.beginPath(); g.moveTo(18, 48 - 59 * 15 / 115); g.lineTo(263, 48 + 186 * 15 / 115); g.stroke();
-    g.fillStyle = '#765134'; g.textAlign = 'left'; g.fillText('筒轴', 261, 78);
-    g.font = '12px sans-serif'; g.fillText('缝片对正示意', 14, 106);
+    g.fillStyle = '#765134'; g.textAlign = 'left'; g.fillText('محور الأنبوب', 261, 78);
+    g.font = '12px sans-serif'; g.fillText('تصويب صفيحة الشق (توضيحي)', 14, 106);
   }
   g.restore();
 }

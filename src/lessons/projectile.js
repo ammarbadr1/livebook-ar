@@ -18,19 +18,19 @@ const degrees = (pull) => Math.round((pull * 180) / Math.PI);
 
 export default {
   id: 'projectile',
-  fig: '图5.3-2',
-  title: '研究平抛运动的竖直分运动',
-  stampText: '探究',
+  fig: '',
+  title: 'دراسة المركّبة الشاقولية للقذف الأفقي',
+  stampText: 'استقصاء',
   predict: {
-    q: '同一高度同时出发，A 球被水平击出，B 球由静止下落。你预计哪个先落地？',
-    options: ['A 先', '同时', 'B 先'],
+    q: 'من الارتفاع نفسه وفي اللحظة نفسها، تُضرب الكرة A أفقياً، وتسقط الكرة B من السكون. أيهما تتوقع أن تصل إلى الأرض أولاً؟',
+    options: ['A أولاً', 'معاً', 'B أولاً'],
     answer: 1,
   },
   conclusion: {
     page: 20, rect: [217.0, 411.81, 531.07, 514.0],
-    quote: '物体在 y 方向的分运动是从静止开始、加速度为 g 的匀加速运动，vy＝gt。',
-    why: '以抛出点为原点，取竖直向下为 y 轴正方向。忽略空气阻力，A 和 B 的初始竖直速度都是零，竖直加速度都是 g。平抛运动的竖直分运动是自由落体运动。',
-    src: '课本第 16 页 · 第五章 第4节 抛体运动的规律',
+    quote: 'المركّبة y لحركة الجسم حركة متسارعة بانتظام تبدأ من السكون، تسارعها g، و\u2066v<sub>y</sub> = gt\u2069.',
+    why: 'نتخذ نقطة القذف مبدأً، والاتجاه الشاقولي نحو الأسفل اتجاهاً موجباً للمحور y. وبإهمال مقاومة الهواء، تكون السرعة الشاقولية الابتدائية لـ A ولـ B صفراً، والتسارع الشاقولي لكل منهما g. فالمركّبة الشاقولية للقذف الأفقي سقوط حر.',
+    src: 'تجارب إضافية · الميكانيك',
   },
   create(ctx) {
     const root = new THREE.Group();
@@ -118,9 +118,9 @@ export default {
     const cm = (h) => Math.round(h * 100);
     const rad = THREE.MathUtils.degToRad;
     const startX = (i) => ORIGIN + (i ? -0.024 : 0.022);
-    const rows = table(['轮次', '高度 / cm', '拉锤角度', '落地先后']);
-    const slowCaption = '四分之一速慢放，两球从同一高度同时出发。';
-    const firstGuide = '向左拉开锤头再松手，看水平飞出的 A 和自由下落的 B 谁先落地。';
+    const rows = table(['الجولة', 'الارتفاع \u2066/ cm\u2069', 'زاوية سحب المطرقة', 'ترتيب الوصول إلى الأرض']);
+    const slowCaption = 'عرض بطيء بربع السرعة، والكرتان تنطلقان معاً من الارتفاع نفسه.';
+    const firstGuide = 'اسحب رأس المطرقة نحو اليسار ثم أفلته، وانظر أي الكرتين تصل إلى الأرض أولاً: A الطائرة أفقياً أم B الساقطة سقوطاً حراً.';
     const trials = [];
     const reference = () => trials[trials.length - 1];
     let ui, height, phase, angle, elapsed, trial, replay, result;
@@ -132,23 +132,23 @@ export default {
       return head;
     }
     const bar = lessonBar({ ...ctx, group, steps: [
-      { id: 'drop', title: '比较落地先后', todo: firstGuide, target },
-      { id: 'height', title: '只改高度', todo: '上下拖夹头换一个高度，再把锤头拉到红线松手，保持上一轮的力度。', target },
-      { id: 'speed', title: '只改力度', todo: '保持高度，比红线多拉或少拉一段再松手，比较落地先后。', target },
+      { id: 'drop', title: 'قارن ترتيب الوصول', todo: firstGuide, target },
+      { id: 'height', title: 'غيّر الارتفاع فقط', todo: 'اسحب الملقط للأعلى وللأسفل لتغيّر الارتفاع، ثم اسحب رأس المطرقة إلى الخط الأحمر وأفلته، لتبقى قوة الضرب كما في الجولة السابقة.', target },
+      { id: 'speed', title: 'غيّر قوة الضرب فقط', todo: 'أبقِ الارتفاع، واسحب أكثر من الخط الأحمر أو أقل ثم أفلت، وقارن ترتيب الوصول.', target },
     ] });
     const actions = buttons([
-      { text: '慢放回看', ghost: true, onClick: review },
-      { text: '全部重做', ghost: true, onClick: reset },
+      { text: 'عرض بطيء للمراجعة', ghost: true, onClick: review },
+      { text: 'أعِد كل شيء', ghost: true, onClick: reset },
     ]);
     const replayButton = actions.btns[0];
     const canSet = () => phase === 'ready' || phase === 'landed';
     const hint = (enabled, words) => () => ui?.step === 1 && enabled() ? words : '';
     function guide() {
-      if (bar.finished) return bar.say('两次改变条件，两球都同时落地。可以掀开课本结论，或继续试。');
+      if (bar.finished) return bar.say('غيّرت الشروط مرتين، ووصلت الكرتان إلى الأرض معاً في كل مرة. يمكنك كشف استنتاج الكتاب، أو متابعة التجربة.');
       if (bar.current === 'height' && height !== reference().h)
-        return bar.say('高度已改变。把锤头中心拉到红线再松手，用上一轮的力度比较。');
+        return bar.say('تغيّر الارتفاع. اسحب مركز رأس المطرقة إلى الخط الأحمر ثم أفلته، لتقارن بقوة الجولة السابقة.');
       if (bar.current === 'speed' && height !== reference().h)
-        return bar.say('上下拖夹头，回到 ' + cm(reference().h) + ' cm，再单独改变力度。');
+        return bar.say('اسحب الملقط للأعلى وللأسفل، لتعود إلى ⁦' + cm(reference().h) + ' cm⁩، ثم غيّر قوة الضرب وحدها.');
       bar.say(null);
     }
     function prepare() {
@@ -177,7 +177,7 @@ export default {
       rows.clear();
       bar.undo('drop', 'height', 'speed');
       ui?.relock();
-      ui?.status('两球在同一高度的托座上。');
+      ui?.status('الكرتان على الحاملين عند الارتفاع نفسه.');
       prepare();
       hideTip();
       if (ui) ctx.reframe();
@@ -200,25 +200,25 @@ export default {
         const repeated = trials.find(t => t.h === height && t.angle === angle);
         trial.round = trials.length + 1;
         trials.push(trial);
-        rows.add([String(trial.round), String(cm(height)), angle + '°', '同时']);
+        rows.add([String(trial.round), String(cm(height)), angle + '°', 'معاً']);
         if (trial.round === 1) {
-          result = 'A 沿曲线飞出，B 竖直下落。两球同时碰到承接板。';
+          result = 'طارت A على مسار منحنٍ، وسقطت B شاقولياً. ولمست الكرتان لوح الاستقبال معاً.';
           bar.done('drop');
         } else if (samePull || sameHeight) {
           const comparisons = [];
           if (samePull) {
-            const observation = height > samePull.h ? '放得更高，两球下落用时都更长。' : '放得更低，两球下落用时都更短。';
-            comparisons.push(`与第 ${samePull.round} 轮力度相同，这次${observation}`);
+            const observation = height > samePull.h ? 'وُضعتا أعلى، فطال زمن سقوط الكرتين كلتيهما.' : 'وُضعتا أخفض، فقصر زمن سقوط الكرتين كلتيهما.';
+            comparisons.push(`بقوة الجولة ${samePull.round} نفسها، هذه المرة: ${observation}`);
             bar.done('height');
           }
           if (sameHeight) {
-            const observation = angle > sameHeight.angle ? '击打更重，A 飞得更远。' : '击打更轻，A 飞得更近。';
-            comparisons.push(`与第 ${sameHeight.round} 轮高度相同，这次${observation}`);
+            const observation = angle > sameHeight.angle ? 'الضربة أقوى، فطارت A أبعد.' : 'الضربة أضعف، فطارت A أقرب.';
+            comparisons.push(`بارتفاع الجولة ${sameHeight.round} نفسه، هذه المرة: ${observation}`);
             bar.done('speed');
           }
-          result = comparisons.join('') + '两球仍同时落地。';
+          result = comparisons.join('') + 'ما زالت الكرتان تصلان إلى الأرض معاً.';
         } else {
-          result = repeated ? `与第 ${repeated.round} 轮的高度和力度都相同，两球仍同时落地。` : '两球同时落地。高度和力度一起变了，无法单独比较其中一个条件。';
+          result = repeated ? `بارتفاع الجولة ${repeated.round} وقوتها نفسيهما، ما زالت الكرتان تصلان إلى الأرض معاً.` : 'وصلت الكرتان إلى الأرض معاً. لكن الارتفاع والقوة تغيّرا معاً، فلا يمكن مقارنة أحد الشرطين وحده.';
         }
       }
       showReference();
@@ -244,7 +244,7 @@ export default {
       });
       indexMark.visible = false;
       ui.status(slowCaption);
-      bar.say('看两球各自走过的路，再看它们碰板的瞬间。');
+      bar.say('انظر إلى المسار الذي قطعته كل كرة، ثم إلى لحظة لمسهما اللوح.');
       sfx.clink({ freq: 1100 });
     }
     const landed = () => phase === 'landed';
@@ -256,7 +256,7 @@ export default {
     const drags = [
       {
         obj: head, plane: 'xy', keepOffset: true, enabled: canSet,
-        hint: hint(canSet, '向左拖：拉开锤头'),
+        hint: hint(canSet, 'اسحب نحو اليسار: اسحب رأس المطرقة'),
         onStart() { enter(); },
         onDrag(p) {
           if (phase === 'landed') prepare();
@@ -267,7 +267,7 @@ export default {
           const aligned = ref && pull >= rad(16) && Math.abs(degrees(pull) - ref.angle) <= 3;
           angle = aligned ? ref.angle : degrees(pull);
           hammer.rotation.z = aligned ? -rad(angle) : -pull;
-          ui.status(aligned ? '锤头已对准红线，松手时力度相同。' : '锤头拉开约 ' + angle + '°。');
+          ui.status(aligned ? 'رأس المطرقة مصوّب نحو الخط الأحمر، فتكون القوة نفسها عند الإفلات.' : 'سُحب رأس المطرقة نحو ⁦' + angle + '°\u2069.');
         },
         onEnd(moved) {
           if (!moved && phase === 'landed') { guide(); return; }
@@ -275,7 +275,7 @@ export default {
             angle = -hammer.rotation.z * 180 / Math.PI;
             elapsed = 0;
             phase = 'returning';
-            ui.status('锤头没有拉开到能击动弹片的位置，两球留在托座上。');
+            ui.status('لم يُسحب رأس المطرقة إلى موضع يستطيع فيه تحريك الصفيحة النابضية، فبقيت الكرتان على الحاملين.');
             return;
           }
           trial = { h: height, angle, end: Math.sqrt(2 * height / G), v: launchSpeed(rad(angle)) };
@@ -287,12 +287,12 @@ export default {
       },
       {
         obj: collar, plane: 'xy', offset: -0.11, keepOffset: true, enabled: canSet,
-        hint: hint(canSet, '上下拖：调释放高度'),
+        hint: hint(canSet, 'اسحب للأعلى وللأسفل: اضبط ارتفاع الإفلات'),
         onStart: enter,
         onDrag(p) {
           height = Math.round(clamp(p.y - 0.082 - FLOOR - R, 0.22, 0.44) * 100) / 100;
           prepare();
-          ui.status('两球球底距承接板 ' + cm(height) + ' cm。');
+          ui.status('بعد أسفل الكرتين عن لوح الاستقبال ⁦' + cm(height) + ' cm\u2069.');
           guide();
         },
       },
@@ -302,7 +302,7 @@ export default {
     const canvas = document.getElementById('c');
     canvas.addEventListener('pointerleave', hideTip);
     const pointer = draggable(group, drags, { tip,
-      taps: [{ obj: mat, enabled: landed, hint: hint(landed, '点一下：慢放本轮'), onTap: review }],
+      taps: [{ obj: mat, enabled: landed, hint: hint(landed, 'انقر: اعرض هذه الجولة ببطء'), onTap: review }],
     });
     reset();
 
@@ -321,12 +321,12 @@ export default {
       mount(panel) {
         ui = panel;
         bar.attach({ need() {}, unlock() { ui.unlock(); ui.need(''); } });
-        ui.status('两球在同一高度的托座上。');
+        ui.status('الكرتان على الحاملين عند الارتفاع نفسه.');
         ui.controls.append(actions.el);
         const source = ui.el.querySelector('.answer .src');
         Object.assign(source.style, { minHeight: '62px', paddingRight: '82px' });
-        ui.data.previousElementSibling.textContent = '观察记录';
-        ui.data.append(rows.el, note('每隔相同时间，各留一个圆点，标出两球当时的位置（示意）。'));
+        ui.data.previousElementSibling.textContent = 'سجل الرصد';
+        ui.data.append(rows.el, note('في كل فترة زمنية متساوية تُترك نقطة لكل كرة، تبيّن موضعهما عندئذ (توضيحي).'));
       },
       update(dt) {
         tip.show(ui?.step === 1);
@@ -358,37 +358,37 @@ export default {
       },
       debug: { bar, get state() { return { phase, height, angle, elapsed, result, records: rows.rows }; },
         qa: qaFlow(pointer, [
-          { name: '轻拉未击动弹片', drag: head, to: pullTo(4) },
-          { name: '两球仍在托座', run() { check(phase === 'ready' && !rows.rows.length, '轻拉触发了释放'); } },
-          { name: '第一次击打', drag: head, to: pullTo(34), wait: 2 },
-          { name: '同一时刻触板', run() {
+          { name: 'سحب خفيف لم يحرّك الصفيحة النابضية', drag: head, to: pullTo(4) },
+          { name: 'الكرتان ما زالتا على الحاملين', run() { check(phase === 'ready' && !rows.rows.length, 'السحب الخفيف أطلق الكرتين'); } },
+          { name: 'الضربة الأولى', drag: head, to: pullTo(34), wait: 2 },
+          { name: 'تلمسان اللوح في اللحظة نفسها', run() {
             check(bar.current === 'height' && tracks.every(t => t.impact.visible) &&
-              balls.every(b => Math.abs(b.position.y - FLOOR - R) < 1e-6), '首次落地有误');
+              balls.every(b => Math.abs(b.position.y - FLOOR - R) < 1e-6), 'خطأ في الوصول الأول');
           } },
-          { name: '回看同一次击打', tap: mat, wait: 2 },
-          { name: '改变释放高度', drag: collar, to: new THREE.Vector3(-0.31, FLOOR + R + 0.42 + 0.082, -0.11) },
-          { name: '用原力度再击打', drag: head, to: pullTo(34), wait: 2 },
-          { name: '核对高度对照', run() {
+          { name: 'راجع الضربة نفسها', tap: mat, wait: 2 },
+          { name: 'غيّر ارتفاع الإفلات', drag: collar, to: new THREE.Vector3(-0.31, FLOOR + R + 0.42 + 0.082, -0.11) },
+          { name: 'اضرب مرة أخرى بالقوة الأصلية', drag: head, to: pullTo(34), wait: 2 },
+          { name: 'تحقق من مقارنة الارتفاع', run() {
             check(bar.current === 'speed' && rows.rows.length === 2 && trial.h === 0.42 &&
-              trial.angle === trials[0].angle && trial.end > trials[0].end, '高度对照或回看记数有误');
+              trial.angle === trials[0].angle && trial.end > trials[0].end, 'خطأ في مقارنة الارتفاع أو عدّ المراجعة');
           } },
-          { name: '同高度加大力度', drag: head, to: pullTo(56), wait: 2 },
-          { name: '核对力度对照与结论', run() {
+          { name: 'زد القوة عند الارتفاع نفسه', drag: head, to: pullTo(56), wait: 2 },
+          { name: 'تحقق من مقارنة القوة والاستنتاج', run() {
             check(bar.finished && rows.rows.length === 3 && trial.end === trials[1].end &&
-              trial.v > trials[1].v && !ui.el.querySelector('.flap').classList.contains('locked'), '力度对照或结论有误');
+              trial.v > trials[1].v && !ui.el.querySelector('.flap').classList.contains('locked'), 'خطأ في مقارنة القوة أو الاستنتاج');
           } },
-          { name: '重做并交换对照顺序', run: reset },
-          { name: '记录原高度和力度', drag: head, to: pullTo(34), wait: 2 },
-          { name: '先只改力度', drag: head, to: pullTo(56), wait: 2 },
-          { name: '核对先完成的力度对照', run() {
-            check(bar.has('speed') && bar.current === 'height' && result.includes('与第 1 轮高度相同') &&
-              ui.el.querySelector('.flap').classList.contains('locked'), '先改力度时进度有误');
+          { name: 'أعِد وبدّل ترتيب المقارنتين', run: reset },
+          { name: 'سجّل الارتفاع والقوة الأصليين', drag: head, to: pullTo(34), wait: 2 },
+          { name: 'غيّر القوة وحدها أولاً', drag: head, to: pullTo(56), wait: 2 },
+          { name: 'تحقق من مقارنة القوة المكتملة أولاً', run() {
+            check(bar.has('speed') && bar.current === 'height' && result.includes('بارتفاع الجولة 1 نفسه') &&
+              ui.el.querySelector('.flap').classList.contains('locked'), 'خطأ في التقدم عند تغيير القوة أولاً');
           } },
-          { name: '再改变高度', drag: collar, to: new THREE.Vector3(-0.31, FLOOR + R + 0.42 + 0.082, -0.11) },
-          { name: '按第二轮力度击打', drag: head, to: pullTo(56), wait: 2 },
-          { name: '核对第二、三轮的高度对照', run() {
-            check(bar.finished && rows.rows.length === 3 && result.includes('与第 2 轮力度相同') &&
-              !ui.el.querySelector('.flap').classList.contains('locked'), '交换顺序后结论未解锁');
+          { name: 'ثم غيّر الارتفاع', drag: collar, to: new THREE.Vector3(-0.31, FLOOR + R + 0.42 + 0.082, -0.11) },
+          { name: 'اضرب بقوة الجولة الثانية', drag: head, to: pullTo(56), wait: 2 },
+          { name: 'تحقق من مقارنة الارتفاع في الجولتين الثانية والثالثة', run() {
+            check(bar.finished && rows.rows.length === 3 && result.includes('بقوة الجولة 2 نفسها') &&
+              !ui.el.querySelector('.flap').classList.contains('locked'), 'لم يُفتح الاستنتاج بعد تبديل الترتيب');
           } },
         ]),
       },

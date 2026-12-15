@@ -19,20 +19,20 @@ const loose = (edges) => edges.widestGap > 0.001;
 
 export default {
   id: 'wirewinding',
-  fig: '图11.3-8',
-  title: '用刻度尺测量细丝直径',
-  stampText: '估测',
+  fig: '',
+  title: 'قياس قطر سلك رفيع بالمسطرة',
+  stampText: 'تقدير',
   predict: {
-    q: '一根丝比毫米尺的一小格还细。怎样用同一把尺估测丝径？',
-    options: ['紧密绕多圈，量总宽再除以圈数', '只读单根丝占几格', '把线圈拉松，增大总宽'],
+    q: 'السلك أرفع من القسم الصغير لمسطرة الميليمتر. فكيف نقدّر قطره بالمسطرة نفسها؟',
+    options: ['نلفّه لفات كثيرة متلاصقة، ونقيس العرض الكلي ثم نقسم على عدد اللفات', 'نقرأ فقط كم قسماً يشغل السلك الواحد', 'نُرخي اللفات، لنزيد العرض الكلي'],
     answer: 0,
-    hint: '想想总宽度里包含哪些长度。',
+    hint: 'فكّر: ما الأطوال التي يتضمنها العرض الكلي؟',
   },
   conclusion: {
     page: 70, rect: [210.51, 227.87, 525.75, 334.2],
-    quote: '用分度值为1 mm的刻度尺直接测量电阻丝的直径d，产生的误差太大。为了解决这个问题，我们可以采用累积的方法，即取一段新的电阻丝，在圆柱形物体上紧密缠绕（图11.3-8），用分度值为1 mm的刻度尺测出总宽度，再除以圈数，这样便可以提高电阻丝直径的测量精度了。',
-    why: '紧密绕的圈数越多，同样的读数误差分摊到每圈就越小。圈间留缝会增大总宽，但很小的差别可能被读数误差盖住。',
-    src: '课本第 66 页 · 第十一章 第3节 实验：导体电阻率的测量',
+    quote: 'إذا قسنا قطر سلك المقاومة d مباشرة بمسطرة أصغر تدريجاتها \u20661 mm\u2069 كان الخطأ كبيراً جداً. ولحل هذه المشكلة، يمكننا اعتماد طريقة التراكم، أي نأخذ قطعة جديدة من سلك المقاومة، ونلفّها لفاً متلاصقاً على جسم أسطواني، ونقيس العرض الكلي بمسطرة أصغر تدريجاتها \u20661 mm\u2069، ثم نقسم على عدد اللفات، فنحسّن بذلك دقة قياس قطر سلك المقاومة.',
+    why: 'كلما ازداد عدد اللفات المتلاصقة، صغر نصيب كل لفة من خطأ القراءة نفسه. وترك فراغات بين اللفات يزيد العرض الكلي، لكن الفرق الصغير جداً قد يغطيه خطأ القراءة.',
+    src: 'تجارب إضافية · الكهرباء',
   },
   create(ctx) {
     const rig = windingRig();
@@ -45,12 +45,12 @@ export default {
     const edges = () => windingEdges(parts);
     const ready = () => (edges()?.count || 0) >= 2;
     const render = () => rig.render(parts, attached, gap, tip);
-    const rewindText = '缝隙增大了总宽，小缝隙可能读不出来。向后滚木柄，退掉松绕的线圈。';
-    const tightenText = '向左推紧导丝环，再向前滚木柄，多绕几圈。';
+    const rewindText = 'الفراغات زادت العرض الكلي، والفراغات الصغيرة قد لا تُقرأ. دحرج المقبض الخشبي إلى الخلف، لتفك اللفات المرخية.';
+    const tightenText = 'ادفع حلقة توجيه السلك نحو اليسار حتى تلتصق، ثم دحرج المقبض الخشبي إلى الأمام، لتلف لفات أكثر.';
     const looseWireRemains = () => parts.some(p => p.pitch > WIRE_MM);
-    const windText = '向前滚右端木柄，让几圈丝紧贴成一层，把一个丝径累积成能读的总宽。';
-    const dockText = '把尺的刻度边拖到线圈前沿，贴近后从正上方读两端。';
-    const countText = '沿紧贴尺边的那一排从左数到右，每根丝只数一次。';
+    const windText = 'دحرج المقبض الخشبي الأيمن إلى الأمام، لتلتصق عدة لفات من السلك في طبقة واحدة، فيتراكم قطر السلك الواحد إلى عرض كلي يمكن قراءته.';
+    const dockText = 'اسحب حافة التدريج في المسطرة إلى مقدمة اللفات، وبعد أن تلاصقها اقرأ الطرفين من الأعلى مباشرة.';
+    const countText = 'عدّ من اليسار إلى اليمين على امتداد الصف الملاصق لحافة المسطرة، وعدّ كل سلك مرة واحدة فقط.';
     const target = () => {
       if (returning || near || ui?.step !== 1 || bar.finished) return null;
       if (!attached) return end;
@@ -61,10 +61,10 @@ export default {
     const bar = lessonBar({
       ...ctx, back: leave,
       steps: [
-        { id: 'clip', title: '固定丝头', todo: '把散开的丝头拖到圆柱左侧夹口，夹牢后才能绕线。', target },
-        { id: 'wind', title: '绕成单层', todo: windText, target },
-        { id: 'read', title: '量总宽', todo: dockText, target },
-        { id: 'count', title: '数圈求直径', todo: countText, target },
+        { id: 'clip', title: 'ثبّت طرف السلك', todo: 'اسحب طرف السلك المنفلت إلى المشبك على يسار الأسطوانة، ولا يمكن اللف إلا بعد تثبيته جيداً.', target },
+        { id: 'wind', title: 'لُفّ طبقة واحدة', todo: windText, target },
+        { id: 'read', title: 'قِس العرض الكلي', todo: dockText, target },
+        { id: 'count', title: 'عدّ اللفات واحسب القطر', todo: countText, target },
       ],
     });
     function reset() {
@@ -92,12 +92,12 @@ export default {
       rig.markRow(null);
       bar.near(false);
       form.hidden = true;
-      if (docked && !bar.finished) bar.say('点尺面凑近，继续这次测量。');
+      if (docked && !bar.finished) bar.say('انقر على وجه المسطرة لتقترب، وتابع هذا القياس.');
     }
     function updateForm() {
-      const side = ['左端', '右端', '完整圈数'][readings.length];
-      label.textContent = readings.length === 2 ? side : side + '读数 / mm';
-      submitButton.textContent = readings.length === 2 ? '记下圈数' : '记下读数';
+      const side = ['الطرف الأيسر', 'الطرف الأيمن', 'عدد اللفات الكاملة'][readings.length];
+      label.textContent = readings.length === 2 ? side : side + 'القراءة \u2066/ mm\u2069';
+      submitButton.textContent = readings.length === 2 ? 'سجّل عدد اللفات' : 'سجّل القراءة';
       field.step = readings.length === 2 ? '1' : '0.1';
       field.value = '';
       form.hidden = false;
@@ -119,7 +119,7 @@ export default {
       return (START - scale.position.x + SPAN / 2) * 1000 + edges()[side];
     }
     function readText(right) {
-      return '沿尺边找到两枚蓝色三角之间的完整线圈，读' + (right ? '右' : '左') + '外缘。每小格 1 mm，再估读一位。';
+      return 'جِد على امتداد حافة المسطرة اللفات الكاملة بين المثلثين الأزرقين، واقرأ الحافة الخارجية ' + (right ? 'اليمنى' : 'اليسرى') + '. كل قسم صغير \u20661 mm\u2069، ثم قدّر رقماً إضافياً.';
     }
     function submit() {
       if (!near || !docked || !ready() || bar.finished) return;
@@ -128,30 +128,30 @@ export default {
         const right = readings.length === 1;
         const diff = value - edgeReading(right ? 'right' : 'left');
         if (!Number.isFinite(value) || Math.abs(value * 10 - Math.round(value * 10)) > 1e-6)
-          return bar.say('用毫米记数，估读到 0.1 mm。');
-        if (Math.abs(diff) > readingTolerance) return bar.say((right ? '右' : '左') + '端读数偏' + (diff > 0 ? '大' : '小') + '。' + readText(right));
+          return bar.say('سجّل بالميليمتر، وقدّر حتى \u20660.1 mm\u2069.');
+        if (Math.abs(diff) > readingTolerance) return bar.say((right ? 'الطرف الأيمن' : 'الطرف الأيسر') + ': القراءة ' + (diff > 0 ? 'أكبر من اللازم' : 'أصغر من اللازم') + '.' + readText(right));
         readings.push(value);
         if (right) {
           bar.done('read');
           working.textContent = widthFormula();
-          bar.say('两端都读好了。' + countText);
+          bar.say('قُرئ الطرفان كلاهما.' + countText);
         } else {
-          working.textContent = '左端 ' + mm(value) + ' mm';
+          working.textContent = 'الطرف الأيسر ' + mm(value) + ' mm';
           bar.say(readText(true));
         }
         updateForm();
         return;
       }
       const e = edges();
-      if (!Number.isInteger(value) || value < 1) return bar.say('完整圈数要填正整数。');
-      if (value !== e.count) return bar.say((value > e.count ? '多数了。' : '少数了。') + '只数尺边这一排的丝，别数空隙或伸出的丝头。');
+      if (!Number.isInteger(value) || value < 1) return bar.say('يجب أن يكون عدد اللفات الكاملة عدداً صحيحاً موجباً.');
+      if (value !== e.count) return bar.say((value > e.count ? 'عددت أكثر من اللازم.' : 'عددت أقل من اللازم.') + 'عدّ فقط أسلاك الصف الملاصق لحافة المسطرة، ولا تعدّ الفراغات أو طرف السلك البارز.');
       const width = readings[1] - readings[0];
       const isLoose = loose(e), diameter = (width / value).toFixed(2);
       // 两端的估读偏差叠加后，每圈仍可能相差至少一个估读位（0.1 mm）。
       const coarse = 2 * readingTolerance >= value / 10;
-      records.add([readings.map(mm).join(' → '), String(value), diameter + (coarse ? '（粗测）' : ''), isLoose ? '有缝' : '紧绕']);
-      working.textContent = widthFormula() + '\n' + (isLoose ? '含空隙的商' : '丝径') + ' = ' + mm(width) + ' mm ÷ ' + value + ' ≈ ' + diameter + ' mm';
-      if (coarse) working.textContent += '\n圈数少，只能粗测。可以多绕几圈再测。';
+      records.add([readings.map(mm).join(' → '), String(value), diameter + (coarse ? ' (قياس تقريبي)' : ''), isLoose ? 'بفراغات' : 'متلاصق']);
+      working.textContent = widthFormula() + '\n' + (isLoose ? 'حاصل القسمة مع الفراغات' : 'قطر السلك') + ' = ' + mm(width) + ' mm ÷ ' + value + ' ≈ ' + diameter + ' mm';
+      if (coarse) working.textContent += '\nعدد اللفات قليل، فالقياس تقريبي فقط. يمكنك لف لفات أكثر ثم القياس.';
       leave();
       if (isLoose) {
         readings.length = 0;
@@ -160,11 +160,11 @@ export default {
         bar.say(rewindText);
       } else {
         bar.done('count');
-        bar.say(coarse ? '已记下粗测结果。可以掀开课本原文，也可以点“全部重来”，多绕几圈再测。' : '用紧密线圈的总宽除以圈数，得到丝径的估测值。可以掀开课本原文了。');
+        bar.say(coarse ? 'سُجّلت نتيجة القياس التقريبي. يمكنك فتح نص الكتاب الأصلي، أو النقر على «أعِد كل شيء»، ولف لفات أكثر ثم القياس.' : 'اقسم العرض الكلي للفات المتلاصقة على عدد اللفات، لتحصل على قيمة تقديرية لقطر السلك. يمكنك فتح نص الكتاب الأصلي الآن.');
       }
     }
     function widthFormula() {
-      return '总宽 = ' + mm(readings[1]) + ' − ' + mm(readings[0]) + ' = ' + mm(readings[1] - readings[0]) + ' mm';
+      return 'العرض الكلي = ' + mm(readings[1]) + ' − ' + mm(readings[0]) + ' = ' + mm(readings[1] - readings[0]) + ' mm';
     }
     function invalidate() {
       if (readings.length || needsRewind) {
@@ -198,24 +198,24 @@ export default {
     const pointer = draggable(group, [
       {
         obj: end, plane: 'xz', offset: clip.y, keepOffset: true, enabled: canClip,
-        hint: hint(canClip, '拖丝头：夹进夹口'), onStart: begin,
+        hint: hint(canClip, 'اسحب طرف السلك: أدخله في المشبك'), onStart: begin,
         onDrag(p) { tip.copy(p); render(); },
         onEnd(moved) {
           if (!moved) return;
           if (tip.distanceTo(clip) > 0.0045) {
             springBack(end, free);
-            bar.say('丝头没夹住。对准圆柱上的深色夹口再松手。');
+            bar.say('لم يُثبَّت طرف السلك. وجّهه نحو المشبك الداكن على الأسطوانة ثم أفلت.');
           } else {
             attached = true;
             render();
             bar.done('clip');
-            bar.say('丝头夹牢了。' + windText);
+            bar.say('ثُبّت طرف السلك جيداً.' + windText);
           }
         },
       },
       {
         obj: knob, plane: 'xz', offset: AXIS, enabled: canWind,
-        hint: hint(canWind, '滚木柄：绕丝或退丝'),
+        hint: hint(canWind, 'دحرج المقبض الخشبي: لُفّ السلك أو فُكّه'),
         onStart() { begin(); startTurns = woundTurns(parts); },
         onDrag(p, start) {
           if (!start) return;
@@ -233,16 +233,16 @@ export default {
           if (afterRewind()) return;
           if (!ready()) {
             bar.undo('wind');
-            bar.say(turns < 1.8 ? windText : '末圈还差一段。慢慢滚木柄，让浅色线回到朝上的位置。');
+            bar.say(turns < 1.8 ? windText : 'اللفة الأخيرة ينقصها جزء. دحرج المقبض الخشبي ببطء، ليعود الخط الفاتح إلى الأعلى.');
           } else {
             bar.done('wind');
-            bar.say(docked ? '尺已贴近线圈，点尺面读数。' : (loose(edges()) ? '圈间能看见空隙。' : '线圈已排成紧密的一层。') + dockText);
+            bar.say(docked ? 'لاصقت المسطرة اللفات، فانقر على وجه المسطرة لتقرأ.' : (loose(edges()) ? 'تُرى فراغات بين اللفات.' : 'ترتبت اللفات في طبقة واحدة متلاصقة.') + dockText);
           }
         },
       },
       {
         obj: guide, plane: 'xz', offset: clip.y, enabled: canWind,
-        hint: hint(canWind, '横拖导丝环：调圈距'),
+        hint: hint(canWind, 'اسحب حلقة توجيه السلك أفقياً: اضبط المسافة بين اللفات'),
         onStart() { begin(); startGap = gap; },
         onDrag(p, start) {
           if (!start) return;
@@ -256,14 +256,14 @@ export default {
           if (afterRewind()) return;
           if (repairing && ready()) {
             bar.done('wind');
-            bar.say('尺已贴近线圈，点尺面读数。');
+            bar.say('لاصقت المسطرة اللفات، فانقر على وجه المسطرة لتقرأ.');
           } else if (repairing) bar.say(windText);
-          else bar.say(gap ? '导丝环向右移了，再绕时圈间会留下空隙。' : '导丝环已靠紧，再绕的圈会彼此相贴。');
+          else bar.say(gap ? 'انتقلت حلقة توجيه السلك نحو اليمين، فستبقى عند اللف فراغات بين اللفات.' : 'حلقة توجيه السلك ملاصقة، فستتلاصق اللفات التالية.');
         },
       },
       {
         obj: scale, plane: 'xz', offset: rulerHome.y, keepOffset: true, enabled: canMoveRuler,
-        hint: () => ui?.step === 1 && canMoveRuler() ? (docked ? '点尺面：凑近读数' : '拖刻度尺：贴近线圈') : '',
+        hint: () => ui?.step === 1 && canMoveRuler() ? (docked ? 'انقر على وجه المسطرة: اقترب لتقرأ' : 'اسحب المسطرة: قرّبها من اللفات') : '',
         onStart() { begin(); rulerStart.copy(scale.position); },
         onDrag(p) {
           scale.position.set(clamp(p.x, -0.005, 0.005), rulerHome.y, clamp(p.z, alignZ, 0.055));
@@ -272,7 +272,7 @@ export default {
           if (!moved) return;
           if (scale.position.z > alignZ + 0.0015) {
             springBack(scale, rulerStart);
-            bar.say('尺边离线圈还有距离，贴到线圈前沿再松手。');
+            bar.say('حافة المسطرة ما زالت بعيدة عن اللفات، فألصقها بمقدمة اللفات ثم أفلت.');
           } else {
             if (!docked || Math.abs(scale.position.x - rulerStart.x) > 0.00001) invalidate();
             docked = true;
@@ -294,7 +294,7 @@ export default {
         bar.attach({ ...ui, need: () => {} });
         ui.el.querySelector('.answer').style.paddingBottom = '85px';
         ui.el.querySelector('.progress-need').hidden = true;
-        ui.status('测量工具：分度值为 1 mm 的刻度尺。');
+        ui.status('أداة القياس: مسطرة أصغر تدريجاتها \u20661 mm\u2069.');
         label = h('span');
         field = h('input', { type: 'number', inputmode: 'decimal', min: '0', step: '0.1',
           style: 'width:6em;font:inherit;color:inherit;padding:4px 6px' });
@@ -303,9 +303,9 @@ export default {
           h('label', { style: 'display:flex;align-items:center;gap:10px' }, label, field), submitButton);
         ui.controls.append(form);
         working = h('p', { class: 'status', style: 'white-space:pre-line', 'aria-live': 'polite' });
-        records = table(['两端读数 / mm', '圈数', '总宽÷圈数 / mm', '绕法']);
+        records = table(['قراءتا الطرفين \u2066/ mm\u2069', 'عدد اللفات', 'العرض الكلي ÷ عدد اللفات \u2066/ mm\u2069', 'طريقة اللف']);
         ui.data.append(records.el, working);
-        ui.data.after(buttons([{ text: '全部重来', ghost: true, onClick: reset }]).el);
+        ui.data.after(buttons([{ text: 'أعِد كل شيء', ghost: true, onClick: reset }]).el);
       },
       update(dt) {
         bar.update(dt);
@@ -328,7 +328,7 @@ export default {
       const drag = (name, obj, to) => qaFlow(pointer, [{ name, drag: obj, to }])[0];
       const rollEnd = new THREE.Vector3(0.056, AXIS, circumference * 1.5);
       function roll() {
-        const q = drag('滚动木柄', knob, rollEnd);
+        const q = drag('دحرج المقبض الخشبي', knob, rollEnd);
         q.run = () => {
           const d = pointer.items().find((item) => item.obj === knob);
           d.onStart(); d.onDrag(rollEnd, rollEnd.clone().setZ(0)); d.onEnd(true);
@@ -337,27 +337,27 @@ export default {
       }
       function enter(name, get, verify) {
         return { name, run() {
-          check(near && !form.hidden, '读数区没有打开');
+          check(near && !form.hidden, 'منطقة القراءة غير مفتوحة');
           field.value = String(get());
           submitButton.click();
-          check(verify(), name + '的反馈或记录有误');
+          check(verify(), name + ': الاستجابة أو التسجيل خاطئ');
         } };
       }
       return [
-        drag('夹偏', end, free.clone().setX(0.015)),
-        { name: '检查丝头归位', run() { check(!attached && tip.equals(free), '丝头没有归位'); } },
-        drag('夹住丝头', end, clip),
+        drag('تثبيت منحرف', end, free.clone().setX(0.015)),
+        { name: 'تحقق من عودة طرف السلك', run() { check(!attached && tip.equals(free), 'لم يعد طرف السلك إلى مكانه'); } },
+        drag('ثبّت طرف السلك', end, clip),
         ...Array.from({ length: 4 }, roll),
-        { name: '核对整圈', run() { check(ready() && bar.has('wind'), '密绕没有完成'); } },
-        drag('尺未贴紧', scale, rulerHome.clone().setZ(0.028)),
-        drag('贴尺正视', scale, rulerHome.clone().setZ(alignZ)),
-        enter('左端读大', () => 80, () => !readings.length),
-        enter('记录左端', () => mm(edgeReading('left')), () => readings.length === 1),
-        enter('右端读小', () => 4, () => readings.length === 1),
-        enter('记录右端', () => mm(edgeReading('right')), () => bar.has('read')),
-        enter('漏数一圈', () => edges().count - 1, () => !bar.finished && !records.rows.length),
-        enter('数圈求直径', () => edges().count, () => bar.finished && records.rows.length === 1 && working.textContent.includes('丝径')),
-        { name: '掀开课本原文', run() { ui.go(2); ui.el.querySelector('.flap-front').click(); check(ui.el.querySelector('.flap.open'), '结论未解锁'); } },
+        { name: 'تحقق من اللفات الكاملة', run() { check(ready() && bar.has('wind'), 'لم يكتمل اللف المتلاصق'); } },
+        drag('المسطرة غير ملاصقة', scale, rulerHome.clone().setZ(0.028)),
+        drag('ألصق المسطرة وانظر عمودياً', scale, rulerHome.clone().setZ(alignZ)),
+        enter('قراءة الطرف الأيسر أكبر', () => 80, () => !readings.length),
+        enter('سجّل الطرف الأيسر', () => mm(edgeReading('left')), () => readings.length === 1),
+        enter('قراءة الطرف الأيمن أصغر', () => 4, () => readings.length === 1),
+        enter('سجّل الطرف الأيمن', () => mm(edgeReading('right')), () => bar.has('read')),
+        enter('نسيان عدّ لفة', () => edges().count - 1, () => !bar.finished && !records.rows.length),
+        enter('عدّ اللفات واحسب القطر', () => edges().count, () => bar.finished && records.rows.length === 1 && working.textContent.includes('قطر السلك')),
+        { name: 'افتح نص الكتاب الأصلي', run() { ui.go(2); ui.el.querySelector('.flap-front').click(); check(ui.el.querySelector('.flap.open'), 'الاستنتاج غير مفتوح'); } },
       ];
     }
   },

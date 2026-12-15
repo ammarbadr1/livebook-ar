@@ -49,10 +49,10 @@ export function thinFilmInterferenceRig() {
   group.add(lamp);
   lamp.flame.children[0].material.color.setHex(0xffcf36);
   lamp.flame.children[1].material.color.setHex(0xffe572);
-  const label = textPlate('灯芯已撒食盐', { w: 0.09, h: 0.014, bg: '#e4d9bd', font: '50px sans-serif' });
+  const label = textPlate('نُثر الملح على الفتيل', { w: 0.09, h: 0.014, bg: '#e4d9bd', font: '50px sans-serif' });
   label.position.set(0.02, 0.115, 0.222);
   group.add(label);
-  const bathLabel = textPlate('肥皂水', { w: 0.065, h: 0.014, bg: '#e4d9bd', font: '74px sans-serif' });
+  const bathLabel = textPlate('ماء الصابون', { w: 0.065, h: 0.014, bg: '#e4d9bd', font: '74px sans-serif' });
   bathLabel.position.set(-0.08, 0.055, 0.071);
   group.add(bathLabel);
   const shader = new THREE.ShaderMaterial({

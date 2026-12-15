@@ -11,8 +11,8 @@ import { paint, inked, hull } from '../live/ink.js';
 const LEAD = 0.1;          // 铅笔芯长 10 cm
 const R_PER_CM = 2.5;      // 自动铅笔芯（0.5 mm）每厘米约几欧姆，这里取 2.5 Ω
 const TUBE = { x: 0.11, z: -0.045, h: 0.15 };
-const SUPPLY = [{ label: '2 节干电池 3 V', cells: 2 }, { label: '3 节 4.5 V', cells: 3 }, { label: '4 节 6 V', cells: 4 }];
-const LAMPS = [{ label: '2.5 V 小灯泡', R0: 4, Rhot: 10, rated: 2.5 }, { label: '3.8 V 小灯泡', R0: 6, Rhot: 15, rated: 3.8 }];
+const SUPPLY = [{ label: 'عمودان جافان 3 V', cells: 2 }, { label: '3 أعمدة 4.5 V', cells: 3 }, { label: '4 أعمدة 6 V', cells: 4 }];
+const LAMPS = [{ label: 'مصباح صغير 2.5 V', R0: 4, Rhot: 10, rated: 2.5 }, { label: 'مصباح صغير 3.8 V', R0: 6, Rhot: 15, rated: 3.8 }];
 
 const post = (color = 0xc0392b) => {
   const g = new THREE.Group();
@@ -91,20 +91,20 @@ function blockPart(name) {
 
 export default {
   id: 'dimmer',
-  fig: '图16.5-1',
-  title: '制作简易调光台灯',
-  stampText: '探究',
+  fig: '',
+  title: 'صنع مصباح مكتب بسيط متغير الإضاءة',
+  stampText: 'استقصاء',
   predict: {
-    q: '用铅笔芯做调光台灯的变阻器（图16.4-1 的办法）。<br>想让台灯更亮，活动的夹子应该——',
-    hint: '课本第 82 页「问题」、第 87–88 页',
-    options: ['向固定的夹子靠近', '离固定的夹子远一些', '放在哪里都一样'],
+    q: 'نستعمل رصاص قلم مقاومةً متغيرة لمصباح المكتب.<br>لكي يضيء المصباح أكثر، يجب أن يكون الملقط المتحرك…',
+    hint: 'تجارب إضافية · الكهرباء',
+    options: ['أقرب إلى الملقط الثابت', 'أبعد عن الملقط الثابت', 'في أي مكان، فالأمر سيّان'],
     answer: 0,
   },
   conclusion: {
     crops: [{ page: 88, rect: [140, 300, 456, 360] }],    // 课本第 82 页：接入电路中的铅笔芯越短，电阻越小，小灯泡越亮
-    quote: '随着夹子在铅笔芯上移动，小灯泡的亮度会发生变化。接入电路中的铅笔芯越短，电阻越小，小灯泡越亮。',
-    why: '调光台灯是一个串联电路：电源、开关、变阻器、小灯泡依次连接。改变接入电路的铅笔芯长度就改变了电阻，从而改变灯泡两端的电压和通过它的电流，灯的亮度就变了。电源电压和小灯泡的规格要<b>匹配</b>：电源电压比灯的额定电压高太多，夹子一靠近，灯两端电压过高就会烧坏；太低，夹子靠到头灯也不够亮。灯罩内壁反光，把向上、向四周的光反射到桌面上。',
-    src: '课本第 82、87–88 页 · 第十六章 第4节 变阻器 / 第5节 跨学科实践：制作简易调光台灯',
+    quote: 'عندما يتحرك الملقط على رصاص القلم، تتغير إضاءة المصباح الصغير. وكلما قصر جزء رصاص القلم الموصول في الدارة صغرت المقاومة، وأضاء المصباح أكثر.',
+    why: 'مصباح المكتب المتغير الإضاءة دارة على التسلسل: المولّد والقاطعة والمقاومة المتغيرة والمصباح موصولة بالترتيب. وتغيير طول رصاص القلم الموصول يغيّر المقاومة، فيتغير التوتر بين طرفي المصباح وشدة التيار المار فيه، فتتغير إضاءته. ويجب أن <b>يتوافق</b> توتر المولّد مع مواصفات المصباح: فإذا كان توتر المولّد أعلى بكثير من التوتر الاسمي للمصباح، يحترق المصباح عندما يقترب الملقط لارتفاع التوتر بين طرفيه؛ وإذا كان منخفضاً جداً، لا يضيء المصباح بما يكفي حتى لو وصل الملقط إلى النهاية. والجدار الداخلي لغطاء المصباح عاكس، فيعكس الضوء المتجه نحو الأعلى والجوانب إلى سطح الطاولة.',
+    src: 'تجارب إضافية · الكهرباء',
   },
 
   create({ tag }) {
@@ -165,7 +165,7 @@ export default {
       for (const [a, b] of keep || []) C.wire(a, b);
       C.solve();
       bench = new Bench(C, group, { onChange: judge, unscrew: false, locked: [['L.a', 'T.ia'], ['L.b', 'T.ib'], ['N.P', 'T.b']] });
-      for (const [txt, x, y, z] of [['电池盒', -0.05, 0.005, 0.092], ['开关', -0.1, 0.005, -0.08], ['铅笔芯', 0.075, 0.005, 0.092]]) tags.push(tag(txt, 'pill').loc(group, x, y, z));
+      for (const [txt, x, y, z] of [['علبة البطاريات', -0.05, 0.005, 0.092], ['القاطعة', -0.1, 0.005, -0.08], ['رصاص القلم', 0.075, 0.005, 0.092]]) tags.push(tag(txt, 'pill').loc(group, x, y, z));
       judge(C);
     };
 
@@ -174,15 +174,15 @@ export default {
       if (ev.msg) return W.status(ev.msg);
       const b = L.broken ? 0 : L.brightness || 0;
       W.out.set('len', N.length * 100, 1);
-      W.out.set('l', L.broken ? '烧坏了' : b < 0.03 ? '不亮' : b > 1.25 ? '过亮（超过额定电压）' : b > 0.75 ? '正常发光' : b > 0.25 ? '较暗' : '很暗');
+      W.out.set('l', L.broken ? 'احترق' : b < 0.03 ? 'لا يضيء' : b > 1.25 ? 'شديد الإضاءة (أعلى من التوتر الاسمي)' : b > 0.75 ? 'إضاءة نظامية' : b > 0.25 ? 'خافت' : 'خافت جداً');
       if (L.broken) {
         S.burnt++;
         W.goal.done('burn');
-        return W.status(`<b>小灯泡烧坏了！</b>${SUPPLY[S.supply].label.replace(/.*?(\d(\.\d)? V)/, '$1')} 的电源配 ${LAMPS[S.lamp].rated} V 的灯，电压太高：夹子一靠近，灯两端的电压就超过了它能承受的范围。换一个小灯泡，再换一个合适的电源。`);
+        return W.status(`<b>احترق المصباح!</b> مولّد ${SUPPLY[S.supply].label.replace(/.*?(\d(\.\d)? V)/, '$1')} مع مصباح ⁦${LAMPS[S.lamp].rated} V⁩، والتوتر مرتفع جداً: فعندما اقترب الملقط تجاوز التوتر بين طرفي المصباح ما يتحمله. استبدل بالمصباح مصباحاً آخر، واختر مولّداً مناسباً.`);
       }
       if (b < 0.03) {
-        if (!circuit.wires.some((w) => !w.locked)) return W.status('先连电路：电池盒的 “+” → 铅笔芯一端的接线柱；塑料管脚下接线块的另一个接线柱 → 开关 → 电池盒的 “−”。连好后闭合开关。');
-        return W.status(sw.closed ? '灯不亮：检查电路是不是从电池正极出发，经过开关、铅笔芯、小灯泡回到负极。' : '开关是断开的，点一下开关。');
+        if (!circuit.wires.some((w) => !w.locked)) return W.status('صِل الدارة أولاً: «+» علبة البطاريات ← مربط في أحد طرفي رصاص القلم؛ والمربط الآخر في قطعة الوصل أسفل الأنبوب البلاستيكي ← القاطعة ← «−» علبة البطاريات. وبعد الوصل أغلق القاطعة.');
+        return W.status(sw.closed ? 'المصباح لا يضيء: تحقق هل تبدأ الدارة من القطب الموجب للبطارية، وتمر بالقاطعة ورصاص القلم والمصباح، وتعود إلى القطب السالب.' : 'القاطعة مفتوحة، فانقر عليها.');
       }
       W.goal.done('wire');
       S.bMin = Math.min(S.bMin, b); S.bMax = Math.max(S.bMax, b);
@@ -196,8 +196,8 @@ export default {
       const ok = bHi > 0.75 && bHi < 1.6 && bLo < 0.6;
       if (ok) W.goal.done('match');
       W.status(ok
-        ? `这样搭配合适：夹子靠近时灯正常发光，离远时变暗。夹子离固定夹子 ${(N.length * 100).toFixed(1)} cm。${S.shade ? '' : '加上灯罩，看看桌面上的光有什么不同。'}`
-        : bHi >= 1.6 ? '夹子靠近时灯会<b>过亮</b>——电源电压对这个灯太高了，小心烧坏。换一个合适的电源。' : bHi <= 0.75 ? '夹子靠到头，灯也达不到正常亮度——电源电压对这个灯太低了。' : `移动夹子：接入的铅笔芯 ${(N.length * 100).toFixed(1)} cm。`);
+        ? `هذا التوافق مناسب: عند اقتراب الملقط يضيء المصباح نظامياً، وعند ابتعاده يخفت. بُعد الملقط عن الملقط الثابت \u2066${(N.length * 100).toFixed(1)} cm\u2069. ${S.shade ? '' : 'أضف غطاء المصباح، وانظر ما الفرق في الضوء على سطح الطاولة.'}`
+        : bHi >= 1.6 ? 'عند اقتراب الملقط يصبح المصباح <b>شديد الإضاءة</b>؛ فتوتر المولّد مرتفع جداً لهذا المصباح، فاحذر أن يحترق. اختر مولّداً مناسباً.' : bHi <= 0.75 ? 'حتى عندما يصل الملقط إلى النهاية، لا يبلغ المصباح إضاءته النظامية؛ فتوتر المولّد منخفض جداً لهذا المصباح.' : `حرّك الملقط: طول رصاص القلم الموصول \u2066${(N.length * 100).toFixed(1)} cm\u2069.`);
     };
 
     return {
@@ -207,14 +207,14 @@ export default {
       view: { elev: 36, azim: 0, lookY: 0.42, margin: 1.3 },
       pointer: { down: (r, e) => bench.pointer().down(r, e), move: (r, e) => bench.pointer().move(r, e), up: (r, e) => bench.pointer().up(r, e) },
       mount(ui) {
-        const out = readout([{ key: 'len', label: '接入的铅笔芯', unit: 'cm' }, { key: 'l', label: '小灯泡' }]);
-        const sup = seg('电源', SUPPLY.map((x) => x.label), (_, k) => { S.supply = k; build(); }, { value: 1 });
-        const lamp = seg('小灯泡', LAMPS.map((x) => x.label), (_, k) => { S.lamp = k; build(); });
-        const sh = seg('灯罩', ['加灯罩', '不加'], (_, k) => { S.shade = !k; shade.visible = S.shade; if (!k) W.goal.done('shade'); judge(C); });
+        const out = readout([{ key: 'len', label: 'رصاص القلم الموصول', unit: 'cm' }, { key: 'l', label: 'المصباح الصغير' }]);
+        const sup = seg('المولّد', SUPPLY.map((x) => x.label), (_, k) => { S.supply = k; build(); }, { value: 1 });
+        const lamp = seg('المصباح الصغير', LAMPS.map((x) => x.label), (_, k) => { S.lamp = k; build(); });
+        const sh = seg('غطاء المصباح', ['أضف الغطاء', 'دون غطاء'], (_, k) => { S.shade = !k; shade.visible = S.shade; if (!k) W.goal.done('shade'); judge(C); });
         const demo = () => { C.clearWires(); build(); C.wire('E.+', 'N.A').wire('T.a', 'S.b').wire('S.a', 'E.-'); sw.closed = true; C.solve(); judge(C); };
-        ui.controls.append(note('<b>连导线</b>：按住接线柱拖到另一个接线柱。<b>拖动黑色的夹子</b>在铅笔芯上滑动。点开关闭合/断开。'), sup.el, lamp.el, sh.el, out.el,
-          buttons([{ text: '示范接法', ghost: true, onClick: demo }, { text: '换一个新灯泡', ghost: true, onClick: () => { L.broken = false; C.solve(); judge(C); } }]).el);
-        W = { out, status: (m) => ui.status(m), goal: goals(ui, [['wire', '连好电路，让小灯泡亮起来'], ['dim', '移动夹子，让灯由暗变亮'], ['match', '选一组匹配的电源和小灯泡'], ['shade', '比较加灯罩和不加灯罩时桌面的亮度']]) };
+        ui.controls.append(note('<b>وصل سلك</b>: اضغط على مربط واسحبه إلى مربط آخر. <b>اسحب الملقط الأسود</b> لينزلق على رصاص القلم. انقر على القاطعة لتغلقها أو تفتحها.'), sup.el, lamp.el, sh.el, out.el,
+          buttons([{ text: 'اعرض طريقة الوصل', ghost: true, onClick: demo }, { text: 'استبدل بمصباح جديد', ghost: true, onClick: () => { L.broken = false; C.solve(); judge(C); } }]).el);
+        W = { out, status: (m) => ui.status(m), goal: goals(ui, [['wire', 'صِل الدارة، ليضيء المصباح'], ['dim', 'حرّك الملقط، ليتحول المصباح من الخفوت إلى السطوع'], ['match', 'اختر مولّداً ومصباحاً متوافقين'], ['shade', 'قارن إضاءة سطح الطاولة مع الغطاء ودونه']]) };
         build();
       },
       update(dt) {

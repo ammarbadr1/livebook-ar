@@ -12,29 +12,29 @@ const fixed = [
   ['S.a', 'R.b'],
 ];
 const links = [
-  ['E.+', 'R.a', '把铜片的红柱连到电阻箱左柱。'],
-  ['R.a', 'V.1.5', '将电压表 1.5 V 红柱连到电阻箱左柱。'],
-  ['R.b', 'V.-', '将电压表黑柱连到电阻箱右柱，与电阻箱并联。'],
+  ['E.+', 'R.a', 'صِل المربط الأحمر لصفيحة النحاس بالمربط الأيسر لعلبة المقاومات.'],
+  ['R.a', 'V.1.5', 'صِل المربط الأحمر \u20661.5 V\u2069 لمقياس الفولت بالمربط الأيسر لعلبة المقاومات.'],
+  ['R.b', 'V.-', 'صِل المربط الأسود لمقياس الفولت بالمربط الأيمن لعلبة المقاومات، ليصبح على التفرع معها.'],
 ];
 export default {
   id: 'fruitbattery',
-  fig: '图12.3-3',
-  title: '测量水果电池的电动势和内阻',
-  stampText: '测量',
+  fig: '',
+  title: 'قياس القوة المحركة الكهربائية لبطارية فاكهة ومقاومتها الداخلية',
+  stampText: 'قياس',
   predict: {
-    q: '保持两片金属的位置，减小外电阻。水果电池的路端电压会怎样变化？',
-    options: ['减小', '不变', '增大'],
+    q: 'نُبقي موضعي الصفيحتين المعدنيتين، وننقص المقاومة الخارجية. فكيف يتغير التوتر بين طرفي بطارية الفاكهة؟',
+    options: ['ينقص', 'لا يتغير', 'يزداد'],
     answer: 0,
-    hint: '外电阻改变时，电池内部的电压降也可能改变。',
+    hint: 'عندما تتغير المقاومة الخارجية، قد يتغير هبوط التوتر داخل البطارية أيضاً.',
   },
   conclusion: {
     crops: [
       { page: 95, rect: [76.0, 422.0, 526.0, 507.0] },
       { page: 95, rect: [76.0, 702.0, 526.0, 742.0] },
     ],
-    quote: '根据 E＝U＋Ir 可以写成 E＝U＋(U/R)r……水果电池的内阻较大，容易测量。但实验时，内阻会发生明显改变。测量应尽量迅速，在内阻发生较大变化之前结束测量。',
-    why: '铜片为正极，锌片为负极。电压表跨接在电阻箱两端，近似用 U/R 作电源电流；U–I 图的纵截距为 E，斜率绝对值为 r。电极间距、插入深度和持续放电均可能影响内阻，应在同一条件下较快取得一组读数。',
-    src: '课本第 91 页 · 第十二章 第3节 实验：电池电动势和内阻的测量',
+    quote: 'من \u2066E = U + Ir\u2069 يمكن أن نكتب \u2066E = U + (U/R)r\u2069… والمقاومة الداخلية لبطارية الفاكهة كبيرة، فيسهل قياسها. لكنها تتغير بوضوح أثناء التجربة. لذا يجب أن يكون القياس سريعاً قدر الإمكان، وأن ينتهي قبل أن تتغير المقاومة الداخلية كثيراً.',
+    why: 'صفيحة النحاس قطب موجب، وصفيحة الزنك قطب سالب. مقياس الفولت موصول بين طرفي علبة المقاومات، ونعدّ \u2066U/R\u2069 تقريباً تيار المولّد؛ والتقاطع مع المحور العمودي في المخطط \u2066U–I\u2069 هو E، والقيمة المطلقة للميل هي r. والمسافة بين القطبين وعمق الغرس والتفريغ المستمر قد تؤثر كلها في المقاومة الداخلية، فيجب أخذ مجموعة القراءات بسرعة في الشروط نفسها.',
+    src: 'تجارب إضافية · الكهرباء',
   },
   create(ctx) {
     const rig = fruitRig(),
@@ -84,14 +84,14 @@ export default {
       group,
       back: leave,
       steps: [
-        { id: 'cell', title: '制成水果电池', todo: '将铜片、锌片相隔约 1 cm 插进梨中。', target: () => aim },
-        { id: 'wire', title: '连接电路', todo: '用电阻箱作负载，电压表与它并联。', target: () => aim },
-        { id: 'measure', title: '改阻读压', todo: '保持电极位置，用不同外电阻测几组路端电压。', target: () => aim },
-        { id: 'fit', title: '估算 E 和 r', todo: '断开开关，在笔记本用 U 与 U/R 作图。', target: () => aim },
+        { id: 'cell', title: 'اصنع بطارية فاكهة', todo: 'اغرس صفيحتي النحاس والزنك في الإجاصة، على بعد نحو \u20661 cm\u2069 بينهما.', target: () => aim },
+        { id: 'wire', title: 'صِل الدارة', todo: 'استعمل علبة المقاومات حملاً، وصِل مقياس الفولت على التفرع معها.', target: () => aim },
+        { id: 'measure', title: 'غيّر المقاومة واقرأ التوتر', todo: 'أبقِ موضعي القطبين، وقِس التوتر بين طرفي المولّد عند عدة مقاومات خارجية.', target: () => aim },
+        { id: 'fit', title: 'قدّر E وr', todo: 'افتح القاطعة، وارسم في الدفتر U بدلالة \u2066U/R\u2069.', target: () => aim },
         {
           id: 'compare',
-          title: '改变电极位置',
-          todo: '保持同一外电阻，比较改变片距或插入深度后的端电压。',
+          title: 'غيّر موضع القطبين',
+          todo: 'أبقِ المقاومة الخارجية نفسها، وقارن التوتر بين الطرفين بعد تغيير المسافة بين الصفيحتين أو عمق الغرس.',
           target: () => aim,
         },
       ],
@@ -116,72 +116,72 @@ export default {
       return new Set(rs).size >= 4 && Math.max(...rs) >= 3 * Math.min(...rs);
     };
     function guide() {
-      if (near === 'meter') return say('沿指针读 0–1.5 V 刻度，每小格 0.05 V。点对应刻线即可记下这一组。');
+      if (near === 'meter') return say('اقرأ التدريج \u20660–1.5 V\u2069 على امتداد المؤشر، وكل قسم صغير \u20660.05 V\u2069. انقر على خط التدريج المقابل لتسجّل هذه المجموعة.');
       if (!formed()) {
         const i = fruit.source.geometry().depths.findIndex((d) => d <= 0);
-        return say('抓住' + (i ? '锌片' : '铜片') + '的夹头，朝梨推入果肉。两片约相隔 1 cm。', fruit.blades[i]);
+        return say('أمسك ملقط ' + (i ? 'صفيحة الزنك' : 'صفيحة النحاس') + '، وادفعه في لب الإجاصة. والمسافة بين الصفيحتين نحو ⁦1 cm⁩.', fruit.blades[i]);
       }
       if (near === 'plates') {
         const g = snap();
         const target = alternate
-          ? '原片距 ' + baseline.geo.spacing + ' mm，原插深 ' + baseline.geo.depths.join(' / ') + ' mm。'
+          ? 'المسافة الأصلية بين الصفيحتين ⁦' + baseline.geo.spacing + ' mm⁩، وعمق الغرس الأصلي ⁦' + baseline.geo.depths.join(' / ') + ' mm\u2069.'
           : '';
         return say(
-          '当前片距 ' + g.spacing + ' mm，铜、锌插深 ' + g.depths.join(' / ') + ' mm。' + target + '定位后回全景继续。',
+          'المسافة الحالية بين الصفيحتين ⁦' + g.spacing + ' mm⁩، وعمق غرس النحاس والزنك ⁦' + g.depths.join(' / ') + ' mm\u2069.' + target + 'بعد التثبيت عُد إلى المنظر الكامل وتابع.',
         );
       }
       const { missing, extra } = topology();
       if (extra || missing) {
         if (sw.closed && meter.reverse)
-          return say('表针向零线左侧偏转。断开开关，把电压表红柱接到电阻箱电势较高的一侧。', sw.group);
-        if (sw.closed) return say('先断开开关，再改接电压表或电阻箱的接线。', sw.group);
+          return say('انحرف المؤشر يسار خط الصفر. افتح القاطعة، وصِل المربط الأحمر لمقياس الفولت بالجهة الأعلى كموناً من علبة المقاومات.', sw.group);
+        if (sw.closed) return say('افتح القاطعة أولاً، ثم غيّر وصل مقياس الفولت أو علبة المقاومات.', sw.group);
         return say(
-          extra ? '有导线旁路了器件或接到了另一量程，检查并拆下。' : missing[2],
+          extra ? 'أحد الأسلاك يتجاوز عنصراً أو موصول بمجال آخر؛ فتحقق منه وانزعه.' : missing[2],
           extra ? null : bench.posts.find((p) => p.id === missing[0]).ring,
         );
       }
       if (comparison) return say(comparison);
       if (baseline) {
         if (box.part.R !== reference.ohms)
-          return say('把电阻箱调回 ' + reference.ohms + ' Ω，保持外电阻相同，再比较电极位置。', box.knobs[0]);
+          return say('أعِد علبة المقاومات إلى ⁦' + reference.ohms + ' Ω⁩، وأبقِ المقاومة الخارجية نفسها، ثم قارن موضع القطبين.', box.knobs[0]);
         const g = snap(),
           sp = Math.abs(g.spacing - baseline.geo.spacing) > 1,
           dep = g.depths.some((d, i) => Math.abs(d - baseline.geo.depths[i]) > 1);
         if (alternate && (sp || dep))
           return say(
             sw.closed
-              ? '已测改变后的位置。断开开关，再将电极放回原来的插孔。'
-              : '恢复原片距 ' +
+              ? 'قِيس الموضع بعد التغيير. افتح القاطعة، ثم أعِد القطبين إلى ثقبيهما الأصليين.'
+              : 'أعِد المسافة الأصلية بين الصفيحتين ⁦' +
                   baseline.geo.spacing +
-                  ' mm，铜、锌插深 ' +
+                  ' mm⁩، وعمق غرس النحاس والزنك ⁦' +
                   baseline.geo.depths.join(' / ') +
-                  ' mm。再测同一阻值，检查电池有没有漂移。',
+                  ' mm⁩. ثم قِس عند المقاومة نفسها، لتتحقق هل انحرفت البطارية.',
             sw.closed ? sw.group : fruit.blades[alternate.index],
           );
         if (alternate)
           return say(
-            sw.closed ? '按原位置再读一次端电压，和先前读数比较。' : '位置已恢复，合上开关再读端电压。',
+            sw.closed ? 'اقرأ التوتر بين الطرفين مرة أخرى في الموضع الأصلي، وقارنه بالقراءة السابقة.' : 'أُعيد الموضع، فأغلق القاطعة واقرأ التوتر بين الطرفين.',
             sw.closed ? meter.group : sw.group,
           );
         if (!sp && !dep)
           return say(
-            sw.closed ? '先断开开关，再只改片距或插深。' : '保持电阻箱不动，把一片插深一些，或横移一片改变片距。',
+            sw.closed ? 'افتح القاطعة أولاً، ثم غيّر المسافة بين الصفيحتين أو عمق الغرس فقط.' : 'أبقِ علبة المقاومات ثابتة، واغرس إحدى الصفيحتين أعمق قليلاً، أو انقل إحداهما أفقياً لتغيّر المسافة بينهما.',
             sw.closed ? sw.group : fruit.blades[0],
           );
-        if (sp && dep) return say('片距和深度都改变了。请恢复其中一个条件，再比较。', fruit.blades[0]);
+        if (sp && dep) return say('تغيّرت المسافة والعمق معاً. أعِد أحد الشرطين، ثم قارن.', fruit.blades[0]);
       } else if (series && enough(series.samples)) {
         return say(
           sw.closed
-            ? '四种外电阻已有读数。断开开关，到笔记本比较 U 与 U/R。'
-            : '展开笔记本，用本组 U–I 图估算 E 和 r。',
+            ? 'سُجّلت قراءات المقاومات الخارجية الأربع. افتح القاطعة، وقارن في الدفتر U و\u2066U/R\u2069.'
+            : 'افتح الدفتر، وقدّر E وr من المخطط \u2066U–I\u2069 لهذه المجموعة.',
           sw.closed ? sw.group : null,
         );
       }
-      if (!box.part.R) return say('电阻箱在 0 Ω 档，U/R 无法求电流。转动旋钮接入电阻。', box.knobs[0]);
-      if (!sw.closed) return say('合上开关，在表盘上读电阻箱两端的电压。', sw.group);
+      if (!box.part.R) return say('علبة المقاومات على وضع \u20660 Ω\u2069، فلا يمكن حساب التيار من \u2066U/R\u2069. أدِر الزر لتصل مقاومة.', box.knobs[0]);
+      if (!sw.closed) return say('أغلق القاطعة، واقرأ على اللوحة التوتر بين طرفي علبة المقاومات.', sw.group);
       if (series?.samples.at(-1)?.ohms === box.part.R && !baseline)
-        return say('已记录 ' + box.part.R + ' Ω。可断开开关再换阻值，缩短每次放电时间。', box.knobs[0]);
-      say('电阻箱 ' + box.part.R + ' Ω。点电压表近看，读路端电压。', meter.group);
+        return say('سُجّلت ⁦' + box.part.R + ' Ω⁩. يمكنك فتح القاطعة ثم تغيير القيمة، لتقصّر زمن كل تفريغ.', box.knobs[0]);
+      say('علبة المقاومات ⁦' + box.part.R + ' Ω⁩. انقر على مقياس الفولت لتقترب، واقرأ التوتر بين طرفي المولّد.', meter.group);
     }
     function changed(_, ev = {}) {
       if (ev.msg) return say(ev.msg);
@@ -221,14 +221,14 @@ export default {
       form.hidden = !!baseline || sw.closed || !enough(samples);
       const shown = baseline || series;
       summary.textContent = shown
-        ? '图中第 ' +
+        ? 'المجموعة ' +
           shown.id +
-          ' 组：片距 ' +
+          ' في المخطط: المسافة بين الصفيحتين ⁦' +
           shown.geo.spacing +
-          ' mm，铜、锌插深 ' +
+          ' mm⁩، وعمق غرس النحاس والزنك ⁦' +
           shown.geo.depths.join(' / ') +
-          ' mm。' +
-          (baseline ? '本组估得 E = ' + baseline.emf.toFixed(2) + ' V，r = ' + baseline.kOhm.toFixed(2) + ' kΩ。' : '')
+          ' mm\u2069.' +
+          (baseline ? 'التقدير في هذه المجموعة: ⁦E = ' + baseline.emf.toFixed(2) + ' V، r = ' + baseline.kOhm.toFixed(2) + ' kΩ\u2069.' : '')
         : '';
     }
     function read(hit) {
@@ -265,31 +265,31 @@ export default {
             if (Math.abs(reference.volts - volts) <= 0.051 && (above || below)) {
               comparison =
                 ohms +
-                ' Ω 时，原位置读 ' +
+                ' Ω⁩: القراءة في الموضع الأصلي ⁦' +
                 reference.volts.toFixed(2) +
-                ' V，改变' +
+                ' V⁩، وبعد تغيير ' +
                 alternate.what +
-                '后读 ' +
+                ' القراءة ⁦' +
                 alternate.volts.toFixed(2) +
-                ' V，放回原位置读 ' +
+                ' V⁩، وبعد الإعادة إلى الموضع الأصلي ⁦' +
                 volts.toFixed(2) +
-                ' V。';
+                ' V\u2069.';
               bar.done('compare');
             } else {
               reference = { ohms, volts };
               alternate = null;
               updateGraph();
               leave();
-              return say('恢复位置后，三次读数不足以分清位置影响和放电漂移。断开稍候，以当前读数为参照重新比较。');
+              return say('بعد إعادة الموضع، لا تكفي القراءات الثلاث للتمييز بين أثر الموضع وانحراف التفريغ. افتح الدارة وانتظر قليلاً، واتخذ القراءة الحالية مرجعاً للمقارنة من جديد.');
             }
           } else if (!alternate && sp !== dep) {
             if (Math.abs(volts - reference.volts) < 0.049) {
               updateGraph();
               leave();
-              return say('读数差不到一格。保持外电阻相同，再多改变一点片距或插深。');
+              return say('الفرق بين القراءتين أقل من قسم. أبقِ المقاومة الخارجية نفسها، وغيّر المسافة بين الصفيحتين أو عمق الغرس أكثر قليلاً.');
             }
             const displacement = fruit.blades.map((blade, i) => blade.position.distanceTo(baseline.positions[i]));
-            alternate = { volts, what: sp ? '片距' : '插深', index: displacement[0] >= displacement[1] ? 0 : 1 };
+            alternate = { volts, what: sp ? 'المسافة بين الصفيحتين' : 'عمق الغرس', index: displacement[0] >= displacement[1] ? 0 : 1 };
           }
         }
       } else {
@@ -298,7 +298,7 @@ export default {
           bar.undo('measure');
           updateGraph();
           leave();
-          return say('同一负载的读数已变化至少一格。旧组留在表中，当前读数开始新组。');
+          return say('تغيّرت قراءة الحمل نفسه قسماً على الأقل. تبقى المجموعة القديمة في الجدول، وتبدأ القراءة الحالية مجموعة جديدة.');
         }
         if (enough(series.samples)) bar.done('measure');
       }
@@ -308,15 +308,15 @@ export default {
     function estimate() {
       if (sw.closed || !series || !enough(series.samples)) return;
       const fit = fitFruit(series.samples);
-      if (!fit || fit.kOhm <= 0) return say('本组点没有给出下降趋势，复查电极位置、外电阻和表的读数。');
+      if (!fit || fit.kOhm <= 0) return say('نقاط هذه المجموعة لا تُظهر اتجاهاً هابطاً، فراجع موضع القطبين والمقاومة الخارجية وقراءة المقياس.');
       const maxResidual = Math.max(
         ...series.samples.map((p) => Math.abs(p.volts - fit.emf + (fit.kOhm * 1000 * p.volts) / p.ohms)),
       );
-      if (maxResidual > 0.055) return say('有测点偏离直线超过一小格。保留本表，断电后另测一组，缩短每次通电时间。');
+      if (maxResidual > 0.055) return say('بعض النقاط تبتعد عن المستقيم أكثر من قسم صغير. احتفظ بهذا الجدول، وبعد قطع التيار قِس مجموعة أخرى، وقصّر زمن كل تغذية.');
       const [e, r] = fields.map((f) => f.valueAsNumber);
-      if (!Number.isFinite(e) || Math.abs(e - fit.emf) > 0.035) return say('读直线外推到 I = 0 时的纵截距，单位 V。');
+      if (!Number.isFinite(e) || Math.abs(e - fit.emf) > 0.035) return say('اقرأ التقاطع مع المحور العمودي عند مد المستقيم إلى \u2066I = 0\u2069، بوحدة V.');
       if (!Number.isFinite(r) || Math.abs(r - fit.kOhm) > Math.max(0.12, fit.kOhm * 0.1))
-        return say('用直线的电压降除以电流增量；横轴是 mA，所得内阻单位为 kΩ。');
+        return say('اقسم هبوط التوتر على المستقيم على زيادة شدة التيار؛ والمحور الأفقي بـ mA، فتكون وحدة المقاومة الداخلية kΩ.');
       baseline = { ...series, emf: e, kOhm: r, positions: fruit.blades.map((b) => b.position.clone()) };
       reference = series.samples.at(-1);
       bar.done('fit');
@@ -329,7 +329,7 @@ export default {
         obj: b,
         plane: 'xz',
         offset: Y,
-        hint: '抓夹头推入或拉出，横移改变两片间距',
+        hint: 'أمسك الملقط وادفعه أو اسحبه، وانقله أفقياً لتغيّر المسافة بين الصفيحتين',
         enabled: () => near !== 'meter',
         onTap() {
           if (near) return;
@@ -344,7 +344,7 @@ export default {
         },
         onDrag(p, start) {
           if (!start) return;
-          if (sw.closed) return say('先断开开关，再移动铜、锌片，避免把两种几何条件记成同一组。', sw.group);
+          if (sw.closed) return say('افتح القاطعة أولاً، ثم حرّك صفيحتي النحاس والزنك، كي لا تسجّل شرطين هندسيين مختلفين في مجموعة واحدة.', sw.group);
           const old = b.position.clone();
           const dx = p.x - start.x,
             dz = p.z - start.z;
@@ -359,7 +359,7 @@ export default {
           }
           circuit.solve();
           const g = snap();
-          say('片距 ' + g.spacing + ' mm；铜、锌插深 ' + g.depths.join(' / ') + ' mm。');
+          say('المسافة بين الصفيحتين ⁦' + g.spacing + ' mm⁩؛ وعمق غرس النحاس والزنك ⁦' + g.depths.join(' / ') + ' mm\u2069.');
         },
         onEnd() {
           if (alternate && !sw.closed && b.position.distanceTo(baseline.positions[i]) < 0.003) {
@@ -377,7 +377,7 @@ export default {
         plane: 'xz',
         offset: 0.043,
         enabled: () => !near,
-        hint: i ? '转动百欧档旋钮' : '转动千欧档旋钮',
+        hint: i ? 'أدِر زر خانة المئات' : 'أدِر زر خانة الآلاف',
         onStart(p) {
           knobBase = group.worldToLocal(knob.getWorldPosition(new THREE.Vector3()));
           angle = p ? Math.atan2(p.x - knobBase.x, knobBase.z - p.z) : 0;
@@ -397,7 +397,7 @@ export default {
     ];
     const manip = draggable(group, drags, { highlight: true });
     function freshGroup() {
-      if (sw.closed) return say('先断开开关，再开始新组。', sw.group);
+      if (sw.closed) return say('افتح القاطعة أولاً، ثم ابدأ مجموعة جديدة.', sw.group);
       series = baseline = reference = alternate = comparison = null;
       fields.forEach((f) => (f.value = ''));
       bar.undo('measure', 'fit', 'compare');
@@ -448,7 +448,7 @@ export default {
             active = wiring;
             if (sw.closed && (bench.drag?.from || bench.drag?.wire)) {
               bench.drag = null;
-              say('先断开开关，再改接导线。', sw.group);
+              say('افتح القاطعة أولاً، ثم غيّر وصل الأسلاك.', sw.group);
             }
             return true;
           }
@@ -478,7 +478,7 @@ export default {
       mount(panel) {
         ui = panel;
         bar.attach(panel);
-        rows = table(['组', '距/铜深/锌深 mm', 'R / Ω', 'U / V', 'U/R / mA', '通电累计']);
+        rows = table(['المجموعة', 'المسافة/عمق النحاس/عمق الزنك \u2066mm\u2069', 'R / Ω', 'U / V', 'U/R / mA', 'زمن التغذية المتراكم']);
         plot = chart({
           x: { label: 'I / mA', min: 0, max: 0.45 },
           y: { label: 'U / V', min: 0, max: 1 },
@@ -489,25 +489,25 @@ export default {
           height: 190,
         });
         summary = note('');
-        fields = ['电动势 / V', '内阻 / kΩ'].map((label) =>
+        fields = ['القوة المحركة \u2066/ V\u2069', 'المقاومة الداخلية \u2066/ kΩ\u2069'].map((label) =>
           h('input', { type: 'number', step: '.01', 'aria-label': label }),
         );
         form = h(
           'div',
           { class: 'ctl' },
-          note('I ≈ U/R。根据同一电极配置的 U–I 图，读纵截距，求斜率绝对值。'),
+          note('\u2066I ≈ U/R\u2069. من المخطط \u2066U–I\u2069 لترتيب القطبين نفسه، اقرأ التقاطع مع المحور العمودي، واحسب القيمة المطلقة للميل.'),
           h('label', {}, 'E / V ', fields[0]),
           h('label', {}, 'r / kΩ ', fields[1]),
-          buttons([{ text: '核对估计', onClick: estimate }]).el,
+          buttons([{ text: 'تحقق من التقدير', onClick: estimate }]).el,
         );
         panel.data.append(summary, plot.el, form, rows.el);
         panel.notes.append(
           note(
-            '铜片接正，锌片接负。梨中的电阻按片距和接触面积近似；持续放电的有效内阻逐渐增大，断开后逐渐恢复。读数是这枚模拟电池的结果。电压表 1.5 V 档内阻 3 MΩ，远大于本实验电阻箱阻值。',
+            'صفيحة النحاس موصولة بالموجب، والزنك بالسالب. وتُقرَّب المقاومة داخل الإجاصة بحسب المسافة بين الصفيحتين ومساحة التماس؛ وفي التفريغ المستمر تزداد المقاومة الداخلية الفعالة تدريجياً، وبعد الفصل تعود تدريجياً. والقراءات نتيجة هذه البطارية المحاكاة. ومقاومة مقياس الفولت الداخلية على مجال \u20661.5 V\u2069 هي \u20663 MΩ\u2069، وهي أكبر بكثير من قيم علبة المقاومات في هذه التجربة.',
           ),
           buttons([
-            { text: '保留记录，另测一组', onClick: freshGroup },
-            { text: '全部重做', onClick: reset },
+            { text: 'احتفظ بالسجل، وقِس مجموعة أخرى', onClick: freshGroup },
+            { text: 'أعِد كل شيء', onClick: reset },
           ]).el,
         );
         updateGraph();

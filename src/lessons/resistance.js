@@ -10,10 +10,10 @@ import { canvasTex } from './kit/props.js';
 import { paint, inked } from '../live/ink.js';
 
 const WIRES = [
-  { k: '①', mat: '镍铬', l: 1.0, s: 0.1, rho: 1.1 },
-  { k: '②', mat: '镍铬', l: 0.5, s: 0.1, rho: 1.1 },
-  { k: '③', mat: '镍铬', l: 1.0, s: 0.2, rho: 1.1 },
-  { k: '④', mat: '锰铜', l: 1.0, s: 0.1, rho: 0.44 },
+  { k: '①', mat: 'نيكل-كروم', l: 1.0, s: 0.1, rho: 1.1 },
+  { k: '②', mat: 'نيكل-كروم', l: 0.5, s: 0.1, rho: 1.1 },
+  { k: '③', mat: 'نيكل-كروم', l: 1.0, s: 0.2, rho: 1.1 },
+  { k: '④', mat: 'منغنين', l: 1.0, s: 0.1, rho: 0.44 },
 ].map((w) => ({ ...w, R: (w.rho * w.l) / w.s }));
 const BOARD = { x: 0.085, z: -0.05, w: 0.2, d: 0.15 };
 const ROWZ = [-0.098, -0.066, -0.034, -0.002];
@@ -21,20 +21,20 @@ const FULL = 0.15;     // 1.0 m 的电阻丝在板上画成 15 cm（课本的示
 
 export default {
   id: 'resistance',
-  fig: '图16.3-4',
-  title: '影响导体电阻大小的因素',
-  stampText: '探究',
+  fig: '',
+  title: 'العوامل المؤثرة في مقاومة الناقل',
+  stampText: 'استقصاء',
   predict: {
-    q: '横截面积相同、长度不同的两根镍铬合金丝，分别接入同一个电路（图16.3-4）。<br>电流表的示数——',
-    hint: '课本第 78 页「演示」',
-    options: ['接长的那根时大', '接短的那根时大', '一样大'],
+    q: 'سلكان من سبيكة النيكل-كروم متساويا مساحة المقطع مختلفا الطول، يوصل كل منهما بالدارة نفسها.<br>فإن قراءة مقياس الأمبير…',
+    hint: 'تجارب إضافية · الكهرباء',
+    options: ['تكون أكبر مع السلك الطويل', 'تكون أكبر مع السلك القصير', 'متساوية'],
     answer: 1,
   },
   conclusion: {
     crops: [{ page: 85, rect: [62, 314, 360, 400] }, { page: 85, rect: [62, 546, 360, 590] }],   // 课本第 79 页
-    quote: '横截面积相同时，较长的镍铬合金丝中电流较小；长度相同时，横截面积较小的镍铬合金丝中电流较小。导体的电阻是导体本身的一种性质，它的大小取决于导体的材料、长度和横截面积等因素。',
-    why: '电源电压不变，接入的导体电阻越大，电路中的电流就越小——所以可以用电流表示数的大小来比较电阻的大小。每次只改变一个因素（长度、横截面积或材料），其他因素保持相同，这叫<b>控制变量</b>。导体越长、越细，电阻越大；长度、粗细相同时，镍铬合金丝的电阻比锰铜丝大。把两根相同的丝串起来相当于变长，并起来相当于变粗。',
-    src: '课本第 78–79 页 · 第十六章 第3节 电阻',
+    quote: 'عند تساوي مساحة المقطع يكون التيار في سلك النيكل-كروم الأطول أصغر؛ وعند تساوي الطول يكون التيار في سلك النيكل-كروم الأصغر مقطعاً أصغر. ومقاومة الناقل خاصية للناقل نفسه، وتتعلق قيمتها بمادته وطوله ومساحة مقطعه وعوامل أخرى.',
+    why: 'توتر المولّد ثابت، فكلما كبرت مقاومة الناقل الموصول صغرت شدة التيار في الدارة؛ لذا يمكن مقارنة المقاومات بقراءة مقياس الأمبير. ونغيّر في كل مرة عاملاً واحداً فقط (الطول أو مساحة المقطع أو المادة)، ونُبقي العوامل الأخرى نفسها، وهذا يُسمّى <b>ضبط المتغيرات</b>. وكلما كان الناقل أطول وأرفع كانت مقاومته أكبر؛ وعند تساوي الطول والسماكة تكون مقاومة سلك النيكل-كروم أكبر من مقاومة سلك المنغنين. ووصل سلكين متماثلين على التسلسل يكافئ إطالة السلك، ووصلهما على التفرع يكافئ زيادة سماكته.',
+    src: 'تجارب إضافية · الكهرباء',
   },
 
   create({ tag, look, back }) {
@@ -51,7 +51,7 @@ export default {
       WIRES.forEach((w, i) => {
         // 字写在电阻丝的前面（靠近看的人），不会被接线柱挡住
         const y = ((ROWZ[i] + 0.008 + 0.009 - (BOARD.z - BOARD.d / 2)) / BOARD.d) * H + 10;
-        g.fillText(`${w.k} ${w.mat}${w.mat === '镍铬' ? '合金' : ''}丝  ${w.l.toFixed(1)} m  ${w.s} mm²`, 150, y);
+        g.fillText(`${w.k} سلك ${w.mat}  ⁦${w.l.toFixed(1)} m  ${w.s} mm²⁩`, 150, y);
       });
     });
     const board = inked(new THREE.Mesh(new THREE.BoxGeometry(BOARD.w, 0.008, BOARD.d), [paint(0xc9d6e8), paint(0xc9d6e8), new THREE.MeshLambertMaterial({ map: boardTex }), paint(0xc9d6e8), paint(0xc9d6e8), paint(0xc9d6e8)]), { width: 1.2 });
@@ -59,7 +59,7 @@ export default {
     group.add(board);
     const parts = WIRES.map((w, i) => {
       const len = FULL * w.l;
-      const p = C.add(wirePart(`W${i + 1}`, { length: len, R: w.R, color: w.mat === '锰铜' ? 0xc0814f : 0x8e97a6, thick: w.s > 0.15 ? 0.0018 : 0.0011 }), [BOARD.x - FULL / 2 + len / 2, ROWZ[i] + 0.008]);
+      const p = C.add(wirePart(`W${i + 1}`, { length: len, R: w.R, color: w.mat === 'منغنين' ? 0xc0814f : 0x8e97a6, thick: w.s > 0.15 ? 0.0018 : 0.0011 }), [BOARD.x - FULL / 2 + len / 2, ROWZ[i] + 0.008]);
       p.group.position.y = 0.008;
       return p;
     });
@@ -73,7 +73,7 @@ export default {
     });
     group.add(C.group);
     C.wire('S.a', 'A.0.6').wire('A.-', 'E.-');
-    for (const [txt, x, z] of [['电源', -0.1, -0.135], ['开关', 0.12, 0.112], ['电流表', -0.07, 0.115]]) tag(txt, 'pill').loc(group, x, 0.005, z);
+    for (const [txt, x, z] of [['المولّد', -0.1, -0.135], ['القاطعة', 0.12, 0.112], ['مقياس الأمبير', -0.07, 0.115]]) tag(txt, 'pill').loc(group, x, 0.005, z);
 
     let W = null;
     const S = { rows: new Map() };
@@ -83,17 +83,17 @@ export default {
       if (!W) return;
       if (ev.msg) return W.status(ev.msg);
       const on = inCircuit(), i = Math.abs(A.value || 0);
-      if (!on.length) return W.status(!sw.closed ? '开关断开了。' : '把电源的 “+” 接线柱和开关的另一个接线柱，分别接到示教板上<b>同一根</b>电阻丝的两端。');
-      if (A.reverse) return W.status('电流表指针反偏了：电流要从 “0.6” 或 “3” 接线柱流进，从 “−” 流出。');
-      if (A.over) return W.status(`电流超过了 0.6 A，指针打到了头——换接电流表的 “3” 接线柱再读。`);
+      if (!on.length) return W.status(!sw.closed ? 'فُتحت القاطعة.' : 'صِل المربط «+» للمولّد والمربط الآخر للقاطعة بطرفي سلك مقاومة <b>واحد</b> على لوحة العرض.');
+      if (A.reverse) return W.status('انحرف مؤشر مقياس الأمبير بالاتجاه المعاكس: يجب أن يدخل التيار من المربط «0.6» أو «3»، ويخرج من «−».');
+      if (A.over) return W.status(`تجاوز التيار \u20660.6 A\u2069، فوصل المؤشر إلى نهايته؛ فصِل مربط «3» لمقياس الأمبير ثم اقرأ.`);
       const div = A.range > 1 ? 0.1 : 0.02;
       const v = Math.round(i / div) * div;
       if (on.length > 1) {
         const ser = on.every((p) => Math.abs(Math.abs(p.I) - i) < 0.005);
-        return W.status(`现在 ${on.map((p) => WIRES[parts.indexOf(p)].k).join('')} 两根丝${ser ? '<b>串联</b>着接在电路里，相当于把导线接长了' : '<b>并联</b>着接在电路里，相当于把导线变粗了'}：电流 ${v.toFixed(2)} A。`);
+        return W.status(`الآن السلكان ${on.map((p) => WIRES[parts.indexOf(p)].k).join('')} ${ser ? 'موصولان <b>على التسلسل</b> في الدارة، وهذا يكافئ إطالة السلك' : 'موصولان <b>على التفرع</b> في الدارة، وهذا يكافئ زيادة سماكة السلك'}: شدة التيار \u2066${v.toFixed(2)} A\u2069.`);
       }
       const w = WIRES[parts.indexOf(on[0])];
-      W.status(`接入 ${w.k} ${w.mat} ${w.l.toFixed(1)} m ${w.s} mm²：电流表示数 ${v.toFixed(2)} A。点“记下这一根”。`);
+      W.status(`وُصل ${w.k} ${w.mat} \u2066${w.l.toFixed(1)} m\u2069 \u2066${w.s} mm²\u2069: قراءة مقياس الأمبير \u2066${v.toFixed(2)} A\u2069. انقر «سجّل هذا السلك».`);
     };
     const bench = new Bench(C, group, { onChange: judge, maxWires: 8 });
 
@@ -109,14 +109,14 @@ export default {
       view: { elev: 48, azim: 0, lookY: 0.25, margin: 1.0 },
       pointer: bench.pointer(),
       mount(ui) {
-        const pick = seg('把哪根电阻丝接进电路', WIRES.map((w) => w.k), (_, k) => use(k), { value: -1 });
-        const tb = table(['电阻丝', '材料', '长度/m', '横截面积/mm²', '电流/A']);
-        const rec = buttons([{ text: '记下这一根', onClick: () => {
+        const pick = seg('أي سلك مقاومة تصل في الدارة', WIRES.map((w) => w.k), (_, k) => use(k), { value: -1 });
+        const tb = table(['سلك المقاومة', 'المادة', 'الطول \u2066/m\u2069', 'مساحة المقطع \u2066/mm²\u2069', 'شدة التيار \u2066/A\u2069']);
+        const rec = buttons([{ text: 'سجّل هذا السلك', onClick: () => {
           const on = inCircuit();
-          if (on.length !== 1 || A.reverse || A.over) return ui.status('先只把<b>一根</b>电阻丝接进电路，让电流表正常偏转。');
+          if (on.length !== 1 || A.reverse || A.over) return ui.status('صِل أولاً سلك مقاومة <b>واحداً</b> فقط في الدارة، لينحرف مقياس الأمبير انحرافاً نظامياً.');
           const k = parts.indexOf(on[0]), w = WIRES[k];
           const div = A.range > 1 ? 0.1 : 0.02, v = +(Math.round(Math.abs(A.value) / div) * div).toFixed(2);
-          if (S.rows.has(k)) return ui.status(`${w.k} 已经记过了，换一根。`);
+          if (S.rows.has(k)) return ui.status(`سُجّل ${w.k} من قبل، فاستبدل به سلكاً آخر.`);
           S.rows.set(k, v);
           tb.add([w.k, w.mat, w.l.toFixed(1), w.s, v.toFixed(2)]);
           pick.tick(k);
@@ -124,17 +124,17 @@ export default {
           if (has(0, 1)) W.goal.done('length');
           if (has(0, 2)) W.goal.done('area');
           if (has(0, 3)) W.goal.done('material');
-          const tip = has(0, 1) && !W.said1 ? (W.said1 = '①和②只有长度不同：长的那根电流小，电阻大。') : has(0, 2) && !W.said2 ? (W.said2 = '①和③只有粗细不同：细的那根电流小，电阻大。') : has(0, 3) && !W.said3 ? (W.said3 = '①和④只有材料不同：镍铬丝中电流小，电阻比锰铜大。') : '';
-          ui.status(`记下了 ${w.k}：${v.toFixed(2)} A。${tip || '再换一根，和 ① 比一比（每次只让一个因素不同）。'}`);
+          const tip = has(0, 1) && !W.said1 ? (W.said1 = '① و② يختلفان في الطول فقط: الأطول تياره أصغر، فمقاومته أكبر.') : has(0, 2) && !W.said2 ? (W.said2 = '① و③ يختلفان في السماكة فقط: الأرفع تياره أصغر، فمقاومته أكبر.') : has(0, 3) && !W.said3 ? (W.said3 = '① و④ يختلفان في المادة فقط: التيار في سلك النيكل-كروم أصغر، فمقاومته أكبر من المنغنين.') : '';
+          ui.status(`سُجّل ${w.k}: \u2066${v.toFixed(2)} A\u2069. ${tip || 'استبدل به سلكاً آخر، وقارنه بـ ① (اجعل عاملاً واحداً فقط مختلفاً في كل مرة).'}`);
         } }]);
-        const close = buttons([{ text: '凑近看电流表', ghost: true, onClick: () => {
+        const close = buttons([{ text: 'اقترب من مقياس الأمبير', ghost: true, onClick: () => {
           near = !near;
-          if (near) { look([-0.07, 0.056, 0.085], [0.25, 0.45, 0.86], 0.15, () => { near = false; close.btns[0].textContent = '凑近看电流表'; back(); }); close.btns[0].textContent = '↩ 回到整个电路'; }
-          else { back(); close.btns[0].textContent = '凑近看电流表'; }
+          if (near) { look([-0.07, 0.056, 0.085], [0.25, 0.45, 0.86], 0.15, () => { near = false; close.btns[0].textContent = 'اقترب من مقياس الأمبير'; back(); }); close.btns[0].textContent = '↩ عُد إلى الدارة كاملة'; }
+          else { back(); close.btns[0].textContent = 'اقترب من مقياس الأمبير'; }
         } }]);
-        ui.controls.append(pick.el, rec.el, close.el, note('也可以自己连：从电源 “+” 接线柱拖到电阻丝一端，再从电阻丝另一端拖到开关。试试把两根丝<b>串起来</b>或<b>并起来</b>接入。'));
+        ui.controls.append(pick.el, rec.el, close.el, note('ويمكنك الوصل بنفسك: اسحب من المربط «+» للمولّد إلى أحد طرفي سلك المقاومة، ثم من طرفه الآخر إلى القاطعة. وجرّب وصل سلكين <b>على التسلسل</b> أو <b>على التفرع</b>.'));
         ui.data.append(tb.el);
-        W = { status: (m) => ui.status(m), goal: goals(ui, [['length', '比较 ① 和 ②（只有长度不同）'], ['area', '比较 ① 和 ③（只有横截面积不同）'], ['material', '比较 ① 和 ④（只有材料不同）']]) };
+        W = { status: (m) => ui.status(m), goal: goals(ui, [['length', 'قارن ① و② (يختلفان في الطول فقط)'], ['area', 'قارن ① و③ (يختلفان في مساحة المقطع فقط)'], ['material', 'قارن ① و④ (يختلفان في المادة فقط)']]) };
         judge(C);
       },
       update(dt) { C.update(dt); bench.update(dt); },

@@ -11,14 +11,14 @@ import { springRelease } from './kit/momentumSpring.js';
 import { TRACK_Y } from './kit/momentumRig.js';
 import { momentumBench, point, panSeat, coilHome, freeLength, springSeat } from './kit/momentumBench.js';
 
-const names = ['甲', '乙'];
-const modes = ['弹开', '粘连', '弹簧分开'];
+const names = ['المنزلقة أ', 'المنزلقة ب'];
+const modes = ['الارتداد', 'الالتصاق', 'الانفصال بالنابض'];
 const stages = [
-  ['mass', '称两块质量'],
-  ['level', '通气调平'],
-  ['elastic', '弹开'],
-  ['stick', '粘连'],
-  ['spring', '弹簧分开'],
+  ['mass', 'زِن المنزلقتين'],
+  ['level', 'شغّل الهواء وسوِّ السكة'],
+  ['elastic', 'الارتداد'],
+  ['stick', 'الالتصاق'],
+  ['spring', 'الانفصال بالنابض'],
 ];
 const homeX = [-0.46, 0];
 const springX = [-0.118, 0.096];
@@ -26,27 +26,27 @@ const squeeze = 0.05;
 const tiltGain = 0.12;
 const tms = (e) => Number(((e.exit - e.enter) * 1000).toFixed(1));
 const atRail = (x) => point(x, TRACK_Y, 0);
-const eventName = (e) => (e.stage ? '碰后' : '碰前') + names[e.glider];
-const gateName = (i) => (i ? '右门' : '左门');
+const eventName = (e) => (e.stage ? 'بعد التصادم: ' : 'قبل التصادم: ') + names[e.glider];
+const gateName = (i) => (i ? 'البوابة اليمنى' : 'البوابة اليسرى');
 const kg = (m) => (m / 1000).toFixed(3);
 
 export default {
   id: 'momentum',
-  fig: '图1.4-1',
-  title: '验证动量守恒定律',
-  stampText: '验证',
+  fig: '',
+  title: 'التحقق من مبدأ انحفاظ كمية الحركة',
+  stampText: 'تحقق',
   predict: {
-    q: '质量不同的两块滑块在水平气垫导轨上相撞。如果碰后粘在一起，两块的总动量会怎样变化？',
-    options: ['比碰前小', '与碰前近似相等', '比碰前大'],
+    q: 'منزلقتان مختلفتا الكتلة تتصادمان على سكة هوائية أفقية. إذا التصقتا بعد التصادم، فكيف تتغير كمية الحركة الكلية للمنزلقتين؟',
+    options: ['أصغر مما قبل التصادم', 'تساوي تقريباً ما قبل التصادم', 'أكبر مما قبل التصادم'],
     answer: 1,
   },
   conclusion: {
     page: 17,
     rect: [64.26, 479.57, 378.34, 542.0],
     quote:
-      '理论和实验都表明：如果一个系统不受外力，或者所受外力的矢量和为0，这个系统的总动量保持不变。这就是动量守恒定律（law of conservation of momentum）。',
-    why: '两块滑块组成一个系统。气垫减小摩擦，导轨调平后，沿轨道的合外力近似为零。向右取正，两块的动量要带符号相加。',
-    src: '课本第 13 页 · 第一章 第3节 动量守恒定律',
+      'تبيّن النظرية والتجربة أن الجملة التي لا تخضع لقوى خارجية، أو محصلة القوى الخارجية المؤثرة فيها صفر، تبقى كمية حركتها الكلية ثابتة. وهذا هو مبدأ انحفاظ كمية الحركة.',
+    why: 'المنزلقتان تشكّلان جملة. والوسادة الهوائية تنقص الاحتكاك، وبعد تسوية السكة تكون محصلة القوى الخارجية على امتداد السكة صفراً تقريباً. ونختار جهة اليمين موجبة، فتُجمع كميتا حركة المنزلقتين مع إشارتيهما.',
+    src: 'تجارب إضافية · الميكانيك',
   },
   create(ctx) {
     const rig = momentumBench(),
@@ -89,11 +89,11 @@ export default {
       back: leave,
       steps: stages.map(([id, title]) => ({ id, title, todo: title, target: () => aim })),
     });
-    const data = table(['总动量<br>kg·m/s', '碰前', '碰后', '差的绝对值'], {
-      note: '计时器只读到 0.1 ms，算出的总动量可能略有差别。表中总动量和差值都用未舍入的速度计算。',
+    const data = table(['كمية الحركة الكلية<br>\u2066kg·m/s\u2069', 'قبل التصادم', 'بعد التصادم', 'القيمة المطلقة للفرق'], {
+      note: 'يقرأ المؤقّت حتى \u20660.1 ms\u2069 فقط، فقد تختلف كمية الحركة الكلية المحسوبة قليلاً. وكمية الحركة الكلية والفرق في الجدول محسوبان بالسرعات غير المقرّبة.',
     });
     data.el.classList.add('momentum-totals');
-    const speeds = table(['滑块', 'Δt / ms', 'v / (m/s)']);
+    const speeds = table(['المنزلقة', 'Δt / ms', 'v / (m/s)']);
     const massLine = h('p', { class: 'note', style: 'font-size:15px;color:#354750' }),
       formula = h('p', { class: 'note', style: 'font-size:15px;line-height:1.6;color:#354750' }),
       archive = h('div');
@@ -105,16 +105,16 @@ export default {
         'aria-label': label,
         style: 'width:6.2em;padding:4px',
       });
-    const value = numeric('仪器读数'),
-      before = numeric('碰前总动量'),
-      after = numeric('碰后总动量');
+    const value = numeric('قراءة الجهاز'),
+      before = numeric('كمية الحركة الكلية قبل التصادم'),
+      after = numeric('كمية الحركة الكلية بعد التصادم');
     const unit = h('span'),
       dir = h(
         'select',
-        { 'aria-label': '运动方向' },
-        h('option', { value: '' }, '运动方向'),
-        h('option', { value: '1' }, '向右'),
-        h('option', { value: '-1' }, '向左'),
+        { 'aria-label': 'جهة الحركة' },
+        h('option', { value: '' }, 'جهة الحركة'),
+        h('option', { value: '1' }, 'نحو اليمين'),
+        h('option', { value: '-1' }, 'نحو اليسار'),
       );
     function form(kids, label, action) {
       return h(
@@ -130,10 +130,10 @@ export default {
         h('button', { class: 'go', type: 'submit' }, label),
       );
     }
-    const readForm = form([h('label', {}, unit, ' ', value), ' ', dir], '记下读数', read);
+    const readForm = form([h('label', {}, unit, ' ', value), ' ', dir], 'سجّل القراءة', read);
     const pForm = form(
-      [h('div', {}, h('label', {}, '碰前 ', before)), h('div', {}, h('label', {}, '碰后 ', after))],
-      '核对总动量',
+      [h('div', {}, h('label', {}, 'قبل التصادم ', before)), h('div', {}, h('label', {}, 'بعد التصادم ', after))],
+      'تحقق من كمية الحركة الكلية',
       compare,
     );
     const local = (obj) => group.worldToLocal(obj.getWorldPosition(point(0, 0, 0)));
@@ -155,7 +155,7 @@ export default {
       const event = pendingEvent();
       const weighing = bar.current === 'mass' && onScale() && masses[pan] === null;
       readForm.hidden = !(weighing || (measured() && event && near === event.gate));
-      unit.textContent = weighing ? names[pan] + '的质量 / g' : (event ? eventName(event) : '') + ' / ms';
+      unit.textContent = weighing ? names[pan] + ': الكتلة \u2066/ g\u2069' : (event ? eventName(event) : '') + ' / ms';
       dir.hidden = weighing;
       pForm.hidden = !(measured() && !event && !bar.finished);
       speeds.el.hidden = bar.finished || !readings.length;
@@ -165,69 +165,69 @@ export default {
       mark(null);
       updateForms();
       const say = (s, obj) => tell(prefix + s, obj);
-      if (bar.finished) return say('三组数据都已核对，可以掀开课本原文。');
+      if (bar.finished) return say('تحققت المجموعات الثلاث، فيمكنك كشف نص الكتاب.');
       if (bar.current === 'mass') {
-        if (ballast === null) return say('把 100 g 砝码拖到任一滑块上，使两块质量不同。', rig.weight);
+        if (ballast === null) return say('اسحب الثقل \u2066100 g\u2069 إلى أي من المنزلقتين، لتختلف كتلتاهما.', rig.weight);
         if (onScale()) {
-          if (masses[pan] === null) return say('从天平屏上读出总质量，连同砝码一起计入。', rig.lcd);
+          if (masses[pan] === null) return say('اقرأ الكتلة الكلية من شاشة الميزان، مع احتساب الثقل.', rig.lcd);
           mark(homeX[pan]);
-          return say('把称过的' + names[pan] + '放回导轨三角标记处。', carts[pan]);
+          return say('أعِد ' + names[pan] + ' بعد وزنها إلى علامة المثلث على السكة.', carts[pan]);
         }
         const i = masses.indexOf(null);
-        return say('把' + names[i] + '拖到前方天平的秤盘上，测量它参加碰撞时的质量。', carts[i]);
+        return say('اسحب ' + names[i] + ' إلى كفة الميزان في الأمام، لتقيس كتلتها التي ستدخل بها التصادم.', carts[i]);
       }
       if (bar.current === 'level') {
-        if (!air) return say('点开气源减小摩擦，观察松开的乙会不会自己滑走。', rig.power);
+        if (!air) return say('انقر لتشغيل مصدر الهواء فينقص الاحتكاك، وارصد هل تنزلق المنزلقة ب وحدها بعد إفلاتها.', rig.power);
         if (tilt !== 0)
-          return say(near === 'level' ? '上下拖金色调平轮，让气泡居中。' : '导轨有坡度，乙会向低处滑。点金色调平轮近看，或上下拖到气泡居中。', rig.screw);
-        if (near === 'level') return say('气泡居中了。回全景，松开乙检验导轨是否水平。');
+          return say(near === 'level' ? 'اسحب عجلة التسوية الذهبية للأعلى وللأسفل، حتى تتوسط الفقاعة.' : 'السكة مائلة، فتنزلق المنزلقة ب نحو الأخفض. انقر على عجلة التسوية الذهبية لتقترب، أو اسحبها للأعلى وللأسفل حتى تتوسط الفقاعة.', rig.screw);
+        if (near === 'level') return say('توسطت الفقاعة. عُد إلى المنظر الكامل، وأفلت المنزلقة ب لتتحقق هل السكة أفقية.');
         if (!settle) {
           mark(0);
-          return say('将乙拖到两门中间再松手。停在原处，说明导轨已调平。', carts[1]);
+          return say('اسحب المنزلقة ب إلى ما بين البوابتين ثم أفلتها. فإذا بقيت في مكانها، فالسكة مسوّاة.', carts[1]);
         }
-        return say('观察乙松手后是否停在原处。');
+        return say('ارصد هل تبقى المنزلقة ب في مكانها بعد إفلاتها.');
       }
       if (run) {
         if (!measured())
           return say(
             springRound()
-              ? '两块从静止向相反方向分开，留意它们各经过哪道门。'
-              : '甲先过左门。看两块相撞后各往哪边走，哪块先过门。',
+              ? 'تنفصل المنزلقتان من السكون باتجاهين متعاكسين، فانتبه إلى البوابة التي تمر بها كل منهما.'
+              : 'تمر المنزلقة أ أولاً بالبوابة اليسرى. انظر إلى أين تذهب كل منهما بعد التصادم، وأيهما تمر بالبوابة أولاً.',
           );
         const e = pendingEvent();
         if (e) {
-          const prompt = '读' + eventName(e) + '的遮光时间。';
-          if (near === null) return say(prompt + '点它经过的计时器。', timers[e.gate].screen);
-          if (near !== e.gate) return say('这道门没有这次记录。回全景，找' + eventName(e) + '经过的门。');
-          return say(prompt + '同一道门按过门先后编号；向右取正。');
+          const prompt = 'اقرأ زمن حجب الضوء — ' + eventName(e) + '.';
+          if (near === null) return say(prompt + 'انقر على المؤقّت الذي مرّت به.', timers[e.gate].screen);
+          if (near !== e.gate) return say('لا يوجد في هذه البوابة تسجيل لهذه المرة. عُد إلى المنظر الكامل، وابحث عن البوابة التي مرّت بها — ' + eventName(e) + '.');
+          return say(prompt + 'ترقّم القراءات في البوابة الواحدة بحسب ترتيب المرور؛ ونختار جهة اليمين موجبة.');
         }
-        return say('用两块的质量乘各自带符号的速度并相加，填写碰前、碰后总动量（保留三位小数）。');
+        return say('اضرب كتلة كل منزلقة في سرعتها مع إشارتها واجمع، واكتب كمية الحركة الكلية قبل التصادم وبعده (إلى ثلاثة أرقام بعد الفاصلة).');
       }
       if (springRound() && sleeves.some(Boolean)) {
         const i = sleeves.indexOf(true);
-        return say('先把' + names[i] + '的搭扣拖回右侧木座，腾出两块之间的位置。', rig.sleeves[i]);
+        return say('اسحب أولاً شريط اللاصق لـ' + names[i] + ' عائداً إلى القاعدة الخشبية اليمنى، لتحرّر المكان بين المنزلقتين.', rig.sleeves[i]);
       }
       const i = placed.indexOf(false);
       if (i !== -1) {
         const x = (springRound() ? springX : homeX)[i];
         mark(x);
-        return say('把' + names[i] + '拖到三角标记处停住，准备' + modes[round] + '。', carts[i]);
+        return say('اسحب ' + names[i] + ' إلى علامة المثلث وأوقفها، استعداداً لـ' + modes[round] + '.', carts[i]);
       }
       if (round === 1 && !sleeves.every(Boolean)) {
         const i = sleeves.indexOf(false);
-        return say('把' + names[i] + '的尼龙搭扣拖到它朝向另一块的端面，使两块相撞时能粘住。', rig.sleeves[i]);
+        return say('اسحب شريط اللاصق لـ' + names[i] + ' إلى طرفها المواجه للمنزلقة الأخرى، لتلتصقا عند التصادم.', rig.sleeves[i]);
       }
       if (springRound()) {
-        if (!coilOn) return say('把木座上的轻弹簧放在两滑块之间。', rig.coil);
+        if (!coilOn) return say('ضع النابض الخفيف الموجود على القاعدة الخشبية بين المنزلقتين.', rig.coil);
         if (!tied) {
-          if (tieStartZ !== null) return say('继续按住甲，向天平一侧拖，把线圈套紧。');
+          if (tieStartZ !== null) return say('تابع الضغط على المنزلقة أ، واسحبها نحو جهة الميزان، لتشدّ الحلقة.');
           mark(springX[0] + squeeze);
-          return say('向右推甲压缩弹簧，到标记处保持按住。', carts[0]);
+          return say('ادفع المنزلقة أ نحو اليمين لتضغط النابض، وأبقِ الضغط عند العلامة.', carts[0]);
         }
-        if (held) return say('细线已绷紧，可以松手。');
-        return say('两块被细线固定，都静止。点细线模拟烧断，观察分开后的方向。', rig.thread);
+        if (held) return say('شُدّ الخيط، فيمكنك الإفلات.');
+        return say('المنزلقتان مثبتتان بخيط، وكلتاهما ساكنة. انقر على الخيط لتحاكي حرقه، وارصد الجهة بعد الانفصال.', rig.thread);
       }
-      return say('乙已静止。向右轻推甲，在左门前松手，让遮光片自由通过光电门。', carts[0]);
+      return say('سكنت المنزلقة ب. ادفع المنزلقة أ نحو اليمين بلطف، وأفلتها قبل البوابة اليسرى، ليمر حاجب الضوء بالبوابة الضوئية بحرية.', carts[0]);
     }
     function closeView() {
       if (near !== null) ctx.back();
@@ -292,7 +292,7 @@ export default {
       rig.thread.visible = false;
       archive.replaceChildren();
       data.clear();
-      massLine.textContent = '甲 — kg　乙 — kg';
+      massLine.textContent = 'المنزلقة أ — kg　المنزلقة ب — kg';
       resetTrial();
       ui?.relock();
       guide();
@@ -306,14 +306,14 @@ export default {
     function recordMass() {
       const grams = value.valueAsNumber,
         actual = 200 + (pan === ballast ? 100 : 0);
-      if (grams !== actual) return tell('读秤盘前的显示屏，单位是 g。砝码放在块上时，天平已经把它算入。');
+      if (grams !== actual) return tell('اقرأ الشاشة أمام كفة الميزان، والوحدة g. وعندما يكون الثقل على المنزلقة، يكون الميزان قد احتسبه.');
       masses[pan] = grams;
       massLine.textContent = names
         .map((n, i) => n + ' ' + (masses[i] === null ? '—' : kg(masses[i]) + ' kg'))
         .join('　');
       closeView();
       clearEntry();
-      guide('称得' + grams + ' g。');
+      guide('الكتلة المقيسة ' + grams + ' g.');
     }
     function startTrial(launch) {
       const m = masses.map((v) => v / 1000),
@@ -347,10 +347,10 @@ export default {
       const dt = value.valueAsNumber,
         sign = Number(dir.value);
       const j = run.events.filter((a) => a.gate === e.gate).indexOf(e) + 1;
-      if (dt !== tms(e)) return tell('看' + gateName(e.gate) + '第 ' + j + ' 行，抄下毫秒数，保留一位小数。');
+      if (dt !== tms(e)) return tell('انظر إلى ' + gateName(e.gate) + '، السطر ' + j + '، وانقل عدد الميلي ثانية، إلى رقم واحد بعد الفاصلة.');
       if (sign !== e.direction)
         return tell(
-          '时间读对了。' + eventName(e) + (e.direction > 0 ? '向右过门，速度取正。' : '向左过门，速度取负。'),
+          'قراءة الزمن صحيحة.' + eventName(e) + (e.direction > 0 ? 'مرّت بالبوابة نحو اليمين، فالسرعة موجبة.' : 'مرّت بالبوابة نحو اليسار، فالسرعة سالبة.'),
         );
       const speed = (sign * FLAG_WIDTH * 1000) / dt;
       readings.push({ event: e, dt, speed });
@@ -361,9 +361,9 @@ export default {
       clearEntry();
       if (!pendingEvent()) {
         const { terms } = momentum();
-        formula.append(h('br'), '碰前　' + terms[0], h('br'), '碰后　' + terms[1], h('br'), '总动量单位 kg·m/s');
+        formula.append(h('br'), 'قبل التصادم　' + terms[0], h('br'), 'بعد التصادم　' + terms[1], h('br'), 'وحدة كمية الحركة الكلية \u2066kg·m/s\u2069');
       }
-      guide(eventName(e) + (sign < 0 ? '向左，速度为负。' : '向右，速度为正。'));
+      guide(eventName(e) + (sign < 0 ? 'نحو اليسار، فالسرعة سالبة.' : 'نحو اليمين، فالسرعة موجبة.'));
     }
     function compare() {
       if (!measured() || pendingEvent() || bar.finished) return;
@@ -372,7 +372,7 @@ export default {
       for (let i = 0; i < 2; i++) {
         const answer = inputs[i].valueAsNumber;
         if (![sums[i], displayedSums[i]].some((sum) => Math.abs(answer - sum) <= 0.0005 + 1e-12))
-          return tell((i ? '碰后' : '碰前') + '总动量要用 kg 乘 m/s，两项带符号相加。');
+          return tell((i ? 'بعد التصادم: ' : 'قبل التصادم: ') + 'كمية الحركة الكلية: اضرب kg في m/s، واجمع الحدين مع إشارتيهما.');
       }
       const result = sums.map((sum) => sum.toFixed(3).replace(/^-0\.000$/, '0.000'));
       const difference = Math.abs(sums[1] - sums[0]);
@@ -381,20 +381,20 @@ export default {
         h(
           'details',
           {},
-          h('summary', {}, modes[round] + ' · 仿真读数'),
+          h('summary', {}, modes[round] + ' · قراءات محاكاة'),
           speeds.el.cloneNode(true),
           h(
             'p',
             { class: 'note' },
-            '碰前　' + terms[0] + ' ≈ ' + result[0],
+            'قبل التصادم　' + terms[0] + ' ≈ ' + result[0],
             h('br'),
-            '碰后　' + terms[1] + ' ≈ ' + result[1] + ' kg·m/s',
+            'بعد التصادم　' + terms[1] + ' ≈ ' + result[1] + ' kg·m/s',
           ),
         ),
       );
       const msg = springRound()
-        ? '两块各有动量，方向相反，相加仍约为零。'
-        : modes[round] + '后两块的总动量与碰前近似相等。';
+        ? 'لكل من المنزلقتين كمية حركة، بجهتين متعاكستين، ومجموعهما ما زال صفراً تقريباً.'
+        : modes[round] + 'كمية الحركة الكلية للمنزلقتين بعد التصادم تساوي تقريباً ما قبله.';
       bar.done(stages[round + 2][0]);
       if (bar.finished) {
         pForm.hidden = true;
@@ -450,7 +450,7 @@ export default {
             return;
           }
           returning = { obj, owner, from: p, to: origin, t: 0 };
-          guide('没有放稳，器材回到原位。');
+          guide('لم تستقر، فعادت الأداة إلى مكانها.');
         },
       };
     }
@@ -475,7 +475,7 @@ export default {
             pan = null;
             rig.weigh(0);
             if (masses.every((v) => v !== null)) bar.done('mass');
-            guide('滑块已放回。');
+            guide('أُعيدت المنزلقة.');
           } else {
             group.attach(carts[i]);
             carts[i].position.copy(panSeat);
@@ -485,7 +485,7 @@ export default {
             inspect(rig.lcd, 'mass', 0.4);
           }
         },
-        () => (onScale() ? '拖动：放回导轨' : '拖动：放上秤盘'),
+        () => (onScale() ? 'اسحب: أعِدها إلى السكة' : 'اسحب: ضعها على الكفة'),
       );
     }
     function sleeveItem(i) {
@@ -499,9 +499,9 @@ export default {
           sleeves[i] = !remove();
           rig.setSleeve(i, sleeves[i]);
           rig.springPads[i].visible = remove();
-          guide(sleeves[i] ? '搭扣已贴好。' : '搭扣已取下。');
+          guide(sleeves[i] ? 'أُلصق الشريط اللاصق.' : 'نُزع الشريط اللاصق.');
         },
-        () => (remove() ? '拖动：取下搭扣' : '拖动：贴上搭扣'),
+        () => (remove() ? 'اسحب: انزع الشريط اللاصق' : 'اسحب: ألصق الشريط اللاصق'),
       );
     }
     let cancelled = false;
@@ -562,12 +562,12 @@ export default {
                     (springRound() && coilOn && !tied)))))),
         hint: () =>
           bar.current === 'level'
-            ? '左右拖：松手试平'
+            ? 'اسحب يميناً ويساراً: أفلت لتختبر التسوية'
             : preparing()
-              ? '左右拖：就位'
+              ? 'اسحب يميناً ويساراً: إلى الموضع'
               : springRound()
-                ? '向右推：压缩弹簧'
-                : '向右推：松手碰撞',
+                ? 'ادفع نحو اليمين: اضغط النابض'
+                : 'ادفع نحو اليمين: أفلت للتصادم',
         onStart() {
           held = true;
           drift = settle = 0;
@@ -605,7 +605,7 @@ export default {
             if (!cancelled && Math.abs(x - dest) < 0.035) {
               placed[i] = true;
               carts[i].position.x = dest;
-              return guide('滑块已就位。');
+              return guide('استقرت المنزلقة في موضعها.');
             }
           } else if (springRound()) {
             tieStartZ = null;
@@ -621,9 +621,9 @@ export default {
             returning = { obj: carts[i], owner: rig.rail, from, to, t: 0 };
             group.attach(carts[i]);
           }
-          if (preparing()) return guide('还没到标记处。');
-          if (springRound()) return guide(dx > 0 ? '线还没套牢，弹簧把甲弹回了。' : '');
-          guide('松手时甲要向右运动。');
+          if (preparing()) return guide('لم تصل إلى العلامة بعد.');
+          if (springRound()) return guide(dx > 0 ? 'الخيط لم يُشدّ بإحكام، فدفع النابض المنزلقة أ إلى الخلف.' : '');
+          guide('عند الإفلات يجب أن تتحرك المنزلقة أ نحو اليمين.');
         },
       };
     }
@@ -636,9 +636,9 @@ export default {
       (i) => {
         ballast = i;
         rig.massAt(i);
-        guide('两块的质量现在不同了。');
+        guide('صارت كتلتا المنزلقتين مختلفتين.');
       },
-      '拖动：给滑块加砝码',
+      'اسحب: أضف ثقلاً إلى المنزلقة',
     );
     const coil = carry(
       rig.coil,
@@ -650,16 +650,16 @@ export default {
         springShape();
         lowerThread(0);
         rig.thread.visible = true;
-        guide('弹簧刚好接触两端。');
+        guide('النابض يلامس الطرفين تماماً.');
       },
-      '拖动：放入轻弹簧',
+      'اسحب: ضع النابض الخفيف',
     );
     const screw = {
       obj: rig.screwPick,
       plane: 'xy',
       offset: 0.077,
       enabled: () => bar.current === 'level' && air && (near === null || near === 'level'),
-      hint: '上下拖：调平导轨',
+      hint: 'اسحب للأعلى وللأسفل: سوِّ السكة',
       onStart() {
         tiltStart = tilt;
       },
@@ -691,19 +691,19 @@ export default {
         {
           obj: rig.powerPick,
           enabled: () => bar.current === 'level' && near === null,
-          hint: '点一下：开关气源',
+          hint: 'انقر: شغّل مصدر الهواء أو أطفئه',
           onTap() {
             air = !air;
             drift = settle = 0;
             leftDrift = 0;
             rig.air(air);
-            guide(air ? '气源灯亮了。' : '气源已关。');
+            guide(air ? 'أضاء مصباح مصدر الهواء.' : 'أُطفئ مصدر الهواء.');
           },
         },
         {
           obj: rig.lcd,
           enabled: () => onScale() && masses[pan] === null && near === null,
-          hint: '点一下：近看天平',
+          hint: 'انقر: اقترب من الميزان',
           onTap() {
             inspect(rig.lcd, 'mass', 0.4);
           },
@@ -711,13 +711,13 @@ export default {
         ...timers.map((t, i) => ({
           obj: t.screen,
           enabled: () => near === null && !!measured() && !!pendingEvent(),
-          hint: '点一下：读遮光时间',
+          hint: 'انقر: اقرأ زمن حجب الضوء',
           onTap: () => inspect(t.screen, i, 0.48),
         })),
         {
           obj: rig.threadPick,
           enabled: () => free() && tied && !held,
-          hint: '点一下：模拟烧断细线',
+          hint: 'انقر: حاكِ حرق الخيط',
           onTap: () => startTrial(0),
         },
       ],
@@ -753,7 +753,7 @@ export default {
             placed[0] = false;
             leftDrift = 0;
             bar.done('level');
-            guide('乙松手后停在原处，导轨已调平。');
+            guide('بقيت المنزلقة ب في مكانها بعد إفلاتها، فالسكة مسوّاة.');
           }
         }
       }
@@ -788,7 +788,7 @@ export default {
         );
         if (passed === events.length)
           guide(
-            springRound() ? '两块反向经过两道门。' : round === 1 ? '两块粘住，先后经过右门。' : '两块碰后分开了。',
+            springRound() ? 'مرّت المنزلقتان بالبوابتين باتجاهين متعاكسين.' : round === 1 ? 'التصقت المنزلقتان، ومرّتا بالبوابة اليمنى الواحدة بعد الأخرى.' : 'انفصلت المنزلقتان بعد التصادم.',
           );
       }
     }
@@ -802,56 +802,56 @@ export default {
     const submit = (f) => f.querySelector('button').click();
     function massStep(i) {
       return [
-        move('把' + names[i] + '放上秤盘', cartPicks[i], panSeat),
+        move('ضع ' + names[i] + ' على الكفة', cartPicks[i], panSeat),
         {
-          name: '读天平',
+          name: 'اقرأ الميزان',
           run() {
-            if (pan !== i) throw Error('滑块不在秤盘');
+            if (pan !== i) throw Error('المنزلقة ليست على الكفة');
             value.value = String(200 + (i === ballast ? 100 : 0));
             submit(readForm);
           },
         },
-        move('放回' + names[i], cartPicks[i], () => cartPos(i, homeX[i])),
+        move('أعِدها' + names[i], cartPicks[i], () => cartPos(i, homeX[i])),
       ];
     }
     function recordStep(j, incorrect = false) {
       return {
-        name: incorrect ? '误读时间' : '记录遮光时间和方向',
+        name: incorrect ? 'قراءة خاطئة للزمن' : 'سجّل زمن حجب الضوء والجهة',
         run() {
           const e = events[j];
-          if (!e || !measured() || near !== e.gate) throw Error('未看到对应门的完整计时');
+          if (!e || !measured() || near !== e.gate) throw Error('لم يُرَ التوقيت الكامل للبوابة المقابلة');
           value.value = String(tms(e) + (incorrect ? 1 : 0));
           dir.value = String(e.direction);
           submit(readForm);
-          if (incorrect && readings.length !== j) throw Error('误读被接受');
+          if (incorrect && readings.length !== j) throw Error('قُبلت القراءة الخاطئة');
         },
       };
     }
     function qaMeasure(gates, first) {
       const steps = [{
-        name: '等待两道门完成计时',
+        name: 'انتظر حتى تكمل البوابتان التوقيت',
         run() {
-          if (!run) throw Error('滑块尚未开始运动');
-          advanceUntil(measured, '过门计时未完成');
+          if (!run) throw Error('المنزلقة لم تبدأ الحركة بعد');
+          advanceUntil(measured, 'لم يكتمل توقيت المرور');
         },
       }];
       gates.forEach((gate, i) => {
-        steps.push(tap('看' + gateName(gate), timers[gate].screen));
+        steps.push(tap('انظر إلى ' + gateName(gate), timers[gate].screen));
         if (first && i === 0) steps.push(recordStep(i, true));
         steps.push(recordStep(i));
       });
       if (first)
         steps.push({
-          name: '误算总动量',
+          name: 'حساب خاطئ لكمية الحركة الكلية',
           run() {
             before.value = '9';
             after.value = '9';
             submit(pForm);
-            if (data.rows.length) throw Error('错误的动量被接受');
+            if (data.rows.length) throw Error('قُبلت كمية الحركة الخاطئة');
           },
         });
       steps.push({
-        name: '核对碰前后动量',
+        name: 'تحقق من كمية الحركة قبل التصادم وبعده',
         run() {
           const { sums } = momentum();
           before.value = sums[0].toFixed(3);
@@ -861,17 +861,17 @@ export default {
       });
       return steps;
     }
-    const park = (i, x) => move('把' + names[i] + '停在标记处', cartPicks[i], atRail(x));
-    const push = () => move('向右轻推甲', cartPicks[0], atRail(-0.385));
+    const park = (i, x) => move('أوقف ' + names[i] + ' عند العلامة', cartPicks[i], atRail(x));
+    const push = () => move('ادفع المنزلقة أ نحو اليمين بلطف', cartPicks[0], atRail(-0.385));
     const levelTarget = () => local(rig.screwPick).add(point(0, tilt / tiltGain, 0));
     const qa = [
-      move('砝码放偏', rig.weightPick, point(0.33, 0.08, 0.08)),
-      move('给乙加砝码', rig.weightPick, () => weightDest(1)),
+      move('الثقل في غير موضعه', rig.weightPick, point(0.33, 0.08, 0.08)),
+      move('أضف ثقلاً إلى المنزلقة ب', rig.weightPick, () => weightDest(1)),
       ...massStep(0),
       ...massStep(1),
-      tap('接通气源', rig.powerPick),
+      tap('شغّل مصدر الهواء', rig.powerPick),
       {
-        ...move('调平导轨', rig.screwPick, levelTarget),
+        ...move('سوِّ السكة', rig.screwPick, levelTarget),
         run() {
           // 调平轮按相对位移转动，脚本拖动也要传入按下时的位置。
           const start = local(rig.screwPick);
@@ -880,34 +880,34 @@ export default {
         },
       },
       park(1, 0),
-      { name: '确认乙松手后停稳', run: () => advanceUntil(() => bar.has('level'), '乙松手后导轨未通过调平检验') },
+      { name: 'تأكد أن المنزلقة ب تستقر بعد إفلاتها', run: () => advanceUntil(() => bar.has('level'), 'لم تنجح السكة في اختبار التسوية بعد إفلات المنزلقة ب') },
       park(0, homeX[0]),
       push(),
       ...qaMeasure([0, 1, 0], true),
       park(0, homeX[0]),
       park(1, homeX[1]),
       ...[0, 1].map((i) =>
-        move('贴上' + names[i] + '搭扣', rig.sleevePicks[i], () => group.worldToLocal(rig.face(i))),
+        move('ألصق شريط ' + names[i] + '', rig.sleevePicks[i], () => group.worldToLocal(rig.face(i))),
       ),
       push(),
       ...qaMeasure([0, 1, 1], false),
-      ...[0, 1].map((i) => move('取下' + names[i] + '搭扣', rig.sleevePicks[i], rig.sleeveHome[i])),
+      ...[0, 1].map((i) => move('انزع شريط ' + names[i] + '', rig.sleevePicks[i], rig.sleeveHome[i])),
       park(0, springX[0]),
       park(1, springX[1]),
-      move('放入轻弹簧', rig.coilPick, springSeat),
-      move('压到标记后提前松手', cartPicks[0], atRail(springX[0] + squeeze)),
-      { name: '核对回弹', run() {
-        advanceUntil(() => !returning, '松开后滑块未归位');
+      move('ضع النابض الخفيف', rig.coilPick, springSeat),
+      move('الإفلات قبل الضغط حتى العلامة', cartPicks[0], atRail(springX[0] + squeeze)),
+      { name: 'تحقق من الارتداد', run() {
+        advanceUntil(() => !returning, 'لم تعُد المنزلقة بعد الإفلات');
         if (tied || Math.abs(carts[0].position.x - springX[0]) > 1e-6 || Math.abs(rig.coil.scale.x - 1) > 1e-6)
-          throw Error('未套线时松手应回弹到原长');
+          throw Error('الإفلات دون خيط يجب أن يعيد النابض إلى طوله الأصلي');
       } },
-      move('压住甲并套紧细线', cartPicks[0], point(springX[0] + 0.12, TRACK_Y, 0.16)),
-      tap('烧断细线', rig.threadPick),
+      move('اضغط المنزلقة أ وشدّ الخيط', cartPicks[0], point(springX[0] + 0.12, TRACK_Y, 0.16)),
+      tap('احرق الخيط', rig.threadPick),
       ...qaMeasure([0, 1], false),
       {
-        name: '掀开结论',
+        name: 'اكشف الاستنتاج',
         run() {
-          if (!bar.finished || data.rows.length !== 3) throw Error('未完成三种情形');
+          if (!bar.finished || data.rows.length !== 3) throw Error('لم تكتمل الحالات الثلاث');
           ui.go(2);
           ui.el.querySelector('.flap-front').click();
         },
@@ -945,15 +945,15 @@ export default {
         ui = panel;
         ui.el.append(phoneStyle);
         bar.attach({ need: () => ui.need(''), unlock: () => ui.unlock() });
-        ui.status('遮光片宽 10 mm。沿导轨向右为正。');
+        ui.status('عرض حاجب الضوء \u206610 mm\u2069. والاتجاه نحو اليمين على امتداد السكة موجب.');
         ui.controls.append(readForm, formula, pForm);
         ui.data.append(
-          h('p', { class: 'note momentum-note' }, '仿真读数。调平后忽略阻力。弹开按理想弹性碰撞计算，粘连后两块同速。忽略搭扣质量。'),
+          h('p', { class: 'note momentum-note' }, 'قراءات محاكاة. بعد التسوية نهمل المقاومة. ويُحسب الارتداد تصادماً مرناً مثالياً، وبعد الالتصاق تكون للمنزلقتين السرعة نفسها. ونهمل كتلة الشريط اللاصق.'),
           massLine,
           speeds.el,
           data.el,
           archive,
-          h('button', { class: 'go ghost', onclick: reset }, '全部重来'),
+          h('button', { class: 'go ghost', onclick: reset }, 'ابدأ من جديد'),
         );
         const src = ui.el.querySelector('.answer .src');
         src.style.paddingRight = '78px';

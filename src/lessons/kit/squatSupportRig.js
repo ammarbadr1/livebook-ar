@@ -41,18 +41,18 @@ export function drawForceTrace(
   c.fillStyle = '#334a4c';
   c.textAlign = 'left';
   c.font = 'bold 38px sans-serif';
-  c.fillText('力传感器 · 压力', 25, 45);
+  c.fillText('حسّاس القوة · قوة الضغط', 25, 45);
   c.textAlign = 'right';
   c.fillText(value.toFixed(0) + ' N', s.W - 25, 45);
   c.textAlign = 'left';
   c.font = '27px sans-serif';
   c.fillText(
-    recording ? '采集中 · 上下拖动人体' : samples.length ? '已停止 · 点曲线观察' : '待采集 · 点下方按钮',
+    recording ? 'التسجيل جارٍ · اسحب الجسم للأعلى وللأسفل' : samples.length ? 'متوقف · انقر على المنحني لترصد' : 'بانتظار التسجيل · انقر الزر في الأسفل',
     25,
     88,
   );
   c.textAlign = 'right';
-  c.fillText('虚线 ' + weight.toFixed(0) + ' N · 自动量程', s.W - 25, 88);
+  c.fillText('الخط المتقطع ' + weight.toFixed(0) + ' N · مجال تلقائي', s.W - 25, 88);
   c.lineWidth = 1.5;
   c.font = '26px sans-serif';
   for (let f = low; f <= high; f += high - low > 500 ? 100 : 50) {
@@ -219,7 +219,7 @@ export function squatSupportRig() {
   group.add(screen);
   const button = block(group, 0.073, 0.018, 0.008, s.x, 0.056, -0.006, 0x446e5a);
   button.name = 'acquisition-button';
-  const label = textPlate('采集 / 停止', { w: 0.07, h: 0.013, color: '#ffffff', font: 'bold 68px sans-serif' });
+  const label = textPlate('تسجيل / إيقاف', { w: 0.07, h: 0.013, color: '#ffffff', font: 'bold 68px sans-serif' });
   label.position.set(s.x, 0.056, -0.0018);
   group.add(label);
   wire(
@@ -233,7 +233,7 @@ export function squatSupportRig() {
     0x505e58,
     0.0015,
   );
-  const humanLabel = textPlate('55 kg 人体动作模型', {
+  const humanLabel = textPlate('نموذج حركة جسم إنسان \u206655 kg\u2069', {
     w: 0.16,
     h: 0.016,
     bg: '#e4d9bd',

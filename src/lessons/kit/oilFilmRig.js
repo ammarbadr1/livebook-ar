@@ -36,8 +36,8 @@ export function oilFilmRig() {
     tag.rotation.x = -Math.PI / 2;
     group.add(tag);
   }
-  label('稀释液', STOCK_X, 0.033, 0.044);
-  label('数滴烧杯', CUP_X, 0.031, 0.054);
+  label('المحلول المخفف', STOCK_X, 0.033, 0.044);
+  label('كأس عدّ القطرات', CUP_X, 0.031, 0.054);
   block(group, PAN_W + 0.01, 0.006, PAN_W + 0.01, PAN_X, 0.003, 0, 0x465158);
   for (const sign of [-1, 1]) {
     block(group, 0.004, 0.022, PAN_W + 0.008, PAN_X + sign * (PAN_W / 2 + 0.002), 0.014, 0, 0x465158);
@@ -126,7 +126,7 @@ export function oilFilmRig() {
   group.add(bag);
   cyl(bag, 0.0053, 0.0025, 0, 0.016, 0, 0x8d6447);
   bag.position.copy(BAG_HOME);
-  label('爽身粉', BAG_HOME.x, BAG_HOME.z + 0.026, 0.048);
+  label('بودرة التلك', BAG_HOME.x, BAG_HOME.z + 0.026, 0.048);
   const gridTex = canvasTex(1040, 1040, () => {}),
     plate = new THREE.Mesh(
       new THREE.PlaneGeometry(GLASS_W, GLASS_W),
@@ -137,7 +137,7 @@ export function oilFilmRig() {
   const plateHome = new THREE.Vector3(PAN_X + 0.273, PLATE_Y, 0);
   for (const sign of [-1, 1]) block(group, 0.012, PLATE_Y - 0.001, 0.255,
     plateHome.x + sign * 0.118, (PLATE_Y - 0.001) / 2, 0, 0xb49c7e);
-  label('方格玻璃板', plateHome.x, 0.148, 0.07);
+  label('لوح زجاجي مربعات', plateHome.x, 0.148, 0.07);
   function grid(trace = [], marked = new Set()) {
     const g = gridTex.canvas.getContext('2d'),
       w = gridTex.canvas.width;

@@ -8,21 +8,21 @@ import { Bench } from './kit/bench.js';
 
 export default {
   id: 'bulbpower',
-  fig: '图18.2-4',
-  title: '小灯泡的电功率随电压变化',
-  stampText: '测量',
+  fig: '',
+  title: 'تغيّر الاستطاعة الكهربائية لمصباح صغير مع التوتر',
+  stampText: 'قياس',
   predict: {
-    q: '标有“2.5 V”的小灯泡，两端的电压低于 2.5 V 时——',
-    hint: '课本第 115 页「演示」',
-    options: ['电功率比正常发光时小，灯变暗', '电功率不变，亮度不变', '电功率变大，灯更亮'],
+    q: 'مصباح صغير مكتوب عليه «⁦2.5 V⁩»، عندما يكون التوتر بين طرفيه أقل من \u20662.5 V\u2069…',
+    hint: 'تجارب إضافية · الكهرباء',
+    options: ['تكون استطاعته أصغر منها عند الإضاءة النظامية، فيخفت المصباح', 'تبقى استطاعته ثابتة، وإضاءته كما هي', 'تكبر استطاعته، فيضيء أكثر'],
     answer: 0,
   },
   conclusion: {
     crops: [{ page: 121, rect: [60, 616, 362, 664] }, { page: 122, rect: [160, 50, 460, 305] }],          // 课本第 116 页
-    quote: '在不同的电压下，同一个小灯泡的亮度不同，电功率也不一样；小灯泡的电功率随着它两端的电压而改变。……用电器正常工作时的电压叫作额定电压，用电器在额定电压下工作时的电功率叫作额定功率。……实际电压偏低，用电器的电功率低，不能正常工作。实际电压偏高，有可能损坏用电器。',
+    quote: 'عند توترات مختلفة تختلف إضاءة المصباح نفسه، وتختلف استطاعته الكهربائية أيضاً؛ فاستطاعة المصباح تتغير بتغيّر التوتر بين طرفيه. … والتوتر الذي يعمل عنده الجهاز الكهربائي عملاً نظامياً يُسمّى التوتر الاسمي، والاستطاعة عند التوتر الاسمي تُسمّى الاستطاعة الاسمية. … فإذا كان التوتر الفعلي منخفضاً كانت الاستطاعة منخفضة، ولم يعمل الجهاز عملاً نظامياً. وإذا كان مرتفعاً فقد يتلف الجهاز.',
     formula: '<i>P</i> = <i>UI</i>',
-    why: '小灯泡的亮度由它的实际功率决定：U 等于额定电压 2.5 V 时，实际功率等于额定功率，正常发光；U 低于 2.5 V，电流也变小，实际功率小于额定功率，灯较暗；U 略高于 2.5 V，实际功率大于额定功率，灯比正常时亮，但时间长了容易烧坏。所以说一个用电器的电功率，要指明是在什么电压下。（灯丝的电阻随温度升高而增大，所以电压加倍，功率并不是变成 4 倍。）',
-    src: '课本第 115–116 页 · 第十八章 第2节 电功率',
+    why: 'إضاءة المصباح تحددها استطاعته الفعلية: عندما يساوي U التوتر الاسمي \u20662.5 V\u2069، تساوي الاستطاعة الفعلية الاستطاعة الاسمية، فيضيء نظامياً؛ وعندما يكون U أقل من \u20662.5 V\u2069، تصغر شدة التيار أيضاً، فتكون الاستطاعة الفعلية أصغر من الاسمية، والمصباح أخفت؛ وعندما يكون U أعلى قليلاً من \u20662.5 V\u2069، تكون الاستطاعة الفعلية أكبر من الاسمية، والمصباح أسطع من المعتاد، لكنه يتلف بسهولة مع الوقت. لذا عندما نذكر استطاعة جهاز كهربائي يجب أن نحدد التوتر. (مقاومة السلك المتوهج تزداد بارتفاع حرارته، لذا إذا تضاعف التوتر لا تصبح الاستطاعة أربعة أضعاف.)',
+    src: 'تجارب إضافية · الكهرباء',
   },
 
   create({ tag, look, back }) {
@@ -38,7 +38,7 @@ export default {
     A.group.scale.setScalar(0.85); V.group.scale.setScalar(0.85);
     group.add(C.group);
     C.wire('E.+', 'S.a').wire('S.b', 'R.D').wire('R.A', 'L.b').wire('L.a', 'A.0.6').wire('A.-', 'E.-').wire('V.3', 'L.b').wire('V.-', 'L.a');
-    for (const [txt, x, z] of [['小灯泡（2.5 V）', -0.02, 0.118], ['滑动变阻器', 0.13, 0.118], ['电源（3 节干电池）', -0.04, -0.142], ['开关', 0.13, -0.137]]) tag(txt, 'pill').loc(group, x, 0.005, z);
+    for (const [txt, x, z] of [['مصباح صغير \u2066(2.5 V)\u2069', -0.02, 0.118], ['المقاومة المتغيرة', 0.13, 0.118], ['المولّد (3 أعمدة جافة)', -0.04, -0.142], ['القاطعة', 0.13, -0.137]]) tag(txt, 'pill').loc(group, x, 0.005, z);
     void E;
 
     let W = null, sl = null;
@@ -47,13 +47,13 @@ export default {
     const judge = (c, ev = {}) => {
       if (!W) return;
       sl?.set(Math.round(R.pos * 100));
-      const pre = S.stale?.() ? '<b>电路变了，刚才那组读数作废</b>，调好以后重新读。' : '';
-      if (L.broken) return W.status('<b>小灯泡烧坏了！</b>它两端的电压比额定电压 2.5 V 高太多，实际功率太大，灯丝烧断了。点“换一个新的小灯泡”，滑片放回电阻最大的一端再闭合开关。');
+      const pre = S.stale?.() ? '<b>تغيّرت الدارة، فأُلغيت مجموعة القراءات السابقة</b>؛ اضبطها ثم اقرأ من جديد.' : '';
+      if (L.broken) return W.status('<b>احترق المصباح!</b> التوتر بين طرفيه أعلى بكثير من التوتر الاسمي \u20662.5 V\u2069، فكانت استطاعته الفعلية كبيرة جداً، فانقطع السلك المتوهج. انقر «استبدل بمصباح جديد»، وأعِد الزالقة إلى طرف المقاومة العظمى ثم أغلق القاطعة.');
       if (pre || ev.msg) return W.status(pre || ev.msg);
-      if (!sw.closed) return W.status('开关是断开的。滑片已经放在接入电阻最大的一端（B 端），点开关闭合电路。');
+      if (!sw.closed) return W.status('القاطعة مفتوحة. الزالقة في الطرف الذي تكون فيه المقاومة الموصولة أكبر ما يمكن (الطرف B)، فانقر على القاطعة لتغلق الدارة.');
       const u = Math.abs(V.value || 0);
-      if (V.over) return W.status('电压表的指针超过了 3 V——小灯泡两端的电压太高了，赶快把滑片往 B 端移！');
-      W.status(`${u > 2.6 ? '小灯泡比正常发光时<b>更亮</b>了，' : u > 2.4 ? '小灯泡<b>正常发光</b>。' : lit() ? '小灯泡发光，但比较<b>暗</b>。' : '小灯泡几乎不亮。'}移动滑片，让电压表的示数分别等于、低于、略高于 2.5 V，每次凑近读两个电表。`);
+      if (V.over) return W.status('تجاوز مؤشر مقياس الفولت \u20663 V\u2069؛ فالتوتر بين طرفي المصباح مرتفع جداً، فحرّك الزالقة فوراً نحو الطرف B!');
+      W.status(`${u > 2.6 ? 'المصباح <b>أسطع</b> مما في الإضاءة النظامية، ' : u > 2.4 ? 'المصباح <b>يضيء نظامياً</b>. ' : lit() ? 'المصباح يضيء، لكنه <b>خافت</b>. ' : 'المصباح يكاد لا يضيء. '}حرّك الزالقة، لتكون قراءة مقياس الفولت مساوية لـ ⁦2.5 V⁩ ثم أقل منها ثم أعلى قليلاً، واقترب في كل مرة لتقرأ المقياسين.`);
     };
     const bench = new Bench(C, group, { onChange: judge, unscrew: false });
 
@@ -64,10 +64,10 @@ export default {
       view: { elev: 48, azim: 0, lookY: 0.25, margin: 1.0 },
       pointer: bench.pointer(),
       mount(ui) {
-        sl = slider('滑片的位置（也可以直接拖滑片）', { min: 0, max: 100, value: 100, fmt: (v) => (v <= 2 ? 'A 端' : v >= 98 ? 'B 端' : `离 A 端 ${v}%`), onInput: (v) => { R.setPos(v / 100); judge(C); } });
+        sl = slider('موضع الزالقة (ويمكنك سحب الزالقة مباشرة)', { min: 0, max: 100, value: 100, fmt: (v) => (v <= 2 ? 'الطرف A' : v >= 98 ? 'الطرف B' : `على بعد \u2066${v}%\u2069 من الطرف A`), onInput: (v) => { R.setPos(v / 100); judge(C); } });
         const choices = buttons([0, 1, 2].map((j) => ({ text: '', ghost: true, onClick: () => answer(j) })));
         choices.el.hidden = true;
-        const tb = table(['', 'U/V', 'I/A', 'P = UI /W', '亮度']);
+        const tb = table(['', 'U/V', 'I/A', 'P = UI /W', 'الإضاءة']);
         let q = null;
         const opts3 = (v, step) => [...new Set([v, +(v + step).toFixed(2), +(v - step).toFixed(2)])].sort(() => Math.random() - 0.5);
         const ask = (stage, right, step, unit, text) => { q = { stage, right, opts: opts3(right, step) }; choices.btns.forEach((b, j) => { b.hidden = j >= q.opts.length; b.textContent = `${q.opts[j].toFixed(step < 0.1 ? 2 : 1)} ${unit}`; }); choices.el.hidden = false; ui.status(text); };
@@ -81,50 +81,50 @@ export default {
           return true;
         };
         const start = () => {
-          if (L.broken) return ui.status('小灯泡的灯丝已经烧断了，电路断开，读不出数。点“换一个新的小灯泡”。');
-          if (!sw.closed || !lit()) return ui.status('先闭合开关，让小灯泡发光。');
-          if (V.over) return ui.status('电压表超量程了，先把电压调低。');
+          if (L.broken) return ui.status('انقطع السلك المتوهج للمصباح، والدارة مفتوحة، فلا يمكن القراءة. انقر «استبدل بمصباح جديد».');
+          if (!sw.closed || !lit()) return ui.status('أغلق القاطعة أولاً، ليضيء المصباح.');
+          if (V.over) return ui.status('تجاوز مقياس الفولت مجاله، فخفّض التوتر أولاً.');
           const u = Math.round(Math.abs(V.value) * 10) / 10, i = Math.round(Math.abs(A.value) / 0.02) * 0.02;
           const kind = u > 2.55 ? 'high' : u >= 2.45 ? 'rated' : 'low';
           cur = { u, i: +i.toFixed(2), kind };
           look([-0.02, 0.05, 0.02], [0, 0.35, 1], 0.2, () => back());
-          ask('u', u, 0.1, 'V', '读<b>电压表</b>（“3” 接线柱，每小格 0.1 V）：小灯泡两端的电压 U = ?');
+          ask('u', u, 0.1, 'V', 'اقرأ <b>مقياس الفولت</b> (المربط «3»، وكل قسم صغير \u20660.1 V\u2069): التوتر بين طرفي المصباح \u2066U = ?\u2069');
         };
         const answer = (j) => {
           if (!q) return;
           const P = +(cur.u * cur.i).toFixed(2);
-          const LOOKS = { low: '比正常发光时暗', rated: '正常发光', high: '比正常发光时亮' };
+          const LOOKS = { low: 'أخفت من الإضاءة النظامية', rated: 'إضاءة نظامية', high: 'أسطع من الإضاءة النظامية' };
           if (q.stage === 'lit') {
-            if (q.opts[j] !== q.right) return ui.status(`再看看灯：电压表示数 ${cur.u.toFixed(1)} V，额定电压是 2.5 V。`);
+            if (q.opts[j] !== q.right) return ui.status(`انظر إلى المصباح مرة أخرى: قراءة مقياس الفولت \u2066${cur.u.toFixed(1)} V\u2069، والتوتر الاسمي \u20662.5 V\u2069.`);
           } else if (q.opts[j] !== q.right) {
-            return ui.status(q.stage === 'p' ? `电功率 P = UI：用 ${cur.u.toFixed(1)} V 乘 ${cur.i.toFixed(2)} A。` : '再看一看指针（每小格 ' + (q.stage === 'u' ? '0.1 V' : '0.02 A') + '）。');
+            return ui.status(q.stage === 'p' ? `الاستطاعة الكهربائية \u2066P = UI\u2069: اضرب \u2066${cur.u.toFixed(1)} V\u2069 في \u2066${cur.i.toFixed(2)} A\u2069.` : 'انظر إلى المؤشر مرة أخرى (كل قسم صغير ' + (q.stage === 'u' ? '0.1 V' : '0.02 A') + ').');
           }
-          if (q.stage === 'u') { look([-0.17, 0.05, 0.02], [0.2, 0.35, 1], 0.2, () => back()); return ask('i', cur.i, 0.02, 'A', '再读<b>电流表</b>（“0.6” 接线柱，每小格 0.02 A）：I = ?'); }
+          if (q.stage === 'u') { look([-0.17, 0.05, 0.02], [0.2, 0.35, 1], 0.2, () => back()); return ask('i', cur.i, 0.02, 'A', 'اقرأ الآن <b>مقياس الأمبير</b> (المربط «0.6»، وكل قسم صغير \u20660.02 A\u2069): \u2066I = ?\u2069'); }
           if (q.stage === 'i') {
             back();
             const opts = [...new Set([P, +(cur.u / cur.i).toFixed(2), +(cur.u + cur.i).toFixed(2)])].sort(() => Math.random() - 0.5);
             q = { stage: 'p', right: P, opts };
             choices.btns.forEach((b, k) => { b.hidden = k >= opts.length; b.textContent = `${opts[k]} W`; });
-            return ui.status(`U = ${cur.u.toFixed(1)} V，I = ${cur.i.toFixed(2)} A。算一算小灯泡的实际功率 P = ?`);
+            return ui.status(`\u2066U = ${cur.u.toFixed(1)} V\u2069، \u2066I = ${cur.i.toFixed(2)} A\u2069. احسب الاستطاعة الفعلية للمصباح \u2066P = ?\u2069`);
           }
           if (q.stage === 'p') {
             const opts = ['low', 'rated', 'high'];
             q = { stage: 'lit', right: cur.kind, opts };
-            choices.btns.forEach((b, k) => { b.hidden = false; b.textContent = `灯${LOOKS[opts[k]]}`; });
-            return ui.status('看看小灯泡现在的亮度：');
+            choices.btns.forEach((b, k) => { b.hidden = false; b.textContent = `المصباح: ${LOOKS[opts[k]]}`; });
+            return ui.status('انظر إلى إضاءة المصباح الآن:');
           }
           choices.el.hidden = true; q = null;
-          const name = { rated: '等于 2.5 V', low: '低于 2.5 V', high: '略高于 2.5 V' }[cur.kind];
+          const name = { rated: 'يساوي \u20662.5 V\u2069', low: 'أقل من \u20662.5 V\u2069', high: 'أعلى قليلاً من \u20662.5 V\u2069' }[cur.kind];
           S.rows.push(cur); S.seen.add(cur.kind);
-          tb.add([name, cur.u.toFixed(1), cur.i.toFixed(2), P.toFixed(2), { rated: '正常发光', low: '较暗', high: '较亮' }[cur.kind]]);
+          tb.add([name, cur.u.toFixed(1), cur.i.toFixed(2), P.toFixed(2), { rated: 'إضاءة نظامية', low: 'أخفت', high: 'أسطع' }[cur.kind]]);
           W.goal.done(cur.kind);
-          ui.status(`记下了：${cur.u.toFixed(1)} V 时 P ≈ ${P.toFixed(2)} W，${LOOKS[cur.kind]}。${cur.kind === 'rated' ? '这就是小灯泡的<b>额定功率</b>。' : ''}${S.seen.size < 3 ? '再调到另外的电压试试。' : '比较三次的电功率和亮度：电压越高，实际功率越大，灯越亮。'}`);
+          ui.status(`سُجّل: عند \u2066${cur.u.toFixed(1)} V\u2069 تكون \u2066P ≈ ${P.toFixed(2)} W\u2069، والمصباح ${LOOKS[cur.kind]}. ${cur.kind === 'rated' ? 'هذه هي <b>الاستطاعة الاسمية</b> للمصباح. ' : ''}${S.seen.size < 3 ? 'اضبط توتراً آخر وجرّب.' : 'قارن الاستطاعة والإضاءة في المرات الثلاث: كلما ارتفع التوتر، كبرت الاستطاعة الفعلية، وأضاء المصباح أكثر.'}`);
           cur = null;
         };
-        ui.controls.append(note('电路已经按图18.2-4 连好，滑片在接入电阻最大的 B 端。<b>点开关</b>闭合电路，<b>拖滑动变阻器的滑片</b>改变小灯泡两端的电压（也可以用下面的滑块）。'), sl.el,
-          buttons([{ text: '开关', ghost: true, onClick: () => { sw.toggle(); judge(C); } }, { text: '读电表、记录…', onClick: start }, { text: '换一个新的小灯泡', ghost: true, onClick: () => { L.broken = false; R.setPos(1); sw.closed = false; C.solve(); judge(C); } }]).el, choices.el);
+        ui.controls.append(note('وُصلت الدارة بحسب المخطط، والزالقة في الطرف B حيث المقاومة الموصولة أكبر ما يمكن. <b>انقر على القاطعة</b> لتغلق الدارة، و<b>اسحب زالقة المقاومة المتغيرة</b> لتغيّر التوتر بين طرفي المصباح (أو استعمل شريط التمرير في الأسفل).'), sl.el,
+          buttons([{ text: 'القاطعة', ghost: true, onClick: () => { sw.toggle(); judge(C); } }, { text: 'اقرأ المقياسين وسجّل…', onClick: start }, { text: 'استبدل بمصباح جديد', ghost: true, onClick: () => { L.broken = false; R.setPos(1); sw.closed = false; C.solve(); judge(C); } }]).el, choices.el);
         ui.data.append(tb.el);
-        W = { status: (m) => ui.status(m), goal: goals(ui, [['rated', '电压等于额定电压 2.5 V'], ['low', '电压低于 2.5 V'], ['high', '电压略高于 2.5 V（不超过 3 V）']]) };
+        W = { status: (m) => ui.status(m), goal: goals(ui, [['rated', 'التوتر يساوي التوتر الاسمي \u20662.5 V\u2069'], ['low', 'التوتر أقل من \u20662.5 V\u2069'], ['high', 'التوتر أعلى قليلاً من \u20662.5 V\u2069 (دون أن يتجاوز \u20663 V\u2069)']]) };
         judge(C);
         void near;
       },

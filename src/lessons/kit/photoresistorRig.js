@@ -101,8 +101,8 @@ export function photoresistorRig() {
   }
   const photo = specimen('P', PHOTO_POS, true),
     regular = specimen('R', REGULAR_POS, false);
-  label('光敏电阻', PHOTO_POS[0], PHOTO_POS[1] + 0.035);
-  label('普通电阻', REGULAR_POS[0], REGULAR_POS[1] + 0.035);
+  label('مقاومة ضوئية', PHOTO_POS[0], PHOTO_POS[1] + 0.035);
+  label('مقاومة عادية', REGULAR_POS[0], REGULAR_POS[1] + 0.035);
   const hand = new THREE.Group();
   hand.position.set(...HAND_HOME);
   group.add(hand);
@@ -127,13 +127,13 @@ export function photoresistorRig() {
       end.castShadow = true;
     }
   }
-  label('遮光手', 0.21, 0.173, 0.065);
+  label('يد حاجبة', 0.21, 0.173, 0.065);
   const sandpaper = new THREE.Group();
   sandpaper.position.set(...PAPER_HOME);
   group.add(sandpaper);
   block(sandpaper, 0.043, 0.004, 0.028, 0, 0, 0, 0x96764c);
   block(sandpaper, 0.026, 0.012, 0.018, 0, 0.008, 0, 0xb79e76);
-  label('细砂纸', -0.02, 0.178, 0.065);
+  label('ورق صنفرة ناعم', -0.02, 0.178, 0.065);
   const lamp = new THREE.Group();
   lamp.position.set(PHOTO_POS[0], 0, PHOTO_POS[1]);
   group.add(lamp);
@@ -163,7 +163,7 @@ export function photoresistorRig() {
     beam.intensity = 0.04 * s * s;
   }
   const power = block(lamp, 0.014, 0.005, 0.014, 0.016, 0.014, -0.07, 0xb66c4d);
-  label('强光源', 0.085, -0.185, 0.08);
+  label('منبع ضوئي قوي', 0.085, -0.185, 0.08);
   function expose(fraction) {
     const f = Math.max(0, Math.min(1, fraction));
     regular.window.visible = f > 0;

@@ -31,12 +31,12 @@ import { h, note } from './kit/ui.js';
 
 export default {
   id: 'oilfilm',
-  fig: '图1.2-2',
-  title: '用油膜法估测油酸分子的大小',
-  stampText: '估测',
+  fig: '',
+  title: 'تقدير حجم جزيء حمض الأولييك بطريقة غشاء الزيت',
+  stampText: 'تقدير',
   predict: {
-    q: '一滴稀释液中的油酸在水面上充分铺展，形成单分子油膜。哪段长度可以用来估测油酸分子的直径？',
-    options: ['油膜的厚度', '油膜最宽处的长度', '滴下前液滴的直径'],
+    q: 'تنتشر كمية حمض الأولييك في قطرة من المحلول المخفف انتشاراً تاماً على سطح الماء، فتشكّل غشاء زيت أحادي الجزيء. أي طول يمكن استعماله لتقدير قطر جزيء حمض الأولييك؟',
+    options: ['سماكة غشاء الزيت', 'طول أعرض موضع في غشاء الزيت', 'قطر القطرة قبل سقوطها'],
     answer: 0,
   },
   conclusion: {
@@ -44,9 +44,9 @@ export default {
       { page: 11, rect: [63.78, 408.37, 384.83, 492.49] },
       { page: 11, rect: [63.76, 658.45, 381.1, 702.49] },
     ],
-    quote: '尽管油酸分子有着复杂的结构和形状，分子间也存在着间隙，但在估测其大小时，可以把它简化为球形处理，并认为它们紧密排布（图1.2-1）。测出油膜的厚度d，它就相当于分子的直径。……这里可以粗略地认为，油膜的厚度d 等于1 滴油酸酒精溶液中纯油酸的体积V与它在水面上摊开的面积S之比。',
-    why: `酒精溶于水并很快挥发，水面上留下油酸，分子的亲水端朝向水。把油酸分子看作紧密排列的一层小球，就能用膜厚估测分子直径。本模拟用 ${MODEL_THICKNESS_NM.toFixed(1)} nm 的示意膜厚生成油膜轮廓。你的估测值取决于记录的纯油酸体积和描线数出的面积。`,
-    src: '课本第 7 页 · 第一章 第2节 实验：用油膜法估测油酸分子的大小',
+    quote: 'مع أن لجزيء حمض الأولييك بنية وشكلاً معقدين، وبين الجزيئات فجوات، فعند تقدير حجمه يمكن تبسيطه إلى كرة، وعدّ الجزيئات متراصّة. فإذا قسنا سماكة غشاء الزيت d، كانت مكافئة لقطر الجزيء. … ويمكن هنا أن نعدّ تقريبياً أن سماكة غشاء الزيت d تساوي نسبة حجم حمض الأولييك النقي V في قطرة واحدة من محلول حمض الأولييك في الكحول، إلى المساحة S التي ينتشر عليها فوق سطح الماء.',
+    why: `يذوب الكحول في الماء ويتبخر بسرعة، فيبقى حمض الأولييك على سطح الماء، والطرف المحب للماء في الجزيء متجه نحو الماء. وإذا عددنا جزيئات حمض الأولييك طبقة واحدة من كرات صغيرة متراصّة، أمكن تقدير قطر الجزيء من سماكة الغشاء. وتولّد هذه المحاكاة محيط غشاء الزيت بسماكة توضيحية \u2066${MODEL_THICKNESS_NM.toFixed(1)} nm\u2069. وتقديرك يتعلق بحجم حمض الأولييك النقي الذي سجّلته وبالمساحة التي عددتها من الرسم.`,
+    src: 'تجارب إضافية · الحرارة والجزيئات',
   },
   create(ctx) {
     const rig = oilFilmRig();
@@ -55,8 +55,8 @@ export default {
     const local = (obj) => group.worldToLocal(obj.getWorldPosition(new THREE.Vector3()));
     group.position.x = -0.076;
     const steps = [
-      ['drop', '测一滴的体积'], ['powder', '撒爽身粉'], ['spread', '滴一滴溶液'],
-      ['trace', '描油膜轮廓'], ['area', '数方格'], ['size', '估算直径'],
+      ['drop', 'قِس حجم قطرة واحدة'], ['powder', 'انثر بودرة التلك'], ['spread', 'أسقط قطرة من المحلول'],
+      ['trace', 'ارسم محيط غشاء الزيت'], ['area', 'عُدّ المربعات'], ['size', 'قدّر القطر'],
     ];
     let ui, aim, view, fieldKind, ret, moving;
     let slideY;
@@ -74,13 +74,13 @@ export default {
     const label = h('label', { for: 'oil-measure' });
     const input = h('input', { id: 'oil-measure', type: 'number', step: 'any', inputmode: 'decimal',
       style: 'font:inherit;width:5.2em;padding:4px 7px;border:1px solid #a99c82;border-radius:3px;background:#fffcf4' });
-    const submit = h('button', { type: 'submit', class: 'go', style: 'width:auto;margin:0;padding:5px 12px' }, '记录');
+    const submit = h('button', { type: 'submit', class: 'go', style: 'width:auto;margin:0;padding:5px 12px' }, 'سجّل');
     const form = h('form', { hidden: true, onsubmit(e) { e.preventDefault(); record(); } },
       label, h('div', { style: 'display:flex;gap:8px;margin:6px 0 14px' }, input, submit));
-    const captions = { volume: '溶液体积 / mL', drops: '落入烧杯的滴数', pure: '每滴含纯油酸 / μL', area: '轮廓内的方格数', size: '分子直径 / nm' };
+    const captions = { volume: 'حجم المحلول \u2066/ mL\u2069', drops: 'عدد القطرات الساقطة في الكأس', pure: 'حمض الأولييك النقي في كل قطرة \u2066/ μL\u2069', area: 'عدد المربعات داخل المحيط', size: 'قطر الجزيء \u2066/ nm\u2069' };
     const work = h('div');
-    const resetTray = h('button', { class: 'go ghost', hidden: true, onclick: newTray }, '换一盘清水');
-    const retry = h('button', { class: 'go ghost', hidden: true, onclick: restartDrops }, '重新数滴');
+    const resetTray = h('button', { class: 'go ghost', hidden: true, onclick: newTray }, 'استبدل بصينية ماء نقي');
+    const retry = h('button', { class: 'go ghost', hidden: true, onclick: restartDrops }, 'عُدّ القطرات من جديد');
     function field(kind) {
       if (kind !== fieldKind) input.value = '';
       fieldKind = kind;
@@ -107,41 +107,41 @@ export default {
       guide();
     }
     function guide() {
-      if (bar.finished) return say('把油酸分子看作紧密排列的单层小球，你算出的膜厚就是分子直径的估计值。');
+      if (bar.finished) return say('إذا عددنا جزيئات حمض الأولييك طبقة واحدة من كرات صغيرة متراصّة، فإن سماكة الغشاء التي حسبتها هي تقدير لقطر الجزيء.');
       if (spoiled) return say(spoiled);
       if (!bar.has('drop')) {
         if (startMl === null) {
           if (!view || !cup()) field(null);
-          if (!full()) return say('先测一滴里有多少纯油酸。向上拉活塞到头，吸满一管稀释液。', thumb);
-          if (!cup()) return say('已吸满。拖棕色夹头到数滴烧杯上方，准备测这一管的体积。', rig.clamp);
-          if (!view) return say('点针管刻度，凑近读出这管溶液的体积。', scale);
+          if (!full()) return say('قِس أولاً كمية حمض الأولييك النقي في قطرة واحدة. اسحب المكبس إلى نهايته نحو الأعلى، لتملأ الأنبوب بالمحلول المخفف.', thumb);
+          if (!cup()) return say('امتلأ الأنبوب. اسحب الملقط البني إلى فوق كأس عدّ القطرات، استعداداً لقياس حجم هذا الأنبوب.', rig.clamp);
+          if (!view) return say('انقر على تدريج المحقنة، واقترب لتقرأ حجم المحلول في الأنبوب.', scale);
           field('volume');
-          return say('平视黑色胶塞下沿，每小格 0.01 mL。把读数记在笔记本上。');
+          return say('انظر أفقياً إلى الحافة السفلى للسدادة المطاطية السوداء، وكل قسم صغير \u20660.01 mL\u2069. وسجّل القراءة في الدفتر.');
         }
-        if (fieldKind === 'pure') return say('一滴里只有一小部分是油酸。按配液比例换算，填入纯油酸体积。');
-        if (ml > 0.00001) return say('缓缓下推活塞，每落一滴数一次。看清一滴落杯再推，直到滴完整管。', thumb);
-        if (dispensing()) return say('继续看针尖和烧杯。每落一滴数一次，直到最后一滴落杯。');
+        if (fieldKind === 'pure') return say('قطرة واحدة فيها جزء صغير فقط من حمض الأولييك. حوّل بحسب نسبة تحضير المحلول، واكتب حجم حمض الأولييك النقي.');
+        if (ml > 0.00001) return say('ادفع المكبس ببطء، وعُدّ مرة مع كل قطرة تسقط. تأكد من سقوط القطرة في الكأس ثم ادفع، حتى يفرغ الأنبوب كله.', thumb);
+        if (dispensing()) return say('تابع النظر إلى رأس الإبرة والكأس. عُدّ مرة مع كل قطرة، حتى تسقط القطرة الأخيرة في الكأس.');
         field('drops');
-        return say('整管溶液已滴完。记下你数的滴数，就能求一滴溶液的平均体积。');
+        return say('فرغ محلول الأنبوب كله. سجّل عدد القطرات الذي عددته، فتحسب الحجم المتوسط لقطرة واحدة.');
       }
-      if (!bar.has('powder')) return say('一滴的纯油酸体积已知。拖粉袋扫过水面四周，撒匀后才容易看清油膜边界。', bag);
+      if (!bar.has('powder')) return say('حجم حمض الأولييك النقي في قطرة معلوم. اسحب كيس البودرة حول سطح الماء، فإذا انتثرت بانتظام سهل رؤية حدود الغشاء.', bag);
       if (!film) {
         if (ml + residue < DROP_ML - 0.00001) return stock()
-          ? say('针尖已浸入稀释液。向上拉活塞，吸取足够滴一滴的溶液。', thumb)
-          : say('水面已撒匀。把同一支针管移回稀释液杯，再拉活塞取液。', rig.clamp);
-        if (!overWater()) return say('把夹头拖到浅盘中央，让一滴溶液有足够的水面铺开。', rig.clamp);
-        return say('轻推活塞，第一滴离开针尖就松手。观察水面的粉粒。', thumb);
+          ? say('رأس الإبرة مغموس في المحلول المخفف. اسحب المكبس نحو الأعلى، لتأخذ ما يكفي لإسقاط قطرة.', thumb)
+          : say('انتثرت البودرة بانتظام على سطح الماء. أعِد المحقنة نفسها إلى كأس المحلول المخفف، ثم اسحب المكبس لتأخذ المحلول.', rig.clamp);
+        if (!overWater()) return say('اسحب الملقط إلى منتصف الصينية، ليجد المحلول مساحة كافية من سطح الماء لينتشر.', rig.clamp);
+        return say('ادفع المكبس بلطف، وأفلت فور انفصال القطرة الأولى عن رأس الإبرة. وارصد حبيبات البودرة على سطح الماء.', thumb);
       }
-      if (spread < 1) return say('酒精溶于水并很快挥发，留下的油酸在水面摊开，把粉粒推向四周。等边界稳定下来。');
+      if (spread < 1) return say('يذوب الكحول في الماء ويتبخر بسرعة، وينتشر حمض الأولييك الباقي على سطح الماء، فيدفع حبيبات البودرة نحو الأطراف. انتظر حتى تستقر الحدود.');
       if (!covered) {
-        if (!cup()) return say('无粉区就是油膜。把针管移回数滴烧杯，给玻璃板腾出位置。', rig.clamp);
-        return say('边界已稳定。把右侧方格玻璃板拖到盘沿上，对齐四边。', plate);
+        if (!cup()) return say('المنطقة الخالية من البودرة هي غشاء الزيت. أعِد المحقنة إلى كأس عدّ القطرات، لتفسح المكان للوح الزجاجي.', rig.clamp);
+        return say('استقرت الحدود. اسحب لوح المربعات الزجاجي على اليمين إلى حافة الصينية، وحاذِ أضلاعه الأربعة.', plate);
       }
       if (!traced) return view === 'plate'
-        ? say('按住粉粒内缘描一圈，回到起点，把油膜的形状留在玻璃板上。')
-        : say('玻璃板已盖好。点它俯视，找出无粉区的边界。', plate);
-      if (!bar.has('area')) return say('沿描线逐排数，可划过格子作记号。不足半格舍去，多于半格算一格。', view ? null : plate);
-      say('用纯油酸的体积 V 除以面积 S，算出这层膜有多厚。用 nm 记录。');
+        ? say('ارسم حول الحافة الداخلية لحبيبات البودرة دورة كاملة حتى نقطة البداية، لتترك شكل غشاء الزيت على اللوح الزجاجي.')
+        : say('غُطّي اللوح الزجاجي. انقر عليه لتنظر من الأعلى، وجِد حدود المنطقة الخالية من البودرة.', plate);
+      if (!bar.has('area')) return say('عُدّ صفاً صفاً على امتداد الرسم، ويمكنك التأشير على المربعات. أهمل ما يقل عن نصف مربع، وعُدّ ما يزيد عليه مربعاً كاملاً.', view ? null : plate);
+      say('اقسم حجم حمض الأولييك النقي V على المساحة S، فتحصل على سماكة هذا الغشاء. وسجّل بالـ nm.');
     }
     function entry(text) {
       work.append(h('p', { style: 'margin:6px 0;font-size:15px;line-height:1.55;color:#344d53' }, text));
@@ -188,26 +188,26 @@ export default {
     }
     function record() {
       const v = input.valueAsNumber;
-      if (!Number.isFinite(v)) return say('先填入这一项的数值，再记录。');
+      if (!Number.isFinite(v)) return say('اكتب قيمة هذا البند أولاً، ثم سجّل.');
       switch (fieldKind) {
         case 'volume':
-          if (Math.abs(v - ml) > 0.00001) return say('再看胶塞靠针尖的一边。从零刻度起，每小格是 0.01 mL。');
+          if (Math.abs(v - ml) > 0.00001) return say('انظر مرة أخرى إلى طرف السدادة المطاطية القريب من رأس الإبرة. ومن الصفر، كل قسم صغير \u20660.01 mL\u2069.');
           startMl = v;
-          entry('一管溶液　' + v.toFixed(2) + ' mL');
+          entry('أنبوب المحلول　' + v.toFixed(2) + ' mL');
           field(null);
           if (view && ctx.camera.aspect < 1) near('syringe');
           return guide();
         case 'drops':
-          if (v !== count) { retry.hidden = false; return say('滴数和实际落入杯中的次数不符。可以改填，也可以重新吸一管数。'); }
+          if (v !== count) { retry.hidden = false; return say('عدد القطرات لا يطابق المرات الفعلية للسقوط في الكأس. يمكنك التصحيح، أو ملء أنبوب جديد وعدّه.'); }
           retry.hidden = true;
-          entry('一滴溶液　' + startMl.toFixed(2) + ' ÷ ' + count + ' = ' + (startMl / count).toFixed(3) + ' mL');
+          entry('قطرة المحلول　' + startMl.toFixed(2) + ' ÷ ' + count + ' = ' + (startMl / count).toFixed(3) + ' mL');
           field('pure');
           return guide();
         case 'pure': {
           const expected = pureOilPerDrop(startMl, 0, count) * 1000;
-          if (Math.abs(v - expected) > 0.0005) return say('用一滴溶液的体积乘 1/500，再把 mL 换为 μL。1 mL = 1 000 μL。');
+          if (Math.abs(v - expected) > 0.0005) return say('اضرب حجم قطرة المحلول في \u20661/500\u2069، ثم حوّل mL إلى μL. \u20661 mL = 1 000 μL\u2069.');
           pure = v / 1000;
-          entry('纯油酸 V　' + (startMl / count).toFixed(3) + ' × 1/500 × 1 000 ≈ ' + v + ' μL');
+          entry('حمض الأولييك النقي V　' + (startMl / count).toFixed(3) + ' × 1/500 × 1 000 ≈ ' + v + ' μL');
           field(null);
           bar.done('drop');
           if (view) leave();
@@ -215,19 +215,19 @@ export default {
         }
         case 'area': {
           const expected = countFilmSquares(trace);
-          if (!Number.isInteger(v)) return say('边格取舍以后，每个留下的格子都算一格。请填整数。');
+          if (!Number.isInteger(v)) return say('بعد الإهمال والاحتساب عند الحواف، يُعدّ كل مربع باقٍ مربعاً واحداً. اكتب عدداً صحيحاً.');
           if (Math.abs(v - expected) > 2)
-            return say(v > expected ? '数多了。检查描线经过的边格，不足半格要舍去。' : '数少了。检查描线经过的边格，多于半格要算一格。');
+            return say(v > expected ? 'عددت أكثر من الصحيح. تحقق من مربعات الحافة التي يمر بها الرسم، فما يقل عن نصف مربع يُهمل.' : 'عددت أقل من الصحيح. تحقق من مربعات الحافة التي يمر بها الرسم، فما يزيد على نصف مربع يُعدّ مربعاً.');
           area = v;
-          entry('油膜面积 S　' + v + ' × 1 cm² = ' + v + ' cm²');
+          entry('مساحة غشاء الزيت S　' + v + ' × 1 cm² = ' + v + ' cm²');
           bar.done('area');
           field('size');
           return guide();
         }
         case 'size': {
           const nm = molecularSizeNm(pure, area);
-          if (Math.abs(v - nm) > 0.05 || v <= 0) return say('先统一单位。1 μL = 10⁻⁹ m³，1 cm² = 10⁻⁴ m²，1 m = 10⁹ nm。');
-          entry('本轮模拟估测　膜厚 d = V/S　' + (pure * 1000).toFixed(3) + ' × 10⁻⁹ ÷ (' + area + ' × 10⁻⁴) m ≈ ' + v + ' nm');
+          if (Math.abs(v - nm) > 0.05 || v <= 0) return say('وحّد الوحدات أولاً. \u20661 μL = 10⁻⁹ m³\u2069، و\u20661 cm² = 10⁻⁴ m²\u2069، و\u20661 m = 10⁹ nm\u2069.');
+          entry('التقدير المحاكى في هذه الجولة　سماكة الغشاء \u2066d = V/S\u2069　' + (pure * 1000).toFixed(3) + ' × 10⁻⁹ ÷ (' + area + ' × 10⁻⁴) m ≈ ' + v + ' nm');
           field(null);
           bar.done('size');
           return guide();
@@ -262,10 +262,10 @@ export default {
         if (!origin) origin = { x, z };
         film = filmOutline(origin.x, origin.z, DROP_ML * OIL_FRACTION * (extra ? 2 : 1), origin.x * 10);
         spread = 0;
-        if (extra) spoiled = '又落了一滴，油膜已混在一起。换一盘清水再测一滴。';
-        else if (!rig.powdered) spoiled = '粉没有撒匀，油膜的边界看不全。换一盘清水，先把粉撒匀。';
+        if (extra) spoiled = 'سقطت قطرة أخرى، فاختلط غشاء الزيت. استبدل بصينية ماء نقي وقِس قطرة واحدة من جديد.';
+        else if (!rig.powdered) spoiled = 'لم تُنثر البودرة بانتظام، فلا تظهر حدود غشاء الزيت كاملة. استبدل بصينية ماء نقي، وانثر البودرة بانتظام أولاً.';
         else if (film.some(p => Math.max(Math.abs(p.x), Math.abs(p.z)) >= PAN_W / 2))
-          spoiled = '油膜碰到盘边，不能充分摊开。换一盘清水，下一滴放在中央。';
+          spoiled = 'لامس غشاء الزيت حافة الصينية، فلم ينتشر انتشاراً تاماً. استبدل بصينية ماء نقي، وأسقط القطرة التالية في المنتصف.';
         if (spoiled) resetTray.hidden = false;
       }
       guide();
@@ -300,11 +300,11 @@ export default {
     function finishTrace() {
       const first = trace[0], last = trace[trace.length - 1];
       if (trace.length < 12 || Math.hypot(first.x - last.x, first.z - last.z) > 0.009)
-        return say('描线还没合上。从线尾接着描，回到起点。');
+        return say('الرسم لم ينغلق بعد. تابع الرسم من نهاية الخط حتى نقطة البداية.');
       const off = trace.filter(p => film.every(q => Math.hypot(q.x - p.x, q.z - p.z) > 0.007));
       if (off.length > trace.length * 0.1 || Math.abs(polygonArea(trace) / polygonArea(film) - 1) > 0.12) {
         trace = []; rig.grid();
-        return say('这圈线偏离了粉粒内缘。沿无粉区的边界重新描一圈。');
+        return say('ابتعد هذا الرسم عن الحافة الداخلية لحبيبات البودرة. ارسم دورة جديدة على امتداد حدود المنطقة الخالية من البودرة.');
       }
       trace.push(first);
       traced = true;
@@ -318,7 +318,7 @@ export default {
     const piston = {
       obj: thumb, plane: 'xy', get offset() { return syringe.position.z; },
       enabled: () => !ret && !spoiled && !covered && !fieldKind && (stock() || (cup() && startMl !== null && !pure) || (pure && overWater())),
-      hint: () => stock() ? '上拉：吸取稀释液' : '下推：滴出溶液',
+      hint: () => stock() ? 'اسحب نحو الأعلى: خذ المحلول المخفف' : 'ادفع نحو الأسفل: أسقط المحلول',
       onStart() { grabMl = ml; },
       onDrag(p, start) {
         if (!start || spoiled) return;
@@ -330,7 +330,7 @@ export default {
     const carriage = {
       obj: rig.clamp, plane: 'xz', get offset() { return (slideY == null ? syringe.position.y : slideY) + rig.clamp.position.y; },
       enabled: () => !ret && !spoiled && !covered && !dispensing() && !view && (pure || (startMl === null && full())),
-      hint: '拖夹头：移动针管',
+      hint: 'اسحب الملقط: حرّك المحقنة',
       onStart() { moving = syringe.position.clone(); slideY = moving.y; },
       onDrag(p, start) {
         if (!start) return;
@@ -343,7 +343,7 @@ export default {
         if (!moved) return;
         if (stock()) rig.position(STOCK_X, 0.047, 0);
         else if (cup()) rig.position(CUP_X, 0.054, 0);
-        else if (!pure || !overWater()) { returnTo(syringe, moving); return say('针尖没有对准容器，夹头已退回。对准杯口或水面再松手。', rig.clamp); }
+        else if (!pure || !overWater()) { returnTo(syringe, moving); return say('رأس الإبرة لم يُصوَّب نحو الوعاء، فعاد الملقط. صوّب نحو فوهة الكأس أو سطح الماء ثم أفلت.', rig.clamp); }
         if (overWater() && !film && rig.powdered) near('drip');
         else guide();
       },
@@ -351,7 +351,7 @@ export default {
     const powderBag = {
       obj: bag, plane: 'xz', offset: WATER_Y + 0.023, keepOffset: true,
       enabled: () => !ret && bar.has('drop') && !film && !view && !covered,
-      hint: '拖粉袋：在水面撒粉',
+      hint: 'اسحب كيس البودرة: انثر البودرة على سطح الماء',
       onStart() { shakeAt = null; },
       onDrag(p) {
         bag.position.set(p.x, WATER_Y + 0.023, p.z);
@@ -361,13 +361,13 @@ export default {
         if (!moved) return;
         returnTo(bag, BAG_HOME);
         if (rig.powdered) { bar.done('powder'); guide(); }
-        else say('还有水面没撒到。让粉袋扫过裸露的地方。', bag);
+        else say('ما زال جزء من سطح الماء دون بودرة. مرّر الكيس فوق الأجزاء المكشوفة.', bag);
       },
     };
     const glass = {
       obj: plate, plane: 'xz', offset: PLATE_Y,
       enabled: () => !ret && !spoiled && bar.has('spread') && cup() && !bar.finished && (!covered || !view || !bar.has('area')),
-      hint: () => !covered ? '拖玻璃板：盖住浅盘' : !view ? '点一下：俯视方格' : traced ? '点或划：标记或擦除' : '沿边拖：描油膜轮廓',
+      hint: () => !covered ? 'اسحب اللوح الزجاجي: غطِّ الصينية' : !view ? 'انقر: انظر إلى المربعات من الأعلى' : traced ? 'انقر أو مرّر: أشّر أو امسح' : 'اسحب على امتداد الحافة: ارسم محيط غشاء الزيت',
       onStart(p) {
         moving = plate.position.clone();
         if (covered && view === 'plate' && p) {
@@ -387,7 +387,7 @@ export default {
         if (covered) { if (view === 'plate' && !traced) finishTrace(); return; }
         if (Math.hypot(plate.position.x - PAN_X, plate.position.z) > 0.023) {
           returnTo(plate, rig.plateHome);
-          return say('板边没有搭稳。把玻璃板的四边对准盘沿再松手。', plate);
+          return say('حافة اللوح لم تستقر. حاذِ أضلاع اللوح الزجاجي الأربعة مع حافة الصينية ثم أفلت.', plate);
         }
         plate.position.set(PAN_X, PLATE_Y, 0);
         covered = true;
@@ -397,7 +397,7 @@ export default {
     };
     const manip = draggable(group, [piston, carriage, powderBag, glass], {
       taps: [{ obj: scale, enabled: () => !view && cup() && (startMl === null || (current('drop') && !fieldKind)),
-        hint: '点一下：近看刻度', onTap: () => near('syringe') }],
+        hint: 'انقر: اقترب من التدريج', onTap: () => near('syringe') }],
     });
     const tip = ctx.tag('', 'pill');
     const hideTip = () => tip.loc(group, 0, -9, 0);
@@ -409,32 +409,32 @@ export default {
     const push = (name, volume) => ({ name, drag: thumb, to: () => atThumb(volume) });
     const slide = (name, x, z = 0) => ({ name, drag: rig.clamp, to: () => atClamp(x, z) });
     const write = (name, kind, value) => ({ name, run() {
-      if (form.hidden || fieldKind !== kind) throw Error('读数栏未到 ' + kind);
+      if (form.hidden || fieldKind !== kind) throw Error('خانة القراءة لم تصل إلى ' + kind);
       input.value = String(typeof value === 'function' ? value() : value);
       submit.click();
     } });
     const qa = qaFlow(manip, [
-      push('吸满一管', CAPACITY + 0.01), slide('移到烧杯', CUP_X), { name: '近看刻度', tap: scale },
-      write('误读胶塞', 'volume', 0.15), write('记录溶液体积', 'volume', CAPACITY),
-      { ...push('慢推活塞数滴', -0.01), wait: 6 },
-      write('核对漏数', 'drops', 9), write('记录滴数', 'drops', 10), write('折算纯油酸体积', 'pure', 0.04),
-      { name: '扫过水面前部', drag: bag, to: point(PAN_X + 0.080, WATER_Y + 0.023, 0.065) },
-      { name: '扫过左后角', drag: bag, to: point(PAN_X - 0.074, WATER_Y + 0.023, -0.082) },
-      { name: '扫过水面后部', drag: bag, to: point(PAN_X + 0.080, WATER_Y + 0.023, -0.078) },
-      slide('移回稀释液', STOCK_X), push('再次取液', CAPACITY + 0.01), slide('靠近盘心', PAN_X),
-      push('滴入一滴', CAPACITY - DROP_ML * 1.35), slide('收回针管', CUP_X),
-      { name: '盖方格板', drag: plate, to: point(PAN_X, PLATE_Y, 0) }, { name: '俯视油膜', tap: plate },
-      { name: '沿粉边合拢描线', run() {
-        if (!covered || view !== 'plate' || !film) throw Error('没有可描的油膜');
+      push('املأ أنبوباً', CAPACITY + 0.01), slide('انقله إلى الكأس', CUP_X), { name: 'اقترب من التدريج', tap: scale },
+      write('قراءة خاطئة للسدادة', 'volume', 0.15), write('سجّل حجم المحلول', 'volume', CAPACITY),
+      { ...push('ادفع المكبس ببطء وعُدّ القطرات', -0.01), wait: 6 },
+      write('تحقق من القطرات غير المعدودة', 'drops', 9), write('سجّل عدد القطرات', 'drops', 10), write('حوّل إلى حجم حمض الأولييك النقي', 'pure', 0.04),
+      { name: 'مرّر على مقدمة سطح الماء', drag: bag, to: point(PAN_X + 0.080, WATER_Y + 0.023, 0.065) },
+      { name: 'مرّر على الزاوية الخلفية اليسرى', drag: bag, to: point(PAN_X - 0.074, WATER_Y + 0.023, -0.082) },
+      { name: 'مرّر على مؤخرة سطح الماء', drag: bag, to: point(PAN_X + 0.080, WATER_Y + 0.023, -0.078) },
+      slide('أعِدها إلى المحلول المخفف', STOCK_X), push('خذ المحلول مرة أخرى', CAPACITY + 0.01), slide('قرّبها من منتصف الصينية', PAN_X),
+      push('أسقط قطرة واحدة', CAPACITY - DROP_ML * 1.35), slide('أبعد المحقنة', CUP_X),
+      { name: 'غطِّ بلوح المربعات', drag: plate, to: point(PAN_X, PLATE_Y, 0) }, { name: 'انظر إلى غشاء الزيت من الأعلى', tap: plate },
+      { name: 'أغلق الرسم على امتداد حافة البودرة', run() {
+        if (!covered || view !== 'plate' || !film) throw Error('لا يوجد غشاء زيت للرسم');
         const path = film.map(p => point(PAN_X + p.x, PLATE_Y, p.z));
         glass.onStart(path[0]);
         for (const p of path) glass.onDrag(p, path[0]);
         glass.onDrag(path[0], path[0]); glass.onEnd(true);
       } },
-      write('边格取舍错误', 'area', 250), write('记录方格面积', 'area', () => countFilmSquares(trace)),
-      write('直径单位算错', 'size', 0.002), write('用本轮数据估直径', 'size', () => molecularSizeNm(pure, area).toFixed(2)),
-      { name: '掀开原文', run() {
-        if (!bar.finished || work.children.length !== 5) throw Error('测量记录不完整');
+      write('خطأ في إهمال مربعات الحافة واحتسابها', 'area', 250), write('سجّل مساحة المربعات', 'area', () => countFilmSquares(trace)),
+      write('خطأ في وحدة القطر', 'size', 0.002), write('قدّر القطر ببيانات هذه الجولة', 'size', () => molecularSizeNm(pure, area).toFixed(2)),
+      { name: 'اكشف النص', run() {
+        if (!bar.finished || work.children.length !== 5) throw Error('سجل القياس غير مكتمل');
         ui.go(2); ui.el.querySelector('.flap-front').click();
       } },
     ]);
@@ -490,9 +490,9 @@ export default {
         source.style.minHeight = '58px';
         source.style.paddingRight = '82px';
         panel.controls.append(form, retry, resetTray);
-        panel.data.append(note('配液：取 1 mL 油酸，加酒精至总体积 500 mL。'), work);
-        panel.notes.append(note('液滴、粉粒和油膜展开过程为示意。玻璃板每小格边长 1 cm。'),
-          h('button', { class: 'go ghost', onclick: reset }, '全部重来'));
+        panel.data.append(note('تحضير المحلول: نأخذ \u20661 mL\u2069 من حمض الأولييك، ونضيف الكحول حتى يصبح الحجم الكلي \u2066500 mL\u2069.'), work);
+        panel.notes.append(note('القطرات وحبيبات البودرة وعملية انتشار غشاء الزيت توضيحية. وطول ضلع كل مربع صغير في اللوح الزجاجي \u20661 cm\u2069.'),
+          h('button', { class: 'go ghost', onclick: reset }, 'ابدأ من جديد'));
         guide();
       },
       update(dt) {

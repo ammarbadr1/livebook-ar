@@ -42,7 +42,7 @@ export function staticInductionRig() {
     leaf.add(foil);
     const name = label(g, i ? 'B' : 'A', 0, 0.13, 0.0155, 0.025);
     name.rotation.x = 0;
-    label(g, '绝缘柱', 0, 0.009, 0.039, 0.065);
+    label(g, 'عمود عازل', 0, 0.009, 0.039, 0.065);
     const sign = label(g, '', 0, 0.155, -0.03, 0.038);
     sign.visible = false;
     return { group: g, handle, body, leaf, sign, angle: 0 };
@@ -54,7 +54,7 @@ export function staticInductionRig() {
   stem.rotation.z = Math.PI / 2;
   const sourceName = label(source, 'C ＋', 0, 0.157, 0, 0.048);
   sourceName.rotation.x = 0;
-  const parking = label(group, 'C 放远处', -0.26, 0.002, 0.19, 0.1);
+  const parking = label(group, 'ضع C بعيداً', -0.26, 0.002, 0.19, 0.1);
   let lastSigns = '';
   return {
     group,
@@ -63,7 +63,7 @@ export function staticInductionRig() {
     parking,
     draw(model, dt, showSigns = false) {
       source.position.set(model.source[0], 0, model.source[1]);
-      const signs = model.net.map((q) => (Math.abs(q) < 0.015 ? '净电荷≈0' : q < 0 ? '净负' : '净正'));
+      const signs = model.net.map((q) => (Math.abs(q) < 0.015 ? 'الشحنة الصافية ≈ 0' : q < 0 ? 'صافية سالبة' : 'صافية موجبة'));
       conductors.forEach((p, i) => {
         p.group.position.x = model.centers[i];
         const q = model.state.charges[i ? model.state.charges.length - 1 : 0];

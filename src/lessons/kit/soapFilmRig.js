@@ -73,7 +73,7 @@ export function soapFilmRig(models) {
     pick.rotation.x = -Math.PI / 2;
     pick.userData.pick = true;
     root.add(pick);
-    label(i === 0 ? '两端固定的棉线' : '带系线的棉线圈', RING_X[i], 0.003, 0.095, 0.16, 0.017);
+    label(i === 0 ? 'خيط قطني مثبت الطرفين' : 'حلقة خيط قطني بخيط ربط', RING_X[i], 0.003, 0.095, 0.16, 0.017);
     function draw() {
       const points = model.points.map((p) => new THREE.Vector3(p[0], 0.0007, -p[1]));
       // Piecewise linear physical nodes; no spline overshoot across a narrow contact gap.
@@ -134,7 +134,7 @@ export function soapFilmRig(models) {
   );
   hit.userData.pick = true;
   handle.add(hit);
-  label('热针（握柄）', 0.22, 0.003, 0.16, 0.105, 0.016);
+  label('إبرة ساخنة (مقبض)', 0.22, 0.003, 0.16, 0.105, 0.016);
   return {
     group,
     rings,

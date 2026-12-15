@@ -15,9 +15,9 @@ export const THERMISTOR_WATER = Object.freeze({
 
 export function thermistorResistance(temperature, { r25 = 2200, beta = 3950 } = {}) {
   if (!validTemperature(temperature) || !Number.isFinite(r25) || r25 <= 0 || !Number.isFinite(beta) || beta <= 0)
-    throw new RangeError('NTC阻值、B值须为正，温度须高于绝对零度');
+    throw new RangeError('يجب أن تكون مقاومة NTC وقيمة B موجبتين، ودرجة الحرارة أعلى من الصفر المطلق');
   const R = r25 * Math.exp(beta * (1 / (temperature + 273.15) - 1 / 298.15));
-  if (!Number.isFinite(R) || R <= 0) throw new RangeError('温度超出NTC近似式的可计算范围');
+  if (!Number.isFinite(R) || R <= 0) throw new RangeError('درجة الحرارة خارج المجال القابل للحساب بصيغة NTC التقريبية');
   return R;
 }
 
@@ -39,7 +39,7 @@ export function thermistorExposure(
     water.floor >= water.surface ||
     water.surface >= water.rim
   )
-    throw new RangeError('感温头、手指和水杯几何参数须有效');
+    throw new RangeError('يجب أن تكون الثوابت الهندسية لرأس الحسّاس والإصبعين وكأس الماء صالحة');
   const inside = Math.hypot(probe.x - water.x, probe.z - water.z) <= water.radius - radius;
   const immersion =
     inside && probe.y - radius >= water.floor ? clamp((water.surface - probe.y + radius) / (2 * radius), 0, 1) : 0;
@@ -66,7 +66,7 @@ export function thermistorState({
     ![airConductance, leadConductance, handConductance, waterConductance].every((v) => Number.isFinite(v) && v >= 0) ||
     airConductance + leadConductance <= 0
   )
-    throw new RangeError('热容量须为正，热导非负，并保留空气散热通路');
+    throw new RangeError('يجب أن تكون السعة الحرارية موجبة، والناقلية الحرارية غير سالبة، مع الإبقاء على مسار تبديد الحرارة في الهواء');
   let temperature = initialTemperature,
     time = 0;
   const heat = { air: 0, hand: 0, water: 0, electric: 0 };
@@ -97,7 +97,7 @@ export function thermistorState({
         !Number.isFinite(power) ||
         power < 0
       )
-        throw new RangeError('时间、功率和接触面积须有效；总接触比例不超过1');
+        throw new RangeError('يجب أن يكون الزمن والاستطاعة ومساحة التماس صالحة؛ ونسبة التماس الكلية لا تتجاوز 1');
       const g = {
         air: leadConductance + airConductance * Math.max(0, 1 - contact - immersion),
         hand: handConductance * contact,
@@ -105,7 +105,7 @@ export function thermistorState({
       };
       const reservoirs = { air, hand, water },
         G = g.air + g.hand + g.water;
-      if (G <= 0) throw new RangeError('当前状态没有有效传热通路');
+      if (G <= 0) throw new RangeError('لا يوجد في الحالة الحالية مسار صالح لانتقال الحرارة');
       const equilibrium = (g.air * air + g.hand * hand + g.water * water + power) / G,
         tau = heatCapacity / G,
         approach = -Math.expm1(-dt / tau),

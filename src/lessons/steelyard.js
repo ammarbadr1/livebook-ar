@@ -10,26 +10,26 @@ import { canvasTex, hookWeight, stand } from './kit/props.js';
 import { paint, inked, hull } from '../live/ink.js';
 
 const LEN = 0.4, AB = 0.04, M_ROD = 10, X_CG = 0.2, M_PAN = 50;      // 秤杆（m）、A 到 B、秤杆质量 g、重心离 A、秤盘 g
-const OBJS = [{ name: '100 g 砝码', m: 100 }, { name: '橡皮', m: 24 }, { name: '苹果', m: 152 }, { name: '一包纸巾', m: 66 }];
+const OBJS = [{ name: 'ثقل \u2066100 g\u2069', m: 100 }, { name: 'ممحاة', m: 24 }, { name: 'تفاحة', m: 152 }, { name: 'علبة مناديل', m: 66 }];
 const TOP = 0.3;
 
 export default {
   id: 'steelyard',
-  fig: '图12.2-2',
-  title: '制作简易杆秤',
-  stampText: '测量',
+  fig: '',
+  title: 'صنع قبّان بسيط',
+  stampText: 'قياس',
   predict: {
-    q: '杆秤的秤盘里放的东西越重，秤砣要挂得——',
-    hint: '课本第 111–112 页',
-    options: ['离提纽越远', '离提纽越近', '位置不变'],
+    q: 'كلما كان الشيء في كفة القبّان أثقل، يجب أن يُعلَّق الرمانة…',
+    hint: 'تجارب إضافية · الميكانيك',
+    options: ['أبعد عن العروة', 'أقرب إلى العروة', 'في الموضع نفسه'],
     answer: 0,
   },
   conclusion: {
     page: 116, rect: [40, 290, 460, 478],
-    quote: '用细线系一个 20 g 的钩码，作为秤砣。调节秤砣的位置使秤杆平衡，这时细线在秤杆上的位置为秤的定盘星 O……在秤盘中放 100 g 砝码，手提提纽，并调节秤砣的位置使秤杆平衡。此时，标记秤砣细线在秤杆上的位置 C，并记为 100 g。在定盘星 O 到 C 之间均匀地画上 49 条刻度线，每一格就表示 2 g。',
-    formula: '<i>m</i><sub>物</sub>·<i>l</i><sub>AB</sub> = <i>m</i><sub>砣</sub>·Δ<i>l</i>',
-    why: '提纽是支点。秤盘里的东西产生的力矩，由秤砣移动产生的力矩来平衡：东西越重，秤砣要离提纽越远。秤盘和秤杆自身的重已经在定盘星 O 处平衡掉了，所以从 O 开始，秤砣每移动相同的距离，对应的质量增加相同——刻度是均匀的。用更重的秤砣，或者把提纽移得离秤盘更近，就能称更重的东西（量程变大，但同样长的一段秤杆代表的质量更多，称得没有原来精确）。',
-    src: '课本第 111–112 页 · 第十二章 第2节 跨学科实践：制作简易杆秤',
+    quote: 'نربط ثقلاً \u206620 g\u2069 بخيط رفيع، ونجعله رمانة القبّان. ونضبط موضع الرمانة حتى يتوازن ذراع القبّان، فيكون موضع الخيط على الذراع عندئذ نقطة الصفر O… ثم نضع في الكفة ثقلاً \u2066100 g\u2069، ونمسك العروة، ونضبط موضع الرمانة حتى يتوازن الذراع. فنعلّم عندئذ موضع خيط الرمانة على الذراع C، ونكتب عنده \u2066100 g\u2069. ونرسم بين O وC بانتظام 49 خط تدريج، فيمثل كل قسم \u20662 g\u2069.',
+    formula: '\u2066<i>m</i><sub>جسم</sub>·<i>l</i><sub>AB</sub> = <i>m</i><sub>رمانة</sub>·Δ<i>l</i>\u2069',
+    why: 'العروة هي نقطة الارتكاز. وعزم الشيء الموضوع في الكفة توازنه عزم الرمانة بتحريكها: فكلما كان الشيء أثقل وجب أن تبتعد الرمانة عن العروة أكثر. وثقل الكفة والذراع نفسيهما متوازن عند نقطة الصفر O، لذا فابتداءً من O، كل انتقال متساوٍ للرمانة يقابل زيادة متساوية في الكتلة؛ فالتدريج منتظم. وباستعمال رمانة أثقل، أو بتقريب العروة من الكفة، يمكن وزن أشياء أثقل (يكبر المجال، لكن الجزء نفسه من الذراع يمثل كتلة أكبر، فيقل الدقة).',
+    src: 'تجارب إضافية · الميكانيك',
   },
 
   create({ tag, look, back }) {
@@ -83,13 +83,13 @@ export default {
     // 桌上的东西
     const items = OBJS.map((o, i) => {
       let m;
-      if (o.name === '苹果') m = hull(new THREE.Mesh(new THREE.SphereGeometry(0.016, 18, 14), paint(0xd9483b)), 0.001);
-      else if (o.name === '橡皮') m = inked(new THREE.Mesh(new THREE.BoxGeometry(0.025, 0.008, 0.015), paint(0xf0f0f0)), { width: 1 });
-      else if (o.name === '一包纸巾') m = inked(new THREE.Mesh(new THREE.BoxGeometry(0.04, 0.015, 0.025), paint(0x8fc4ea)), { width: 1 });
+      if (o.name === 'تفاحة') m = hull(new THREE.Mesh(new THREE.SphereGeometry(0.016, 18, 14), paint(0xd9483b)), 0.001);
+      else if (o.name === 'ممحاة') m = inked(new THREE.Mesh(new THREE.BoxGeometry(0.025, 0.008, 0.015), paint(0xf0f0f0)), { width: 1 });
+      else if (o.name === 'علبة مناديل') m = inked(new THREE.Mesh(new THREE.BoxGeometry(0.04, 0.015, 0.025), paint(0x8fc4ea)), { width: 1 });
       else { m = new THREE.Group(); const w = hookWeight({ r: 0.011, h: 0.02 }); w.position.y = 0.026; m.add(w); }
-      m.userData.home = new THREE.Vector3(0.05 + i * 0.06, o.name === '苹果' ? 0.016 : 0.008, 0.07);
+      m.userData.home = new THREE.Vector3(0.05 + i * 0.06, o.name === 'تفاحة' ? 0.016 : 0.008, 0.07);
       m.position.copy(m.userData.home); group.add(m);
-      const t = tag(o.name === '100 g 砝码' ? '100 g' : o.name, 'pill').loc(group, m.userData.home.x, 0.0, 0.1);
+      const t = tag(o.name === 'ثقل \u2066100 g\u2069' ? '100 g' : o.name, 'pill').loc(group, m.userData.home.x, 0.0, 0.1);
       return { ...o, mesh: m, tag: t };
     });
 
@@ -101,16 +101,16 @@ export default {
     const reading = () => (S.O != null && S.C != null ? ((S.xw - S.O) / (S.C - S.O)) * 100 : null);
 
     const markHere = () => {
-      if (!balanced()) return status('秤杆还没平衡（还在倾斜或摆动），等它<b>水平静止</b>再标记。');
-      if (S.O == null) { if (S.onPan) return status('先把秤盘里的东西拿走：定盘星要在秤盘空着时标。'); S.O = S.xw; drawScale(); W?.goal.done('O'); return status('标出了定盘星 O。现在把 <b>100 g 砝码</b>放进秤盘，再移动秤砣让秤杆平衡。'); }
-      if (S.C == null) { if (S.onPan?.m !== 100) return status('标 C 时，秤盘里要放 100 g 的砝码。'); S.C = S.xw; S.calMw = S.mw; (S.Cd ||= {})[S.mw] = S.C - S.O; drawScale(); W?.goal.done('C'); if (S.mw === 50 && S.Cd[20] != null) { W?.askHeavy(); return; } return status('标出了 C（100 g）。点“画刻度线”，在 O、C 之间均匀画上 49 条刻度线。'); }
-      status('刻度已经标好了。');
+      if (!balanced()) return status('ذراع القبّان لم يتوازن بعد (ما زال مائلاً أو يتأرجح)، فانتظر حتى <b>يسكن أفقياً</b> ثم علّم.');
+      if (S.O == null) { if (S.onPan) return status('أخرج أولاً ما في الكفة: فنقطة الصفر تُعلَّم والكفة فارغة.'); S.O = S.xw; drawScale(); W?.goal.done('O'); return status('عُلّمت نقطة الصفر O. ضع الآن <b>الثقل \u2066100 g\u2069</b> في الكفة، ثم حرّك الرمانة ليتوازن الذراع.'); }
+      if (S.C == null) { if (S.onPan?.m !== 100) return status('عند تعليم C يجب أن يكون في الكفة الثقل \u2066100 g\u2069.'); S.C = S.xw; S.calMw = S.mw; (S.Cd ||= {})[S.mw] = S.C - S.O; drawScale(); W?.goal.done('C'); if (S.mw === 50 && S.Cd[20] != null) { W?.askHeavy(); return; } return status('عُلّمت C \u2066(100 g)\u2069. انقر «ارسم خطوط التدريج»، لترسم بين O وC بانتظام 49 خط تدريج.'); }
+      status('التدريج جاهز.');
     };
     const drags = [
-      { obj: wPick, plane: 'xy', offset: 0, keepOffset: true, hint: '左右拖：移动秤砣', onDrag: (p) => { S.xw = Math.round(clamp(p.x, -0.03, LEN - AB - 0.01) * 1000) / 1000; W?.drop?.(); } },
-      ...items.map((it) => ({ obj: it.mesh, plane: 'xy', offset: 0.07, keepOffset: true, hint: S.onPan === it ? '拖出来' : '拖进秤盘', onStart: () => { if (S.onPan === it) S.onPan = null; S.drag = it; S.dragPos.copy(it.mesh.position); W?.drop?.(); }, onDrag: (p) => S.dragPos.set(p.x, p.y, 0.07), onEnd: () => { S.drag = null; if (Math.abs(S.dragPos.x + AB) < 0.06 && !S.onPan) S.onPan = it; } })),
+      { obj: wPick, plane: 'xy', offset: 0, keepOffset: true, hint: 'اسحب يميناً ويساراً: حرّك الرمانة', onDrag: (p) => { S.xw = Math.round(clamp(p.x, -0.03, LEN - AB - 0.01) * 1000) / 1000; W?.drop?.(); } },
+      ...items.map((it) => ({ obj: it.mesh, plane: 'xy', offset: 0.07, keepOffset: true, hint: S.onPan === it ? 'اسحبه إلى الخارج' : 'اسحبه إلى الكفة', onStart: () => { if (S.onPan === it) S.onPan = null; S.drag = it; S.dragPos.copy(it.mesh.position); W?.drop?.(); }, onDrag: (p) => S.dragPos.set(p.x, p.y, 0.07), onEnd: () => { S.drag = null; if (Math.abs(S.dragPos.x + AB) < 0.06 && !S.onPan) S.onPan = it; } })),
     ];
-    const pointer = draggable(group, drags, { tip: tag('', 'pill'), taps: [{ obj: rod, hint: '点一下：在秤砣挂绳处做记号', onTap: markHere }] });
+    const pointer = draggable(group, drags, { tip: tag('', 'pill'), taps: [{ obj: rod, hint: 'انقر: ضع علامة عند خيط الرمانة', onTap: markHere }] });
 
     return {
       group,
@@ -118,46 +118,46 @@ export default {
       view: { elev: 8, azim: 0, lookY: 0.5, margin: 1.05 },
       pointer,
       mount(ui) {
-        const tb = table(['物体', '秤砣/g', '杆秤读数/g', '事先用天平称的/g'], { note: '最后一列是事先用天平称好、写在标签上的质量，用来检验自制杆秤准不准。' });
+        const tb = table(['الجسم', 'الرمانة \u2066/g\u2069', 'قراءة القبّان \u2066/g\u2069', 'الموزون مسبقاً بالميزان \u2066/g\u2069'], { note: 'العمود الأخير هو الكتلة الموزونة مسبقاً بالميزان والمكتوبة على البطاقة، لنتحقق من دقة القبّان المصنوع.' });
         const pick = buttons([0, 1, 2].map(() => ({ text: '', ghost: true, onClick: () => {} })));
         pick.el.hidden = true;
         W = { status: (m) => ui.status(m), drop: () => { if (!pick.el.hidden) { pick.el.hidden = true; back(); } } };
         const weigh = () => {
-          if (!S.marks) return ui.status('先做好刻度：标 O、标 C、画刻度线。');
-          if (S.calMw !== S.mw) return ui.status('秤砣换过了，杆上的刻度是用别的秤砣做的，已经<b>不能用</b>。先重新标 O、C、画刻度。');
-          if (!S.onPan) return ui.status('把要称的东西拖进秤盘。');
-          if (!balanced()) return ui.status('移动秤砣，让秤杆<b>水平平衡</b>，再读数。');
+          if (!S.marks) return ui.status('جهّز التدريج أولاً: علّم O، وعلّم C، وارسم خطوط التدريج.');
+          if (S.calMw !== S.mw) return ui.status('تغيّرت الرمانة، والتدريج على الذراع صُنع برمانة أخرى، فـ<b>لم يعد صالحاً</b>. علّم O وC من جديد وارسم التدريج.');
+          if (!S.onPan) return ui.status('اسحب الشيء المراد وزنه إلى الكفة.');
+          if (!balanced()) return ui.status('حرّك الرمانة، ليتوازن الذراع <b>أفقياً</b>، ثم اقرأ.');
           const r = Math.round(reading() / 2) * 2;
           // 凑近看秤砣挂绳对着的刻度
           look([S.xw * Math.cos(S.ang), TOP + S.xw * Math.sin(S.ang), 0], [0, 1, 0.55], 0.14, () => back());
           const opts = [...new Set([r, r + 2, r - 10])].sort(() => Math.random() - 0.5);
           pick.btns.forEach((b, j) => { b.hidden = j >= opts.length; if (b.hidden) return; b.textContent = `${opts[j]} g`; b.onclick = () => {
-            if (opts[j] !== r) return ui.status('看秤砣挂绳对着哪条刻度：每一小格 2 g，长线是 10 g，数字每 20 g 一个。');
+            if (opts[j] !== r) return ui.status('انظر إلى أي خط تدريج يقابل خيط الرمانة: كل قسم صغير \u20662 g\u2069، والخط الطويل \u206610 g\u2069، وتُكتب الأرقام كل \u206620 g\u2069.');
             pick.el.hidden = true; back();
             tb.add([S.onPan.name, String(S.mw), String(r), String(S.onPan.m)]);
             S.rows.push(S.onPan.name);
             if (new Set(S.rows).size >= 2) W.goal.done('weigh');
-            ui.status(`杆秤读数 ${r} g，标签上（天平事先称的）是 ${S.onPan.m} g。${Math.abs(r - S.onPan.m) <= 2 ? '差不多一样准。' : '有一点差别——想一想怎样提高精度。'}`);
+            ui.status(`قراءة القبّان \u2066${r} g\u2069، وعلى البطاقة (الموزون مسبقاً بالميزان) \u2066${S.onPan.m} g\u2069. ${Math.abs(r - S.onPan.m) <= 2 ? 'الدقة متقاربة جداً.' : 'يوجد فرق بسيط؛ فكّر كيف تحسّن الدقة.'}`);
           }; });
           pick.el.hidden = false;
-          ui.status('秤杆平衡了。读秤砣挂绳对着的刻度：');
+          ui.status('توازن الذراع. اقرأ التدريج الذي يقابله خيط الرمانة:');
         };
-        const mw = seg('秤砣', ['20 g 钩码', '50 g 钩码'], (_, k) => {
+        const mw = seg('الرمانة', ['ثقل \u206620 g\u2069', 'ثقل \u206650 g\u2069'], (_, k) => {
           S.mw = k ? 50 : 20; wt.scale.setScalar(k ? 1.35 : 1); W.drop(); hq.el.hidden = true;
           // 刻度是按某一个秤砣做的：换了秤砣，整套标定都作废，要重新做
-          if (S.O != null || S.marks) { S.O = S.C = null; S.marks = false; drawScale(); W.goal.undo('O', 'C', 'marks'); ui.status(`换成了 ${S.mw} g 的秤砣：原来的定盘星和刻度都是用别的秤砣做的，<b>作废了</b>。秤盘空着，重新调平、标 O，再放 100 g 砝码标 C。`); }
+          if (S.O != null || S.marks) { S.O = S.C = null; S.marks = false; drawScale(); W.goal.undo('O', 'C', 'marks'); ui.status(`استُبدلت الرمانة بأخرى كتلتها \u2066${S.mw} g\u2069: فنقطة الصفر والتدريج الأصليان صُنعا برمانة أخرى، فـ<b>أُلغيا</b>. والكفة فارغة، فوازن من جديد وعلّم O، ثم ضع الثقل \u2066100 g\u2069 وعلّم C.`); }
         });
-        const hq = buttons(['C 离提纽更近', 'C 离提纽更远', '和原来一样'].map((t, j) => ({ text: t, ghost: true, onClick: () => {
-          if (j) return ui.status(`看看杆上：用 50 g 秤砣标出的 C，和刚才 20 g 秤砣标出的 C（离提纽约 ${(S.Cd[20] * 100).toFixed(1)} cm）比一比。`);
+        const hq = buttons(['C أقرب إلى العروة', 'C أبعد عن العروة', 'كما كانت'].map((t, j) => ({ text: t, ghost: true, onClick: () => {
+          if (j) return ui.status(`انظر إلى الذراع: قارن C المعلّمة بالرمانة \u206650 g\u2069 بـ C المعلّمة قبل قليل بالرمانة \u206620 g\u2069 (على بعد نحو \u2066${(S.Cd[20] * 100).toFixed(1)} cm\u2069 من العروة).`);
           hq.el.hidden = true; W.goal.done('heavy');
-          ui.status(`对：秤砣重了，平衡 100 g 只要离提纽更近的地方（O 到 C 约 ${(S.Cd[50] * 100).toFixed(1)} cm，原来约 ${(S.Cd[20] * 100).toFixed(1)} cm）。同样长的秤杆，就能称<b>更重</b>的东西——量程变大了；不过 O 到 C 变短，每 2 g 一格的刻度挤得更密，读数没有原来精确。`);
+          ui.status(`صحيح: صارت الرمانة أثقل، فتكفي لموازنة \u2066100 g\u2069 نقطة أقرب إلى العروة (من O إلى C نحو \u2066${(S.Cd[50] * 100).toFixed(1)} cm\u2069، وكانت نحو \u2066${(S.Cd[20] * 100).toFixed(1)} cm\u2069). فبالذراع نفسه يمكن وزن أشياء <b>أثقل</b>؛ أي أن المجال كبر؛ لكن المسافة من O إلى C قصرت، فتراصّت أقسام \u20662 g\u2069، وصارت القراءة أقل دقة مما كانت.`);
         } })));
         hq.el.hidden = true;
-        W.askHeavy = () => { hq.el.hidden = false; ui.status('用 50 g 秤砣标出了 C（100 g）。和刚才用 20 g 秤砣时比，C 离提纽——'); };
-        ui.controls.append(note('<b>拖秤砣</b>沿秤杆移动；秤杆水平静止时<b>点秤杆</b>在挂绳处做记号；<b>拖桌上的东西</b>进出秤盘。'), buttons([{ text: '在秤砣处做记号', ghost: true, onClick: markHere }, { text: '画刻度线', ghost: true, onClick: () => { if (S.O == null || S.C == null) return ui.status('先标出 O 和 C。'); S.marks = true; drawScale(); W.goal.done('marks'); ui.status('O 到 C 之间均匀画了 49 条刻度线，每格 2 g。现在称一称桌上的东西。'); } }, { text: '读数并记录…', onClick: weigh }, { text: '重新做刻度', ghost: true, onClick: () => { S.O = S.C = null; S.marks = false; drawScale(); W.drop(); W.goal.undo('O', 'C', 'marks'); } }]).el, pick.el, mw.el, hq.el);
+        W.askHeavy = () => { hq.el.hidden = false; ui.status('عُلّمت C \u2066(100 g)\u2069 بالرمانة \u206650 g\u2069. بالمقارنة مع استعمال الرمانة \u206620 g\u2069 قبل قليل، فإن C بالنسبة إلى العروة…'); };
+        ui.controls.append(note('<b>اسحب الرمانة</b> على امتداد الذراع؛ وعندما يسكن الذراع أفقياً <b>انقر على الذراع</b> لتضع علامة عند الخيط؛ و<b>اسحب الأشياء على الطاولة</b> إلى الكفة أو منها.'), buttons([{ text: 'ضع علامة عند الرمانة', ghost: true, onClick: markHere }, { text: 'ارسم خطوط التدريج', ghost: true, onClick: () => { if (S.O == null || S.C == null) return ui.status('علّم O وC أولاً.'); S.marks = true; drawScale(); W.goal.done('marks'); ui.status('رُسم بين O وC بانتظام 49 خط تدريج، كل قسم \u20662 g\u2069. زِن الآن الأشياء على الطاولة.'); } }, { text: 'اقرأ وسجّل…', onClick: weigh }, { text: 'أعِد صنع التدريج', ghost: true, onClick: () => { S.O = S.C = null; S.marks = false; drawScale(); W.drop(); W.goal.undo('O', 'C', 'marks'); } }]).el, pick.el, mw.el, hq.el);
         ui.data.append(tb.el);
-        W.goal = goals(ui, [['O', '秤盘空着，平衡后标出定盘星 O'], ['C', '放 100 g 砝码，平衡后标出 C'], ['marks', '在 O、C 之间画刻度'], ['weigh', '称两样东西，和天平事先称的结果比较'], ['heavy', '换一个 50 g 的秤砣重新标定，比较 C 的位置']]);
-        ui.status('秤盘空着。<b>拖秤砣</b>左右移动，让秤杆水平平衡，然后<b>点秤杆</b>标出定盘星 O。');
+        W.goal = goals(ui, [['O', 'والكفة فارغة، بعد التوازن علّم نقطة الصفر O'], ['C', 'ضع الثقل \u2066100 g\u2069، وبعد التوازن علّم C'], ['marks', 'ارسم التدريج بين O وC'], ['weigh', 'زِن شيئين، وقارن بنتيجة الميزان المسبقة'], ['heavy', 'استبدل الرمانة برمانة \u206650 g\u2069 وأعِد المعايرة، وقارن موضع C']]);
+        ui.status('الكفة فارغة. <b>اسحب الرمانة</b> يميناً ويساراً، ليتوازن الذراع أفقياً، ثم <b>انقر على الذراع</b> لتعلّم نقطة الصفر O.');
       },
       update(dt) {
         const h = Math.min(dt, 1 / 30);
@@ -174,7 +174,7 @@ export default {
         for (const it of items) {
           it.tag.show(S.onPan !== it && S.drag !== it);
           if (S.drag === it) it.mesh.position.copy(S.dragPos);
-          else if (S.onPan === it) it.mesh.position.set(pan.position.x, pan.position.y + 0.004 + (it.name === '苹果' ? 0.016 : it.name === '100 g 砝码' ? 0 : 0.006), 0);
+          else if (S.onPan === it) it.mesh.position.set(pan.position.x, pan.position.y + 0.004 + (it.name === 'تفاحة' ? 0.016 : it.name === 'ثقل \u2066100 g\u2069' ? 0 : 0.006), 0);
           else it.mesh.position.lerp(it.mesh.userData.home, Math.min(1, dt * 8));
         }
       },
