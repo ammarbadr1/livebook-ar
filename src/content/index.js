@@ -46,7 +46,12 @@ export const subjectOf = (title) => title.split(' ')[0];
 
 export function bookList() {
   return BOOK_IDS.map((id) => {
-    const t = books[id].title, [subject, ...rest] = t.split(' ');
+    const t = books[id].title;
+    if (__LB_AR__) {          // 阿拉伯语版：书名已译好；科目仍用中文名做内部的键（颜色、书桌上的东西靠它）
+      const subject = { wuli: '物理', huaxue: '化学', shuxue: '数学', dili: '地理' }[id.split('-')[0]] || t;
+      return { id, title: t, full: t, subject, vol: t.replace(/^[^·]+·\s*/, ''), publisher: '', ...(SUBJECTS[subject] || OTHER) };
+    }
+    const [subject, ...rest] = t.split(' ');
     return { id, title: t, full: fullTitle(books[id]), subject, vol: rest.join(' ') || t, publisher: books[id].publisher || '人教版', ...(SUBJECTS[subject] || OTHER) };
   });
 }

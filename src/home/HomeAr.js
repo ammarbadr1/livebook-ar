@@ -52,6 +52,7 @@ export async function bootHomeAr() {
 
   const page = el('main', { class: 'arh', dir: 'rtl', lang: 'ar' },
     el('header', {},
+      el('a', { class: 'arh-back', href: location.pathname }, '‹ المكتب'),
       el('h1', {}, 'التجارب التفاعلية'),
       el('p', {}, 'تجارب ثلاثية الأبعاد مأخوذة من كتب الفيزياء والكيمياء والرياضيات والجغرافيا. اختر تجربة لتفتحها: توقّع أولًا، ثم جرّب بنفسك، ثم قارن بخلاصة الكتاب.'),
       nav),
@@ -59,4 +60,6 @@ export async function bootHomeAr() {
     el('footer', {}, 'مبني على مشروع ', el('a', { href: 'https://github.com/derekfuture/livebook', target: '_blank', rel: 'noopener' }, 'livebook'),
       ' · الترخيص CC BY-NC-SA 4.0 · الترجمة العربية: نسخة تعليمية غير تجارية'));
   document.body.append(page);
+  const target = location.hash.length > 1 && document.getElementById(location.hash.slice(1));
+  if (target) requestAnimationFrame(() => target.scrollIntoView());
 }

@@ -226,7 +226,7 @@ async function bootBook(id, { stage = null, handoff = null } = {}) {
   else if (toWorld) { $('#btn-shelf').textContent = '‹ 地理世界'; $('#btn-shelf').title = '回到地理世界：所有地理课本和那颗地球'; }
   let toShelf = false;
   $('#btn-shelf').onclick = () => {
-    if (__LB_AR__) { location.href = shelfHref(); return; }          // 阿拉伯语版：直接回到阿拉伯语首页（书页本身没有译）
+    if (__LB_AR__) { location.href = `${shelfHref()}?list`; return; }          // 阿拉伯语版：直接回到阿拉伯语首页（书页本身没有译）
     if (toShelf) return;
     toShelf = true;
     drawer.hidden = true; hideHint();
@@ -494,7 +494,7 @@ addEventListener('popstate', () => location.reload());
 
 
 // ?subject=dili：地理世界（一颗地球，所有地理课本围成一圈在它下面；src/world/GeoWorld.js）
-const start = __LB_AR__ && !BOOK_ID ? bootHomeAr() : params.get('subject') === 'dili' ? bootGeoWorld(new Stage($('#c')), { focus: params.get('focus') }) : BOOK_ID ? bootBook(BOOK_ID) : (() => {
+const start = __LB_AR__ && !BOOK_ID && params.has('list') ? bootHomeAr() : params.get('subject') === 'dili' && !__LB_AR__ ? bootGeoWorld(new Stage($('#c')), { focus: params.get('focus') }) : BOOK_ID ? bootBook(BOOK_ID) : (() => {
   const stage = new Stage($('#c'));
   return bootHome(stage, { enterBook: (id, handoff) => bootBook(id, { stage, handoff }), enterWorld: (focus, opts) => bootGeoWorld(stage, { focus, ...opts }) });
 })();

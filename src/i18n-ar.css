@@ -51,3 +51,8 @@ html[data-locale='ar'] #panel.board .p-acts { position: static; text-align: left
 /* 手机（html.phone）把 body 设成 position: fixed，首页的列表会被压成 0 高：这里放开 */
 html.ar-home-html { overflow: auto !important; height: auto !important; background: #f4efe4 !important; touch-action: auto !important; overscroll-behavior: auto !important; }
 body.ar-home { contain: none !important; overflow: visible !important; position: static !important; inset: auto !important; height: auto !important; min-height: 100%; width: auto !important; transform: none !important; touch-action: auto !important; }
+/* 书桌（3D 首页）上的阿拉伯语 */
+html[data-locale='ar'] .home-ar { direction: rtl; font-family: var(--ar-sans); }
+html[data-locale='ar'] .home-ar .home-brand b { font-family: var(--ar-serif); letter-spacing: normal; }
+html[data-locale='ar'] .home-ar .home-brand span { letter-spacing: normal; }
+.arh-back { display: inline-block; margin-bottom: 10px; color: #6b5f48; text-decoration: none; font-weight: 600; }

@@ -17,7 +17,10 @@ import { viewport } from '../ui/viewport.js';
 import { feedbackButton, githubButton } from '../ui/community.js';
 import * as THREE from 'three';
 import { RoundedBoxGeometry } from 'three/addons/geometries/RoundedBoxGeometry.js';
-import { getBook, bookList, bookHref, manifests, fileUrl, OFFLINE } from '../content/index.js';
+import { getBook, bookList, bookHref, manifests, fileUrl, OFFLINE, shelfHref } from '../content/index.js';
+// 阿拉伯语版：书桌上的桌签写阿拉伯语；点一科就去阿拉伯语的活页列表（?list#科目），书页、地理世界都没有译
+const AR_SUBJECT = { 物理: { name: 'الفيزياء', key: 'wuli' }, 化学: { name: 'الكيمياء', key: 'huaxue' }, 数学: { name: 'الرياضيات', key: 'shuxue' }, 地理: { name: 'الجغرافيا', key: 'dili' } };
+const arList = (s) => `${shelfHref()}?list${s ? '#' + (AR_SUBJECT[s.name]?.key || '') : ''}`;
 import { offlineButton } from './offlinePack.js';
 import { FEATURES } from '../features.js';
 import { stamps, h } from '../ui/Panel.js';
@@ -59,7 +62,7 @@ export async function bootHome(stage, { enterBook = null, enterWorld = null } = 
   }
   document.body.classList.add('home');
   stage.enableTilt();          // 手机：跟着手机的倾斜轻轻转一点
-  document.title = '活页课本';
+  document.title = __LB_AR__ ? 'التجارب التفاعلية' : '活页课本';
   const books = bookList().filter((b) => Object.keys(getBook(b.id).lessons).length);     // 还没有做好活页的书先不上桌
   // 有没有书页图片（只在开发时用；线上只放封面，缓存里留着的旧图也不用）：没有的话，活页总览里的缩略图只写图号
   const pagesOk = Object.fromEntries(await Promise.all(books.map(async (b) => { if (OFFLINE || !import.meta.env.DEV) return [b.id, false]; try { const r = await fetch(`${getBook(b.id).base}lo/001.jpg`, { method: 'HEAD' }); return [b.id, r.ok && (r.headers.get('content-type') || '').startsWith('image/')]; } catch (e) { return [b.id, false]; } })));
@@ -114,7 +117,7 @@ export async function bootHome(stage, { enterBook = null, enterWorld = null } = 
       // 高清封面一张近 1 MB，十几本书一起下，首屏要 9 MB。离线版里封面本来就缩过，直接用；没有 mid 的（旧的本地书页）退回高清
       const base = getBook(b.id).base, hiUrl = fileUrl(`${base}hi/000.jpg`);
       const tex = (t) => { t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 8; return t; };
-      const cover = tex(loader.load(OFFLINE ? hiUrl : fileUrl(`${base}mid/000.jpg`), () => { g.userData.coverReady = true; if (OFFLINE) g.userData.coverHi = g.userData.coverHiReady = true; },
+      const cover = __LB_AR__ ? arCover(b, W / BOOK_H, () => { g.userData.coverReady = g.userData.coverHi = g.userData.coverHiReady = true; }) : tex(loader.load(OFFLINE ? hiUrl : fileUrl(`${base}mid/000.jpg`), () => { g.userData.coverReady = true; if (OFFLINE) g.userData.coverHi = g.userData.coverHiReady = true; },
         undefined, () => g.userData.hiCover()));
       g.userData.hiCover = () => {
         const u = g.userData; if (u.coverHi) return; u.coverHi = true;
@@ -188,7 +191,11 @@ export async function bootHome(stage, { enterBook = null, enterWorld = null } = 
   const last = books.some((b) => b.id === saved?.book) ? saved : null;
   const next = nextLesson(books, last);
   const backBtn = h('button', { class: 'paper-btn', hidden: true, onclick: () => closeFan() }, '‹ 全部科目');
-  const ui = h('div', { id: 'home' },
+  const ui = __LB_AR__ ? h('div', { id: 'home', class: 'home-ar' },
+    h('header', { class: 'home-top' },
+      h('div', { class: 'home-brand' }, h('b', {}, 'التجارب التفاعلية'), h('span', {}, 'اضغط على مادة لتعرض تجاربها')),
+      h('div', { class: 'home-find' }, h('a', { class: 'home-link home-overview', href: arList() }, '☰ قائمة كل التجارب'))),
+    h('footer', { class: 'home-foot' }, backBtn)) : h('div', { id: 'home' },
     h('header', { class: 'home-top' },
       h('div', { class: 'home-brand' }, h('b', {}, '活页课本'), h('span', {}, '纸上得来，不再浅')),
       h('div', { class: 'home-find' }, searchBox(books, manifests),          // 找内容的放一起：搜索框，下面是活页总览
@@ -377,6 +384,7 @@ export async function bootHome(stage, { enterBook = null, enterWorld = null } = 
       return s.name === '地理' ? goWorld(s) : s.books.length === 1 ? openBook(s.books[0].id) : openFan(s);
     }
     const s = pickSubject(); if (!s) return;
+    if (__LB_AR__) { location.href = arList(s); return; }
     if (s.name === '地理') goWorld(s); else if (s.books.length === 1) openBook(s.books[0].id); else openFan(s);
   }, on);
   addEventListener('keydown', (e) => { if (e.key === 'Escape' && open && !leaving && !document.getElementById('overview')) closeFan(); }, on);
@@ -590,6 +598,29 @@ function disposeTree(root) {
   });
 }
 
+/** 阿拉伯语版的封面：不用中文课本的封面图，画一张这一科颜色的封面，写阿拉伯语书名 */
+function arCover(b, aspect, ready) {
+  const W = 512, H = Math.round(W / aspect), c = document.createElement('canvas'); c.width = W; c.height = H;
+  const g = c.getContext('2d'), F = '"Noto Naskh Arabic", "Noto Sans Arabic", "Geeza Pro", serif';
+  const paint = () => {
+    g.fillStyle = b.color; g.fillRect(0, 0, W, H);
+    const grd = g.createLinearGradient(0, 0, W, H); grd.addColorStop(0, 'rgba(255,255,255,.18)'); grd.addColorStop(1, 'rgba(0,0,0,.18)'); g.fillStyle = grd; g.fillRect(0, 0, W, H);
+    g.fillStyle = 'rgba(255,255,255,.92)'; g.fillRect(36, H * 0.2, W - 72, H * 0.34);
+    g.direction = 'rtl'; g.textAlign = 'center'; g.fillStyle = b.color;
+    g.font = `700 58px ${F}`; g.fillText(AR_SUBJECT[b.subject]?.name || '', W / 2, H * 0.2 + 82);
+    g.fillStyle = '#2c3245'; g.font = `600 30px ${F}`;
+    const words = b.vol.split(' '), lines = []; let cur = '';
+    for (const w of words) { const t = cur ? cur + ' ' + w : w; if (g.measureText(t).width > W - 110 && cur) { lines.push(cur); cur = w; } else cur = t; }
+    if (cur) lines.push(cur);
+    lines.slice(0, 3).forEach((l, i) => g.fillText(l, W / 2, H * 0.2 + 140 + i * 40));
+    g.fillStyle = 'rgba(255,255,255,.85)'; g.font = `600 26px ${F}`; g.fillText('التجارب التفاعلية', W / 2, H - 50);
+    t.needsUpdate = true;
+  };
+  const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 8;
+  paint(); document.fonts?.ready.then(paint); ready();
+  return t;
+}
+
 /** 桌签：一张对折的卡片立在桌上，正面写着科目（楷体，字距拉开）、版本 · 几册 · 几张活页，顶上一道这一科的颜色 */
 function tentCard(s) {
   const CW = 0.52, CH = 0.185, TILT = 12 * D2R;
@@ -599,10 +630,17 @@ function tentCard(s) {
   for (let i = 0; i < 900; i++) { g.strokeStyle = `rgba(150,130,100,${Math.random() * 0.05})`; g.lineWidth = 1 + Math.random(); const x = Math.random() * W, y = Math.random() * H, a = Math.random() * Math.PI; g.beginPath(); g.moveTo(x, y); g.lineTo(x + Math.cos(a) * 10, y + Math.sin(a) * 10); g.stroke(); }     // 纸的纤维
   g.fillStyle = s.color; g.fillRect(0, 0, W, 9);
   g.textAlign = 'center'; g.textBaseline = 'alphabetic';
+  if (__LB_AR__) {          // 阿拉伯语版：科目名、几本书几张活页、点一下去看活页列表
+    const F = '"Noto Naskh Arabic", "Noto Sans Arabic", "Geeza Pro", serif'; g.direction = 'rtl';
+    g.fillStyle = '#2c3245'; g.font = `700 140px ${F}`; g.fillText(AR_SUBJECT[s.name]?.name || s.name, W / 2, 172);
+    g.fillStyle = '#6b5f48'; g.font = `54px ${F}`; g.fillText(`${s.books.length} ${s.books.length > 2 && s.books.length < 11 ? 'كتب' : 'كتاب'} · ${s.leaves} تجربة`, W / 2, 262);
+    g.fillStyle = s.color; g.font = `700 54px ${F}`; g.fillText('اضغط لعرض التجارب', W / 2, 340);
+  } else {
   g.fillStyle = '#2c3245'; g.font = '700 150px "Kaiti SC", "STKaiti", "KaiTi", serif'; g.fillText([...s.name].join(' '), W / 2, 172);
   g.fillStyle = '#6b5f48'; g.font = '54px "Songti SC", "STSong", serif'; g.fillText(`${s.publisher} · ${s.books.length} 册 · ${s.leaves} 张活页`, W / 2, 262);
   g.fillStyle = s.color; g.font = '700 54px "Songti SC", "STSong", serif';          // 点一下会怎样（第一次来的人一看就知道）
   g.fillText(s.name === '地理' ? '点一下 · 进入地理世界' : s.books.length > 1 ? '点一下 · 展开课本' : '点一下 · 打开课本', W / 2, 340);
+  }
   const tex = new THREE.CanvasTexture(c); tex.colorSpace = THREE.SRGBColorSpace; tex.anisotropy = 16;
   const card = new THREE.Group();
   const face = new THREE.Mesh(new THREE.PlaneGeometry(CW, CH), new THREE.MeshLambertMaterial({ map: tex, emissive: 0xffffff, emissiveMap: tex, emissiveIntensity: 0.16 }));          // 立着的面太阳照得少：自己亮一点，字才清楚
